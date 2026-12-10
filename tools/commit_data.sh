@@ -8,6 +8,8 @@
 # Commit + push only when one of the files changed. Retries the rebase/push: the three data workflows
 # push to the same branch on their own clocks and used to lose a race and drop the run's data.
 msg="$1"; shift
+# MM_LOCAL=1 (tools/mini_setup.sh): this Mac hosts the page and serves the data straight from disk; no commit, no push.
+[ -n "$MM_LOCAL" ] && { echo "local host: data written, served from disk"; exit 0; }
 git diff --quiet -- "$@" && { echo "no change"; exit 0; }
 git config user.name "market-moods bot"
 git config user.email "actions@users.noreply.github.com"
