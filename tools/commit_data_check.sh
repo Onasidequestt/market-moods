@@ -29,7 +29,7 @@ refs=$(grep -ohE '(src|href)="[^"#?]+|fetch\("[^"?]+' "$here/../index.html" "$he
 cpline=$(grep -E '^cp .*"\$site"' "$here/commit_data.sh"); missing=""
 for r in $refs; do echo "$cpline" | grep -qw -- "$r" || missing="$missing $r"; done
 ok "every file the real pages load is uploaded${missing:+ (missing:$missing)}" '[ -n "$refs" ] && [ -z "$missing" ]'
-rm -f "$t/log"; out=$(run 4); ok "second deploy within 9 min skips" 'echo "$out" | grep -q "<9 min" && [ ! -f "$t/log" ]'
+rm -f "$t/log"; out=$(run 4); ok "second deploy within 100 s skips" 'echo "$out" | grep -q "<100 s ago" && [ ! -f "$t/log" ]'
 rm -f "$t/mm_pages_deployed"; out=$(NPX_FAIL=1 run 5); rc=$?
 ok "failed deploy is an ::error and exits 1 (the run goes red, the data push stays)" '[ $rc -eq 1 ] && echo "$out" | grep -q "::error::Cloudflare Pages deploy"'
 ok "data still reached the remote" '[ "$(git --git-dir="$t/remote.git" show HEAD:data/market.json)" = 5 ]'
