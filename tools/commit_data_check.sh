@@ -11,7 +11,7 @@ for a; do case "$a" in /*) ls -R "$a" > "$NPX_LOG";; esac; done
 EOF
 chmod +x "$t/bin/npx"
 cd "$t/w" && git config user.email t@t && git config user.name t
-echo a > index.html; echo a > economy.html; echo a > mood.js; echo a > _headers; echo a > HANDOFF.md; echo 1 > data/market.json; echo a > assets/crest.png
+echo a > index.html; echo a > economy.html; echo a > theory.html; echo a > mood.js; echo a > _headers; echo a > HANDOFF.md; echo 1 > data/market.json; echo a > assets/crest.png
 git add -A && git commit -qm init && git push -q origin HEAD 2>/dev/null
 run() { echo "$1" > data/market.json; PATH="$t/bin:$PATH" RUNNER_TEMP="$t" NPX_LOG="$t/log" sh "$here/commit_data.sh" test data/market.json; }
 ok() { if eval "$2"; then echo "✓ $1"; else echo "✘ $1"; fails=$((fails+1)); fi; }

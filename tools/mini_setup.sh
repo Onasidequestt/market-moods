@@ -19,7 +19,7 @@ NODE=$(command -v node) || { echo "Node missing: install the LTS from https://no
 
 # serve only the page's own files (never HANDOFF, plans or client mail)
 rm -rf site; mkdir -p site "$LOG" "$LA"
-for f in index.html economy.html mood.js data assets; do ln -s "$R/$f" "site/$f"; done
+for f in index.html economy.html theory.html mood.js data assets; do ln -s "$R/$f" "site/$f"; done
 
 PATHS="$(dirname "$PY"):$(dirname "$NODE"):/usr/bin:/bin:/usr/sbin:/sbin"
 job() {  # name, interval seconds (0 = keep alive), shell command
