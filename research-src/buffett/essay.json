@@ -6,7 +6,7 @@
       "takeaway": "A price change tells you people traded at a new price. It does not, alone, tell you the business changed.",
       "paragraphs": [
         "The framework starts by keeping three things apart: what a business is economically worth, how people currently read that worth, and the price at which its shares last changed hands. A change in the quotation can reflect real news about earning power or financing conditions. It can also come from a shift in expectations, in liquidity, or in how much risk people are willing to carry. Neither a rising price nor a falling one is, alone, evidence that productive capacity has changed.",
-        "Intrinsic value is an estimate and never an observed fact. That is why the letters pair it with ranges and with a margin of safety: both are ways of admitting that the estimator can be wrong. The market's role in this picture is to offer prices at which one may transact. It does not issue instructions to revise one's judgment. The Mr. Market parable, which the 1987 letter credits to Benjamin Graham, is the best-known statement of the idea.",
+        "Intrinsic value is an estimate and never an observed fact. The letters speak of ranges and of a margin of safety. We read both as ways of admitting that the estimator can be wrong. The market's role in this picture is to offer prices at which one may transact. It does not issue instructions to revise one's judgment. The Mr. Market parable, which the 1987 letter credits to Benjamin Graham, is the best-known statement of the idea.",
         "One caution belongs here. Nothing guarantees that price and estimated value meet on any schedule. Convergence can be slow, and it can fail to happen within an investor's horizon. A price can also be right when the model is wrong."
       ]
     },
@@ -15,16 +15,16 @@
       "takeaway": "Fear and greed keep coming back, but they do not keep time. They cannot tell you when a market will turn.",
       "paragraphs": [
         "New financial instruments have not removed old behavioral pressures. Optimism encourages buying. Rising prices appear to confirm the optimism. Imitation and borrowed money can then carry the move further than the underlying economics would. When confidence weakens, the same links can run in reverse.",
-        "The letters are careful about what this does and does not license. Fear and greed are described as recurring, and their timing as unpredictable. An emotional extreme does not identify the date or even the direction of the next move. We add a distinction of our own: analytical independence, which is reaching a conclusion from evidence, differs from emotional independence, which is keeping that conclusion through social pressure or a long stretch of lagging results. An investor can have the first and lose the second.",
-        "Agreement with the crowd proves nothing, and neither does disagreement with it. Reflexive contrarianism is conformity with the sign reversed."
+        "The letters are careful about what this does and does not license. Fear and greed are described as recurring, and their timing as unpredictable. An emotional extreme does not tell anyone when the next move will come or how far it will go. We add a distinction of our own: analytical independence, which is reaching a conclusion from evidence, differs from emotional independence, which is keeping that conclusion through social pressure or a long stretch of lagging results. An investor can have the first and lose the second.",
+        "Agreement with the crowd proves nothing, and neither does disagreement with it. Automatically doing the opposite of the crowd is just another way of letting the crowd decide."
       ]
     },
     {
-      "id": "e03", "title": "Investing, speculation and productive wealth", "themeIds": ["T14", "T01"], "claimRefs": ["C14", "D06", "D07"],
+      "id": "e03", "title": "Investing, speculation and productive wealth", "themeIds": ["T14", "T01"], "claimRefs": ["C14", "D06", "D07", "C13-tech"],
       "takeaway": "Ask where the return is expected to come from: what the asset produces, or what the next buyer will pay.",
       "paragraphs": [
         "An ownership approach looks to the cash and output an asset will generate. Speculation puts more weight on the resale price and on the enthusiasm of the next buyer. The same asset can be bought for either reason, so the distinction describes the buyer's reasoning, not the security.",
-        "A growing industry can do a great deal for society without rewarding the investors who paid too much to own it. Financial transactions can transfer wealth, share risk and fund real investment, all of which are useful. They are not automatically new economic output. In aggregate, expectations cannot be met forever by resale alone.",
+        "In our reading, a growing industry can do a great deal for society without rewarding the investors who paid too much to own it. We looked for this argument in the letters and did not find it stated there. Financial transactions can transfer wealth, share risk and fund real investment, all of which are useful. They are not automatically new economic output. In aggregate, expectations cannot be met forever by resale alone.",
         "This reading is most useful for the bubble-era letters. It should not be stretched into a claim that every short-term trader is unproductive."
       ]
     },
@@ -33,7 +33,7 @@
       "takeaway": "You can judge whether today's price is attractive without knowing what the market does next.",
       "paragraphs": [
         "Recognizing a valuation environment and forecasting its next move are separate tasks. A reasonable view of starting prices, earning capacity and the range of likely long-run returns says nothing about the date of a correction.",
-        "It helps to keep four things apart: current facts, uncertain estimates of long-run economics, the comparative attractiveness of the choices on offer, and short-term market timing. The letters claim competence in the first three and disclaim the fourth. Probability and preparation stand in for the false precision of a turning-point forecast.",
+        "We keep four things apart: current facts, uncertain estimates of long-run economics, the comparative attractiveness of the choices on offer, and short-term market timing. The letters repeatedly decline to do the fourth. Probability and preparation stand in for the false precision of a turning-point forecast.",
         "A decision should be judged on the evidence and alternatives available when it was made, and not only on how it turned out."
       ]
     },
@@ -99,11 +99,11 @@
       ]
     },
     {
-      "id": "e12", "title": "Ownership, management, trust and incentives", "themeIds": ["T11", "T10"], "claimRefs": ["B06", "C10", "D09", "D18"],
+      "id": "e12", "title": "Ownership, management, trust and incentives", "themeIds": ["T11", "T10"], "claimRefs": ["B06", "C10", "D09", "D18", "D23"],
       "takeaway": "Judge managers by what they do for owners per share over time, not by how large the organization becomes.",
       "paragraphs": [
         "The partner's view of ownership looks to long-run results per share, to stewardship and to candid reporting. Incentives matter throughout: revenue targets can favor growth over profit, and fees tied to assets can reward gathering money more than earning returns on it.",
-        "People are also moved by trust, pride, reputation and a sense of responsibility. Berkshire's arrangement, with operating decisions left to the businesses and capital allocation kept at the center, is one answer to the incentive problem. It does not show that decentralization works without capable managers, controls and accountability."
+        "People are also moved by trust, pride, reputation and a sense of responsibility. Berkshire's arrangement, as we understand it, leaves operating decisions to the businesses and keeps capital allocation at the center. That is one answer to the incentive problem. It does not show that decentralization works without capable managers, controls and accountability."
       ]
     },
     {
@@ -149,9 +149,9 @@
     },
     {
       "id": "e17", "title": "Mistakes, omission and adaptation", "themeIds": ["T15"], "claimRefs": ["B13", "C20", "D15", "D19", "D09"],
-      "takeaway": "The letters name their own mistakes, including chances not taken. The methods changed over time; the principles did not.",
+      "takeaway": "The letters name their own mistakes, including chances not taken. As we read them, the methods changed over time more than the principles did.",
       "paragraphs": [
-        "Learning means examining both what should not have been done and what should have been done and was not. Errors of commission show up in the accounts. Missed opportunities do not, so institutions tend to fear the first kind more than the second.",
+        "Learning means examining both what should not have been done and what should have been done and was not. Errors of commission show up in the accounts. Missed opportunities do not. We suspect that is why institutions tend to fear the first kind more than the second.",
         "Hindsight creates false certainty, so a decision should be assessed against what was knowable at the time. The retrospective passages in the letters, and the long move from deep-value securities to durable enterprises, show execution changing while principles stay in place."
       ]
     },

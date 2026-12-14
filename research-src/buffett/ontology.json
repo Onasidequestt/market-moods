@@ -65,7 +65,7 @@
     },
     {
       "id": "T06", "domainId": "DB", "title": "Business quality and durability", "short": ["Business quality", "and durability"],
-      "summary": "Some businesses can earn high returns for a long time with little extra capital. Most cannot. Telling them apart matters more than growth alone.",
+      "summary": "Some businesses can earn high returns for a long time with little extra capital. Many cannot. Telling them apart matters more than growth alone.",
       "subthemes": [
         { "id": "T06-S1", "title": "Moats (illustrative categories)", "mechanisms": ["Brands", "Customer loyalty", "Cost advantages", "Network effects", "Barriers to entry"] },
         { "id": "T06-S2", "title": "Economic characteristics", "mechanisms": ["Pricing power", "Returns on invested capital", "Incremental capital needs", "Durable earnings"] },

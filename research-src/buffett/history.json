@@ -43,7 +43,7 @@
       "id": "era4", "from": 1990, "to": 1999, "label": "Expansion", "collection": "berkshire",
       "interpretation": "Durability, intrinsic value, stewardship, scale and a changing set of opportunities.",
       "entries": [
-        { "years": "1990–91", "label": "Leverage and franchises", "themeIds": ["T07", "T06"], "claimRefs": ["C01", "C02"] },
+        { "years": "1990–91", "label": "Leverage, franchises and an error of omission", "themeIds": ["T07", "T06", "T15"], "claimRefs": ["C01", "C02", "C20-1991"] },
         { "years": "1992", "label": "Growth and value as one idea", "themeIds": ["T01", "T06"], "claimRefs": ["C03", "C04"] },
         { "years": "1993", "label": "Risk, concentration and index funds", "themeIds": ["T07", "T08", "T13"], "claimRefs": ["C05", "C06"] },
         { "years": "1994–96", "label": "Intrinsic value, float and the circle of competence", "themeIds": ["T01", "T07", "T08", "T11"], "claimRefs": ["C07", "C08", "C09", "C10"] },
@@ -57,7 +57,7 @@
         { "years": "2000", "label": "Speculation and unrealistic expectations", "themeIds": ["T02", "T14", "T01"], "claimRefs": ["C14"] },
         { "years": "2001", "label": "Relative performance and exposed risk", "themeIds": ["T09", "T07"], "claimRefs": ["C15"] },
         { "years": "2002", "label": "Derivatives", "themeIds": ["T07"], "claimRefs": ["C16", "C17"] },
-        { "years": "2003", "label": "Errors of omission", "themeIds": ["T15"], "claimRefs": ["C20", "C21"] },
+        { "years": "2003", "label": "Admitted mistakes, and a view on the dollar", "themeIds": ["T15", "T14"], "claimRefs": ["C20-2003", "C21"] },
         { "years": "2004–08", "label": "Frictional costs", "themeIds": ["T13"], "claimRefs": ["D23"] },
         { "years": "2007", "label": "Great, good and gruesome businesses", "themeIds": ["T06"], "claimRefs": ["D01"] },
         { "years": "2008–09", "label": "Financial crisis, liquidity and BNSF", "themeIds": ["T07", "T05"], "claimRefs": ["D02", "D03", "D04"] }
@@ -71,7 +71,8 @@
         { "years": "2011", "label": "Purchasing power and productive assets", "themeIds": ["T14"], "claimRefs": ["D06"] },
         { "years": "2013", "label": "A farm, a building and an index fund", "themeIds": ["T14", "T04", "T13"], "claimRefs": ["D07", "D08"] },
         { "years": "2014", "label": "Fifty-year retrospective", "themeIds": ["T15", "T05", "T11"], "claimRefs": ["D09"] },
-        { "years": "2016–17", "label": "Investment fees and the ten-year wager", "themeIds": ["T13"], "claimRefs": ["D10", "D11", "D13"] },
+        { "years": "2016", "label": "Apple first appears among the holdings", "themeIds": ["T08"], "claimRefs": ["D13"] },
+        { "years": "2016–17", "label": "Investment fees and the ten-year wager", "themeIds": ["T13"], "claimRefs": ["D10", "D11"] },
         { "years": "2017–19", "label": "Accounting noise and operating economics", "themeIds": ["T12", "T14"], "claimRefs": ["D12", "D22"] }
       ]
     },
@@ -107,8 +108,8 @@
   ],
   "tensions": [
     { "id": "ten01", "a": "Rejects market timing", "b": "Holds large amounts of cash", "themeIds": ["T04", "T05"], "claimRefs": ["B20", "D20", "D05"],
-      "reading": "Judging that nothing on offer today is attractive is different from predicting a decline. Insurance obligations and taxes also affect how much cash is held." },
-    { "id": "ten02", "a": "Favors long-term ownership", "b": "Sells securities", "themeIds": ["T03", "T05"], "claimRefs": ["B16"],
+      "reading": "Judging that nothing on offer today is attractive is different from predicting a decline. Insurance obligations also affect how much cash is held." },
+    { "id": "ten02", "a": "Favors long-term ownership", "b": "Sells securities", "themeIds": ["T03", "T05"], "claimRefs": ["B16", "C20-1991"],
       "reading": "A company's future economics, its valuation, taxes and the alternatives available can all change." },
     { "id": "ten03", "a": "Runs a concentrated portfolio", "b": "Recommends index funds", "themeIds": ["T08", "T13"], "claimRefs": ["C06", "D08", "P05"],
       "reading": "Investors differ in skill, goals, resources and circumstances. Advice for one is not advice for all." },

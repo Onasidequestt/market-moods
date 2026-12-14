@@ -65,9 +65,9 @@
     if (!a) return;
     ev.preventDefault();
     var inGraph = !!a.closest("#graph");
-    select(a.dataset.theme, { focus: !inGraph, hash: "atlas" });
+    select(a.dataset.theme, { focus: !inGraph || ev.detail === 0, hash: "atlas" });
   });
-  $$("a.node", graph).forEach(function (n) { n.addEventListener("keydown", function (ev) { if (ev.key === " ") { ev.preventDefault(); select(n.dataset.theme, { hash: "atlas" }); } }); });
+  $$("a.node", graph).forEach(function (n) { n.addEventListener("keydown", function (ev) { if (ev.key === " ") { ev.preventDefault(); select(n.dataset.theme, { focus: true, hash: "atlas" }); } }); });
   cards.forEach(function (c) { c.addEventListener("toggle", function () { if (c.open && selected !== c.dataset.theme) select(c.dataset.theme); }); });
 
   /* ---- atlas: search across themes, subthemes, mechanisms and years ---- */
@@ -113,7 +113,7 @@
       if (!s.hidden) shown += n;
     });
     eraBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.era === era)); });
-    tlCount.textContent = (th || era) ? shown + (shown === 1 ? " entry shown" : " entries shown") : "";
+    tlCount.textContent = (th || era) ? (shown ? shown + (shown === 1 ? " entry shown" : " entries shown") : "No entries match this era and theme. Choose “Show all eras” to start again.") : "";
   }
   eraBtns.forEach(function (b) { b.addEventListener("click", function () { era = era === b.dataset.era ? null : b.dataset.era; timeline(); }); });
   tlTheme.addEventListener("change", timeline);

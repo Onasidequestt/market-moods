@@ -488,9 +488,9 @@
    "BRK-1989"
   ],
   "locator": "Mistakes of the First Twenty-five Years (A Condensed Version)",
-  "paraphrase": "He says it is far better to buy a wonderful company at a fair price than a fair company at a wonderful price, adding that Munger grasped this early while he was a slow learner.",
+  "paraphrase": "He says a wonderful company bought at a fair price is a far better purchase than a fair company bought at a bargain price, adding that Munger grasped this early while he was a slow learner.",
   "qualifications": [
-   "The wording is 'wonderful company', not 'wonderful business'."
+   "The letter's word is 'company', not 'business'."
   ]
  },
  {
@@ -733,7 +733,7 @@
   "locator": "Insurance Operations",
   "paraphrase": "Float is money an insurer holds but does not own, arising because premiums are prepaid and claims take time to be reported and resolved. What matters is the amount of float and its cost to Berkshire.",
   "qualifications": [
-   "Float is calculated by adding loss reserves, loss-adjustment reserves, funds held under reinsurance assumed and unearned premium reserves, less agents' balances, prepaid acquisition costs, prepaid taxes and deferred charges on assumed reinsurance."
+   "The letter gives the exact calculation: several insurance reserves added together, less certain prepaid and deferred items."
   ]
  },
  {
@@ -781,9 +781,7 @@
   ],
   "locator": "Common Stock Investments",
   "paraphrase": "He states that most investors, institutional and individual, will do best owning stocks through a minimal-fee index fund, which will beat the net results of most professionals.",
-  "qualifications": [
-   "Exact framing: 'Most investors ... will find that the best way to own common stocks is through an index fund that charges minimal fees.'"
-  ]
+  "qualifications": []
  },
  {
   "id": "C10-manual",
@@ -1095,7 +1093,7 @@
   ]
  },
  {
-  "id": "C20",
+  "id": "C20-2003",
   "themeIds": [
    "T15"
   ],
@@ -1153,7 +1151,7 @@
    "BRK-2007"
   ],
   "locator": "Businesses – The Great, the Good and the Gruesome",
-  "paraphrase": "Buffett uses See's Candy as the prototype of a great business: bought for $25 million when sales were $30 million and pre-tax earnings under $5 million, needing $8 million of capital (about 60% pre-tax return on capital). In 2007 See's had sales of $383 million, pre-tax profit of $82 million and needed $40 million of capital; only $32 million had been reinvested since 1972 while cumulative pre-tax earnings reached $1.35 billion. FlightSafety is the example of a good business, and airlines are the gruesome case (fast growth, heavy capital need, little or no profit).",
+  "paraphrase": "Buffett uses See's Candy as the prototype of a great business: bought for $25 million when sales were $30 million and pre-tax earnings under $5 million, needing $8 million of capital. In 2007 See's had sales of $383 million, pre-tax profit of $82 million and needed $40 million of capital; only $32 million had been reinvested since 1972 while cumulative pre-tax earnings reached $1.35 billion. FlightSafety is the example of a good business, and airlines are the gruesome case (fast growth, heavy capital need, little or no profit).",
   "qualifications": [
    "Figures are before tax."
   ]
@@ -1315,7 +1313,7 @@
    "BRK-2013"
   ],
   "locator": "Some Thoughts About Investing",
-  "paraphrase": "Buffett says his will directs the trustee of the cash bequest for his wife to put 10% in short-term government bonds and 90% in a very low-cost S&P 500 index fund, and he names Vanguard as his suggestion. He expects this to beat results of most investors paying high-fee managers.",
+  "paraphrase": "Buffett says his will directs the trustee of the cash left for his wife to keep a tenth in short-term government bonds and the rest in a low-cost fund tracking the S&P 500, and he names Vanguard as his suggestion. He expects this to beat the results of most investors who pay high-fee managers.",
   "qualifications": []
  },
  {
@@ -1542,7 +1540,7 @@
    "BRK-2023"
   ],
   "locator": "Charlie Munger – The Architect of Berkshire Hathaway",
-  "paraphrase": "The tribute says Munger died November 28, 2023, 33 days before his 100th birthday, and was the designer of today's Berkshire while Buffett was the builder who carried out his vision. In the letter proper, Buffett restates the rule never to risk permanent capital loss, and says Berkshire is built to last.",
+  "paraphrase": "The tribute says Munger died November 28, 2023, 33 days before his 100th birthday. It calls him the architect of today's Berkshire and Buffett the general contractor who carried out his vision. In the letter proper, Buffett restates the rule never to risk permanent loss of capital and says Berkshire is built to last.",
   "qualifications": [
    "The word 'fortress' appears in the letter only in a comparison about insurance. It is our word for the balance sheet, not Buffett's description of the company."
   ]

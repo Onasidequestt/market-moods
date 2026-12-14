@@ -104,7 +104,7 @@
   .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
   .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
   .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
-  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 10.5px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
   .st-verified { background: var(--ink); color: var(--bg); }
   .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
   .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
@@ -148,7 +148,7 @@
   .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
   .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
   .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
-  .graph.has-sel a.node { opacity: .38; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
   .graph a.node.miss { opacity: .22; }
   .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
   .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
@@ -201,7 +201,7 @@
   .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
 
   /* figures */
-  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 430px), 1fr)); gap: 18px; margin-top: 28px; }
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
   figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
   figure.fig.wide { grid-column: 1 / -1; }
   .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
@@ -270,6 +270,8 @@
   .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
   .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
   .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
   .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
   table { border-collapse: collapse; width: 100%; font-size: 14px; }
