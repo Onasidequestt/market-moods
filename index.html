@@ -297,15 +297,10 @@
   .chrome > * { flex-shrink: 0; }
   .stagegap { flex: 1 1 0; min-height: 340px; pointer-events: none !important; } body.incell .stagegap { display: none; }
   @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; min-width: 32px; font-size: 12.5px; } }   /* 12-10: the Theory tab is a fifth button; at 320 the row ran 22px past the edge */
-  /* LIGHT-CSS: light mode for the reading surfaces (details panel and dialogs). The lamp itself stays dark: it is a light
-     source. assets/theme.js sets data-theme; identical block in index.html and economy.html. */
-  :root[data-theme="light"] .panel, :root[data-theme="light"] dialog { color-scheme: light; --bg: #fbf8f4; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62);
-    --glass: rgba(27, 19, 32, .045); --line: rgba(27, 19, 32, .18); --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
-    background: rgba(251, 248, 244, .97); color: var(--ink); }
-  :root[data-theme="light"] dialog [style*="color"], :root[data-theme="light"] .hTile .w, :root[data-theme="light"] #pMove { filter: brightness(.55) saturate(1.7); }
-  :root[data-theme="light"] dialog .btn:hover, :root[data-theme="light"] .panel .pLook:hover, :root[data-theme="light"] .panel .pClose:hover, :root[data-theme="light"] .hTile:hover { border-color: rgba(27, 19, 32, .45); }
-  :root[data-theme="light"] .hTile[aria-pressed="true"], :root[data-theme="light"] .btn.day.wk[aria-pressed="true"] { background: rgba(27, 19, 32, .08); }
-  :root[data-theme="light"] .hChart .z { stroke: rgba(27, 19, 32, .4); } :root[data-theme="light"] .hChart .sel { fill: rgba(27, 19, 32, .08); }
+  /* LIGHT-CSS: light mode. The whole page, lamp included, is drawn for the dark and then turned over: lightness is
+     inverted and hues are kept, so green stays green and red stays red on a pale ground. assets/theme.js sets
+     data-theme; identical block in index.html and economy.html. */
+  :root[data-theme="light"], :root[data-theme="light"] dialog, :root[data-theme="light"] .brand .mark { filter: invert(1) hue-rotate(180deg); }
   .themeRow { margin: 14px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13px; color: var(--ink-2); }
 </style>
 </head>
@@ -335,6 +330,7 @@
       <button class="btn" id="histBtn" type="button" aria-label="Mood history"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 14h14v1.5H1zM2 9h2.5v4H2zm4-5h2.5v9H6zm4 3h2.5v6H10z"/></svg><span class="lbl">History</span></button>
       <a class="btn" id="econBtn" href="economy.html" style="text-decoration:none">Economy &rsaquo;</a>
       <a class="btn" id="theoryBtn" href="theory.html" style="text-decoration:none;white-space:nowrap" title="The Energetic Theory of Markets: a white paper by Clark Patrick" aria-label="The Energetic Theory of Markets, a white paper">Theory &rsaquo;</a>
+      <button class="btn" id="themeBtn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl lbl"> Light</span></button>
       <button class="btn" id="helpBtn" type="button" aria-label="How to read it"><span aria-hidden="true">?</span><span class="lbl">How to read it</span></button>
       <button class="btn" id="fsBtn" type="button" aria-label="Full screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1h5v2H3v3H1zm9 0h5v5h-2V3h-3zM1 10h2v3h3v2H1zm12 0h2v5h-5v-2h3z"/></svg></button>
     </div>
@@ -405,7 +401,7 @@
   <div class="ramp-l"><span>−1%</span><span>−0.5%</span><span>0</span><span>+0.5%</span><span>+1%</span></div>
   <p class="src" id="src">Data: index levels from Yahoo Finance, delayed. When the market is closed, the lamp replays a real trading day from the past week.</p>
   <p class="src" id="src2" hidden></p>
-  <p class="themeRow"><button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button><span>Easier reading in daylight. The lamp stays dark; panels, the Theory page and Research change.</span></p>
+  <p class="themeRow"><button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button><span>Easier reading in daylight. Applies to every Market Moods page.</span></p>
   <button class="btn close" id="helpClose" type="button">Close</button>
 </dialog>
 
