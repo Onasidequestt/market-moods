@@ -1,0 +1,200 @@
+{
+  "thesis": {
+    "id": "THESIS",
+    "title": "Perception and economic reality",
+    "text": "Prices record what people are willing to pay. Businesses produce what they are able to produce. The two are linked, but they are not the same thing, and the gap between them is where most of this research lives.",
+    "kind": "editorial_synthesis"
+  },
+  "domains": [
+    { "id": "DA", "code": "A", "title": "Human behavior", "glyph": "circle", "summary": "How people, alone and in organizations, read and react to markets." },
+    { "id": "DB", "code": "B", "title": "Business economics", "glyph": "square", "summary": "What a business is worth, how good it is, and how its results are measured." },
+    { "id": "DC", "code": "C", "title": "Decision framework", "glyph": "triangle", "summary": "How to decide well when the future cannot be known." },
+    { "id": "DD", "code": "D", "title": "Financial structure", "glyph": "diamond", "summary": "How capital is funded, placed and kept safe." },
+    { "id": "DE", "code": "E", "title": "Long-term outcomes", "glyph": "pentagon", "summary": "What time does to returns, costs and productive capacity." }
+  ],
+  "themes": [
+    {
+      "id": "T01", "domainId": "DB", "title": "Price and intrinsic value", "short": ["Price and", "intrinsic value"],
+      "summary": "A price is the result of a transaction. Intrinsic value is an estimate of what a business can deliver to its owners over time. The two can differ, sometimes for long periods.",
+      "subthemes": [
+        { "id": "T01-S1", "title": "What a price reflects", "mechanisms": ["Transactions between a buyer and a seller", "Expectations and sentiment", "Available information", "Discount rates", "Liquidity"] },
+        { "id": "T01-S2", "title": "What intrinsic value estimates", "mechanisms": ["Future cash that can be distributed to owners", "Sustainable earnings", "Productive capacity", "Competitive advantages"] },
+        { "id": "T01-S3", "title": "Divergence", "mechanisms": ["Premiums and discounts to estimated value", "Convergence is uncertain and has no deadline", "A price may carry information the valuation model lacks"] },
+        { "id": "T01-S4", "title": "Margin of safety", "mechanisms": ["Conservative assumptions", "Allowance for valuation uncertainty", "Protection against the estimator's own error"] }
+      ]
+    },
+    {
+      "id": "T02", "domainId": "DA", "title": "Cyclical human psychology", "short": ["Cyclical human", "psychology"],
+      "summary": "Fear and greed return in every generation of investors. Their timing and strength cannot be known in advance.",
+      "subthemes": [
+        { "id": "T02-S1", "title": "Fear", "mechanisms": ["Panic", "Excessive pessimism", "Loss of confidence", "Forced selling"] },
+        { "id": "T02-S2", "title": "Greed", "mechanisms": ["Speculation", "Extrapolation of recent results", "Overconfidence", "Leverage", "Fear of missing out"] },
+        { "id": "T02-S3", "title": "Social contagion", "mechanisms": ["Imitation", "Herd behavior", "Narratives that reinforce themselves"] },
+        { "id": "T02-S4", "title": "Limits of the pattern", "mechanisms": ["Extremes may create opportunities", "A reversal does not arrive on a fixed schedule", "A reversal is not automatically profitable"] }
+      ]
+    },
+    {
+      "id": "T03", "domainId": "DE", "title": "Time and compounding", "short": ["Time and", "compounding"],
+      "summary": "Time multiplies whatever economics it is given, good or bad. Patience only helps while the reason for holding is still true.",
+      "subthemes": [
+        { "id": "T03-S1", "title": "What compounds", "mechanisms": ["Earnings", "Capital", "Knowledge", "Reputation"] },
+        { "id": "T03-S2", "title": "Patience", "mechanisms": ["Waiting", "Avoiding unnecessary activity"] },
+        { "id": "T03-S3", "title": "Duration of ownership", "mechanisms": ["Participation in productive growth", "Tax deferral, where it applies", "Lower transaction friction, where it applies"] },
+        { "id": "T03-S4", "title": "Time cuts both ways", "mechanisms": ["Favorable economics are amplified", "Unfavorable economics are amplified too", "Patience needs a thesis that remains valid"] }
+      ]
+    },
+    {
+      "id": "T04", "domainId": "DC", "title": "Uncertainty and prediction", "short": ["Uncertainty and", "prediction"],
+      "summary": "Judging whether something is attractive today is a different task from predicting what its price will do next.",
+      "subthemes": [
+        { "id": "T04-S1", "title": "Limits of forecasting", "mechanisms": ["Short-term market forecasts", "Macroeconomic forecasts", "Precise turning points cannot be known"] },
+        { "id": "T04-S2", "title": "Ranges over point estimates", "mechanisms": ["Probability", "Ranges of outcomes", "Preparation in place of false certainty"] },
+        { "id": "T04-S3", "title": "Evaluation versus prediction", "mechanisms": ["Assessing current attractiveness", "Not forecasting short-term price changes"] },
+        { "id": "T04-S4", "title": "Decisions versus outcomes", "mechanisms": ["Judge a decision on the evidence available when it was made", "A good outcome does not prove a good decision"] }
+      ]
+    },
+    {
+      "id": "T05", "domainId": "DD", "title": "Capital allocation", "short": ["Capital", "allocation"],
+      "summary": "Every dollar has competing uses. Choosing among them, including the choice to wait, shapes long-run results as much as operations do.",
+      "subthemes": [
+        { "id": "T05-S1", "title": "Opportunity cost", "mechanisms": ["Compare every competing use of limited capital"] },
+        { "id": "T05-S2", "title": "The menu of uses", "mechanisms": ["Reinvestment in the business", "Acquisitions", "Public securities", "Share repurchases", "Dividends", "Debt reduction", "Cash"] },
+        { "id": "T05-S3", "title": "Inactivity and liquidity", "mechanisms": ["Waiting can preserve future options", "Holding liquidity has an opportunity cost"] },
+        { "id": "T05-S4", "title": "Scale", "mechanisms": ["A larger organization has fewer investments big enough to matter"] }
+      ]
+    },
+    {
+      "id": "T06", "domainId": "DB", "title": "Business quality and durability", "short": ["Business quality", "and durability"],
+      "summary": "Some businesses can earn high returns for a long time with little extra capital. Most cannot. Telling them apart matters more than growth alone.",
+      "subthemes": [
+        { "id": "T06-S1", "title": "Moats (illustrative categories)", "mechanisms": ["Brands", "Customer loyalty", "Cost advantages", "Network effects", "Barriers to entry"] },
+        { "id": "T06-S2", "title": "Economic characteristics", "mechanisms": ["Pricing power", "Returns on invested capital", "Incremental capital needs", "Durable earnings"] },
+        { "id": "T06-S3", "title": "Growth in context", "mechanisms": ["Growth is valuable only relative to the cost of the capital it needs", "Future economics matter more than past growth"] },
+        { "id": "T06-S4", "title": "Three kinds of business", "mechanisms": ["Exceptional", "Satisfactory", "Structurally poor"] }
+      ]
+    },
+    {
+      "id": "T07", "domainId": "DD", "title": "Risk and survival", "short": ["Risk and", "survival"],
+      "summary": "The risk that matters is permanent loss, and the surest route to it is being forced to sell. Staying solvent and independent comes before everything else.",
+      "subthemes": [
+        { "id": "T07-S1", "title": "Two kinds of loss", "mechanisms": ["Permanent impairment of capital", "Temporary price volatility"] },
+        { "id": "T07-S2", "title": "Sources of fragility", "mechanisms": ["Leverage", "Collateral requirements", "Debt maturities", "Counterparties", "Correlated exposures", "Liquidity constraints"] },
+        { "id": "T07-S3", "title": "Forced sales", "mechanisms": ["A forced seller cannot take part in a recovery"] },
+        { "id": "T07-S4", "title": "Survival", "mechanisms": ["Financial independence", "Survival is what allows compounding to continue"] }
+      ]
+    },
+    {
+      "id": "T08", "domainId": "DC", "title": "Circle of competence", "short": ["Circle of", "competence"],
+      "summary": "Knowing where one's understanding ends matters more than how wide it is.",
+      "subthemes": [
+        { "id": "T08-S1", "title": "Intellectual humility", "mechanisms": ["Understand one's limitations", "Avoid complexity that is not justified"] },
+        { "id": "T08-S2", "title": "Levels of knowing (editorial hierarchy)", "mechanisms": ["Awareness", "Familiarity", "Economic understanding", "Investment competence"] },
+        { "id": "T08-S3", "title": "Innovation and returns", "mechanisms": ["An innovative industry does not guarantee attractive returns to its investors"] },
+        { "id": "T08-S4", "title": "Living with the boundary", "mechanisms": ["Accept missed opportunities", "Expand competence when evidence warrants"] }
+      ]
+    },
+    {
+      "id": "T09", "domainId": "DC", "title": "Independent judgment", "short": ["Independent", "judgment"],
+      "summary": "A conclusion is right because the facts and reasoning are right, not because many people agree or disagree with it.",
+      "subthemes": [
+        { "id": "T09-S1", "title": "Evidence over approval", "mechanisms": ["Agreement of others is not proof", "Disagreement with the crowd is not proof either"] },
+        { "id": "T09-S2", "title": "Two kinds of independence", "mechanisms": ["Analytical: reaching one's own conclusion", "Emotional: keeping it under pressure"] },
+        { "id": "T09-S3", "title": "The cost of being different", "mechanisms": ["Periods of relative underperformance", "Career pressure", "Social pressure"] },
+        { "id": "T09-S4", "title": "Calibration", "mechanisms": ["Avoid confidence that knowledge does not support"] }
+      ]
+    },
+    {
+      "id": "T10", "domainId": "DA", "title": "Institutional behavior and incentives", "short": ["Institutions and", "incentives"],
+      "summary": "Organizations have habits of their own. Sensible people responding to their incentives can together produce results none of them would choose.",
+      "subthemes": [
+        { "id": "T10-S1", "title": "Inertia", "mechanisms": ["Organizations resist changes of direction"] },
+        { "id": "T10-S2", "title": "Capital absorption", "mechanisms": ["Available resources invite expansion", "Available resources invite acquisitions"] },
+        { "id": "T10-S3", "title": "Rationalization", "mechanisms": ["Analysis can be used to justify a preference instead of testing it"] },
+        { "id": "T10-S4", "title": "Imitation and incentives", "mechanisms": ["Competitive imitation", "Compensation design", "Career risk", "Empire building", "Intermediary economics"] },
+        { "id": "T10-S5", "title": "Individual versus collective", "mechanisms": ["Individually rational responses can add up to collectively destructive outcomes"] }
+      ]
+    },
+    {
+      "id": "T11", "domainId": "DB", "title": "Ownership and stewardship", "short": ["Ownership and", "stewardship"],
+      "summary": "A share is a part of a business, and the people running it are stewards of the owners' capital.",
+      "subthemes": [
+        { "id": "T11-S1", "title": "Shares as ownership", "mechanisms": ["A share is a fractional interest in a business", "Shareholders treated as partners"] },
+        { "id": "T11-S2", "title": "What stewardship looks like", "mechanisms": ["Per-share economics", "Integrity", "Transparency", "Long-term alignment"] },
+        { "id": "T11-S3", "title": "Berkshire's structure", "mechanisms": ["Decentralized operating autonomy", "Centralized capital allocation"] },
+        { "id": "T11-S4", "title": "People", "mechanisms": ["Management quality", "Trust", "Motivations beyond pay"] }
+      ]
+    },
+    {
+      "id": "T12", "domainId": "DB", "title": "Accounting versus economic reality", "short": ["Accounting vs", "economic reality"],
+      "summary": "Financial statements describe a business. They are not the business. The numbers that matter to an owner often need adjusting.",
+      "subthemes": [
+        { "id": "T12-S1", "title": "Earnings", "mechanisms": ["Reported earnings", "Owner earnings", "Cash that can actually be distributed"] },
+        { "id": "T12-S2", "title": "Value on the books", "mechanisms": ["Book value versus intrinsic value", "Accounting goodwill versus economic goodwill"] },
+        { "id": "T12-S3", "title": "The cost of standing still", "mechanisms": ["Maintenance capital expenditures", "Necessary working capital"] },
+        { "id": "T12-S4", "title": "Noise in reported results", "mechanisms": ["Unrealized market fluctuations", "Accounting classifications can hide operating trends"] }
+      ]
+    },
+    {
+      "id": "T13", "domainId": "DE", "title": "Frictional costs", "short": ["Frictional", "costs"],
+      "summary": "Fees, trading and taxes come out of the same pool that compounds. Small recurring costs become large over long periods.",
+      "subthemes": [
+        { "id": "T13-S1", "title": "Kinds of friction", "mechanisms": ["Fees", "Transaction costs", "Tax consequences", "Excessive trading", "Avoidable complexity"] },
+        { "id": "T13-S2", "title": "Compounding in reverse", "mechanisms": ["Recurring costs compound over time"] },
+        { "id": "T13-S3", "title": "Intermediaries", "mechanisms": ["An intermediary's incentives may not match the client's outcome"] },
+        { "id": "T13-S4", "title": "Low-cost alternatives", "mechanisms": ["Low-cost passive funds may suit investors without specialist ability"] }
+      ]
+    },
+    {
+      "id": "T14", "domainId": "DE", "title": "Productivity and long-term optimism", "short": ["Productivity and", "optimism"],
+      "summary": "Wealth over long periods comes from assets that produce something. Confidence in that process can sit alongside caution about today's prices.",
+      "subthemes": [
+        { "id": "T14-S1", "title": "Productive assets", "mechanisms": ["Productive assets create economic output", "Innovation and enterprise raise productive capacity"] },
+        { "id": "T14-S2", "title": "Purchasing power", "mechanisms": ["Nominal wealth differs from purchasing power", "Pricing power affects inflation resilience", "Reinvestment needs affect inflation resilience"] },
+        { "id": "T14-S3", "title": "Two time frames", "mechanisms": ["Long-term optimism about productive capacity", "Short-term caution about valuation"] },
+        { "id": "T14-S4", "title": "Source of return", "mechanisms": ["Return from what the asset produces", "Return that depends mainly on resale to a more enthusiastic buyer"] }
+      ]
+    },
+    {
+      "id": "T15", "domainId": "DC", "title": "Adaptation, mistakes and learning", "short": ["Mistakes and", "learning"],
+      "summary": "Errors are examined in the open, methods change, and the underlying principles are kept.",
+      "subthemes": [
+        { "id": "T15-S1", "title": "Two kinds of error", "mechanisms": ["Commission: doing what should not have been done", "Omission: missing what should have been done", "Hindsight does not prove the first judgment was bad"] },
+        { "id": "T15-S2", "title": "Response to error", "mechanisms": ["Acknowledge failures", "Update assumptions", "Adapt execution while keeping sound principles"] },
+        { "id": "T15-S3", "title": "The central shift", "mechanisms": ["From cheap, mediocre businesses", "Toward exceptional businesses at attractive prices"] },
+        { "id": "T15-S4", "title": "What keeps changing", "mechanisms": ["Scale", "Business mix", "Financing", "The set of available opportunities"] }
+      ]
+    }
+  ],
+  "propositions": [
+    { "id": "PR1", "text": "Reality and perception are separate variables. Price, expectations and economic value can diverge.", "themeIds": ["T01", "T02", "T12"] },
+    { "id": "PR2", "text": "Human behavior is structurally repetitive even as technologies and institutions change.", "themeIds": ["T02", "T10"] },
+    { "id": "PR3", "text": "Time magnifies underlying economics, costs, errors and knowledge.", "themeIds": ["T03", "T13", "T15"] },
+    { "id": "PR4", "text": "Incentives organize individual and collective behavior.", "themeIds": ["T10", "T11", "T13"] },
+    { "id": "PR5", "text": "Financial flexibility creates freedom of action, in place of dependence on favorable timing.", "themeIds": ["T07", "T05"] },
+    { "id": "PR6", "text": "Uncertainty is persistent. Rational decisions do not require perfect foresight.", "themeIds": ["T04", "T08", "T09"] },
+    { "id": "PR7", "text": "Productive economics constrain sustainable aggregate financial expectations, although valuation multiples can change for legitimate reasons.", "themeIds": ["T14", "T06", "T01"] }
+  ],
+  "crossCutting": [
+    { "id": "CC1", "title": "Asymmetry", "text": "Weigh what can be lost against what can be gained, not the two in isolation." },
+    { "id": "CC2", "title": "Optionality", "text": "The future freedom to act has value today, even when it is not being used." },
+    { "id": "CC3", "title": "Volatility versus fragility", "text": "Unstable prices need not mean unstable economics, and calm prices need not mean a sound structure." },
+    { "id": "CC4", "title": "Creation versus redistribution", "text": "Productive output creates wealth. Not every financial transaction does; some only move it." }
+  ],
+  "edges": [
+    { "id": "E01", "from": "T02", "to": "T01", "type": "hypothesized_causal", "label": "Sentiment can contribute to valuation divergence" },
+    { "id": "E02", "from": "T10", "to": "T02", "type": "hypothesized_causal", "label": "Institutional incentives can amplify collective behavior" },
+    { "id": "E03", "from": "T10", "to": "T07", "type": "hypothesized_causal", "label": "Incentives may increase leverage or fragility" },
+    { "id": "E04", "from": "T08", "to": "T01", "type": "association", "label": "Competence improves valuation discipline" },
+    { "id": "E05", "from": "T04", "to": "T05", "type": "association", "label": "Uncertainty favors comparative opportunity analysis" },
+    { "id": "E06", "from": "T09", "to": "T05", "type": "association", "label": "Independence permits patience and selective deployment" },
+    { "id": "E07", "from": "T07", "to": "T05", "type": "hypothesized_causal", "label": "Resilience preserves capital deployment options" },
+    { "id": "E08", "from": "T06", "to": "T03", "type": "mathematical", "label": "Durable returns can compound over time" },
+    { "id": "E09", "from": "T12", "to": "T01", "type": "association", "label": "Economic measurement informs valuation" },
+    { "id": "E10", "from": "T11", "to": "T05", "type": "association", "label": "Stewardship shapes allocation choices" },
+    { "id": "E11", "from": "T13", "to": "T03", "type": "mathematical", "label": "Friction reduces cumulative wealth" },
+    { "id": "E12", "from": "T14", "to": "T06", "type": "hypothesized_causal", "label": "Productivity and pricing power support real economics" },
+    { "id": "E13", "from": "T15", "to": "T08", "type": "association", "label": "Learning can expand competence" },
+    { "id": "E14", "from": "T15", "to": "T05", "type": "association", "label": "Mistakes refine allocation discipline" },
+    { "id": "E15", "from": "T01", "to": "T05", "type": "association", "label": "Price relative to estimated value informs attractiveness" }
+  ]
+}

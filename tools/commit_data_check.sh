@@ -11,7 +11,7 @@ for a; do case "$a" in /*) ls -R "$a" > "$NPX_LOG";; esac; done
 EOF
 chmod +x "$t/bin/npx"
 cd "$t/w" && git config user.email t@t && git config user.name t
-echo a > index.html; echo a > economy.html; echo a > theory.html; echo a > mood.js; echo a > _headers; echo a > HANDOFF.md; echo 1 > data/market.json; echo a > assets/crest.png
+echo a > index.html; echo a > economy.html; echo a > theory.html; echo a > mood.js; echo a > _headers; echo a > HANDOFF.md; echo 1 > data/market.json; echo a > assets/crest.png; mkdir -p research; echo a > research/buffett-letters.html
 git add -A && git commit -qm init && git push -q origin HEAD 2>/dev/null
 run() { echo "$1" > data/market.json; PATH="$t/bin:$PATH" RUNNER_TEMP="$t" NPX_LOG="$t/log" sh "$here/commit_data.sh" test data/market.json; }
 ok() { if eval "$2"; then echo "✓ $1"; else echo "✘ $1"; fails=$((fails+1)); fi; }
@@ -22,7 +22,7 @@ export CLOUDFLARE_API_TOKEN=x
 out=$(run 2c); rc=$?; ok "token without project: ::error, exit 1, no guessed project" '[ $rc -eq 1 ] && echo "$out" | grep -q "::error::" && [ ! -f "$t/log" ]'
 export CF_PAGES_PROJECT=market-moods-test
 out=$(run 3); ok "token + project: deploys to that project" 'echo "$out" | grep -q "deployed to Cloudflare Pages (market-moods-test)"'
-ok "uploads page + data + assets only, no HANDOFF" 'grep -q market.json "$t/log" && grep -q mood.js "$t/log" && grep -q crest.png "$t/log" && ! grep -q HANDOFF "$t/log"'
+ok "uploads page + data + assets + research only, no HANDOFF" 'grep -q market.json "$t/log" && grep -q mood.js "$t/log" && grep -q crest.png "$t/log" && grep -q buffett-letters.html "$t/log" && ! grep -q HANDOFF "$t/log"'
 # 10-09: assets/ (the crest, a754903) was never added to the upload list, so Pages served index.html in its place.
 # Every local file or folder the REAL pages load must be named on the cp line.
 refs=$(grep -ohE '(src|href)="[^"#?]+|fetch\("[^"?]+' "$here/../index.html" "$here/../economy.html" | sed -E 's/^[^"]*"//; s#/.*##' | grep -v : | sort -u)

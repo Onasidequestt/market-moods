@@ -1,0 +1,1673 @@
+[
+ {
+  "id": "P01",
+  "themeIds": [
+   "T01",
+   "T04"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Second Annual Letter to Limited Partners, 'The General Stock Market Picture in 1957'",
+  "paraphrase": "He restates his view that the general market is priced above intrinsic value (blue chips especially), then says this is not meant to suggest market analysis is his main focus; his main attention always goes to finding substantially undervalued securities.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "The market-level view is quoted from the first annual letter, which is missing from the compilation. The 1958 letter repeats that he makes no attempt to forecast the general market. The four earliest letters carry no date in the compilation."
+  ],
+  "letterDate": "undated (Second Annual Letter, covering 1957; also 1958, 1959, 1960 letters undated in the compilation)"
+ },
+ {
+  "id": "P02",
+  "themeIds": [
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Letter of January 24, 1962 (covering 1961), section 'Our Method of Operation'",
+  "paraphrase": "He splits investments into three categories: 'generals' (cheap securities with no timetable, which move with the Dow and are most vulnerable in declines), 'work-outs' (results tied to corporate actions, fairly independent of the Dow), and 'control' situations (judged over several years, little tied to the Dow). The mix drives results relative to the Dow in any year.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "The same description is repeated almost word for word in the January 18, 1963 letter."
+  ],
+  "letterDate": "January 24, 1962"
+ },
+ {
+  "id": "P03",
+  "themeIds": [
+   "T04"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Letter of January 18, 1963 (covering 1962), 'The Ground Rules', items 5 and 6",
+  "paraphrase": "Rule 6 says he does not forecast the stock market or the business cycle, and anyone who thinks he can, or that forecasting is essential, should not be a partner. Rule 5 says he prefers a five-year test and calls three years an absolute minimum for judging performance.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "He much prefers a five-year test and allows an exception for a speculative bull market. The ground rules are listed again in later letters."
+  ],
+  "letterDate": "January 18, 1963"
+ },
+ {
+  "id": "P04",
+  "themeIds": [
+   "T09"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Letter of January 24, 1962 (covering 1961), section 'And a Prediction'; goal also restated in the 'Our Goal' section of the January 1965 letter",
+  "paraphrase": "He measures results against the Dow and says that if over a long period the partnership averages ten percentage points a year better than the Dow, he will consider results satisfactory; he expects the advantage to come mostly in down or flat markets and to vary widely year to year.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "He says the comparison with the Dow matters more than whether a year is up or down. The goal is restated in later letters and was cut in October 1967."
+  ],
+  "letterDate": "January 24, 1962"
+ },
+ {
+  "id": "P05",
+  "themeIds": [
+   "T05",
+   "T09"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Letter of January 20, 1966 (covering 1965), section 'Diversification'",
+  "paraphrase": "He says the partnership diversifies far less than typical funds and may put up to 40 percent of net worth in a single security when the facts and reasoning look very solid. He accepts bumpier year-to-year results for a greater long-term margin over the Dow, and mocks 100-stock portfolios as the 'Noah School' of investing.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "The 40 percent figure is conditional on a very high probability that his facts and reasoning are right and a very low probability that the value changes drastically. It is quoted as a new ground rule introduced in November 1965."
+  ],
+  "letterDate": "January 20, 1966"
+ },
+ {
+  "id": "P06",
+  "themeIds": [
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Letter of January 25, 1967 (covering 1966), section 'Trends in Our Business'",
+  "paraphrase": "He says that in recent years he finds very few understandable securities of decent size that meet his ten-point yardstick; only two or three new ideas a year versus dozens earlier. He lists three causes: changed market environment, the partnership's increased size, and more competition.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "The October 9, 1967 letter repeats the theme, citing about $65 million of capital against few ideas. An earlier letter (January 1962, 'The Question of Size') says size hurts passive investments but helps control situations, so he did not always treat size as a disadvantage."
+  ],
+  "letterDate": "January 25, 1967"
+ },
+ {
+  "id": "P07",
+  "themeIds": [
+   "T04",
+   "T02"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Letter dated October 9, 1967",
+  "paraphrase": "He replaces the ten-points-over-the-Dow target with a goal of the lesser of 9% a year or five points over the Dow. Reasons given: fewer obvious quantitative bargains, a hyper-reactive performance-obsessed market, a larger capital base (about $65 million) against few ideas, and his own wish for a less compulsive approach.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "His example: if the Dow averages 12% he would aim for only 9%."
+  ],
+  "letterDate": "October 9, 1967"
+ },
+ {
+  "id": "P08",
+  "themeIds": [
+   "T05",
+   "T09"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Letter of May 29th, 1969",
+  "paraphrase": "He says that before year-end he intends to give formal notice of his retirement and wind up the partnership. Reasons: quantitative bargains have virtually disappeared, about $100 million of assets rules out most small ideas, the market has become more short-term and speculative, and he could not ease off while publishing a record.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "The wording is 'retire' and liquidating the Partnership. He also says he will suggest an alternative money manager and give partners a choice between cash and a share of the controlled companies (Diversified Retailing and Berkshire Hathaway)."
+  ],
+  "letterDate": "May 29, 1969"
+ },
+ {
+  "id": "P09",
+  "themeIds": [
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Letter of October 9th, 1969",
+  "paraphrase": "The calendar says that about January 5 partners get a cash distribution and their proportional share of the Diversified Retailing and Berkshire Hathaway holdings. It also recommends Bill Ruane as a money manager and offers help buying bonds in March 1970.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "Further mechanics are in the letters of December 5 and December 26, 1969 and February 25, 1970, the last of which explains tax-exempt bonds."
+  ],
+  "letterDate": "October 9, 1969"
+ },
+ {
+  "id": "P10",
+  "themeIds": [
+   "T03"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Letter of January 18, 1963 (covering 1962), section 'The Joys of Compounding'",
+  "paraphrase": "He uses a joking Columbus/Isabella example ($30,000 at 4% compounded to roughly $2 trillion by 1962) and a table of $100,000 at 5%, 10% and 15% over 10, 20 and 30 years. His point is that small rate differences add up to large sums, so a few points over the Dow is worthwhile.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "The section recurs under the same heading in the January 1964 and January 1965 letters. His table gives $6,621,140 for 30 years at 15%, slightly different from the $6,621,177 our calculator gives for the same inputs."
+  ],
+  "letterDate": "January 18, 1963"
+ },
+ {
+  "id": "P11",
+  "themeIds": [
+   "T09"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Letter of January 24, 1962 (covering 1961), section 'The Question of Conservatism'",
+  "paraphrase": "He argues that being right does not come from the agreement of many or important people; it comes from correct hypotheses, facts and reasoning. He concludes that true conservatism is only possible through knowledge and reason, and that a portfolio being unconventional does not make it more or less conservative.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "Repeated in the January 1963 letter. It describes his own approach; he says buying blue chips regardless of price is not conservative."
+  ],
+  "letterDate": "January 24, 1962"
+ },
+ {
+  "id": "P12",
+  "themeIds": [
+   "T13"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "candidate",
+  "sourceIds": [
+   "BPL-TILSON"
+  ],
+  "locator": "Letter of July 10, 1963, section 'Taxes'",
+  "paraphrase": "He says many confused investment decisions are rationalized as 'tax considerations,' that the tax liability on a low-basis holding is as real as the asset, and that decisions should aim at the best after-tax compounding of net worth with minimum risk. He describes himself as an advocate of paying large taxes at low rates.",
+  "qualifications": [
+   "Located in a third-party compilation of the partnership letters. Not yet checked against an original or authenticated copy.",
+   "He does not say taxes are irrelevant. He says decisions should rest on the most probable after-tax compounding."
+  ],
+  "letterDate": "July 10, 1963"
+ },
+ {
+  "id": "B01-1977",
+  "themeIds": [
+   "T06",
+   "T12"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1977"
+  ],
+  "locator": "Opening of letter",
+  "paraphrase": "Buffett argues that return on equity capital, not per-share earnings growth, is the better gauge of management's economic performance. Berkshire's 1977 operating earnings were 19% of beginning equity, while per-share earnings rose 37% on a 24% bigger capital base.",
+  "qualifications": [
+   "He allows exceptions, such as unusual debt-to-equity ratios or assets carried at unrealistic values."
+  ]
+ },
+ {
+  "id": "B01-1979",
+  "themeIds": [
+   "T06",
+   "T12"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1979"
+  ],
+  "locator": "1979 Operating Results",
+  "paraphrase": "The primary test of management is a high earnings rate on equity capital employed, without undue leverage or accounting gimmicks, rather than steadily rising per-share earnings. 1979 operating earnings were 18.6% of beginning net worth; per-share earnings rose about 20% but he calls that the wrong figure to focus on.",
+  "qualifications": []
+ },
+ {
+  "id": "B02",
+  "themeIds": [
+   "T06"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1978"
+  ],
+  "locator": "Textiles",
+  "paraphrase": "In 1978 Buffett says textiles show how makers of undifferentiated goods in capital-intensive businesses must earn inadequate returns except in tight supply; he expects modest profits relative to capital ($1.3 million on $17 million employed) and hopes not to enter many more businesses with such tough economics.",
+  "qualifications": [
+   "The 1979 and 1980 letters make the same point about the textile business."
+  ]
+ },
+ {
+  "id": "B03-1980",
+  "themeIds": [
+   "T14"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1980"
+  ],
+  "locator": "Results for Owners",
+  "paraphrase": "High inflation acts as a tax on capital that makes much corporate investment unwise judged by real return to owners. Example: at 12% inflation a business earning 20% on equity and paying it all out to owners in the 50% bracket leaves them with about 98% of their starting purchasing power.",
+  "qualifications": [
+   "He also says a corporation earning average returns gives a taxpaying individual owner no real long-term return at the inflation rate of the time."
+  ]
+ },
+ {
+  "id": "B03-1981",
+  "themeIds": [
+   "T14"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1981"
+  ],
+  "locator": "Equity Value-Added",
+  "paraphrase": "In 1981 he describes inflation as a tapeworm that consumes the investment dollars a business needs just to keep unit volume, leaving little for real dividends; elsewhere he says inflation made long-term corporate performance illusory as a measure of real results for owners.",
+  "qualifications": [
+   "The 1981 letter does not repeat the phrase about a tax on capital. It uses the tapeworm image and refers back to earlier letters."
+  ]
+ },
+ {
+  "id": "B04",
+  "themeIds": [
+   "T06"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1980"
+  ],
+  "locator": "Sources of Earnings",
+  "paraphrase": "From years of watching turnaround attempts, Buffett concludes that when a management famed for brilliance takes on a business with poor fundamental economics, it is the business's reputation that survives. He treats GEICO as a possible exception.",
+  "qualifications": [
+   "First appears in the 1980 letter, with the words 'with few exceptions'. The 1985 and 1989 letters repeat it."
+  ]
+ },
+ {
+  "id": "B05",
+  "themeIds": [
+   "T12",
+   "T06"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1983"
+  ],
+  "locator": "Appendix: Goodwill and its Amortization:  The Rules and The Realities",
+  "paraphrase": "The appendix separates accounting goodwill (amortized over up to 40 years) from economic goodwill (capitalized excess earnings on tangible assets), using See's Candies: bought for $17 million over net tangible assets, it earned $13 million after tax on about $20 million of tangible assets in 1983. It argues that businesses with intangible franchises and little tangible capital need see their goodwill rise with inflation.",
+  "qualifications": []
+ },
+ {
+  "id": "B06",
+  "themeIds": [
+   "T11"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1983"
+  ],
+  "locator": "Opening principles section",
+  "paraphrase": "The letter opens by listing business principles for the manager-owner relationship: the corporation is a conduit and shareholders are owner-partners, and the long-term goal is to maximize average annual gain in intrinsic business value per share, measured per share rather than by size.",
+  "qualifications": []
+ },
+ {
+  "id": "B07",
+  "themeIds": [
+   "T06",
+   "T15"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1985"
+  ],
+  "locator": "Shutdown of Textile Business",
+  "paraphrase": "Textile capital-spending proposals looked like winners on return tests, but competitors made the same investments, and the resulting cost cuts became the baseline for lower prices industry-wide, so returns stayed poor. Buffett closed the textile operation in July 1985 after admitting he was wrong that it would earn modest cash returns.",
+  "qualifications": [
+   "The letter says the savings were passed through as lower prices across the industry. Investing left poor returns on ever more capital; refusing to invest meant becoming uncompetitive."
+  ]
+ },
+ {
+  "id": "B08",
+  "themeIds": [
+   "T06"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1985"
+  ],
+  "locator": "Shutdown of Textile Business",
+  "paraphrase": "A good managerial record, measured by economic returns, depends more on which business boat one boards than on rowing skill, though intelligence and effort help. If in a chronically leaking boat, energy is better spent changing boats than patching leaks.",
+  "qualifications": [
+   "He grants that intelligence and effort help considerably."
+  ]
+ },
+ {
+  "id": "B09",
+  "themeIds": [
+   "T02"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1986"
+  ],
+  "locator": "Marketable Securities",
+  "paraphrase": "He says outbreaks of fear and greed will always recur and their timing and extent are unpredictable, so Berkshire simply tries to be fearful when others are greedy and greedy only when others are fearful. He adds that this is no market prediction and that little fear was visible at the time of writing.",
+  "qualifications": [
+   "His wording is 'greedy only when others are fearful'."
+  ]
+ },
+ {
+  "id": "B10",
+  "themeIds": [
+   "T12"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1986"
+  ],
+  "locator": "Appendix: Purchase-Price Accounting Adjustments and the \"Cash Flow\" Fallacy",
+  "paraphrase": "Owner earnings are (a) reported earnings plus (b) depreciation, depletion, amortization and certain other non-cash charges, less (c) the average annual capitalized spending on plant and equipment that the business needs to fully maintain its long-term competitive position and unit volume.",
+  "qualifications": [
+   "If extra working capital is needed to maintain position and volume, it is also part of (c). He says (c) must be estimated, so the figure is not precise."
+  ]
+ },
+ {
+  "id": "B11",
+  "themeIds": [
+   "T01",
+   "T02"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1987"
+  ],
+  "locator": "Marketable Securities - Permanent Holdings",
+  "paraphrase": "Buffett credits Ben Graham with the Mr. Market parable: market quotes come from an emotionally unstable partner who offers daily to buy or sell your interest. You may use or ignore his prices, but should not be guided by them.",
+  "qualifications": [
+   "Attributed in the letter to Ben Graham. The remark that the market is there to serve and not to guide is Buffett's own wording in explaining the parable."
+  ]
+ },
+ {
+  "id": "B12",
+  "themeIds": [
+   "T01"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1987"
+  ],
+  "locator": "Marketable Securities - Permanent Holdings",
+  "paraphrase": "He says Berkshire judges stocks by the operating results of the businesses, not by price quotations, noting that a long trading halt would not bother them, and quotes Graham that the market is a voting machine in the short run and a weighing machine in the long run.",
+  "qualifications": [
+   "The voting machine and weighing machine line is attributed in the letter to Ben Graham."
+  ]
+ },
+ {
+  "id": "B13",
+  "themeIds": [
+   "T15",
+   "T03",
+   "T06"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1989"
+  ],
+  "locator": "Mistakes of the First Twenty-five Years (A Condensed Version)",
+  "paraphrase": "Buffett calls buying stocks or businesses because they look cheap the cigar-butt approach and says it is foolish unless one is a liquidator: the bargain may not be one, and a poor business's low returns erode any edge. He concludes that time is the friend of the wonderful business and the enemy of the mediocre.",
+  "qualifications": [
+   "He counts buying control of Berkshire as his first mistake; the Hochschild Kohn purchase is the second illustration."
+  ]
+ },
+ {
+  "id": "B14",
+  "themeIds": [
+   "T10"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1989"
+  ],
+  "locator": "Mistakes of the First Twenty-five Years (A Condensed Version)",
+  "paraphrase": "Buffett lists four behaviors of the institutional imperative: (1) an institution resists change in its current direction; (2) corporate projects or acquisitions expand to soak up available funds; (3) the leader's craving, however foolish, is backed by staff rate-of-return and strategic studies; (4) peer companies' behavior on expansion, acquisitions, pay, etc. is mindlessly imitated.",
+  "qualifications": [
+   "Exactly four behaviors are listed. He says institutional dynamics, not venality or stupidity, drive them."
+  ]
+ },
+ {
+  "id": "B15",
+  "themeIds": [
+   "T06",
+   "T15"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1989"
+  ],
+  "locator": "Mistakes of the First Twenty-five Years (A Condensed Version)",
+  "paraphrase": "He says it is far better to buy a wonderful company at a fair price than a fair company at a wonderful price, adding that Munger grasped this early while he was a slow learner.",
+  "qualifications": [
+   "The wording is 'wonderful company', not 'wonderful business'."
+  ]
+ },
+ {
+  "id": "B16",
+  "themeIds": [
+   "T03"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1988"
+  ],
+  "locator": "Marketable Securities",
+  "paraphrase": "Buffett says that when Berkshire owns portions of outstanding businesses run by outstanding managers, its favorite holding period is forever, unlike investors who sell winners fast and cling to disappointments. He cites Freddie Mac and Coca-Cola purchases and expects to hold them a long time.",
+  "qualifications": [
+   "Conditional on outstanding businesses and managements."
+  ]
+ },
+ {
+  "id": "B17",
+  "themeIds": [
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1984"
+  ],
+  "locator": "Dividend Policy",
+  "paraphrase": "Unrestricted earnings should be retained only if there is a reasonable prospect that each dollar retained will create at least one dollar of market value for owners, which requires incremental earnings at or above what investors can get elsewhere.",
+  "qualifications": [
+   "Also stated as a five-year rolling test in the 1983 letter's principles."
+  ]
+ },
+ {
+  "id": "B18",
+  "themeIds": [
+   "T10",
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1981"
+  ],
+  "locator": "General Acquisition Behavior",
+  "paraphrase": "He says high-premium takeovers are driven by managers' animal spirits, a size-based reward system, and a belief that their managerial kiss will turn a toad into a prince. Investors can buy toads at market price, so paying double needs real miracles; he has seen many kisses but few miracles.",
+  "qualifications": [
+   "The passage is in the 1981 letter. It concerns paying a large premium, not issuing shares."
+  ]
+ },
+ {
+  "id": "B19",
+  "themeIds": [
+   "T01",
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1989"
+  ],
+  "locator": "Opening of letter",
+  "paraphrase": "The letter distinguishes intrinsic value from book value and says holdings were valued at higher prices relative to intrinsic value than before, so future gains will come from a single dip (business gains only) rather than the past double dip. It adds that high growth rates self-destruct as the base grows, with future growth restrained by size.",
+  "qualifications": [
+   "The letter states an aim of 15% annual growth in intrinsic value."
+  ]
+ },
+ {
+  "id": "B20",
+  "themeIds": [
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1986"
+  ],
+  "locator": "Marketable Securities",
+  "paraphrase": "On capital deployment, Buffett says stocks can occasionally yield big wins when good businesses sell far below value, but at the time Berkshire found no equities meeting its tests, while he makes no market prediction.",
+  "qualifications": [
+   "The letter contains other material on capital allocation that we have not itemized."
+  ]
+ },
+ {
+  "id": "C01",
+  "themeIds": [
+   "T07"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1990"
+  ],
+  "locator": "Marketable Securities",
+  "paraphrase": "Buffett describes the 1980s junk-bond and heavy-debt boom as ending in a wave of failing corporations. He says lenders' past-performance 'proofs' were flawed, that capital structures were built so loaded with debt they could not be serviced, and that Berkshire has never bought a new-issue junk bond. Earlier in the same letter he also notes that a financial panic could endanger almost every highly-leveraged institution, banks included.",
+  "qualifications": [
+   "The letter's terms are 'junk bonds' and 'debt mania'. It does not use the term LBO in this passage."
+  ]
+ },
+ {
+  "id": "C02",
+  "themeIds": [
+   "T06"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1991"
+  ],
+  "locator": "A Change in Media Economics and Some Valuation Math",
+  "paraphrase": "An economic franchise comes from a product or service that is needed or desired, that customers think has no close substitute, and that is not price-regulated; the proof is the ability to price aggressively and earn high returns on capital. A franchise can survive poor management, whereas an ordinary 'business' earns exceptional profits only as low-cost operator or when supply is tight and can be ruined by bad management.",
+  "qualifications": [
+   "He says many operations fall between the two. The context is the weakening economics of newspapers, television and magazines."
+  ]
+ },
+ {
+  "id": "C03",
+  "themeIds": [
+   "T01",
+   "T06"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1992"
+  ],
+  "locator": "Common Stock Investments",
+  "paraphrase": "Buffett rejects the idea that value and growth are opposed, calling that view fuzzy thinking. He says growth is always a component in the calculation of value, ranging from negligible to enormous in importance, and its effect can be negative as well as positive (airline growth is his example of value-destroying growth).",
+  "qualifications": [
+   "The same idea is restated in the 2000 letter."
+  ]
+ },
+ {
+  "id": "C04",
+  "themeIds": [
+   "T01"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1992"
+  ],
+  "locator": "Common Stock Investments",
+  "paraphrase": "Citing Williams's The Theory of Investment Value, he says the value of any stock, bond or business is the cash flowing in and out over the asset's remaining life, discounted at an appropriate interest rate. The cheapest investment by that calculation is the one to buy, regardless of growth, earnings smoothness or P/E and book-value ratios.",
+  "qualifications": [
+   "Williams is credited with the equation; Buffett condenses it. He notes equity 'coupons' must be estimated by the analyst, unlike bonds."
+  ]
+ },
+ {
+  "id": "C05",
+  "themeIds": [
+   "T07"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1993"
+  ],
+  "locator": "Common Stock Investments",
+  "paraphrase": "Buffett defines risk in dictionary terms as the possibility of loss or injury and contrasts it with the academic definition, relative volatility measured by beta. He criticises beta-based theory (it forgets that it is better to be approximately right than precisely wrong) and says a stock that falls sharply becomes 'riskier' under beta, which he calls absurd for business owners.",
+  "qualifications": [
+   "The passage is part of his argument for portfolio concentration. He also writes that the true investor welcomes volatility."
+  ]
+ },
+ {
+  "id": "C06",
+  "themeIds": [
+   "T08",
+   "T07"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1993"
+  ],
+  "locator": "Common Stock Investments",
+  "paraphrase": "He argues concentration may well lower risk if it increases the intensity of thinking about a business and the comfort level required before buying. He adds that conventional diversification makes little sense for a 'know-something' investor who can find five to ten sensibly priced companies with durable advantages.",
+  "qualifications": [
+   "Wording is 'may well decrease risk', conditional on raising the investor's understanding; it is not a blanket claim."
+  ]
+ },
+ {
+  "id": "C06-index",
+  "themeIds": [
+   "T13",
+   "T08"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1993"
+  ],
+  "locator": "Common Stock Investments",
+  "paraphrase": "For an investor who does not understand business economics but wants to own American industry long term, he advises owning many equities and spacing out purchases, e.g. periodically investing in an index fund, which lets the 'know-nothing' investor outperform most professionals.",
+  "qualifications": [
+   "Advice is framed for investors who lack business knowledge."
+  ]
+ },
+ {
+  "id": "C07",
+  "themeIds": [
+   "T01",
+   "T12"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1994"
+  ],
+  "locator": "Book Value and Intrinsic Value",
+  "paraphrase": "Book value is easy to calculate but of limited use; intrinsic value is what counts, though it cannot be pinpointed. In 1964 book value overstated Berkshire's worth because of the weak textile business; now many controlled businesses are worth far more than carrying value, so book value is only a rough, understated tracking measure.",
+  "qualifications": []
+ },
+ {
+  "id": "C07-forecasts",
+  "themeIds": [
+   "T04"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1994"
+  ],
+  "locator": "Opening of the letter",
+  "paraphrase": "He says Berkshire will keep ignoring political and economic forecasts, which he calls an expensive distraction, and illustrates with how unforeseeable major events of the prior thirty years were.",
+  "qualifications": []
+ },
+ {
+  "id": "C08",
+  "themeIds": [
+   "T07",
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1995"
+  ],
+  "locator": "Insurance Operations",
+  "paraphrase": "Float is money an insurer holds but does not own, arising because premiums are prepaid and claims take time to be reported and resolved. What matters is the amount of float and its cost to Berkshire.",
+  "qualifications": [
+   "Float is calculated by adding loss reserves, loss-adjustment reserves, funds held under reinsurance assumed and unearned premium reserves, less agents' balances, prepaid acquisition costs, prepaid taxes and deferred charges on assumed reinsurance."
+  ]
+ },
+ {
+  "id": "C08-cost",
+  "themeIds": [
+   "T07",
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1995"
+  ],
+  "locator": "Insurance Operations",
+  "paraphrase": "Cost of float is the insurer's underwriting loss (premiums fall short of losses and expenses). Float is worth having if its cost is below what funds would otherwise cost, and is a negative-value business if its cost exceeds market rates; in years of underwriting profit, such as the last three, the cost of float is negative.",
+  "qualifications": [
+   "Buffett notes Berkshire's float had cost virtually nothing over the years; the table shows cost of funds versus long-term government bond rates."
+  ]
+ },
+ {
+  "id": "C09",
+  "themeIds": [
+   "T08"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1996"
+  ],
+  "locator": "Common Stock Investments",
+  "paraphrase": "Buffett says an investor need only evaluate companies within their circle of competence, not every company. The size of the circle matters little; knowing its boundaries is vital.",
+  "qualifications": [
+   "Offered as advice to Berkshire owners who construct their own portfolios, immediately after the index-fund recommendation."
+  ]
+ },
+ {
+  "id": "C10",
+  "themeIds": [
+   "T13"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1996"
+  ],
+  "locator": "Common Stock Investments",
+  "paraphrase": "He states that most investors, institutional and individual, will do best owning stocks through a minimal-fee index fund, which will beat the net results of most professionals.",
+  "qualifications": [
+   "Exact framing: 'Most investors ... will find that the best way to own common stocks is through an index fund that charges minimal fees.'"
+  ]
+ },
+ {
+  "id": "C10-manual",
+  "themeIds": [
+   "T11"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1996"
+  ],
+  "locator": "Opening of the letter",
+  "paraphrase": "The letter says the Owner's Manual, issued in June with the Class B shares, defines terms like intrinsic value and sets out Berkshire's economic principles, and that the full manual is reproduced in the annual report (pages 58 to 67).",
+  "qualifications": [
+   "The manual's text itself is not in the letter file; only the reference to it."
+  ]
+ },
+ {
+  "id": "C11",
+  "themeIds": [
+   "T01",
+   "T02"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1997"
+  ],
+  "locator": "How We Think About Market Fluctuations",
+  "paraphrase": "Using hamburger and car-price analogies, Buffett says a net saver who will keep buying stocks should hope for lower, not higher, prices; only prospective sellers should welcome rising markets. Berkshire owners, who are effectively saving through retained earnings, should likewise prefer lower prices.",
+  "qualifications": []
+ },
+ {
+  "id": "C12-1997",
+  "themeIds": [
+   "T01",
+   "T04"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "contested",
+  "sourceIds": [
+   "BRK-1997"
+  ],
+  "locator": "Common Stock Investments",
+  "paraphrase": "The 1997 letter says Berkshire does not predict the market but tries to value it roughly, and that price levels had eroded the margin of safety. It does not say that investors' expectations of future returns were too high.",
+  "qualifications": [
+   "Our draft attributed the point about over-optimistic expectations to 1997 to 1999. It is made explicitly only in the 1999 letter, and again in 2000."
+  ]
+ },
+ {
+  "id": "C12-1998",
+  "themeIds": [
+   "T01",
+   "T04"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "not_found",
+  "sourceIds": [
+   "BRK-1998"
+  ],
+  "locator": "",
+  "paraphrase": "We did not find a statement in the 1998 letter about market valuation levels or investors' return expectations. The nearest passage concerns Berkshire's own future rate of gain.",
+  "qualifications": []
+ },
+ {
+  "id": "C12-1999",
+  "themeIds": [
+   "T01",
+   "T04"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1999"
+  ],
+  "locator": "Investments",
+  "paraphrase": "Buffett says equity investors currently look wildly optimistic about future returns. He reasons that profits track GDP (about 3% real plus 2% inflation), so returns will be far below what investors expect, and a market adjustment is apt to be severe.",
+  "qualifications": [
+   "He also says Berkshire has never tried to forecast near-term market moves. The 2000 letter repeats the point about expectations."
+  ]
+ },
+ {
+  "id": "C13",
+  "themeIds": [
+   "T09"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1999"
+  ],
+  "locator": "Opening of the letter",
+  "paraphrase": "Buffett calls 1999 the worst absolute performance of his tenure and, against the S&P, the worst relative one too, and he blames himself as Chairman. He stresses that relative results are what concern him, since poor relative numbers eventually produce poor absolute ones.",
+  "qualifications": [
+   "Per-share book value rose only 0.5% in 1999."
+  ]
+ },
+ {
+  "id": "C13-tech",
+  "themeIds": [
+   "T08"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1999"
+  ],
+  "locator": "Investments",
+  "paraphrase": "Buffett says Berkshire does not own technology stocks because, although society will be transformed by such products, he and Munger cannot tell which companies have a truly durable competitive advantage. He says this lack of insight does not trouble them and that they stay within what they understand.",
+  "qualifications": []
+ },
+ {
+  "id": "C14-speculation",
+  "themeIds": [
+   "T02",
+   "T14"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2000"
+  ],
+  "locator": "Investments",
+  "paraphrase": "He says the line between investment and speculation is never bright and is blurrier after market participants have recently won big. Speculation, focused on what the next buyer will pay rather than what an asset will produce, is not a game Berkshire wants to play; uncertain new businesses must be labelled speculative.",
+  "qualifications": []
+ },
+ {
+  "id": "C14-aesop",
+  "themeIds": [
+   "T01"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2000"
+  ],
+  "locator": "Investments",
+  "paraphrase": "Valuation, Buffett says, follows Aesop's 'bird in the hand is worth two in the bush': ask how certain the birds are, when they will come and how many, and compare with the risk-free interest rate (long-term U.S. bonds). He calls the formula immutable for all assets and says even the Internet does not change it.",
+  "qualifications": [
+   "Buffett dates the insight to about 600 B.C. He adds that growth and value 'styles' are not contrasting approaches and that precise inputs are foolish (use ranges)."
+  ]
+ },
+ {
+  "id": "C14-cinderella",
+  "themeIds": [
+   "T02",
+   "T14"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2000"
+  ],
+  "locator": "Investments",
+  "paraphrase": "Participants flush with recent gains behave like Cinderella at the ball: they know staying too long means pumpkins and mice, yet each plans to leave just before midnight, dancing in a room where the clocks have no hands.",
+  "qualifications": []
+ },
+ {
+  "id": "C15",
+  "themeIds": [
+   "T09"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2001"
+  ],
+  "locator": "Opening of the letter",
+  "paraphrase": "Buffett revisits his 1999 remark that relative results are what concern him and quotes his 1956 Ground Rules saying performance is to be judged against the general experience in securities. He used the Dow as benchmark at first, then the S&P 500; in 2001 Berkshire beat the S&P by 5.7 percentage points, and he rebuts the 'you can't eat relative performance' objection.",
+  "qualifications": [
+   "Berkshire's net worth fell 6.2% in 2001 (see opening)."
+  ]
+ },
+ {
+  "id": "C15-naked",
+  "themeIds": [
+   "T07"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2001"
+  ],
+  "locator": "Principles of Insurance Underwriting",
+  "paraphrase": "In discussing reinsurers' reliance on retrocessionaires and the need to stress-test a chain of counterparties, he says you only learn who is swimming naked when the tide goes out; Berkshire retains its risks and depends on no one.",
+  "qualifications": [
+   "The line is not original to 2001. It first appears in the 1992 letter and recurs in 2004 and 2007. In every case the subject is insurance."
+  ]
+ },
+ {
+  "id": "C15-naked-1992",
+  "themeIds": [
+   "T07"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1992"
+  ],
+  "locator": "Insurance Operations",
+  "paraphrase": "After Hurricane Andrew exposed that some insurers' reinsurance protection was far from adequate, he remarks that you learn who has been swimming naked only when the tide goes out.",
+  "qualifications": []
+ },
+ {
+  "id": "C16",
+  "themeIds": [
+   "T07"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2002"
+  ],
+  "locator": "Derivatives",
+  "paraphrase": "Buffett concludes derivatives are financial weapons of mass destruction with latent, potentially lethal dangers. His reasons include counterparty credit risk, mark-to-model valuation that can degenerate into 'mark-to-myth', traders' bonus incentives to cheat, collateral demands after a downgrade that can spiral into liquidity crisis, and daisy-chain receivables concentrated among few dealers.",
+  "qualifications": [
+   "Long-Term Capital Management and Enron are among his examples. He also says that at Berkshire he sometimes makes large derivatives trades himself."
+  ]
+ },
+ {
+  "id": "C17-2002",
+  "themeIds": [
+   "T07"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2002"
+  ],
+  "locator": "Derivatives",
+  "paraphrase": "Berkshire inherited General Re Securities, a derivatives dealer he and Munger did not want, failed to sell it and is terminating it; it will be many years before exit is complete. At year-end it held 14,384 contracts with 672 counterparties and still had $6.5 billion of receivables.",
+  "qualifications": [
+   "General Re Securities lost $173 million before tax in 2002. He also says he sometimes trades derivatives at Berkshire, so Berkshire was not out of them entirely."
+  ]
+ },
+ {
+  "id": "C17-2003",
+  "themeIds": [
+   "T07"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2003"
+  ],
+  "locator": "Finance and Financial Products",
+  "paraphrase": "The wind-down of Gen Re Securities continued: from 23,218 tickets with 884 counterparties in early 2002 to 7,580 tickets with 453 counterparties at year-end 2003. Losses were $173 million in 2002 and $99 million in 2003.",
+  "qualifications": [
+   "He adds that closing the unit sooner would have saved roughly $100 million before tax."
+  ]
+ },
+ {
+  "id": "C18",
+  "themeIds": [
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1994"
+  ],
+  "locator": "Opening of the letter",
+  "paraphrase": "Buffett says Berkshire's size forces it to consider a security only if it can deploy at least $100 million, so its investment universe has shrunk dramatically; he warns that a fat wallet is the enemy of superior results and that the future will not match the past.",
+  "qualifications": []
+ },
+ {
+  "id": "C18-1998",
+  "themeIds": [
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1998"
+  ],
+  "locator": "Opening of the letter",
+  "paraphrase": "He states future gains will fall far short of the past because Berkshire's capital base is too large to earn truly outsized returns, and that today's markets are not friendly to its search for big ideas.",
+  "qualifications": []
+ },
+ {
+  "id": "C18-2003",
+  "themeIds": [
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2003"
+  ],
+  "locator": "Operating Earnings",
+  "paraphrase": "He explains that the mushrooming of funds to be deployed has shrunk the pool of stocks large enough to affect Berkshire to a small fraction of what existed a decade earlier, and that attractively priced stocks for large sums are scarce.",
+  "qualifications": []
+ },
+ {
+  "id": "C19",
+  "themeIds": [
+   "T08",
+   "T14"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "not_found",
+  "sourceIds": [
+   "BRK-1999"
+  ],
+  "locator": "",
+  "paraphrase": "We did not find, in the letters for 1996 to 2001, the argument that an innovative industry can benefit society without rewarding its investors. The 1999 letter says technology will transform society and that Berkshire cannot judge which companies will keep an advantage, and stops there.",
+  "qualifications": [
+   "The 1992 letter makes a related point about airlines and growth, not innovation. The well-known automobile and airline examples appear to come from a magazine article, not from a letter. Statements on this page about innovation and investor returns are therefore our interpretation."
+  ]
+ },
+ {
+  "id": "C20",
+  "themeIds": [
+   "T15"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2003"
+  ],
+  "locator": "Operating Earnings",
+  "paraphrase": "In discussing business purchases, he says he has made some terrible mistakes of both commission and omission, but overall acquisitions have raised per-share earnings.",
+  "qualifications": [
+   "The 2003 passage is a single sentence and gives no example."
+  ]
+ },
+ {
+  "id": "C20-1991",
+  "themeIds": [
+   "T15"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-1991"
+  ],
+  "locator": "Mistake Du Jour",
+  "paraphrase": "He says his worst mistakes are omissions rather than commissions, invisible but equally costly. The example is Fannie Mae in 1988: he bought about 7 million shares of a planned 30 million, stopped when the price rose, then sold, costing Berkshire about $1.4 billion in gains by year-end 1991.",
+  "qualifications": [
+   "He says missing companies such as Xerox, Apple or Wal-Mart is not what he means, since Berkshire could not have spotted them early."
+  ]
+ },
+ {
+  "id": "C21",
+  "themeIds": [
+   "T14"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2003"
+  ],
+  "locator": "Investments",
+  "paraphrase": "Buffett enlarged a foreign currency position in 2003 because he was bearish on the dollar, saying the trade deficit force-feeds the world claims on America and could prove troublesome beyond currency markets. He keeps most of net worth in U.S. assets, hopes for a benign ending and notes the country's dynamism has repeatedly proved naysayers wrong.",
+  "qualifications": [
+   "The currency purchases began in 2002. He also says he makes few macroeconomic forecasts. We found no comparable passage in the 1998 to 2002 letters."
+  ]
+ },
+ {
+  "id": "D01",
+  "themeIds": [
+   "T06"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2007"
+  ],
+  "locator": "Businesses – The Great, the Good and the Gruesome",
+  "paraphrase": "Buffett uses See's Candy as the prototype of a great business: bought for $25 million when sales were $30 million and pre-tax earnings under $5 million, needing $8 million of capital (about 60% pre-tax return on capital). In 2007 See's had sales of $383 million, pre-tax profit of $82 million and needed $40 million of capital; only $32 million had been reinvested since 1972 while cumulative pre-tax earnings reached $1.35 billion. FlightSafety is the example of a good business, and airlines are the gruesome case (fast growth, heavy capital need, little or no profit).",
+  "qualifications": [
+   "Figures are before tax."
+  ]
+ },
+ {
+  "id": "D02",
+  "themeIds": [
+   "T07",
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2008"
+  ],
+  "locator": "Investments",
+  "paraphrase": "In 2008 Berkshire bought $14.5 billion of fixed-income securities from Wrigley, Goldman Sachs and General Electric (each with an equity kicker), selling some holdings to fund them. Buffett pledged to always keep more than ample cash and never rely on outside kindness to meet obligations, and said he would not give up sleep for extra profit.",
+  "qualifications": [
+   "The remark about not relying on the kindness of strangers is in the 2008 and 2009 letters. It is not in the 2010 letter."
+  ]
+ },
+ {
+  "id": "D02-2009",
+  "themeIds": [
+   "T07",
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2009"
+  ],
+  "locator": "What We Don’t Do",
+  "paraphrase": "Buffett lists as a standing Berkshire policy that it will never depend on others' goodwill for funding, rejects any too-big-to-fail fallback, and says liquidity will always dwarf any cash needs it could conceivably face.",
+  "qualifications": [
+   "Appears as one bullet in a list of things Berkshire will not do."
+  ]
+ },
+ {
+  "id": "D02-2010",
+  "themeIds": [
+   "T07",
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "not_found",
+  "sourceIds": [
+   "BRK-2010"
+  ],
+  "locator": "",
+  "paraphrase": "The 2010 letter does not contain the remark about never depending on the kindness of strangers. It appears in the 2008 and 2009 letters.",
+  "qualifications": []
+ },
+ {
+  "id": "D03",
+  "themeIds": [
+   "T07"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2008"
+  ],
+  "locator": "Derivatives",
+  "paraphrase": "After a strongly negative opening on derivatives, Buffett explains why Berkshire itself holds 251 contracts: he believes each was mispriced when written, and he personally initiates and monitors them. The equity put book totals $37.1 billion across four indices with premiums received of $4.9 billion and a $10 billion year-end liability (a $5.1 billion marked loss); the high-yield index credit contracts brought $3.4 billion of premiums with a $3.0 billion liability; and in 2008 Berkshire started writing credit default swaps on single companies.",
+  "qualifications": [
+   "The 251 contracts exclude those used in operations at MidAmerican and a few remaining at General Re. The section opens with a blunt warning that derivatives are dangerous."
+  ]
+ },
+ {
+  "id": "D04-2009",
+  "themeIds": [
+   "T06",
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2009"
+  ],
+  "locator": "Regulated Utility Business",
+  "paraphrase": "Buffett says that in earlier years he and Munger avoided capital-intensive businesses such as utilities, but because Berkshire will generate ever-larger sums of cash it is now willing to own businesses that need heavy capital spending provided they can expect decent returns. BNSF is described as sharing characteristics with the regulated utilities: heavy investment well above depreciation for decades, and a need for regulators who allow predictable returns, within a 'social compact' with the public.",
+  "qualifications": [
+   "The phrase 'all-in wager' is not in the 2009 letter. The 2013 letter recalls it."
+  ]
+ },
+ {
+  "id": "D04-2013",
+  "themeIds": [
+   "T06",
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2013"
+  ],
+  "locator": "The Year at Berkshire (sub-section on the BNSF deal)",
+  "paraphrase": "Looking back, Buffett says the late-2009 BNSF purchase was the largest in Berkshire's history, made during the Great Recession, and that he had called it a wager on the future of the United States. He adds that Berkshire has made similar bets since 1965 and regards a bet on rising U.S. prosperity as nearly a sure thing.",
+  "qualifications": []
+ },
+ {
+  "id": "D05",
+  "themeIds": [
+   "T07"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2010"
+  ],
+  "locator": "Life and Debt",
+  "paraphrase": "Berkshire has pledged to hold at least $10 billion of cash, not counting its regulated utility and railroad subsidiaries, and in practice normally keeps at least $20 billion, so it can absorb extreme insurance losses and act quickly on opportunities. The section argues that borrowed money can magnify gains but often ends in ruin, so Berkshire is cautious about leverage and accepts a small cost to returns.",
+  "qualifications": [
+   "The 2011 letter repeats the same two figures."
+  ]
+ },
+ {
+  "id": "D06",
+  "themeIds": [
+   "T14"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2011"
+  ],
+  "locator": "The Basic Choices for Investors and the One We Strongly Prefer",
+  "paraphrase": "Buffett divides investments into three groups: currency-based holdings (bonds, money funds, deposits), which he calls dangerous despite low volatility; unproductive assets such as gold, held in hope that someone pays more later; and productive assets (businesses, farms, real estate), which he prefers. His gold illustration: all the world's gold, about 170,000 tonnes, would make a cube roughly 68 feet per side worth about $9.6 trillion at $1,750 an ounce, which he compares with an equal sum buying all U.S. cropland, 16 Exxon Mobils and about $1 trillion in change.",
+  "qualifications": [
+   "The $9.6 trillion value of gold is at the price on the date of writing."
+  ]
+ },
+ {
+  "id": "D07",
+  "themeIds": [
+   "T14",
+   "T04"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2013"
+  ],
+  "locator": "Some Thoughts About Investing",
+  "paraphrase": "Buffett describes two small non-stock investments: a 400-acre Nebraska farm bought in 1986 from the FDIC for $280,000 (normalized return he estimated near 10%; earnings later tripled and value rose fivefold or more), and a 1993 purchase of a New York retail property near NYU from the Resolution Trust Corp. with an initial yield around 10%. He draws lessons: stay within your competence, focus on what the asset will produce rather than price changes, ignore macro forecasts, and do not watch daily quotes.",
+  "qualifications": [
+   "'Worth five times or more' is his own estimate 28 years after the purchase."
+  ]
+ },
+ {
+  "id": "D08",
+  "themeIds": [
+   "T13"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2013"
+  ],
+  "locator": "Some Thoughts About Investing",
+  "paraphrase": "Buffett says his will directs the trustee of the cash bequest for his wife to put 10% in short-term government bonds and 90% in a very low-cost S&P 500 index fund, and he names Vanguard as his suggestion. He expects this to beat results of most investors paying high-fee managers.",
+  "qualifications": []
+ },
+ {
+  "id": "D09",
+  "themeIds": [
+   "T15",
+   "T05",
+   "T11"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2014"
+  ],
+  "locator": "Berkshire – Past, Present and Future (essay following the signed letter; subsection 'In the Beginning' and later subsections)",
+  "paraphrase": "The fifty-year retrospective recounts the 1964 tender episode, Buffett's early cigar-butt buying (a free puff left in a discarded stub), the limits of that method at scale, and Charlie Munger's blueprint to buy wonderful businesses at fair prices instead of fair ones at wonderful prices. It then explains why the conglomerate form, despite a poor reputation, lets Berkshire reallocate capital among businesses cheaply and rationally.",
+  "qualifications": [
+   "The essay follows the signed letter in the same document."
+  ]
+ },
+ {
+  "id": "D10",
+  "themeIds": [
+   "T13"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2016"
+  ],
+  "locator": "“The Bet” (or how your money finds its way to Wall Street)",
+  "paraphrase": "The bet pits an unmanaged low-cost Vanguard S&P 500 index fund against five funds-of-funds picked by Protégé Partners (Ted Seides) over ten years starting January 1, 2008 per the Long Bets statement, with Buffett having offered $500,000 stakes. Through 2016 the five funds-of-funds gained 8.7%, 28.3%, 62.8%, 2.9% and 7.5% against 85.4% for the index fund (7.1% compounded; the funds averaged 2.2% a year). Buffett estimates that about 60% of the funds-of-funds' gains went to the two layers of fee-takers.",
+  "qualifications": [
+   "The 2017 letter says the bet was made on December 19, 2007; the ten years ran from January 1, 2008. The five funds of funds are not named."
+  ]
+ },
+ {
+  "id": "D11",
+  "themeIds": [
+   "T13"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2017"
+  ],
+  "locator": "“The Bet” is Over and Has Delivered an Unforeseen Investment Lesson",
+  "paraphrase": "Final scorecard: the S&P 500 index fund gained 125.8% over the ten years, 8.5% a year. The funds-of-funds finished with total gains of 21.7%, 42.3%, 87.7%, 2.8% and 27.0% (funds A to E), i.e. 2.0%, 3.6%, 6.5%, 0.3% and 2.4% a year. Girls Inc. of Omaha received $2,222,279 rather than the original $1 million.",
+  "qualifications": [
+   "Fund D was liquidated in 2017 and its annual figure covers nine years. Buffett's original outlay was $318,250."
+  ]
+ },
+ {
+  "id": "D12-2017",
+  "themeIds": [
+   "T12"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2017"
+  ],
+  "locator": "Opening of the letter",
+  "paraphrase": "Buffett warns of a new GAAP rule requiring changes in unrealized gains and losses on held stocks to run through net income, which will cause large, erratic swings (a quarter's swing could reach $10 billion or more) and make the bottom line useless for analysis. He says the key metric is normalized per-share earning power, and that Berkshire will explain adjustments each quarter.",
+  "qualifications": []
+ },
+ {
+  "id": "D12-2018",
+  "themeIds": [
+   "T12"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2018"
+  ],
+  "locator": "Opening of the letter",
+  "paraphrase": "Reviewing 2018, Buffett says the new rule produced wild swings in quarterly GAAP results (GAAP loss of $1.1 billion and $25.4 billion in two quarters, profits of $12 billion and $18.5 billion in the other two) while operating earnings stayed steady. His advice is to look at operating earnings and ignore investment gains or losses.",
+  "qualifications": []
+ },
+ {
+  "id": "D13",
+  "themeIds": [
+   "T08"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2016"
+  ],
+  "locator": "Investments",
+  "paraphrase": "Apple first appears in the table of top common-stock holdings in the letter for fiscal 2016: 61,242,652 shares, 1.1% ownership, cost $6,747 million, market value $7,093 million. The letters give no statement attributing the purchase to a named manager.",
+  "qualifications": [
+   "Later tables: 166,713,209 shares at a cost of $20,961 million in the 2017 letter and 255,300,329 shares at a cost of $36,044 million in the 2018 letter. The 2016 and 2017 letters say only that some listed holdings are managed by Todd Combs or Ted Weschler, without naming Apple. The 2020 letter says Berkshire began buying Apple late in 2016. We searched the 2004 to 2015 letters and found no earlier mention."
+  ]
+ },
+ {
+  "id": "D14-2019",
+  "themeIds": [
+   "T08"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "not_found",
+  "sourceIds": [
+   "BRK-2019"
+  ],
+  "locator": "",
+  "paraphrase": "The 2019 letter lists Apple only in its tables and does not describe it. The descriptive passages are in the 2020 and 2021 letters.",
+  "qualifications": []
+ },
+ {
+  "id": "D14-2020",
+  "themeIds": [
+   "T08"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2020"
+  ],
+  "locator": "The Family Jewels and How We Increase Your Share of These Gems",
+  "paraphrase": "Buffett says most of Berkshire's value lies in four businesses, three controlled and one a 5.4% stake, calling all four jewels; he names Apple as one of the second and third most valuable assets, alongside BNSF, with BHE fourth. Shortly after, he refers to the group as the Big Four.",
+  "qualifications": [
+   "The word 'giants' is not used in the 2020 letter. It is used in 2021."
+  ]
+ },
+ {
+  "id": "D14-2021",
+  "themeIds": [
+   "T08"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2021"
+  ],
+  "locator": "Our Four Giants",
+  "paraphrase": "In 2021 Buffett lists four Giants (the insurance group, Apple, BNSF and Berkshire Hathaway Energy) and calls Apple the runner-up by year-end value; Berkshire's stake rose to 5.55% from 5.39% through Apple's buybacks at no cost to Berkshire. He praises Tim Cook as brilliant.",
+  "qualifications": []
+ },
+ {
+  "id": "D15",
+  "themeIds": [
+   "T15"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2020"
+  ],
+  "locator": "Opening of the letter",
+  "paraphrase": "Buffett attributes an $11 billion write-down (after tax) almost entirely to a mistake: in 2016 he paid too much for Precision Castparts because he was too optimistic about its normal earning power, a problem exposed by trouble across aerospace. He still thinks PCC is a fine company with a good CEO but says he misjudged the price to pay.",
+  "qualifications": [
+   "He calls it a big error and says it was not his first of the kind."
+  ]
+ },
+ {
+  "id": "D16-2020",
+  "themeIds": [
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2020"
+  ],
+  "locator": "Two Strings to Our Bow",
+  "paraphrase": "Berkshire bought back the equivalent of 80,998 A shares for $24.7 billion in 2020, raising holders' ownership by 5.2%. Conditions: the purchase must raise per-share intrinsic value for continuing holders and leave ample liquidity; repurchases at any price are not justified, and Berkshire buys when prices are low rather than high.",
+  "qualifications": [
+   "He criticizes chief executives who buy back more stock when prices are high."
+  ]
+ },
+ {
+  "id": "D16-2021",
+  "themeIds": [
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2021"
+  ],
+  "locator": "Share Repurchases",
+  "paraphrase": "Repurchases are the third route to creating value after growing controlled businesses and buying part-interests, and make sense when the price-to-value relationship is right and other options look unattractive. In two years Berkshire bought back 9% of shares for $51.7 billion, and buying must stay price-dependent so as not to destroy value by overpaying.",
+  "qualifications": []
+ },
+ {
+  "id": "D16-2022",
+  "themeIds": [
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2022"
+  ],
+  "locator": "The Past Year in Brief",
+  "paraphrase": "Berkshire retired 1.2% of its shares in 2022, and Apple and American Express also repurchased, increasing Berkshire's ownership at no cost. Buffett says value-accretive repurchases benefit all owners, but overpaying hands gains only to sellers and advisers; he rejects blanket claims that repurchases harm shareholders or the country.",
+  "qualifications": []
+ },
+ {
+  "id": "D17",
+  "themeIds": [
+   "T03"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2022"
+  ],
+  "locator": "The Secret Sauce",
+  "paraphrase": "Buffett says Berkshire's good results came from about a dozen truly good decisions over decades. Coca-Cola, bought through 1994 for $1.3 billion, paid $75 million in dividends in 1994 and $704 million in 2022; American Express, also about $1.3 billion, went from $41 million to $302 million in annual dividends. Each stake was worth about $25 billion and $22 billion at the end of 2022, roughly 5% of net worth apiece.",
+  "qualifications": []
+ },
+ {
+  "id": "D18",
+  "themeIds": [
+   "T07",
+   "T11"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2023"
+  ],
+  "locator": "Charlie Munger – The Architect of Berkshire Hathaway",
+  "paraphrase": "The tribute says Munger died November 28, 2023, 33 days before his 100th birthday, and was the designer of today's Berkshire while Buffett was the builder who carried out his vision. In the letter proper, Buffett restates the rule never to risk permanent capital loss, and says Berkshire is built to last.",
+  "qualifications": [
+   "The word 'fortress' appears in the letter only in a comparison about insurance. It is our word for the balance sheet, not Buffett's description of the company."
+  ]
+ },
+ {
+  "id": "D19",
+  "themeIds": [
+   "T15"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2024"
+  ],
+  "locator": "Mistakes – Yes, We Make Them at Berkshire",
+  "paraphrase": "Buffett reports that in the letters for 2019 to 2023 he used the words 'mistake' or 'error' a total of sixteen times, whereas many large companies never use either word; he contrasts this with boards where such words were taboo and with Amazon's candid 2021 letter, and ties it to Berkshire's belief that a report owes owners honest commentary.",
+  "qualifications": [
+   "The count is Buffett's own, for 'the 2019-23 period'. A rough word search of our copies of those five letters also gives 16, but that is not an independent analysis."
+  ]
+ },
+ {
+  "id": "D20",
+  "themeIds": [
+   "T14",
+   "T05"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2024"
+  ],
+  "locator": "Where Your Money Is",
+  "paraphrase": "Buffett says paper money can lose value if government finances are reckless and fixed-coupon bonds give no protection against runaway currency, so Berkshire intends to keep deploying most shareholder money in equities. About cash, he says commentators see an extraordinary pile but the bulk of money remains in stocks, that marketable equities fell from $354 billion to $272 billion, and that Berkshire will never favor cash-equivalents over good businesses.",
+  "qualifications": [
+   "The passage gives no dollar figure for cash."
+  ]
+ },
+ {
+  "id": "D21",
+  "themeIds": [
+   "T11"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2024"
+  ],
+  "locator": "Mistakes – Yes, We Make Them at Berkshire",
+  "paraphrase": "Buffett, aged 94, writes that Greg Abel will soon replace him as CEO and take over writing the annual letters, adding that Abel shares the creed that a report owes owners candid facts.",
+  "qualifications": [
+   "The wording is 'before long'. The passage states an expectation and gives no date."
+  ]
+ },
+ {
+  "id": "D22",
+  "themeIds": [
+   "T14"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2018"
+  ],
+  "locator": "The American Tailwind",
+  "paraphrase": "Buffett says much of Berkshire's success comes from the American tailwind and that most future gains over the next 77 years will come from it too, supporting this with the 77-year US record and a 1942 stock purchase. He stresses the path would not be smooth, citing wars, depressions and panics.",
+  "qualifications": [
+   "The explicit warning that share prices can fall sharply is not in this passage. Related cautions appear in the 2017 and 2023 letters."
+  ]
+ },
+ {
+  "id": "D23-2005",
+  "themeIds": [
+   "T13"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2005"
+  ],
+  "locator": "How to Minimize Investment Returns",
+  "paraphrase": "Buffett argues that owners as a group cannot earn more than their businesses earn and that frictional costs lower that return. He imagines one family, the Gotrocks, owning all American companies; they compound wealth until Helpers (brokers, managers, consultants) take a growing share, perhaps near 20% of corporate earnings in total frictional cost.",
+  "qualifications": []
+ },
+ {
+  "id": "D23-2006",
+  "themeIds": [
+   "T13"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2006"
+  ],
+  "locator": "Late in the letter, following the discussion of his charitable gifts",
+  "paraphrase": "The 2006 letter returns to the Gotrocks story: the family kept hiring more expensive helpers, with promises and fees rising to new highs and the 2-and-20 fee structure spreading, which Buffett says leaves the family poorer.",
+  "qualifications": [
+   "A follow-up to the 2005 parable."
+  ]
+ },
+ {
+  "id": "D24-GenRe",
+  "themeIds": [
+   "T15"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2005"
+  ],
+  "locator": "Finance and Financial Products",
+  "paraphrase": "Buffett admits that he delayed for years in trying to exit General Re's derivatives trading unit despite knowing it was a problem, failed to leave painlessly while more trades were added, and says problems should be dealt with immediately.",
+  "qualifications": []
+ },
+ {
+  "id": "D24-NetJets",
+  "themeIds": [
+   "T15"
+  ],
+  "kind": "documented_observation",
+  "evidenceStatus": "verified",
+  "sourceIds": [
+   "BRK-2005"
+  ],
+  "locator": "Manufacturing, Service and Retailing Operations",
+  "paraphrase": "Buffett says he told shareholders NetJets would earn money in 2005 and he was clearly wrong.",
+  "qualifications": []
+ }
+]

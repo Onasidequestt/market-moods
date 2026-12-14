@@ -1,0 +1,95 @@
+{
+  "diagrams": [
+    {
+      "id": "dg-divergence", "kind": "divergence", "title": "Price and estimated value",
+      "caption": "Illustrative only. Both lines are invented to show the idea; neither is market data. Value is an estimate, it can fall as well as rise, and nothing requires the two lines to meet by any date.",
+      "assumptions": ["Estimated value changes independently of price, and not always upward.", "Shaded regions mark a premium (price above estimate) or a discount (price below).", "A premium or discount can reflect information the estimate lacks."],
+      "alt": "A chart with two lines over time. An estimated-value line moves gradually, rising, then dipping, then rising again. A price line moves irregularly around it. Where price is above the estimate the gap is shaded as a premium; where it is below, as a discount. The gaps open and close at uneven intervals and the chart ends with a gap still open."
+    },
+    {
+      "id": "dg-cycle", "kind": "loop", "title": "A behavioral cycle",
+      "caption": "One common sequence, drawn as a loop. Real markets can skip stages, reverse, stall for years or never complete the circuit. Price moves feed back into sentiment at every step.",
+      "variants": [
+        { "id": "v-seq", "label": "Typical sequence", "nodes": ["Optimism", "Rising prices", "Excess confidence", "Disappointment", "Fear and selling", "Potential opportunity", "Recovery"], "note": "Each stage makes the next more likely. None makes it certain." },
+        { "id": "v-break", "label": "How it breaks", "nodes": ["Optimism", "Rising prices", "Excess confidence", "Disappointment", "Fear and selling", "Potential opportunity", "Recovery"], "marks": { "2": "can last for years", "3": "can be skipped", "5": "may not appear", "6": "not guaranteed" }, "note": "Stages may be skipped, reversed, prolonged or absent. The loop is a description, not a clock." }
+      ],
+      "assumptions": ["Sentiment and price influence each other.", "No stage has a fixed length.", "Fear can be justified by facts, and so can optimism."],
+      "alt": "Seven stages arranged in a circle with arrows between them: optimism, rising prices, excess confidence, disappointment, fear and selling, potential opportunity, recovery, and back to optimism. A second view marks which stages can be prolonged, skipped or absent."
+    },
+    {
+      "id": "dg-leverage", "kind": "loop", "title": "The leverage loop",
+      "caption": "A reinforcing loop that can operate when assets are financed with debt secured on their own value. A forced sale is made to meet an obligation; a voluntary sale is a choice. Only the first feeds the loop.",
+      "variants": [
+        { "id": "v-lev", "label": "With secured debt", "nodes": ["Falling prices", "Lower collateral values", "Lender pressure", "Forced sales", "More downward pressure"], "note": "The loop depends on financing structure: who lent, against what collateral, and when the debt falls due." },
+        { "id": "v-nolev", "label": "Without it", "nodes": ["Falling prices", "Lower quoted value", "No lender to satisfy", "Owner chooses whether to sell", "Loop does not close"], "broken": true, "note": "An owner without debt or collateral terms sees the same price fall but is not compelled to sell into it." }
+      ],
+      "assumptions": ["Debt is secured on the assets whose prices are falling.", "Lenders can demand more collateral or repayment.", "Not every decline involves this loop."],
+      "alt": "Five stages in a circle: falling prices, lower collateral values, lender pressure, forced sales, more downward pressure, and back to falling prices. A second view shows the same price fall for an owner without secured debt, where the loop does not close."
+    },
+    {
+      "id": "dg-institution", "kind": "loop", "title": "The institutional loop",
+      "caption": "How choices that are sensible for each person can add up to a result that is poor for the system. The stages are our arrangement of ideas the letters discuss separately.",
+      "variants": [
+        { "id": "v-ind", "label": "Individual view", "nodes": ["Individual incentives", "Organizational decisions", "Industry imitation", "Collective distortion", "Market consequences", "Revised incentives"], "note": "Seen from inside, each step is a reasonable response to pay, career risk and what competitors are doing." },
+        { "id": "v-sys", "label": "System view", "nodes": ["Pay tied to size or short-term results", "Expansion and acquisitions", "Peers follow to keep up", "Capital crowds into the same places", "Prices and returns shift for everyone", "Boards reset targets against peers"], "note": "Seen from outside, the same steps can misdirect capital across a whole industry." }
+      ],
+      "assumptions": ["People respond to how they are paid and judged.", "Organizations watch and copy their peers.", "No participant needs to be irrational for the loop to run."],
+      "alt": "Six stages in a circle: individual incentives, organizational decisions, industry imitation, collective distortion, market consequences, revised incentives, and back to individual incentives. A second view restates each stage at the level of the whole system."
+    },
+    {
+      "id": "dg-economy", "kind": "loop", "title": "Real-economy feedback",
+      "caption": "A hypothesized loop between markets and the economy. It is not a validated causal model. Outside shocks can enter at any point, and the loop can run in either direction.",
+      "variants": [
+        { "id": "v-up", "label": "Reinforcing upward", "nodes": ["Improving economic conditions", "Higher market prices", "Rising collective confidence", "Easier financing, more investment and spending", "Stronger real activity"], "note": "Each link is a hypothesis. Rising prices may or may not loosen financing in a given period." },
+        { "id": "v-down", "label": "Reinforcing downward", "nodes": ["Weakening economic conditions", "Lower market prices", "Falling collective confidence", "Tighter financing, less investment and spending", "Weaker real activity"], "note": "The same links run in reverse. Policy responses and outside events can interrupt them." }
+      ],
+      "assumptions": ["Market prices affect confidence and financing conditions.", "Financing conditions affect real investment and consumption.", "External shocks and policy can override every link."],
+      "alt": "Five stages in a circle: economic conditions, market prices, collective sentiment, financing with investment and consumption, real economic activity, and back to economic conditions. One view shows the loop reinforcing upward and another shows it reinforcing downward."
+    },
+    {
+      "id": "dg-inversion", "kind": "inversion", "title": "Opportunity inversion",
+      "caption": "A conceptual sketch that holds fundamentals constant. As sentiment moves from fear toward euphoria, an asset tends to feel more attractive while the value on offer at the higher price shrinks. Fear can be justified, and optimism can reflect real improvement; in those cases fundamentals are not constant and the sketch does not apply.",
+      "assumptions": ["Fundamentals are held unchanged across the whole horizontal axis.", "Both curves are drawn by hand to show direction only. They have no units.", "The crossing point has no special meaning."],
+      "alt": "Two curves across a horizontal axis running from fear on the left to euphoria on the right. Perceived attractiveness rises from left to right. Valuation opportunity, with fundamentals unchanged, falls from left to right. The curves cross near the middle."
+    },
+    {
+      "id": "dg-optionality", "kind": "converge", "title": "Sources of optionality",
+      "caption": "Six conditions that preserve the freedom to act later. Each has a cost; the most visible is the return given up by holding more liquidity than is needed today.",
+      "inputs": ["Liquidity", "Reliable financing", "Diversified operating cash flows", "Patient owners", "Operational autonomy", "Intellectual independence"],
+      "target": "Future freedom of action",
+      "cost": "Cost: return forgone on excess liquidity",
+      "assumptions": ["The six inputs are our grouping.", "Optionality is valuable only if it is eventually used well.", "Holding excess liquidity has a real opportunity cost."],
+      "alt": "Six boxes on the left, liquidity, reliable financing, diversified operating cash flows, patient owners, operational autonomy and intellectual independence, each with an arrow to a single box on the right labeled future freedom of action. A note beneath records the cost of holding excess liquidity."
+    }
+  ],
+  "forces": [
+    { "id": "F1", "title": "Economic fundamentals", "items": ["Cash flows", "Productivity", "Competitive position", "Inflation", "Discount rates"] },
+    { "id": "F2", "title": "Collective psychology", "items": ["Fear", "Confidence", "Greed", "Narratives", "Expectations"] },
+    { "id": "F3", "title": "Financial structure", "items": ["Liquidity", "Leverage", "Collateral", "Credit availability", "Financing costs"] },
+    { "id": "F4", "title": "Institutional incentives", "items": ["Compensation", "Career pressure", "Organizational imitation", "Regulatory environment"] }
+  ],
+  "layers": [
+    { "title": "Observable market price", "text": "What actually traded, and at what price." },
+    { "title": "Economic fundamentals", "text": "What businesses and the economy produce." },
+    { "title": "Measured psychological proxies", "text": "Indicators that stand in for sentiment. A proxy is not the sentiment itself." },
+    { "title": "Financial and institutional conditions", "text": "How positions are funded and how decision-makers are paid and judged." }
+  ],
+  "hypotheses": [
+    { "id": "H1", "themeIds": ["T02", "T01"], "text": "Extreme sentiment measures may be associated with changes in valuation multiples beyond those explained by observable fundamentals and discount rates.", "against": "Multiples at sentiment extremes are fully accounted for by earnings, rates and risk premiums measured independently." },
+    { "id": "H2", "themeIds": ["T01", "T04"], "text": "Starting valuations may influence future long-horizon returns even when short-term market direction is unpredictable.", "against": "Out of sample, starting valuation has no relationship to subsequent long-horizon returns." },
+    { "id": "H3", "themeIds": ["T07"], "text": "Financial leverage and collateral constraints may amplify adverse price movements in certain regimes.", "against": "Declines are no deeper or faster in periods and markets with high secured leverage than in those without." },
+    { "id": "H4", "themeIds": ["T10", "T02"], "text": "Institutional imitation and incentive alignment may help explain the persistence or amplification of market narratives.", "against": "Narrative persistence is unrelated to measures of institutional crowding or incentive structure." },
+    { "id": "H5", "themeIds": ["T07", "T05"], "text": "Liquidity and financial resilience may increase the ability to act during dislocations, after controlling for insurance obligations, scale and other constraints.", "against": "After those controls, liquid and resilient entities deploy no more capital in dislocations than others." },
+    { "id": "H6", "themeIds": ["T02", "T14"], "text": "Positive or negative market sentiment may affect real economic activity through financing, investment and consumption, creating feedback.", "against": "Sentiment measures add nothing to forecasts of real activity once financing conditions are known." },
+    { "id": "H7", "themeIds": ["T05", "T04"], "text": "The language of historical shareholder letters may vary with prevailing valuation and liquidity conditions. The test is whether the language corresponds to actual capital deployment, not whether it works as a trading signal.", "against": "Letter language shows no relationship to valuation conditions or to what Berkshire actually did with its capital." }
+  ],
+  "safeguards": [
+    "Define each measure before testing it.",
+    "Keep correlation and causation apart.",
+    "Account for changes in interest rates, business mix, taxes, market structure, and Berkshire's scale and obligations.",
+    "Guard against hindsight, selection bias, look-ahead bias and survivorship bias.",
+    "Test out of sample and report uncertainty intervals.",
+    "Record evidence that goes against a hypothesis.",
+    "Publish no market-regime classifier, confidence score or accuracy figure until it has been validated."
+  ]
+}

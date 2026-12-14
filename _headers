@@ -7,5 +7,7 @@
   Cache-Control: no-cache
 /mood.js
   Cache-Control: no-cache
+/research/*
+  Cache-Control: no-cache
 /data/*
   Cache-Control: no-store

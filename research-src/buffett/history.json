@@ -1,0 +1,130 @@
+{
+  "note": "An interpretive timeline. The periods overlap and are our grouping, not stages Buffett defined. Berkshire letters are labeled by fiscal year; each was published early in the following year. Partnership letters were written several times a year and carry their own dates.",
+  "eras": [
+    {
+      "id": "era1", "from": 1957, "to": 1969, "label": "Partnership", "collection": "partnership",
+      "interpretation": "Exploiting measurable inefficiencies: benchmarking against the Dow, special situations, undervalued securities and control positions.",
+      "entries": [
+        { "years": "1957–60", "label": "Early valuation: market level against intrinsic value", "themeIds": ["T01", "T04"], "claimRefs": ["P01"] },
+        { "years": "1961–63", "label": "Three categories of investment", "themeIds": ["T05"], "claimRefs": ["P02"] },
+        { "years": "1961–63", "label": "Ground rules and the Dow as yardstick", "themeIds": ["T04", "T09"], "claimRefs": ["P03", "P04"] },
+        { "years": "1962–65", "label": "Compounding and conservatism", "themeIds": ["T03", "T09"], "claimRefs": ["P10", "P11"] },
+        { "years": "1963", "label": "Taxes and after-tax compounding", "themeIds": ["T13"], "claimRefs": ["P12"] },
+        { "years": "1964–67", "label": "Concentration and the effect of scale", "themeIds": ["T05", "T09"], "claimRefs": ["P05", "P06", "P07"] },
+        { "years": "1969", "label": "The decision to wind up", "themeIds": ["T04", "T05", "T09"], "claimRefs": ["P08"] }
+      ]
+    },
+    {
+      "id": "era2", "from": 1969, "to": 1979, "label": "Transition", "collection": "both",
+      "interpretation": "Moving from security selection toward business ownership, insurance and the redeployment of capital.",
+      "entries": [
+        { "years": "1969–70", "label": "Partnership wind-down", "themeIds": ["T05"], "claimRefs": ["P09"] },
+        { "years": "1977–79", "label": "Return on equity as the test of management", "themeIds": ["T06", "T12"], "claimRefs": ["B01"] },
+        { "years": "1978–80", "label": "The hard economics of textiles", "themeIds": ["T06"], "claimRefs": ["B02", "B04"] }
+      ]
+    },
+    {
+      "id": "era3", "from": 1980, "to": 1989, "label": "Development", "collection": "berkshire",
+      "interpretation": "The economics of exceptional businesses, investor psychology and institutional structure.",
+      "entries": [
+        { "years": "1980–81", "label": "Inflation and real returns to owners", "themeIds": ["T14"], "claimRefs": ["B03"] },
+        { "years": "1981", "label": "How managers behave in acquisitions", "themeIds": ["T10", "T05"], "claimRefs": ["B18"] },
+        { "years": "1983", "label": "Economic versus accounting goodwill", "themeIds": ["T12", "T06"], "claimRefs": ["B05"] },
+        { "years": "1983", "label": "Owner-related business principles", "themeIds": ["T11"], "claimRefs": ["B06"] },
+        { "years": "1984", "label": "The test for retaining earnings", "themeIds": ["T05"], "claimRefs": ["B17"] },
+        { "years": "1985", "label": "Closing the textile operation", "themeIds": ["T06", "T03", "T15"], "claimRefs": ["B07", "B08"] },
+        { "years": "1986", "label": "Fear, greed and owner earnings", "themeIds": ["T02", "T12", "T05"], "claimRefs": ["B09", "B10", "B20"] },
+        { "years": "1987", "label": "Mr. Market", "themeIds": ["T01", "T02"], "claimRefs": ["B11", "B12"] },
+        { "years": "1988", "label": "Holding outstanding businesses", "themeIds": ["T03"], "claimRefs": ["B16"] },
+        { "years": "1989", "label": "Mistakes of the first twenty-five years", "themeIds": ["T15", "T10", "T06"], "claimRefs": ["B13", "B14", "B15", "B19"] }
+      ]
+    },
+    {
+      "id": "era4", "from": 1990, "to": 1999, "label": "Expansion", "collection": "berkshire",
+      "interpretation": "Durability, intrinsic value, stewardship, scale and a changing set of opportunities.",
+      "entries": [
+        { "years": "1990–91", "label": "Leverage and franchises", "themeIds": ["T07", "T06"], "claimRefs": ["C01", "C02"] },
+        { "years": "1992", "label": "Growth and value as one idea", "themeIds": ["T01", "T06"], "claimRefs": ["C03", "C04"] },
+        { "years": "1993", "label": "Risk, concentration and index funds", "themeIds": ["T07", "T08", "T13"], "claimRefs": ["C05", "C06"] },
+        { "years": "1994–96", "label": "Intrinsic value, float and the circle of competence", "themeIds": ["T01", "T07", "T08", "T11"], "claimRefs": ["C07", "C08", "C09", "C10"] },
+        { "years": "1997–99", "label": "Valuation, expectations and standing apart", "themeIds": ["T01", "T04", "T09"], "claimRefs": ["C11", "C12", "C13"] }
+      ]
+    },
+    {
+      "id": "era5", "from": 2000, "to": 2009, "label": "Extremes", "collection": "berkshire",
+      "interpretation": "Speculation, complexity, financial contagion and resilience.",
+      "entries": [
+        { "years": "2000", "label": "Speculation and unrealistic expectations", "themeIds": ["T02", "T14", "T01"], "claimRefs": ["C14"] },
+        { "years": "2001", "label": "Relative performance and exposed risk", "themeIds": ["T09", "T07"], "claimRefs": ["C15"] },
+        { "years": "2002", "label": "Derivatives", "themeIds": ["T07"], "claimRefs": ["C16", "C17"] },
+        { "years": "2003", "label": "Errors of omission", "themeIds": ["T15"], "claimRefs": ["C20", "C21"] },
+        { "years": "2004–08", "label": "Frictional costs", "themeIds": ["T13"], "claimRefs": ["D23"] },
+        { "years": "2007", "label": "Great, good and gruesome businesses", "themeIds": ["T06"], "claimRefs": ["D01"] },
+        { "years": "2008–09", "label": "Financial crisis, liquidity and BNSF", "themeIds": ["T07", "T05"], "claimRefs": ["D02", "D03", "D04"] }
+      ]
+    },
+    {
+      "id": "era6", "from": 2010, "to": 2019, "label": "Maturity", "collection": "berkshire",
+      "interpretation": "Productive assets, economic optimism, investment costs and continuity.",
+      "entries": [
+        { "years": "2010", "label": "Why Berkshire avoids debt", "themeIds": ["T07"], "claimRefs": ["D05"] },
+        { "years": "2011", "label": "Purchasing power and productive assets", "themeIds": ["T14"], "claimRefs": ["D06"] },
+        { "years": "2013", "label": "A farm, a building and an index fund", "themeIds": ["T14", "T04", "T13"], "claimRefs": ["D07", "D08"] },
+        { "years": "2014", "label": "Fifty-year retrospective", "themeIds": ["T15", "T05", "T11"], "claimRefs": ["D09"] },
+        { "years": "2016–17", "label": "Investment fees and the ten-year wager", "themeIds": ["T13"], "claimRefs": ["D10", "D11", "D13"] },
+        { "years": "2017–19", "label": "Accounting noise and operating economics", "themeIds": ["T12", "T14"], "claimRefs": ["D12", "D22"] }
+      ]
+    },
+    {
+      "id": "era7", "from": 2020, "to": 2024, "label": "Legacy", "collection": "berkshire",
+      "interpretation": "Selective deployment, mistakes, succession, financial flexibility and institutional survival.",
+      "entries": [
+        { "years": "2020–22", "label": "Resilience, repurchases and admitted error", "themeIds": ["T05", "T15", "T03"], "claimRefs": ["D15", "D16", "D17", "D14"] },
+        { "years": "2023", "label": "Continuity and a company built to last", "themeIds": ["T07", "T11"], "claimRefs": ["D18"] },
+        { "years": "2024", "label": "Accountability, succession and productive ownership", "themeIds": ["T15", "T14", "T11"], "claimRefs": ["D19", "D20", "D21"] }
+      ]
+    }
+  ],
+  "cases": [
+    { "id": "case-textiles", "title": "Berkshire textiles", "themeIds": ["T06", "T03", "T15"], "claimRefs": ["B02", "B07", "B13"],
+      "reading": "Cheap assets do not guarantee attractive economics. Continuing capital needs and competition can wear away the return on a business bought at a low price." },
+    { "id": "case-sees", "title": "See's Candies", "themeIds": ["T06", "T12"], "claimRefs": ["B05", "D01"],
+      "reading": "Intangible advantages and pricing power can support growth without a matching amount of new capital." },
+    { "id": "case-tech", "title": "The technology bubble", "themeIds": ["T08", "T02", "T14"], "claimRefs": ["C13", "C14"],
+      "reading": "How important a new technology is to the economy is a separate question from the return an investor can earn at the price being asked." },
+    { "id": "case-crisis", "title": "The 2008 financial crisis", "themeIds": ["T07", "T05"], "claimRefs": ["D02", "D05"],
+      "reading": "Liquidity and durable funding can protect against forced sales and keep opportunities open. We do not claim that holding cash predicted any particular crash." },
+    { "id": "case-apple", "title": "Apple", "themeIds": ["T08", "T15"], "claimRefs": ["D13", "D14"],
+      "reading": "An example of business-by-business analysis and of understanding that changes over time. The entry below records only what the letters themselves show about timing." },
+    { "id": "case-float", "title": "Insurance float", "themeIds": ["T07", "T05"], "claimRefs": ["C08"],
+      "reading": "Premiums collected before claims are paid can be invested. Underwriting results, claim obligations and reliability decide what that funding costs and how risky it is." },
+    { "id": "case-wager", "title": "The ten-year wager", "themeIds": ["T13"], "claimRefs": ["D10", "D11"],
+      "reading": "A single case comparing a low-cost index fund with selected funds of hedge funds after fees. It is one wager, not a verdict on all managers." },
+    { "id": "case-farm", "title": "The farm and the building", "themeIds": ["T14", "T04"], "claimRefs": ["D07"],
+      "reading": "What an asset produces can be judged without a daily price quotation, and a daily quotation does not change what the asset produces." },
+    { "id": "case-errors", "title": "Counting his own mistakes", "themeIds": ["T15"], "claimRefs": ["D19"],
+      "reading": "The figure below is Buffett's own count, as printed in the 2024 letter. It is not the result of an independent analysis of the letters by us." }
+  ],
+  "tensions": [
+    { "id": "ten01", "a": "Rejects market timing", "b": "Holds large amounts of cash", "themeIds": ["T04", "T05"], "claimRefs": ["B20", "D20", "D05"],
+      "reading": "Judging that nothing on offer today is attractive is different from predicting a decline. Insurance obligations and taxes also affect how much cash is held." },
+    { "id": "ten02", "a": "Favors long-term ownership", "b": "Sells securities", "themeIds": ["T03", "T05"], "claimRefs": ["B16"],
+      "reading": "A company's future economics, its valuation, taxes and the alternatives available can all change." },
+    { "id": "ten03", "a": "Runs a concentrated portfolio", "b": "Recommends index funds", "themeIds": ["T08", "T13"], "claimRefs": ["C06", "D08", "P05"],
+      "reading": "Investors differ in skill, goals, resources and circumstances. Advice for one is not advice for all." },
+    { "id": "ten04", "a": "Cautions against leverage", "b": "Uses insurance float", "themeIds": ["T07"], "claimRefs": ["C08", "D05"],
+      "reading": "The cost, duration, reliability and obligations of a source of funding matter. Float is not free and not riskless." },
+    { "id": "ten05", "a": "Warns about derivatives", "b": "Uses derivatives", "themeIds": ["T07"], "claimRefs": ["C16", "C17", "D03"],
+      "reading": "Contract terms, collateral requirements, exposures and counterparty risks differ from one contract to another." },
+    { "id": "ten06", "a": "Avoided most technology companies", "b": "Invested in Apple", "themeIds": ["T08", "T15"], "claimRefs": ["C13", "D13", "D14"],
+      "reading": "Competence, and the assessment of an individual business, can change over time." },
+    { "id": "ten07", "a": "Prefers high-return, capital-light businesses", "b": "Buys railroads and utilities", "themeIds": ["T06", "T05"], "claimRefs": ["D01", "D04"],
+      "reading": "Scale, durability, regulation and the alternatives available can change which economics are acceptable." },
+    { "id": "ten08", "a": "Optimistic about America", "b": "Warns about fiscal policy", "themeIds": ["T14"], "claimRefs": ["D22", "D20", "C21"],
+      "reading": "Productive capacity and policy risk are separate matters. One can hold a view on each." },
+    { "id": "ten09", "a": "Praises patience", "b": "Exits businesses", "themeIds": ["T03", "T15"], "claimRefs": ["B07"],
+      "reading": "Patience depends on a thesis that is still valid. It is not indefinite inaction." },
+    { "id": "ten10", "a": "Criticizes expensive financial management", "b": "Allocates capital professionally", "themeIds": ["T13", "T11"], "claimRefs": ["D23", "B06"],
+      "reading": "The comparison that matters is economic value created, fees charged, ownership and incentives, not the job title." }
+  ]
+}

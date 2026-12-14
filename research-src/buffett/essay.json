@@ -1,0 +1,168 @@
+{
+  "intro": "This essay is our reading of the letters. It is a qualitative interpretation, not a coded count of what the letters say. Where a paragraph leans on a specific letter, the passage is listed under it with its verification status.",
+  "sections": [
+    {
+      "id": "e01", "title": "Price, value and the three-variable problem", "themeIds": ["T01"], "claimRefs": ["B11", "B12", "C04", "P01"],
+      "takeaway": "A price change tells you people traded at a new price. It does not, alone, tell you the business changed.",
+      "paragraphs": [
+        "The framework starts by keeping three things apart: what a business is economically worth, how people currently read that worth, and the price at which its shares last changed hands. A change in the quotation can reflect real news about earning power or financing conditions. It can also come from a shift in expectations, in liquidity, or in how much risk people are willing to carry. Neither a rising price nor a falling one is, alone, evidence that productive capacity has changed.",
+        "Intrinsic value is an estimate and never an observed fact. That is why the letters pair it with ranges and with a margin of safety: both are ways of admitting that the estimator can be wrong. The market's role in this picture is to offer prices at which one may transact. It does not issue instructions to revise one's judgment. The Mr. Market parable, which the 1987 letter credits to Benjamin Graham, is the best-known statement of the idea.",
+        "One caution belongs here. Nothing guarantees that price and estimated value meet on any schedule. Convergence can be slow, and it can fail to happen within an investor's horizon. A price can also be right when the model is wrong."
+      ]
+    },
+    {
+      "id": "e02", "title": "Human psychology and recursive market behavior", "themeIds": ["T02", "T09"], "claimRefs": ["B09", "C13", "P11"],
+      "takeaway": "Fear and greed keep coming back, but they do not keep time. They cannot tell you when a market will turn.",
+      "paragraphs": [
+        "New financial instruments have not removed old behavioral pressures. Optimism encourages buying. Rising prices appear to confirm the optimism. Imitation and borrowed money can then carry the move further than the underlying economics would. When confidence weakens, the same links can run in reverse.",
+        "The letters are careful about what this does and does not license. Fear and greed are described as recurring, and their timing as unpredictable. An emotional extreme does not identify the date or even the direction of the next move. We add a distinction of our own: analytical independence, which is reaching a conclusion from evidence, differs from emotional independence, which is keeping that conclusion through social pressure or a long stretch of lagging results. An investor can have the first and lose the second.",
+        "Agreement with the crowd proves nothing, and neither does disagreement with it. Reflexive contrarianism is conformity with the sign reversed."
+      ]
+    },
+    {
+      "id": "e03", "title": "Investing, speculation and productive wealth", "themeIds": ["T14", "T01"], "claimRefs": ["C14", "D06", "D07"],
+      "takeaway": "Ask where the return is expected to come from: what the asset produces, or what the next buyer will pay.",
+      "paragraphs": [
+        "An ownership approach looks to the cash and output an asset will generate. Speculation puts more weight on the resale price and on the enthusiasm of the next buyer. The same asset can be bought for either reason, so the distinction describes the buyer's reasoning, not the security.",
+        "A growing industry can do a great deal for society without rewarding the investors who paid too much to own it. Financial transactions can transfer wealth, share risk and fund real investment, all of which are useful. They are not automatically new economic output. In aggregate, expectations cannot be met forever by resale alone.",
+        "This reading is most useful for the bubble-era letters. It should not be stretched into a claim that every short-term trader is unproductive."
+      ]
+    },
+    {
+      "id": "e04", "title": "Evaluation without prediction", "themeIds": ["T04"], "claimRefs": ["P03", "C07", "C13"],
+      "takeaway": "You can judge whether today's price is attractive without knowing what the market does next.",
+      "paragraphs": [
+        "Recognizing a valuation environment and forecasting its next move are separate tasks. A reasonable view of starting prices, earning capacity and the range of likely long-run returns says nothing about the date of a correction.",
+        "It helps to keep four things apart: current facts, uncertain estimates of long-run economics, the comparative attractiveness of the choices on offer, and short-term market timing. The letters claim competence in the first three and disclaim the fourth. Probability and preparation stand in for the false precision of a turning-point forecast.",
+        "A decision should be judged on the evidence and alternatives available when it was made, and not only on how it turned out."
+      ]
+    },
+    {
+      "id": "e05", "title": "Time, compounding and the quality of patience", "themeIds": ["T03", "T06"], "claimRefs": ["P10", "B13", "B07", "B16"],
+      "takeaway": "Time helps a good business and hurts a bad one. Patience is only as good as the thing being held.",
+      "paragraphs": [
+        "Time lets returns on capital be earned again on the returns themselves. Modest differences in the annual rate become large differences in ending wealth, and recurring fees or poor reinvestment compound in the opposite direction.",
+        "Patience is therefore not a virtue independent of the asset. Holding a durable enterprise lets an owner keep participating in its growth. Staying loyal to a structurally unprofitable business consumes capital year after year. The Berkshire textile operation is the letters' own example: the character of the investment, not the length of the holding period, decides whether time is a friend.",
+        "Tax deferral and lower trading costs can improve the result of long holding, depending on individual circumstances."
+      ]
+    },
+    {
+      "id": "e06", "title": "Capital allocation and inactivity", "themeIds": ["T05"], "claimRefs": ["B17", "B18", "B20", "D16", "C18"],
+      "takeaway": "Running a business well and placing its profits well are two different skills. Waiting is one of the available choices.",
+      "paragraphs": [
+        "An enterprise can operate well and still allocate its capital badly. Earnings can be wasted on expensive acquisitions, on expansion that does not pay, or on repurchases at inflated prices. Each dollar has to be weighed against reinvestment, acquisitions, marketable securities, debt reduction, distributions and simply holding liquidity.",
+        "Berkshire's own history shows capital being moved from one business to fund another. Choosing not to invest can be the result of comparing alternatives and finding none good enough. It need not be inactivity for its own sake. Liquidity has a cost in ordinary times and an option value that tends to rise under stress.",
+        "Two qualifications matter. Size shrinks the list of investments large enough to make a difference. And cash balances are not a clean signal of sentiment, because insurance obligations and business structure also determine how much is held."
+      ]
+    },
+    {
+      "id": "e07", "title": "From cheap assets to high-quality enterprises", "themeIds": ["T06", "T15"], "claimRefs": ["B13", "B15", "D09", "D01", "B05"],
+      "takeaway": "The method moved from buying cheap things to buying good things at sensible prices. A great business can still be a bad purchase if the price is too high.",
+      "paragraphs": [
+        "The early method bought securities priced well below the worth of the assets behind them. Such positions usually had to be sold once the gap narrowed. A durable, high-quality enterprise offers something different: its economic worth can grow while it is held.",
+        "The letters credit Charlie Munger with pushing this change. Brand strength, customer loyalty, cost advantages, pricing power and low incremental capital needs are the usual sources of durability. Revenue growth alone is not enough. What matters is how much capital the growth requires and what that capital will earn.",
+        "See's Candies and the textile mills are the contrasting cases the letters return to. The lesson is not that quality justifies any price."
+      ]
+    },
+    {
+      "id": "e08", "title": "Survival, leverage and fragility", "themeIds": ["T07"], "claimRefs": ["C16", "D02", "D05", "C01"],
+      "takeaway": "Being right about long-term value does not help if debt forces you to sell before you are proved right.",
+      "paragraphs": [
+        "Debt maturities, collateral calls and forced sales can shorten an owner's horizon regardless of what the owner intended. Being right about long-term value is no protection for someone who cannot hold on through temporary distress.",
+        "Price volatility and structural fragility are different variables. Reported results can look calm while leverage and counterparty exposure build up underneath. Financial resilience buys the ability to endure stress, to avoid forced liquidation and sometimes to supply capital when others need it. It does not eliminate risk. It preserves choice.",
+        "Not every crisis is a leverage spiral. Other causes, and the policy response, matter in each case."
+      ]
+    },
+    {
+      "id": "e09", "title": "Insurance float and funding architecture", "themeIds": ["T07", "T05"], "claimRefs": ["C08"],
+      "takeaway": "Float is money held between premiums coming in and claims going out. It is only cheap if the underwriting is disciplined.",
+      "paragraphs": [
+        "Berkshire's insurers hold money in the interval between collecting premiums and paying claims, and that money can be invested. How valuable this is depends on underwriting results, on when claims fall due, on liquidity and on capital adequacy. Poor underwriting makes float expensive, and the obligations behind it are real.",
+        "The cost, reliability and duration of funding can matter as much as the return earned on it. Berkshire's combination of operating cash flows, retained earnings, insurance liabilities and financing flexibility is unusual, and an ordinary investor cannot copy it. Its record should not be read as the result of stock selection alone."
+      ]
+    },
+    {
+      "id": "e10", "title": "Intellectual boundaries and competence", "themeIds": ["T08"], "claimRefs": ["C09", "C13", "C19"],
+      "takeaway": "Knowing a product is not the same as being able to judge what the business will earn in ten years.",
+      "paragraphs": [
+        "Being aware of an industry is different from understanding how it makes money. Knowing a product well does not establish the ability to estimate a company's sustainable earnings and competitive position.",
+        "A selective process will miss some successes, and that is acceptable. Measuring oneself against perfect hindsight invites unnecessary risk. Competence can grow through study, and confidence should stay in proportion to evidence.",
+        "The boundary that matters is not the label on the company. It is whether its economics and its price can be assessed with reasonable confidence."
+      ]
+    },
+    {
+      "id": "e11", "title": "Independent judgment and institutional pressure", "themeIds": ["T09", "T10"], "claimRefs": ["B14", "P11", "C13"],
+      "takeaway": "Organizations drift toward doing what others do. That can produce poor results even when every person in the room is sensible.",
+      "paragraphs": [
+        "Investors and managers work inside social and professional systems. Lagging results, client withdrawals, reputation and pay can all change what people do even when their analysis has not changed. Independent judgment means resisting that pressure without turning dogmatically contrarian.",
+        "The 1989 letter names the organizational version of the problem the institutional imperative. As that letter describes it, an institution resists changing direction, finds projects or acquisitions to soak up available funds, produces studies supporting whatever its leader wants, and copies its peers. These habits can create systematic inefficiencies without anyone in the organization being irrational."
+      ]
+    },
+    {
+      "id": "e12", "title": "Ownership, management, trust and incentives", "themeIds": ["T11", "T10"], "claimRefs": ["B06", "C10", "D09", "D18"],
+      "takeaway": "Judge managers by what they do for owners per share over time, not by how large the organization becomes.",
+      "paragraphs": [
+        "The partner's view of ownership looks to long-run results per share, to stewardship and to candid reporting. Incentives matter throughout: revenue targets can favor growth over profit, and fees tied to assets can reward gathering money more than earning returns on it.",
+        "People are also moved by trust, pride, reputation and a sense of responsibility. Berkshire's arrangement, with operating decisions left to the businesses and capital allocation kept at the center, is one answer to the incentive problem. It does not show that decentralization works without capable managers, controls and accountability."
+      ]
+    },
+    {
+      "id": "e13", "title": "Accounting and underlying economics", "themeIds": ["T12"], "claimRefs": ["B05", "B10", "D12", "C07"],
+      "takeaway": "Accounts are a description of the business. Useful, but not the same as the cash an owner can actually take out.",
+      "paragraphs": [
+        "Financial statements measure aspects of a business. They are not the business. Book value can sit far from intrinsic value. Goodwill on the balance sheet can differ from a company's real ability to earn high returns. Reported income may not be distributable if large spending is needed just to hold a competitive position.",
+        "Owner earnings, set out in the 1986 letter, are a judgment-dependent attempt to get at economic cash generation. The 1983 appendix on goodwill makes the parallel point about the balance sheet. More recent letters make it about the income statement, where unrealized price changes can now swamp operating results.",
+        "We apply the same caution to sentiment measures, including our own. A metric represents a phenomenon. It is not the phenomenon."
+      ]
+    },
+    {
+      "id": "e14", "title": "Costs and wealth leakage", "themeIds": ["T13"], "claimRefs": ["D23", "D10", "D11", "C06", "D08"],
+      "takeaway": "Costs that look small each year take a large share of the final total over decades.",
+      "paragraphs": [
+        "Fees, trading costs, taxes and complexity all reduce the capital left to compound. Over long periods, the effect of a recurring cost can be far out of proportion to its apparent annual size.",
+        "This does not make every fee unjustified. The test is the net value of the service after its cost. The ten-year wager described in the 2016 and 2017 letters is a case study of a low-cost index fund against selected higher-cost funds of hedge funds. One wager does not settle the question for all managers. The broader issue is whether an intermediary's incentives line up with the client's result."
+      ]
+    },
+    {
+      "id": "e15", "title": "Inflation, purchasing power and productive assets", "themeIds": ["T14", "T06"], "claimRefs": ["B03", "B05", "D06", "D20"],
+      "takeaway": "What matters is what money will buy later. No asset guarantees that, but assets that produce things have a better claim than ones that do not.",
+      "paragraphs": [
+        "Nominal wealth and real purchasing power can move apart. A business with pricing power and modest capital needs may cope with inflation better than one that must keep replacing expensive physical assets merely to stand still. Actual results still depend on competition, financing, costs and regulation.",
+        "Productive ownership is attractive because it ties a financial claim to economic output. No asset class guarantees purchasing power. Cash is not useless, and productive assets are not immune to loss."
+      ]
+    },
+    {
+      "id": "e16", "title": "Optimism and skepticism can coexist", "themeIds": ["T14", "T04"], "claimRefs": ["D22", "C12", "C21"],
+      "takeaway": "You can be confident about the economy and doubtful about today's prices at the same time. They are different questions.",
+      "paragraphs": [
+        "Confidence in long-run innovation and productive capacity is a different thing from confidence in current valuations. A thriving economy can sit alongside overpriced securities. A weak one can sit alongside bargains, or alongside businesses that are correctly priced for decline.",
+        "The matrix below separates the two variables. None of its four cells is a trading signal. Its only job is to make clear which variable one is being optimistic or skeptical about."
+      ],
+      "matrix": {
+        "caption": "Fundamentals and sentiment as separate variables. An interpretive aid, not a signal.",
+        "cols": ["Euphoric sentiment", "Pessimistic sentiment"],
+        "rows": [
+          { "label": "Strong fundamentals", "cells": ["Possibly overpriced", "Potential divergence between price and value"] },
+          { "label": "Weak fundamentals", "cells": ["Deterioration may be underappreciated", "Possible bargain, or a value trap"] }
+        ]
+      }
+    },
+    {
+      "id": "e17", "title": "Mistakes, omission and adaptation", "themeIds": ["T15"], "claimRefs": ["B13", "C20", "D15", "D19", "D09"],
+      "takeaway": "The letters name their own mistakes, including chances not taken. The methods changed over time; the principles did not.",
+      "paragraphs": [
+        "Learning means examining both what should not have been done and what should have been done and was not. Errors of commission show up in the accounts. Missed opportunities do not, so institutions tend to fear the first kind more than the second.",
+        "Hindsight creates false certainty, so a decision should be assessed against what was knowable at the time. The retrospective passages in the letters, and the long move from deep-value securities to durable enterprises, show execution changing while principles stay in place."
+      ]
+    },
+    {
+      "id": "e18", "title": "Final synthesis", "themeIds": ["T01", "T02", "T14"], "claimRefs": [],
+      "takeaway": "The letters describe how to act sensibly in markets that are sometimes not sensible. Whether the patterns can be measured is a separate question, and it is ours to test.",
+      "paragraphs": [
+        "Read as a whole, the philosophy is one of rational economic participation inside a social and financial environment that is intermittently irrational. It does not need perfect forecasts, continuously rational markets or unchanging technology. It asks for disciplined estimates of value, appropriate financing, productive ownership, long horizons and the capacity to learn.",
+        "Perception and economic reality interact. Sometimes they diverge, and sometimes each changes the other. The research opportunity for Market Moods is to study those relationships systematically. Historical observations in a set of letters are not a validated cycle model, and we do not claim they are.",
+        "One image of our own, which is not Buffett's: collective interpretations move like tides around an economic reality that is itself changing, and the interpretations can alter the reality they describe."
+      ]
+    }
+  ]
+}
