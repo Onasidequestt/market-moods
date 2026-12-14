@@ -14,7 +14,7 @@ const J = f => JSON.parse(readFileSync(join(here, f), "utf8"));
 export const data = { ...J("ontology.json"), ...J("history.json"), ...J("theory.json"), essay: J("essay.json"), claims: J("claims.json"), sources: J("sources.json") };
 const { thesis, domains, themes, propositions, crossCutting, edges, eras, cases, tensions, diagrams, forces, layers, hypotheses, safeguards, essay, claims, sources } = data;
 
-const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "’");
+export const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "’");
 const themeById = Object.fromEntries(themes.map(t => [t.id, t])), domById = Object.fromEntries(domains.map(d => [d.id, d])), srcById = Object.fromEntries(sources.map(s => [s.id, s]));
 /* a reference like "B01" matches claim B01 and its per-year splits B01-1977, B01-1979 */
 export const resolve = ref => claims.filter(c => c.id === ref || c.id.startsWith(ref + "-"));
@@ -271,6 +271,20 @@ ${sources.map(s => { const n = claims.filter(c => c.sourceIds.includes(s.id) && 
 }
 
 const HEAD_MARK = readFileSync(join(root, "theory.html"), "utf8").match(/<a class="lock".*?<\/a>/s)[0].replace('href="index.html"', 'href="../index.html"');
+export const siteHeader = here => `<header class="site">
+  <div class="brand">
+    ${HEAD_MARK}
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complementary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./"${here ? ' aria-current="page"' : ""}>Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>`;
 export function page() {
   loopN = 0;
   const css = readFileSync(join(here, "styles.css"), "utf8");
@@ -281,6 +295,7 @@ export function page() {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
 <title>The Buffett Letters: A Map of Market Psychology and Economic Reality | Market Moods</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="canonical" href="https://marketmoods.io/research/buffett-letters">
@@ -299,19 +314,7 @@ ${css}</style>
 <a class="skip" href="#main">Skip to the research</a>
 <div class="glow" aria-hidden="true"></div>
 <div class="bar" id="bar" aria-hidden="true"></div>
-<header class="site">
-  <div class="brand">
-    ${HEAD_MARK}
-    <div class="tag">Global markets · daily</div>
-  </div>
-  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complementary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
-  <nav class="tools" aria-label="Market Moods pages">
-    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
-    <a class="btn" href="../economy.html">Economy</a>
-    <a class="btn" href="../theory.html">Theory</a>
-    <a class="btn" href="buffett-letters.html" aria-current="page">Research</a>
-  </nav>
-</header>
+${siteHeader(false)}
 <nav class="rail" aria-label="Sections of this research"><ol>${SECTIONS.map(([id, t]) => `<li><a href="#${id}">${t}</a></li>`).join("")}</ol></nav>
 
 <main id="main">

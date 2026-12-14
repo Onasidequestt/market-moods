@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a0610">
+<script src="assets/theme.js"></script>
 <title>The Energetic Theory of Markets | Market Moods</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -120,6 +121,13 @@
   .end .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
   footer { max-width: 43rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12px; line-height: 1.5; color: var(--ink-3); }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  :root[data-theme="light"] { color-scheme: light; --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --line: rgba(27, 19, 32, .16); --up: #0c7a45; --down: #c22338; --flat: #9a5b00; }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  .tools .tl { white-space: pre; }
+  @media (max-width: 520px) { .tools .tl { display: none; } }
   @media print { .glow, .bar, .tools, .end .go { display: none; } body { background: #fff; color: #000; } article, .title, section h2, .pull, ol.qs li, .by b { color: #000; } .deck, .by, nav.toc a { color: #333; } }
 </style>
 </head>
@@ -136,7 +144,8 @@
     <a class="btn" href="index.html">&lsaquo; Stocks</a>
     <a class="btn" href="economy.html">Economy</a>
     <a class="btn" href="theory.html" aria-current="page">Theory</a>
-    <a class="btn" href="research/buffett-letters.html" title="The Buffett Letters: a research exhibit">Research</a>
+    <a class="btn" href="research/" title="Research: studies and tools">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
   </nav>
 </header>
 
@@ -354,7 +363,7 @@
     <div class="go">
       <a class="btn main" href="index.html">See the markets move &rsaquo;</a>
       <a class="btn" href="economy.html">The economy &rsaquo;</a>
-      <a class="btn" href="research/buffett-letters.html">Research: The Buffett Letters &rsaquo;</a>
+      <a class="btn" href="research/">Research &rsaquo;</a>
     </div>
   </div>
 </main>

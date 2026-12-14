@@ -1,0 +1,24 @@
+{
+  "title": "Research",
+  "lede": "Long-form studies and working tools from Market Moods. Each study separates what a source documents from our reading of it and from our own hypotheses, and links back to the original material.",
+  "sections": [
+    { "id": "letters", "title": "Letters and primary writings", "blurb": "Close readings of what investors and operators wrote in their own words, over time." },
+    { "id": "authors", "title": "Authors and their work", "blurb": "Studies of a single author's body of work and the ideas that run through it." },
+    { "id": "books", "title": "Books", "blurb": "Reading notes and maps of individual books." },
+    { "id": "tools", "title": "Research tools", "blurb": "Calculators, models and data views that stand on their own." }
+  ],
+  "items": [
+    {
+      "id": "buffett-letters",
+      "section": "letters",
+      "kind": "Interactive exhibit",
+      "status": "live",
+      "href": "buffett-letters.html",
+      "title": "The Buffett Letters",
+      "subtitle": "A map of market psychology and economic reality",
+      "summary": "Fifteen recurring themes in Warren Buffett's shareholder letters, with the passages behind them, seven mechanism diagrams, a timeline, four small calculators and the hypotheses they raise for Market Moods.",
+      "facts": ["Letters 1977 to 2024", "87 checked passages", "Preliminary edition"],
+      "updated": "2026-12-13"
+    }
+  ]
+}

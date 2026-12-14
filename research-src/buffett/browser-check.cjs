@@ -119,7 +119,7 @@ const BASE = process.env.BASE || "http://localhost:8937", SHOTS = process.argv[2
   // the rest of the site still loads
   for (const pg of ["index", "economy", "theory"]) { const p = await b.newPage({ viewport: { width: 390, height: 800 } }); const errs = []; p.on("pageerror", e => errs.push(String(e))); await p.goto(`${BASE}/${pg}.html`); await p.waitForTimeout(pg === "theory" ? 400 : 1500);
     const r = await p.evaluate(() => ({ sw: document.documentElement.scrollWidth, iw: innerWidth })); ok(r.sw <= r.iw && errs.length === 0, `${pg}.html regression: overflow ${r.sw}>${r.iw} errors ${errs.join("|")}`);
-    if (pg === "theory") { ok(await p.evaluate(() => !!document.querySelector('a[href="research/buffett-letters.html"]')), "theory page links to the research"); if (SHOTS) await p.screenshot({ path: `${SHOTS}/theory-390.jpg`, type: "jpeg", quality: 80 }); }
+    if (pg === "theory") { ok(await p.evaluate(() => !!document.querySelector('a[href="research/"]')), "theory page links to the research"); if (SHOTS) await p.screenshot({ path: `${SHOTS}/theory-390.jpg`, type: "jpeg", quality: 80 }); }
     await p.close(); }
   await b.close();
   if (fails.length) { console.error(`FAIL ${fails.length} of ${pass + fails.length}\n- ` + fails.join("\n- ")); process.exit(1); }
