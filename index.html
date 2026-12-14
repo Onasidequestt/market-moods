@@ -301,6 +301,7 @@
      inverted and hues are kept, so green stays green and red stays red on a pale ground. assets/theme.js sets
      data-theme; identical block in index.html and economy.html. */
   :root[data-theme="light"], :root[data-theme="light"] dialog, :root[data-theme="light"] .brand .mark { filter: invert(1) hue-rotate(180deg); }
+  @media (max-width: 560px) { .tools { flex: 1 1 100%; flex-wrap: wrap; row-gap: 6px; } .tools .tl { display: none; } }   /* 12-13: Research and the light switch joined the row; on a phone it wraps instead of running off the edge */
   .themeRow { margin: 14px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13px; color: var(--ink-2); }
 </style>
 </head>
@@ -330,6 +331,7 @@
       <button class="btn" id="histBtn" type="button" aria-label="Mood history"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 14h14v1.5H1zM2 9h2.5v4H2zm4-5h2.5v9H6zm4 3h2.5v6H10z"/></svg><span class="lbl">History</span></button>
       <a class="btn" id="econBtn" href="economy.html" style="text-decoration:none">Economy &rsaquo;</a>
       <a class="btn" id="theoryBtn" href="theory.html" style="text-decoration:none;white-space:nowrap" title="The Energetic Theory of Markets: a white paper by Clark Patrick" aria-label="The Energetic Theory of Markets, a white paper">Theory &rsaquo;</a>
+      <a class="btn" id="researchBtn" href="research/" style="text-decoration:none;white-space:nowrap" title="Research: studies and tools" aria-label="Research: studies and tools">Research &rsaquo;</a>
       <button class="btn" id="themeBtn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl lbl"> Light</span></button>
       <button class="btn" id="helpBtn" type="button" aria-label="How to read it"><span aria-hidden="true">?</span><span class="lbl">How to read it</span></button>
       <button class="btn" id="fsBtn" type="button" aria-label="Full screen"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 1h5v2H3v3H1zm9 0h5v5h-2V3h-3zM1 10h2v3h3v2H1zm12 0h2v5h-5v-2h3z"/></svg></button>
