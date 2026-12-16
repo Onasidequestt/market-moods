@@ -1,0 +1,854 @@
+{
+ "families": [
+  {
+   "id": "cycle",
+   "label": "Cycles and the pendulum",
+   "color": "--c-ride"
+  },
+  {
+   "id": "psych",
+   "label": "The crowd's mood",
+   "color": "--c-right"
+  },
+  {
+   "id": "risk",
+   "label": "Risk",
+   "color": "--c-cut"
+  },
+  {
+   "id": "know",
+   "label": "What can't be known",
+   "color": "--c-stk"
+  },
+  {
+   "id": "edge",
+   "label": "Price, value and being different",
+   "color": "--c-size"
+  },
+  {
+   "id": "credit",
+   "label": "Money and credit",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the memos",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "cycles",
+   "family": "cycle",
+   "label": "Everything moves in cycles",
+   "rx": "\\bcycl(e|es|ical|icality)\\b|boom[- ]and[- ]bust|boom/bust",
+   "say": "Economies, profits, credit and markets rise and fall in turn. He treats that as close to a law, and treats forgetting it as the costliest error.",
+   "quotes": [
+    {
+     "letter": "M20030701",
+     "text": "Ignoring cycles and extrapolating trends is one of the most dangerous things an investor can do."
+    },
+    {
+     "letter": "M20011120",
+     "text": "Thus I like to say success carries within itself the seeds of failure, and failure the seeds of success."
+    },
+    {
+     "letter": "M19981009",
+     "text": "Every boom carries within itself the seeds of decline (just as every bust lays the groundwork for recovery)."
+    },
+    {
+     "letter": "M20011120",
+     "text": "In the end, trees don't grow to the sky, and few things go to zero."
+    }
+   ]
+  },
+  {
+   "id": "pendulum",
+   "family": "cycle",
+   "label": "The pendulum",
+   "rx": "pendulum|swings? (from|between|toward|back|to)\\b|too far",
+   "say": "Investor mood swings between too hopeful and too afraid and spends little time at the sensible middle.",
+   "quotes": [
+    {
+     "letter": "M19910411",
+     "text": "The mood swings of the securities markets resemble the movement of a pendulum."
+    },
+    {
+     "letter": "M19910411",
+     "text": "Although the midpoint of its arc best describes the location of the pendulum \"on average,\" it actually spends very little of its time there."
+    },
+    {
+     "letter": "M19910411",
+     "text": "But whenever the pendulum is near either extreme, it is inevitable that it will move back toward the midpoint sooner or later."
+    }
+   ]
+  },
+  {
+   "id": "where",
+   "family": "cycle",
+   "label": "Know where you stand",
+   "rx": "where we (are|stand)|tak(e|ing) the temperature|can prepare|calibrat|what's going on",
+   "say": "He does not claim to know what comes next. He does insist on judging how heated or depressed the present is, and adjusting to it.",
+   "quotes": [
+    {
+     "letter": "M20060327",
+     "text": "We may never know where we're going, but we'd better have a good idea where we are."
+    },
+    {
+     "letter": "M20120911",
+     "text": "\"Move forward, but with caution\" -- that's my mantra today."
+    },
+    {
+     "letter": "M20120110",
+     "text": "But we cannot escape the responsibility for deciding whether to position our portfolios aggressively or defensively, and thus to decide what asset classes and tactics to emphasize."
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "family": "cycle",
+   "label": "History rhymes",
+   "rx": "history (rhymes|repeats|shows|teaches|tells|doesn't)|financial history|rhyme|lessons? (of|from|learned)|memor(y|ies)|forg[eo]t|the past|deja vu|déjà vu|yet again|go again",
+   "say": "The details change and the pattern does not. Much of what he writes is a reminder of the last time.",
+   "quotes": [
+    {
+     "letter": "M19981009",
+     "text": "Forget forecasting -- you'll be well ahead if you simply bear in mind the lessons of the past."
+    },
+    {
+     "letter": "M20091110",
+     "text": "Likewise, those who fail to learn from past bubbles are bound to suffer in the bursting of new ones."
+    },
+    {
+     "letter": "M19961125",
+     "text": "And few adages have been borne out as often as \"What the wise man does in the beginning, the fool does in the end.\""
+    }
+   ]
+  },
+  {
+   "id": "feargreed",
+   "family": "psych",
+   "label": "Fear and greed",
+   "rx": "\\bgreed|\\bfear(s|ful|ed)?\\b|euphori|panic|fear of missing out|fomo",
+   "say": "At any moment one of the two is in charge of the market, and prices follow it further than the facts do.",
+   "quotes": [
+    {
+     "letter": "M19940217",
+     "text": "It is often said that the market runs on fear and greed, but I believe it usually runs on fear or greed; that is, at most points in time, one or the other predominates."
+    },
+    {
+     "letter": "M19910411",
+     "text": "Investment markets make the same pendulum-like swing: - between euphoria and depression, - between celebrating positive developments and obsessing over negatives, and thus - between overpriced and underpriced."
+    }
+   ]
+  },
+  {
+   "id": "psychology",
+   "family": "psych",
+   "label": "Psychology moves prices",
+   "rx": "psycholog|emotion|sentiment|optimis|pessimis",
+   "say": "In the short run prices are set by how people feel about the facts, and feelings move more than facts do.",
+   "quotes": [
+    {
+     "letter": "M19961125",
+     "text": "Cycles are the result of human behavior, herd instinct and the tendency to psychological excesses, and these things are unlikely to evaporate."
+    },
+    {
+     "letter": "M20081015",
+     "text": "Skepticism calls for pessimism when optimism is excessive."
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "family": "psych",
+   "label": "Bubbles and manias",
+   "rx": "bubble|mania\\b|manias|craze|tulip|south sea|nifty[- ]fifty|dot-?com",
+   "say": "He has written through several: technology stocks in 2000, credit in 2007, and the question of whether today is another.",
+   "quotes": [
+    {
+     "letter": "M20000102",
+     "text": "In short, I find the evidence of an overheated, speculative market in technology, Internet and telecommunications stocks overwhelming, as are the similarities to past manias."
+    },
+    {
+     "letter": "M20070716",
+     "text": "A critical part of the bubble is the reinforcement you get for your optimistic view from those around you."
+    }
+   ]
+  },
+  {
+   "id": "different",
+   "family": "psych",
+   "label": "\"This time it's different\"",
+   "rx": "this time (it's|is) different|different this time|new paradigm|new era|too good to be true|silver bullet|free lunch",
+   "say": "The belief that the old limits no longer apply shows up near every top. He treats it as a warning sign in itself.",
+   "quotes": [
+    {
+     "letter": "M20170726",
+     "text": "Everyone concludes \"this time it's different.\" No story is too good to be true."
+    },
+    {
+     "letter": "M20001231",
+     "text": "If it sounds too good to be true, it probably is."
+    },
+    {
+     "letter": "M20010410",
+     "text": "Even though people have always looked for the silver bullet, the easy answer and the free lunch, there is no such thing."
+    }
+   ]
+  },
+  {
+   "id": "skeptic",
+   "family": "psych",
+   "label": "Skepticism",
+   "rx": "skeptic|credul|gullib|disbelief|due diligence",
+   "say": "Doubt when everyone believes, and belief when everyone doubts.",
+   "quotes": [
+    {
+     "letter": "M20081015",
+     "text": "Skepticism calls for pessimism when optimism is excessive."
+    },
+    {
+     "letter": "M19970903",
+     "text": "We think many \"investors\" have been buying with euphoria and belief rather than hesitance and skepticism."
+    },
+    {
+     "letter": "M19961125",
+     "text": "We detect the decline of skepticism and discipline and the aggressive extension of credit which regularly precede corrections."
+    },
+    {
+     "letter": "M20091110",
+     "text": "But it also calls for optimism when pessimism is excessive."
+    }
+   ]
+  },
+  {
+   "id": "loss",
+   "family": "risk",
+   "label": "Risk is losing money",
+   "rx": "permanent loss|risk of loss|los(e|ing) (your |our |their |clients' |client |the )?money|loss of capital|possibility of loss|probability of loss|volatility",
+   "say": "He rejects price swings as the definition of risk. What people fear is losing money for good.",
+   "quotes": [
+    {
+     "letter": "M20060119",
+     "text": "The problem with all of this, however, is that I just don't think volatility is the risk most investors care about."
+    },
+    {
+     "letter": "M20140903",
+     "text": "My presentation was built significantly around my conviction that risk can't be quantified a priori."
+    },
+    {
+     "letter": "M20081217",
+     "text": "The more your assets are prone to permanent loss, the less leverage you should employ."
+    }
+   ]
+  },
+  {
+   "id": "riskcontrol",
+   "family": "risk",
+   "label": "Avoid the losers first",
+   "rx": "risk control|control(ling)? (of )?risk|risk[- ]conscious|risk management|margin (of|for) (safety|error)|avoid(ing)? (the )?los(ers|ing|ses)|loser's game|winners will take care",
+   "say": "Oaktree's first rule from its first memo: keep out the mistakes and the results follow.",
+   "quotes": [
+    {
+     "letter": "M20001231",
+     "text": "At Oaktree, we're guided more by one principle than any other: if we avoid the losers, the winners will take care of themselves."
+    },
+    {
+     "letter": "M19950526",
+     "text": "While we strive to be somewhat above average each year, our philosophy mandates that we put the greatest emphasis on trying to avoid losing our clients' money."
+    },
+    {
+     "letter": "M19981009",
+     "text": "We must always expect that something will go wrong and build in margin for error."
+    },
+    {
+     "letter": "M20030701",
+     "text": "\"Defensive investing\" sounds very erudite, but I can simplify it: Invest scared!"
+    }
+   ]
+  },
+  {
+   "id": "riskpay",
+   "family": "risk",
+   "label": "Get paid for the risk you take",
+   "rx": "risk premium|risk[- ]adjusted|risk/return|risk and return|risk[- ]return|compensat\\w+ for (bearing |taking |the |incremental |that |this |its )*risk|return (for|per unit of) risk",
+   "say": "Risk is not bad in itself. Taking it without enough extra return in prospect is.",
+   "quotes": [
+    {
+     "letter": "M20020726",
+     "text": "And in this climate, I'd rather bet on risk control than risk bearing as the route to superior results."
+    },
+    {
+     "letter": "M19981009",
+     "text": "Those who see high returns often mistake risk bearing for genius."
+    }
+   ]
+  },
+  {
+   "id": "aversion",
+   "family": "risk",
+   "label": "When nobody worries, worry",
+   "rx": "risk[- ]avers|risk aversion|risk[- ]toleran|risk[- ]seeking|no risk|risk is (low|gone|high)|complacen|carefree",
+   "say": "Risk is highest when people feel safest, because that is when they pay up and stop asking questions.",
+   "quotes": [
+    {
+     "letter": "M20090708",
+     "text": "There are few things as risky as the widespread belief that there's no risk, because it's only when investors are suitably risk-averse that prospective returns will incorporate appropriate risk premiums."
+    },
+    {
+     "letter": "M20001231",
+     "text": "If you're worried, you'll tend to build in more margin for error."
+    }
+   ]
+  },
+  {
+   "id": "survive",
+   "family": "risk",
+   "label": "Survive the bad days",
+   "rx": "surviv|staying power|six-foot|low points|wiped out|forced (to sell|seller|sellers|selling|liquidation)|sell at the bottom",
+   "say": "Being right on average is not enough if one bad stretch can force you out.",
+   "quotes": [
+    {
+     "letter": "M20061207",
+     "text": "It's not enough to be able to get through on average; you have to be able to survive life's low points."
+    },
+    {
+     "letter": "M20011120",
+     "text": "I often speak of the six-foot-tall man who drowned crossing the stream that was five feet deep on average."
+    },
+    {
+     "letter": "M20001116",
+     "text": "We call them forced sellers, and they provide our best bargains."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "know",
+   "label": "Forecasts aren't worth much",
+   "rx": "forecast|predict|crystal ball|foresee",
+   "say": "His oldest and most repeated position: few people can call the economy or the market, and fewer can do it twice.",
+   "quotes": [
+    {
+     "letter": "M19930215",
+     "text": "This tells me that attempts at market timing are a source of risk, not protection."
+    },
+    {
+     "letter": "M20020531",
+     "text": "Thus predictions are often close to right when nothing changes radically, which is the case most of the time, but they can't be counted on to foretell the important sea changes."
+    },
+    {
+     "letter": "M19930215",
+     "text": "Lastly, real \"sea changes\" are extremely difficult to foretell."
+    }
+   ]
+  },
+  {
+   "id": "dontknow",
+   "family": "know",
+   "label": "Nobody knows",
+   "rx": "don't know|can't know|nobody knows|no one knows|unknowable|uncertaint|unknown",
+   "say": "He files himself in what he calls the \"I don't know\" school, and builds portfolios to match.",
+   "quotes": [
+    {
+     "letter": "M20080919",
+     "text": "Nobody knows the real significance of the recent events in the financial world, or what the future holds."
+    },
+    {
+     "letter": "M20020531",
+     "text": "On the other hand, I and most of the investors with whom I feel an affinity belong to the \"I don't know\" school."
+    },
+    {
+     "letter": "M20120110",
+     "text": "The main thing we can't do is see the future, and particularly the macro future."
+    },
+    {
+     "letter": "M20011120",
+     "text": "All of investing consists of dealing with the future, as I've written before, and the future is something we can't know much about."
+    }
+   ]
+  },
+  {
+   "id": "prob",
+   "family": "know",
+   "label": "Think in probabilities",
+   "rx": "probabilit|range of (possible )?(outcomes|possibilities)|distribution|\\bodds\\b|more things can happen",
+   "say": "The future is a spread of things that might happen. A likely outcome is not a certain one.",
+   "quotes": [
+    {
+     "letter": "M20091110",
+     "text": "Following from the section above, the key is to view the future as a range of possibilities, not a reliable point estimate."
+    },
+    {
+     "letter": "M19981009",
+     "text": "If you are conscious of the difference between a likely outcome and a certain one, you may not want to bet the ranch."
+    },
+    {
+     "letter": "M20140903",
+     "text": "Unlikely things happen - and likely things fail to happen - all the time."
+    }
+   ]
+  },
+  {
+   "id": "luck",
+   "family": "know",
+   "label": "Luck and randomness",
+   "rx": "\\bluck|random|alternative histories|right for the wrong reason|quality of a decision",
+   "say": "A good result does not prove a good decision, and a bad result does not prove a bad one.",
+   "quotes": [
+    {
+     "letter": "M20021111",
+     "text": "A \"lucky idiot\" looks like a skilled investor."
+    },
+    {
+     "letter": "M20200113",
+     "text": "The best and most lasting thing I took away from Grayson's book - and the first thing I remember learning in college - was the observation that you can't tell the quality of a decision from the outcome."
+    },
+    {
+     "letter": "M20030701",
+     "text": "Don't take credit for things that go right for the wrong reason."
+    }
+   ]
+  },
+  {
+   "id": "humility",
+   "family": "know",
+   "label": "Humility",
+   "rx": "humility|humble|overconfiden|hubris|i (could|may|might) be wrong|i don't claim|(i'm|i am) not an? (economist|expert)|i'm no expert",
+   "say": "He says where his knowledge stops, often in the first paragraph.",
+   "quotes": [
+    {
+     "letter": "M20020531",
+     "text": "I think humility is essential, especially concerning the ability to know the future."
+    },
+    {
+     "letter": "M20170110",
+     "text": "I always point out that I'm not an economist or Fed watcher."
+    },
+    {
+     "letter": "M20000501",
+     "text": "I've learned the hard way that it's not easy to be right about the future, as I've been complaining about market excesses for far too long."
+    }
+   ]
+  },
+  {
+   "id": "contrarian",
+   "family": "edge",
+   "label": "Don't follow the crowd",
+   "rx": "contrarian|the crowd|the herd|consensus|conventional wisdom|unconventional|popularity|everyone (knows|believes|agrees|thinks)",
+   "say": "What everyone already believes is already in the price. The gains are where few are looking.",
+   "quotes": [
+    {
+     "letter": "M19940124",
+     "text": "Investing is a popularity contest, and the most dangerous thing is to buy something at the peak of its popularity."
+    },
+    {
+     "letter": "M20030701",
+     "text": "But bear in mind that the most profitable investments are unconventional, and maintaining unconventional positions can be lonely."
+    },
+    {
+     "letter": "M19930215",
+     "text": "Being \"right\" doesn't lead to superior performance if the consensus forecast is also right."
+    }
+   ]
+  },
+  {
+   "id": "better",
+   "family": "edge",
+   "label": "Different and better",
+   "rx": "second[- ]level|different and better|superior (insight|investors?|judgment|skill|results|returns|performance)|above[- ]average|outperform",
+   "say": "Doing what others do gets what others get. To do better you must think differently and also be right.",
+   "quotes": [
+    {
+     "letter": "M20060907",
+     "text": "As I mentioned above, you can't do the same things others do and expect to outperform."
+    },
+    {
+     "letter": "M20220726",
+     "text": "The basic idea behind second-level thinking is easily summarized: In order to outperform, your thinking has to be different and better."
+    },
+    {
+     "letter": "M20140408",
+     "text": "And in the course of trying to be different and better, they have to bear the risk of being different and worse."
+    },
+    {
+     "letter": "M20090109",
+     "text": "In my view, superior investors are the ones who make more money in the good times than they give back in the bad."
+    }
+   ]
+  },
+  {
+   "id": "efficient",
+   "family": "edge",
+   "label": "Markets are hard to beat",
+   "rx": "efficien|\\balpha\\b",
+   "say": "He takes market efficiency seriously, and looks for the corners where it is weakest.",
+   "quotes": [
+    {
+     "letter": "M19940217",
+     "text": "Investments which will make you a great deal of money when things go well but not lose you a lot when things go poorly are very rare, and their existence must presuppose extremely inefficient markets."
+    },
+    {
+     "letter": "M20010711",
+     "text": "Alpha is what's lacking when a market is efficient."
+    },
+    {
+     "letter": "M20010410",
+     "text": "It's not easy to get above-market returns."
+    }
+   ]
+  },
+  {
+   "id": "pricevalue",
+   "family": "edge",
+   "label": "What you pay matters most",
+   "rx": "intrinsic value|price (and|versus|vs\\.?|relative to|to) value|(under|over)(priced|valued|pay|paid)|what you pay|price paid|too high a price|fairly priced|bargain",
+   "say": "No asset is good or bad apart from its price.",
+   "quotes": [
+    {
+     "letter": "M20030701",
+     "text": "It has been demonstrated time and time again that no asset is so good that it can't become a bad investment if bought at too high a price."
+    },
+    {
+     "letter": "M20030701",
+     "text": "And there are few assets so bad that they can't be a good investment when bought cheap enough."
+    },
+    {
+     "letter": "M20020531",
+     "text": "Investment success doesn't come primarily from \"buying good things,\" but rather from \"buying things well\" (and the difference isn't just grammatical)."
+    },
+    {
+     "letter": "M20021111",
+     "text": "In my opinion, superior returns come most dependably from buying things for less than they're worth and benefiting from the movement of price from discount to fair value."
+    }
+   ]
+  },
+  {
+   "id": "patience",
+   "family": "edge",
+   "label": "Patience",
+   "rx": "patien|wait(ing)? for|long run|time horizon|too early|too soon|ahead of (my|our|your) time|hold(ing)? on|sit(ting)? tight",
+   "say": "Being right early feels the same as being wrong, sometimes for years.",
+   "quotes": [
+    {
+     "letter": "M20030701",
+     "text": "The most important thing is patient opportunism."
+    },
+    {
+     "letter": "M20011120",
+     "text": "And for a long time, another of my old standards was proved true: \"being too far ahead of your time is indistinguishable from being wrong.\""
+    },
+    {
+     "letter": "M20010410",
+     "text": "Your time frame does a lot to determine what fluctuations you can survive."
+    }
+   ]
+  },
+  {
+   "id": "stance",
+   "family": "edge",
+   "label": "Aggressive or defensive",
+   "rx": "aggressive(ly|ness)?|defensive(ly|ness)?|\\bcautio(n|us|usly)\\b|offense",
+   "say": "The main decision is how much risk to carry now, given how others are behaving.",
+   "quotes": [
+    {
+     "letter": "M20011004",
+     "text": "Most are always aggressive or always defensive."
+    },
+    {
+     "letter": "M20120110",
+     "text": "Thus I think it's time to balance defense and offense, and to move forward, albeit with caution."
+    },
+    {
+     "letter": "M20110525",
+     "text": "Those of us who calibrate our behavior based on what others are doing should increase watchfulness and, as Buffett suggests, apply rising amounts of prudence."
+    },
+    {
+     "letter": "M20070910",
+     "text": "When others are aggressive, we should be worried, but when others are worried, we can be confident."
+    }
+   ]
+  },
+  {
+   "id": "leverage",
+   "family": "credit",
+   "label": "Leverage cuts both ways",
+   "rx": "leverag|borrowed money|margin call",
+   "say": "Borrowing makes gains and losses bigger. It does not make an investment better.",
+   "quotes": [
+    {
+     "letter": "M20071217",
+     "text": "Leverage magnifies outcomes but doesn't add value."
+    },
+    {
+     "letter": "M20070730",
+     "text": "They learned the hard way that leverage magnifies losses as well as gains."
+    },
+    {
+     "letter": "M19940411",
+     "text": "Volatility + leverage = dynamite."
+    }
+   ]
+  },
+  {
+   "id": "creditcycle",
+   "family": "credit",
+   "label": "The credit cycle",
+   "rx": "credit (cycle|window|crunch|crisis|markets?)|capital markets?|lending standards|covenant|easy money|race to the bottom|too much money",
+   "say": "How freely money is lent swings harder than the economy does, and sets up both the excess and the bargains.",
+   "quotes": [
+    {
+     "letter": "M19981009",
+     "text": "The swings of the credit cycle can overwhelm all other factors."
+    },
+    {
+     "letter": "M19981009",
+     "text": "Look around the next time there's a crisis; you'll probably find a lender."
+    },
+    {
+     "letter": "M20040720",
+     "text": "The behavior of the capital markets is a great indicator of where we stand in terms of psychology and a great contributor to the supply of investment bargains."
+    },
+    {
+     "letter": "M19961125",
+     "text": "There's too much money chasing too few deals."
+    }
+   ]
+  },
+  {
+   "id": "distress",
+   "family": "credit",
+   "label": "Trouble is where the bargains are",
+   "rx": "distress|default|bankrupt",
+   "say": "His career is in the debt of companies others have given up on.",
+   "quotes": [
+    {
+     "letter": "M20030701",
+     "text": "For example, one of the best reasons for the profitability of distressed debt over the years is that there's no such thing as a distressed company everybody loves."
+    },
+    {
+     "letter": "M19970903",
+     "text": "We think no asset is so bad that there's not a price at which it's attractive for purchase, and no asset is so good that it can't be overpriced."
+    }
+   ]
+  },
+  {
+   "id": "liquidity",
+   "family": "credit",
+   "label": "Liquidity comes and goes",
+   "rx": "liquidity|illiquid",
+   "say": "The ability to sell is there when you don't need it and missing when you do.",
+   "quotes": [
+    {
+     "letter": "M20020531",
+     "text": "And remember that it's possible for you to be forced to sell at the bottom - by emotions, competitive pressure or the need for liquidity - turning temporary volatility (the theoretical definition of risk) into very real permanent loss."
+    },
+    {
+     "letter": "M19940411",
+     "text": "One characteristic of many inefficient markets is some measure of illiquidity."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "credit",
+   "label": "Interest rates and the Fed",
+   "rx": "interest rates?|the fed\\b|federal reserve|central bank",
+   "say": "A growing subject after 2008, and the centre of his \"sea change\" memos of 2022 and 2023.",
+   "quotes": [
+    {
+     "letter": "M20040507",
+     "text": "Today's low rates encourage growth and borrowing."
+    },
+    {
+     "letter": "M20170110",
+     "text": "I always point out that I'm not an economist or Fed watcher."
+    }
+   ]
+  },
+  {
+   "id": "incentives",
+   "family": "credit",
+   "label": "Fees and incentives",
+   "rx": "incentive|\\bfees?\\b|carried interest|heads we win",
+   "say": "He looks at who gets paid, and for what, before he looks at the promise.",
+   "quotes": [
+    {
+     "letter": "M20090708",
+     "text": "Instead of alignment, then, incentive compensation must be viewed largely as a \"heads we win; tails you lose\" arrangement."
+    },
+    {
+     "letter": "M19940411",
+     "text": "Thus managers should be entrusted with incentive fee arrangements only if they can truly be counted on to add significant value which is"
+    }
+   ]
+  },
+  {
+   "id": "buffett",
+   "family": "person",
+   "label": "Buffett and Munger",
+   "rx": "buffett|munger|berkshire",
+   "say": "The people he quotes most. He often gives Buffett the last word.",
+   "quotes": [
+    {
+     "letter": "M20261111",
+     "text": "I'm always happy to give Warren the last word."
+    },
+    {
+     "letter": "M20030905",
+     "text": "Buffett's approach, like that of Williams, rewards patience, selectivity and a superior understanding of the underlying process."
+    }
+   ]
+  },
+  {
+   "id": "teachers",
+   "family": "person",
+   "label": "Teachers and borrowed lines",
+   "rx": "galbraith|keynes|graham|taleb|bernstein|klarman|ellis|templeton|twain|yogi|santayana",
+   "say": "Galbraith, Bernstein, Ellis, Taleb, Twain and Yogi Berra turn up again and again, always credited.",
+   "quotes": [
+    {
+     "letter": "M20230912",
+     "text": "Ellis's article \"The Loser's Game\" (The Financial Analysts Journal, July/August 1975) was truly seminal in my development as an investor."
+    },
+    {
+     "letter": "M19930215",
+     "text": "I agree with John Kenneth Galbraith."
+    },
+    {
+     "letter": "M19981009",
+     "text": "I've previously recommended John Kenneth Galbraith's excellent little book, A Short History of Financial Euphoria."
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "family": "person",
+   "label": "Sports and games",
+   "rx": "baseball|tennis|football|basketball|\\bgolf|poker|backgammon|gambl|casino|\\bdice\\b",
+   "say": "Tennis, baseball, poker and backgammon carry a good deal of his teaching about odds and skill.",
+   "quotes": [
+    {
+     "letter": "M20030905",
+     "text": "But the tennis the rest of us play is a \"loser's game,\" with the match going to the player who hits the fewest losers."
+    },
+    {
+     "letter": "M19930215",
+     "text": "In poker, \"scared money never wins.\""
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "Family",
+   "rx": "my (father|mother|dad|mom|son|wife|daughter|parents|kids|grandchildren|grandson|granddaughter)|andrew",
+   "say": "His parents' sayings, and later long exchanges with his son Andrew, are part of the memos.",
+   "quotes": [
+    {
+     "letter": "M19981009",
+     "text": "When I was a kid, my dad used to joke about the habitual gambler who finally heard about a race with only one horse in it."
+    },
+    {
+     "letter": "M20060712",
+     "text": "You pay your money and you take your pick, as my mother used to say."
+    }
+   ]
+  },
+  {
+   "id": "experience",
+   "family": "person",
+   "label": "Learning the hard way",
+   "rx": "in my experience|my experience|experience is what|i (was|have been) wrong|my mistake|i missed|i failed|i should have|i underestimated|learned the hard way|i've learned|i learned|taught me",
+   "say": "He writes about what he got wrong and what it taught him.",
+   "quotes": [
+    {
+     "letter": "M20061207",
+     "text": "Experience is what you got when you didn't get what you wanted."
+    },
+    {
+     "letter": "M20090109",
+     "text": "I missed the fact that it was different not only in degree, but also in kind."
+    }
+   ]
+  },
+  {
+   "id": "simple",
+   "family": "person",
+   "label": "Common sense, not easy",
+   "rx": "common sense|not easy|isn't easy|supposed to be easy|simple but|simplest|adage|old saw|old saying|as the saying",
+   "say": "He prefers old sayings to formulas, and says plainly that none of it is easy to do.",
+   "quotes": [
+    {
+     "letter": "M19970903",
+     "text": "We feel the simplest adages remain the best, and few are better than \"what the wise man does in the beginning, the fool does in the end.\""
+    },
+    {
+     "letter": "M20090708",
+     "text": "I've often argued that the key to successful investing lies in subjective judgments made by experienced, insightful professionals, not machinable processes, decision rules and algorithms."
+    },
+    {
+     "letter": "M20170726",
+     "text": "As I tell it, after ten years without a single response, that one made my memo writing an overnight success."
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "family": "world",
+   "label": "Politics, taxes and deficits",
+   "rx": "politic|congress|election|\\btax(es|ation)?\\b|deficit|tariff",
+   "say": "A larger subject since 2010, usually framed as economics that politics cannot repeal.",
+   "quotes": [
+    {
+     "letter": "M20160817",
+     "text": "But we generally pull together to work for the collective good when the incentives are aligned properly."
+    },
+    {
+     "letter": "M20011004",
+     "text": "Deficits put more money into the economy than they take out in taxes."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "world",
+   "label": "Inflation",
+   "rx": "inflation",
+   "say": "Mostly in the background until 2021.",
+   "quotes": [
+    {
+     "letter": "M20160526",
+     "text": "Inflation is a mysterious (and, I think, largely psychological) phenomenon."
+    },
+    {
+     "letter": "M20190726",
+     "text": "While some inflation is a good thing, too much isn't."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "family": "world",
+   "label": "New technology",
+   "rx": "internet|technolog|\\bAI\\b|artificial intelligence|crypto|bitcoin",
+   "say": "From the internet in 1999 to artificial intelligence now, he asks the same question: what is already in the price?",
+   "quotes": [
+    {
+     "letter": "M20000102",
+     "text": "In a striking parallel, the Internet-commerce revolution is also changing lives."
+    },
+    {
+     "letter": "M20261111",
+     "text": "Should we invest in artificial intelligence, and can we do so intelligently?"
+    }
+   ]
+  }
+ ]
+}
