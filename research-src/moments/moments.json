@@ -73,6 +73,81 @@
    "name": "Warren Buffett",
    "page": "buffett-themes.html",
    "corpus": "~/marketmoods-buffett/study2"
+  },
+  "hawkins-letters": {
+   "name": "Mason Hawkins and Staley Cates",
+   "page": "hawkins-letters.html",
+   "corpus": "~/marketmoods-studies/hawkins-letters"
+  },
+  "miller-letters": {
+   "name": "Bill Miller",
+   "page": "miller-letters.html",
+   "corpus": "~/marketmoods-studies/miller-letters"
+  },
+  "bezos-letters": {
+   "name": "Jeff Bezos",
+   "page": "bezos-letters.html",
+   "corpus": "~/marketmoods-studies/bezos-letters"
+  },
+  "bogle-speeches": {
+   "name": "John Bogle",
+   "page": "bogle-speeches.html",
+   "corpus": "~/marketmoods-studies/bogle-speeches"
+  },
+  "romick-commentary": {
+   "name": "Steven Romick",
+   "page": "romick-commentary.html",
+   "corpus": "~/marketmoods-studies/romick-commentary"
+  },
+  "gayner-letters": {
+   "name": "Tom Gayner",
+   "page": "gayner-letters.html",
+   "corpus": "~/marketmoods-studies/gayner-letters"
+  },
+  "hussman-comments": {
+   "name": "John Hussman",
+   "page": "hussman-comments.html",
+   "corpus": "~/marketmoods-studies/hussman-comments"
+  },
+  "dimon-letters": {
+   "name": "Jamie Dimon",
+   "page": "dimon-letters.html",
+   "corpus": "~/marketmoods-studies/dimon-letters"
+  },
+  "damodaran-blog": {
+   "name": "Aswath Damodaran",
+   "page": "damodaran-blog.html",
+   "corpus": "~/marketmoods-studies/damodaran-blog"
+  },
+  "akre-letters": {
+   "name": "Chuck Akre",
+   "page": "akre-letters.html",
+   "corpus": "~/marketmoods-studies/akre-letters"
+  },
+  "leonard-letters": {
+   "name": "Mark Leonard",
+   "page": "leonard-letters.html",
+   "corpus": "~/marketmoods-studies/leonard-letters"
+  },
+  "sleep-letters": {
+   "name": "Nick Sleep",
+   "page": "sleep-letters.html",
+   "corpus": "~/marketmoods-studies/sleep-letters"
+  },
+  "smith-letters": {
+   "name": "Terry Smith",
+   "page": "smith-letters.html",
+   "corpus": "~/marketmoods-studies/smith-letters"
+  },
+  "loeb-letters": {
+   "name": "Dan Loeb",
+   "page": "loeb-letters.html",
+   "corpus": "~/marketmoods-studies/loeb-letters"
+  },
+  "baron-letters": {
+   "name": "Ron Baron",
+   "page": "baron-letters.html",
+   "corpus": "~/marketmoods-studies/baron-letters"
   }
  },
  "events": [
@@ -198,6 +273,38 @@
      ]
     },
     {
+     "slug": "hawkins-letters",
+     "first": "1999-07-22",
+     "cards": [
+      {
+       "id": "L19990722a",
+       "sort": "1999-07-22",
+       "title": "Letter to shareholders, July 1999 (semi-annual report)",
+       "date_text": "letter dated 22 July 1999 (SEC filing date; printed day not confirmed)",
+       "exact": false,
+       "src": "https://www.sec.gov/Archives/edgar/data/806636/000095014499009055/0000950144-99-009055.txt",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "How should we react to this unprecedented market environment? The risk of losing significant capital is high if you own the market or if you own companies with no margin of safety between their prices and their values."
+       ]
+      },
+      {
+       "id": "L20000425a",
+       "sort": "2000-04-25",
+       "title": "Letter to shareholders, April 2000 (quarterly letter)",
+       "date_text": "letter dated 25 April 2000 (SEC filing date; printed day not confirmed)",
+       "exact": false,
+       "src": "https://www.sec.gov/Archives/edgar/data/806636/000095014400005445/0000950144-00-005445.txt",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The contrast in today's market is more extreme. The top 20% of the S&P 500 sells for over 70X earnings, and the lower 80% sells for a P/E of less than 15. Today's \"Nifty Fifty\" equivalents are Internet related and biotech businesses."
+       ]
+      }
+     ]
+    },
+    {
      "slug": "marks-memos",
      "first": "2000-01-02",
      "cards": [
@@ -262,6 +369,39 @@
      ]
     },
     {
+     "slug": "miller-letters",
+     "first": "2000-04-14",
+     "cards": [
+      {
+       "id": "M20000414",
+       "sort": "2000-04-14",
+       "title": "Value Trust comments, first quarter 2000",
+       "date_text": "signed 14 April 2000",
+       "exact": true,
+       "src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-00-000538.txt",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "On March 10, the clamor for \"new economy\" technology reached its peak, with the NASDAQ up 24% year-to-date, while the Dow was down 14%. For the 12 months ending that day, the Dow was up 3.16% with dividends reinvested, versus 110% for the NASDAQ. The frenzy has been such that more than 100% of the net flows into equity funds this year have gone into technology-sensitive growth funds; value- oriented funds have experienced redemptions.",
+        "One month later, the picture is much different. The NASDAQ is down 14% for the year, and is down 31% from the peak reached on March 10."
+       ]
+      },
+      {
+       "id": "M20010423",
+       "sort": "2001-04-23",
+       "title": "Value Trust comments, first quarter 2001",
+       "date_text": "signed 23 April 2001",
+       "exact": true,
+       "src": "https://www.sec.gov/Archives/edgar/data/357235/000095013301500954/w46674n-30d.txt",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "After more than a decade of the greatest technological change in history, after years of technology-driven productivity growth, after a period that has seen companies such as Microsoft, Cisco, and EMC become major members of the S&P 500, after all this, the Old Economy Dow has outperformed the tech-driven New Economy NASDAQ. We think this shift to non-tech reached extreme levels in late March and early April, and believe that good values have again begun to appear in the technology sector."
+       ]
+      }
+     ]
+    },
+    {
      "slug": "grantham-letters",
      "first": "2000-04-30",
      "cards": [
@@ -289,6 +429,78 @@
        "kind": "written",
        "quotes": [
         "Standards notoriously slip in great speculative bubbles and, having lived through the greatest bubble of the 20th and perhaps 19th century as well, it is not surprising that standards really seriously declined."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "bezos-letters",
+     "first": "2000-12-31",
+     "cards": [
+      {
+       "id": "L20001231",
+       "sort": "2000-12-31",
+       "title": "Letter to shareholders for 2000",
+       "date_text": "letter for the year ended 31 December 2000",
+       "exact": false,
+       "src": "https://www.sec.gov/Archives/edgar/data/1018724/000103221001500339/0001032210-01-500339-index.htm",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "We made these investments because we knew we wouldn't ourselves be entering these particular categories any time soon, and we believed passionately in the \"land rush\" metaphor for the Internet. Indeed, that metaphor was an extraordinarily useful decision aid for several years starting in 1994, but we now believe its usefulness largely faded away over the last couple of years. In retrospect, we significantly underestimated how much time would be available to enter these categories and underestimated how difficult it would be for single- category e-commerce companies to achieve the scale necessary to succeed.",
+        "But when the capital markets closed the door on financing Internet companies, these companies simply had no choice but to close their doors. As painful as that was, the alternative-- investing more of our own capital in these companies to keep them afloat--would have been an even bigger mistake."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "bogle-speeches",
+     "first": "2001-02-15",
+     "cards": [
+      {
+       "id": "B20010215",
+       "sort": "2001-02-15",
+       "title": "The Stock Market Universe: Stars, Comets, and the Sun",
+       "date_text": "speech of 15 February 2001",
+       "exact": true,
+       "src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20010215.html",
+       "src_is_index": false,
+       "kind": "spoken",
+       "quotes": [
+        "When the NASDAQ bubble at long last burst, with Internet stocks leading the way down and technology stocks not far behind, we who make investing our profession received a healthy reminder of our fallibility."
+       ]
+      },
+      {
+       "id": "B20010416",
+       "sort": "2001-04-16",
+       "title": "A Tale of Two Cities",
+       "date_text": "speech of 16 April 2001",
+       "exact": true,
+       "src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20010416.html",
+       "src_is_index": false,
+       "kind": "spoken",
+       "quotes": [
+        "It is hardly necessary to draw a chart showing the parabolic arc that reflected this explosion in the prices of NASDAQ stocks to draw the obvious conclusion: We were experiencing a bubble of historic proportions."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "romick-commentary",
+     "first": "2001-03-31",
+     "cards": [
+      {
+       "id": "S20010331",
+       "sort": "2001-03-31",
+       "title": "Crescent shareholder letter, March 2001",
+       "date_text": "shareholder letter of March 2001 (filing date 31 March 2001; printed day not confirmed)",
+       "exact": false,
+       "src": "https://www.sec.gov/Archives/edgar/data/924727/000092701601501213/dn30d.txt",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "We suggested in our December 1999 letter that the valuations for many of the internet and other technology companies were dangerously overpriced and that \"the investing landscape will be littered with investors who have incurred a permanent loss of capital.\" If anything, we were probably too conservative in our assessment.",
+        "We refused to deviate from our dogmatic, value-hewn investing path even through the insanity of the rapid Nasdaq rise. We wish to own what is inexpensive today, not what might be so years from now."
        ]
       }
      ]
@@ -342,6 +554,41 @@
    "window": "Aug 2007 to Jun 2009",
    "fact": "Losses on US mortgage-related securities spread through the financial system from 2007, Lehman Brothers filed for bankruptcy on 15 September 2008, and US shares reached a low in March 2009.",
    "people": [
+    {
+     "slug": "gayner-letters",
+     "first": "2007-12-31",
+     "cards": [
+      {
+       "id": "L20071231",
+       "sort": "2007-12-31",
+       "title": "Letter to shareholders (annual report for 2007)",
+       "date_text": "letter for the year ended 31 December 2007",
+       "exact": false,
+       "src": "https://s202.q4cdn.com/749045284/files/doc_financials/2007/2007AR.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Additionally, we retain our long-term confidence in the world's financial system which is predicated on the vast majority of debtors paying their debts. Without that behavior the system collapses. The financial system is the central nervous system of our modern world.",
+        "Consequently, we expect that normalcy will return as the current episode of irresponsible lending practices and unwise securities market behaviors gets digested by the overall system. Lenders are already more prudent and securities buyers are more chastened than during the boom times."
+       ],
+       "cosigned": "Tom Gayner, with Alan Kirshner, Tony Markel, Steve Markel, Richie Whitt and Paul Springman"
+      },
+      {
+       "id": "L20081231",
+       "sort": "2008-12-31",
+       "title": "Letter to shareholders (annual report for 2008)",
+       "date_text": "letter for the year ended 31 December 2008",
+       "exact": false,
+       "src": "https://s202.q4cdn.com/749045284/files/doc_financials/2008/2008AR-C11D1056-235D-4D08-BD4F-7674DB29ECFF_2008Annual309.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "In retrospect, pure unadulterated panic would have been the best investment approach to take in 2008. Prospectively, while we are sure that a year will come along where panic looks good again, we don't think it is a reliable setting for the North Star on our investment compass."
+       ],
+       "cosigned": "Tom Gayner, with Alan Kirshner, Tony Markel, Steve Markel, Richie Whitt and Paul Springman"
+      }
+     ]
+    },
     {
      "slug": "soros-essays",
      "first": "2008-01-22",
@@ -407,6 +654,26 @@
      ]
     },
     {
+     "slug": "hussman-comments",
+     "first": "2008-02-03",
+     "cards": [
+      {
+       "id": "H20080203",
+       "sort": "2008-02-03",
+       "title": "A Writeoff Recession and a Dollar Crisis",
+       "date_text": "3 February 2008",
+       "exact": true,
+       "src": "https://hussmanfunds.com/wmc/wmc080203.htm",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Rather, the current economic downturn is likely to focus its damage on asset prices - the U.S. dollar, home values, low and mid-quality debt, and equity prices (largely through the combination of narrowing profit margins and lower valuations). In short, I expect that we are in the process of what might be called a \"writeoff recession,\" where significant amounts of asset value and perceived wealth will ultimately be written off.",
+        "Financial companies can't write this off yet, because the losses have not yet emerged, and it is impossible yet to know which particular debts will fail. It is incorrect and unrealistic to believe that financial companies can simply \"come clean\" and put all of this behind them."
+       ]
+      }
+     ]
+    },
+    {
      "slug": "watsa-letters",
      "first": "2008-03-07",
      "cards": [
@@ -434,6 +701,58 @@
        "kind": "written",
        "quotes": [
         "We think this recession is going to be long and deep and the only comparable data points are the debt deflation that the U.S. experienced in the 1930s and Japan experienced from 1989 to the present time."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dimon-letters",
+     "first": "2008-03-10",
+     "cards": [
+      {
+       "id": "L20080310",
+       "sort": "2008-03-10",
+       "title": "Letter to shareholders",
+       "date_text": "signed 10 March 2008",
+       "exact": true,
+       "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2007AR-LettertoShareholders.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "As these conditions worsen, the possibility of a deep recession increases. As the specter of a recession weighs more heavily on the normal functioning of capital markets, so too does the fear about the possibility of a recession."
+       ]
+      },
+      {
+       "id": "L20090323",
+       "sort": "2009-03-23",
+       "title": "Letter to shareholders",
+       "date_text": "signed 23 March 2009",
+       "exact": true,
+       "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2008-AR-Letter-to-shareholders.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "After Lehman's collapse, the global financial system went into cardiac arrest. There is much debate over whether Lehman's crash caused it - but looking back, I believe the cumulative trauma of all the aforementioned events and some large flaws in the financial system are what caused the meltdown. If it hadn't been Lehman, something else would have been the straw that broke the camel's back.",
+        "The modern financial world has had its first major financial crisis. So far, many major actors are gone: many of the mortgage brokers, numerous hedge funds, Wachovia, WaMu, Bear Stearns, Lehman and many others. Some of the survivors are struggling, particularly as we face a truly global, massive recession - and it still is not over."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "miller-letters",
+     "first": "2008-05-07",
+     "cards": [
+      {
+       "id": "M20080507",
+       "sort": "2008-05-07",
+       "title": "Value Trust comments, first quarter 2008",
+       "date_text": "signed 7 May 2008",
+       "exact": true,
+       "src": "https://www.sec.gov/Archives/edgar/data/357235/000119312508129538/dncsr.htm",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The financial crisis took a renewed turn for the worse in the December 2007 and March 2008 quarters, as credit spreads on a broad range of fixed-income instruments widened substantially, subprime mortgage delinquency and default rates spiked up, and massive asset write-downs were recorded by a wide range of financial institutions. As the housing market continued to deteriorate and losses on Wall Street mounted, the financial crisis moved from Wall Street to Main Street."
        ]
       }
      ]
@@ -479,6 +798,118 @@
        "kind": "written",
        "quotes": [
         "We have woven such a tangled financial mess with subprime mortgages wrapped in complex bonds and derivatives, pumped up with leverage, and then globalized to the far corners of the earth that, much as we want to think this will soon be over, that is highly unlikely."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "damodaran-blog",
+     "first": "2008-09-26",
+     "cards": [
+      {
+       "id": "D20080926",
+       "sort": "2008-09-26",
+       "title": "I. What happened?",
+       "date_text": "26 September 2008",
+       "exact": true,
+       "src": "https://aswathdamodaran.blogspot.com/2008/09/i-what-happened.html",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The recognition that this is as much a liquidity problem as a valuation problem comes to the Treasury and the Fed. The Paulson bailout is a liquidity plan, where the illiquid securities will be taken off the books of financial service firms, and held by the Federal Government, the only institution that can create its own liquidity (nice to control those printing presses).",
+        "I am hoping that the next phase is a happier one but we are watching financial history get written as we speak!"
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "bogle-speeches",
+     "first": "2008-10-14",
+     "cards": [
+      {
+       "id": "B20081014",
+       "sort": "2008-10-14",
+       "title": "Economics, Politics, and the Financial Markets",
+       "date_text": "speech of 14 October 2008",
+       "exact": true,
+       "src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20081014.html",
+       "src_is_index": false,
+       "kind": "spoken",
+       "quotes": [
+        "Better, I suppose, that I should speak to you after a 900-point rally in the Dow Jones average than speak to you just a few days ago, after a precipitous seven day decline of 2400 points, the culmination of a 40 percent decline from last October's high.",
+        "The financial crisis, which took a decade or more to reach full fruition, has now spread into the real economy of business and commerce, of consumers and families."
+       ]
+      },
+      {
+       "id": "B20090212",
+       "sort": "2009-02-12",
+       "title": "Fixing a Broken Financial System",
+       "date_text": "speech of 12 February 2009",
+       "exact": true,
+       "src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20090212.html",
+       "src_is_index": false,
+       "kind": "spoken",
+       "quotes": [
+        "I'd guess, although I have neither great insight nor economic expertise, that it might take a year and a half to two years before the recession slows and business activity turns upward. It took a long time to create this economic crisis, and it will take a long time to fight our way out of it."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "romick-commentary",
+     "first": "2008-10-14",
+     "cards": [
+      {
+       "id": "S20081014",
+       "sort": "2008-10-14",
+       "title": "Crescent shareholder letter, October 2008",
+       "date_text": "shareholder letter of October 2008 (filing date 14 October 2008; printed day not confirmed)",
+       "exact": false,
+       "src": "https://www.sec.gov/Archives/edgar/data/924727/000110465908072270/a08-23793_1ncsrs.htm",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Readers of our past commentaries should not be surprised that a once-in-a-generation financial crisis is upon us.",
+        "We did not know when this crisis would hit, no better than we knew when the internet bubble would burst. It is one thing to understand an accident is going to happen, but something else to determine its timing."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "akre-letters",
+     "first": "2009-01-07",
+     "cards": [
+      {
+       "id": "F20090107",
+       "sort": "2009-01-07",
+       "title": "FBR Small Cap / Focus Fund, annual report management overview",
+       "date_text": "annual report overview, SEC filing of 7 January 2009 (filing date, not a printed day)",
+       "exact": false,
+       "src": "https://www.sec.gov/Archives/edgar/data/1277946/000120928609000006/e68047.htm",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "We admittedly did not appreciate how a large asset and credit bubble could affect businesses seemingly unrelated to the proximate causes of the bubbles. In some cases, we believe we got the business analysis right and the macroeconomic analysis wrong. Merely by being invested in the stock market we experienced a massive meltdown in value due to the seize-up of the entire financial system.",
+        "Years of prosperity have led to excesses in the economy, and for years many consumers and businesses alike have used easy credit to spend beyond their means. It is likely to take years for these excesses to be absorbed in our financial system, and as we have already experienced in the stock market, the process of reconciliation will continue to produce distress in many parts of the economy."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "hawkins-letters",
+     "first": "2009-02-20",
+     "cards": [
+      {
+       "id": "L20090220a",
+       "sort": "2009-02-20",
+       "title": "Letter to shareholders, February 2009 (annual report)",
+       "date_text": "letter dated 20 February 2009 (SEC filing date; printed day not confirmed)",
+       "exact": false,
+       "src": "https://www.sec.gov/Archives/edgar/data/806636/000095014409001476/0000950144-09-001476.txt",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "We correctly anticipated an economic slowdown, but we missed the depth and breadth of this global recession. As we reviewed the Longleaf portfolios a year ago, we thought that a mild recession would do minimal or no damage given the competitive entrenchment and financial strength of most holdings. The complete evaporation of credit that halted consumer and corporate spending took us and most of the world by surprise and drove down our appraisals an average 15%."
        ]
       }
      ]
@@ -537,6 +968,25 @@
        "kind": "written",
        "quotes": [
         "As this crisis climaxes, formerly reasonable people will start to predict the end of the world, armed with plenty of terrifying and accurate data that will serve to reinforce the wisdom of your caution."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "leonard-letters",
+     "first": "2009-05-06",
+     "cards": [
+      {
+       "id": "L20090506",
+       "sort": "2009-05-06",
+       "title": "Q1 2009 letter to shareholders",
+       "date_text": "signed 6 May 2009",
+       "exact": true,
+       "src": "https://www.csisoftware.com/investor-relations/",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "Many owner-managers of healthy businesses seem to be waiting out the recession before selling, but I had expected some of the leveraged transactions of the last few years to come unraveled. To date, we have seen very few distressed asset sales."
        ]
       }
      ]
@@ -616,6 +1066,38 @@
      ]
     },
     {
+     "slug": "hawkins-letters",
+     "first": "2010-08-18",
+     "cards": [
+      {
+       "id": "L20100818a",
+       "sort": "2010-08-18",
+       "title": "Letter to shareholders, August 2010 (semi-annual report)",
+       "date_text": "letter dated 18 August 2010 (SEC filing date; printed day not confirmed)",
+       "exact": false,
+       "src": "https://www.sec.gov/Archives/edgar/data/806636/000095012310078801/0000950123-10-078801.txt",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "This trend began overseas as fear of the Greek debt crisis weighed on much of Europe, and a healthy cooling of Asian growth pushed down many of those markets."
+       ]
+      },
+      {
+       "id": "L20110208a",
+       "sort": "2011-02-08",
+       "title": "Letter to shareholders, February 2011 (annual report)",
+       "date_text": "8 February 2011",
+       "exact": true,
+       "src": "https://www.sec.gov/Archives/edgar/data/806636/000095012311015147/0000950123-11-015147.txt",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "When European sovereign debt concerns scared investors in the spring, prices declined in most markets and created buying opportunities. Optimism returned in September, and stocks began their rally to year-end."
+       ]
+      }
+     ]
+    },
+    {
      "slug": "watsa-letters",
      "first": "2011-03-04",
      "cards": [
@@ -643,6 +1125,57 @@
        "kind": "written",
        "quotes": [
         "Today, while we think this is very unlikely, there is the possibility of the Euro breaking apart, with disastrous consequences to the world economy."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dimon-letters",
+     "first": "2011-04-04",
+     "cards": [
+      {
+       "id": "L20110404",
+       "sort": "2011-04-04",
+       "title": "Letter to shareholders",
+       "date_text": "signed 4 April 2011",
+       "exact": true,
+       "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/2010-JPMC-AR-letter.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "When the sovereign crisis started, JPMorgan Chase's gross exposures to Greece, Ireland, Portugal, Spain and Italy totaled approximately $40 billion - but net of collateral and hedges, our real exposures were approximately $20 billion. We did not run or panic - we stayed the course."
+       ]
+      },
+      {
+       "id": "L20120330",
+       "sort": "2012-03-30",
+       "title": "Letter to shareholders",
+       "date_text": "signed 30 March 2012",
+       "exact": true,
+       "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/JPMC-2011-annual-report-letter.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "And there is little question in my mind that credit contracted globally (particularly in Europe) as a response. Some analysts estimate that even after the European Central Bank's special three-year lending facility to banks, European banks will need to shed another $3 trillion in assets in the next few years, and that's assuming that banks don't try to meet their new Basel III guidelines ahead of time. This can't possibly help the recovery of an already weakened Europe."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "akre-letters",
+     "first": "2011-06-30",
+     "cards": [
+      {
+       "id": "Q20110630",
+       "sort": "2011-06-30",
+       "title": "Quarterly commentary, second quarter 2011",
+       "date_text": "letter for the quarter ended 30 June 2011",
+       "exact": false,
+       "src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Perhaps even greater troubles are brewing abroad. Serious fragilities in the European and Chinese banking and monetary systems are coming to light. Every major economy of the world, including our own, is facing down the uncomfortable prospect of \"austerity.\" Nearly everywhere, the ability of monetary authorities to maintain a stable value of paper currency is in question."
        ]
       }
      ]
@@ -712,6 +1245,103 @@
      ]
     },
     {
+     "slug": "hussman-comments",
+     "first": "2011-11-21",
+     "cards": [
+      {
+       "id": "H20111121",
+       "sort": "2011-11-21",
+       "title": "Why the ECB Won’t (and Shouldn’t) Just Print",
+       "date_text": "21 November 2011",
+       "exact": true,
+       "src": "https://hussmanfunds.com/wmc/wmc111121.htm",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "For my part, I am convinced that a move to buy distressed European debt by creating euros would be seen as permanent money creation, and that far from seeing any safe-haven demand for euros, we would instead see a flight from the euro. As a result, European inflation would predictably accelerate.",
+        "The bottom line is this, the call for massive ECB purchases of distressed European sovereign debt is not simply a call for a liquidity-providing intervention, but is an attempt to address a solvency issue. Liquidity issues can often be addressed through temporary increases in the stock of money, but to address solvency issues, you have to print permanent money."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "gayner-letters",
+     "first": "2011-12-31",
+     "cards": [
+      {
+       "id": "L20111231",
+       "sort": "2011-12-31",
+       "title": "Letter to shareholders (annual report for 2011)",
+       "date_text": "letter for the year ended 31 December 2011",
+       "exact": false,
+       "src": "https://s202.q4cdn.com/749045284/files/doc_financials/2011/2011AR.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Financial markets also remained unsettled in 2011, still reverberating with aftershocks from the financial crisis of 2008. It was impossible to turn on a computer or see any news coverage that didn't include daily, throbbing reports of European debt and currency issues, unemployment problems, housing and mortgage market weaknesses or various and sundry other financial market problems."
+       ],
+       "cosigned": "Tom Gayner, with Alan Kirshner, Tony Markel, Steve Markel, Richie Whitt and Mike Crowley"
+      }
+     ]
+    },
+    {
+     "slug": "sleep-letters",
+     "first": "2011-12-31",
+     "cards": [
+      {
+       "id": "S20111231",
+       "sort": "2011-12-31",
+       "title": "Annual Letter, December 2011",
+       "date_text": "letter for the year ended 31 December 2011",
+       "exact": false,
+       "src": "https://igyfoundation.org.uk/nomad-partnership-letters/",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "This is conjecture, of course, but we mention this to illustrate that the long-term risks our companies face are not those that dominate the newspapers and headlines today (credit crises, housing crises, budget crises, Euro crises and so on) but those events that could prevent them from reaching their potential. It is these risks that Zak and I try to identify and understand."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "smith-letters",
+     "first": "2012-01-11",
+     "cards": [
+      {
+       "id": "S20120111",
+       "sort": "2012-01-11",
+       "title": "Annual letter to owners for 2011",
+       "date_text": "11 January 2012",
+       "exact": true,
+       "src": "https://www.fundsmith.co.uk/media/khugzwcd/annual-letter-to-shareholders-2011-pdf.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "It was achieved against the background of a year in which it gradually dawned on many people that the financial crisis of 2008-09 had not been solved but had rather been transformed into a sovereign debt crisis: if 2008 was the year in which governments saved banks, 2011 was the year in which the main question which emerged was who would save the governments."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "romick-commentary",
+     "first": "2012-01-18",
+     "cards": [
+      {
+       "id": "S20120118",
+       "sort": "2012-01-18",
+       "title": "Crescent shareholder letter, January 2012",
+       "date_text": "shareholder letter of January 2012 (filing date 18 January 2012; printed day not confirmed)",
+       "exact": false,
+       "src": "https://www.sec.gov/Archives/edgar/data/924727/000110465912010791/a12-2780_2ncsr.htm",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "If it wasn't for Europe's difficulties, the markets would be a lot better. But that's like saying, \"If I could bat .400 against major league pitchers, I could play for the Dodgers.\" A fractured Eurozone continues to stifle growth, not just in the underlying domestic economies, but in those of their trading partners as well."
+       ]
+      }
+     ]
+    },
+    {
      "slug": "rochon-letters",
      "first": "2012-01-31",
      "cards": [
@@ -741,6 +1371,25 @@
    "fact": "As the coronavirus spread in early 2020, governments closed businesses and limited travel, and US shares fell sharply from 19 February to a low on 23 March 2020.",
    "people": [
     {
+     "slug": "hussman-comments",
+     "first": "2020-02-25",
+     "cards": [
+      {
+       "id": "H20200225",
+       "sort": "2020-02-25",
+       "title": "Make Good Choices!",
+       "date_text": "25 February 2020",
+       "exact": true,
+       "src": "https://www.hussmanfunds.com/comment/mc200225/",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "Apart from counting the novel coronavirus as one of the many factors that could prompt an episode of risk-aversion, I prefer to avoid discussing the financial aspects of a public-health crisis. Suffice it to say that market valuations are extreme and risk-premiums are more compressed than at any other point in U.S. history. It's misguided to imagine that the extraordinary full-cycle market risk that is already baked in the cake would somehow go away if coronavirus was to abate (which is my hope)."
+       ]
+      }
+     ]
+    },
+    {
      "slug": "marks-memos",
      "first": "2020-03-31",
      "cards": [
@@ -768,6 +1417,25 @@
        "kind": "written",
        "quotes": [
         "In mid-February, developments regarding the coronavirus pandemic and the lockdown implemented to fight it began to hammer the markets."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dimon-letters",
+     "first": "2020-04-06",
+     "cards": [
+      {
+       "id": "L20200406",
+       "sort": "2020-04-06",
+       "title": "Letter to shareholders",
+       "date_text": "signed 6 April 2020",
+       "exact": true,
+       "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/ceo-letter-to-shareholders-2019.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "However, right now, as we deal with the spiraling effects of this pandemic, I want to focus on what we as a bank can do to remain strong, resilient and well-positioned to support our colleagues, clients, customers and communities across the globe."
        ]
       }
      ]
@@ -821,6 +1489,58 @@
        "quotes": [
         "The coronavirus and climate change are threatening not only people's lives but the survival of our civilization."
        ]
+      }
+     ]
+    },
+    {
+     "slug": "damodaran-blog",
+     "first": "2020-05-13",
+     "cards": [
+      {
+       "id": "D20200513",
+       "sort": "2020-05-13",
+       "title": "A Viral Market Update VIII: A Crisis Test",
+       "date_text": "13 May 2020",
+       "exact": true,
+       "src": "https://aswathdamodaran.blogspot.com/2020/05/a-viral-market-update-viii-crisis-test.html",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "In the weeks since my first update on the crisis on February 26, 2020, the markets have been on a roller coaster ride, as equity markets around the world collectively lost $30 trillion in market cap between February 14, 2020 and March 20, 2020, and then clawed back more than half of the loss in the following month."
+       ]
+      },
+      {
+       "id": "D20200723",
+       "sort": "2020-07-23",
+       "title": "A Viral Market Update XII: The Resilience of Private Risk Capital",
+       "date_text": "23 July 2020",
+       "exact": true,
+       "src": "https://aswathdamodaran.blogspot.com/2020/07/a-viral-market-update-xii-resilience-of.html",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "As I have noted in prior posts, this has been an unusual crisis, in terms of sequencing. Unlike prior crises, where market meltdowns came first and the economic damage followed, in this one, the economic shutdown, precipitated by the virus, came when markets were at all-time highs and risk capital was widely accessible."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "akre-letters",
+     "first": "2020-06-30",
+     "cards": [
+      {
+       "id": "Q20200630",
+       "sort": "2020-06-30",
+       "title": "Quarterly commentary, second quarter 2020",
+       "date_text": "letter for the quarter ended 30 June 2020",
+       "exact": false,
+       "src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The year 2020 should (but will not) dispel any faith still remaining in market forecasts. Who predicted the coronavirus? Or, having successfully predicted the arrival of the coronavirus in early 2020, what would have been your forecast for the stock market this year?"
+       ],
+       "cosigned": "Chuck Akre, John Neff and Chris Cerrone (signed \"Chuck, John & Chris\")"
       }
      ]
     },
@@ -884,6 +1604,44 @@
      ]
     },
     {
+     "slug": "romick-commentary",
+     "first": "2020-07-30",
+     "cards": [
+      {
+       "id": "S20200730",
+       "sort": "2020-07-30",
+       "title": "Crescent shareholder letter, July 2020",
+       "date_text": "shareholder letter of July 2020 (filing date 30 July 2020; printed day not confirmed)",
+       "exact": false,
+       "src": "https://www.sec.gov/Archives/edgar/data/924727/000110465920102506/tm2024140-1_ncsrs.htm",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The pandemic has brought the global economy to its knees. How long it will take the economy to reopen and what the world might look like when the economy does revive remains in question."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "loeb-letters",
+     "first": "2020-08-06",
+     "cards": [
+      {
+       "id": "L20200806",
+       "sort": "2020-08-06",
+       "title": "Second Quarter 2020 Investor Letter",
+       "date_text": "investor letter of 6 August 2020 (date from the fund's site; not printed in the letter)",
+       "exact": false,
+       "src": "https://assets.thirdpointlimited.com/f/166217/x/4b1573696f/third-point-q2-2020-investor-letter-tpoi.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The market's recovery has been more fragile than it appears, led by a few pandemic \"winners\" urged on by Fed policy, which flooded the market with capital and led to historically low interest rates, ongoing fiscal stimulus, and expectations of a vaccine by year-end."
+       ]
+      }
+     ]
+    },
+    {
      "slug": "grantham-letters",
      "first": "2020-10-30",
      "cards": [
@@ -927,6 +1685,38 @@
        "kind": "written",
        "quotes": [
         "It should be noted, however, that the usual side effect of inflation, namely a probable increase in interest rates, has not yet had an effect on the economy and on interest expenses borne by companies."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "loeb-letters",
+     "first": "2022-02-16",
+     "cards": [
+      {
+       "id": "L20220216",
+       "sort": "2022-02-16",
+       "title": "Fourth Quarter 2021 Investor Letter",
+       "date_text": "investor letter of 16 February 2022 (date from the fund's site; not printed in the letter)",
+       "exact": false,
+       "src": "https://assets.thirdpointlimited.com/f/166217/x/99d27b9a38/third-point-q4-2021-investor-letter-tpil.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The year had just started when markets panicked that the Fed was behind the curve on price control, perhaps reflecting a potential policy error that could lead to a recession (e.g. yield curve flattening). This is premature in our view; we expect the Fed to be flexible and data dependent."
+       ]
+      },
+      {
+       "id": "L20220817",
+       "sort": "2022-08-17",
+       "title": "Second Quarter 2022 Investor Letter",
+       "date_text": "investor letter of 17 August 2022 (date from the fund's site; not printed in the letter)",
+       "exact": false,
+       "src": "https://assets.thirdpointlimited.com/f/166217/x/af4405b946/third-point-q2-2022-investor-letter-tpil.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "It has been safe to assume, especially since the GFC, that the Fed would quickly ride to the rescue if volatility rose too much. Here, for the first time in decades, inflation is the paramount priority and the Fed \"put\" is far out of the money."
        ]
       }
      ]
@@ -998,6 +1788,44 @@
        "kind": "written",
        "quotes": [
         "The focus should be on interest rates/inflation and the Fed's somewhat Volckerian intention to contain it."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "damodaran-blog",
+     "first": "2022-03-19",
+     "cards": [
+      {
+       "id": "D20220319",
+       "sort": "2022-03-19",
+       "title": "Russia in Ukraine: Let Loose the Dogs of War!",
+       "date_text": "19 March 2022",
+       "exact": true,
+       "src": "https://aswathdamodaran.blogspot.com/2022/03/russia-and-ukraine-let-loose-dogs-of-war.html",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "In a market already concerned about expected inflation, the rise in commodity prices operated as fuel on fire, and pushed expectations higher."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dimon-letters",
+     "first": "2022-04-04",
+     "cards": [
+      {
+       "id": "L20220404",
+       "sort": "2022-04-04",
+       "title": "Letter to shareholders",
+       "date_text": "signed 4 April 2022",
+       "exact": true,
+       "src": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/ceo-letter-to-shareholders-2021.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "If the Fed gets it just right, we can have years of growth, and inflation will eventually start to recede. In any event, this process will cause lots of consternation and very volatile markets."
        ]
       }
      ]
@@ -1114,6 +1942,45 @@
        "quotes": [
         "So my best guess, and this business is about guessing, there are no certainties, is that we're six months into a bear market that has some room to run.",
         "Even as late as I think a year ago, there was 18 trillion of debt that was still negative yielding when the world was about to experience 8% inflation."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "baron-letters",
+     "first": "2022-06-30",
+     "cards": [
+      {
+       "id": "L20220630",
+       "sort": "2022-06-30",
+       "title": "Letter from Ron, quarter ended 30 June 2022",
+       "date_text": "letter for the quarter ended 30 June 2022",
+       "exact": false,
+       "src": "https://www.baronfunds.com/sites/default/files/Letter-From-Ron-06.30.22.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "In 1982, the Fed under Paul Volker, like it is now under Jerome Powell, was trying to reduce inflation by raising rates. Although inflation made the replacement value of businesses underlying stocks more valuable in nominal dollars, share prices made little progress when interest rates were increasing. This is due to a higher discount rate on earnings."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "smith-letters",
+     "first": "2022-07-01",
+     "cards": [
+      {
+       "id": "S20220701",
+       "sort": "2022-07-01",
+       "title": "Half-year letter 2022",
+       "date_text": "half-year letter for 2022 (day not printed; placed at 1 July 2022)",
+       "exact": false,
+       "src": "https://www.fundsmith.co.uk/media/jhnc4xoi/2022-fef-semi-annual-letter.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "I have no insight into how severe or persistent the rise in interest rates will need to be to quell inflation, but I am not optimistic. Interest rates as a tool to combat inflation are a blunt instrument at the best of times and I suspect more so in this instance where the inflation has not been caused by demand exceeding supply during an economic boom.",
+        "Fortunately, we do not invest on the basis of our prognostications about macroeconomics but it is not a matter of speculation that we now have inflation. Inflation, rising interest rates and an increasingly likely recession have two obvious effects on equity investments; fundamental effects and valuation effects."
        ]
       }
      ]

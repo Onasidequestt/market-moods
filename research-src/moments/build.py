@@ -38,8 +38,9 @@ def card(ev, p, col):
     for c in p["cards"]:
         kind = ' <span class="tag">Spoken, from a transcript</span>' if c["kind"] == "spoken" else ""
         link = f'<a href="{e(c["src"])}" target="_blank" rel="noopener">{"Source index" if c["src_is_index"] else "Read the piece"} <span aria-hidden="true">&rarr;</span></a>'
+        co = f'<p class="when">Co-signed: {e(c["cosigned"])}.</p>' if c.get("cosigned") else ""
         qs = "".join(f'<p class="mq"><q>{e(q)}</q></p>' for q in c["quotes"])
-        docs += f'<div class="doc"><h4>{e(c["title"])}</h4><p class="when"><b>{e(c["date_text"][0].upper() + c["date_text"][1:])}</b>{kind} &middot; {link}</p>{qs}</div>'
+        docs += f'<div class="doc"><h4>{e(c["title"])}</h4><p class="when"><b>{e(c["date_text"][0].upper() + c["date_text"][1:])}</b>{kind} &middot; {link}</p>{co}{qs}</div>'
     return f'<article class="card pc" style="--c:var({col})"><header><h3><a href="{e(pi["page"])}">{e(pi["name"])}</a></h3><span class="cnt">{nq} {"quotation" if nq == 1 else "quotations"}</span></header>{docs}</article>'
 secs = ""; jump = ""
 for i, ev in enumerate(EVS):
@@ -57,7 +58,7 @@ for i, ev in enumerate(EVS):
 names = "; ".join(P[s]["name"] for s in sorted(P, key=lambda s: P[s]["name"].split()[-1]))
 wins = "".join(f'<li><b>{e(ev["title"])}.</b> {e(ev["window"])}.</li>' for ev in EVS)
 method = [
- ("The texts.", "Public letters, memos, essays and transcripts by the fourteen people in our &ldquo;kept coming back to&rdquo; studies. Each name above links to that study, which says where its texts came from."),
+ ("The texts.", f"Public letters, memos, essays and transcripts by the {NP} people here, all from our &ldquo;kept coming back to&rdquo; studies. Each name above links to that study, which says where its texts came from."),
  ("The windows.", "A piece counts for an event only if it was written or delivered inside that event's window. The windows are listed below. We did not stretch a window to fit anyone."),
  ("Dates.", "Each date is when the piece was written or delivered. Annual letters are written after the year ends, so we show the date signed where the letter prints one. Where it does not, the card says the letter is for that year and was written afterwards."),
  ("Exact words.", "Every quotation is checked by machine as an exact match against the text of the piece it is cited to, after spaces, quote marks and dashes are standardised. The page does not build if one fails. Each is the writer&rsquo;s own sentence, not a line they were quoting."),
@@ -158,4 +159,5 @@ page = f'''<!doctype html>
 </html>
 '''
 out = os.path.join(root, "research", "in-the-moment.html")
+out = out.replace(".html", "-draft.html") if DRAFT else out
 open(out, "w").write(page); print("wrote research/in-the-moment.html", round(len(page) / 1024), "KB", "DRAFT" if DRAFT else "LIVE")
