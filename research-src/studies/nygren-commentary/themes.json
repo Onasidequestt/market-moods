@@ -1,0 +1,835 @@
+{
+ "families": [
+  {
+   "id": "val",
+   "label": "Price and value",
+   "color": "--c-size"
+  },
+  {
+   "id": "proc",
+   "label": "Process and patience",
+   "color": "--c-ride"
+  },
+  {
+   "id": "know",
+   "label": "What can't be known",
+   "color": "--c-stk"
+  },
+  {
+   "id": "biz",
+   "label": "What makes a good business",
+   "color": "--c-right"
+  },
+  {
+   "id": "ind",
+   "label": "The fund industry",
+   "color": "--c-cut"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  },
+  {
+   "id": "person",
+   "label": "The person in the commentary",
+   "color": "--c-feel"
+  }
+ ],
+ "themes": [
+  {
+   "id": "intrinsic",
+   "family": "val",
+   "label": "Price against value",
+   "rx": "\\bintrinsic value|\\bbusiness values?\\b|\\bvalue estimates?\\b|\\bprice[- ]to[- ]value",
+   "say": "Every purchase starts from an estimate of what the business is worth. The price is then compared with that estimate.",
+   "quotes": [
+    {
+     "letter": "N20150331",
+     "text": "We will purchase stock in those businesses only when priced substantially below our estimate of intrinsic value."
+    },
+    {
+     "letter": "N20111231",
+     "text": "We try to capitalize on extreme price movements that we believe are disconnected from business value."
+    },
+    {
+     "letter": "N20180630",
+     "text": "Because we rarely find price-to-book a useful statistic for estimating intrinsic value, our portfolios often don't look cheap on that metric."
+    }
+   ]
+  },
+  {
+   "id": "discount",
+   "family": "val",
+   "label": "Buying at a large discount",
+   "rx": "large discounts?|substantially below|well below our|margin of safety|\\bundervalued|\\bmispriced|\\bbargain",
+   "say": "He buys only when the price is far below his value estimate, and treats that gap as the protection.",
+   "quotes": [
+    {
+     "letter": "N20120930",
+     "text": "Many of the financials that we own are priced at large discounts to book value and at mid-single digit P/Es on 2014 earnings estimates."
+    },
+    {
+     "letter": "N20161231",
+     "text": "Investors know that an Oakmark portfolio will be full of securities that are widely considered out-of-favor and that we believe are undervalued."
+    },
+    {
+     "letter": "N20211231",
+     "text": "An additional layer of protection is that we only buy a stock when it is selling well below our estimate of intrinsic value."
+    }
+   ]
+  },
+  {
+   "id": "pe",
+   "family": "val",
+   "label": "P/E ratios as the yardstick",
+   "rx": "\\bP/E\\b|price[- ]to[- ]earnings",
+   "say": "The price-to-earnings ratio is his plain measure of what the market asks for a company's profits, and he reads it against growth and the alternatives.",
+   "quotes": [
+    {
+     "letter": "N20191231",
+     "text": "As value investors, we pay close attention to P/E and base most of our investments on the premise that a stock's current P/E ratio is too low."
+    },
+    {
+     "letter": "N20160630",
+     "text": "But very few of our investments at Oakmark rest solely on the idea that a currently low P/E will normalize."
+    },
+    {
+     "letter": "N20170930",
+     "text": "Therefore, we welcome your questions about our purchases and are happy to discuss the shortcomings of using P/E ratio alone to define value."
+    }
+   ]
+  },
+  {
+   "id": "riskprice",
+   "family": "val",
+   "label": "Risk is losing money, not volatility",
+   "rx": "risk means|permanent loss|loss of capital|risk is (low|high)|riskiness|risk of (loss|losing)|riskier|less risky|lower risk",
+   "say": "He defines risk as losing money and says it depends on the price paid, not on how much a price jumps around.",
+   "quotes": [
+    {
+     "letter": "N20120930",
+     "text": "To us, risk means losing money."
+    },
+    {
+     "letter": "N20120930",
+     "text": "When a stock is priced at a premium to its business value, risk is high."
+    },
+    {
+     "letter": "N20120930",
+     "text": "Based on our criteria, risk is highly dependent on the price paid for a stock."
+    }
+   ]
+  },
+  {
+   "id": "sell",
+   "family": "val",
+   "label": "When to sell",
+   "rx": "\\bwe sell\\b|sell (a|the|our|that|this) (stock|position|holding)|sell targets?|\\b90% of (our|intrinsic|business)|fully valued|reaches? (our )?(estimate|value)",
+   "say": "A stock is sold when it nears his estimate of its value, or when he decides the estimate was wrong.",
+   "quotes": [
+    {
+     "letter": "N20180930",
+     "text": "We set buy and sell targets for a stock at about 60% and 90% of our estimate of intrinsic value, respectively."
+    },
+    {
+     "letter": "N20111231",
+     "text": "In volatile markets our portfolio turnover often increases: We dispose of those stocks that reach our sell targets and then use the resulting funds to purchase new stocks that have fallen beneath our buy targets."
+    },
+    {
+     "letter": "N20170331",
+     "text": "Throughout the time we hold a stock, the analysts will challenge each other as to whether or not our sell target correctly incorporates all the new information we've seen subsequent to our purchase."
+    }
+   ]
+  },
+  {
+   "id": "bonds",
+   "family": "val",
+   "label": "Stocks against bonds",
+   "rx": "\\bbonds?\\b|\\bTreasur(y|ies)\\b|\\bfixed[- ]income",
+   "say": "He often sets the return on stocks against what bonds and cash pay, and says bond yields make stocks look better.",
+   "quotes": [
+    {
+     "letter": "N20111231",
+     "text": "Stocks appear to us to be significantly undervalued relative to bonds."
+    },
+    {
+     "letter": "N20111231",
+     "text": "Bonds, on the other hand, had a yield a year ago that we believed offered insufficient reward for exposure to the risk of future inflation."
+    },
+    {
+     "letter": "N20181231",
+     "text": "Stocks have historically been the best performing asset category, and from this starting point, we would expect stocks to outperform bonds by more than they usually have."
+    }
+   ]
+  },
+  {
+   "id": "process",
+   "family": "proc",
+   "label": "Trust the process",
+   "rx": "\\bour process\\b|\\bthe process\\b|good process|investment process|decision process|process,",
+   "say": "He judges decisions by the way they were made, not by how they turned out in one quarter.",
+   "quotes": [
+    {
+     "letter": "N20110331",
+     "text": "Our analysts know that they won't be rewarded or penalized based just on short-term stock price movements, but rather on how well they followed our process."
+    },
+    {
+     "letter": "N20110331",
+     "text": "We believe, with the right process, good things will happen."
+    }
+   ]
+  },
+  {
+   "id": "horizon",
+   "family": "proc",
+   "label": "The long view",
+   "rx": "long[- ]term (investor|horizon|perspective|focus|shareholders|results|record|returns)|\\bpatien(t|ce)\\b|time horizon|\\bholding period",
+   "say": "Results come over years. He asks investors, and his own team, to be patient.",
+   "quotes": [
+    {
+     "letter": "N20110630",
+     "text": "I believe that business fundamentals and valuations will be more significant drivers of long-term returns than the crisis du jour."
+    },
+    {
+     "letter": "N20131231",
+     "text": "Long-term investors in stocks have been well rewarded for accepting the risk of short-term loss."
+    },
+    {
+     "letter": "N20150331",
+     "text": "We expect the global economy to achieve good long-term performance, and therefore we expect equities to continue delivering higher long-term returns than most other asset categories."
+    }
+   ]
+  },
+  {
+   "id": "noise",
+   "family": "proc",
+   "label": "Short-term noise",
+   "rx": "short[- ]term (noise|volatil|stock price|results|swings|focus|performance|movements|price)|day-to-day|quarter[- ]to[- ]quarter|\\bin the short run|short periods",
+   "say": "Daily and quarterly price moves are not what he is measuring, and he says so often.",
+   "quotes": [
+    {
+     "letter": "N20120930",
+     "text": "We've never embraced either of those definitions - we don't worry about day-to-day volatility, and we've never had a goal of tracking any index."
+    },
+    {
+     "letter": "N20161231",
+     "text": "And we'd go on TV to explain how this strange creature, a value investor, could ignore day-to-day news and fads, instead investing with the expectation that we would keep our positions for about five years."
+    },
+    {
+     "letter": "N20160930",
+     "text": "Fund investors need to have a reason for investing that goes beyond short-term performance, which is one of the reasons we've put so much effort into shareholder communication that focuses on our investment philosophy."
+    }
+   ]
+  },
+  {
+   "id": "team",
+   "family": "proc",
+   "label": "The analyst team",
+   "rx": "\\bour analysts?\\b|\\banalysts? (at|must|who|need)|\\bresearch (team|department|staff)|\\bthe analyst\\b|\\bour team\\b",
+   "say": "The work is done by a team of generalist analysts, and he describes how they are chosen and judged.",
+   "quotes": [
+    {
+     "letter": "N20110930",
+     "text": "Our analysts have always been generalists, which means we didn't create artificial boundaries that prevented them from researching and recommending the stocks they believed were most attractive."
+    },
+    {
+     "letter": "N20170331",
+     "text": "Therefore, we will only hire analysts who have developed a value philosophy prior to joining our team."
+    },
+    {
+     "letter": "N20180331",
+     "text": "All of our analysts know that if they lose a bet, they'll be buying someone's lunch the next day."
+    }
+   ]
+  },
+  {
+   "id": "consensus",
+   "family": "proc",
+   "label": "Where the crowd is wrong",
+   "rx": "non-consensus|against the consensus|the consensus (is|was|view)|conventional wisdom|out of favor|unpopular|contrarian|variant perception|\\bwhat the market (is )?missing",
+   "say": "He looks for a view that differs from the consensus and is right. A view everyone shares is already in the price.",
+   "quotes": [
+    {
+     "letter": "N20120930",
+     "text": "If one's macro view is consistent with the consensus, then it will already be discounted in stock prices and therefore won't add value."
+    },
+    {
+     "letter": "N20191231",
+     "text": "Occasionally, we have a strong non-consensus view on earnings potential, such as when we believed that Baxter's new management team had an opportunity to nearly double margins."
+    },
+    {
+     "letter": "N20211231",
+     "text": "Occasionally, our view that the global economy will be normal two years from now is non-consensus and can be seen in our portfolio."
+    }
+   ]
+  },
+  {
+   "id": "concentrate",
+   "family": "proc",
+   "label": "Few holdings, held with conviction",
+   "rx": "concentrated|\\b(20|about 20|few) stocks|position size|full position|top ten|\\bconviction",
+   "say": "The funds hold a small number of stocks, and he explains why he is comfortable with that.",
+   "quotes": [
+    {
+     "letter": "N20151231",
+     "text": "As one of the early advocates for concentrated investing in mutual funds, we at Oakmark thought this would be a good opportunity to revisit the case for concentration."
+    },
+    {
+     "letter": "N20161231",
+     "text": "So instead of over 100 stocks in our Funds, you'll find our diversified Funds have less than half the industry average-around 50 holdings-and that our concentrated Funds have less than half that number-normally about 20."
+    },
+    {
+     "letter": "N20150331",
+     "text": "That's why our Funds range from a low of 20 stocks to a high of about 60."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "know",
+   "label": "Forecasts and why he avoids them",
+   "rx": "\\bforecast|crystal ball|\\bpredict|market timing|can't know|cannot know|nobody knows|no one knows",
+   "say": "He does not try to guess the economy or the market, and says that few people do it well.",
+   "quotes": [
+    {
+     "letter": "N20160930",
+     "text": "That's what makes market timing almost impossible and why we don't even attempt it at Oakmark."
+    },
+    {
+     "letter": "N20190331",
+     "text": "At Oakmark, we don't have an opinion about how equities will perform this year, if a recession will start or if the political parties will produce pro-growth candidates for 2020."
+    },
+    {
+     "letter": "N20120930",
+     "text": "We don't think it is all that easy to make correct non-consensus forecasts about the economy."
+    }
+   ]
+  },
+  {
+   "id": "uncertain",
+   "family": "know",
+   "label": "Uncertainty is the normal state",
+   "rx": "\\buncertain|\\bunknown|can't be certain|nobody saw|no one saw|no one knows",
+   "say": "He keeps saying the future is uncertain and builds his decisions around that.",
+   "quotes": [
+    {
+     "letter": "N20131231",
+     "text": "In an uncertain world, all that investors can do, like good coaches, is to position themselves so that the probabilities are in their favor."
+    },
+    {
+     "letter": "N20160930",
+     "text": "There is always uncertainty as to the output of any investment process."
+    },
+    {
+     "letter": "N20170930",
+     "text": "Despite the attractive price-per-sub, we concluded that the future of Netflix was too uncertain to make an investment."
+    }
+   ]
+  },
+  {
+   "id": "mood",
+   "family": "know",
+   "label": "Fear, headlines and the crowd's mood",
+   "rx": "\\bheadlines?\\b|\\bpanic|\\bfear\\b|animal spirits|\\bsentiment\\b|\\bnarrative\\b|\\bpessimis|\\boptimis",
+   "say": "Investor fear and optimism move prices more than the businesses change, and he writes about it.",
+   "quotes": [
+    {
+     "letter": "N20110630",
+     "text": "If we stopped after the headlines, we might wrongly conclude that mutual fund investors are once again positive about the stock market."
+    },
+    {
+     "letter": "N20210331",
+     "text": "While most investors worried about how bad 2020 might be, we focused on how good things could be in 2025."
+    },
+    {
+     "letter": "N20130630",
+     "text": "Rather than panicking about higher interest rates, we are encouraged that investors, rather than traders, are again buying bonds."
+    }
+   ]
+  },
+  {
+   "id": "extrap",
+   "family": "know",
+   "label": "Trends do not simply continue",
+   "rx": "extrapolat|recent trends?|\\brecency|trees don't|mean[- ]revers|past returns",
+   "say": "Recent results are a poor guide to what comes next, and investors who project them forward are often wrong.",
+   "quotes": [
+    {
+     "letter": "N20111231",
+     "text": "In our view, extrapolating past bond market returns into the next decade is a huge mistake."
+    },
+    {
+     "letter": "N20120930",
+     "text": "Investors who simply extrapolate recent trends without comparing current price to value run the risk of buying near highs and selling near lows."
+    },
+    {
+     "letter": "N20180630",
+     "text": "Investors who have relied primarily on a price-to-book mean reversion strategy have had disappointing performance for the past decade."
+    }
+   ]
+  },
+  {
+   "id": "correction",
+   "family": "know",
+   "label": "Corrections and bear markets",
+   "rx": "\\bbear market|\\bcorrection\\b|\\bcrash|\\bselloff|sell-off|\\bdecline in (stock|the market)|market (drop|decline|fell)|drawdown",
+   "say": "Falls in the market come every few years. He treats them as part of owning stocks.",
+   "quotes": [
+    {
+     "letter": "N20220930",
+     "text": "But I think it should be somewhat comforting to know that we've already experienced the typical bear market."
+    },
+    {
+     "letter": "N20130630",
+     "text": "But in the ensuing weeks, the long-awaited correction arrived, and the market quickly fell right back to where it started the quarter."
+    },
+    {
+     "letter": "N20220630",
+     "text": "Can history help us decide how we should invest in a bear market?"
+    }
+   ]
+  },
+  {
+   "id": "buyback",
+   "family": "biz",
+   "label": "Share repurchases",
+   "rx": "repurchas|buyback|buy back",
+   "say": "He likes companies that buy back their own shares at a price below value.",
+   "quotes": [
+    {
+     "letter": "N20120630",
+     "text": "But unlike the bias of many of today's investors, we are just as happy to see that capital returned through share repurchase as through a large dividend payout."
+    },
+    {
+     "letter": "N20210708",
+     "text": "We generally prefer share repurchase to dividends because we only own stocks we believe are worth more than their current price."
+    },
+    {
+     "letter": "N20180930",
+     "text": "And because most of our companies currently use their earnings to repurchase stock, a brief period of investor skepticism and stock price weakness will actually increase our estimates of their future per-share value."
+    }
+   ]
+  },
+  {
+   "id": "dividend",
+   "family": "biz",
+   "label": "Dividends and payouts",
+   "rx": "\\bdividends?\\b|payout",
+   "say": "He looks at what companies do with cash, and pays attention to dividends as one use of it.",
+   "quotes": [
+    {
+     "letter": "N20120331",
+     "text": "We believe that excess liquidity and excess cash flow will lead to more dividend increases, more share repurchases and more acquisitions."
+    },
+    {
+     "letter": "N20130630",
+     "text": "Though we rely much more heavily on private market activity for our valuation estimates, our Dividend Discount Model provides a good reasonableness check for our more sophisticated models."
+    },
+    {
+     "letter": "N20211231",
+     "text": "In contrast, we generally own the stocks that are inexpensive relative to their historical P/E ratios and that pay attractive dividends, which are expected to increase even further."
+    }
+   ]
+  },
+  {
+   "id": "balance",
+   "family": "biz",
+   "label": "Balance sheets and cash",
+   "rx": "balance sheets?|net debt|\\bexcess cash|\\bcash (flow|on|balances?)|\\bdebt\\b",
+   "say": "A strong balance sheet is, in his words, hidden earnings power, and he checks how much debt a company carries.",
+   "quotes": [
+    {
+     "letter": "N20110630",
+     "text": "Because strong balance sheets represent hidden earnings power."
+    },
+    {
+     "letter": "N20210708",
+     "text": "We rarely own companies that we think have too much debt, so we're not big fans of using excess capital for deleveraging."
+    },
+    {
+     "letter": "N20150930",
+     "text": "I don't know any business owners that would judge success or failure based on how their businesses grew without also considering how the balance sheets or their equity ownership percentage had changed."
+    }
+   ]
+  },
+  {
+   "id": "mgmt",
+   "family": "biz",
+   "label": "Management and owners",
+   "rx": "management team|\\bmanagements\\b|\\bCEOs?\\b|capital allocation|shareholder[- ]friendly|owner[- ]operator|\\bgovernance\\b|\\bboards?\\b",
+   "say": "He wants managers who act like owners and allocate capital to raise value per share.",
+   "quotes": [
+    {
+     "letter": "N20150930",
+     "text": "Today it seems unpopular, especially in the political arena, to say that a CEO's goal should be to maximize value for the owners of a business."
+    },
+    {
+     "letter": "N20110331",
+     "text": "For all of our holdings, we have made the judgment that the current management teams are suited to the current needs of each respective business."
+    },
+    {
+     "letter": "N20210708",
+     "text": "But when your holding period is measured in years, like it is for Oakmark, governance can be the difference between success and failure."
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "family": "biz",
+   "label": "Quality and competitive advantage",
+   "rx": "competitive advantage|\\bmoat|\\bfranchise|high[- ]quality|quality (business|compan)|network effect|economies of scale|pricing power",
+   "say": "He looks for businesses with an advantage that lasts and can grow.",
+   "quotes": [
+    {
+     "letter": "N20201231",
+     "text": "That might not seem excessive for such a high-quality company, but it certainly would not meet our value criteria if that was the whole story."
+    },
+    {
+     "letter": "N20120930",
+     "text": "We're not claiming that financial services businesses are the highest quality businesses out there."
+    },
+    {
+     "letter": "N20170930",
+     "text": "Like many network-effect businesses, scale is a large competitive advantage for content providers."
+    }
+   ]
+  },
+  {
+   "id": "deals",
+   "family": "biz",
+   "label": "Mergers and takeovers",
+   "rx": "\\bmerger|acquisition|\\bacquir|takeover|private[- ]equity|buyout|tender offer",
+   "say": "He writes about acquisitions, both the ones his companies make and the takeovers of companies the funds own.",
+   "quotes": [
+    {
+     "letter": "N20110630",
+     "text": "During most of my career, when a company announced an acquisition, its share price would fall by nearly as much as the premium it paid to the acquired company."
+    },
+    {
+     "letter": "N20120331",
+     "text": "Though we are often skeptical of the economics of large acquisitions, small add-on acquisitions often boost business value."
+    },
+    {
+     "letter": "N20130331",
+     "text": "But with that exception, most of our companies made quiet, add-on acquisitions of small companies where they could achieve higher sales, lower costs or both when compared to the previous owners."
+    }
+   ]
+  },
+  {
+   "id": "active",
+   "family": "ind",
+   "label": "Active against index funds",
+   "rx": "\\bactive(ly)? (manag|fund|invest)|\\bindex(ing| funds?)\\b|\\bpassive",
+   "say": "He argues that active managers can still add value, and does not dismiss index funds.",
+   "quotes": [
+    {
+     "letter": "N20150331",
+     "text": "For starters, we don't see anything wrong with passive strategies, such as owning index funds."
+    },
+    {
+     "letter": "N20151231",
+     "text": "In fact, we concluded that the long-term rewards from active management can be as high as they have ever been."
+    },
+    {
+     "letter": "N20160930",
+     "text": "That's an uncomfortable fact for those who argue that active management can't add value."
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "family": "ind",
+   "label": "Fees and taxes on fund investors",
+   "rx": "\\bfees?\\b|expense ratio|capital gains|\\btaxes\\b|after-tax|tax[- ]efficien",
+   "say": "He writes about what fund investors pay, in fees and in taxes.",
+   "quotes": [
+    {
+     "letter": "N20160630",
+     "text": "If you examine the long-term records of any of our Funds at Oakmark, I'm confident you'll conclude that we are earning our fees."
+    },
+    {
+     "letter": "N20161231",
+     "text": "If one thinks of pre-tax returns as a donut and the hole in the middle as taxes, we're trying to maximize the size of the donut after the hole has been taken out."
+    },
+    {
+     "letter": "N20141231",
+     "text": "Mutual funds are one of the only securities that require owners to pay capital gains before they sell their shares."
+    }
+   ]
+  },
+  {
+   "id": "bigsmall",
+   "family": "ind",
+   "label": "Large and small companies",
+   "rx": "large[- ]cap|mid[- ]cap|small[- ]cap|\\blarge companies|\\bbig (business|compan)|\\blarge businesses",
+   "say": "He compares large, mid and small companies, and asks whether size changes how risky a company is or what it deserves to be priced at.",
+   "quotes": [
+    {
+     "letter": "N20110630",
+     "text": "At that time, we argued that this huge large-cap premium was indefensible, so the Oakmark portfolio contained none of the 50 largest companies."
+    },
+    {
+     "letter": "N20110630",
+     "text": "Balancing the advantages and disadvantages of large-cap companies, we conclude that large businesses deserve a moderately higher P/E than small businesses because they tend to be less risky."
+    },
+    {
+     "letter": "N20200930",
+     "text": "Investors typically view large-cap stocks as less risky than small-cap stocks-and we would normally agree."
+    }
+   ]
+  },
+  {
+   "id": "financials",
+   "family": "world",
+   "label": "Banks and financial companies",
+   "rx": "\\bbanks?\\b|financial (services|companies|stocks|sector|crisis)|\\binsurance|\\binsurers",
+   "say": "Financial companies are a large part of what he owns, and he explains why.",
+   "quotes": [
+    {
+     "letter": "N20140630",
+     "text": "The reason I lost money is that financial stocks have become very complicated and as a result are too difficult to value."
+    },
+    {
+     "letter": "N20191231",
+     "text": "Today, you can see this same logic at work in our bank and cyclical holdings, with many selling at single-digit P/Es, and our avoidance of utilities, consumer packaged goods and REITs that trade at P/Es in the 20s."
+    },
+    {
+     "letter": "N20230331",
+     "text": "We believe the banks we own are not only cheap-most sell at single digit P/E ratios and below book value-but are also likely to grow faster than the industry."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "family": "world",
+   "label": "Technology and the internet",
+   "rx": "\\btechnolog|\\bsoftware|\\binternet|Amazon|Alphabet|Google|Facebook|Netflix|\\bApple\\b|Microsoft|\\bdigital\\b",
+   "say": "He explains why he owns, or does not own, the large technology and internet companies.",
+   "quotes": [
+    {
+     "letter": "N20140630",
+     "text": "That brings me to our newest position, which will no doubt make some question our credentials as value investors: Amazon."
+    },
+    {
+     "letter": "N20141231",
+     "text": "When Kevin Grant and I started managing the Oakmark Fund in 2000, we inherited a portfolio full of cheap stocks that had been left behind in the Internet boom."
+    },
+    {
+     "letter": "N20170930",
+     "text": "Alphabet is one of our largest holdings, and our valuation estimate is certainly not based on its search division being worth 40 times earnings."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "world",
+   "label": "Interest rates and the Fed",
+   "rx": "interest rates?|\\bthe Fed\\b|Federal Reserve|\\bmonetary|rate (hike|cut|increase)s?",
+   "say": "What interest rates do to stocks and bonds comes up often.",
+   "quotes": [
+    {
+     "letter": "N20120331",
+     "text": "With interest rates so low, strengthening the balance sheet produces very little incremental earnings."
+    },
+    {
+     "letter": "N20111231",
+     "text": "A 10-year bond yielding under 2% cannot produce a return higher than 20% either over a short time period or over the entire life of the bond, even if interest rates go to zero."
+    },
+    {
+     "letter": "N20131231",
+     "text": "Additionally, they predicted that the Fed tapering would bring a screeching halt to the positive returns."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "world",
+   "label": "Inflation",
+   "rx": "inflation",
+   "say": "He treats inflation as a risk to bonds and says stocks can protect against it.",
+   "quotes": [
+    {
+     "letter": "N20120331",
+     "text": "Stocks also provide some hedge against higher inflation."
+    },
+    {
+     "letter": "N20120331",
+     "text": "Bonds are fully exposed since neither their principal nor their interest increases to offset inflation."
+    },
+    {
+     "letter": "N20130630",
+     "text": "If rates rise because of higher inflation expectations, our earnings and dividend growth projections will likely also rise, largely offsetting the valuation impact."
+    }
+   ]
+  },
+  {
+   "id": "covid",
+   "family": "world",
+   "label": "The pandemic",
+   "rx": "\\\\bCovid|coronavirus|pandemic|lockdown",
+   "say": "He explains how the firm reworked its forecasts in 2020 and what it expected afterwards.",
+   "quotes": [
+    {
+     "letter": "N20211231",
+     "text": "In the midst of the Covid-19 outbreak in 2020, we believed that things would return to normal in several years, which made us much more positive on financials and travel-related businesses than other investors."
+    },
+    {
+     "letter": "N20200708",
+     "text": "When lockdown began in March, we quickly changed our near-term forecast to the severely adverse scenario that the Fed uses for its annual bank stress tests."
+    },
+    {
+     "letter": "N20210708",
+     "text": "One thing I missed most during Covid-19 was these face-to-face engagements-Zoom just wasn't the same."
+    }
+   ]
+  },
+  {
+   "id": "recession",
+   "family": "world",
+   "label": "Recessions and the economy",
+   "rx": "recession|economic (growth|slowdown|downturn|recovery)|\\bGDP\\b|\\bunemployment",
+   "say": "He rarely tries to call a recession. He says Oakmark has no view on whether one will start.",
+   "quotes": [
+    {
+     "letter": "N20190331",
+     "text": "At Oakmark, we don't have an opinion about how equities will perform this year, if a recession will start or if the political parties will produce pro-growth candidates for 2020."
+    },
+    {
+     "letter": "N20170930",
+     "text": "But do nine years of sub-normal economic growth even constitute a recovery, much less a boom?"
+    },
+    {
+     "letter": "N20170930",
+     "text": "If recessions occur to correct excesses in the economy, has this recovery even been strong enough to create any?"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "family": "person",
+   "label": "Sports as a way to explain investing",
+   "rx": "baseball|\\bCubs\\b|\\bMLB\\b|\\bNFL\\b|basketball|\\bgolf|\\bsports?\\b|football|Moneyball|\\bBadgers\\b|\\bcoach|\\bplayoffs?",
+   "say": "He draws his lessons from baseball, football and other sports, and says why.",
+   "quotes": [
+    {
+     "letter": "N20110331",
+     "text": "And given my non-work interests, I especially enjoy the comparisons to successful sports organizations."
+    },
+    {
+     "letter": "N20160930",
+     "text": "Those of you who are regular readers of Oakmark reports know that we aren't here to write about sports, but as sports fans, we often see analogies that provide useful ways to think about investing."
+    },
+    {
+     "letter": "N20140331",
+     "text": "It's no surprise to our regular readers that I enjoy the overlap of sports with investing."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "person",
+   "label": "His own mistakes",
+   "rx": "\\bmistakes?\\b|we were wrong|I was wrong|\\bregret|\\bhumbling",
+   "say": "He names errors he and his team made, and says what they changed.",
+   "quotes": [
+    {
+     "letter": "N20110331",
+     "text": "When we make mistakes, we try to identify them as quickly as possible in order to limit their damage and then we go back to see if we can improve our process to reduce the chance of a recurrence."
+    },
+    {
+     "letter": "N20140630",
+     "text": "Our big mistake was that we didn't see the real estate crash coming."
+    },
+    {
+     "letter": "N20180930",
+     "text": "Of the 52 companies we owned on October 1 last year, we conceded we were wrong on our business value estimates for five of them."
+    }
+   ]
+  },
+  {
+   "id": "humility",
+   "family": "person",
+   "label": "Humility",
+   "rx": "\\bhumil|\\bhumble|\\bhumbled|overconfiden|self-confidence|confidence (versus|paired)",
+   "say": "He says investors need confidence and humility together.",
+   "quotes": [
+    {
+     "letter": "N20170331",
+     "text": "One of the most important continuums for us is confidence versus humility."
+    },
+    {
+     "letter": "N20170331",
+     "text": "What we are looking for in Oakmark analysts is confidence paired with the humility to remain open to evidence that shows they are wrong."
+    },
+    {
+     "letter": "N20160930",
+     "text": "We are grateful and humbled by the confidence you have expressed in us and endeavor to continue doing the best we can to reward your decision."
+    }
+   ]
+  },
+  {
+   "id": "heroes",
+   "family": "person",
+   "label": "Who he learned from",
+   "rx": "Buffett|Munger|Graham|Lynch|Templeton|Steinhardt|Schwager|Malone|\\bKeynes|Tetlock|\\bMarks\\b",
+   "say": "He names the investors and writers he learned from.",
+   "quotes": [
+    {
+     "letter": "N20120630",
+     "text": "In 1992, shortly after we had started the Oakmark Fund, I read Schwager's first book, Market Wizards."
+    },
+    {
+     "letter": "N20201231",
+     "text": "If you're going to read one book on investing, read about Warren Buffett."
+    },
+    {
+     "letter": "N20180630",
+     "text": "Over that time, like Buffett, we've owned a lot of packaged food companies when we thought increased brand advertising was understating earnings."
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "family": "person",
+   "label": "What he reads",
+   "rx": "\\bI (read|enjoy reading)|\\bthe book\\b|\\bbooks\\b|\\barticle\\b",
+   "say": "He builds many commentaries around a book or an article he has read.",
+   "quotes": [
+    {
+     "letter": "N20110331",
+     "text": "I enjoy reading books about successful organizations."
+    },
+    {
+     "letter": "N20110331",
+     "text": "Several years ago I wrote about one such book, Moneyball by Michael Lewis, that examined how baseball's Oakland A's had applied a value-investing discipline to their investments in baseball players."
+    },
+    {
+     "letter": "N20121231",
+     "text": "The article also included our friend Wally Weitz, despite him being nearly a decade younger than the others."
+    }
+   ]
+  },
+  {
+   "id": "firm",
+   "family": "person",
+   "label": "Oakmark and its history",
+   "rx": "Oakmark Fund (was|began|started)|when we (started|began)|25th anniversary|since inception|\\b(20|25|30) years\\b|Harris Associates",
+   "say": "He tells the story of the firm and its early years.",
+   "quotes": [
+    {
+     "letter": "N20110930",
+     "text": "Though a lot has changed in 20 years, including growing into a family of seven successful Funds, the things that matter most to our shareholders remain unchanged."
+    },
+    {
+     "letter": "N20161231",
+     "text": "But we weren't a startup-Harris Associates had been successfully investing on behalf of its clients for 15 years."
+    },
+    {
+     "letter": "N20160930",
+     "text": "As we recognize the 25th anniversary for the Oakmark Fund, we have also reached the 20-year milestone for Oakmark Select."
+    }
+   ]
+  }
+ ]
+}

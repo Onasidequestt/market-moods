@@ -1,0 +1,208 @@
+{
+ "slug": "nygren-commentary",
+ "person": "Bill Nygren",
+ "doc": [
+  "commentary",
+  "commentaries"
+ ],
+ "cite": "title",
+ "corpus": "~/marketmoods-studies/nygren-commentary",
+ "min": 1,
+ "skip": [],
+ "eras": [
+  [
+   "2011–12",
+   2011,
+   2013
+  ],
+  [
+   "2013–14",
+   2013,
+   2015
+  ],
+  [
+   "2015–16",
+   2015,
+   2017
+  ],
+  [
+   "2017–19",
+   2017,
+   2020
+  ],
+  [
+   "2020–23",
+   2020,
+   2024
+  ]
+ ],
+ "kicker": "A visual guide to the quarterly commentaries",
+ "title": "What Bill Nygren kept coming back to",
+ "byline": "to Oakmark shareholders",
+ "hero": "Bill Nygren has written a quarterly commentary for Oakmark shareholders for years. We read the {N} that carry only his own voice, from {first} to {last}, and marked which ideas each one returns to. This page shows the pattern. The commentaries are free to read, and they are better than any summary of them.",
+ "source_url": "https://oakmark.com/news-insights/commentary/",
+ "source_btn": "Read the commentaries at Oakmark",
+ "thesis": "He does not try to guess the next move of the market. He writes about what a business is worth, what it costs, and how a good process handles the rest.",
+ "lede": "The commentaries come back to a few plain ideas: pay well below what a business is worth, judge decisions by process and not by one quarter, and do not trust forecasts.",
+ "tiles": [
+  [
+   "{N}",
+   "Commentaries read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, roughly one long novel"
+  ],
+  [
+   "{n:intrinsic} of {N}",
+   "Commentaries that compare price with business value"
+  ],
+  [
+   "{n:forecast} of {N}",
+   "Commentaries that discuss forecasts and why he avoids them"
+  ],
+  [
+   "{n:sports} of {N}",
+   "Commentaries that use sports to make a point"
+  ]
+ ],
+ "years": null,
+ "grid_note": "Some quarters are short and some are long, so an idea has more room to appear in the long ones. Compare periods with that in mind.",
+ "vs": {
+  "title": "Where he parts from the crowd",
+  "explain": "Much of what he writes sets a common habit beside what he does instead.",
+  "left": "A common habit",
+  "right": "What the commentaries say",
+  "rows": [
+   [
+    "Treats a falling price as the same thing as risk.",
+    "riskprice:0"
+   ],
+   [
+    "Trusts a forecast of next year's economy.",
+    "forecast:2"
+   ],
+   [
+    "Avoids whatever is out of favor.",
+    "discount:1"
+   ],
+   [
+    "Reads a recent trend as a promise.",
+    "extrap:1"
+   ]
+  ],
+  "take": "{q:horizon:1}"
+ },
+ "rules": {
+  "title": "Five things he rules out",
+  "items": [
+   [
+    "Market timing",
+    "forecast:0"
+   ],
+   [
+    "Judging by the quarter",
+    "noise:0"
+   ],
+   [
+    "Paying up for what is popular",
+    "discount:1"
+   ],
+   [
+    "Shared views as an edge",
+    "consensus:0"
+   ],
+   [
+    "Ignoring what a stock costs",
+    "riskprice:2"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the commentaries",
+  "explain": "These are investment commentaries, but a good part of each one is about people: the sports he follows, the books he reads, who taught him, and what the firm got wrong.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the commentaries add up to",
+  "explain": "Sorted by how each idea behaves across the {N} commentaries.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Price is compared with an estimate of business value",
+     "Long horizons, and results judged by process",
+     "No confidence in forecasts or market timing"
+    ]
+   },
+   {
+    "title": "Loudest in a crisis",
+    "items": [
+     "Bonds and interest rates, in the years of very low yields",
+     "Bear markets and what history says about them",
+     "The pandemic and how the firm reworked its forecasts"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Early years: balance sheets, buybacks, dividends and bonds",
+     "Middle years: the case for active management and for fewer holdings",
+     "Later years: how the team works, governance and what a bear market looks like"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:intrinsic:0}"
+ },
+ "source": {
+  "title": "Read the commentaries themselves",
+  "para": "This page shows the pattern. The commentaries are where the reasoning lives, and Oakmark publishes them free of charge.",
+  "buttons": [
+   [
+    "All commentary at Oakmark",
+    "https://oakmark.com/news-insights/commentary/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "The {N} quarterly pieces titled \"Bill Nygren Market Commentary\" on oakmark.com, {first}–{last}, about {wordsk},000 words. Each is dated by the date printed on its Oakmark page, usually the quarter-end."
+  ],
+  [
+   "What was left out.",
+   "Seven commentaries that are mostly interviews, with questions and answers from other people (3Q13, 2Q15, 1Q16, 2Q17, 4Q17, 3Q19 and 4Q22), so that only his own writing is counted. Also left out: performance tables, fund notes and legal disclosures; Oakmark's standing opening paragraph; the separate fund reports that other managers co-sign; and later pieces from 2023 on that Oakmark publishes under topic titles instead of this series name."
+  ],
+  [
+   "Earlier years.",
+   "We looked for commentaries before 2011 in the Internet Archive's copies of oakmark.com and found none by him alone; the older material there is fund reports co-signed with other managers, which we did not use. The Internet Archive was also unreachable for part of our work, so earlier pages may exist that we did not see."
+  ],
+  [
+   "The texts.",
+   "Oakmark's own web pages, converted to plain text by machine. No document was read by scanning (OCR). Some pieces were written with colleagues, and the text of these pages is not split by author, so a few passages may be a co-writer's words."
+  ],
+  [
+   "The counts.",
+   "A keyword screen: a commentary counts for an idea when its words appear at least once. Short pieces have less room for ideas, and a few ideas are only caught by their usual words."
+  ]
+ ],
+ "affiliation": "Bill Nygren, Harris Associates or Oakmark Funds",
+ "owner": "the commentaries are © Harris Associates L.P., the adviser to the Oakmark Funds",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Bill Nygren Kept Coming Back To",
+  "subtitle": "The ideas that recur across quarterly commentaries",
+  "summary": "Which ideas return, quarter after quarter, in Bill Nygren's commentaries to Oakmark shareholders, with every quotation checked against the original text.",
+  "facts": [
+   "42 commentaries, 2011 to 2023",
+   "38 ideas",
+   "114 checked quotations"
+  ]
+ }
+}

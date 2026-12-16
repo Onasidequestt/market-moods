@@ -103,6 +103,22 @@
         "150 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "nygren-commentary",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "nygren-commentary.html",
+      "title": "What Bill Nygren Kept Coming Back To",
+      "subtitle": "The ideas that recur across quarterly commentaries",
+      "summary": "Which ideas return, quarter after quarter, in Bill Nygren's commentaries to Oakmark shareholders, with every quotation checked against the original text.",
+      "facts": [
+        "42 commentaries, 2011 to 2023",
+        "38 ideas",
+        "114 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }
