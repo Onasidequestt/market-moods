@@ -9,7 +9,7 @@ T = {t["id"]: t for t in D["themes"]}; F = {f["id"]: f for f in D["families"]}; 
 N = D["totals"]["letters"]; e = html.escape; NT = len(D["themes"]); FIRST, LAST = D["totals"]["first"], D["totals"]["last"]; SPAN = LAST - FIRST
 W1, W2 = S["doc"]; DRAFT = "--live" not in sys.argv; CITE = S.get("cite", "title_year")
 WHO = json.load(open(os.path.join(root, "research-src", "hub", "people.json"))).get(S["slug"], {}).get("who", "")
-WHOHTML = f'<p class="herotext" style="margin:0 0 12px;padding-left:12px;border-left:3px solid currentColor;font-size:.98rem"><b>Who he is.</b> {html.escape(WHO)}</p>\n  ' if WHO else ""
+WHOHTML = f'<p class="herotext" style="margin:0 0 12px;padding-left:12px;border-left:3px solid currentColor;font-size:.98rem"><b>{"Who they are." if S.get("pronoun") == "they" else "Who he is."}</b> {html.escape(WHO)}</p>\n  ' if WHO else ""
 def cite(i): y = i[1:5]; return y if CITE == "year" else TITLE[i] if CITE == "title" else f"{TITLE[i]}, {y}"
 def q(t, k=0):
     if t not in T: sys.exit(f"study.json refers to unknown theme '{t}'")
@@ -85,14 +85,14 @@ page = f'''<!doctype html>
 </section>
 {years}
 <section>
-  <h2>The {"twelve" if len(top) == 12 else len(top)} ideas he came back to most</h2>
+  <h2>The {"twelve" if len(top) == 12 else len(top)} ideas {S.get("pronoun", "he")} came back to most</h2>
   <p class="small" style="margin:0 0 12px">Ranked by how many of the {N} {W2} discuss each. A keyword screen made the counts, so read them as &ldquo;about&rdquo;. Every quotation was checked word for word against the {W1} it is cited to.</p>
   <ol class="moves">{moves}</ol>
 </section>
 
 <section class="card" id="explore">
   <h2>How the emphasis moved over {SPAN} years</h2>
-  <p class="explain">All {NT} ideas, by period. A darker cell means more of that period's {W2} discuss the idea. Pick any row to see every {W1} it appears in, and what he said.</p>
+  <p class="explain">All {NT} ideas, by period. A darker cell means more of that period's {W2} discuss the idea. Pick any row to see every {W1} it appears in, and what {S.get("pronoun", "he")} said.</p>
   <div class="legend">{"".join(f'<span style="--c:var({f["color"]})"><i></i>{e(f["label"])}</span>' for f in D["families"])}</div>
   <div class="grid" id="grid"></div>
   <div class="panel" id="detail" aria-live="polite" hidden></div>

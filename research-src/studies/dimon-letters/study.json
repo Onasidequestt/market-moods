@@ -1,0 +1,210 @@
+{
+ "slug": "dimon-letters",
+ "person": "Jamie Dimon",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "year",
+ "corpus": "~/marketmoods-studies/dimon-letters",
+ "min": 4,
+ "skip": [],
+ "eras": [
+  [
+   "2007–10",
+   2007,
+   2011
+  ],
+  [
+   "2011–14",
+   2011,
+   2015
+  ],
+  [
+   "2015–18",
+   2015,
+   2019
+  ],
+  [
+   "2019–22",
+   2019,
+   2023
+  ],
+  [
+   "2023–26",
+   2023,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the letters",
+ "title": "What Jamie Dimon kept coming back to",
+ "byline": "to JPMorgan Chase shareholders",
+ "hero": "Jamie Dimon writes a letter to the shareholders of JPMorgan Chase every year. We read {N} of them, signed from {first} to {last}, and marked which ideas each one returns to. The letters are long and cover public policy as well as the bank. This page describes what he says and does not judge it. The letters are free to read, and they are better than any summary of them.",
+ "source_url": "https://www.jpmorganchase.com/ir/annual-report",
+ "source_btn": "Read the letters at JPMorgan Chase",
+ "thesis": "Each letter reviews the firm's year, then turns to the rules for banks, the economy and what he thinks the country needs.",
+ "lede": "The letters come back to the same things: keeping capital and liquidity strong, serving clients, the rules that apply to banks, and public questions such as interest rates, infrastructure, skills and the national debt.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all"
+  ],
+  [
+   "{n:stress} of {N}",
+   "Letters that return to stress tests"
+  ],
+  [
+   "{n:fortress} of {N}",
+   "Letters that return to a fortress balance sheet"
+  ],
+  [
+   "{n:ai} of {N}",
+   "Letters that discuss AI, all from the 2018 letter on"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The letters run from about 6,400 to about 33,700 words, and the later ones are longer, so an idea has more room to appear in some years than in others. Compare periods with that in mind.",
+ "vs": {
+  "title": "Some topics, in his words",
+  "explain": "A few topics he returns to, with one sentence from a letter on each.",
+  "left": "Topic",
+  "right": "In the letters",
+  "rows": [
+   [
+    "Stress tests for banks",
+    "stress:0"
+   ],
+   [
+    "The size of bank capital ratios",
+    "capital:0"
+   ],
+   [
+    "Bureaucracy",
+    "cost:0"
+   ],
+   [
+    "Central bank bond purchases",
+    "fed:0"
+   ],
+   [
+    "China",
+    "globe:1"
+   ]
+  ],
+  "take": "{q:fortress:0}",
+  "take_label": "In his words."
+ },
+ "rules": {
+  "title": "Five things he argues for",
+  "items": [
+   [
+    "Keep a fortress balance sheet",
+    "fortress:0"
+   ],
+   [
+    "Stay strong in bad times",
+    "cycle:0"
+   ],
+   [
+    "Cut bureaucracy",
+    "cost:0"
+   ],
+   [
+    "End the era of bailouts",
+    "tbtf:1"
+   ],
+   [
+    "Admit mistakes",
+    "mistakes:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are shareholder letters, but part of each one is about people: the employees he thanks, the leaders he cites and the mistakes he names.",
+  "family": "person",
+  "extra": [
+   "mistakes"
+  ]
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} letters.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Capital, liquidity and stress tests",
+     "The Fed and interest rates",
+     "Serving clients and customers",
+     "The rules written after the 2008 crisis"
+    ]
+   },
+   {
+    "title": "Louder in some years",
+    "items": [
+     "Legal settlements and costs, mostly in the letters for 2011 to 2017",
+     "Ending too big to fail, mostly in the letters for 2010 to 2016",
+     "Fintech and new competitors, mostly in the letters for 2016 to 2022",
+     "The pandemic, in the letters for 2020 to 2024"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Return on tangible equity appears in every letter from 2011",
+     "AI appears from the 2018 letter and grows",
+     "Inflation, energy and climate fill the latest letters, from 2021",
+     "Communities and small business appear in every letter from 2010"
+    ]
+   }
+  ],
+  "take": "In his words: {q:fortress:1}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and JPMorgan Chase publishes each one free of charge.",
+  "buttons": [
+   [
+    "All letters, {first} to today",
+    "https://www.jpmorganchase.com/ir/annual-report"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "The {N} letters from the chairman and chief executive to shareholders in JPMorgan Chase's annual reports, {first}–{last}, about {wordsk},000 words. Each is signed by Jamie Dimon alone; none is co-signed. A letter is dated by the signing date printed at its end and reviews the year before, so the letter signed in April 2026 covers 2025."
+  ],
+  [
+   "What was left out.",
+   "The letter for 2005, signed in early 2006, which was written by William B. Harrison Jr., then chairman and chief executive, before Jamie Dimon took over. The separate letters from the heads of each line of business. The earlier Bank One letters and the letter for 2004. Everything after his signature: endnotes, appendices and tables. Charts are images and were not read, but some chart labels and footnotes printed inside the letters are still in the text."
+  ],
+  [
+   "The texts.",
+   "JPMorgan Chase's own PDF files, converted to plain text by machine, with broken line-end words repaired. No document needed OCR. A letter counts for an idea when its words appear at least four times, so this is a keyword screen of long documents, not a judgement of what each letter is about. Some ideas, such as China or health care, include any mention of those words."
+  ]
+ ],
+ "affiliation": "Jamie Dimon or JPMorgan Chase",
+ "owner": "the letters are © JPMorgan Chase & Co.",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Jamie Dimon Kept Coming Back To",
+  "subtitle": "The ideas that recur across 20 years of letters to shareholders",
+  "summary": "The chairman and chief executive of JPMorgan Chase writes a long letter to shareholders each year. It reviews the firm's results, then turns to bank rules and the public questions he thinks matter for the country.",
+  "facts": [
+   "20 letters, signed 2007 to 2026",
+   "39 ideas",
+   "111 checked quotations"
+  ]
+ }
+}

@@ -1,0 +1,841 @@
+{
+ "families": [
+  {
+   "id": "bal",
+   "label": "The balance sheet and being ready",
+   "color": "--c-ride"
+  },
+  {
+   "id": "serve",
+   "label": "Clients and the franchise",
+   "color": "--c-right"
+  },
+  {
+   "id": "risk",
+   "label": "Risk, crisis and mistakes",
+   "color": "--c-cut"
+  },
+  {
+   "id": "rules",
+   "label": "Rules and regulators",
+   "color": "--c-stk"
+  },
+  {
+   "id": "econ",
+   "label": "The economy and public policy",
+   "color": "--c-size"
+  },
+  {
+   "id": "tech",
+   "label": "Technology and competition",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the letters",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "Society and the country",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "fortress",
+   "family": "bal",
+   "label": "A fortress balance sheet",
+   "rx": "fortress",
+   "say": "He uses the phrase \"fortress balance sheet\" for holding strong capital and liquidity so the firm can keep serving clients in bad times.",
+   "quotes": [
+    {
+     "letter": "L20180405",
+     "text": "We must maintain a fortress balance sheet if we want to continually invest and support our clients through thick and thin."
+    },
+    {
+     "letter": "L20190404",
+     "text": "We will maintain a fortress balance sheet - and fortress financial principles."
+    },
+    {
+     "letter": "L20090323",
+     "text": "We will do whatever it takes to ensure that our liquidity remains a strong part of our fortress balance sheet so that we can maintain flexibility during challenging times to be in a position to support our clients."
+    }
+   ]
+  },
+  {
+   "id": "capital",
+   "family": "bal",
+   "label": "Capital and liquidity",
+   "rx": "excess capital|capital (ratios?|buffers?|requirements?|levels?)|\\bTier 1\\b|\\bCET1\\b|liquidity (buffers?|position|coverage|requirements?|risk)|\\bLCR\\b",
+   "say": "He writes about how much capital and liquidity banks must hold and about the rules that set it. The letters give the firm's own figures and his views on the rules.",
+   "quotes": [
+    {
+     "letter": "L20110404",
+     "text": "We just don't believe in arbitrary and increasingly higher capital ratios."
+    },
+    {
+     "letter": "L20160406",
+     "text": "Without reducing total capital levels, capital rules could be modified to be less procyclical, which could serve to both dampen a bubble and soften a bust."
+    },
+    {
+     "letter": "L20260406",
+     "text": "Some of our excess capital is effectively deployed when we build new branches or hire new bankers, even though it is treated as an expense."
+    }
+   ]
+  },
+  {
+   "id": "stress",
+   "family": "bal",
+   "label": "Stress testing",
+   "rx": "stress[- ]test|stress capital buffer|\\bCCAR\\b|severely adverse|what could go wrong",
+   "say": "He describes the stress tests the firm runs itself and the Federal Reserve's annual tests, and says what he thinks of how they are designed.",
+   "quotes": [
+    {
+     "letter": "L20120330",
+     "text": "We deeply believe in stress testing, and we even think that a severe stress test like this, properly calibrated, is appropriate."
+    },
+    {
+     "letter": "L20150408",
+     "text": "We run hundreds of stress tests a week, across our global credit and trading operations, to ensure our ability to withstand and survive many bad scenarios."
+    },
+    {
+     "letter": "L20230404",
+     "text": "The Fed's CCAR stress test, by its nature, has fairly arbitrary results since it uses only one different and hypothetical scenario each year."
+    }
+   ]
+  },
+  {
+   "id": "rotce",
+   "family": "bal",
+   "label": "Return on tangible equity",
+   "rx": "return on tangible|\\bROTCE\\b|tangible book value",
+   "say": "He measures the firm by return on tangible common equity and tangible book value per share, and explains those measures to shareholders.",
+   "quotes": [
+    {
+     "letter": "L20120330",
+     "text": "If you like our businesses, buying back stock at tangible book value is a very good deal."
+    },
+    {
+     "letter": "L20140409",
+     "text": "One of the tables also shows the growth in tangible book value per share, which we believe is a conservative measure of value."
+    }
+   ]
+  },
+  {
+   "id": "cycle",
+   "family": "bal",
+   "label": "Plan for bad times too",
+   "rx": "through[- ]the[- ]cycle|downturn|recessions?\\b|credit cycle|rainy day|bad times|good times and bad|economic cycle",
+   "say": "He writes about downturns and recessions and says the firm should stay strong in bad times as well as good.",
+   "quotes": [
+    {
+     "letter": "L20110404",
+     "text": "We also believe that strength creates good opportunities in bad times."
+    },
+    {
+     "letter": "L20170404",
+     "text": "We are strong and steadfast and are there for our clients in good times and bad."
+    },
+    {
+     "letter": "L20230404",
+     "text": "However, our company is prepared - not only for higher rates but for a potential recession that could arise and related credit losses."
+    }
+   ]
+  },
+  {
+   "id": "clients",
+   "family": "serve",
+   "label": "Serving clients and customers",
+   "rx": "serv(e|ing) our (clients|customers)|customers? (first|experience|service|satisfaction)|(client|customer) (relationships?|franchise|needs)|customer[- ]centric",
+   "say": "He describes the firm as there to serve clients and customers, and returns to the relationships behind each business.",
+   "quotes": [
+    {
+     "letter": "L20100326",
+     "text": "By delivering convenience, customization and great service, we will build stronger customer relationships."
+    },
+    {
+     "letter": "L20230404",
+     "text": "For example, we do not need every transaction to make economic sense - just the overall client relationship, year after year."
+    },
+    {
+     "letter": "L20130410",
+     "text": "As the global environment rapidly changes, we also must evolve and position ourselves to best serve our clients and benefit from emerging trends and opportunities for growth."
+    }
+   ]
+  },
+  {
+   "id": "longterm",
+   "family": "serve",
+   "label": "Investing for the long term",
+   "rx": "long[- ]term (investments?|investing|view|value|thinking|shareholder|growth|perspective)|invest(ing|ed)? (in|for) the (future|long term)|sacrifice (long|the long)",
+   "say": "He says the firm invests for the long term and describes what it is spending on and why.",
+   "quotes": [
+    {
+     "letter": "L20220404",
+     "text": "We have always invested for the future, and that is even more true today than it has been in the past."
+    },
+    {
+     "letter": "L20160406",
+     "text": "Investing in the future is critical to our business and crucial for our growth."
+    },
+    {
+     "letter": "L20140409",
+     "text": "We believe that our long-term view and consistent behavior earn us the trust and respect of our clients and the communities in which we operate."
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "family": "serve",
+   "label": "Expenses and bureaucracy",
+   "rx": "\\befficien(cy|t)|operating leverage|expense (growth|reduction|discipline|base)|cost[- ](cutting|savings|structure)|bureaucra",
+   "say": "He writes about efficiency and about bureaucracy, both inside the firm and in government and regulation.",
+   "quotes": [
+    {
+     "letter": "L20240408",
+     "text": "We know that bureaucracy can lead to politics, corporate stasis and terrible decisions."
+    },
+    {
+     "letter": "L20210407",
+     "text": "We need proper management and periodic review of regulatory red tape and bureaucracy."
+    },
+    {
+     "letter": "L20100326",
+     "text": "Bureaucracy is lethal, and we cannot let it drain the energy, talent, creativity, drive and goodwill of our citizens - or those we encourage through our example, many of whom come to work and innovate in America."
+    }
+   ]
+  },
+  {
+   "id": "crisis",
+   "family": "risk",
+   "label": "The 2008 crisis and its lessons",
+   "rx": "financial crisis|great recession|crisis of 2008|2008 crisis|lessons? (from|of) the crisis|the crisis",
+   "say": "He looks back on the 2008 financial crisis, what the firm did in it and what changed afterward.",
+   "quotes": [
+    {
+     "letter": "L20150408",
+     "text": "Our company continued to invest through the crisis - often when others could not - in order to capture future growth."
+    },
+    {
+     "letter": "L20170404",
+     "text": "So it is no surprise the financial crisis, which was caused in part by poor mortgage lending practices and which caused so much pain for American families and businesses, led to new regulations and enhanced supervision."
+    },
+    {
+     "letter": "L20190404",
+     "text": "During those chaotic days throughout the crisis and its aftermath, many of our people had to work around the clock, seven days a week, for months on end."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "risk",
+   "label": "Mistakes and humility",
+   "rx": "(our|my|own) (mistakes?|errors?)\\b|we made (a )?(mistake|error)|we (were|was) wrong|I (was|am) wrong|learn(ed|ing)? (from|its) (our )?mistakes|acknowledg\\w+ (our |the )?mistakes|hubris|humil|humble|arrogan",
+   "say": "He names mistakes and writes about humility and complacency, for the firm and for leaders in general.",
+   "quotes": [
+    {
+     "letter": "L20150408",
+     "text": "The way our people and our firm are able to address our challenges and admit our mistakes while continuing to grow our businesses and support our clients fills me with pride."
+    },
+    {
+     "letter": "L20190404",
+     "text": "Good leaders have the humility to know that they don't know everything."
+    },
+    {
+     "letter": "L20240408",
+     "text": "This minimizes the chance of arrogance leading to complacency."
+    }
+   ]
+  },
+  {
+   "id": "whale",
+   "family": "risk",
+   "label": "The 2012 trading loss",
+   "rx": "London Whale|synthetic credit|Chief Investment Office|\\bCIO (losses|trading|portfolio|issues)",
+   "say": "A 2012 trading loss in the firm's Chief Investment Office, which he calls the London Whale, gets a long section in the letter signed in April 2013.",
+   "quotes": [
+    {
+     "letter": "L20130410",
+     "text": "Let me be direct: The London Whale was the stupidest and most embarrassing situation I have ever been a part of."
+    },
+    {
+     "letter": "L20130410",
+     "text": "I certainly hope the London Whale is the largest mistake I am ever a part of."
+    },
+    {
+     "letter": "L20130410",
+     "text": "We should have had more and very specific rules and requirements around the synthetic credit portfolio - but we didn't."
+    }
+   ]
+  },
+  {
+   "id": "riskmgmt",
+   "family": "risk",
+   "label": "Risk management and controls",
+   "rx": "risk management|risk controls?|risk culture|control (agenda|environment)|risk (and|&) control",
+   "say": "He writes about how the firm manages risk and keeps its controls strong.",
+   "quotes": [
+    {
+     "letter": "L20090323",
+     "text": "Early in this crisis, we responded quickly to leading indicators of change and made considerable risk management improvements."
+    },
+    {
+     "letter": "L20160406",
+     "text": "Later on in this letter, I will describe our fortress balance sheet and controls, as well as the discipline we have around risk management."
+    }
+   ]
+  },
+  {
+   "id": "unknowns",
+   "family": "risk",
+   "label": "Not knowing what comes next",
+   "rx": "unknown|can't predict|cannot predict|no one (really )?knows|complacen|surprise|nobody knows",
+   "say": "He says what he cannot know, warns against complacency and lists risks that could surprise the firm and the economy.",
+   "quotes": [
+    {
+     "letter": "L20210407",
+     "text": "Perhaps we were lulled into a false sense of security and complacency in the last two decades of the 20th century as we enjoyed relative peace in the world and a position of global dominance, validated by the fall of the Soviet Union."
+    },
+    {
+     "letter": "L20230404",
+     "text": "How all this will unfold is still unknown as the direction and speed of money have changed significantly from prior years."
+    },
+    {
+     "letter": "L20190404",
+     "text": "This uncertainty may very well be the biggest new unknown factor affecting critical geopolitical and economic issues."
+    }
+   ]
+  },
+  {
+   "id": "reform",
+   "family": "rules",
+   "label": "The post-crisis rules",
+   "rx": "Dodd[- ]Frank|\\bVolcker|Basel|\\bG-?SIB|surcharge|supplementary leverage|\\bSLR\\b",
+   "say": "He writes about the rules made after the crisis: Dodd-Frank, the Volcker rule, Basel and the extra capital for the largest banks.",
+   "quotes": [
+    {
+     "letter": "L20120330",
+     "text": "We believe that while the G-SIB rule will cause bigger banks to hold more capital and give them some incentive to shrink, it will not end up working the way regulators envisioned."
+    },
+    {
+     "letter": "L20190404",
+     "text": "Most of the factors used in GSIB requirements are not risk-adjusted - and many of the calculations have no fundamental underpinning or logical justification."
+    },
+    {
+     "letter": "L20250407",
+     "text": "Dodd-Frank did do some good things, mostly by improving capital and liquidity requirements and by creating resolution mechanisms for failed investment banks."
+    }
+   ]
+  },
+  {
+   "id": "pileup",
+   "family": "rules",
+   "label": "Rules that overlap and pile up",
+   "rx": "overlap|duplicat|cumulative (effect|impact)|unintended consequences?|conflicting (rules|regulation)|interact(ion|ing) (of|between) (the )?(rules|regulat)",
+   "say": "He says rules from many agencies overlap and can have unintended consequences, and asks for rules that work better.",
+   "quotes": [
+    {
+     "letter": "L20120330",
+     "text": "We also believe there will be a lot of unintended consequences as a result of the complexity and interplay of all the regulations."
+    },
+    {
+     "letter": "L20190404",
+     "text": "We need good regulations, and we have to get better at effectively implementing them - accomplishing the desired good outcomes - while minimizing unnecessary costs and bad unintended consequences."
+    },
+    {
+     "letter": "L20250407",
+     "text": "Shortsighted and misguided policies often sound good politically but usually have unintended consequences that frequently hurt the very people those policies are trying to help."
+    }
+   ]
+  },
+  {
+   "id": "tbtf",
+   "family": "rules",
+   "label": "Ending too big to fail",
+   "rx": "too[- ]big[- ]to[- ]fail|resolution (plan|authority)|living will|orderly liquidation|bail[- ]?outs?|taxpayers?",
+   "say": "He writes about ending too big to fail: resolution plans, living wills and the idea that failing banks should not cost taxpayers.",
+   "quotes": [
+    {
+     "letter": "L20120330",
+     "text": "There would be no cost to taxpayers, and there would be no bailout by the government."
+    },
+    {
+     "letter": "L20100326",
+     "text": "The era of bailouts must end, and the oversight of system-wide risk must increase, among other changes."
+    },
+    {
+     "letter": "L20100326",
+     "text": "That's why we at JPMorgan Chase have argued for an enhanced resolution authority that would let regulators wind down failing firms in a controlled way that minimizes damage to the economy and will never cost the taxpayer anything."
+    }
+   ]
+  },
+  {
+   "id": "legal",
+   "family": "rules",
+   "label": "Fines and legal costs",
+   "rx": "(legal|litigation) (expense|costs?|matters|proceedings|issues)|settlements?\\b|consent order|\\bfines?\\b|mortgage[- ]related (matters|litigation)",
+   "say": "He reports legal settlements and the cost of litigation, and says how the firm was dealing with them.",
+   "quotes": [
+    {
+     "letter": "L20170404",
+     "text": "The collateral consequences of standing up to a regulator or losing at trial can be disproportionately negative when compared with the underlying issue or proposed settlement, and it can lead to the decision not to fight at all, no matter what the merits of the case may be."
+    },
+    {
+     "letter": "L20150408",
+     "text": "The good news is that our legal costs are coming down and, we hope, will normalize by 2016."
+    },
+    {
+     "letter": "L20140409",
+     "text": "Our financial results reflected strong underlying performance across our four main businesses - unfortunately marred by significant legal settlements largely related to mortgages."
+    }
+   ]
+  },
+  {
+   "id": "shadow",
+   "family": "rules",
+   "label": "Banks and non-banks",
+   "rx": "shadow bank|non[- ]?banks?\\b|private credit|market[- ]based (lending|finance)",
+   "say": "He writes about lending and financial services outside traditional banks, from shadow banks to private credit, and what that means for banks.",
+   "quotes": [
+    {
+     "letter": "L20210407",
+     "text": "America's financial system is the best the world has ever seen, from our regulatory system and rule of law to exchanges, venture capital and private capital, banks and shadow banks."
+    },
+    {
+     "letter": "L20230404",
+     "text": "The growing competition to banks from each other, as well as shadow banks, fintechs and large technology companies, is intense and clearly contributing to the diminishing role of banks and public companies in the United States and the global financial system."
+    },
+    {
+     "letter": "L20160406",
+     "text": "There are many non-bank participants that are starting to fill in some of the gaps."
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "family": "econ",
+   "label": "The Fed and interest rates",
+   "rx": "the Fed\\b|Federal Reserve|interest rates?|quantitative (easing|tightening)|\\bQE\\b|\\bQT\\b",
+   "say": "He discusses the Federal Reserve, interest rates, quantitative easing and quantitative tightening, and what they do to the economy and the bank.",
+   "quotes": [
+    {
+     "letter": "L20120330",
+     "text": "Quantitative easing may be good policy to help the economy recover, but it does artificially increase the value of government and government-guaranteed securities."
+    },
+    {
+     "letter": "L20240408",
+     "text": "Quantitative tightening is draining more than $900 billion in liquidity from the system annually - and we have never truly experienced the full effect of quantitative tightening on this scale."
+    },
+    {
+     "letter": "L20220404",
+     "text": "The Federal Reserve (the Fed) and the government did the right thing by taking bold dramatic actions following the misfortune unleashed by the pandemic."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "econ",
+   "label": "Inflation",
+   "rx": "\\binflation",
+   "say": "He writes about inflation and how it may affect growth and interest rates.",
+   "quotes": [
+    {
+     "letter": "L20240408",
+     "text": "Small changes in interest rates today may have less impact on inflation in the future than many people believe."
+    },
+    {
+     "letter": "L20250407",
+     "text": "The recent tariffs will likely increase inflation and are causing many to consider a greater probability of a recession."
+    },
+    {
+     "letter": "L20230404",
+     "text": "It is unclear how the Fed incorporated the enormous fiscal spending into both its forecasts for growth and inflation, as well as its need to continue QE as it did."
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "family": "econ",
+   "label": "Deficits and government debt",
+   "rx": "deficits?|national debt|government debt|federal debt|government spending|fiscal (policy|stimulus)",
+   "say": "He writes about government deficits and debt and what he thinks should be done about them.",
+   "quotes": [
+    {
+     "letter": "L20240408",
+     "text": "Importantly, the best way to handle our excess deficit and debt issues is to maximize economic growth."
+    },
+    {
+     "letter": "L20210407",
+     "text": "In good times, we should run a small surplus (~1%), and in bad times, we should have a small deficit (~4%-5%), such that debt to GDP stays fairly constant over time."
+    },
+    {
+     "letter": "L20210407",
+     "text": "Deficit spending for the two years combined is projected to total $6.8 trillion, or about 35% of GDP."
+    }
+   ]
+  },
+  {
+   "id": "infra",
+   "family": "econ",
+   "label": "Infrastructure and permitting",
+   "rx": "infrastructure|permitting|permits",
+   "say": "He calls for investment in infrastructure and for faster permitting and approval.",
+   "quotes": [
+    {
+     "letter": "L20210407",
+     "text": "Virtually everyone agrees that we have done a woefully inadequate job investing in our infrastructure - from highways, ports and water systems to airport modernization and other projects."
+    },
+    {
+     "letter": "L20170404",
+     "text": "Last, we need to assure that we have good infrastructure and not bridges to nowhere."
+    },
+    {
+     "letter": "L20250407",
+     "text": "These excessive regulatory and litigation costs result in higher costs across the whole economy, including infrastructure, utilities, education and other essentials."
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "family": "econ",
+   "label": "Immigration, skills and schools",
+   "rx": "immigra|job training|\\bskills\\b|public schools?|education system|K-12",
+   "say": "He writes about immigration, schools and job skills, and about what the firm does to train workers.",
+   "quotes": [
+    {
+     "letter": "L20210407",
+     "text": "We need more thoughtful immigration policies that will prevent such a brain drain."
+    },
+    {
+     "letter": "L20170404",
+     "text": "They need to partner with schools to let them know what skills are needed, help develop the appropriate curricula, help train teachers and be prepared to hire the students."
+    },
+    {
+     "letter": "L20260406",
+     "text": "In the United States, the number of immigrants has increased by more than 60% over the last 25 years."
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "family": "econ",
+   "label": "Health care",
+   "rx": "health ?care|medical costs",
+   "say": "He writes about the cost and quality of health care and about the firm's own health care efforts.",
+   "quotes": [
+    {
+     "letter": "L20180405",
+     "text": "We need to form a bipartisan group of experts whose direct charge is to fix our healthcare system."
+    },
+    {
+     "letter": "L20250407",
+     "text": "Healthcare would be more affordable if the exchanges were national and offered a broader range of insurance options people could buy."
+    },
+    {
+     "letter": "L20220404",
+     "text": "With Morgan Health, we have an opportunity to deliver and scale new health care models that improve the quality, equity and affordability of employer-sponsored healthcare."
+    }
+   ]
+  },
+  {
+   "id": "housing",
+   "family": "econ",
+   "label": "Housing and mortgages",
+   "rx": "mortgage (market|lending|rules?|standards|underwriting)|housing (market|bubble|finance|crisis|policy)|Fannie|Freddie|affordable housing",
+   "say": "He writes about mortgages and the housing market, from the loans of the mid-2000s to housing supply and affordability today.",
+   "quotes": [
+    {
+     "letter": "L20100326",
+     "text": "More positively, we took a leadership role in helping American homeowners through the most difficult housing market of a generation."
+    },
+    {
+     "letter": "L20120330",
+     "text": "What the world experienced was almost a collective brain freeze - traditional mortgage underwriting loosened over time (actively supported by the U.S. government) such that we got Alt-A mortgages, subprime mortgages and option-adjustable rate mortgages (option-ARM)."
+    },
+    {
+     "letter": "L20170404",
+     "text": "Owning a home is still the embodiment of the American Dream, and it is commonly the most important asset that most families have."
+    }
+   ]
+  },
+  {
+   "id": "globe",
+   "family": "econ",
+   "label": "China and the wider world",
+   "rx": "\\bChina\\b|geopolit|Russia|Ukraine|tariffs?|trade (war|deals?|policy)|sanctions|national security",
+   "say": "He writes about China, trade, tariffs, wars and national security, and how the firm weighs geopolitical risk.",
+   "quotes": [
+    {
+     "letter": "L20190404",
+     "text": "I say none of this to be negative about China (indeed, I have enormous respect for what the Chinese have accomplished in the economic realm) but just to give a balanced view."
+    },
+    {
+     "letter": "L20250407",
+     "text": "We do not need to fear China - we just need to get our act together."
+    },
+    {
+     "letter": "L20220404",
+     "text": "The war and prior trade disputes with China also highlight the critical importance of economic relationships and trade, particularly trade that involves anything affecting national security."
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "family": "econ",
+   "label": "Energy and climate",
+   "rx": "energy (policy|security|prices?|independence)|climate|net[- ]zero|oil and gas",
+   "say": "He writes about energy supply and climate policy, and what they cost and require.",
+   "quotes": [
+    {
+     "letter": "L20100326",
+     "text": "In the long run, we must confront our health and education systems; develop a real, substantive energy policy; and build the infrastructure for the future."
+    },
+    {
+     "letter": "L20230404",
+     "text": "The need to provide energy affordably and reliably for today, as well as make the necessary investments to decarbonize for tomorrow, underscores the inextricable links between economic growth, energy security and climate change."
+    },
+    {
+     "letter": "L20250407",
+     "text": "We have implemented many climate policies that do not effectively address climate change and raise the cost of living."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "family": "tech",
+   "label": "Artificial intelligence",
+   "rx": "artificial intelligence|\\bAI\\b|machine learning|generative",
+   "say": "He describes how the firm uses artificial intelligence and machine learning, and the risks and jobs questions it raises.",
+   "quotes": [
+    {
+     "letter": "L20190404",
+     "text": "We will try to retrain and redeploy our workforce as AI reduces certain types of jobs."
+    },
+    {
+     "letter": "L20230404",
+     "text": "We're imagining new ways to augment and empower employees with AI through human-centered collaborative tools and workflow, leveraging tools like large language models, including ChatGPT."
+    },
+    {
+     "letter": "L20240408",
+     "text": "You may already be aware that there are bad actors using AI to try to infiltrate companies' systems to steal money and intellectual property or simply to cause disruption and damage."
+    }
+   ]
+  },
+  {
+   "id": "fintech",
+   "family": "tech",
+   "label": "Fintech and new competitors",
+   "rx": "fintech|big tech|PayPal|Amazon|Google|Apple Pay",
+   "say": "He writes about fintech companies and large technology firms as competitors, and how the firm responds.",
+   "quotes": [
+    {
+     "letter": "L20160406",
+     "text": "It is unquestionable that FinTech will force financial institutions to move more quickly, and banks, regulators and government policy will need to keep pace."
+    },
+    {
+     "letter": "L20210407",
+     "text": "Fintech's ability to merge social media, use data smartly and integrate with other platforms rapidly (often without the disadvantages of being an actual bank) will help these companies win significant market share."
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "family": "tech",
+   "label": "Crypto and blockchain",
+   "rx": "bitcoin|crypto|blockchain|stablecoin|tokeniz|decentralized finance|\\bDeFi\\b",
+   "say": "He mentions Bitcoin, blockchain and tokenization, mostly as technology the firm uses or competes with.",
+   "quotes": [
+    {
+     "letter": "L20150408",
+     "text": "You all have read about Bitcoin, merchants building their own networks, PayPal and PayPal look-alikes."
+    },
+    {
+     "letter": "L20220404",
+     "text": "Decentralized finance and blockchain are real, new technologies that can be deployed in both public and private fashion, permissioned or not."
+    },
+    {
+     "letter": "L20260406",
+     "text": "In addition, a whole new set of competitors is emerging based on blockchain, which includes stablecoins, smart contracts and other forms of tokenization."
+    }
+   ]
+  },
+  {
+   "id": "cloud",
+   "family": "tech",
+   "label": "Technology spending",
+   "rx": "\\bcloud\\b|big data|technology (spend|invest|budget)|data cent(er|re)s?|modern(iz|is)(e|ing|ation)",
+   "say": "He writes about the firm's spending on technology and data, and about moving its systems to the cloud.",
+   "quotes": [
+    {
+     "letter": "L20190404",
+     "text": "We will be rapidly \"refactoring\" most of our applications to take full advantage of cloud computing."
+    },
+    {
+     "letter": "L20240408",
+     "text": "Getting our technology to the cloud - whether the public cloud or the private cloud - is essential to fully maximize all of our capabilities, including the power of our data."
+    },
+    {
+     "letter": "L20160406",
+     "text": "But comparing today's big data with yesterday's old-style data is like the difference between a mobile phone and a rotary phone."
+    }
+   ]
+  },
+  {
+   "id": "proud",
+   "family": "person",
+   "label": "Pride in his people",
+   "rx": "proud|pride|gratitude|grateful",
+   "say": "He thanks the firm's people and says he is proud of them, in most letters.",
+   "quotes": [
+    {
+     "letter": "L20130410",
+     "text": "We are so proud of what we do, day in and day out, for the clients and communities we serve."
+    },
+    {
+     "letter": "L20220404",
+     "text": "While I could get a little better at showing more gratitude on a day-to-day basis with my management team (I did give them biscuits in little pink boxes this year), they do know how much I trust, respect, appreciate and admire them."
+    },
+    {
+     "letter": "L20160406",
+     "text": "Of course, we have lost some people, but we wish them well - we are proud of our alumni."
+    }
+   ]
+  },
+  {
+   "id": "teachers",
+   "family": "person",
+   "label": "Who he learned from",
+   "rx": "Weill|Harrison|mentors?\\b|Friedman|Churchill|Lincoln|Roosevelt|my (father|mother|wife|family|grandfather|kids|children|teacher|dad|grandmother|parents)|when I (was|started|began|first)",
+   "say": "He sometimes draws on history and his own experience, citing Abraham Lincoln and Winston Churchill, or a lesson from his early years at the firm.",
+   "quotes": [
+    {
+     "letter": "L20240408",
+     "text": "One example: Many years ago when I was new to JPMorgan Chase, I learned that the company's security guards had been outsourced - to save money."
+    },
+    {
+     "letter": "L20160406",
+     "text": "One of the greatest men in America's history, President Abraham Lincoln, never drew straw men, never scapegoated and never denigrated any class of society - even though he probably had more reason to do so than many."
+    }
+   ]
+  },
+  {
+   "id": "leaders",
+   "family": "person",
+   "label": "Leadership and culture",
+   "rx": "management team|succession|\\bculture\\b|leadership (principles|team|development|lessons)|great leaders|good leaders",
+   "say": "He writes about leadership, the management team and the culture he wants in the firm.",
+   "quotes": [
+    {
+     "letter": "L20160406",
+     "text": "It is the job of our management team to keep our key talent educated, engaged, motivated and happy."
+    },
+    {
+     "letter": "L20210407",
+     "text": "Above all, it means building a company culture that respects and listens to everyone."
+    },
+    {
+     "letter": "L20250407",
+     "text": "A great culture is created by what you do and not by what you say."
+    }
+   ]
+  },
+  {
+   "id": "community",
+   "family": "world",
+   "label": "Communities and small business",
+   "rx": "Detroit|small business|underserved|Advancing Black|racial equity|racial wealth|community (development|investment|lending|bank)",
+   "say": "He writes about the communities the firm serves, small businesses and its investment in places such as Detroit.",
+   "quotes": [
+    {
+     "letter": "L20130410",
+     "text": "They are deeply embedded in their communities and are knowledgeable about their local consumers and small businesses."
+    },
+    {
+     "letter": "L20260406",
+     "text": "We are starting by supporting 10 million small businesses - up from 7 million served today - over the next several years."
+    }
+   ]
+  },
+  {
+   "id": "covid",
+   "family": "world",
+   "label": "The pandemic",
+   "rx": "pandemic|Covid|coronavirus|\\bPPP\\b|Paycheck Protection",
+   "say": "He writes about the pandemic, how the firm helped clients through it and what it showed about being prepared.",
+   "quotes": [
+    {
+     "letter": "L20200406",
+     "text": "The country was not adequately prepared for this pandemic - however, we can and should be more prepared for what comes next."
+    },
+    {
+     "letter": "L20210407",
+     "text": "A full-blown financial crisis would have made the COVID-19 recession far worse, deeper and longer."
+    },
+    {
+     "letter": "L20210407",
+     "text": "Finally, we sincerely hope that all the citizens of the global community will be able to move beyond this unprecedented pandemic and look forward to a brighter future."
+    }
+   ]
+  },
+  {
+   "id": "purpose",
+   "family": "world",
+   "label": "What companies are for",
+   "rx": "Business Roundtable|stakeholders?|purpose of a (corporation|company)|shareholder primacy",
+   "say": "He writes about stakeholders and the purpose of a company, including the Business Roundtable statement.",
+   "quotes": [
+    {
+     "letter": "L20210407",
+     "text": "Conversely, how can you have a healthy company if you neglect any of these stakeholders?"
+    },
+    {
+     "letter": "L20230404",
+     "text": "Diverse stakeholders need to come together, seeking the best answers through engagement around our common interest."
+    },
+    {
+     "letter": "L20170404",
+     "text": "Corporate governance in recent years has often been an area of intense debate among investors, corporate leaders and other stakeholders."
+    }
+   ]
+  },
+  {
+   "id": "capitalism",
+   "family": "world",
+   "label": "Capitalism, democracy and America",
+   "rx": "capitalism|free[- ]market|democracy|rule of law|American (dream|exceptionalism)|exceptional",
+   "say": "He writes about free markets, democracy and American strengths, and about what he thinks the country needs to do.",
+   "quotes": [
+    {
+     "letter": "L20110404",
+     "text": "In a free market economy, companies grow over time because they are winning customers."
+    },
+    {
+     "letter": "L20250407",
+     "text": "The government is simply not good at allocating capital in a free market."
+    },
+    {
+     "letter": "L20240408",
+     "text": "Overall, this process should be allowed to happen - it's part of the natural and healthy course of capitalism - and it can be done without harming the American taxpayer or economy."
+    }
+   ]
+  },
+  {
+   "id": "veterans",
+   "family": "world",
+   "label": "Veterans and the military",
+   "rx": "veterans?\\b|100,000 Jobs|military (hiring|spouses?|families)",
+   "say": "He writes about hiring veterans and military families, and about the firm's work on jobs for veterans.",
+   "quotes": [
+    {
+     "letter": "L20130410",
+     "text": "We work hard to leverage the valuable skills veterans bring to our company and to provide them with training and the unique support that might be required as they transition from the military to the corporate world."
+    },
+    {
+     "letter": "L20260406",
+     "text": "This includes expanding access to skills and job opportunities for veterans and strengthening apprenticeship pathways."
+    }
+   ]
+  }
+ ]
+}

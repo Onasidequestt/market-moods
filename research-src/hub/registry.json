@@ -380,6 +380,22 @@
         "125 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "dimon-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "dimon-letters.html",
+      "title": "What Jamie Dimon Kept Coming Back To",
+      "subtitle": "The ideas that recur across 20 years of letters to shareholders",
+      "summary": "The chairman and chief executive of JPMorgan Chase writes a long letter to shareholders each year. It reviews the firm's results, then turns to bank rules and the public questions he thinks matter for the country.",
+      "facts": [
+        "20 letters, signed 2007 to 2026",
+        "39 ideas",
+        "111 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }
