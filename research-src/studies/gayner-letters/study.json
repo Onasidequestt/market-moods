@@ -1,0 +1,207 @@
+{
+ "slug": "gayner-letters",
+ "person": "Tom Gayner",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/gayner-letters",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2005–08",
+   2005,
+   2009
+  ],
+  [
+   "2009–12",
+   2009,
+   2013
+  ],
+  [
+   "2013–16",
+   2013,
+   2017
+  ],
+  [
+   "2017–20",
+   2017,
+   2021
+  ],
+  [
+   "2021–25",
+   2021,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the letters",
+ "title": "What Tom Gayner kept coming back to",
+ "byline": "to Markel shareholders",
+ "hero": "Tom Gayner has signed Markel's annual letter to shareholders every year from 2005 to 2025. He signed first as chief investment officer, then as co-chief executive, and, for the letters of 2022 to 2025, as chief executive. We read the {N} letters, {first} to {last}, and marked which ideas each one returns to. Most were not written by him alone. The letters for 2005 to 2017 are signed by him together with Alan Kirshner, Tony Markel, Steve Markel and Richie Whitt, plus Paul Springman in 2005 to 2008 and Mike Crowley in 2010 to 2016. The letters for 2018 to 2021 are signed by him and Richie Whitt. Only the four letters for 2022 to 2025 carry his name alone. Every quotation about the person comes from those four.",
+ "source_url": "https://ir.mklgroup.com/investor-relations/financials/annual-reports/default.aspx",
+ "source_btn": "Read the annual reports at Markel Group",
+ "thesis": "The letters ask readers to judge Markel over long stretches, not one year, and to see it as insurance, investing and owned businesses working together.",
+ "lede": "The letters come back to the same few things: results over five years or more, good people and a written creed, insurance priced for a profit, and shares and businesses held for a very long time.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all"
+  ],
+  [
+   "4 of {N}",
+   "Letters he signed alone, 2022 to 2025"
+  ],
+  [
+   "17 of {N}",
+   "Letters co-signed with other executives, 2005 to 2021"
+  ],
+  [
+   "{n:ventures} of {N}",
+   "Letters that report on Markel Ventures"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The letters run from about 4,300 to about 8,300 words, so an idea has more room in some years than in others. Counts cover all {N} letters, including the co-signed ones. Compare periods with that in mind.",
+ "vs": {
+  "title": "What the letters set aside",
+  "explain": "Much of what the letters say is a rule about what not to do, followed by what the company does instead.",
+  "left": "What they set aside",
+  "right": "What the letters say",
+  "rows": [
+   [
+    "Judging a company by one year's results.",
+    "fiveyear:0"
+   ],
+   [
+    "Growing by cutting the price of insurance.",
+    "uwprofit:2"
+   ],
+   [
+    "Trading in and out of stocks.",
+    "lowturn:1"
+   ],
+   [
+    "Writing business that is priced too low.",
+    "pricing:1"
+   ]
+  ],
+  "take": "{q:compound:0}"
+ },
+ "rules": {
+  "title": "Five things the letters rule out",
+  "items": [
+   [
+    "Judging by one year",
+    "fiveyear:0"
+   ],
+   [
+    "Growth at the cost of underwriting discipline",
+    "uwprofit:2"
+   ],
+   [
+    "Trading often",
+    "lowturn:1"
+   ],
+   [
+    "Weak credit in the bond portfolio",
+    "bonds:0"
+   ],
+   [
+    "Forecasting interest rates",
+    "rates:2"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are letters to shareholders, but he also writes about himself and the people around him: the sports teams and orchestras he borrows from, who he thanks, and where the company fell short. Every quotation in this section comes from the four letters he signed alone, 2022 to 2025. The counts still cover all {N} letters.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} letters.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Results judged over five years or more",
+     "Four tests for choosing a stock",
+     "Reserves meant to be on the high side",
+     "The Markel Style as the company's creed"
+    ]
+   },
+   {
+    "title": "Louder in some years",
+    "items": [
+     "Catastrophe losses: 2005, 2017 and 2018",
+     "Insurance-linked securities: 2018",
+     "The pandemic: 2020",
+     "Inflation: 2022 and 2023"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "From six signers to one: the last four letters carry his name alone",
+     "Markel Ventures goes from a new line in 2009 to one of three engines by 2016",
+     "Intrinsic value per share is discussed at length in the 2023 to 2025 letters, and book value per share is called a weaker measure in 2024",
+     "First-person writing and thanks to named colleagues grow in 2022 to 2025"
+    ]
+   }
+  ],
+  "take": "In his words: {q:forever:0}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and Markel Group publishes each annual report free of charge.",
+  "buttons": [
+   [
+    "All annual reports, 2005 to today",
+    "https://ir.mklgroup.com/investor-relations/financials/annual-reports/default.aspx"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "The {N} letters to shareholders at the front of Markel's annual reports, {first}–{last}, about {wordsk},000 words, from the PDF files on the Markel Group investor relations site. There is one letter a year. The letters carry no day, so each is dated 31 December of the year it covers."
+  ],
+  [
+   "Who signed each letter.",
+   "Tom Gayner signed all {N}, but not alone. The four letters for 2022 to 2025 carry his name alone: about 23,000 words, 19 percent of the total. The four for 2018 to 2021 are signed by him and Richie Whitt as co-chief executives. The thirteen for 2005 to 2017 are signed by him together with Alan Kirshner, Tony Markel, Steve Markel and Richie Whitt in every year, plus Paul Springman in 2005 to 2008 and Mike Crowley in 2010 to 2016. In all, 17 of the {N} letters, about 81 percent of the words, are co-signed. The counts and the page's tallies include all {N}. Quotations in the section on the person come only from the four letters he signed alone."
+  ],
+  [
+   "What was left out.",
+   "Everything after each letter: the financial highlights, the Form 10-K and the financial statements. Inside the letters, the tables, photo captions and signature blocks were removed, and so was a message from the incoming chairman, Steve Markel, that sits inside the 2019 letter. We looked for transcripts of Gayner's own talks and interviews on first-party pages and found none, so none are used and nothing on this page is spoken."
+  ],
+  [
+   "The texts.",
+   "Markel's own PDF annual reports, converted to plain text by machine. The text layer in the 2025 report is scrambled, so the 2025 letter was read by optical character recognition (OCR) and its quotations were checked against that text."
+  ]
+ ],
+ "affiliation": "Tom Gayner or Markel Group",
+ "owner": "the letters are © Markel Group Inc.",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Tom Gayner Kept Coming Back To",
+  "subtitle": "The ideas that recur across 21 years of letters to Markel shareholders",
+  "summary": "Markel's investment chief, later co-chief executive and then chief executive, who has signed every annual letter since 2005. Seventeen were co-signed, four are his alone, and they return to long time frames, people and culture, and owning good businesses.",
+  "facts": [
+   "21 letters, 2005 to 2025",
+   "37 ideas",
+   "136 checked quotations"
+  ]
+ }
+}

@@ -1,0 +1,923 @@
+{
+ "families": [
+  {
+   "id": "ride",
+   "label": "The long view",
+   "color": "--c-ride"
+  },
+  {
+   "id": "right",
+   "label": "People and culture",
+   "color": "--c-right"
+  },
+  {
+   "id": "cut",
+   "label": "Underwriting",
+   "color": "--c-cut"
+  },
+  {
+   "id": "stk",
+   "label": "Investing",
+   "color": "--c-stk"
+  },
+  {
+   "id": "size",
+   "label": "Building the company",
+   "color": "--c-size"
+  },
+  {
+   "id": "old",
+   "label": "Owners and measures",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the letters",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "forever",
+   "family": "ride",
+   "label": "Forever, and right now",
+   "rx": "\\bforever\\b",
+   "say": "He describes a company that plans for forever and still has to perform right now. The pair of time horizons is named outright in the 2024 letter.",
+   "quotes": [
+    {
+     "letter": "L20161231",
+     "text": "We believe that Markel remains unique among most publicly traded companies in emphasizing the forever time horizon as much as we do."
+    },
+    {
+     "letter": "L20181231",
+     "text": "But, we always get to make those decisions with the Forever mindset guiding us while we do so."
+    },
+    {
+     "letter": "L20201231",
+     "text": "Serving others works forever."
+    },
+    {
+     "letter": "L20161231",
+     "text": "It guides our actions today and remains a resilient model that should endure forever."
+    }
+   ]
+  },
+  {
+   "id": "compound",
+   "family": "ride",
+   "label": "Compounding",
+   "rx": "\\bcompounding\\b|\\bcompounders?\\b|compound(s|ed)? (your|our|the|capital|value|at|over)",
+   "say": "Growth that builds on itself is the aim. The word is used for book value, for the share price and for reinvested capital.",
+   "quotes": [
+    {
+     "letter": "L20131231",
+     "text": "More important than any one year, is the long-term record of compounding the value of your company over time."
+    },
+    {
+     "letter": "L20231231",
+     "text": "Our long-term results stand as a testament to the value of persistence, rationality and compounding."
+    },
+    {
+     "letter": "L20241231",
+     "text": "Our stock price has compounded at approximately 15% a year since 1986."
+    },
+    {
+     "letter": "L20251231",
+     "text": "I believe that our unique design of compounding capital through disciplined reinvestment decisions, guided by our unique culture and architectural design, will continue to power these results in the years and decades ahead."
+    }
+   ]
+  },
+  {
+   "id": "intrinsic",
+   "family": "ride",
+   "label": "Intrinsic value, not the share price",
+   "rx": "intrinsic value",
+   "say": "He measures the company by an estimate of what it is worth per share, not by the day's share price. The estimate becomes a main yardstick in the 2019 and 2024 letters.",
+   "quotes": [
+    {
+     "letter": "L20081231",
+     "text": "When we think about \"value\" from an investment perspective, we think of intrinsic value."
+    },
+    {
+     "letter": "L20191231",
+     "text": "We then subtract out the debt we owe and divide by the number of shares outstanding to determine our estimate of the intrinsic value of each share of Markel."
+    },
+    {
+     "letter": "L20231231",
+     "text": "We've calculated intrinsic value per share following this method consistently ever since the IPO in 1986."
+    },
+    {
+     "letter": "L20241231",
+     "text": "As a \"Surgeon General's warning,\" we completely believe that no intrinsic value calculation is perfect."
+    }
+   ]
+  },
+  {
+   "id": "patience",
+   "family": "ride",
+   "label": "Patience",
+   "rx": "\\bpatien(ce|t)\\b|long game",
+   "say": "Patience is treated as a working rule: take the time, and do not force growth.",
+   "quotes": [
+    {
+     "letter": "L20061231",
+     "text": "The key, as with most other things, is patience, discipline and constant focus on long-term results."
+    },
+    {
+     "letter": "L20101231",
+     "text": "It takes time, patience, skill, dedication and some luck to get this done."
+    },
+    {
+     "letter": "L20241231",
+     "text": "Our diversification gives us the patience and strength to endure tough market cycles that may impact some of our businesses, while our specialization positions us to lead, not just participate, in the markets in which we operate."
+    }
+   ]
+  },
+  {
+   "id": "fiveyear",
+   "family": "ride",
+   "label": "Judge results over five years or more",
+   "rx": "(five|ten|twenty)[- ]year (period|results|record|numbers|measure|basis|time|average|return|growth|compounded)|longer time (frame|period|horizon)|meaningful (period|time)",
+   "say": "Results are judged over five years or more. The letters say the same period is used to set incentive pay.",
+   "quotes": [
+    {
+     "letter": "L20191231",
+     "text": "We think that looking at the five year numbers provides better and more meaningful data than year-by-year results."
+    },
+    {
+     "letter": "L20141231",
+     "text": "To begin to correct for this short-term distortion, we as senior managers mechanically use a rolling five-year measurement period to calibrate things like our incentive compensation."
+    },
+    {
+     "letter": "L20091231",
+     "text": "Over longer and more meaningful periods of time, such as 5 and 10 years, book value per share grew 11% and 15%, respectively."
+    },
+    {
+     "letter": "L20191231",
+     "text": "We use a five year measurement period to determine incentive compensation."
+    }
+   ]
+  },
+  {
+   "id": "style",
+   "family": "right",
+   "label": "The Markel Style",
+   "rx": "Markel Style",
+   "say": "The Markel Style is the short written creed the company has had since 1986. The letters cite it as the source of the culture.",
+   "quotes": [
+    {
+     "letter": "L20071231",
+     "text": "The results were very encouraging, and it is clear that at Markel we live, breathe and love the Markel Style."
+    },
+    {
+     "letter": "L20151231",
+     "text": "More importantly, you will find the spirit of the Markel Style embedded within the people of this organization."
+    },
+    {
+     "letter": "L20161231",
+     "text": "We think our culture as described by the Markel Style remains a powerful tool to drive the value and the fun of being part of this company."
+    }
+   ]
+  },
+  {
+   "id": "winwin",
+   "family": "right",
+   "label": "Win-win-win",
+   "rx": "win-win",
+   "say": "He describes a business that works for employees, customers and shareholders at once. The three-way form, win-win-win, runs through the letters from 2019.",
+   "quotes": [
+    {
+     "letter": "L20201231",
+     "text": "We define a great company as one with a culture and system of Win-Win-Win for our employees, our customers, and our shareholders."
+    },
+    {
+     "letter": "L20201231",
+     "text": "Win-Win-Win works and it represents the ultimate in sustainability."
+    },
+    {
+     "letter": "L20241231",
+     "text": "Our approach to business and investing is always done through a long-term lens, and with a win-win-win mentality."
+    },
+    {
+     "letter": "L20191231",
+     "text": "We follow a long term, win-win-win approach."
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "family": "right",
+   "label": "Good people come first",
+   "rx": "(right|great|talented|good|best|wonderful|fine) (people|associates|managers|leaders)|our (people|associates) (are|make|do)",
+   "say": "Hiring and keeping talented people is treated as the base of the whole business.",
+   "quotes": [
+    {
+     "letter": "L20101231",
+     "text": "If we attract and retain the best people through a combination of shared values and appropriate financial incentives, we will survive and prosper, and the value of your Company will grow."
+    },
+    {
+     "letter": "L20141231",
+     "text": "Talented people want to be part of this company."
+    },
+    {
+     "letter": "L20151231",
+     "text": "Talented people join and stay with Markel due to both our culture and opportunities to keep learning and growing."
+    },
+    {
+     "letter": "L20211231",
+     "text": "Our people are craftsmen who take pride in their companies."
+    }
+   ]
+  },
+  {
+   "id": "honest",
+   "family": "right",
+   "label": "Honesty and fairness",
+   "rx": "honesty|fairness|do what we say|keep(ing)? our word",
+   "say": "Honesty and fairness are named as the company's creed and as the way problems are approached.",
+   "quotes": [
+    {
+     "letter": "L20061231",
+     "text": "The most important aspects of our past successes and future prospects are that we approach issues and potential problems conservatively and with intellectual honesty."
+    },
+    {
+     "letter": "L20201231",
+     "text": "Our explicit creed that embraces hard work, a zealous pursuit of excellence, keeping a sense of humor, and honesty and fairness, never goes out of style."
+    }
+   ]
+  },
+  {
+   "id": "uwprofit",
+   "family": "cut",
+   "label": "Underwriting profit first",
+   "rx": "underwriting profit|underwriting discipline",
+   "say": "An insurer should earn a profit on the insurance itself. Growth is welcome only when it comes with that profit.",
+   "quotes": [
+    {
+     "letter": "L20051231",
+     "text": "Our financial model is to earn consistent underwriting profits and superior investment returns."
+    },
+    {
+     "letter": "L20061231",
+     "text": "At Markel, underwriting discipline represents both a philosophy and a process."
+    },
+    {
+     "letter": "L20061231",
+     "text": "In the short run, it is easy to sell the cheapest price and grow at the expense of underwriting discipline."
+    },
+    {
+     "letter": "L20061231",
+     "text": "While we do not force growth at Markel, growth is important and desirable for several reasons, as long as it is accompanied by underwriting profits."
+    }
+   ]
+  },
+  {
+   "id": "reserves",
+   "family": "cut",
+   "label": "Prudent reserves",
+   "rx": "reserv\\w+ .{0,60}(conservative|prudent|redundan|adequa)|(conservative|prudent)\\w* .{0,40}reserv",
+   "say": "The money set aside for future claims is meant to be on the high side. The same phrase, more likely redundant than deficient, returns across the years.",
+   "quotes": [
+    {
+     "letter": "L20051231",
+     "text": "Our long-stated goal and consistent philosophy is to establish loss reserves that are more likely redundant than deficient."
+    },
+    {
+     "letter": "L20101231",
+     "text": "We strive to make our loss reserves more likely redundant than deficient, and we err on the side of conservatism and maintaining the integrity of the balance sheet."
+    },
+    {
+     "letter": "L20241231",
+     "text": "And along the way, we'll keep ensuring our reserves are more likely redundant than deficient."
+    },
+    {
+     "letter": "L20251231",
+     "text": "Conservative reserving is like building a home on bedrock, rather than shifting sands."
+    }
+   ]
+  },
+  {
+   "id": "pricing",
+   "family": "cut",
+   "label": "Walk away from bad prices",
+   "rx": "hard market|soft market|price increases|rate increases|rate adequacy|underpriced|walk away",
+   "say": "When prices are too low, the answer is to write less business.",
+   "quotes": [
+    {
+     "letter": "L20051231",
+     "text": "As a result, we meet competition where we believe we have appropriate margins of safety and walk away from business that we believe is underpriced."
+    },
+    {
+     "letter": "L20131231",
+     "text": "In tough markets we will need to be extremely disciplined and willing to walk away from underpriced business."
+    },
+    {
+     "letter": "L20111231",
+     "text": "If the market is not willing to pay an appropriate price, we are prepared to walk away from many catastrophe-exposed risks."
+    }
+   ]
+  },
+  {
+   "id": "equities",
+   "family": "stk",
+   "label": "A portfolio of stocks held for years",
+   "rx": "equity (portfolio|investments)|publicly[- ]traded (equit|stock)",
+   "say": "Stocks sit beside bonds as one of the places the company puts its capital, picked with a fixed set of tests.",
+   "quotes": [
+    {
+     "letter": "L20111231",
+     "text": "We believe our equity portfolio is earning double-digit returns on an underlying basis and shows all signs of continuing to do so."
+    },
+    {
+     "letter": "L20141231",
+     "text": "Thirdly, we acquire publicly traded equity and fixed income securities for the dual purposes of supporting our insurance operations and earning good returns on our capital."
+    },
+    {
+     "letter": "L20201231",
+     "text": "Our third priority for capital is to acquire publicly traded equity securities."
+    },
+    {
+     "letter": "L20171231",
+     "text": "As we've written every year since 1999 we maintain a four step approach to selecting and managing our equity investments."
+    }
+   ]
+  },
+  {
+   "id": "lenses",
+   "family": "stk",
+   "label": "What he looks for in a company",
+   "rx": "four[- ]part|four (criteria|lenses|filters|principles)|talent and integrity|reasonable prices?",
+   "say": "The same four tests are repeated year after year for choosing a stock: a profitable business with good returns on capital, honest and talented managers, room to reinvest, and a fair price.",
+   "quotes": [
+    {
+     "letter": "L20071231",
+     "text": "On the equity side, we remain committed to our four-part philosophy by which we select our investments."
+    },
+    {
+     "letter": "L20141231",
+     "text": "We continue to use our four lenses to find and select investments and we often ignore investment fashions and conventional wisdom while doing so."
+    },
+    {
+     "letter": "L20151231",
+     "text": "To review, we follow a four part process of seeking profitable businesses with good returns on capital at modest leverage, with honest and talented managers, with reinvestment opportunities and capital discipline, at fair prices."
+    },
+    {
+     "letter": "L20201231",
+     "text": "Our North Star in making equity investment decisions is to follow our longstanding four part discipline."
+    }
+   ]
+  },
+  {
+   "id": "lowturn",
+   "family": "stk",
+   "label": "Buy and hold, low cost, low tax",
+   "rx": "turnover|buy[- ]and[- ]hold|low[- ]cost|tax[- ]efficien|hold (our )?(investments|stocks)",
+   "say": "Stocks are held for years. The letters tie that to lower costs and lower taxes.",
+   "quotes": [
+    {
+     "letter": "L20051231",
+     "text": "Additionally, our costs for managing, trading, and even making mistakes in our portfolio, are minimized by our ability to think about and hold investments for decades rather than for quarterly, or monthly performance."
+    },
+    {
+     "letter": "L20061231",
+     "text": "As such, we tend to buy and hold our equity investments for significantly longer periods of time than most institutional money managers."
+    },
+    {
+     "letter": "L20111231",
+     "text": "We continue to expect our time-tested, low cost and tax efficient approach to produce good results for you as our shareholders."
+    },
+    {
+     "letter": "L20141231",
+     "text": "Additionally, we tend to be incredibly tax efficient in managing our investments given our long-term ability to buy and hold quality equity investments."
+    }
+   ]
+  },
+  {
+   "id": "bonds",
+   "family": "stk",
+   "label": "High-quality bonds",
+   "rx": "high[- ]quality|credit quality|AA-rated|investment[- ]grade",
+   "say": "The bond portfolio is kept to the highest credit quality he can find.",
+   "quotes": [
+    {
+     "letter": "L20071231",
+     "text": "We avoided the debacle faced by many larger and more sophisticated investors in the fixed income markets by our stubborn insistence on basic and uncomplicated credit quality."
+    },
+    {
+     "letter": "L20171231",
+     "text": "In our fixed income operations we maintain the highest possible credit quality holdings we can find."
+    },
+    {
+     "letter": "L20161231",
+     "text": "We also maintain the highest credit quality that we can."
+    },
+    {
+     "letter": "L20241231",
+     "text": "We take little credit or currency risk in our fixed-income investments: 98% of our fixed-income securities (i.e., treasury, agency, municipal, and sovereign credit securities) are AA-rated or better."
+    }
+   ]
+  },
+  {
+   "id": "ventures",
+   "family": "size",
+   "label": "Markel Ventures",
+   "rx": "Markel Ventures",
+   "say": "Markel Ventures is the group of non-insurance companies the firm owns. The letters report on it in most years from 2009 to 2024.",
+   "quotes": [
+    {
+     "letter": "L20101231",
+     "text": "Fortunately, the Markel Ventures companies are not capital intensive and do not need massive doses of capital spending to remain competitive."
+    },
+    {
+     "letter": "L20181231",
+     "text": "The cash flows from our Markel Ventures operations are somewhat independent of insurance cycles, interest rate movements, and public equity volatility."
+    },
+    {
+     "letter": "L20221231",
+     "text": "When business operators think about a forever-home for their cherished business, Markel Ventures should spring to mind."
+    },
+    {
+     "letter": "L20231231",
+     "text": "Importantly, neither Mike, Andrew, I, nor any combination of us accomplished this feat without the outstanding leadership and contributions of the cadre of Markel Ventures CEOs, the Markel Ventures home office team, and the thousands of people throughout the organization."
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "family": "size",
+   "label": "A permanent home for businesses",
+   "rx": "permanent home|forever.home|permanent capital|autonomy|independently|decentralized|run (their|its) own",
+   "say": "Businesses that join are offered a permanent home and room to run themselves.",
+   "quotes": [
+    {
+     "letter": "L20101231",
+     "text": "If you or someone you know owns a business that meets these criteria and would like to find a permanent home let us know."
+    },
+    {
+     "letter": "L20121231",
+     "text": "Additionally, just as has been the case in our other acquisitions, the people of Thomco now have a permanent home with permanent capital to run their business."
+    },
+    {
+     "letter": "L20211231",
+     "text": "The diversification and autonomy of these businesses creates a durable and resilient ecosystem that drives Markel forward."
+    },
+    {
+     "letter": "L20241231",
+     "text": "Winners flourish with equal parts autonomy and accountability, allowing them to operate and apply their craft-it's the only way our leaders and their teams can reach their full potential."
+    }
+   ]
+  },
+  {
+   "id": "engines",
+   "family": "size",
+   "label": "Three engines",
+   "rx": "three engines|three-engine|\\bengines?\\b",
+   "say": "From 2016 the company is described as three engines: insurance, investments and Markel Ventures.",
+   "quotes": [
+    {
+     "letter": "L20191231",
+     "text": "We deploy three powerful financial engines at Markel, namely, our insurance businesses, our Markel Ventures operations, and our investment activities."
+    },
+    {
+     "letter": "L20201231",
+     "text": "In any given year, one engine may be under pressure but the other two can provide positive thrust."
+    },
+    {
+     "letter": "L20191231",
+     "text": "By contrast, we at Markel are well designed through our diversified three engine structure to accept volatility from any one stream of capital returns."
+    }
+   ]
+  },
+  {
+   "id": "diversify",
+   "family": "size",
+   "label": "Diversify and specialize",
+   "rx": "diversif",
+   "say": "Specialize in what you know, and spread the risk across more than one business.",
+   "quotes": [
+    {
+     "letter": "L20151231",
+     "text": "One way in which we've successfully maneuvered through these cycles and technological change is that from the very beginning Markel operated with a strategy of specialization and diversification."
+    },
+    {
+     "letter": "L20161231",
+     "text": "Diversification is a necessary condition to obtain resiliency, but it is not in and of itself sufficient to achieve that goal."
+    },
+    {
+     "letter": "L20181231",
+     "text": "Diversification means that we pursue more than one business or idea at a time."
+    },
+    {
+     "letter": "L20131231",
+     "text": "The combination of our long-term focus, discipline, and diversification allows us to be patient."
+    }
+   ]
+  },
+  {
+   "id": "ils",
+   "family": "size",
+   "label": "Insurance-linked securities and Nephila",
+   "rx": "Nephila|\\bILS\\b|insurance-linked",
+   "say": "Insurance-linked securities and the Nephila acquisition take up a large part of the 2018 letter and return in later ones.",
+   "quotes": [
+    {
+     "letter": "L20181231",
+     "text": "The change in the scope and scale of our Insurance Linked Securities (ILS) operations over the last five years is the most dramatic of all."
+    },
+    {
+     "letter": "L20181231",
+     "text": "We will learn, and we will adapt as necessary, to make our ILS operations a key contributor to our results over time."
+    },
+    {
+     "letter": "L20181231",
+     "text": "We believe in the future of the ILS market and that the results will balance back out towards a more sustainable equilibrium."
+    },
+    {
+     "letter": "L20221231",
+     "text": "The learning curve of ILS involved some big and painful bumps along the way."
+    }
+   ]
+  },
+  {
+   "id": "buyback",
+   "family": "size",
+   "label": "Buying back shares",
+   "rx": "repurchase|buyback|buy back",
+   "say": "Buying back the company's own shares is the fourth choice for spare capital, after growth, acquisitions and investments.",
+   "quotes": [
+    {
+     "letter": "L20191231",
+     "text": "We will be disciplined and rational as we repurchase shares just as we are in every other capital allocation decision."
+    },
+    {
+     "letter": "L20141231",
+     "text": "Our fourth and final choice for capital allocation happens when we believe that the repurchase of our own shares creates better returns than any of the first three choices."
+    },
+    {
+     "letter": "L20211231",
+     "text": "Fourth, if we've funded all three of those initiatives and still have excess capital, and if we believe Markel shares to be undervalued, we repurchase our own stock."
+    },
+    {
+     "letter": "L20221231",
+     "text": "Fourth, we repurchase our own shares."
+    }
+   ]
+  },
+  {
+   "id": "owners",
+   "family": "old",
+   "label": "Owners and stewards",
+   "rx": "\\bsteward|stewarding|your capital|your money|our (long-term )?owners|owners of (the|this|our)|owner's manual",
+   "say": "He writes to shareholders as owners, and describes the managers as stewards of their capital.",
+   "quotes": [
+    {
+     "letter": "L20131231",
+     "text": "We as managers are stewards of your capital."
+    },
+    {
+     "letter": "L20241231",
+     "text": "The word \"stewardship\" denotes guardianship over something bigger than us-something meant to last longer than us."
+    },
+    {
+     "letter": "L20121231",
+     "text": "As long as we find great businesses at reasonable prices, we'll allocate your capital to owning them to the fullest extent possible."
+    },
+    {
+     "letter": "L20141231",
+     "text": "We ask for an unusual degree of trust and flexibility from our owners and we try our best to be explicit in communicating how we are proceeding with our plan to build one of the world's great businesses."
+    },
+    {
+     "letter": "L20241231",
+     "text": "We've spent decades building enduring relationships with our long-term owners and aim to continue doing so."
+    }
+   ]
+  },
+  {
+   "id": "bookvalue",
+   "family": "old",
+   "label": "Book value per share",
+   "rx": "book value",
+   "say": "Book value per share is the yardstick in the early letters. The 2024 letter says it no longer works as the best metric.",
+   "quotes": [
+    {
+     "letter": "L20051231",
+     "text": "We expect each of our products to earn underwriting profits and contribute to our growth in book value."
+    },
+    {
+     "letter": "L20061231",
+     "text": "The measures on this chart reflect our core goals: underwriting profits and growth in book value per share."
+    },
+    {
+     "letter": "L20241231",
+     "text": "Part of our investors' confusion was warranted because, when Markel was just an insurance company, book value per share was the metric they historically relied on to count our golden eggs."
+    },
+    {
+     "letter": "L20241231",
+     "text": "As we've evolved into a diverse financial holding company, book value per share no longer works as the best metric to evaluate our performance."
+    }
+   ]
+  },
+  {
+   "id": "strength",
+   "family": "old",
+   "label": "A strong balance sheet",
+   "rx": "strong balance sheet|balance sheet (strength|is)|financial strength|financial flexib|capital strength",
+   "say": "A conservative balance sheet is presented as the base that lets the company act for the long term.",
+   "quotes": [
+    {
+     "letter": "L20061231",
+     "text": "We are particularly proud of our financial strength and the integrity of our balance sheet."
+    },
+    {
+     "letter": "L20091231",
+     "text": "Consequently we will always err on the side of conservatism to make sure we have the balance sheet strength to act in the long-term best interests of the Company."
+    },
+    {
+     "letter": "L20171231",
+     "text": "We believe this combination of activities and events stands as strong evidence of our financial strength, investment excellence, and conservative financial practices."
+    },
+    {
+     "letter": "L20251231",
+     "text": "All these actions and numbers speak to the underlying profitability and balance sheet strength of your company."
+    }
+   ]
+  },
+  {
+   "id": "cats",
+   "family": "world",
+   "label": "Catastrophes",
+   "rx": "catastroph|hurricane|wildfire|earthquake",
+   "say": "Storm and catastrophe losses are reported openly in the years they hit, from the hurricanes of 2005 to the record years of 2017 and 2018.",
+   "quotes": [
+    {
+     "letter": "L20051231",
+     "text": "Insurance is based on the law of large numbers, and with intelligent underwriting, a spread of risk and sound pricing, the insurance industry and Markel can continue to profitably respond to the need for protection from hurricane losses."
+    },
+    {
+     "letter": "L20171231",
+     "text": "While a record amount of catastrophic losses took place worldwide, our insurance operations were able to absorb those losses."
+    },
+    {
+     "letter": "L20181231",
+     "text": "ILS products provide real and valuable benefits to their customers to protect them in the event of major catastrophes."
+    },
+    {
+     "letter": "L20211231",
+     "text": "The cost of natural catastrophes continues to exceed historical averages."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "world",
+   "label": "Interest rates and inflation",
+   "rx": "inflation|(higher|lower|rising|falling|low|negative|declining) interest rates?|interest rates (rise|fall|decline|increase|continue|are|were|move|will|have)|forecast\\w* .{0,25}interest",
+   "say": "Interest rates and inflation come up as conditions to work within, not something to forecast.",
+   "quotes": [
+    {
+     "letter": "L20201231",
+     "text": "Interest rates continue to decline beyond any level ever seen in history."
+    },
+    {
+     "letter": "L20201231",
+     "text": "There has been no time on planet earth like today where interest rates in many locations are negative."
+    },
+    {
+     "letter": "L20181231",
+     "text": "We seek to minimize credit risk and we don't try to predict or forecast moves in interest rates."
+    },
+    {
+     "letter": "L20231231",
+     "text": "Inflation comes in many flavors."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "family": "world",
+   "label": "Technology and AI",
+   "rx": "technolog\\w* (to|will|can|and systems|tools|issues|change|progress)|artificial intelligence|\\bAI\\b|digital|information technology|big data|\\bsoftware",
+   "say": "Technology is something the company has to keep learning to use. The letters of 2016 and 2024 give it the most room.",
+   "quotes": [
+    {
+     "letter": "L20161231",
+     "text": "Business, (and life) these days, resembles an all-out, full sprint, winner take all race, to adapt to the changes wrought by technology."
+    },
+    {
+     "letter": "L20241231",
+     "text": "While technology will never provide a company with its soul or heartbeat, it can certainly enhance a company's senses."
+    },
+    {
+     "letter": "L20241231",
+     "text": "We know that we need to improve our technology and systems-which will, in turn, increase speed and lower expenses."
+    },
+    {
+     "letter": "L20181231",
+     "text": "The people of Markel figure out ways to create that bridge, and allow for progress that new products and technology bring to society."
+    }
+   ]
+  },
+  {
+   "id": "pandemic",
+   "family": "world",
+   "label": "The pandemic",
+   "rx": "pandemic|COVID|coronavirus",
+   "say": "The pandemic is the main outside event in the 2020 letter and is still mentioned in the letters through 2024.",
+   "quotes": [
+    {
+     "letter": "L20201231",
+     "text": "2020, the year of the pandemic, stands out as a punishingly brutal exam."
+    },
+    {
+     "letter": "L20201231",
+     "text": "While we in no way predicted the pandemic or the far reaching effects it would have on every aspect of our businesses and the daily lives of everyone on planet earth, we made forward progress this year despite the pandemic."
+    },
+    {
+     "letter": "L20201231",
+     "text": "We did so promptly as the pandemic unfolded and recognized the losses we believed we would face."
+    },
+    {
+     "letter": "L20211231",
+     "text": "The ongoing pandemic continues to make each and every day harder than what we would otherwise hope."
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "family": "person",
+   "label": "Lessons from sport",
+   "rx": "Ripken|athlete|coach|baseball|boxer|Celtics|basketball|football|Lombardi|team sport",
+   "say": "He compares the company to athletes and teams: showing up every day, and winning as a group.",
+   "quotes": [
+    {
+     "letter": "L20221231",
+     "text": "By showing up every day, Ripken multiplied the force of each of those other accomplishments."
+    },
+    {
+     "letter": "L20221231",
+     "text": "What is clear is that when Russell was on the floor, the Celtics won."
+    },
+    {
+     "letter": "L20221231",
+     "text": "We are a group of more than 20,000 Ripkens and Russells who work every day to do our best to serve our customers, our colleagues, and our shareholders."
+    }
+   ]
+  },
+  {
+   "id": "music",
+   "family": "person",
+   "label": "Songs and music",
+   "rx": "Springsteen|Beatles|\\bsang\\b|\\bsong|lyric|orchestra|\\bband\\b|music",
+   "say": "He uses an orchestra to describe how a company plays together.",
+   "quotes": [
+    {
+     "letter": "L20241231",
+     "text": "We're members of an orchestra, not solo musicians, and we enjoy playing a song that'll last for many generations."
+    },
+    {
+     "letter": "L20241231",
+     "text": "I don't think head coaches of successful teams or great orchestra conductors ever feel completely satisfied."
+    }
+   ]
+  },
+  {
+   "id": "books",
+   "family": "person",
+   "label": "Borrowed lines from films, books and poets",
+   "rx": "Lin Manuel|Walt Whitman|Clint Eastwood|Princess Bride|Ted Lasso|Robert Frost|Aristotle|Kesey|movie|poem|Sinatra|Shakespeare",
+   "say": "He borrows from poets and other artists to make a point.",
+   "quotes": [
+    {
+     "letter": "L20241231",
+     "text": "To borrow a phrase from Walt Whitman, such responsibility \"contains multitudes.\""
+    }
+   ]
+  },
+  {
+   "id": "colleagues",
+   "family": "person",
+   "label": "Naming and thanking colleagues",
+   "rx": "Richie|Whitt|Kirshner|Mike Crowley|Simon Wilson|Ken Newsome|Steve Markel|Tony Markel|Debra",
+   "say": "He names the people he works with and thanks them, sometimes at length.",
+   "quotes": [
+    {
+     "letter": "L20221231",
+     "text": "Richie always put the interest of Markel first."
+    },
+    {
+     "letter": "L20221231",
+     "text": "Richie retired at the end of 2022 after more than 30 years at Markel."
+    },
+    {
+     "letter": "L20221231",
+     "text": "I could ask no more of any human being and I hope you will join me in thanking Richie for his accomplishments and contributions."
+    },
+    {
+     "letter": "L20251231",
+     "text": "I can only hope and pray that I would respond to life's challenges in the way I've seen Debra do so."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "person",
+   "label": "Saying what went wrong",
+   "rx": "mistake|disappoint|painful|lesson|we fell short|lessons",
+   "say": "He says where the company fell short and what it learned.",
+   "quotes": [
+    {
+     "letter": "L20231231",
+     "text": "In 2023, we fell short in anticipating and predicting the scale and extent of social inflation in certain pockets of our insurance operations."
+    },
+    {
+     "letter": "L20231231",
+     "text": "Unfortunately, we fell short of our goals in our Insurance engine."
+    },
+    {
+     "letter": "L20241231",
+     "text": "This episode taught us a valuable lesson, and I'm confident that we will respond quicker in the future."
+    },
+    {
+     "letter": "L20241231",
+     "text": "Some of our biggest challenges and disappointments occurred in construction defects, general liability, and risk-managed professional liability lines."
+    }
+   ]
+  },
+  {
+   "id": "optimism",
+   "family": "person",
+   "label": "Optimism",
+   "rx": "\\boptimis",
+   "say": "He ends sections and letters on hope, asking readers to share his optimism.",
+   "quotes": [
+    {
+     "letter": "L20231231",
+     "text": "By the time you finish reading, I hope you will share my optimism that we are truly on the path of building one of the world's great companies."
+    },
+    {
+     "letter": "L20251231",
+     "text": "There will always be highs and lows, but I hope you share my sense of accomplishment and optimism when you examine the ledgers."
+    },
+    {
+     "letter": "L20221231",
+     "text": "We also remain optimistic that the ongoing trends of growth and profitability you see in this five-year table will continue to move up and to the right over time."
+    },
+    {
+     "letter": "L20241231",
+     "text": "The improving results in 2024 bear some fruit from those efforts, and we are optimistic about ongoing improvements."
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "family": "person",
+   "label": "Fun and joy",
+   "rx": "\\bfun\\b|sense of humor|\\bjoy\\b|exhilarating|\\blaugh|smile",
+   "say": "The letters speak of fun, joy and humor, from the Markel Style's sense of humor to an exhilarating and fun journey.",
+   "quotes": [
+    {
+     "letter": "L20221231",
+     "text": "We're on an exhilarating and fun journey."
+    },
+    {
+     "letter": "L20241231",
+     "text": "We laugh, cry, and live meaningful lives because of what this company does every day."
+    },
+    {
+     "letter": "L20231231",
+     "text": "Markel Group remains a distinctive and special organization, and it is a great joy in my life to serve as your CEO."
+    }
+   ]
+  },
+  {
+   "id": "ivoice",
+   "family": "person",
+   "label": "Speaking as I",
+   "rx": "\\bI (hope|believe|think|am|have|want|appreciate|know|write|share|take|stand|describe|retain|will|can|would)\\b|\\bmy\\b|\\bI'(m|ve|d)\\b",
+   "say": "Before 2022 the letters mostly say we. The four he signed alone say I far more often.",
+   "quotes": [
+    {
+     "letter": "L20241231",
+     "text": "I write as if we were sitting together and having a conversation."
+    },
+    {
+     "letter": "L20241231",
+     "text": "As the chief steward of this redwood tree, my calling is to create and foster the conditions that help the tree achieve durable, healthy, and resilient growth over time."
+    },
+    {
+     "letter": "L20241231",
+     "text": "Third, as an investor and capital allocator, I retain the final say regarding our business's discretionary cash flows."
+    },
+    {
+     "letter": "L20241231",
+     "text": "I write this letter as if we swapped places-to give you as fulsome a report as we would hope to receive if our roles were reversed."
+    }
+   ]
+  }
+ ]
+}
