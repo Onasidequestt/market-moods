@@ -1,0 +1,142 @@
+{
+ "buffett-letters": {
+  "name": "Warren Buffett",
+  "who": "Chairman of Berkshire Hathaway, which he ran as chief executive from 1970 to 2025. Featured because his annual letters are the most widely read writing in investing."
+ },
+ "buffett-themes": {
+  "name": "Warren Buffett",
+  "who": "Chairman of Berkshire Hathaway, which he ran as chief executive from 1970 to 2025. Featured because his annual letters are the most widely read writing in investing."
+ },
+ "marks-memos": {
+  "name": "Howard Marks",
+  "who": "Co-founder of Oaktree Capital Management, a firm known for lending to and buying the debt of troubled companies. Featured because he has explained market cycles and risk in memos to clients since 1990."
+ },
+ "rochon-letters": {
+  "name": "François Rochon",
+  "who": "Founder of Giverny Capital, a money manager in Montreal. Featured because his yearly letters are unusually open, with a list of his own mistakes every year."
+ },
+ "watsa-letters": {
+  "name": "Prem Watsa",
+  "who": "Founder, chairman and chief executive of Fairfax Financial, a Canadian insurance holding company he has run since 1985. Featured because he has written a long letter to shareholders every year since."
+ },
+ "nygren-commentary": {
+  "name": "Bill Nygren",
+  "who": "Portfolio manager of the Oakmark Fund at Harris Associates in Chicago. Featured because he has explained his value-investing decisions to fund holders every quarter for more than two decades."
+ },
+ "fink-letters": {
+  "name": "Larry Fink",
+  "who": "Co-founder, chairman and chief executive of BlackRock, the world's largest asset manager. Featured because his yearly letters reach more company bosses and savers than almost anyone's."
+ },
+ "ackman-letters": {
+  "name": "Bill Ackman",
+  "who": "Founder and chief executive of Pershing Square Capital Management, a fund that owns large stakes in a small number of companies and pushes for change at them. Featured because he sets out his reasoning at length in public."
+ },
+ "dalio-essays": {
+  "name": "Ray Dalio",
+  "who": "Founder of Bridgewater Associates, one of the world's largest hedge funds. Featured because he publishes long essays on how debt, money and the rise and fall of countries work."
+ },
+ "soros-essays": {
+  "name": "George Soros",
+  "who": "Founder of Soros Fund Management and the Quantum Fund, known for his 1992 bet against the British pound. Featured because he wrote for decades about his theory of how markets and beliefs shape each other."
+ },
+ "grantham-letters": {
+  "name": "Jeremy Grantham",
+  "who": "Co-founder of GMO, an investment firm in Boston. Featured because he is known for studying market bubbles and writing about them as they happen."
+ },
+ "gross-outlooks": {
+  "name": "Bill Gross",
+  "who": "Co-founder of PIMCO, where he ran what was for years the world's largest bond fund. Featured because he wrote a monthly Investment Outlook for decades, one of the most-read views on bonds and interest rates."
+ },
+ "munger-letters": {
+  "name": "Charlie Munger",
+  "who": "Vice chairman of Berkshire Hathaway and Warren Buffett's business partner until his death in 2023. Featured because his letters and speeches set out the plain, many-sided way of thinking he was known for."
+ },
+ "druckenmiller-talks": {
+  "name": "Stanley Druckenmiller",
+  "who": "Founder of Duquesne Capital, who also ran George Soros's Quantum Fund from 1988 to 2000. Featured because he is among the best-known traders of whole economies and currencies. He wrote no public letters, so this study uses his talks and interviews."
+ },
+ "graham-writings": {
+  "name": "Benjamin Graham",
+  "who": "Investor, Columbia University teacher and author of The Intelligent Investor, who died in 1976. Featured because he is seen as the founder of value investing and was Warren Buffett's teacher."
+ },
+ "sleep-letters": {
+  "name": "Nick Sleep",
+  "who": "Co-founder of the Nomad Investment Partnership, a London fund that ran from 2001 to 2014. Featured because its letters, later released free, are prized by investors for their thinking on companies that share their savings with customers."
+ },
+ "bogle-speeches": {
+  "name": "John Bogle",
+  "who": "Founder of Vanguard, who launched the first index fund for ordinary investors in 1976. He died in 2019. Featured because he spent decades arguing in speeches that low costs matter more than picking winners."
+ },
+ "mauboussin-papers": {
+  "name": "Michael Mauboussin",
+  "who": "Head of Consilient Research at Counterpoint Global, part of Morgan Stanley, and a teacher at Columbia Business School. Featured because his research papers on valuing companies, and on skill and luck, are widely read by professional investors."
+ },
+ "leonard-letters": {
+  "name": "Mark Leonard",
+  "who": "Founder of Constellation Software, a Canadian company that buys and keeps small software businesses. Featured because his short letters on how to put a company's money to work are studied closely by investors."
+ },
+ "asness-perspectives": {
+  "name": "Cliff Asness",
+  "who": "Co-founder of AQR Capital Management, a firm that invests by rules and data, not by picking stocks one at a time. Featured because he writes frankly and often about what the numbers do and do not show."
+ },
+ "smith-letters": {
+  "name": "Terry Smith",
+  "who": "Founder of Fundsmith, one of Britain's largest funds. Featured because his yearly letters set out a simple approach in plain words: buy good companies, do not overpay, do nothing."
+ },
+ "bezos-letters": {
+  "name": "Jeff Bezos",
+  "who": "Founder of Amazon and its chief executive until 2021. Not an investor: featured because his yearly letters to shareholders are among the most-quoted writing on running a company for the long term."
+ },
+ "dimon-letters": {
+  "name": "Jamie Dimon",
+  "who": "Chairman and chief executive of JPMorgan Chase, the largest bank in the United States. Featured because his long yearly letters cover the bank, the economy and public policy."
+ },
+ "gayner-letters": {
+  "name": "Tom Gayner",
+  "who": "Chief executive of Markel Group, an insurance holding company, where he has managed the investments since 1990. Featured because Markel is often compared with Berkshire Hathaway and he writes in a similar plain style."
+ },
+ "loeb-letters": {
+  "name": "Dan Loeb",
+  "who": "Founder of Third Point, a hedge fund that takes stakes in companies and presses them to change. Featured because his letters to investors and to company boards are known for being direct."
+ },
+ "miller-letters": {
+  "name": "Bill Miller",
+  "who": "Founder of Miller Value Partners, who earlier ran the Legg Mason Value Trust, which beat the S&P 500 index for 15 years in a row from 1991 to 2005. Featured because he wrote through both that run and the heavy losses that followed in 2008."
+ },
+ "hawkins-letters": {
+  "name": "Mason Hawkins",
+  "who": "Founder of Southeastern Asset Management in Memphis, which runs the Longleaf Partners Funds. Featured because the funds have sent value-investing letters to shareholders for decades."
+ },
+ "romick-commentary": {
+  "name": "Steven Romick",
+  "who": "Manager of the FPA Crescent Fund since 1993. Featured because his quarterly commentaries explain a cautious style that can hold cash and bonds as well as shares."
+ },
+ "baron-letters": {
+  "name": "Ron Baron",
+  "who": "Founder of Baron Capital, a New York fund firm that buys growing companies and holds them for many years. Featured because he has written to fund shareholders every quarter for decades."
+ },
+ "akre-letters": {
+  "name": "Chuck Akre",
+  "who": "Founder of Akre Capital Management in Virginia. Featured because he is known for a simple test for businesses that can grow their value for many years, which he calls the three-legged stool."
+ },
+ "spier-letters": {
+  "name": "Guy Spier",
+  "who": "Manager of the Aquamarine Fund in Zurich. Featured because he writes openly about his own habits and mistakes as an investor."
+ },
+ "damodaran-blog": {
+  "name": "Aswath Damodaran",
+  "who": "Professor of finance at New York University's Stern School of Business. Featured because he teaches how to value companies and has shared his working, numbers included, on a free blog since 2008."
+ },
+ "hussman-comments": {
+  "name": "John Hussman",
+  "who": "President of the Hussman Funds and a former economics professor. Featured because he has published a regular market comment for more than twenty years, with a strong focus on how expensive shares are."
+ },
+ "housel-essays": {
+  "name": "Morgan Housel",
+  "who": "Partner at Collaborative Fund and author of The Psychology of Money. Featured because his short essays on how people behave with money are among the most widely shared in finance."
+ },
+ "pabrai-letters": {
+  "name": "Mohnish Pabrai",
+  "who": "Founder of the Pabrai Investment Funds. Featured because he openly copies the methods of Warren Buffett and Charlie Munger and explains his thinking in public talks."
+ }
+}

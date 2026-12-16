@@ -8,6 +8,7 @@ import { fileURLToPath } from "node:url";
 import { siteHeader, esc } from "../buffett/build.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url)), root = join(here, "..", "..");
+export const people = JSON.parse(readFileSync(join(here, "people.json"), "utf8"));
 export const registry = JSON.parse(readFileSync(join(here, "registry.json"), "utf8"));
 
 export function validate(r = registry) {
@@ -26,7 +27,7 @@ export function page(r = registry) {
   const css = readFileSync(join(here, "..", "buffett", "styles.css"), "utf8");
   const live = r.items.filter(i => i.status === "live");
   const desc = "Research from Market Moods: long-form studies and tools on market psychology and economic reality. Independent research; not investment advice.";
-  const card = i => `<li><a class="card study" href="${esc(i.href)}"><span class="kind">${esc(i.kind)}</span><h3>${esc(i.title)}</h3>${i.subtitle ? `<p class="sub">${esc(i.subtitle)}</p>` : ""}<p>${esc(i.summary)}</p>${i.facts ? `<ul class="facts">${i.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}<span class="open">Open &rsaquo;</span></a></li>`;
+  const card = i => `<li><a class="card study" href="${esc(i.href)}"><span class="kind">${esc(i.kind)}</span><h3>${esc(i.title)}</h3>${i.subtitle ? `<p class="sub">${esc(i.subtitle)}</p>` : ""}${people[i.id] ? `<p class="who"><b>Who:</b> ${esc(people[i.id].who)}</p>` : ""}<p>${esc(i.summary)}</p>${i.facts ? `<ul class="facts">${i.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}<span class="open">Open &rsaquo;</span></a></li>`;
   const sections = r.sections.map(s => { const its = live.filter(i => i.section === s.id); return its.length ? `<section class="sec" aria-labelledby="h-${s.id}"><div class="wrap"><h2 id="h-${s.id}">${esc(s.title)}</h2><p class="lede">${esc(s.blurb)}</p><ul class="studies">${its.map(card).join("")}</ul></div></section>` : ""; }).join("\n");
   return `<!doctype html>
 <html lang="en">
@@ -53,6 +54,8 @@ ${css}
   a.study h3 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 28px; line-height: 1.1; }
   a.study .sub { margin: 6px 0 0; font-family: var(--serif); font-style: italic; font-size: 17px; color: var(--ink-2); }
   a.study p { margin: 12px 0 0; font-size: 15px; line-height: 1.55; color: var(--ink-2); }
+  a.study .who { font-size: 14px; padding-left: 10px; border-left: 2px solid var(--line-2); }
+  a.study .who b { color: var(--ink); font-weight: 600; }
   a.study .facts { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
   a.study .facts li { font-size: 12px; padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
   a.study .open { margin-top: auto; padding-top: 18px; font-size: 14px; font-weight: 600; }

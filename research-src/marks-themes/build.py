@@ -6,6 +6,8 @@ D = json.load(open(os.path.join(here, "data.json"))); T = {t["id"]: t for t in D
 TITLE = {l["id"]: l["title"].strip('"') for l in D["letters"]}
 N = D["totals"]["letters"]; e = html.escape; NT = len(D["themes"]); SPAN = D["totals"]["last"] - D["totals"]["first"]
 DRAFT = "--live" not in sys.argv
+WHO = json.load(open(os.path.join(root, "research-src", "hub", "people.json"))).get("marks-memos", {}).get("who", "")
+WHOHTML = f'<p class="herotext" style="margin:0 0 12px;padding-left:12px;border-left:3px solid currentColor;font-size:.98rem"><b>Who he is.</b> {html.escape(WHO)}</p>\n  ' if WHO else ""
 def cite(i): return f"{TITLE[i]}, {i[1:5]}"
 def q(t, k=0): x = T[t]["quotes"][k]; return f'<q>{e(x["text"])}</q> <cite>{e(cite(x["letter"]))}</cite>'
 def col(t): return f'var({F[T[t]["family"]]["color"]})'
@@ -53,7 +55,7 @@ page = f'''<!doctype html>
   <p class="kick">A visual guide to the memos</p>
   <h1 class="book">What Howard Marks kept coming back to</h1>
   <p class="byline"><b>{N} memos</b> <span>&middot; to Oaktree clients &middot; {D["totals"]["first"]}&ndash;{D["totals"]["last"]}</span></p>
-  <p class="herotext">Howard Marks has written memos to his clients for {SPAN} years. We read every one that Oaktree publishes and marked which ideas each one returns to. This page shows the pattern. The memos are free to read, and they are better than any summary of them.</p>
+  {WHOHTML}<p class="herotext">Howard Marks has written memos to his clients for {SPAN} years. We read every one that Oaktree publishes and marked which ideas each one returns to. This page shows the pattern. The memos are free to read, and they are better than any summary of them.</p>
   <div class="buy"><a class="btn solid" href="https://www.oaktreecapital.com/insights/memos" target="_blank" rel="noopener">Read the memos at Oaktree <span aria-hidden="true">&rarr;</span></a><a class="btn" href="#explore">Explore all {NT} ideas <span aria-hidden="true">&darr;</span></a><a class="btn" href="#method">How this was made <span aria-hidden="true">&darr;</span></a></div>
 </section>
 

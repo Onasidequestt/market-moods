@@ -1,0 +1,1187 @@
+{
+ "title": "What they wrote in the moment",
+ "intro": [
+  "When markets broke, well-known investors were writing letters, memos and essays. This page shows what they wrote at the time, in their own words, with the date."
+ ],
+ "people": {
+  "rochon-letters": {
+   "name": "François Rochon",
+   "page": "rochon-letters.html",
+   "corpus": "~/marketmoods-studies/rochon-letters"
+  },
+  "watsa-letters": {
+   "name": "Prem Watsa",
+   "page": "watsa-letters.html",
+   "corpus": "~/marketmoods-studies/watsa-letters"
+  },
+  "nygren-commentary": {
+   "name": "Bill Nygren",
+   "page": "nygren-commentary.html",
+   "corpus": "~/marketmoods-studies/nygren-commentary"
+  },
+  "fink-letters": {
+   "name": "Larry Fink",
+   "page": "fink-letters.html",
+   "corpus": "~/marketmoods-studies/fink-letters"
+  },
+  "ackman-letters": {
+   "name": "Bill Ackman",
+   "page": "ackman-letters.html",
+   "corpus": "~/marketmoods-studies/ackman-letters"
+  },
+  "dalio-essays": {
+   "name": "Ray Dalio",
+   "page": "dalio-essays.html",
+   "corpus": "~/marketmoods-studies/dalio-essays"
+  },
+  "soros-essays": {
+   "name": "George Soros",
+   "page": "soros-essays.html",
+   "corpus": "~/marketmoods-studies/soros-essays"
+  },
+  "grantham-letters": {
+   "name": "Jeremy Grantham",
+   "page": "grantham-letters.html",
+   "corpus": "~/marketmoods-studies/grantham-letters"
+  },
+  "gross-outlooks": {
+   "name": "Bill Gross",
+   "page": "gross-outlooks.html",
+   "corpus": "~/marketmoods-studies/gross-outlooks"
+  },
+  "munger-letters": {
+   "name": "Charlie Munger",
+   "page": "munger-letters.html",
+   "corpus": "~/marketmoods-studies/munger-letters"
+  },
+  "druckenmiller-talks": {
+   "name": "Stanley Druckenmiller",
+   "page": "druckenmiller-talks.html",
+   "corpus": "~/marketmoods-studies/druckenmiller-talks"
+  },
+  "graham-writings": {
+   "name": "Benjamin Graham",
+   "page": "graham-writings.html",
+   "corpus": "~/marketmoods-studies/graham-writings"
+  },
+  "marks-memos": {
+   "name": "Howard Marks",
+   "page": "marks-memos.html",
+   "corpus": "~/marketmoods-marks"
+  },
+  "buffett-themes": {
+   "name": "Warren Buffett",
+   "page": "buffett-themes.html",
+   "corpus": "~/marketmoods-buffett/study2"
+  }
+ },
+ "events": [
+  {
+   "id": "crash1987",
+   "title": "The 1987 crash",
+   "a": "1987-10-01",
+   "b": "1988-03-31",
+   "window": "Oct 1987 to Mar 1988",
+   "fact": "On Monday 19 October 1987, known as Black Monday, share prices fell sharply in New York and in markets around the world.",
+   "people": [
+    {
+     "slug": "soros-essays",
+     "first": "1988-01-14",
+     "cards": [
+      {
+       "id": "S19880114",
+       "sort": "1988-01-14",
+       "title": "Brady Commission Should’ve Stressed Market Stability",
+       "date_text": "14 January 1988",
+       "exact": true,
+       "src": "https://www.georgesoros.com/1988/01/14/brady-commission-shouldve-stressed-market-stability/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Events have demonstrated that financial markets are inherently unstable. Moreover, the instability is cumulative: The longer markets function without supervision explicitly aimed at maintaining stability, the greater the danger of an accident like Oct. 19, 1987."
+       ]
+      },
+      {
+       "id": "S19880316",
+       "sort": "1988-03-16",
+       "title": "After Black Monday",
+       "date_text": "16 March 1988",
+       "exact": true,
+       "src": "https://www.georgesoros.com/1988/03/16/after-black-monday/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The stock market crash of 1987 was an event of historical significance for the world economy."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "buffett-themes",
+     "first": "1988-02-29",
+     "cards": [
+      {
+       "id": "B1987",
+       "sort": "1988-02-29",
+       "title": "Chairman's letter for 1987",
+       "date_text": "signed 29 February 1988",
+       "exact": true,
+       "src": "https://www.berkshirehathaway.com/letters/letters.html",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "During the break in October, a few stocks fell to prices that interested us, but we were unable to make meaningful purchases before they rebounded.",
+        "Volatility caused by money managers who speculate irrationally with huge sums will offer the true investor more chances to make intelligent investment moves."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "watsa-letters",
+     "first": "1988-03-31",
+     "cards": [
+      {
+       "id": "L19880331",
+       "sort": "1988-03-31",
+       "title": "Annual letter to shareholders for 1987",
+       "date_text": "dated 31 March 1988",
+       "exact": true,
+       "src": "https://www.fairfax.ca/investors/",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "Many have suggested that the crash in October could lead to a depression. Can this be 1929 repeated all over again? Unfortunately, we don't know the answer to these questions."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dotcom",
+   "title": "The dot-com bubble and bust",
+   "a": "1999-01-01",
+   "b": "2002-12-31",
+   "window": "Jan 1999 to Dec 2002",
+   "fact": "US technology shares rose steeply in the late 1990s, the Nasdaq Composite peaked in March 2000, and shares fell until October 2002.",
+   "people": [
+    {
+     "slug": "watsa-letters",
+     "first": "1999-03-01",
+     "cards": [
+      {
+       "id": "L19990301",
+       "sort": "1999-03-01",
+       "title": "Annual letter to shareholders for 1998",
+       "date_text": "dated 1 March 1999",
+       "exact": true,
+       "src": "https://www.fairfax.ca/investors/",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "The speculative juices are flowing freely in the U.S. but the music will stop and many investors (speculators!) will not have any chairs to sit on."
+       ]
+      },
+      {
+       "id": "L20010301",
+       "sort": "2001-03-01",
+       "title": "Annual letter to shareholders for 2000",
+       "date_text": "dated 1 March 2001",
+       "exact": true,
+       "src": "https://www.fairfax.ca/investors/",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "The speculation that we documented in our 1999 Annual Report ended with a thud in 2000 as technology stocks came back to earth."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "marks-memos",
+     "first": "2000-01-02",
+     "cards": [
+      {
+       "id": "M20000102",
+       "sort": "2000-01-02",
+       "title": "bubble.com",
+       "date_text": "2 January 2000",
+       "exact": true,
+       "src": "https://www.oaktreecapital.com/docs/default-source/memos/2000-01-02-bubble.pdf?sfvrsn=37bc0f65_5",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "In short, I find the evidence of an overheated, speculative market in technology, Internet and telecommunications stocks overwhelming, as are the similarities to past manias."
+       ]
+      },
+      {
+       "id": "M20011120",
+       "sort": "2001-11-20",
+       "title": "You Can't Predict. You Can Prepare.",
+       "date_text": "20 November 2001",
+       "exact": true,
+       "src": "https://www.oaktreecapital.com/docs/default-source/memos/2001-11-20-you-cant-predict-you-can-prepare.pdf?sfvrsn=bc00f65_6",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "I don't think anyone can say just what it was that caused the tech bubble to burst."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "buffett-themes",
+     "first": "2000-03-01",
+     "cards": [
+      {
+       "id": "B1999",
+       "sort": "2000-03-01",
+       "title": "Chairman's letter for 1999",
+       "date_text": "signed 1 March 2000",
+       "exact": true,
+       "src": "https://www.berkshirehathaway.com/letters/letters.html",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "If investor expectations become more realistic - and they almost certainly will - the market adjustment is apt to be severe, particularly in sectors in which speculation has been concentrated."
+       ]
+      },
+      {
+       "id": "B2000",
+       "sort": "2001-02-28",
+       "title": "Chairman's letter for 2000",
+       "date_text": "signed 28 February 2001",
+       "exact": true,
+       "src": "https://www.berkshirehathaway.com/letters/letters.html",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "The fact is that a bubble market has allowed the creation of bubble companies, entities designed more with an eye to making money off investors rather than for them."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "grantham-letters",
+     "first": "2000-04-30",
+     "cards": [
+      {
+       "id": "J20000430",
+       "sort": "2000-04-30",
+       "title": "Irrational Exuberance in the U.S. Equity Market (First Quarter 2000 Quantitative Review)",
+       "date_text": "30 April 2000",
+       "exact": true,
+       "src": "https://www.gmo.com/americas/research-library/irrational-exuberance-in-the-u.s.-equity-market_marketcommentary/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "It is impossible, in our view, to predict whether we are at the beginning of a long-term recovery to value, but at least we see how air has rapidly deflated from the Internet bubble."
+       ]
+      },
+      {
+       "id": "J20020331",
+       "sort": "2002-04-20",
+       "title": "Too Much of a Good Thing? Hubris",
+       "date_text": "quarterly letter, quarter ended 31 March 2002 (exact date not recorded)",
+       "exact": false,
+       "src": "https://web.archive.org/web/20030312160151/http://www.gmo.com:80/siteservercontents/marketcommentary/jg1q2002_let.1019560963.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Standards notoriously slip in great speculative bubbles and, having lived through the greatest bubble of the 20th and perhaps 19th century as well, it is not surprising that standards really seriously declined."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "rochon-letters",
+     "first": "2002-01-31",
+     "cards": [
+      {
+       "id": "L20011231",
+       "sort": "2002-01-31",
+       "title": "Letter to our partners for 2001",
+       "date_text": "written after the year ended (letter for 2001; exact date not recorded)",
+       "exact": false,
+       "src": "https://givernycapital.com/wp-content/uploads/2022/07/giverny-capital-annual-letter-2001.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Fabulous excesses (see the 1999 annual report) that existed in the Internet universe have vanished.",
+        "I still believe that the Internet is probably the most important industrial revolution in many decades."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "munger-letters",
+     "first": "2002-03-05",
+     "cards": [
+      {
+       "id": "L20020305",
+       "sort": "2002-03-05",
+       "title": "Letter to Wesco shareholders for 2001",
+       "date_text": "dated 5 March 2002",
+       "exact": true,
+       "src": "https://www.berkshirehathaway.com/wesco/cm2001.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "With the burst of the dot-com bubble, continued weakness in the economy and the events of September 11, CORT's operations were hammered in 2001."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gfc",
+   "title": "The 2008 financial crisis",
+   "a": "2007-08-01",
+   "b": "2009-06-30",
+   "window": "Aug 2007 to Jun 2009",
+   "fact": "Losses on US mortgage-related securities spread through the financial system from 2007, Lehman Brothers filed for bankruptcy on 15 September 2008, and US shares reached a low in March 2009.",
+   "people": [
+    {
+     "slug": "soros-essays",
+     "first": "2008-01-22",
+     "cards": [
+      {
+       "id": "S20080122",
+       "sort": "2008-01-22",
+       "title": "The Worst Market Crisis in 60 Years",
+       "date_text": "22 January 2008",
+       "exact": true,
+       "src": "https://www.georgesoros.com/2008/01/22/the_worst_market_crisis_in_60_years/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "What started with subprime mortgages spread to all collateralised debt obligations, endangered municipal and mortgage insurance and reinsurance companies and threatened to unravel the multi-trillion-dollar credit default swap market."
+       ]
+      },
+      {
+       "id": "S20081106",
+       "sort": "2008-11-06",
+       "title": "The Crisis & What To Do About It",
+       "date_text": "6 November 2008",
+       "exact": true,
+       "src": "https://www.georgesoros.com/2008/11/06/the_crisis_what_to_do_about_it/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The proximate cause is to be found in the housing bubble or more exactly in the excesses of the subprime mortgage market."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "rochon-letters",
+     "first": "2008-01-31",
+     "cards": [
+      {
+       "id": "L20071231",
+       "sort": "2008-01-31",
+       "title": "Letter to our partners for 2007",
+       "date_text": "written after the year ended (letter for 2007; exact date not recorded)",
+       "exact": false,
+       "src": "https://givernycapital.com/wp-content/uploads/2022/07/giverny-capital-annual-letter-2007.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "As I am writing these lines, it is possible that the actual slowdown will develop into a recession."
+       ]
+      },
+      {
+       "id": "L20081231",
+       "sort": "2009-01-31",
+       "title": "Letter to our partners for 2008",
+       "date_text": "written after the year ended (letter for 2008; exact date not recorded)",
+       "exact": false,
+       "src": "https://givernycapital.com/wp-content/uploads/2022/07/giverny-capital-annual-letter-2008.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "It is impossible to know when but this crisis will pass too we can be certain of that."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "watsa-letters",
+     "first": "2008-03-07",
+     "cards": [
+      {
+       "id": "L20080307",
+       "sort": "2008-03-07",
+       "title": "Annual letter to shareholders for 2007",
+       "date_text": "dated 7 March 2008",
+       "exact": true,
+       "src": "https://www.fairfax.ca/investors/",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "The assumption in the marketplace that \"structure\" would eliminate or significantly reduce all risks collapsed as thousands of mortgage structures were downgraded, some from AAA to CCC in a single day."
+       ]
+      },
+      {
+       "id": "L20090306",
+       "sort": "2009-03-06",
+       "title": "Annual letter to shareholders for 2008",
+       "date_text": "dated 6 March 2009",
+       "exact": true,
+       "src": "https://www.fairfax.ca/investors/",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "We think this recession is going to be long and deep and the only comparable data points are the debt deflation that the U.S. experienced in the 1930s and Japan experienced from 1989 to the present time."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "marks-memos",
+     "first": "2008-09-19",
+     "cards": [
+      {
+       "id": "M20080919",
+       "sort": "2008-09-19",
+       "title": "Nobody Knows",
+       "date_text": "19 September 2008",
+       "exact": true,
+       "src": "https://www.oaktreecapital.com/docs/default-source/memos/2008-09-19-nobody-knows.pdf?sfvrsn=cbbc0f65_6",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Nobody knows the real significance of the recent events in the financial world, or what the future holds."
+       ]
+      },
+      {
+       "id": "M20081015",
+       "sort": "2008-10-15",
+       "title": "The Limits to Negativism",
+       "date_text": "15 October 2008",
+       "exact": true,
+       "src": "https://www.oaktreecapital.com/docs/default-source/memos/2008-10-15-the-limits-to-negativism.pdf?sfvrsn=fbbc0f65_6",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "I've been through market crashes before, but none attributed to the coming collapse of the world financial system."
+       ]
+      },
+      {
+       "id": "M20090305",
+       "sort": "2009-03-05",
+       "title": "Will It Work?",
+       "date_text": "5 March 2009",
+       "exact": true,
+       "src": "https://www.oaktreecapital.com/docs/default-source/memos/2009-03-05-will-it-work.pdf?sfvrsn=dbbc0f65_8",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "We have woven such a tangled financial mess with subprime mortgages wrapped in complex bonds and derivatives, pumped up with leverage, and then globalized to the far corners of the earth that, much as we want to think this will soon be over, that is highly unlikely."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "munger-letters",
+     "first": "2009-02-25",
+     "cards": [
+      {
+       "id": "L20090225",
+       "sort": "2009-02-25",
+       "title": "Letter to Wesco shareholders for 2008",
+       "date_text": "dated 25 February 2009",
+       "exact": true,
+       "src": "https://www.berkshirehathaway.com/wesco/cm2008.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The worldwide economy is currently suffering the effects of a deepening recession, perhaps the worst economic disaster since the Great Depression."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "buffett-themes",
+     "first": "2009-02-27",
+     "cards": [
+      {
+       "id": "B2008",
+       "sort": "2009-02-27",
+       "title": "Chairman's letter for 2008",
+       "date_text": "signed 27 February 2009",
+       "exact": true,
+       "src": "https://www.berkshirehathaway.com/letters/letters.html",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "In poker terms, the Treasury and the Fed have gone \"all in.\" Economic medicine that was previously meted out by the cupful has recently been dispensed by the barrel.",
+        "Whether we're talking about socks or stocks, I like buying quality merchandise when it is marked down."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "grantham-letters",
+     "first": "2009-03-10",
+     "cards": [
+      {
+       "id": "J20090310",
+       "sort": "2009-03-10",
+       "title": "Reinvesting When Terrified",
+       "date_text": "10 March 2009",
+       "exact": true,
+       "src": "https://www.gmo.com/americas/research-library/reinvesting-when-terrified_viewpoints/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "As this crisis climaxes, formerly reasonable people will start to predict the end of the world, armed with plenty of terrifying and accurate data that will serve to reinforce the wisdom of your caution."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "euro",
+   "title": "The euro crisis",
+   "a": "2010-01-01",
+   "b": "2012-12-31",
+   "window": "Jan 2010 to Dec 2012",
+   "fact": "From 2010, worries about government debt in Greece spread to other euro area countries, and in July 2012 the president of the European Central Bank said it would do whatever it takes to preserve the euro.",
+   "people": [
+    {
+     "slug": "soros-essays",
+     "first": "2010-02-21",
+     "cards": [
+      {
+       "id": "S20100221",
+       "sort": "2010-02-21",
+       "title": "The Euro Will Face Bigger Tests Than Greece",
+       "date_text": "21 February 2010",
+       "exact": true,
+       "src": "https://www.georgesoros.com/2010/02/21/the_euro_will_face_bigger_tests_than_greece/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "So makeshift assistance should be enough for Greece, but that leaves Spain, Italy, Portugal and Ireland. Together they constitute too large a portion of euroland to be helped in this way."
+       ]
+      },
+      {
+       "id": "S20110815",
+       "sort": "2011-08-15",
+       "title": "How to Resolve the Euro Crisis",
+       "date_text": "15 August 2011",
+       "exact": true,
+       "src": "https://www.georgesoros.com/2011/08/15/how-to-resolve-the-euro-crisis/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "A comprehensive solution of the euro crisis must have three major components: reform and recapitalization of the banking system, a eurobond regime, and an exit mechanism."
+       ]
+      },
+      {
+       "id": "S20111121",
+       "sort": "2011-11-21",
+       "title": "Only Way to Stop the Run on Eurozone Debt",
+       "date_text": "21 November 2011",
+       "exact": true,
+       "src": "https://www.georgesoros.com/2011/11/21/only_way_to_stop_the_run_on_eurozone_debt/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Today, we are observing a bond-run: a self-fulfilling crisis of confidence in the stability of most eurozone sovereign borrowers."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "grantham-letters",
+     "first": "2010-07-20",
+     "cards": [
+      {
+       "id": "J20100720",
+       "sort": "2010-07-20",
+       "title": "Summer Essays",
+       "date_text": "20 July 2010",
+       "exact": true,
+       "src": "https://www.gmo.com/americas/research-library/2q-2010-gmo-quarterly-letter_gmoquarterlyletter/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Eighth, there is a related but different problem with the euro: incompetent management in Spain, Greece, Portugal, Ireland, and Italy allowed the local competitiveness of their manufactured goods to become 20% or more uncompetitive with those of Germany."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "watsa-letters",
+     "first": "2011-03-04",
+     "cards": [
+      {
+       "id": "L20110304",
+       "sort": "2011-03-04",
+       "title": "Annual letter to shareholders for 2010",
+       "date_text": "dated 4 March 2011",
+       "exact": true,
+       "src": "https://www.fairfax.ca/investors/",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "We see many problems in Europe as country after country reduces government spending and increases taxes to help reduce fiscal deficits."
+       ]
+      },
+      {
+       "id": "L20120309",
+       "sort": "2012-03-09",
+       "title": "Annual letter to shareholders for 2011",
+       "date_text": "dated 9 March 2012",
+       "exact": true,
+       "src": "https://www.fairfax.ca/investors/",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "Today, while we think this is very unlikely, there is the possibility of the Euro breaking apart, with disastrous consequences to the world economy."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "nygren-commentary",
+     "first": "2011-07-20",
+     "cards": [
+      {
+       "id": "N20110630",
+       "sort": "2011-07-20",
+       "title": "Market commentary, 2Q 2011",
+       "date_text": "written after the quarter ended (exact date not recorded)",
+       "exact": false,
+       "src": "https://oakmark.com/news-insights/bill-nygren-market-commentary-2q11/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "At the end of the quarter, investors were worried about Greece's debt problems, the end of QEII and the stalled political negotiations over the U.S. borrowing limit."
+       ]
+      },
+      {
+       "id": "N20120930",
+       "sort": "2012-10-20",
+       "title": "Market commentary, 3Q 2012",
+       "date_text": "written after the quarter ended (exact date not recorded)",
+       "exact": false,
+       "src": "https://oakmark.com/news-insights/bill-nygren-market-commentary-3q12/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Most concluded that the U.S. recovery was likely to be slower than past recoveries and that Europe's financial problems were not likely to be fixed quickly."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "marks-memos",
+     "first": "2011-09-07",
+     "cards": [
+      {
+       "id": "M20110907",
+       "sort": "2011-09-07",
+       "title": "What's Behind the Downturn?",
+       "date_text": "7 September 2011",
+       "exact": true,
+       "src": "https://www.oaktreecapital.com/docs/default-source/memos/2011-09-07-whats-behind-the-downturn.pdf?sfvrsn=13bb0f65_6",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "As in the U.S., the divided, fractious nature of Europe's governing bodies will complicate the process of problem solving."
+       ]
+      },
+      {
+       "id": "M20120911",
+       "sort": "2012-09-11",
+       "title": "On Uncertain Ground",
+       "date_text": "11 September 2012",
+       "exact": true,
+       "src": "https://www.oaktreecapital.com/docs/default-source/memos/2012-09-11-on-uncertain-ground.pdf?sfvrsn=1fbb0f65_8",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Europe represents a problem of enormous proportions, huge risk and limitless uncertainty."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "rochon-letters",
+     "first": "2012-01-31",
+     "cards": [
+      {
+       "id": "L20111231",
+       "sort": "2012-01-31",
+       "title": "Letter to our partners for 2011",
+       "date_text": "written after the year ended (letter for 2011; exact date not recorded)",
+       "exact": false,
+       "src": "https://givernycapital.com/wp-content/uploads/2022/07/giverny-capital-annual-letter-2011.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The European financial crisis affected stock markets throughout the world, with nearly every major market outside of the US finishing the year in the red."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "covid",
+   "title": "The Covid crash",
+   "a": "2020-02-01",
+   "b": "2020-12-31",
+   "window": "Feb 2020 to Dec 2020",
+   "fact": "As the coronavirus spread in early 2020, governments closed businesses and limited travel, and US shares fell sharply from 19 February to a low on 23 March 2020.",
+   "people": [
+    {
+     "slug": "marks-memos",
+     "first": "2020-03-31",
+     "cards": [
+      {
+       "id": "M20200331",
+       "sort": "2020-03-31",
+       "title": "Which Way Now?",
+       "date_text": "31 March 2020",
+       "exact": true,
+       "src": "https://www.oaktreecapital.com/docs/default-source/memos/which-way-now.pdf?sfvrsn=f5f4b765_8",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "It's common knowledge that the coronavirus is still gaining ground in the U.S. and elsewhere; the economy is destined for a serious recession; leveraged entities have to worry about their sources of loans and liquidity; and the price of oil is among the very lowest since the 1973 OPEC embargo."
+       ]
+      },
+      {
+       "id": "M20201013",
+       "sort": "2020-10-13",
+       "title": "Coming into Focus",
+       "date_text": "13 October 2020",
+       "exact": true,
+       "src": "https://www.oaktreecapital.com/insights/memo/coming-into-focus",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "In mid-February, developments regarding the coronavirus pandemic and the lockdown implemented to fight it began to hammer the markets."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "nygren-commentary",
+     "first": "2020-04-20",
+     "cards": [
+      {
+       "id": "N20200331",
+       "sort": "2020-04-20",
+       "title": "Market commentary, 1Q 2020",
+       "date_text": "written after the quarter ended (exact date not recorded)",
+       "exact": false,
+       "src": "https://oakmark.com/news-insights/bill-nygren-market-commentary-1q20/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The expected downturn in GDP, which many thought was overdue, will not occur because of excesses in the economy, but because of a voluntary shutdown to avoid a worst-case death toll from the coronavirus pandemic, COVID-19.",
+        "During the past few weeks, we were selling stocks priced at 60% or more of our estimate of business value and buying companies priced at less than 40%."
+       ]
+      },
+      {
+       "id": "N20200708",
+       "sort": "2020-07-08",
+       "title": "Market commentary, 2Q20",
+       "date_text": "8 July 2020",
+       "exact": true,
+       "src": "https://oakmark.com/news-insights/bill-nygren-market-commentary-2q20/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "When lockdown began in March, we quickly changed our near-term forecast to the severely adverse scenario that the Fed uses for its annual bank stress tests."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "soros-essays",
+     "first": "2020-05-09",
+     "cards": [
+      {
+       "id": "S20200509",
+       "sort": "2020-05-09",
+       "title": "The Case For Perpetual Bonds",
+       "date_text": "9 May 2020",
+       "exact": true,
+       "src": "https://www.georgesoros.com/2020/05/09/the-case-for-perpetual-bonds/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The coronavirus and climate change are threatening not only people's lives but the survival of our civilization."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "fink-letters",
+     "first": "2020-07-01",
+     "cards": [
+      {
+       "id": "L20201231b",
+       "sort": "2020-07-01",
+       "title": "Chairman's letter to shareholders",
+       "date_text": "2020 (month not given in the text)",
+       "exact": false,
+       "src": "https://ir.blackrock.com/financials/annual-reports-and-proxy",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Since January, the coronavirus has overtaken our lives and transformed our world, presenting an unprecedented medical, economic and human challenge.",
+        "Central banks are moving quickly to address problems in credit markets, and governments are now acting aggressively to enact fiscal stimulus."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "gross-outlooks",
+     "first": "2020-07-15",
+     "cards": [
+      {
+       "id": "G20200715",
+       "sort": "2020-07-15",
+       "title": "The Real Deal",
+       "date_text": "15 July 2020",
+       "exact": true,
+       "src": "https://williamhgross.com/the-real-deal/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Of course, there's the reopening of much of global economies, and the hope for a vaccine, or if not, that COVID-19 will just fade away like Douglas Macarthur's old soldier who never died, but just faded away...faded away."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "ackman-letters",
+     "first": "2020-07-30",
+     "cards": [
+      {
+       "id": "I20200630",
+       "sort": "2020-07-30",
+       "title": "Interim letter to shareholders",
+       "date_text": "for the six months to 30 June 2020, sent after the period ended (exact date not recorded)",
+       "exact": false,
+       "src": "https://pershingsquareholdings.com/materials/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Approaching one million people have died from the effects of the virus, the global economy is suffering to a degree that was unheard of since the Great Depression, and we are faced with a greater degree of political uncertainty in the United States and globally as far back as we can remember.",
+        "For nearly all of our portfolio companies, we do not believe that the coronavirus has permanently impaired their intrinsic values."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "grantham-letters",
+     "first": "2020-10-30",
+     "cards": [
+      {
+       "id": "J20201030",
+       "sort": "2020-10-30",
+       "title": "COVID-19, Climate Change, and the Need for a New Marshall Plan",
+       "date_text": "30 October 2020",
+       "exact": true,
+       "src": "https://www.gmo.com/americas/research-library/covid-19-climate-change-and-the-need-for-a-new-marshall-plan_viewpoints/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Now we face the shorter-term economic threat from Covid-19 and the long-term economic threat from climate change (although suddenly its short-term impact from fires and floods is also getting to be painful)."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rates2022",
+   "title": "The 2022 inflation and rate shock",
+   "a": "2022-01-01",
+   "b": "2022-12-31",
+   "window": "Jan 2022 to Dec 2022",
+   "fact": "In 2022, inflation reached its highest level in decades in the US and Europe, central banks raised interest rates sharply, and Russia invaded Ukraine on 24 February.",
+   "people": [
+    {
+     "slug": "rochon-letters",
+     "first": "2022-01-31",
+     "cards": [
+      {
+       "id": "L20211231",
+       "sort": "2022-01-31",
+       "title": "Letter to our partners for 2021",
+       "date_text": "written after the year ended (letter for 2021; exact date not recorded)",
+       "exact": false,
+       "src": "https://givernycapital.com/wp-content/uploads/2022/07/giverny-capital-annual-letter-2021.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "It should be noted, however, that the usual side effect of inflation, namely a probable increase in interest rates, has not yet had an effect on the economy and on interest expenses borne by companies."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "ackman-letters",
+     "first": "2022-03-01",
+     "cards": [
+      {
+       "id": "A20211231",
+       "sort": "2022-03-01",
+       "title": "Annual letter to shareholders",
+       "date_text": "for 2021, sent after the year ended (exact date not recorded)",
+       "exact": false,
+       "src": "https://pershingsquareholdings.com/materials/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The prospects of high inflation, deteriorating growth, and the potential for a U.S. and global recession have increased significantly."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "watsa-letters",
+     "first": "2022-03-04",
+     "cards": [
+      {
+       "id": "L20220304",
+       "sort": "2022-03-04",
+       "title": "Annual letter to shareholders for 2021",
+       "date_text": "dated 4 March 2022",
+       "exact": true,
+       "src": "https://www.fairfax.ca/investors/",
+       "src_is_index": true,
+       "kind": "written",
+       "quotes": [
+        "The Fed is behind the curve as it was in the 1970s and we fear interest rates will increase significantly over time.",
+        "Inflation and higher interest rates are the big risks the markets face today."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "gross-outlooks",
+     "first": "2022-03-11",
+     "cards": [
+      {
+       "id": "G20220311",
+       "sort": "2022-03-11",
+       "title": "In the Parking Lot",
+       "date_text": "11 March 2022",
+       "exact": true,
+       "src": "https://williamhgross.com/in-the-parking-lot/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "There are bear markets in many stocks, bull markets in commodities, and hard to recognize trends in bonds - first thoughts of much higher yields due to inflation and the Fed - now safe haven reversals due to Ukraine."
+       ]
+      },
+      {
+       "id": "G20220526",
+       "sort": "2022-05-26",
+       "title": "The Death Zone",
+       "date_text": "26 May 2022",
+       "exact": true,
+       "src": "https://williamhgross.com/the-death-zone/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The focus should be on interest rates/inflation and the Fed's somewhat Volckerian intention to contain it."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "grantham-letters",
+     "first": "2022-04-06",
+     "cards": [
+      {
+       "id": "J20220406",
+       "sort": "2022-04-06",
+       "title": "Putin's Invasion Reminds Us That We Live in a Finite World",
+       "date_text": "6 April 2022",
+       "exact": true,
+       "src": "https://www.gmo.com/americas/research-library/putins-invasion-reminds-us-that-we-live-in-a-finite-world_viewpoints/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "This attack takes an already sensitive world, dealing with interest rates and inflation rising and with extremely high asset prices beginning to wobble, and makes everything even more unpredictable."
+       ]
+      },
+      {
+       "id": "J20220831",
+       "sort": "2022-08-31",
+       "title": "Entering the Superbubble's Final Act",
+       "date_text": "31 August 2022",
+       "exact": true,
+       "src": "https://www.gmo.com/americas/research-library/entering-the-superbubbles-final-act_viewpoints/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Now here we are, having experienced the first leg down of the bubble bursting and a substantial bear market rally, and we find the fundamentals are far worse than expected."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "dalio-essays",
+     "first": "2022-04-11",
+     "cards": [
+      {
+       "id": "D20220411",
+       "sort": "2022-04-11",
+       "title": "How Can We Tell How the First Battle in the Long War for Control of the World Order Is Going?",
+       "date_text": "11 April 2022",
+       "exact": true,
+       "src": "https://www.linkedin.com/pulse/how-can-we-tell-first-battle-long-war-control-world-order-ray-dalio",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "As a result both inflation and rising interest rates are beginning a squeeze in buying power that is coming from both ends."
+       ]
+      },
+      {
+       "id": "D20221101",
+       "sort": "2022-11-01",
+       "title": "The Changing World Order Is Approaching Stage 6 (The War Stage)",
+       "date_text": "1 November 2022",
+       "exact": true,
+       "src": "https://www.linkedin.com/pulse/changing-world-order-approaching-stage-6-war-ray-dalio",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Now that the inflation problem is so obvious, some central banks, most importantly the Fed, are making the classic move of tightening credit and raising interest rates, while some are doing virtually none of that (e.g., Japan's central bank) or relatively little of that (e.g., Europe's central bank)."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "marks-memos",
+     "first": "2022-05-26",
+     "cards": [
+      {
+       "id": "M20220526",
+       "sort": "2022-05-26",
+       "title": "Bull Market Rhymes",
+       "date_text": "26 May 2022",
+       "exact": true,
+       "src": "https://www.oaktreecapital.com/insights/memo/bull-market-rhymes",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Bullish behavior came out of the pandemic-related bottom of March 2020; since then, significant problems have developed inside the economy (inflation) and outside (Ukraine); and there's been a significant correction."
+       ]
+      },
+      {
+       "id": "M20221213",
+       "sort": "2022-12-13",
+       "title": "Sea Change",
+       "date_text": "13 December 2022",
+       "exact": true,
+       "src": "https://www.oaktreecapital.com/insights/memo/sea-change",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "Because the Fed deemed the inflation \"transitory,\" it continued its policies of low interest rates and quantitative easing, keeping money loose."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "druckenmiller-talks",
+     "first": "2022-06-10",
+     "cards": [
+      {
+       "id": "D20220610",
+       "sort": "2022-06-10",
+       "title": "Sohn Conference, with John Collison",
+       "date_text": "10 June 2022",
+       "exact": true,
+       "src": "https://aletteraday.substack.com/p/letter-40-john-collison-and-stan",
+       "src_is_index": false,
+       "kind": "spoken",
+       "quotes": [
+        "So my best guess, and this business is about guessing, there are no certainties, is that we're six months into a bear market that has some room to run.",
+        "Even as late as I think a year ago, there was 18 trillion of debt that was still negative yielding when the world was about to experience 8% inflation."
+       ]
+      }
+     ]
+    },
+    {
+     "slug": "nygren-commentary",
+     "first": "2022-07-20",
+     "cards": [
+      {
+       "id": "N20220630",
+       "sort": "2022-07-20",
+       "title": "Market commentary, 2Q 2022",
+       "date_text": "written after the quarter ended (exact date not recorded)",
+       "exact": false,
+       "src": "https://oakmark.com/news-insights/bill-nygren-market-commentary-2q22/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "The steady climb of inflation to 8.6% in May of 2022 is stretching the meaning of the term \"transitory.\" High inflation almost always leads to higher interest rates, which erode the value of long-duration assets because they make future cash flows less valuable."
+       ]
+      },
+      {
+       "id": "N20220930",
+       "sort": "2022-10-20",
+       "title": "Market commentary, 3Q 2022",
+       "date_text": "written after the quarter ended (exact date not recorded)",
+       "exact": false,
+       "src": "https://oakmark.com/news-insights/bill-nygren-market-commentary-3q22/",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "A lot of capital has been erased in 2022 as both stocks and bonds experienced bear markets, and the purchasing power of portfolios has been eroded by high inflation."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "earlier1932",
+   "title": "Earlier: the 1929 to 1932 crash",
+   "a": "1932-01-01",
+   "b": "1932-12-31",
+   "window": "1932",
+   "earlier": true,
+   "fact": "US share prices fell steeply after the crash of October 1929 and reached their low in July 1932.",
+   "people": [
+    {
+     "slug": "graham-writings",
+     "first": "1932-06-01",
+     "cards": [
+      {
+       "id": "F19320601",
+       "sort": "1932-06-01",
+       "title": "Inflated Treasuries and Deflated Stockholders (Forbes, part 1 of Is American Business Worth More Dead Than Alive?)",
+       "date_text": "1 June 1932",
+       "exact": true,
+       "src": "https://cdn.prod.website-files.com/5b7c186c36ef662dc0a4b05a/677f1aef9978a01e41d35ad9_Ben%20Graham%20Article%201932.pdf",
+       "src_is_index": false,
+       "kind": "written",
+       "quotes": [
+        "But the picture becomes more impressive when we observe that there are literally dozens of other companies which also have a quoted value less than their cash in bank.",
+        "This means that a great number of American businesses are quoted in liquidating value; that in the best recent judgment of Wall Street, these businesses are worth more dead than alive."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

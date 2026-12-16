@@ -8,6 +8,8 @@ S = json.load(open(os.path.join(sd, "study.json"))); D = json.load(open(os.path.
 T = {t["id"]: t for t in D["themes"]}; F = {f["id"]: f for f in D["families"]}; TITLE = {l["id"]: l["title"].strip('"') for l in D["letters"]}
 N = D["totals"]["letters"]; e = html.escape; NT = len(D["themes"]); FIRST, LAST = D["totals"]["first"], D["totals"]["last"]; SPAN = LAST - FIRST
 W1, W2 = S["doc"]; DRAFT = "--live" not in sys.argv; CITE = S.get("cite", "title_year")
+WHO = json.load(open(os.path.join(root, "research-src", "hub", "people.json"))).get(S["slug"], {}).get("who", "")
+WHOHTML = f'<p class="herotext" style="margin:0 0 12px;padding-left:12px;border-left:3px solid currentColor;font-size:.98rem"><b>Who he is.</b> {html.escape(WHO)}</p>\n  ' if WHO else ""
 def cite(i): y = i[1:5]; return y if CITE == "year" else TITLE[i] if CITE == "title" else f"{TITLE[i]}, {y}"
 def q(t, k=0):
     if t not in T: sys.exit(f"study.json refers to unknown theme '{t}'")
@@ -72,7 +74,7 @@ page = f'''<!doctype html>
   <p class="kick">{fmt(S["kicker"])}</p>
   <h1 class="book">{e(S["title"])}</h1>
   <p class="byline"><b>{N} {W2}</b> <span>&middot; {fmt(S["byline"])} &middot; {FIRST}&ndash;{LAST}</span></p>
-  <p class="herotext">{fmt(S["hero"])}</p>
+  {WHOHTML}<p class="herotext">{fmt(S["hero"])}</p>
   <div class="buy"><a class="btn solid" href="{e(S["source_url"])}" target="_blank" rel="noopener">{fmt(S["source_btn"])} <span aria-hidden="true">&rarr;</span></a><a class="btn" href="#explore">Explore all {NT} ideas <span aria-hidden="true">&darr;</span></a><a class="btn" href="#method">How this was made <span aria-hidden="true">&darr;</span></a></div>
 </section>
 

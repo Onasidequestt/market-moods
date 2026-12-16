@@ -4,6 +4,8 @@ import json, os, html, sys
 here = os.path.dirname(os.path.abspath(__file__)); root = os.path.join(here, "..", "..")
 D = json.load(open(os.path.join(here, "data.json"))); T = {t["id"]: t for t in D["themes"]}; F = {f["id"]: f for f in D["families"]}
 N = D["totals"]["letters"]; e = html.escape
+WHO = json.load(open(os.path.join(root, "research-src", "hub", "people.json"))).get("buffett-themes", {}).get("who", "")
+WHOHTML = f'<p class="herotext" style="margin:0 0 12px;padding-left:12px;border-left:3px solid currentColor;font-size:.98rem"><b>Who he is.</b> {html.escape(WHO)}</p>\n  ' if WHO else ""
 def cite(i): return f"{i[1:5]}, to partners" if i[0] == "P" else i[1:5]
 def q(t, k=0): x = T[t]["quotes"][k]; return f'<q>{e(x["text"])}</q> <cite>{cite(x["letter"])}</cite>'
 def col(t): return f'var({F[T[t]["family"]]["color"]})'
@@ -44,7 +46,7 @@ page = f'''<!doctype html>
   <p class="kick">A visual guide to the letters</p>
   <h1 class="book">What Buffett kept coming back to</h1>
   <p class="byline"><b>{N} letters</b> <span>&middot; to partners {D["totals"]["first"]}&ndash;1969 &middot; to Berkshire Hathaway shareholders 1970&ndash;{D["totals"]["last"]}</span></p>
-  <p class="herotext">Warren Buffett wrote to the people whose money he managed for 68 years. We read every letter and marked which ideas each one returns to. This page shows the pattern. The letters themselves are free to read, and they are better than any summary of them.</p>
+  {WHOHTML}<p class="herotext">Warren Buffett wrote to the people whose money he managed for 68 years. We read every letter and marked which ideas each one returns to. This page shows the pattern. The letters themselves are free to read, and they are better than any summary of them.</p>
   <div class="buy"><a class="btn solid" href="https://www.berkshirehathaway.com/letters/letters.html" target="_blank" rel="noopener">Read the letters at Berkshire Hathaway <span aria-hidden="true">&rarr;</span></a><a class="btn" href="#explore">Explore all {len(D["themes"])} ideas <span aria-hidden="true">&darr;</span></a><a class="btn" href="#method">How this was made <span aria-hidden="true">&darr;</span></a></div>
 </section>
 

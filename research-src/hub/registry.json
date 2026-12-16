@@ -3,6 +3,11 @@
   "lede": "Long-form studies and working tools from Market Moods. Each study separates what a source documents from our reading of it and from our own hypotheses, and links back to the original material.",
   "sections": [
     {
+      "id": "across",
+      "title": "Across the writers",
+      "blurb": "Pages that set several of these writers side by side."
+    },
+    {
       "id": "letters",
       "title": "Letters and primary writings",
       "blurb": "Close readings of what investors and operators wrote in their own words, over time."
@@ -277,6 +282,22 @@
         "20 pieces, 1932 to 1976",
         "38 ideas",
         "101 checked quotations"
+      ],
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "in-the-moment",
+      "section": "across",
+      "kind": "Timeline",
+      "status": "live",
+      "href": "in-the-moment.html",
+      "title": "What They Wrote in the Moment",
+      "subtitle": "Dated words from inside seven market breaks",
+      "summary": "What fourteen well-known investors wrote or said while each crisis was still going on, from the 1987 crash to the 2022 rate shock, in their own exact words with the date. Nothing here says who turned out to be right.",
+      "facts": [
+        "7 market breaks",
+        "14 people",
+        "70 checked quotations"
       ],
       "updated": "2026-12-15"
     }
