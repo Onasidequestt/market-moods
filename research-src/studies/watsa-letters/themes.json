@@ -1,0 +1,1006 @@
+{
+ "families": [
+  {
+   "id": "ride",
+   "label": "Insurance: float and underwriting",
+   "color": "--c-ride"
+  },
+  {
+   "id": "right",
+   "label": "Investing: price, patience, quality",
+   "color": "--c-right"
+  },
+  {
+   "id": "cut",
+   "label": "Protecting against the worst",
+   "color": "--c-cut"
+  },
+  {
+   "id": "stk",
+   "label": "Measuring what matters",
+   "color": "--c-stk"
+  },
+  {
+   "id": "size",
+   "label": "Building and running the company",
+   "color": "--c-size"
+  },
+  {
+   "id": "old",
+   "label": "Hard years and mistakes",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the letters",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "float",
+   "family": "ride",
+   "label": "Float, the money held for others",
+   "rx": "(insurance|our|low[- ]cost|growth in|investment|growing|float) float|float (of|that|per|grew|increas|has|is|was|to)\\b|cost of (our )?float|negative cost",
+   "say": "Fairfax is an insurer, so it holds premiums before claims are paid. He treats that money as float, and he keeps checking whether it costs the company anything to hold.",
+   "quotes": [
+    {
+     "letter": "L20020308",
+     "text": "Many of our long term investors look at our P&C operations and have tried to identify the float that we generate and the cost of that float."
+    },
+    {
+     "letter": "L20020308",
+     "text": "Of course, if we have an underwriting profit, our float has no cost."
+    },
+    {
+     "letter": "L20160311",
+     "text": "In the last ten years, our float has cost us nothing (in fact, it provided a 0.8% benefit per year) - significantly less than the 3.3% that it cost the Government of Canada to borrow for ten years."
+    },
+    {
+     "letter": "L20200306",
+     "text": "This no cost float is perhaps one of Fairfax's biggest assets and could be the key reason for our success in the future."
+    }
+   ]
+  },
+  {
+   "id": "underwrite",
+   "family": "ride",
+   "label": "Underwriting discipline",
+   "rx": "underwriting (disciplin|profit)|combined ratios? (below|under|of less than) 100|achieve an underwriting profit|walk away from",
+   "say": "He asks each insurance company to write business only when it can expect to make an underwriting profit. He measures this with the combined ratio, where under 100% means a profit.",
+   "quotes": [
+    {
+     "letter": "L19890331",
+     "text": "We have always said that our insurance companies would not write business unless there was the prospect of an underwriting profit."
+    },
+    {
+     "letter": "L20160311",
+     "text": "Our insurance underwriting operations have become strong generators of underwriting profits while providing outstanding service to our customers."
+    },
+    {
+     "letter": "L20250307",
+     "text": "As I have mentioned previously, our success throughout our history and again in 2024, has come under a decentralized structure with outstanding management executing a disciplined approach to underwriting."
+    },
+    {
+     "letter": "L20110304",
+     "text": "With a few acquisitions, including CTR in Paris and TIG Re in the U.S., Andy has built OdysseyRe into a nimble, worldwide reinsurance operation focused on serving its customers while achieving an underwriting profit with good reserving."
+    }
+   ]
+  },
+  {
+   "id": "reserves",
+   "family": "ride",
+   "label": "Reserves kept strong",
+   "rx": "(prudent|conservative|strong|strengthen\\w*|adequate|redundan\\w+|deficien\\w+) (loss )?reserv|reserv\\w* (deficienc|redundanc|strengthen)",
+   "say": "Reserves are the money set aside for claims not yet paid. He says again and again that they should be strong enough that old years help later results, not hurt them.",
+   "quotes": [
+    {
+     "letter": "L19970228",
+     "text": "We mentioned last year that our goal at Fairfax is to ensure that the reserve ''past'' does not hurt us in the future but helps us, i.e. we expect to see reserve redundancies each year in each of our insurance companies."
+    },
+    {
+     "letter": "L20160311",
+     "text": "Northbridge continues to benefit from its conservative reserving philosophy."
+    },
+    {
+     "letter": "L20240308",
+     "text": "Over these past 13 years we have written close to $200 billion of gross premium and produced cumulative underwriting profits of $5.3 billion with reserve redundancies each and every year."
+    }
+   ]
+  },
+  {
+   "id": "cats",
+   "family": "ride",
+   "label": "Catastrophes and big losses",
+   "rx": "catastroph|hurricane|earthquake",
+   "say": "Hurricanes, earthquakes and other big events come up year after year. He reports what they cost and how the company coped.",
+   "quotes": [
+    {
+     "letter": "L19930322",
+     "text": "Hurricane Andrew bore down on the industry with a vengeance and cost us approximately $11 million."
+    },
+    {
+     "letter": "L19990301",
+     "text": "Given the number of catastrophes we faced in 1998 and our poor underwriting results, we were very fortunate to report the results we did."
+    },
+    {
+     "letter": "L20230310",
+     "text": "Because of diversification and the size of our companies, we were able to absorb record catastrophe losses of $1.3 billion and still have a combined ratio of 95%."
+    }
+   ]
+  },
+  {
+   "id": "runoff",
+   "family": "ride",
+   "label": "Run-off, the old business to wind down",
+   "rx": "run-?off",
+   "say": "Some insurance businesses stop writing new policies and only pay old claims. He gives these run-off operations their own section and, in later years, buys more of them.",
+   "quotes": [
+    {
+     "letter": "L20000301",
+     "text": "An extremely important strategic acquisition for us in 1999 was the purchase of TRG Holdings, the company that manages the runoff of International Insurance Company and other discontinued lines of business written by the former Talegen group of insurance companies."
+    },
+    {
+     "letter": "L20090306",
+     "text": "Late in the year, Nick Bentley took over from Dennis Gibbs and now manages all of our runoff operations worldwide."
+    },
+    {
+     "letter": "L20180309",
+     "text": "Our run-off operations under the leadership of Nick Bentley continued to be busy in 2017, looking at over fifteen acquisition opportunities but completing only the one which met its standards."
+    }
+   ]
+  },
+  {
+   "id": "pricing",
+   "family": "ride",
+   "label": "The pricing cycle in insurance",
+   "rx": "(hard|soft) market|soft pricing|pricing cycle|market (is|has) (hard|soft)",
+   "say": "He describes insurance prices as hard or soft. In soft markets he says to hold back and wait. In hard markets he says to grow.",
+   "quotes": [
+    {
+     "letter": "L20050304",
+     "text": "As you can see from the table, our ongoing insurance and reinsurance operations more than doubled their premiums in this hard market with combined ratios below 100%."
+    },
+    {
+     "letter": "L20110304",
+     "text": "We have huge unused capacity currently and our strategy during these times of soft pricing is to be patient and be ready for the hard markets to come."
+    },
+    {
+     "letter": "L20230310",
+     "text": "This is why we have grown so much during the recent hard markets!"
+    }
+   ]
+  },
+  {
+   "id": "graham",
+   "family": "right",
+   "label": "Graham, Buffett and the value approach",
+   "rx": "Ben Graham|Intelligent Investor|value (approach|investing|investor|oriented)|margin of safety",
+   "say": "From the first letter he names Ben Graham and Warren Buffett as the source of his value approach. Later letters point back to Graham's books and ideas.",
+   "quotes": [
+    {
+     "letter": "L19851231",
+     "text": "Our investment philosophy is based on the value approach as laid out by Ben Graham and practiced by his famous disciple, Warren Buffett."
+    },
+    {
+     "letter": "L20100305",
+     "text": "And I thought I got it from reading Security Analysis by Ben Graham!!"
+    },
+    {
+     "letter": "L20180309",
+     "text": "Higher economic growth would result, we think, in higher profits for many companies, so that even though the indices may not go up significantly, we think this will be a ''stock pickers'' market in which a value investor like us can thrive."
+    },
+    {
+     "letter": "L19990301",
+     "text": "There is virtually no margin of safety should there be any negative developments."
+    }
+   ]
+  },
+  {
+   "id": "longterm",
+   "family": "right",
+   "label": "Think long term",
+   "rx": "long[- ]term (investor|shareholders?|perspective|view|horizon|oriented|thinking|owner|basis)|for the long[- ]term|think(ing)? long[- ]term",
+   "say": "The letters say the company is run for long-term shareholders. That shapes what he buys, what he pays and how he describes results.",
+   "quotes": [
+    {
+     "letter": "L19851231",
+     "text": "Our major objective will be to run the company for the long term benefit of all shareholders."
+    },
+    {
+     "letter": "L19980227",
+     "text": "As emphasized in the past, our company is run for the long term benefit of our shareholders which implies maintaining a very strong financial position which will benefit our bondholders."
+    },
+    {
+     "letter": "L20130308",
+     "text": "As our company is run for long term shareholders, we hope our turnover drops even further."
+    },
+    {
+     "letter": "L20170310",
+     "text": "From our Board of Directors through our officers and all our employees, you can count on them to do the right thing, always taking the long term view."
+    }
+   ]
+  },
+  {
+   "id": "cheap",
+   "family": "right",
+   "label": "Buy what is cheap",
+   "rx": "cheap|bargain|undervalued|out of favou?r|depressed prices",
+   "say": "He likes to buy when prices are low and says when he thinks markets are not. The same words turn up in good years and bad.",
+   "quotes": [
+    {
+     "letter": "L19910330",
+     "text": "Common shares in late 1990 were extraordinarily cheap in relation to earnings, assets and revenues and should provide good returns over time."
+    },
+    {
+     "letter": "L20170310",
+     "text": "The markets are not cheap, so we have to focus always on downside protections with potential upside."
+    },
+    {
+     "letter": "L20180309",
+     "text": "So we are back to playing offense again, recognizing of course that the stock market is not cheap."
+    },
+    {
+     "letter": "L20200306",
+     "text": "This was a result of our hedging program, poor stock and bond selection and ''value investing'' being out of favour."
+    }
+   ]
+  },
+  {
+   "id": "bonds",
+   "family": "right",
+   "label": "Safe bonds",
+   "rx": "government bonds|treasur(y|ies)\\b.{0,40}(bonds?|yield|duration)|municipal bonds|bond portfolio|high[- ]quality (bonds|fixed)|short[- ]duration",
+   "say": "A large share of the portfolio sits in bonds. He keeps them short, high quality or in cash-like holdings, and says why.",
+   "quotes": [
+    {
+     "letter": "L19870405",
+     "text": "Second, we have restricted the term to maturity of the bond portfolio to less than five years unless unusual opportunities exist."
+    },
+    {
+     "letter": "L19990301",
+     "text": "We continue to have less than 7% of our investment portfolios in common shares and 93%+ of the portfolios in cash and good quality marketable bonds (92% of the bond portfolio in bonds rated A or above)."
+    },
+    {
+     "letter": "L20230310",
+     "text": "Net losses on bonds of $1.1 billion will mostly run off in the short term because of the very short duration of our bond portfolio."
+    },
+    {
+     "letter": "L20200306",
+     "text": "Very high quality and very short term to maturity - so rising interest rates would not impact our portfolio!"
+    }
+   ]
+  },
+  {
+   "id": "stocks",
+   "family": "right",
+   "label": "Owning common stocks",
+   "rx": "common stock (portfolio|investments)|equity (portfolio|investments|holdings)|(our|the) stock portfolio",
+   "say": "He reports on the common stock portfolio each year, including when stocks were sold and what remains held for the long run.",
+   "quotes": [
+    {
+     "letter": "L19880331",
+     "text": "During 1987, we benefitted greatly from the fact that we sold more than 50% of the stock portfolio and realized significant capital gains for the company."
+    },
+    {
+     "letter": "L20110304",
+     "text": "Our common stock portfolio went up by more than the indices but the hedge eliminated most of the gain."
+    },
+    {
+     "letter": "L20240308",
+     "text": "Remember we have $15.5 billion in common stock investments which we expect to realize significant profits over time."
+    }
+   ]
+  },
+  {
+   "id": "crowd",
+   "family": "right",
+   "label": "Speculation and the crowd",
+   "rx": "contrarian|bubble|speculat|\\bmania\\b|euphori|fear and greed|irrational",
+   "say": "He warns about speculation, bubbles and the pull of fear and greed. He says his own company does not speculate.",
+   "quotes": [
+    {
+     "letter": "L19851231",
+     "text": "We do not speculate with your money and thus, do not buy options, commodities, futures, gold and other short term trading instruments."
+    },
+    {
+     "letter": "L19890331",
+     "text": "Short term fluctuations are driven by the twin emotions of fear and greed while underlying value is always reflected in the long term."
+    },
+    {
+     "letter": "L19990301",
+     "text": "In fact, speculation is rampant in the U.S. markets as demonstrated by the ''internet'' stocks."
+    },
+    {
+     "letter": "L20160311",
+     "text": "This has been by design as we worried about the speculation in financial markets and the potential for a 50-100 year financial storm."
+    }
+   ]
+  },
+  {
+   "id": "hedge",
+   "family": "cut",
+   "label": "Hedging the stock portfolio",
+   "rx": "hedg\\w* (our|the|of our) (common|equity|stock|portfolio|investment)|equity hedg|short (position|positions) (in|on|against) the (S&P|Russell)|(S&P|Russell)\\s?\\d* (index )?(short|hedg)|hedged (our|the) (equity|common|stock)",
+   "say": "From the 2005 letter on, the company protected its stock holdings against a market fall. The letters explain the hedges and report what they cost.",
+   "quotes": [
+    {
+     "letter": "L20070309",
+     "text": "As mentioned earlier, approximately 55% of our common stock position (at market value) is protected through equity hedges."
+    },
+    {
+     "letter": "L20120309",
+     "text": "In time, we will remove our equity hedges as the risks that we see get discounted in common stock prices."
+    },
+    {
+     "letter": "L20140307",
+     "text": "Our defensive hedges of our common stock portfolio cost us approximately $2 billion in 2013 because of rising markets - a significant portion unrealized of course, in the sense that we continue to be hedged."
+    },
+    {
+     "letter": "L20180309",
+     "text": "In last year's annual report, I documented the significant opportunity cost to our shareholders of our decision to hedge our common stocks."
+    }
+   ]
+  },
+  {
+   "id": "deflation",
+   "family": "cut",
+   "label": "Deflation",
+   "rx": "deflation",
+   "say": "He worries about falling prices and points to Japan and the 1930s. The company bought contracts that pay off if prices fall.",
+   "quotes": [
+    {
+     "letter": "L20070309",
+     "text": "It seems to us that we need to keep a watch on the opposite side of the scale - deflation."
+    },
+    {
+     "letter": "L20090306",
+     "text": "We think this recession is going to be long and deep and the only comparable data points are the debt deflation that the U.S. experienced in the 1930s and Japan experienced from 1989 to the present time."
+    },
+    {
+     "letter": "L20120309",
+     "text": "Also on a mark to market basis, our deflation hedges dropped by 50%, but they have another nine years to go!"
+    },
+    {
+     "letter": "L20150306",
+     "text": "We have worried about deflation in the past few years in our Annual Reports - it is now upon us!"
+    }
+   ]
+  },
+  {
+   "id": "cds",
+   "family": "cut",
+   "label": "Credit default swaps",
+   "rx": "credit default swap|CDS (position|contract|derivative|experience|fame|swap|gain)",
+   "say": "The company bought credit default swaps as protection against a credit collapse. The letters first explain them and later report how they paid off.",
+   "quotes": [
+    {
+     "letter": "L20060310",
+     "text": "The credit default swaps also effectively protect our reinsurance recoverables."
+    },
+    {
+     "letter": "L20070309",
+     "text": "Last year, we gave you a treatise on credit default swaps."
+    },
+    {
+     "letter": "L20080307",
+     "text": "The headline story for 2007 was our credit default swap (\"CDS\") position that we purchased in the past few years."
+    },
+    {
+     "letter": "L20090306",
+     "text": "Fortunately, after many years of caution, we were perfectly positioned with a cash and government bond position of approximately 75% of our investment portfolio, our stock positions fully hedged, and our large holdings of credit default swaps."
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "family": "cut",
+   "label": "Soundly financed",
+   "rx": "soundly financed|financial strength|holding company cash|conservative(ly)? (balance|financ|capital)|strong balance sheet|fortress",
+   "say": "He wants the company soundly financed, with a strong balance sheet and cash at the holding company. This comes back in good years and bad ones.",
+   "quotes": [
+    {
+     "letter": "L19851231",
+     "text": "Our objective is to earn a long term return averaging 20%, while maintaining the financial strength of the Company."
+    },
+    {
+     "letter": "L19920323",
+     "text": "We always want to be soundly financed."
+    },
+    {
+     "letter": "L20020308",
+     "text": "This demonstrates again the importance of a strong balance sheet and financial position."
+    },
+    {
+     "letter": "L20040301",
+     "text": "Our experience in 2003 has highlighted again the importance of a strong balance sheet and significant cash positions in the holding company."
+    }
+   ]
+  },
+  {
+   "id": "worst",
+   "family": "cut",
+   "label": "Prepare for the worst",
+   "rx": "worst case|prepar(e|ed|ing) for (the )?(worst|bad|disaster)|downside protection|permanent (loss|impairment)|capital preservation|protect(ion|ing)? (against|from) (a |the )?(downside|decline|collapse|disaster)",
+   "say": "He talks about protecting the company from worst-case events and about downside protection before looking at gains.",
+   "quotes": [
+    {
+     "letter": "L19890331",
+     "text": "Please remember that our investment banking department also operates under our overall investment philosophy of downside protection first before looking at potential gain."
+    },
+    {
+     "letter": "L20000301",
+     "text": "In 1999, the Fairfax team excelled at protecting the company from worst case events as the earlier discussion on the US$1 billion reinsurance cover shows."
+    },
+    {
+     "letter": "L20010301",
+     "text": "Speaking of our small team, we are very fortunate to have a ''few good men and women'' who, with no egos, are experienced in monitoring operations and reacting quickly to opportunities while focusing on downside protection from worst case events."
+    },
+    {
+     "letter": "L20170310",
+     "text": "The markets are not cheap, so we have to focus always on downside protections with potential upside."
+    }
+   ]
+  },
+  {
+   "id": "compound",
+   "family": "stk",
+   "label": "Compounding book value",
+   "rx": "compound\\w*\\b.{0,60}(book value|per share|per year|annual)|book value\\b.{0,60}compound",
+   "say": "He measures the company by how fast book value per share compounds. Later letters state a goal of 15% a year over the long term.",
+   "quotes": [
+    {
+     "letter": "L19960301",
+     "text": "Our past record of 40% annual compound growth in stock price and book value, as we have repeated ad nauseam, is not repeatable in the future."
+    },
+    {
+     "letter": "L20070309",
+     "text": "This change, together with our belated recognition of the significant favourable impact of compounding on investments held over the long term, has resulted in our focusing in the future on a 15% per annum compound growth in mark-to-market book value per share over the long term."
+    },
+    {
+     "letter": "L20140307",
+     "text": "This, combined with our ability to invest the float well over the long term, is why we feel we can achieve our long term objective of compounding book value per share by 15% per annum over the long term."
+    }
+   ]
+  },
+  {
+   "id": "intrinsic",
+   "family": "stk",
+   "label": "Intrinsic value",
+   "rx": "intrinsic value",
+   "say": "He separates intrinsic value from book value and from the stock price. He says the price follows value only over the long term.",
+   "quotes": [
+    {
+     "letter": "L19920323",
+     "text": "This, of course, means that the intrinsic value per share of our company has increased significantly."
+    },
+    {
+     "letter": "L19980227",
+     "text": "So, the future earnings for Fairfax will determine the company's intrinsic value."
+    },
+    {
+     "letter": "L20100305",
+     "text": "We are not fazed by unrealized losses on investments whose intrinsic value we think is higher."
+    },
+    {
+     "letter": "L20220304",
+     "text": "Additionally, remember, it is only in the long term that stock prices reflect underlying intrinsic values."
+    }
+   ]
+  },
+  {
+   "id": "roe",
+   "family": "stk",
+   "label": "Return on equity",
+   "rx": "return on (average )?(shareholders'? |common )?equity|\\bROE\\b",
+   "say": "Early letters set a goal of a 20% return on shareholders' equity. He reports each year whether the company met it.",
+   "quotes": [
+    {
+     "letter": "L19880331",
+     "text": "Given the return on equity earned by the average company in Canada and the U.S. of 13-14% and our own objective of 20%, it is not likely that this return will be repeated in the future."
+    },
+    {
+     "letter": "L19950315",
+     "text": "In the long run, this will be of significant benefit to you by increasing our ability to achieve our long term 20% return on equity objective."
+    },
+    {
+     "letter": "L19980227",
+     "text": "Return on shareholders' equity, i.e. return on book value, is the link between book value and intrinsic value as future earnings will be determined by the return on shareholders' equity."
+    },
+    {
+     "letter": "L20010301",
+     "text": "For the fourth time in 15 years and the first consecutive two year period, we did not earn a return on equity in excess of 20%."
+    }
+   ]
+  },
+  {
+   "id": "dividend",
+   "family": "stk",
+   "label": "Dividends and keeping earnings",
+   "rx": "(no|not pay\\w*|paid|pay|special|annual|nominal|institut\\w+) (any |a |an |the )?(annual |special )?dividends?\\b|dividend policy",
+   "say": "For years the company paid no dividend and kept its earnings. The letters explain that choice and, later, the move to paying one.",
+   "quotes": [
+    {
+     "letter": "L19920323",
+     "text": "By retaining all our income (and not paying any dividends) the 20% hurdle becomes more difficult as the years go by."
+    },
+    {
+     "letter": "L19960301",
+     "text": "Together with our dividend policy (no dividends), investor relations department (none) and lack of emphasis on short term (quarterly) earnings, we have instituted policies that cater to the long term investor, i.e. investors who buy and hold our shares for the long term."
+    },
+    {
+     "letter": "L20010301",
+     "text": "However, to make sure that my family survives, Fairfax will examine instituting a dividend - yes, a modest dividend - in 2001 at an annual rate of $1 or $2 per share."
+    },
+    {
+     "letter": "L20090306",
+     "text": "Given our results for 2008, our record holding company cash and marketable securities position and our strong and conservative balance sheet, we paid a dividend of $8 per share (an extra $6 per share in excess of our nominal $2 per share)."
+    }
+   ]
+  },
+  {
+   "id": "buyback",
+   "family": "stk",
+   "label": "Buying back shares",
+   "rx": "(repurchas|buy ?back|buying back)\\w*\\b.{0,40}(share|stock)|(share|stock)\\w* (repurchas|buy ?back)",
+   "say": "He compares buying back the company's own shares with every other use of cash. He says buying back shares raises value per share.",
+   "quotes": [
+    {
+     "letter": "L19890331",
+     "text": "We will continue to repurchase our shares if we consider that to be the best investment available for your company."
+    },
+    {
+     "letter": "L19970228",
+     "text": "We always consider investing in our stock first (i.e. stock buybacks) before making any acquisitions."
+    },
+    {
+     "letter": "L20000301",
+     "text": "While buying back shares at attractive prices does not increase the total intrinsic value of the company, it significantly increases the intrinsic value per share of the company."
+    },
+    {
+     "letter": "L20180309",
+     "text": "Henry Singleton, at Teledyne, reversed this trend, as you know, and over the next ten years we expect to do the same - use our free cash flow to buy back our shares!"
+    }
+   ]
+  },
+  {
+   "id": "decentral",
+   "family": "size",
+   "label": "Decentralised, run by the presidents",
+   "rx": "decentraliz|run by the presidents|autonomy|entrepreneur",
+   "say": "The insurance companies are run by their own presidents. He says this fits entrepreneurs, and that head office stays small.",
+   "quotes": [
+    {
+     "letter": "L19900330",
+     "text": "On reflection, I think the major reason for the problem was that while our individual companies were run in a decentralized manner, they were still all reporting to me."
+    },
+    {
+     "letter": "L19970228",
+     "text": "I must say that a major reason for Fairfax's track record is its small, non-bureaucratic board and its share structure that together allow us to be entrepreneurial and react quickly to opportunities, and to take the long view and not be worried about stock market fluctuations."
+    },
+    {
+     "letter": "L20190308",
+     "text": "We are a wonderful home for outstanding entrepreneurs because we run a very decentralized operation, leaving our Presidents free to run their companies unfettered by Head Office!"
+    },
+    {
+     "letter": "L20220304",
+     "text": "These results were due to the outstanding Presidents and management teams we have at each of our decentralized companies (23 in total)."
+    }
+   ]
+  },
+  {
+   "id": "friendly",
+   "family": "size",
+   "label": "Fair and friendly acquisitions",
+   "rx": "fair and friendly|friendly (basis|acqui|deal|transaction)",
+   "say": "He uses the phrase fair and friendly for how the company treats customers, employees, shareholders and the people it buys from.",
+   "quotes": [
+    {
+     "letter": "L19910330",
+     "text": "You will be happy to know that this restructuring was done in a fair and friendly manner and to the complete satisfaction of the Fairfax, Markel Corporation and Morden & Helwig boards of directors."
+    },
+    {
+     "letter": "L19960301",
+     "text": "While we are very gratified by these results, we are even more grateful for the fact that they were achieved by treating our customers, employees and shareholders - and others that we deal with - in a fair and friendly way."
+    },
+    {
+     "letter": "L20130308",
+     "text": "All of these transitions were done in the Fairfax way, fair and friendly, with no egos getting in the way."
+    },
+    {
+     "letter": "L20170310",
+     "text": "The biggest strength of Fairfax continues to be its fair and friendly culture operating ethically in a highly decentralized and entrepreneurial structure."
+    }
+   ]
+  },
+  {
+   "id": "principles",
+   "family": "size",
+   "label": "The guiding principles",
+   "rx": "guiding principles",
+   "say": "The company's guiding principles are reprinted in the annual reports. He calls them the foundation of the company and notes when they change.",
+   "quotes": [
+    {
+     "letter": "L20000301",
+     "text": "It has been more than ten years since we developed our guiding principles for Fairfax based on the three objectives that we have had from our inception in September 1985."
+    },
+    {
+     "letter": "L20060310",
+     "text": "Most importantly, our guiding principles (again reproduced in Appendix A) have been tested and have survived - exactly the right foundation on which to build our company over the next 20 years."
+    },
+    {
+     "letter": "L20150306",
+     "text": "Our special culture - nurtured and preserved over our 29 years and expressed in our Guiding Principles, which again are reproduced as an Appendix to this Annual Report - will be the major reason for our long term success."
+    },
+    {
+     "letter": "L20240308",
+     "text": "For the third time in our history we have made a small change to our Guiding Principles."
+    }
+   ]
+  },
+  {
+   "id": "control",
+   "family": "size",
+   "label": "Family control",
+   "rx": "multiple voting|control (of|over) (Fairfax|the company)|family\\b.{0,30}(control|owns|votes)",
+   "say": "He holds the multiple voting shares. The letters explain why, and what that means for other shareholders.",
+   "quotes": [
+    {
+     "letter": "L19870405",
+     "text": "Why did we sell subordinate voting shares which have only one vote and retain multiple voting shares (10 votes) for ourselves?"
+    },
+    {
+     "letter": "L19960301",
+     "text": "While we are discussing the long term, we should remind you (as we did in our 1986 Annual Report) that you have one significant short term disadvantage by my controlling all the multiple voting shares."
+    },
+    {
+     "letter": "L20110304",
+     "text": "You of course also know that the multiple voting shares of Fairfax will not be sold outside my family unless the same price per share is available to the holders of subordinate voting shares."
+    },
+    {
+     "letter": "L20180309",
+     "text": "As you all know, my multiple voting shares prevent our company from being taken over - now and after I pass away because these shares will never be sold."
+    }
+   ]
+  },
+  {
+   "id": "badyear",
+   "family": "old",
+   "label": "The bad years",
+   "rx": "toughest|worst year|lost money|disappointing|dry spell|lean years|our loss",
+   "say": "He names the bad years plainly and says how the company fell short, without hiding behind the market.",
+   "quotes": [
+    {
+     "letter": "L19910330",
+     "text": "1990 was the worst year we have experienced in terms of investment results - particularly for value oriented investors like ourselves."
+    },
+    {
+     "letter": "L19990301",
+     "text": "Ranger had a disastrous year in 1998 - the worst year in its history and the worst results of any company under our stewardship over the past 13 years!"
+    },
+    {
+     "letter": "L20060310",
+     "text": "Last year was the toughest year in our history."
+    },
+    {
+     "letter": "L20090306",
+     "text": "The last two years have made up significantly for the biblical seven lean years that you have suffered."
+    }
+   ]
+  },
+  {
+   "id": "mistake",
+   "family": "old",
+   "label": "Mistakes and being wrong",
+   "rx": "mistake|we were wrong|I was wrong|our error|should have",
+   "say": "He lists mistakes by name: a business bought, a model that failed, a position held too long.",
+   "quotes": [
+    {
+     "letter": "L19930322",
+     "text": "Unfortunately, it was a costly lesson - we prefer to learn from the mistakes of others!"
+    },
+    {
+     "letter": "L19960301",
+     "text": "Since we began in September 1985, our results have been much better than we expected and are quite humbling when we consider all the mistakes that we have made over this time period."
+    },
+    {
+     "letter": "L20030303",
+     "text": "Of course, our big mistake at TIG was not recognizing that its MGA model would not work, particularly with one broker controlling 40-50% of the business."
+    },
+    {
+     "letter": "L20160311",
+     "text": "A costly error on our part as we should have sold as soon as Tom resigned!"
+    }
+   ]
+  },
+  {
+   "id": "hedgecost",
+   "family": "old",
+   "label": "What hedging cost",
+   "rx": "opportunity cost|hedg\\w+ (losses|program)|hedges? cost us|cost us approximately",
+   "say": "The same hedges that protect the company cost it money when markets rise. He reports that cost and calls it opportunity cost.",
+   "quotes": [
+    {
+     "letter": "L20140307",
+     "text": "This year was even better but it was completely masked by hedging losses and unrealized mark to market losses caused by fluctuations in the market price of our investments."
+    },
+    {
+     "letter": "L20180309",
+     "text": "In last year's annual report, I documented the significant opportunity cost to our shareholders of our decision to hedge our common stocks."
+    },
+    {
+     "letter": "L20200306",
+     "text": "This was a result of our hedging program, poor stock and bond selection and ''value investing'' being out of favour."
+    },
+    {
+     "letter": "L20240308",
+     "text": "The opportunity cost to you our shareholder was huge!"
+    }
+   ]
+  },
+  {
+   "id": "teachers",
+   "family": "person",
+   "label": "Buffett and the others he credits",
+   "rx": "Buffett|Munger|Seth Klarman|Peter Lynch|Templeton|Ben Graham|mentor|taught us",
+   "say": "He credits Buffett, Graham, Templeton and others, and quotes their ideas as guides for what the company does.",
+   "quotes": [
+    {
+     "letter": "L19851231",
+     "text": "Our investment philosophy is based on the value approach as laid out by Ben Graham and practiced by his famous disciple, Warren Buffett."
+    },
+    {
+     "letter": "L19890331",
+     "text": "Warren Buffett, the Wizard from Omaha, from whom we have learned a lot, has compounded book value of Berkshire Hathaway at 23.5% annually over a 23-year period."
+    },
+    {
+     "letter": "L19910330",
+     "text": "Like Warren Buffett, we have found that when good management tackles an industry with poor prospects, it is the industry's reputation that remains intact."
+    },
+    {
+     "letter": "L19930322",
+     "text": "Secondly, we consulted Sir John Templeton, the dean of the investment counselling business and also a large shareholder of ours."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "Family and where he comes from",
+   "rx": "my (family|wife|father|mother|parents|sons?|children|brother|son-in-law|brother-in-law|daughter)|Sandra|Hyderabad|grew up|graduated from",
+   "say": "He writes about his family, his children and where he comes from. This is a small part of the letters and appears only now and then.",
+   "quotes": [
+    {
+     "letter": "L20010301",
+     "text": "However, to make sure that my family survives, Fairfax will examine instituting a dividend - yes, a modest dividend - in 2001 at an annual rate of $1 or $2 per share."
+    },
+    {
+     "letter": "L20100305",
+     "text": "Recently, with my family, I visited the high school I graduated from some 45 years ago in Hyderabad, India."
+    },
+    {
+     "letter": "L20150306",
+     "text": "None of my children are officers or employees of Fairfax, but involvement at the Board level will ensure the continuation of Fairfax's ''fair and friendly'' culture which is such an important factor in the company's success over the long term."
+    },
+    {
+     "letter": "L20180309",
+     "text": "In this connection, you will have noticed that with the unanimous approval of our board of directors, we invested $50 million in a global small and mid-cap fund with a long term value orientation managed by my son, Ben."
+    }
+   ]
+  },
+  {
+   "id": "trust",
+   "family": "person",
+   "label": "Trust and integrity",
+   "rx": "integrity|honest|ethical|ethics|mutual trust|trust (and|between|in)\\b|can trust",
+   "say": "He says the people he works with have integrity and no egos. He values trust in his dealings with partners.",
+   "quotes": [
+    {
+     "letter": "L19851231",
+     "text": "I have personally experienced the high integrity displayed by Steve and the Markel family."
+    },
+    {
+     "letter": "L19990301",
+     "text": "Steven's integrity, experience and strong support were among the key reasons for the birth of Fairfax in 1985 and its continued success in the 13 years following."
+    },
+    {
+     "letter": "L20150306",
+     "text": "We have known Mark Cloutier for decades and have established a relationship of mutual trust on the deals we have done with him, most recently our acquisition of Brit's runoff business in October 2012."
+    },
+    {
+     "letter": "L20210305",
+     "text": "We have now operated Fairfax for 35 years with a very small team of exceptional officers who have great integrity, team spirit and no egos and are focused on protecting our company from unexpected downside risks and taking advantage of opportunities when they arise."
+    }
+   ]
+  },
+  {
+   "id": "meeting",
+   "family": "person",
+   "label": "Seeing shareholders in person",
+   "rx": "annual (general )?(shareholders'? )?meeting|look forward to seeing|supported us loyally|loyal (long|shareholders)|see you",
+   "say": "He talks to shareholders about the annual meeting and thanks the ones who stay for many years.",
+   "quotes": [
+    {
+     "letter": "L19970228",
+     "text": "We had an excellent annual meeting last year at the old Toronto Stock Exchange building - many of you came and your questions benefitted all shareholders."
+    },
+    {
+     "letter": "L20110304",
+     "text": "We would also like to thank you, our long term shareholders, who have supported us loyally for many, many years."
+    },
+    {
+     "letter": "L20170310",
+     "text": "And believe me, we are focused on replicating the investment performance which we achieved over many years so that we can again deliver attractive returns for you, our patient and loyal shareholders."
+    },
+    {
+     "letter": "L20260306",
+     "text": "As we have done for the last 40 years, we look forward once again to seeing all of you in person at our annual shareholders' meeting in Toronto, where our leaders will be ready to answer all your questions."
+    }
+   ]
+  },
+  {
+   "id": "exclaim",
+   "family": "person",
+   "label": "Double exclamation marks",
+   "rx": "!!",
+   "say": "He often ends a sentence with two exclamation marks, in good news and in bad.",
+   "quotes": [
+    {
+     "letter": "L19880331",
+     "text": "We don't plan on this being an annual feature!!!"
+    },
+    {
+     "letter": "L19960301",
+     "text": "In terms of share price growth and book value growth for the same period, Fairfax was fourth best among the TSE 300 companies (rest assured we won't tell you who was ranked higher!!)."
+    },
+    {
+     "letter": "L20040301",
+     "text": "We hope we do as well when we are positive about the markets!!"
+    },
+    {
+     "letter": "L20170310",
+     "text": "It was a great fit available at a great price - but Andy had yet to join us!!"
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "world",
+   "label": "Inflation",
+   "rx": "inflation",
+   "say": "He watches inflation, and he says when it is low or rising and what that means for bonds and prices.",
+   "quotes": [
+    {
+     "letter": "L20070309",
+     "text": "The markets are very tuned to inflation and react immediately at even a small whiff of it."
+    },
+    {
+     "letter": "L20140307",
+     "text": "Inflation in the U.S. and Europe, after five years of huge fiscal stimulus, is still in the 1% area - and falling."
+    },
+    {
+     "letter": "L20180309",
+     "text": "With more robust economic growth, it is very likely that inflation and long treasury bond rates have bottomed and could be heading upwards: they have started to do so already."
+    }
+   ]
+  },
+  {
+   "id": "crisis",
+   "family": "world",
+   "label": "Financial crises",
+   "rx": "financial crisis|great depression|recession|housing (bubble|prices|market)|credit crisis|subprime",
+   "say": "He writes about recessions, the housing collapse and other crises, usually with a view of what they mean for the company's portfolio.",
+   "quotes": [
+    {
+     "letter": "L19900330",
+     "text": "Fears of recession, government and trade deficits, international debt crises, etc., etc. dominated the news every year of the decade."
+    },
+    {
+     "letter": "L20080307",
+     "text": "In the past year, we have seen a major decline in housing prices and its collateral impact on asset backed bonds, CDOs and other instruments."
+    },
+    {
+     "letter": "L20130308",
+     "text": "In fact, Europe and the U.K. appear to be heading for another recession."
+    }
+   ]
+  },
+  {
+   "id": "covid",
+   "family": "world",
+   "label": "Covid-19",
+   "rx": "covid|pandemic",
+   "say": "The pandemic appears in the letters for 2020 and later.",
+   "quotes": [
+    {
+     "letter": "L20210305",
+     "text": "The world stopped in 2020."
+    },
+    {
+     "letter": "L20210305",
+     "text": "We did not forget our responsibilities to those less fortunate than us as we made special donations of $4 million* across the world for COVID-19 relief, mainly to food banks."
+    },
+    {
+     "letter": "L20230310",
+     "text": "Many of our consolidated investments, particularly Recipe and Thomas Cook India, have suffered from the pandemic."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "family": "world",
+   "label": "Technology and cyber risk",
+   "rx": "technolog|digital|artificial intelligence|\\bAI\\b|cyber|internet|Blackberry|fintech",
+   "say": "He mentions the internet bubble, BlackBerry and, in later years, digital insurers in India.",
+   "quotes": [
+    {
+     "letter": "L20010301",
+     "text": "While internet stocks collapsed last year (more later), under Sam Chan's leadership we initiated a Fairfax intranet that links all of our operations and provides a free flow of information across all our subsidiaries."
+    },
+    {
+     "letter": "L20140307",
+     "text": "No sooner had the ink dried (almost!) after I wrote to you in last year's Annual Report about BlackBerry, than BlackBerry became a daily headline."
+    },
+    {
+     "letter": "L20200306",
+     "text": "As you might remember, Kamesh is building a fully digital company in India with the objective of making insurance simple to understand for its customers."
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "family": "world",
+   "label": "India",
+   "rx": "India|Indian\\b",
+   "say": "India becomes a larger part of the letters. Fairfax India appears from the 2014 letter on.",
+   "quotes": [
+    {
+     "letter": "L20070309",
+     "text": "This joint venture in a general insurance company in India has been a home run for us."
+    },
+    {
+     "letter": "L20150306",
+     "text": "In May 2014, India's political climate changed dramatically for the better with the election of Prime Minister Narendra Modi with a resounding majority."
+    },
+    {
+     "letter": "L20170310",
+     "text": "During this period, we have also built our Indian operations through Thomas Cook and Fairfax India."
+    },
+    {
+     "letter": "L20210305",
+     "text": "The recent budget in India will permit us to increase our ownership in Digit to 74%."
+    }
+   ]
+  },
+  {
+   "id": "giving",
+   "family": "person",
+   "label": "Doing good by doing well",
+   "rx": "ESG|donat|charit|philanthrop|food banks|give back|do good by doing well|doing good",
+   "say": "The company's charitable giving and its stated aim to do good by doing well get a place in the letters, more so in later years.",
+   "quotes": [
+    {
+     "letter": "L19920323",
+     "text": "We formalized a charitable donations policy in 1991 that committed us to donate at least 1% of pre-tax income from operations annually."
+    },
+    {
+     "letter": "L20100305",
+     "text": "We were particularly gratified to be able to donate $1 million to rebuild a school in Pengzhou, China with our partners in Alltrust."
+    },
+    {
+     "letter": "L19990301",
+     "text": "In the past two years, each of our Canadian subsidiaries has made a one-time significant donation to the charity of its choice in its community."
+    },
+    {
+     "letter": "L20220304",
+     "text": "As I mentioned last year, we have two major healthcare initiatives in India as part of our commitment to give back to the communities where we do business."
+    }
+   ]
+  }
+ ]
+}

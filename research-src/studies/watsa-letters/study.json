@@ -1,0 +1,217 @@
+{
+ "slug": "watsa-letters",
+ "person": "Prem Watsa",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "title",
+ "corpus": "~/marketmoods-studies/watsa-letters",
+ "min": 2,
+ "eras": [
+  [
+   "1985–94",
+   1985,
+   1995
+  ],
+  [
+   "1995–99",
+   1995,
+   2000
+  ],
+  [
+   "2000–04",
+   2000,
+   2005
+  ],
+  [
+   "2005–09",
+   2005,
+   2010
+  ],
+  [
+   "2010–14",
+   2010,
+   2015
+  ],
+  [
+   "2015–19",
+   2015,
+   2020
+  ],
+  [
+   "2020–25",
+   2020,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the shareholder letters",
+ "title": "What Prem Watsa kept coming back to",
+ "byline": "to Fairfax shareholders",
+ "hero": "Prem Watsa has written a yearly letter to the shareholders of Fairfax Financial for {span} years. We read all {N} of them and marked which ideas each one returns to. This page shows the pattern. The letters are free to read, and they say more than any summary.",
+ "source_url": "https://www.fairfax.ca/investors/",
+ "source_btn": "Read the letters at Fairfax",
+ "thesis": "He reports the year plainly, good or bad, and then restates the same few rules.",
+ "lede": "The letters keep returning to insurance float, underwriting profit, strong reserves, a sound balance sheet and book value that compounds over the long term.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words of prose, with the financial tables left out"
+  ],
+  [
+   "{n:float} of {N}",
+   "Letters that discuss float"
+  ],
+  [
+   "{n:underwrite} of {N}",
+   "Letters that discuss underwriting discipline"
+  ],
+  [
+   "{n:teachers} of {N}",
+   "Letters that name Buffett, Graham or another teacher"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The first letters are short, a page or two. An idea has less room to appear in each, so compare periods with that in mind.",
+ "vs": {
+  "title": "What the market rewards, and what the letters say",
+  "explain": "Much of the letters' advice runs against what is easy to do when markets feel good.",
+  "left": "The easy move",
+  "right": "What the letters say",
+  "rows": [
+   [
+    "Buy at any price when markets are high.",
+    "cheap:1"
+   ],
+   [
+    "Aim for the next quarter's earnings.",
+    "dividend:1"
+   ],
+   [
+    "Leave the portfolio open to a fall.",
+    "hedge:0"
+   ],
+   [
+    "Chase premium volume when prices are soft.",
+    "pricing:1"
+   ]
+  ],
+  "take": "{q:crowd:1}"
+ },
+ "rules": {
+  "title": "Five things he rules out",
+  "items": [
+   [
+    "Speculating with other people's money",
+    "crowd:0"
+   ],
+   [
+    "Writing business with no profit in view",
+    "underwrite:0"
+   ],
+   [
+    "A thin balance sheet",
+    "sound:1"
+   ],
+   [
+    "Paying out cash the company needs",
+    "dividend:1"
+   ],
+   [
+    "Growth for its own sake in soft markets",
+    "pricing:1"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are business letters, but they carry his voice: who he credits, his family, his thanks, his jokes and what he got wrong.",
+  "family": "person",
+  "extra": [
+   "mistake",
+   "badyear"
+  ]
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} letters.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Underwriting profit before growth",
+     "Catastrophes and what they cost",
+     "Compounding book value over the long term"
+    ]
+   },
+   {
+    "title": "Loudest from 2005 to 2019",
+    "items": [
+     "Hedges that protect the stock portfolio",
+     "Deflation as the thing to fear",
+     "Credit default swaps, mostly 2005 to 2014"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "From a 20% return on equity goal to a 15% compounding goal",
+     "Float, absent before 2000, then in most letters",
+     "India and technology arrive and grow",
+     "From short letters on a few insurers to long letters on many holdings"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:principles:1}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and Fairfax publishes every one free of charge.",
+  "buttons": [
+   [
+    "Shareholder letters at Fairfax",
+    "https://www.fairfax.ca/investors/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "The chairman's letter to shareholders from the annual report for each year from {first} to {last}, {N} letters in all, about {wordsk},000 words after cleaning. The files are the PDFs on fairfax.ca."
+  ],
+  [
+   "Which year.",
+   "Each letter is counted under the year it reports on. Letters are signed in March of the following year, and the cited text always names the year covered. The 1985 letter carries no date."
+  ],
+  [
+   "What was left out.",
+   "The financial tables and footnotes inside the letters, taken out by a mechanical filter that may have left a few table fragments in. For {last} and the four years before it, Fairfax posts the letter with attachments; we stopped at the signature, so the attachments are not counted. A short 2014 proxy note and a separate note marking the 30th anniversary were not counted as letters."
+  ],
+  [
+   "The texts.",
+   "All files were text PDFs and were converted by machine. Nothing was read by OCR. A few quotations carry small fragments left by the page layout."
+  ]
+ ],
+ "affiliation": "Prem Watsa or Fairfax Financial Holdings",
+ "owner": "the letters are © Fairfax Financial Holdings Limited",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Prem Watsa Kept Coming Back To",
+  "subtitle": "The ideas that recur across 41 years of Fairfax shareholder letters",
+  "summary": "Every yearly letter to Fairfax shareholders from 1985 to 2025, counted for the ideas he repeats, with each quotation checked against the text.",
+  "facts": [
+   "41 letters, 1985 to 2025",
+   "40 ideas",
+   "150 checked quotations"
+  ]
+ }
+}

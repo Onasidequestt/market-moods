@@ -87,6 +87,22 @@
         "134 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "watsa-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "watsa-letters.html",
+      "title": "What Prem Watsa Kept Coming Back To",
+      "subtitle": "The ideas that recur across 41 years of Fairfax shareholder letters",
+      "summary": "Every yearly letter to Fairfax shareholders from 1985 to 2025, counted for the ideas he repeats, with each quotation checked against the text.",
+      "facts": [
+        "41 letters, 1985 to 2025",
+        "40 ideas",
+        "150 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }
