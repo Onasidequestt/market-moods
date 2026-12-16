@@ -58,7 +58,7 @@
 
   function skyline(D) {
     var f = D.f13, box = $("sky"), fs = f.funds.slice().sort(function (a, b) { return b.pop - a.pop || a.name.localeCompare(b.name); });
-    box.textContent = ""; box.style.setProperty("--n", fs.length); box.style.setProperty("--n2", Math.ceil(fs.length / 2));
+    box.textContent = ""; var rws = fs.length > 100 ? 2 : 1; box.style.setProperty("--n", Math.ceil(fs.length / rws)); box.style.setProperty("--n2", Math.ceil(fs.length / rws / 2));
     fs.forEach(function (fd) {
       var n = Math.min(10, fd.positions), b = h("button", { type: "button", "aria-label": fd.name + ": " + fd.pop + " of its top " + n + " are among the 20 most shared stocks" });
       for (var r = 10; r >= 1; r--) b.appendChild(h("span", { cls: r <= fd.pop ? "on" : "", style: r > n ? "visibility:hidden" : "" }));
@@ -134,6 +134,25 @@
       + (f.gone && f.gone.length ? " Left out because no fund on the list holds them any more, which usually means a takeover: " + list(f.gone) + "." : "");
   }
 
+  function against(D) {
+    var f = D.f13, rows = f.against || [], ul = $("against");
+    if (!rows.length) { $("bets").hidden = true; return; }
+    var max = rows[0].bettors; ul.textContent = "";
+    rows.forEach(function (s, i) {
+      var li = h("li"), btn = h("button", { type: "button", cls: "sm-row" });
+      btn.appendChild(h("span", { cls: "rk", text: String(i + 1) })); btn.appendChild(nameCell(s));
+      btn.appendChild(h("span", { cls: "sm-bar" }, h("i", { style: "background:var(--down);width:" + (100 * s.bettors / max * 0.6).toFixed(1) + "%" }), h("b", { text: String(s.bettors) }), h("small", { text: s.holders + " own it" })));
+      btn.appendChild(h("span", { cls: "chev", "aria-hidden": "true", text: "›" }));
+      btn.setAttribute("aria-label", s.name + ": " + s.bettors + " funds hold put options covering more than they own. " + s.holders + " funds own shares. Show which ones.");
+      openRow(li, btn, function (m) {
+        m.appendChild(h("p", null, h("b", { text: "Hold put options covering more than their shares (" + s.bettors + "): " }), list(s.who) + "."));
+        m.appendChild(h("p", null, "Their put options cover " + usd(s.value) + " of the stock. " + (s.holders ? s.holders + " of the " + f.managers + " funds own shares of it" + (s.top ? ", and " + s.top + " have it in their top ten." : ".") : "No fund on the list owns shares of it.")));
+      });
+      li.appendChild(btn); ul.appendChild(li);
+    });
+    $("against-cap").textContent = "Bar length is the number of funds, out of " + f.managers + ", whose put options on the stock on " + day(f.period) + " covered more of it than the shares and call options they held. Bets covering less than $1 million of stock are ignored. The grey number is how many funds own the shares. Select a row to see which funds.";
+  }
+
   var OWN = [["Households, held directly", "--c-small", 0], ["Mutual funds and ETFs", "--c-funds", 0], ["Foreign investors", "--c-foreign", 0], ["Pension funds", "--c-pens", 1], ["Hedge funds", "--c-hedge", 0], ["Everyone else", "--c-rest", 0, "Everyone else, with insurers"]];
   function own(D) {
     var z = D.z1, g = {}, bar = $("own"), key = $("ownkey");
@@ -202,12 +221,12 @@
       tb.appendChild(h("tr", null, h("td", { text: x.name }), h("td", { cls: "n", text: usd(x.value).replace(" trillion", "T").replace(" billion", "B").replace(" million", "M") }), h("td", { cls: "n", text: x.positions.toLocaleString("en-US") }), h("td", { cls: "n", text: x.top10pct.toFixed(0) + "%" }), h("td", { cls: "n", text: x.pop + " of " + Math.min(10, x.positions) }), h("td", { text: list(x.top3) })));
     });
     $("funds-sum").textContent = "See all " + f.managers + " funds and what each one holds most";
-    $("funds-miss").textContent = f.missing.length ? f.missing.length + " more on our list filed a report with no stock positions in it this quarter, so they are not counted: " + list(f.missing) + "." : "";
+    $("funds-miss").textContent = f.missing.length ? f.missing.length + " more on our list reported fewer than three stock positions this quarter, so they are not counted: " + list(f.missing) + "." : "";
     $("n-funds").textContent = String(f.managers);
   }
 
   fetch("../data/smart-money.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
-    [glance, skyline, trend, board, moves, own, futures, funds].forEach(function (fn) { fn(D); });
+    [glance, skyline, trend, board, moves, against, own, futures, funds].forEach(function (fn) { fn(D); });
     $("load").hidden = true; $("live").hidden = false; document.body.classList.add("sm-ready");
     futures(D);   // the chart needs its real width, known only once the page is shown
   }).catch(function (e) {

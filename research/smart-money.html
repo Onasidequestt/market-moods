@@ -11,8 +11,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
 <meta property="og:title" content="Where the Smart Money Agrees | Market Moods Research">
-<meta property="og:description" content="How alike the big hedge funds’ portfolios are, what they bought and sold together last quarter, and how large they are next to everyone else. Built from SEC, Federal Reserve and CFTC data. Not investment advice.">
-<meta name="description" content="How alike the big hedge funds’ portfolios are, what they bought and sold together last quarter, and how large they are next to everyone else. Built from SEC, Federal Reserve and CFTC data. Not investment advice.">
+<meta property="og:description" content="How alike the big hedge funds’ portfolios are, what they bought and sold together last quarter, what they bet against, and how large they are next to everyone else. Built from SEC, Federal Reserve and CFTC data. Not investment advice.">
+<meta name="description" content="How alike the big hedge funds’ portfolios are, what they bought and sold together last quarter, what they bet against, and how large they are next to everyone else. Built from SEC, Federal Reserve and CFTC data. Not investment advice.">
 <style>
   :root {
     --bg: #0a0610;
@@ -465,6 +465,7 @@
   .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
   .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
   .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
   .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
   .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
   .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
@@ -556,7 +557,7 @@
 <section class="sm-hero"><div class="wrap">
   <p class="eyebrow">Research tool</p>
   <h1>Where the Smart Money Agrees</h1>
-  <p class="deck">How alike the big hedge funds&rsquo; portfolios are, what they bought and sold together, and how large they are next to everyone else.</p>
+  <p class="deck">How alike the big hedge funds&rsquo; portfolios are, what they bought and sold together, what they bet against, and how large they are next to everyone else.</p>
   <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
   <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
   <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
@@ -612,8 +613,17 @@
   </div>
 </div></section>
 
-<section class="sm-sec" id="size" aria-labelledby="h-size"><div class="wrap">
+<section class="sm-sec" id="bets" aria-labelledby="h-bets"><div class="wrap">
   <p class="q">Question 4</p>
+  <h2 id="h-bets">What are they betting against?</h2>
+  <p class="lede">No fund has to report its short sales by name, so they cannot be seen. The same filings do list put options, which pay off when a stock falls. A fund that owns a stock may buy puts only to protect it, so we count a fund only when its puts cover more of the stock than it owns: more than cover for its own position, and so a bet that the stock falls.</p>
+  <div class="card sm-panel sm-board sm-bets"><h3>Funds whose put options outweigh what they own</h3><p class="cap" id="against-cap"></p>
+    <ol class="sm-rows" id="against"></ol>
+    <p class="cap" style="margin-top:14px">Read this with care. A put can still be cover for something else, such as a similar stock or the whole market, and a fund may hold a short sale or a private contract that points the other way. There is also no public record of what small investors hold stock by stock, so this shows where funds bet against a stock, not who is on the other side. The stocks most owned by the funds are often the most bet against too: that is the funds disagreeing with each other.</p></div>
+</div></section>
+
+<section class="sm-sec" id="size" aria-labelledby="h-size"><div class="wrap">
+  <p class="q">Question 5</p>
   <h2 id="h-size">How big is smart money next to everyone else?</h2>
   <p class="lede">Hedge funds are a small owner of the stock market. Their weight comes from how often they trade, how much they borrow and how closely they move together, not from how much they hold.</p>
   <div class="card sm-panel"><h3>Who holds U.S. stock</h3><p class="cap" id="own-cap"></p>
@@ -626,7 +636,7 @@
 </div></section>
 
 <section class="sm-sec" id="week" aria-labelledby="h-week"><div class="wrap">
-  <p class="q">Question 5</p>
+  <p class="q">Question 6</p>
   <h2 id="h-week">Which way are they leaning this week?</h2>
   <p class="lede">Fund filings are weeks old by the time they are public. Futures positions are published every week, split by type of trader, so they are the freshest public view of hedge funds next to small traders.</p>
   <div class="card sm-panel"><h3>Net position in S&amp;P 500 futures, by type of trader</h3><p class="cap">Contracts held long minus contracts held short, as a share of all open contracts (every futures bet still outstanding). Above zero is a bet on a rise, below zero a bet on a fall or a hedge. Weekly, about three years.</p>
@@ -645,7 +655,7 @@
   <div class="sm-notes">
     <div class="card note"><h3>What the filings leave out</h3><ul>
       <li>Large managers report their U.S.-listed stock holdings to the SEC within 45 days of each quarter&rsquo;s end. What you see is a snapshot of one day that is already weeks old. A fund may have sold since.</li>
-      <li>The reports do not show short positions, bonds, cash or most foreign holdings. We leave out options, and we leave out index funds and other exchange-traded funds so that only company stocks are ranked.</li>
+      <li>The reports do not show short positions, bonds, cash or most foreign holdings. Options are left out of every count except the bets-against list, and we leave out index funds and other exchange-traded funds so that only company stocks are ranked.</li>
       <li>Share classes of one company are counted as one stock.</li></ul></div>
     <div class="card note"><h3>How the numbers are made</h3><ul>
       <li>Crowding: of all the funds&rsquo; top-ten spots, the share filled by the 20 stocks that appear in the most top tens.</li>
@@ -724,7 +734,7 @@
 
   function skyline(D) {
     var f = D.f13, box = $("sky"), fs = f.funds.slice().sort(function (a, b) { return b.pop - a.pop || a.name.localeCompare(b.name); });
-    box.textContent = ""; box.style.setProperty("--n", fs.length); box.style.setProperty("--n2", Math.ceil(fs.length / 2));
+    box.textContent = ""; var rws = fs.length > 100 ? 2 : 1; box.style.setProperty("--n", Math.ceil(fs.length / rws)); box.style.setProperty("--n2", Math.ceil(fs.length / rws / 2));
     fs.forEach(function (fd) {
       var n = Math.min(10, fd.positions), b = h("button", { type: "button", "aria-label": fd.name + ": " + fd.pop + " of its top " + n + " are among the 20 most shared stocks" });
       for (var r = 10; r >= 1; r--) b.appendChild(h("span", { cls: r <= fd.pop ? "on" : "", style: r > n ? "visibility:hidden" : "" }));
@@ -800,6 +810,25 @@
       + (f.gone && f.gone.length ? " Left out because no fund on the list holds them any more, which usually means a takeover: " + list(f.gone) + "." : "");
   }
 
+  function against(D) {
+    var f = D.f13, rows = f.against || [], ul = $("against");
+    if (!rows.length) { $("bets").hidden = true; return; }
+    var max = rows[0].bettors; ul.textContent = "";
+    rows.forEach(function (s, i) {
+      var li = h("li"), btn = h("button", { type: "button", cls: "sm-row" });
+      btn.appendChild(h("span", { cls: "rk", text: String(i + 1) })); btn.appendChild(nameCell(s));
+      btn.appendChild(h("span", { cls: "sm-bar" }, h("i", { style: "background:var(--down);width:" + (100 * s.bettors / max * 0.6).toFixed(1) + "%" }), h("b", { text: String(s.bettors) }), h("small", { text: s.holders + " own it" })));
+      btn.appendChild(h("span", { cls: "chev", "aria-hidden": "true", text: "›" }));
+      btn.setAttribute("aria-label", s.name + ": " + s.bettors + " funds hold put options covering more than they own. " + s.holders + " funds own shares. Show which ones.");
+      openRow(li, btn, function (m) {
+        m.appendChild(h("p", null, h("b", { text: "Hold put options covering more than their shares (" + s.bettors + "): " }), list(s.who) + "."));
+        m.appendChild(h("p", null, "Their put options cover " + usd(s.value) + " of the stock. " + (s.holders ? s.holders + " of the " + f.managers + " funds own shares of it" + (s.top ? ", and " + s.top + " have it in their top ten." : ".") : "No fund on the list owns shares of it.")));
+      });
+      li.appendChild(btn); ul.appendChild(li);
+    });
+    $("against-cap").textContent = "Bar length is the number of funds, out of " + f.managers + ", whose put options on the stock on " + day(f.period) + " covered more of it than the shares and call options they held. Bets covering less than $1 million of stock are ignored. The grey number is how many funds own the shares. Select a row to see which funds.";
+  }
+
   var OWN = [["Households, held directly", "--c-small", 0], ["Mutual funds and ETFs", "--c-funds", 0], ["Foreign investors", "--c-foreign", 0], ["Pension funds", "--c-pens", 1], ["Hedge funds", "--c-hedge", 0], ["Everyone else", "--c-rest", 0, "Everyone else, with insurers"]];
   function own(D) {
     var z = D.z1, g = {}, bar = $("own"), key = $("ownkey");
@@ -868,12 +897,12 @@
       tb.appendChild(h("tr", null, h("td", { text: x.name }), h("td", { cls: "n", text: usd(x.value).replace(" trillion", "T").replace(" billion", "B").replace(" million", "M") }), h("td", { cls: "n", text: x.positions.toLocaleString("en-US") }), h("td", { cls: "n", text: x.top10pct.toFixed(0) + "%" }), h("td", { cls: "n", text: x.pop + " of " + Math.min(10, x.positions) }), h("td", { text: list(x.top3) })));
     });
     $("funds-sum").textContent = "See all " + f.managers + " funds and what each one holds most";
-    $("funds-miss").textContent = f.missing.length ? f.missing.length + " more on our list filed a report with no stock positions in it this quarter, so they are not counted: " + list(f.missing) + "." : "";
+    $("funds-miss").textContent = f.missing.length ? f.missing.length + " more on our list reported fewer than three stock positions this quarter, so they are not counted: " + list(f.missing) + "." : "";
     $("n-funds").textContent = String(f.managers);
   }
 
   fetch("../data/smart-money.json", { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
-    [glance, skyline, trend, board, moves, own, futures, funds].forEach(function (fn) { fn(D); });
+    [glance, skyline, trend, board, moves, against, own, futures, funds].forEach(function (fn) { fn(D); });
     $("load").hidden = true; $("live").hidden = false; document.body.classList.add("sm-ready");
     futures(D);   // the chart needs its real width, known only once the page is shown
   }).catch(function (e) {

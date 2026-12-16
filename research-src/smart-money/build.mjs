@@ -10,7 +10,7 @@ const here = dirname(fileURLToPath(import.meta.url)), root = join(here, "..", ".
 const css = readFileSync(join(here, "..", "buffett", "styles.css"), "utf8") + "\n" + readFileSync(join(here, "page.css"), "utf8");
 const js = readFileSync(join(here, "page.js"), "utf8");
 const title = "Where the Smart Money Agrees";
-const desc = "How alike the big hedge funds' portfolios are, what they bought and sold together last quarter, and how large they are next to everyone else. Built from SEC, Federal Reserve and CFTC data. Not investment advice.";
+const desc = "How alike the big hedge funds' portfolios are, what they bought and sold together last quarter, what they bet against, and how large they are next to everyone else. Built from SEC, Federal Reserve and CFTC data. Not investment advice.";
 
 const html = `<!doctype html>
 <html lang="en">
@@ -39,7 +39,7 @@ ${siteHeader(false)}
 <section class="sm-hero"><div class="wrap">
   <p class="eyebrow">Research tool</p>
   <h1>${esc(title)}</h1>
-  <p class="deck">How alike the big hedge funds&rsquo; portfolios are, what they bought and sold together, and how large they are next to everyone else.</p>
+  <p class="deck">How alike the big hedge funds&rsquo; portfolios are, what they bought and sold together, what they bet against, and how large they are next to everyone else.</p>
   <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
   <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
   <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
@@ -95,8 +95,17 @@ ${siteHeader(false)}
   </div>
 </div></section>
 
-<section class="sm-sec" id="size" aria-labelledby="h-size"><div class="wrap">
+<section class="sm-sec" id="bets" aria-labelledby="h-bets"><div class="wrap">
   <p class="q">Question 4</p>
+  <h2 id="h-bets">What are they betting against?</h2>
+  <p class="lede">No fund has to report its short sales by name, so they cannot be seen. The same filings do list put options, which pay off when a stock falls. A fund that owns a stock may buy puts only to protect it, so we count a fund only when its puts cover more of the stock than it owns: more than cover for its own position, and so a bet that the stock falls.</p>
+  <div class="card sm-panel sm-board sm-bets"><h3>Funds whose put options outweigh what they own</h3><p class="cap" id="against-cap"></p>
+    <ol class="sm-rows" id="against"></ol>
+    <p class="cap" style="margin-top:14px">Read this with care. A put can still be cover for something else, such as a similar stock or the whole market, and a fund may hold a short sale or a private contract that points the other way. There is also no public record of what small investors hold stock by stock, so this shows where funds bet against a stock, not who is on the other side. The stocks most owned by the funds are often the most bet against too: that is the funds disagreeing with each other.</p></div>
+</div></section>
+
+<section class="sm-sec" id="size" aria-labelledby="h-size"><div class="wrap">
+  <p class="q">Question 5</p>
   <h2 id="h-size">How big is smart money next to everyone else?</h2>
   <p class="lede">Hedge funds are a small owner of the stock market. Their weight comes from how often they trade, how much they borrow and how closely they move together, not from how much they hold.</p>
   <div class="card sm-panel"><h3>Who holds U.S. stock</h3><p class="cap" id="own-cap"></p>
@@ -109,7 +118,7 @@ ${siteHeader(false)}
 </div></section>
 
 <section class="sm-sec" id="week" aria-labelledby="h-week"><div class="wrap">
-  <p class="q">Question 5</p>
+  <p class="q">Question 6</p>
   <h2 id="h-week">Which way are they leaning this week?</h2>
   <p class="lede">Fund filings are weeks old by the time they are public. Futures positions are published every week, split by type of trader, so they are the freshest public view of hedge funds next to small traders.</p>
   <div class="card sm-panel"><h3>Net position in S&amp;P 500 futures, by type of trader</h3><p class="cap">Contracts held long minus contracts held short, as a share of all open contracts (every futures bet still outstanding). Above zero is a bet on a rise, below zero a bet on a fall or a hedge. Weekly, about three years.</p>
@@ -128,7 +137,7 @@ ${siteHeader(false)}
   <div class="sm-notes">
     <div class="card note"><h3>What the filings leave out</h3><ul>
       <li>Large managers report their U.S.-listed stock holdings to the SEC within 45 days of each quarter&rsquo;s end. What you see is a snapshot of one day that is already weeks old. A fund may have sold since.</li>
-      <li>The reports do not show short positions, bonds, cash or most foreign holdings. We leave out options, and we leave out index funds and other exchange-traded funds so that only company stocks are ranked.</li>
+      <li>The reports do not show short positions, bonds, cash or most foreign holdings. Options are left out of every count except the bets-against list, and we leave out index funds and other exchange-traded funds so that only company stocks are ranked.</li>
       <li>Share classes of one company are counted as one stock.</li></ul></div>
     <div class="card note"><h3>How the numbers are made</h3><ul>
       <li>Crowding: of all the funds&rsquo; top-ten spots, the share filled by the 20 stocks that appear in the most top tens.</li>

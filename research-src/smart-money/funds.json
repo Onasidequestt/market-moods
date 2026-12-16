@@ -1,522 +1,179 @@
 [
- {
-  "name": "Berkshire Hathaway",
-  "ciks": [
-   1067983
-  ]
- },
- {
-  "name": "Pershing Square",
-  "ciks": [
-   2026053,
-   1336528
-  ]
- },
- {
-  "name": "Third Point",
-  "ciks": [
-   1040273
-  ]
- },
- {
-  "name": "Greenlight Capital (DME)",
-  "ciks": [
-   1489933,
-   1079114
-  ]
- },
- {
-  "name": "Baupost Group",
-  "ciks": [
-   1061768
-  ]
- },
- {
-  "name": "Appaloosa",
-  "ciks": [
-   1656456
-  ]
- },
- {
-  "name": "Duquesne Family Office",
-  "ciks": [
-   1536411
-  ]
- },
- {
-  "name": "Soros Fund Management",
-  "ciks": [
-   1029160
-  ]
- },
- {
-  "name": "Tiger Global",
-  "ciks": [
-   1167483
-  ]
- },
- {
-  "name": "Coatue",
-  "ciks": [
-   1135730
-  ]
- },
- {
-  "name": "Lone Pine Capital",
-  "ciks": [
-   1061165
-  ]
- },
- {
-  "name": "Viking Global",
-  "ciks": [
-   1103804
-  ]
- },
- {
-  "name": "Maverick Capital",
-  "ciks": [
-   934639
-  ]
- },
- {
-  "name": "D1 Capital",
-  "ciks": [
-   1747057
-  ]
- },
- {
-  "name": "Icahn",
-  "ciks": [
-   921669
-  ]
- },
- {
-  "name": "Trian",
-  "ciks": [
-   1345471
-  ]
- },
- {
-  "name": "ValueAct",
-  "ciks": [
-   1418814
-  ]
- },
- {
-  "name": "Starboard Value",
-  "ciks": [
-   1517137
-  ]
- },
- {
-  "name": "TCI Fund Management",
-  "ciks": [
-   1647251
-  ]
- },
- {
-  "name": "Altimeter",
-  "ciks": [
-   1541617
-  ]
- },
- {
-  "name": "Whale Rock",
-  "ciks": [
-   1387322
-  ]
- },
- {
-  "name": "Glenview",
-  "ciks": [
-   1138995
-  ]
- },
- {
-  "name": "Farallon",
-  "ciks": [
-   909661
-  ]
- },
- {
-  "name": "Paulson & Co.",
-  "ciks": [
-   1035674
-  ]
- },
- {
-  "name": "JANA Partners",
-  "ciks": [
-   1998597,
-   1159159
-  ]
- },
- {
-  "name": "Himalaya Capital",
-  "ciks": [
-   1709323
-  ]
- },
- {
-  "name": "Dragoneer",
-  "ciks": [
-   1602189
-  ]
- },
- {
-  "name": "Egerton Capital",
-  "ciks": [
-   1581811
-  ]
- },
- {
-  "name": "Sachem Head",
-  "ciks": [
-   1582090
-  ]
- },
- {
-  "name": "Hound Partners",
-  "ciks": [
-   1353316
-  ]
- },
- {
-  "name": "Abrams Capital",
-  "ciks": [
-   1358706
-  ]
- },
- {
-  "name": "Eminence Capital",
-  "ciks": [
-   1107310
-  ]
- },
- {
-  "name": "Light Street",
-  "ciks": [
-   1569049
-  ]
- },
- {
-  "name": "Matrix Capital",
-  "ciks": [
-   1410830
-  ]
- },
- {
-  "name": "Steadfast Capital",
-  "ciks": [
-   1214822
-  ]
- },
- {
-  "name": "Discovery Capital",
-  "ciks": [
-   1389507
-  ]
- },
- {
-  "name": "Durable Capital",
-  "ciks": [
-   1798849
-  ]
- },
- {
-  "name": "Alkeon",
-  "ciks": [
-   1230239
-  ]
- },
- {
-  "name": "SRS Investment",
-  "ciks": [
-   1503174
-  ]
- },
- {
-  "name": "Corvex",
-  "ciks": [
-   1535472
-  ]
- },
- {
-  "name": "Elliott",
-  "ciks": [
-   1791786
-  ]
- },
- {
-  "name": "Adage Capital",
-  "ciks": [
-   1165408
-  ]
- },
- {
-  "name": "Baker Bros.",
-  "ciks": [
-   1263508
-  ]
- },
- {
-  "name": "RA Capital",
-  "ciks": [
-   1346824
-  ]
- },
- {
-  "name": "Perceptive Advisors",
-  "ciks": [
-   1224962
-  ]
- },
- {
-  "name": "Woodline Partners",
-  "ciks": [
-   1784547
-  ]
- },
- {
-  "name": "Atreides",
-  "ciks": [
-   1777813
-  ]
- },
- {
-  "name": "Lansdowne Partners",
-  "ciks": [
-   1608485
-  ]
- },
- {
-  "name": "Kensico Capital",
-  "ciks": [
-   1113000
-  ]
- },
- {
-  "name": "Fairholme",
-  "ciks": [
-   1056831
-  ]
- },
- {
-  "name": "Situational Awareness",
-  "ciks": [
-   2045724
-  ]
- },
- {
-  "name": "Engaged Capital",
-  "ciks": [
-   1559771
-  ]
- },
- {
-  "name": "Mantle Ridge",
-  "ciks": [
-   1695459
-  ]
- },
- {
-  "name": "Stockbridge Partners",
-  "ciks": [
-   1505183
-  ]
- },
- {
-  "name": "Senator Investment",
-  "ciks": [
-   1443689
-  ]
- },
- {
-  "name": "Anchorage Capital",
-  "ciks": [
-   1300714
-  ]
- },
- {
-  "name": "Samlyn Capital",
-  "ciks": [
-   1421097
-  ]
- },
- {
-  "name": "Darsana Capital",
-  "ciks": [
-   1609098
-  ]
- },
- {
-  "name": "Sculptor Capital",
-  "ciks": [
-   1054587
-  ]
- },
- {
-  "name": "Canyon Capital",
-  "ciks": [
-   1074034
-  ]
- },
- {
-  "name": "Davidson Kempner",
-  "ciks": [
-   1595082
-  ]
- },
- {
-  "name": "Bridgewater",
-  "ciks": [
-   1350694
-  ]
- },
- {
-  "name": "Renaissance Technologies",
-  "ciks": [
-   1037389
-  ]
- },
- {
-  "name": "Citadel",
-  "ciks": [
-   1423053
-  ]
- },
- {
-  "name": "Millennium",
-  "ciks": [
-   1273087
-  ]
- },
- {
-  "name": "Two Sigma",
-  "ciks": [
-   1179392
-  ]
- },
- {
-  "name": "D. E. Shaw",
-  "ciks": [
-   1009207
-  ]
- },
- {
-  "name": "Point72",
-  "ciks": [
-   1603466
-  ]
- },
- {
-  "name": "AQR",
-  "ciks": [
-   1167557
-  ]
- },
- {
-  "name": "Marshall Wace",
-  "ciks": [
-   1318757
-  ]
- },
- {
-  "name": "Balyasny",
-  "ciks": [
-   1218710
-  ]
- },
- {
-  "name": "Tudor Investment",
-  "ciks": [
-   923093
-  ]
- },
- {
-  "name": "Moore Capital",
-  "ciks": [
-   1448574
-  ]
- },
- {
-  "name": "Schonfeld",
-  "ciks": [
-   1665241
-  ]
- },
- {
-  "name": "ExodusPoint",
-  "ciks": [
-   1736225
-  ]
- },
- {
-  "name": "Caxton Associates",
-  "ciks": [
-   2051323,
-   872573
-  ]
- },
- {
-  "name": "Hudson Bay Capital",
-  "ciks": [
-   1393825
-  ]
- },
- {
-  "name": "Magnetar",
-  "ciks": [
-   1352851
-  ]
- },
- {
-  "name": "Verition",
-  "ciks": [
-   1454027
-  ]
- },
- {
-  "name": "Alyeska",
-  "ciks": [
-   1453072
-  ]
- },
- {
-  "name": "Holocene",
-  "ciks": [
-   1700574
-  ]
- },
- {
-  "name": "Man Group",
-  "ciks": [
-   1637460
-  ]
- },
- {
-  "name": "Brevan Howard",
-  "ciks": [
-   1512857
-  ]
- },
- {
-  "name": "Rokos Capital",
-  "ciks": [
-   1666335
-  ]
- },
- {
-  "name": "Squarepoint",
-  "ciks": [
-   1642575
-  ]
- },
- {
-  "name": "Walleye Capital",
-  "ciks": [
-   1758720
-  ]
- }
+ {"name": "Berkshire Hathaway", "ciks": [1067983]},
+ {"name": "Pershing Square", "ciks": [2026053, 1336528]},
+ {"name": "Third Point", "ciks": [1040273]},
+ {"name": "Greenlight Capital (DME)", "ciks": [1489933, 1079114]},
+ {"name": "Baupost Group", "ciks": [1061768]},
+ {"name": "Appaloosa", "ciks": [1656456]},
+ {"name": "Duquesne Family Office", "ciks": [1536411]},
+ {"name": "Soros Fund Management", "ciks": [1029160]},
+ {"name": "Tiger Global", "ciks": [1167483]},
+ {"name": "Coatue", "ciks": [1135730]},
+ {"name": "Lone Pine Capital", "ciks": [1061165]},
+ {"name": "Viking Global", "ciks": [1103804]},
+ {"name": "Maverick Capital", "ciks": [934639]},
+ {"name": "D1 Capital", "ciks": [1747057]},
+ {"name": "Icahn", "ciks": [921669]},
+ {"name": "Trian", "ciks": [1345471]},
+ {"name": "ValueAct", "ciks": [1418814]},
+ {"name": "Starboard Value", "ciks": [1517137]},
+ {"name": "TCI Fund Management", "ciks": [1647251]},
+ {"name": "Altimeter", "ciks": [1541617]},
+ {"name": "Whale Rock", "ciks": [1387322]},
+ {"name": "Glenview", "ciks": [1138995]},
+ {"name": "Farallon", "ciks": [909661]},
+ {"name": "Paulson & Co.", "ciks": [1035674]},
+ {"name": "JANA Partners", "ciks": [1998597, 1159159]},
+ {"name": "Himalaya Capital", "ciks": [1709323]},
+ {"name": "Dragoneer", "ciks": [1602189]},
+ {"name": "Egerton Capital", "ciks": [1581811]},
+ {"name": "Sachem Head", "ciks": [1582090]},
+ {"name": "Hound Partners", "ciks": [1353316]},
+ {"name": "Abrams Capital", "ciks": [1358706]},
+ {"name": "Eminence Capital", "ciks": [1107310]},
+ {"name": "Light Street", "ciks": [1569049]},
+ {"name": "Matrix Capital", "ciks": [1410830]},
+ {"name": "Steadfast Capital", "ciks": [1214822]},
+ {"name": "Discovery Capital", "ciks": [1389507]},
+ {"name": "Durable Capital", "ciks": [1798849]},
+ {"name": "Alkeon", "ciks": [1230239]},
+ {"name": "SRS Investment", "ciks": [1503174]},
+ {"name": "Corvex", "ciks": [1535472]},
+ {"name": "Elliott", "ciks": [1791786]},
+ {"name": "Adage Capital", "ciks": [1165408]},
+ {"name": "Baker Bros.", "ciks": [1263508]},
+ {"name": "RA Capital", "ciks": [1346824]},
+ {"name": "Perceptive Advisors", "ciks": [1224962]},
+ {"name": "Woodline Partners", "ciks": [1784547]},
+ {"name": "Atreides", "ciks": [1777813]},
+ {"name": "Lansdowne Partners", "ciks": [1608485]},
+ {"name": "Kensico Capital", "ciks": [1113000]},
+ {"name": "Fairholme", "ciks": [1056831]},
+ {"name": "Situational Awareness", "ciks": [2045724]},
+ {"name": "Engaged Capital", "ciks": [1559771]},
+ {"name": "Mantle Ridge", "ciks": [1695459]},
+ {"name": "Stockbridge Partners", "ciks": [1505183]},
+ {"name": "Senator Investment", "ciks": [1443689]},
+ {"name": "Anchorage Capital", "ciks": [1300714]},
+ {"name": "Samlyn Capital", "ciks": [1421097]},
+ {"name": "Darsana Capital", "ciks": [1609098]},
+ {"name": "Sculptor Capital", "ciks": [1054587]},
+ {"name": "Canyon Capital", "ciks": [1074034]},
+ {"name": "Davidson Kempner", "ciks": [1595082]},
+ {"name": "Bridgewater", "ciks": [1350694]},
+ {"name": "Renaissance Technologies", "ciks": [1037389]},
+ {"name": "Citadel", "ciks": [1423053]},
+ {"name": "Millennium", "ciks": [1273087]},
+ {"name": "Two Sigma", "ciks": [1179392]},
+ {"name": "D. E. Shaw", "ciks": [1009207]},
+ {"name": "Point72", "ciks": [1603466]},
+ {"name": "AQR", "ciks": [1167557]},
+ {"name": "Marshall Wace", "ciks": [1318757]},
+ {"name": "Balyasny", "ciks": [1218710]},
+ {"name": "Tudor Investment", "ciks": [923093]},
+ {"name": "Moore Capital", "ciks": [1448574]},
+ {"name": "Schonfeld", "ciks": [1665241]},
+ {"name": "ExodusPoint", "ciks": [1736225]},
+ {"name": "Caxton Associates", "ciks": [2051323, 872573]},
+ {"name": "Hudson Bay Capital", "ciks": [1393825]},
+ {"name": "Magnetar", "ciks": [1352851]},
+ {"name": "Verition", "ciks": [1454027]},
+ {"name": "Alyeska", "ciks": [1453072]},
+ {"name": "Holocene", "ciks": [1700574]},
+ {"name": "Man Group", "ciks": [1637460]},
+ {"name": "Brevan Howard", "ciks": [1512857]},
+ {"name": "Rokos Capital", "ciks": [1666335]},
+ {"name": "Squarepoint", "ciks": [1642575]},
+ {"name": "Walleye Capital", "ciks": [1758720]},
+ {"name": "Soroban Capital", "ciks": [1517857]},
+ {"name": "Jericho Capital", "ciks": [1525234]},
+ {"name": "Anomaly Capital", "ciks": [1817534]},
+ {"name": "Montanova Capital (formerly Suvretta)", "ciks": [1569064]},
+ {"name": "Scopus Asset Management", "ciks": [1317583]},
+ {"name": "Long Pond Capital", "ciks": [1499066]},
+ {"name": "Impala Asset Management", "ciks": [1317679]},
+ {"name": "Akre Capital", "ciks": [1112520]},
+ {"name": "ShawSpring Partners", "ciks": [1766908]},
+ {"name": "Atlantic Investment Management", "ciks": [1063296]},
+ {"name": "Dalal Street (Pabrai)", "ciks": [1549575]},
+ {"name": "Cevian Capital", "ciks": [1365341]},
+ {"name": "Impactive Capital", "ciks": [1786767]},
+ {"name": "Land & Buildings", "ciks": [1536520]},
+ {"name": "Engine Capital", "ciks": [1665590]},
+ {"name": "Irenic Capital", "ciks": [1929389]},
+ {"name": "Cannell Capital", "ciks": [1058854]},
+ {"name": "Kerrisdale", "ciks": [1569688]},
+ {"name": "Deerfield", "ciks": [1009258]},
+ {"name": "OrbiMed", "ciks": [1055951]},
+ {"name": "Avoro Capital", "ciks": [1633313]},
+ {"name": "EcoR1 Capital", "ciks": [1587114]},
+ {"name": "Redmile Group", "ciks": [1425738]},
+ {"name": "Deep Track Capital", "ciks": [1856083]},
+ {"name": "Cormorant", "ciks": [1583977]},
+ {"name": "Rock Springs Capital", "ciks": [1595725]},
+ {"name": "Tang Capital", "ciks": [1232621]},
+ {"name": "BVF", "ciks": [1056807]},
+ {"name": "SoMa Equity Partners", "ciks": [1680964]},
+ {"name": "HHLR Advisors (Hillhouse)", "ciks": [1762304]},
+ {"name": "Greenoaks", "ciks": [1840735]},
+ {"name": "Dorsal Capital", "ciks": [1547007]},
+ {"name": "Foxhaven", "ciks": [1590531]},
+ {"name": "XN", "ciks": [1756558]},
+ {"name": "Untitled Investments", "ciks": [1808696]},
+ {"name": "Avala Global", "ciks": [1948899]},
+ {"name": "Crosslink Capital", "ciks": [1104329]},
+ {"name": "Zimmer Partners", "ciks": [1565854]},
+ {"name": "Encompass Capital", "ciks": [1541901]},
+ {"name": "HBK Investments", "ciks": [1011443]},
+ {"name": "PDT Partners", "ciks": [1564702]},
+ {"name": "Voloridge", "ciks": [1556921]},
+ {"name": "Engineers Gate", "ciks": [1620220]},
+ {"name": "Qube Research & Technologies", "ciks": [1729829]},
+ {"name": "Jain Global", "ciks": [2024579]},
+ {"name": "LMR Partners", "ciks": [1578621]},
+ {"name": "Polar Asset Management", "ciks": [1326389]},
+ {"name": "Sandler Capital", "ciks": [1000742]},
+ {"name": "Centiva Capital", "ciks": [1692507]},
+ {"name": "Owl Creek", "ciks": [1313756]},
+ {"name": "PointState", "ciks": [1509842]},
+ {"name": "Kingdon Capital", "ciks": [1000097]},
+ {"name": "Luxor Capital", "ciks": [1316580]},
+ {"name": "Pentwater Capital", "ciks": [1425851]},
+ {"name": "Sessa Capital", "ciks": [1595849]},
+ {"name": "HITE Hedge", "ciks": [1568939]},
+ {"name": "Castle Hook Partners", "ciks": [1687241]},
+ {"name": "Lakewood Capital", "ciks": [1424381]},
+ {"name": "Hawk Ridge Capital", "ciks": [1609074]},
+ {"name": "Park West", "ciks": [1386928]},
+ {"name": "Southpoint Capital", "ciks": [1319998]},
+ {"name": "Cadian Capital", "ciks": [1423686]},
+ {"name": "12 West Capital", "ciks": [1540531]},
+ {"name": "Tremblant Capital", "ciks": [1353312]},
+ {"name": "AKO Capital", "ciks": [1376879]},
+ {"name": "Pelham Capital", "ciks": [1654111]},
+ {"name": "Praesidium", "ciks": [1320769]},
+ {"name": "Ratan Capital", "ciks": [1566887]},
+ {"name": "Toronado Partners", "ciks": [1749611]},
+ {"name": "Brave Warrior Advisors", "ciks": [1553733]},
+ {"name": "Gotham Asset Management", "ciks": [1510387, 1279148]},
+ {"name": "Valley Forge Capital", "ciks": [1697868]},
+ {"name": "Carlson Capital", "ciks": [1056973]},
+ {"name": "Spruce House", "ciks": [1543170, 1797827]},
+ {"name": "Casdin Capital", "ciks": [1534261]},
+ {"name": "Boxer Capital", "ciks": [2018299, 1465837]},
+ {"name": "venBio", "ciks": [1776382, 1737053]},
+ {"name": "Sylebra Capital", "ciks": [2003074, 1627436]},
+ {"name": "Electron Capital", "ciks": [1586986, 1391458]},
+ {"name": "BlueCrest", "ciks": [1610880, 1363542]},
+ {"name": "Taconic Capital", "ciks": [1390113, 1106369]},
+ {"name": "Silver Point Capital", "ciks": [1332784]},
+ {"name": "Route One", "ciks": [1512171, 1495650]},
+ {"name": "Sirios Capital", "ciks": [1104883, 1104882]},
+ {"name": "Capula", "ciks": [1557017]},
+ {"name": "Graham Capital", "ciks": [1315421]},
+ {"name": "King Street", "ciks": [1218199]},
+ {"name": "GSA Capital", "ciks": [1362033]},
+ {"name": "Trexquant", "ciks": [1633445]},
+ {"name": "Quantbot Technologies", "ciks": [1512991]},
+ {"name": "Kepos Capital", "ciks": [1512020]}
 ]

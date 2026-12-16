@@ -19,7 +19,7 @@ OUT = os.path.join(ROOT, "data", "smart-money.json")
 SEC_UA = os.environ.get("SEC_UA") or "Market Moods office@humblebusinessconsulting.com"
 CACHE = os.environ.get("SM_CACHE") or os.path.expanduser("~/marketmoods-smartmoney/cache")
 USE_CACHE = os.path.isdir(CACHE)
-TOPN, POP, MEANINGFUL, STEP = 10, 20, 0.005, 0.10
+TOPN, POP, MEANINGFUL, STEP, BET = 10, 20, 0.005, 0.10, 1e6
 
 def log(*a): print(*a, file=sys.stderr, flush=True)
 
@@ -53,28 +53,31 @@ def filings(cik):
 def local(tag): return tag.rsplit("}", 1)[-1]
 
 def table(cik, acc):
-    """{cusip: [name, value, shares]} for plain share positions (no options, no bond principal)."""
+    """({cusip: [name, value, shares, class]} for plain share positions, {issuer: [name, puts, calls, class, cusip]} for options). No bond principal."""
     base = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}"
     items = json.loads(sec(base + "/index.json"))["directory"]["item"]
     xmls = [i for i in items if i["name"].lower().endswith(".xml") and i["name"] != "primary_doc.xml"]
-    if not xmls: return {}
+    if not xmls: return {}, {}
     name = max(xmls, key=lambda i: int(i.get("size") or 0))["name"]
-    rows = {}
+    rows = {}; opts = {}
     for _, el in ET.iterparse(io.BytesIO(sec(f"{base}/{name}"))):
         if local(el.tag) != "infoTable": continue
         d = {}
         for c in el.iter(): d[local(c.tag)] = (c.text or "").strip()
         el.clear()
-        if d.get("putCall") or d.get("sshPrnamtType", "SH").upper() != "SH": continue
+        if d.get("sshPrnamtType", "SH").upper() != "SH": continue
         try: v, sh = float(d["value"]), float(d["sshPrnamt"])
         except (KeyError, ValueError): continue
-        cu = d.get("cusip", "").upper().zfill(9)
+        cu = d.get("cusip", "").upper().zfill(9); pc = d.get("putCall", "").lower()
+        if pc:   # options are reported at the value of the shares they cover
+            o = opts.setdefault(cu[:6], [d.get("nameOfIssuer", ""), 0.0, 0.0, d.get("titleOfClass", ""), cu]); o[1 if pc.startswith("p") else 2] += v; continue
         r = rows.setdefault(cu, [d.get("nameOfIssuer", ""), 0.0, 0.0, d.get("titleOfClass", "")]); r[1] += v; r[2] += sh
     # a few managers still report in thousands of dollars: the typical value per share gives it away
     px = [r[1] / r[2] for r in rows.values() if r[2] > 0 and r[1] > 0]
     if px and statistics.median(px) < 1:
         for r in rows.values(): r[1] *= 1000
-    return rows
+        for o in opts.values(): o[1] *= 1000; o[2] *= 1000
+    return rows, opts
 
 def amendment_kind(cik, acc):
     try: x = sec(f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc.replace('-', '')}/primary_doc.xml").decode("utf8", "replace")
@@ -86,14 +89,16 @@ def holdings(fund, period, flist):
     for cik in fund["ciks"]:
         fs = sorted([f for f in flist[cik] if f[0] == period and f[1] in ("13F-HR", "13F-HR/A")], key=lambda f: f[2])
         if not fs: continue
-        rows = {}
+        rows = {}; opts = {}
         for _, form, _, acc in fs:
-            t = table(cik, acc)
-            if form == "13F-HR" or amendment_kind(cik, acc).startswith("RESTATE"): rows = t
+            t, to = table(cik, acc)
+            if form == "13F-HR" or amendment_kind(cik, acc).startswith("RESTATE"): rows, opts = t, to
             else:
                 for k, r in t.items():
                     o = rows.setdefault(k, [r[0], 0.0, 0.0, r[3]]); o[1] += r[1]; o[2] += r[2]
-        if rows: return rows
+                for k, r in to.items():
+                    o = opts.setdefault(k, [r[0], 0.0, 0.0, r[3], r[4]]); o[1] += r[1]; o[2] += r[2]
+        if rows: return rows, opts
     return None
 
 FUND_RX = re.compile(r"\bETF\b|\bETN\b|ISHARES|SPDR|VANGUARD|INVESCO QQQ|PROSHARES|DIREXION|SELECT SECTOR|WISDOMTREE|VANECK|GLOBAL X\b|GRAYSCALE|BITCOIN|ETHEREUM|INDEX F[UN]*D|\bGOLD (TR|TRUST|SHARES)|SCHWAB STRATEGIC|EXCHANGE TRADED|POWERSHARES|KRANESHARES|ARK ETF|J ?P ?MORGAN EXCHANGE|FIRST TR(UST)? EXCH", re.I)
@@ -200,15 +205,19 @@ def build_13f(nq, old):
     latest = next(p for p in cands if sum(have(f, p) for f in funds) >= 0.85 * len(funds))
     periods = cands[cands.index(latest):][:nq]
     log("13F quarters:", periods)
-    ports = {}
+    ports = {}; optmap = {}
     for p in periods:
         ports[p] = {}
         for f in funds:
-            try: rows = holdings(f, p, flist)
-            except Exception as e: log("  skip", f["name"], p, e); rows = None
-            if rows:
-                st, tot = portfolio(rows)
-                if tot > 0 and len(st) >= 3: ports[p][f["name"]] = (st, tot)
+            try: res = holdings(f, p, flist)
+            except Exception as e: log("  skip", f["name"], p, e); res = None
+            if res:
+                st, tot = portfolio(res[0])
+                if tot > 0 and len(st) >= 3:
+                    ports[p][f["name"]] = (st, tot)
+                    if p == periods[0]:
+                        optmap[f["name"]] = (res[1], Counter())
+                        for cu, r in res[0].items(): optmap[f["name"]][1][cu[:6]] += max(r[1], 0)
         log(" ", p, len(ports[p]), "managers")
     cur, prv = ports[periods[0]], ports[periods[1]]
     C, P = crowd(cur), crowd(prv)
@@ -217,6 +226,16 @@ def build_13f(nq, old):
     for st, _ in [x for p in periods for x in ports[p].values()]:
         for k, o in st.items():
             names.setdefault(k, Counter()).update(o["names"]); cus.setdefault(k, Counter()).update(o["cusips"])
+    # bets against: put options covering more of a stock than the manager's shares and call options on it together, so more than cover for its own position
+    bet = defaultdict(list); betv = Counter()
+    for f, (opts, owned) in sorted(optmap.items()):
+        tot = cur[f][1]
+        for k, (nm, put, call, cls, cu) in opts.items():
+            if put < BET or put <= call + owned[k] or FUND_RX.search(nm) or FUND_RX.search(cls): continue
+            bet[k].append(f); betv[k] += put
+            names.setdefault(k, Counter())[nm] += put
+            if k not in cus: cus[k] = Counter({cu: 1})
+    bet_keys = sorted([k for k in bet if len(bet[k]) >= 3], key=lambda k: (-len(bet[k]), -betv[k], k))[:12]
     board_keys = C["order"][:40]
     score = lambda k: len(mv[k]["new"]) + len(mv[k]["add"]) - len(mv[k]["cut"]) - len(mv[k]["exit"])
     acted = [k for k in mv if len(mv[k]["new"]) + len(mv[k]["add"]) + len(mv[k]["cut"]) + len(mv[k]["exit"]) >= 4]
@@ -228,7 +247,7 @@ def build_13f(nq, old):
     sells = sorted([k for k in acted if k not in gone], key=lambda k: (score(k), -len(mv[k]["exit"]), k))[:12]
     tp = os.path.join(HERE, "tickers.json"); known = json.load(open(tp)) if os.path.exists(tp) else {}
     tops = [k for st, _ in cur.values() for k in sorted(st, key=lambda k: -st[k]["v"])[:3]] + [crowd(ports[p])["order"][0] for p in periods]
-    want = {k: cus[k].most_common(1)[0][0] for k in set(board_keys + buys + sells + gone + tops) if k in cus}
+    want = {k: cus[k].most_common(1)[0][0] for k in set(board_keys + buys + sells + gone + tops + bet_keys) if k in cus}
     figi(sorted(want.values()), known); json.dump(known, open(tp, "w"), indent=0, sort_keys=True)
     tick = lambda k: known.get(want.get(k, ""), "")
     try: sec_names = {v["ticker"]: v["title"] for v in json.loads(sec("https://www.sec.gov/files/company_tickers.json")).values()}
@@ -259,7 +278,8 @@ def build_13f(nq, old):
     return {"period": periods[0], "prevPeriod": periods[1], "filedThrough": max(filed), "managers": len(cur), "listed": len(funds), "managersBoth": nboth,
             "slots": C["slots"], "popSlots": sum(C["top"][k] for k in C["order"][:POP]), "share": round(100 * C["share"], 1),
             "prevShare": round(100 * P["share"], 1), "distinctTop": len(C["top"]), "board": board, "bought": [mrow(k) for k in buys if score(k) > 0],
-            "sold": [mrow(k) for k in sells if score(k) < 0], "gone": sorted(label(k) for k in gone), "funds": flist_out, "missing": [f["name"] for f in funds if f["name"] not in cur]}, sorted(hist.values(), key=lambda h: h["period"])
+            "sold": [mrow(k) for k in sells if score(k) < 0],
+            "against": [dict(stock(k), bettors=len(bet[k]), who=sorted(bet[k]), value=round(betv[k]), holders=C["hold"].get(k, 0), top=C["top"].get(k, 0)) for k in bet_keys], "optionFilers": sum(1 for o, _ in optmap.values() if o), "gone": sorted(label(k) for k in gone), "funds": flist_out, "missing": [f["name"] for f in funds if f["name"] not in cur]}, sorted(hist.values(), key=lambda h: h["period"])
 
 # ---------- Fed Z.1 ----------
 Z1 = {"all": "LM893064105.Q", "households": "LM153064105.Q", "closely": "LM883164125.Q", "mutual": "LM653064100.Q", "etf": "LM563064100.Q", "closedEnd": "LM553064103.Q",
