@@ -1,0 +1,740 @@
+{
+ "families": [
+  {
+   "id": "bets",
+   "label": "How he places bets",
+   "color": "--c-ride"
+  },
+  {
+   "id": "biz",
+   "label": "What he looks for in a business",
+   "color": "--c-right"
+  },
+  {
+   "id": "avoid",
+   "label": "What he steers clear of",
+   "color": "--c-cut"
+  },
+  {
+   "id": "learn",
+   "label": "Copying and learning",
+   "color": "--c-stk"
+  },
+  {
+   "id": "mkt",
+   "label": "Prices and the market",
+   "color": "--c-size"
+  },
+  {
+   "id": "time",
+   "label": "Time and patience",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the talks",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "heads",
+   "family": "bets",
+   "label": "Heads I win, tails I do not lose much",
+   "rx": "heads,? I win|tails,? I (do not|don't|dont)",
+   "say": "A phrase he repeats: look for bets where the upside is large and the loss is small.",
+   "quotes": [
+    {
+     "letter": "P20240503",
+     "text": "\"Heads I win, tails I do not lose much,\" is the cornerstone of investing."
+    },
+    {
+     "letter": "P20260501",
+     "text": "We want to focus on situations where there is upside without downside."
+    },
+    {
+     "letter": "P20260316",
+     "text": "Whenever we are embarking on business ventures, Model 4 for me has always been the bedrock: Heads I win, tails, I do not lose much."
+    }
+   ]
+  },
+  {
+   "id": "lowrisk",
+   "family": "bets",
+   "label": "Low risk, high return, and the gap between risk and uncertainty",
+   "rx": "low[- ]risk|high[- ]uncertainty|risk (and|versus|vs\\.?) uncertainty",
+   "say": "He separates risk from uncertainty. A business can be hard to predict and still be safe to own.",
+   "quotes": [
+    {
+     "letter": "P20260501",
+     "text": "In the next model, the formula is that we have low risk in combination with high uncertainty."
+    },
+    {
+     "letter": "P20250121",
+     "text": "If you have comfort with uncertainty, a combination of high uncertainty with low risk is likely to give you a great reward if you are patient."
+    },
+    {
+     "letter": "P20250121",
+     "text": "I have talked about this several times and risk and uncertainty are two separate things, and a lot of investors get confused between the two."
+    }
+   ]
+  },
+  {
+   "id": "concentrate",
+   "family": "bets",
+   "label": "A few big bets, not many small ones",
+   "rx": "concentrat(e|ed|ion)|few (big )?bets|\\b(ten|eight|three|five) (stocks|bets|positions)\\b|\\bKelly\\b",
+   "say": "He holds few stocks and bets large when he is sure. He also says where he thinks his own sizing rule was wrong.",
+   "quotes": [
+    {
+     "letter": "P20231113",
+     "text": "If you were going to look at a portfolio of stocks, once you get past about ten stocks in a portfolio, there are diminishing returns."
+    },
+    {
+     "letter": "P20231121",
+     "text": "Ten stocks, or eight stocks is perfectly fine."
+    },
+    {
+     "letter": "P20250131",
+     "text": "All the billionaires you see around, only got there because they were concentrated."
+    },
+    {
+     "letter": "P20231225",
+     "text": "If I were to do another edition of the Dhandho Investor, I would take out the Kelly formula; the inclusion of the Kelly formula is a mistake."
+    }
+   ]
+  },
+  {
+   "id": "nobrainer",
+   "family": "bets",
+   "label": "Wait for the no-brainer; the rest goes in the too-hard pile",
+   "rx": "too[- ]hard pile|no[- ]brainer",
+   "say": "Most ideas go into a too-hard pile. He acts only on the few that look obvious.",
+   "quotes": [
+    {
+     "letter": "P20260505",
+     "text": "A large number of those businesses, something like 90 or 95% or 98% of them, should go into the too-hard pile."
+    },
+    {
+     "letter": "P20260721",
+     "text": "The too-hard pile should be aggressively used because that is when you are being true to yourself."
+    },
+    {
+     "letter": "P20231225",
+     "text": "We can just stick to where it appears more of a no-brainer to me, and we see this play out."
+    }
+   ]
+  },
+  {
+   "id": "compet",
+   "family": "bets",
+   "label": "Stay inside your circle of competence",
+   "rx": "circle of competence",
+   "say": "He asks whether he understands the business well enough to value it, and passes if not.",
+   "quotes": [
+    {
+     "letter": "P20260501",
+     "text": "If we do not have clarity on what the asset is worth, we are not within our circle of competence."
+    },
+    {
+     "letter": "P20260721",
+     "text": "You have to have the discipline to know when you are within your circle of competence."
+    },
+    {
+     "letter": "P20240130",
+     "text": "A lot of these rabbit holes are not even in your circle of competence."
+    }
+   ]
+  },
+  {
+   "id": "moat",
+   "family": "biz",
+   "label": "The moat around a business",
+   "rx": "\\bmoat\\b",
+   "say": "He looks for a lasting edge, such as a brand, and checks whether it is getting wider or narrower.",
+   "quotes": [
+    {
+     "letter": "P20231121",
+     "text": "Ideally, we would have a business where the moat is incredible, and overlaid on top of the moat is great management."
+    },
+    {
+     "letter": "P20260929",
+     "text": "The second reason things do not work is some sort of misunderstanding of the moat."
+    },
+    {
+     "letter": "P20240130",
+     "text": "It took me a while to understand that, but 20 or 30 years from now, I would expect the moat of Ferrari to be wider and deeper than it is today."
+    }
+   ]
+  },
+  {
+   "id": "owner",
+   "family": "biz",
+   "label": "Owner-operators and who allocates the capital",
+   "rx": "owner[- ]operator|founder[- ]led|skin in the game|capital allocat",
+   "say": "He prefers people who run the business and are good at deciding where its cash goes.",
+   "quotes": [
+    {
+     "letter": "P20260819",
+     "text": "What I did not know when I invested was that the people running the business were good capital allocators."
+    },
+    {
+     "letter": "P20260505",
+     "text": "Now it is run by a great operator and a pretty good capital allocator."
+    }
+   ]
+  },
+  {
+   "id": "intrinsic",
+   "family": "biz",
+   "label": "Intrinsic value and free cash flow",
+   "rx": "intrinsic value|free cash flow",
+   "say": "He values a business by the cash it will produce, then compares that with the price.",
+   "quotes": [
+    {
+     "letter": "P20240503",
+     "text": "That is the intrinsic value of a business discounted to present value by some reasonable interest rate."
+    },
+    {
+     "letter": "P20240401",
+     "text": "You are selling based on market value, but the intrinsic value may be much different than that."
+    },
+    {
+     "letter": "P20260501",
+     "text": "The intrinsic value question requires us to stay within the circle of competence."
+    }
+   ]
+  },
+  {
+   "id": "simple",
+   "family": "biz",
+   "label": "Simple businesses he can understand",
+   "rx": "simple business|\\bkeep it simple\\b|\\bsimplicity\\b|\\bsimple to understand\\b",
+   "say": "A thesis he can state simply is one he can hold when the price drops.",
+   "quotes": [
+    {
+     "letter": "P20250131",
+     "text": "It is very important to be very patient, and it is very important to have extreme simplicity."
+    },
+    {
+     "letter": "P20240612",
+     "text": "It is hard enough to just figure out what one simple business is going to do long term."
+    },
+    {
+     "letter": "P20250131",
+     "text": "If you do not have extreme clarity and extreme simplicity in your thesis, then when the stock drops 50%, which a lot of stocks will drop 50% after you buy them, you will not have the patience to hold it because you will start second guessing all kinds of things."
+    }
+   ]
+  },
+  {
+   "id": "special",
+   "family": "biz",
+   "label": "Special situations: spin-offs, turnarounds, distress",
+   "rx": "spin[- ]?off|turnaround|special situation",
+   "say": "He likes odd corners of the market where few people look, and says so plainly.",
+   "quotes": [
+    {
+     "letter": "P20250131",
+     "text": "Almost the entire portfolio was anomalies; special situations and things."
+    }
+   ]
+  },
+  {
+   "id": "honest",
+   "family": "biz",
+   "label": "Honest management and integrity",
+   "rx": "\\bhonest|integrity|trustworth|\\btruthful",
+   "say": "He treats the honesty of the people running a company as a condition, not a plus.",
+   "quotes": [
+    {
+     "letter": "P20260721",
+     "text": "I would say that integrity of management, honesty of management, capability of management are non-negotiable."
+    },
+    {
+     "letter": "P20260721",
+     "text": "These have to be high-integrity people who have high capability."
+    },
+    {
+     "letter": "P20260316",
+     "text": "When hiring, the important variables are: high integrity, high intelligence, and high energy."
+    }
+   ]
+  },
+  {
+   "id": "leverage",
+   "family": "avoid",
+   "label": "Leverage: debt in a business or a life",
+   "rx": "\\bleverage[d]?\\b|\\bmargin debt\\b",
+   "say": "Debt is the risk he names most. He wants businesses with none, and says it is where his own worst losses came from.",
+   "quotes": [
+    {
+     "letter": "P20260608",
+     "text": "The most important thing when you are trying to make an investment is to make investments in companies that have zero leverage."
+    },
+    {
+     "letter": "P20260819",
+     "text": "When I look at the checklist, the single biggest reason businesses fail is leverage."
+    },
+    {
+     "letter": "P20240503",
+     "text": "One of the hallmarks of a great business is high returns on equity with no use of leverage."
+    },
+    {
+     "letter": "P20231225",
+     "text": "If I look back at the mistakes, probably the biggest area that I have had trouble within the past has been leverage."
+    }
+   ]
+  },
+  {
+   "id": "short",
+   "family": "avoid",
+   "label": "Shorting is a bad bet",
+   "rx": "\\bshorting\\b|\\bshort[- ]sell|\\bshort side\\b|\\bshort (a |the )?(stock|position)",
+   "say": "In a 2003 article he argued that betting against a stock has poor odds, because the loss has no ceiling.",
+   "quotes": [
+    {
+     "letter": "P20030813",
+     "text": "When you look carefully at the economics of shorting, it makes no sense to take the bet."
+    },
+    {
+     "letter": "P20030813",
+     "text": "Once you short a stock, there is no way to predict when the price will fall."
+    }
+   ]
+  },
+  {
+   "id": "fraud",
+   "family": "avoid",
+   "label": "Fraud and the chance of being fooled",
+   "rx": "\\bfraud|\\bscam\\b|\\bEnron",
+   "say": "He expects to be fooled sometimes, and prefers markets where the books can be trusted.",
+   "quotes": [
+    {
+     "letter": "P20231225",
+     "text": "I can almost assume in the US that if I lose money, it will not be because of fraud."
+    },
+    {
+     "letter": "P20250422",
+     "text": "The reality with this business is that anytime you enter the investing business, you are going to make a lot of mistakes, value traps, frauds; all part of the landscape."
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "family": "avoid",
+   "label": "Fees and how funds are paid",
+   "rx": "performance fee|management fee|\\bhurdle\\b|\\bfee structure|2 and 20|no management fee|0-6-25",
+   "say": "He admires fund structures with no management fee and criticises the usual ones.",
+   "quotes": [
+    {
+     "letter": "P20240404",
+     "text": "I love the Buffett partnerships where he did not charge management fees."
+    }
+   ]
+  },
+  {
+   "id": "index",
+   "family": "avoid",
+   "label": "For most people, an index fund",
+   "rx": "index fund|\\bindexing\\b|\\bETFs?\\b",
+   "say": "For people who will not study businesses, he says to buy a low-cost index fund.",
+   "quotes": [
+    {
+     "letter": "P20260505",
+     "text": "I am saying that you can take the approach of buying an index fund and be ahead of 90+% of the crowd."
+    },
+    {
+     "letter": "P20250215",
+     "text": "You buy a low-cost broad index fund and your dollar cost average into it or rupee cost average with the SIP every month, put some savings in, and you do not worry about the markets going up and down."
+    }
+   ]
+  },
+  {
+   "id": "macro",
+   "family": "avoid",
+   "label": "Forecasts and macro calls",
+   "rx": "\\bmacro\\b|\\bforecast|predict(ing)? the (market|future)",
+   "say": "He sets aside views on the economy and looks at the single business.",
+   "quotes": [
+    {
+     "letter": "P20250502",
+     "text": "For most investments that we would make, the micro would trump the macro."
+    },
+    {
+     "letter": "P20240612",
+     "text": "When you start overlaying, macro and CPI and interest rates and all that, it is just going to, for the most part, lead you astray."
+    }
+   ]
+  },
+  {
+   "id": "clone",
+   "family": "learn",
+   "label": "Cloning what works",
+   "rx": "\\bclon(e|es|ed|ing|er)\\b|\\bshameless\\b",
+   "say": "He says openly that he copies methods that work, and that most people do not follow through.",
+   "quotes": [
+    {
+     "letter": "P20251014",
+     "text": "The reason I did a terrible job with cloning is that I overdosed on Ben Graham for the longest period, and I underdosed on Charlie Munger."
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "family": "learn",
+   "label": "Mental models and the latticework",
+   "rx": "mental models?|latticework",
+   "say": "He collects ideas from many fields as named models and uses them together.",
+   "quotes": [
+    {
+     "letter": "P20251225",
+     "text": "The most important thing I learned is the concept of mental models."
+    },
+    {
+     "letter": "P20251225",
+     "text": "And I understood that when you start overlaying different mental models, something very powerful happens."
+    },
+    {
+     "letter": "P20020715",
+     "text": "Since the future drivers of most businesses are a function of a myriad of factors, one needs to draw upon a wide array of mental models to try to build a picture of what factors really matter."
+    }
+   ]
+  },
+  {
+   "id": "checklist",
+   "family": "learn",
+   "label": "The checklist, borrowed from aviation and medicine",
+   "rx": "checklist",
+   "say": "He keeps a checklist of questions drawn from past failures, an idea he took from aviation.",
+   "quotes": [
+    {
+     "letter": "P20260608",
+     "text": "To give you a little bit of background, my checklist came from the aviation industry."
+    },
+    {
+     "letter": "P20250502",
+     "text": "When I studied the checklist, the number one reason for business failure is debt."
+    },
+    {
+     "letter": "P20260929",
+     "text": "Almost all the questions on the checklist did not come from being created in a vacuum."
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "family": "learn",
+   "label": "Reading, curiosity and learning from others",
+   "rx": "biograph|read(ing)? (a lot|everything|every day)|\\bcurious|\\bcuriosity",
+   "say": "He learns by reading lives and letters of people who did it well.",
+   "quotes": [
+    {
+     "letter": "P20251225",
+     "text": "It is usually autobiographies or biographies about these individuals."
+    }
+   ]
+  },
+  {
+   "id": "mrmarket",
+   "family": "mkt",
+   "label": "Mr. Market and the auction",
+   "rx": "Mr\\.? Market|auction[- ]driven",
+   "say": "He describes the market as an auction that swings too far both ways, and says to use it.",
+   "quotes": [
+    {
+     "letter": "P20231113",
+     "text": "Auction-driven markets have this peculiar characteristic that they can swing extremely in both directions."
+    },
+    {
+     "letter": "P20240404",
+     "text": "In auction-driven markets, you repeatedly run into companies emerging from bankruptcy."
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "family": "mkt",
+   "label": "Price paid decides the result",
+   "rx": "\\bcheap\\b|undervalued|\\bprice you pay|\\bprice we pay|pay(ing)? too much",
+   "say": "What matters is the gap between price and value. Cheap markets draw him in.",
+   "quotes": [
+    {
+     "letter": "P20260825",
+     "text": "In 2018, I had noticed that the Turkish stock market was screening ultra-cheap."
+    },
+    {
+     "letter": "P20250131",
+     "text": "Whether the market goes up or down or flat, these businesses eventually will do as well or poorly in terms of returns as the underlying business does and these are undervalued bets."
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "family": "mkt",
+   "label": "Bubbles and hype",
+   "rx": "\\bbubble|\\bhype\\b|\\bcrypto|\\bbitcoin",
+   "say": "He recalls seeing a bubble in 1999 and 2000 and staying out of it.",
+   "quotes": [
+    {
+     "letter": "P20240612",
+     "text": "I could see that we were in a very big bubble in early 2000, and late 99."
+    },
+    {
+     "letter": "P20240401",
+     "text": "I could see what was going to happen maybe three months ahead of what others could see, and I completely sidestepped the bubble and did well."
+    }
+   ]
+  },
+  {
+   "id": "patience",
+   "family": "time",
+   "label": "Patience and doing nothing",
+   "rx": "\\bpatien|doing nothing|fat pitch",
+   "say": "Long stretches of waiting, then quick action when a good bet appears.",
+   "quotes": [
+    {
+     "letter": "P20250131",
+     "text": "Those are the important things; extreme patience coupled with extreme simplicity."
+    },
+    {
+     "letter": "P20260505",
+     "text": "The investing game is interesting because you need extreme patience with extreme decisiveness."
+    },
+    {
+     "letter": "P20240404",
+     "text": "We just need to be patient and wait for the times when something weird is causing a mispricing."
+    }
+   ]
+  },
+  {
+   "id": "compound",
+   "family": "time",
+   "label": "Compounding",
+   "rx": "\\bcompound(ing|ed)?\\b",
+   "say": "He returns to compounding as the source of large results over many years.",
+   "quotes": [
+    {
+     "letter": "P20260608",
+     "text": "I realize that once you understand compounding, you are going to make a lot of money."
+    },
+    {
+     "letter": "P20241115",
+     "text": "I started playing a game of compounding exactly 30 years ago and it worked spectacularly well, it is amazing."
+    }
+   ]
+  },
+  {
+   "id": "longterm",
+   "family": "time",
+   "label": "The long term and holding for years",
+   "rx": "long[- ]term",
+   "say": "Small choices made early and held for years add up.",
+   "quotes": [
+    {
+     "letter": "P20260819",
+     "text": "Small changes done early in life have huge impacts long term without having to give up anything."
+    }
+   ]
+  },
+  {
+   "id": "buffett",
+   "family": "person",
+   "label": "Buffett as teacher",
+   "rx": "\\bBuffett\\b",
+   "say": "Buffett is the figure he names most. He says a Buffett biography gave him an \"aha\" moment.",
+   "quotes": [
+    {
+     "letter": "P20241015",
+     "text": "The genesis of all that was that when I read the Buffett biography, there was an \"aha\" moment."
+    },
+    {
+     "letter": "P20260501",
+     "text": "The Buffett biographies are good because they explain a lot of things about how he went through it."
+    }
+   ]
+  },
+  {
+   "id": "munger",
+   "family": "person",
+   "label": "Munger and his lessons",
+   "rx": "\\bMunger\\b|\\bCharlie\\b",
+   "say": "He credits Munger for judgment and for saying no.",
+   "quotes": [
+    {
+     "letter": "P20240320",
+     "text": "One of the things I have always felt is that I had a lot of faith in Charlie's judgment."
+    },
+    {
+     "letter": "P20240312",
+     "text": "One of the things I learned from Warren and Charlie is to be extremely good at saying \"no.\""
+    }
+   ]
+  },
+  {
+   "id": "friends",
+   "family": "person",
+   "label": "Friends and peers: Spier, Li Lu, Akre",
+   "rx": "Guy Spier|Li Lu|\\bAkre\\b|Nick Sleep",
+   "say": "He names friends and fellow investors as teachers.",
+   "quotes": [
+    {
+     "letter": "P20231225",
+     "text": "The one big learning that I got from Nick Sleep is that when you identify and have ownership of a great business, or partial ownership of a great business, you are done."
+    },
+    {
+     "letter": "P20260608",
+     "text": "I asked my best friend, Guy Spier, if he wanted to be a co-bidder with me, because you can take 7 people to lunch."
+    }
+   ]
+  },
+  {
+   "id": "giving",
+   "family": "person",
+   "label": "Dakshana and giving back",
+   "rx": "\\bDakshana\\b|philanthrop|give away|giving (it )?(away|back)",
+   "say": "Dakshana, the charity he founded, comes up often. He talks about spending his wealth on it.",
+   "quotes": [
+    {
+     "letter": "P20260608",
+     "text": "As I am compounding, I need to increase the rate at which I give away."
+    },
+    {
+     "letter": "P20250415",
+     "text": "It is very clear to me when I meet them that their passions for Dakshana vastly exceed mine."
+    },
+    {
+     "letter": "P20261202",
+     "text": "One hundred percent of the Dakshana Foundation philosophy, including the concept of starting it and trying to die penniless, which I am trying to do, comes from Warren and Charlie, mostly from Warren."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "Parents, wife and children",
+   "rx": "\\bmy (mom|mother|dad|father|parents|wife|kids|children|daughter|son)\\b",
+   "say": "He talks about his parents, a bankruptcy in his childhood, and his wife.",
+   "quotes": [
+    {
+     "letter": "P20231201",
+     "text": "Many years back, when I was 10 or 11 years old, my father had gone bankrupt."
+    },
+    {
+     "letter": "P20231201",
+     "text": "That is the path I wanted because I was trying to run away from the turbulence that I had seen with my parents."
+    },
+    {
+     "letter": "P20260505",
+     "text": "My dad used to say that to have a great life, you need one good wife and one good friend."
+    }
+   ]
+  },
+  {
+   "id": "mistake",
+   "family": "person",
+   "label": "His own mistakes",
+   "rx": "\\bmy (biggest |big |own )?(mistake|mistakes|error)|\\bI made (a |the )?(mistake|error)|\\bI regret|\\bI was wrong\\b|biggest mistake|screwed up",
+   "say": "He names his own errors, most often selling good businesses too early and overdoing one teacher's advice.",
+   "quotes": [
+    {
+     "letter": "P20260819",
+     "text": "But the biggest mistake I made was that I overdosed on Ben Graham, and underdosed on Charlie Munger."
+    },
+    {
+     "letter": "P20250713",
+     "text": "The biggest mistakes I have made are the ones that I sold and I should not have; when I should have circled the wagons, but I did not."
+    },
+    {
+     "letter": "P20231225",
+     "text": "I regret a lot of sales that I made of good businesses because they looked at what I considered overvalued, and it turned out I was wrong."
+    }
+   ]
+  },
+  {
+   "id": "humor",
+   "family": "person",
+   "label": "Jokes and a light touch",
+   "rx": "\\bjoke|\\bfunny\\b|\\blaugh",
+   "say": "A light touch: he tells stories against himself and about his friends.",
+   "quotes": [
+    {
+     "letter": "P20250327",
+     "text": "What happened later, which was funny, is that in 2009 I became friends with Charlie and then I started playing bridge with him."
+    }
+   ]
+  },
+  {
+   "id": "spirit",
+   "family": "person",
+   "label": "Karma, yoga and the inner life",
+   "rx": "\\bkarma|\\bkaram\\b|\\byogi|\\bmeditat|\\bGita\\b",
+   "say": "In talks to students he draws on the Bhagavad Gita and the idea of the karma yogi.",
+   "quotes": [
+    {
+     "letter": "P20251226",
+     "text": "So, Karma Yogi is a concept that comes from the Bhagavad Gita."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "family": "world",
+   "label": "AI and technology",
+   "rx": "\\bAI\\b|artificial intelligence|\\bNvidia\\b|chatgpt",
+   "say": "Recent talks take up AI. He says he holds none of it and doubts some of the claims made for it.",
+   "quotes": [
+    {
+     "letter": "P20261022",
+     "text": "We have no AI bets, for example, because we have gone to areas of the markets that people have no interest in, and we have found tremendous value there."
+    },
+    {
+     "letter": "P20260505",
+     "text": "The idea that Betsy in HR is going to fire up some AI software, develop her own software, and get rid of Workday or whatever else they are using in HR is just a pipe dream."
+    }
+   ]
+  },
+  {
+   "id": "asia",
+   "family": "world",
+   "label": "China, Japan, Korea and Turkey",
+   "rx": "\\bChina\\b|\\bJapan\\b|\\bKorea\\b|\\bTurkey\\b|\\bTurkish\\b",
+   "say": "He goes to look at companies in Turkey, Korea and Japan, and says why he looks there.",
+   "quotes": [
+    {
+     "letter": "P20231121",
+     "text": "If I were looking at companies in Japan, I would want to look at businesses whose fortunes and revenues were tied to exports outside Japan versus the domestic market."
+    },
+    {
+     "letter": "P20250215",
+     "text": "For example, six years ago, I started making trips to Turkey."
+    },
+    {
+     "letter": "P20260819",
+     "text": "It is going to be unlikely that, if I am looking at markets around the world that I am going to find that Korea is the best all the time."
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "family": "world",
+   "label": "India",
+   "rx": "\\bIndia(n)?\\b",
+   "say": "India is both his home market and the place his charity works.",
+   "quotes": [
+    {
+     "letter": "P20261022",
+     "text": "In the past, we have had 40% to 50% of our portfolio in India at times."
+    },
+    {
+     "letter": "P20261022",
+     "text": "One of the big positives for India is its tremendous entrepreneurial energy, tremendous management prowess, a great market, and great export prospects."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2524 @@
+{
+"families": [
+{
+"id": "bets",
+"label": "How he places bets",
+"color": "--c-ride"
+},
+{
+"id": "biz",
+"label": "What he looks for in a business",
+"color": "--c-right"
+},
+{
+"id": "avoid",
+"label": "What he steers clear of",
+"color": "--c-cut"
+},
+{
+"id": "learn",
+"label": "Copying and learning",
+"color": "--c-stk"
+},
+{
+"id": "mkt",
+"label": "Prices and the market",
+"color": "--c-size"
+},
+{
+"id": "time",
+"label": "Time and patience",
+"color": "--c-old"
+},
+{
+"id": "person",
+"label": "The person in the talks",
+"color": "--c-feel"
+},
+{
+"id": "world",
+"label": "The world outside",
+"color": "--c-world"
+}
+],
+"eras": [
+{
+"label": "2001–04"
+},
+{
+"label": "2023"
+},
+{
+"label": "2024"
+},
+{
+"label": "2025"
+},
+{
+"label": "2026"
+}
+],
+"min": 2,
+"letters": [
+{
+"id": "P20011115",
+"year": 2001,
+"title": "When Mr. Market Gets Depressed, Back Up the Truck"
+},
+{
+"id": "P20020315",
+"year": 2002,
+"title": "All you need is love!"
+},
+{
+"id": "P20020615",
+"year": 2002,
+"title": "Blue Chip Blues"
+},
+{
+"id": "P20020715",
+"year": 2002,
+"title": "Latticework - I"
+},
+{
+"id": "P20020815",
+"year": 2002,
+"title": "Latticework - II"
+},
+{
+"id": "P20021030",
+"year": 2002,
+"title": "Buffett Succeeds at Nothing"
+},
+{
+"id": "P20021115",
+"year": 2002,
+"title": "Decoding a Company's DNA"
+},
+{
+"id": "P20021212",
+"year": 2002,
+"title": "The Danger in Buying the Biggest"
+},
+{
+"id": "P20030102",
+"year": 2003,
+"title": "What Warren Buffett Can Teach Microsoft"
+},
+{
+"id": "P20030813",
+"year": 2003,
+"title": "Steer Clear of the Short Side"
+},
+{
+"id": "P20040209",
+"year": 2004,
+"title": "The Yellowstone Factor"
+},
+{
+"id": "P20231113",
+"year": 2023,
+"title": "Q&A at Clemson University (spoken)"
+},
+{
+"id": "P20231121",
+"year": 2023,
+"title": "Q&A with Oxford University, Oxford Alpha Fund (spoken)"
+},
+{
+"id": "P20231201",
+"year": 2023,
+"title": "Interview at Morningstar, The Investor's Mind (spoken)"
+},
+{
+"id": "P20231221",
+"year": 2023,
+"title": "Q&A with Dakshana scholars at JNV Kottayam (spoken)"
+},
+{
+"id": "P20231224",
+"year": 2023,
+"title": "Q&A with Dakshana scholars at JNV Bangalore Rural (spoken)"
+},
+{
+"id": "P20231224a",
+"year": 2023,
+"title": "Q&A with Dakshana scholars at JNV Bangalore Urban (spoken)"
+},
+{
+"id": "P20231225",
+"year": 2023,
+"title": "Presentation and Q&A at FLAME University (spoken)"
+},
+{
+"id": "P20231225a",
+"year": 2023,
+"title": "Q&A with Dakshana scholars at JNV Pune (spoken)"
+},
+{
+"id": "P20240130",
+"year": 2024,
+"title": "Q&A with London School of Economics (spoken)"
+},
+{
+"id": "P20240208",
+"year": 2024,
+"title": "Session at the SumZero Virtual Investor Summit (spoken)"
+},
+{
+"id": "P20240214",
+"year": 2024,
+"title": "Session with Columbia Business School (CSIMA) (spoken)"
+},
+{
+"id": "P20240312",
+"year": 2024,
+"title": "Session with MIT's Brass Rat Investments (spoken)"
+},
+{
+"id": "P20240320",
+"year": 2024,
+"title": "Session with YPO United Mosaic (spoken)"
+},
+{
+"id": "P20240401",
+"year": 2024,
+"title": "Session at The Investor's Podcast (spoken)"
+},
+{
+"id": "P20240404",
+"year": 2024,
+"title": "Interview at My First Million podcast (spoken)"
+},
+{
+"id": "P20240503",
+"year": 2024,
+"title": "Session at the University of Nebraska Omaha (spoken)"
+},
+{
+"id": "P20240612",
+"year": 2024,
+"title": "Session with the CFA Society United Kingdom (spoken)"
+},
+{
+"id": "P20240619",
+"year": 2024,
+"title": "Session with Rotary Bangalore Downtown (spoken)"
+},
+{
+"id": "P20240709",
+"year": 2024,
+"title": "Session with YPO Delhi chapter (spoken)"
+},
+{
+"id": "P20240924",
+"year": 2024,
+"title": "Session at the Kevin and Justin Fin podcast (spoken)"
+},
+{
+"id": "P20241015",
+"year": 2024,
+"title": "Guest lecture at University of Nebraska Omaha (spoken)"
+},
+{
+"id": "P20241029",
+"year": 2024,
+"title": "Talk with Greenhaven Road Partners fund (spoken)"
+},
+{
+"id": "P20241115",
+"year": 2024,
+"title": "Guest lecture with Microsoft (spoken)"
+},
+{
+"id": "P20250121",
+"year": 2025,
+"title": "Interview at The Manual of Ideas (spoken)"
+},
+{
+"id": "P20250131",
+"year": 2025,
+"title": "Session with CIBS at University of Cambridge (spoken)"
+},
+{
+"id": "P20250215",
+"year": 2025,
+"title": "Interview at The Money Mindset (spoken)"
+},
+{
+"id": "P20250225",
+"year": 2025,
+"title": "Interview at The Capital Compounders show (spoken)"
+},
+{
+"id": "P20250327",
+"year": 2025,
+"title": "Talk at My First Million podcast (spoken)"
+},
+{
+"id": "P20250415",
+"year": 2025,
+"title": "Interview at The Investor's Podcast (spoken)"
+},
+{
+"id": "P20250422",
+"year": 2025,
+"title": "Session with Ashoka Investment Club (spoken)"
+},
+{
+"id": "P20250502",
+"year": 2025,
+"title": "Sessions at UNO (May 2, 2025) and Columbia Business School (March 25, 2025) (spoken)"
+},
+{
+"id": "P20250610",
+"year": 2025,
+"title": "Session with SumZero (spoken)"
+},
+{
+"id": "P20250713",
+"year": 2025,
+"title": "Session at The Diary of a CEO (spoken)"
+},
+{
+"id": "P20251014",
+"year": 2025,
+"title": "Fireside chat with Ben Graham Centre (spoken)"
+},
+{
+"id": "P20251225",
+"year": 2025,
+"title": "Q&A with Dakshana scholars at JNV Pune (spoken)"
+},
+{
+"id": "P20251225a",
+"year": 2025,
+"title": "Q&A with Dakshana scholars at JNV Bangalore Urban (spoken)"
+},
+{
+"id": "P20251226",
+"year": 2025,
+"title": "Q&A with Dakshana Valley (spoken)"
+},
+{
+"id": "P20260316",
+"year": 2026,
+"title": "Mental models for running startups and businesses, SXSW (spoken)"
+},
+{
+"id": "P20260323",
+"year": 2026,
+"title": "Interview with The Investor's Podcast (spoken)"
+},
+{
+"id": "P20260421",
+"year": 2026,
+"title": "Session at Heilbrunn Center (spoken)"
+},
+{
+"id": "P20260501",
+"year": 2026,
+"title": "Session with University of Nebraska Omaha (spoken)"
+},
+{
+"id": "P20260505",
+"year": 2026,
+"title": "Interview with Shaan Puri at My First Million (spoken)"
+},
+{
+"id": "P20260608",
+"year": 2026,
+"title": "Interview with Knowledge Inside (spoken)"
+},
+{
+"id": "P20260721",
+"year": 2026,
+"title": "Interview with New Money (spoken)"
+},
+{
+"id": "P20260819",
+"year": 2026,
+"title": "Interview with Knowledge Inside, episode 1 (spoken)"
+},
+{
+"id": "P20260819a",
+"year": 2026,
+"title": "Interview with Knowledge Inside, episode 2 (spoken)"
+},
+{
+"id": "P20260825",
+"year": 2026,
+"title": "Session with Copenhagen Business School (spoken)"
+},
+{
+"id": "P20260929",
+"year": 2026,
+"title": "Interview with New Money podcast (spoken)"
+},
+{
+"id": "P20261022",
+"year": 2026,
+"title": "Interview with CNBC TV18 (spoken)"
+},
+{
+"id": "P20261202",
+"year": 2026,
+"title": "Interview with CNBC TV18 (spoken)"
+}
+],
+"years": [
+{
+"year": 2001,
+"memos": [
+{
+"id": "P20011115",
+"title": "When Mr. Market Gets Depressed, Back Up the Truck",
+"date": "2001-11-15",
+"words": 989,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a560976f7949c164ae38642_when_mr.market_gets_depressedback_up_the_truck.pdf"
+}
+]
+},
+{
+"year": 2002,
+"memos": [
+{
+"id": "P20020315",
+"title": "All you need is love!",
+"date": "2002-03-15",
+"words": 1212,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a560a1887b599eaa5d89c6b_all_you_need_is_love_.pdf"
+},
+{
+"id": "P20020615",
+"title": "Blue Chip Blues",
+"date": "2002-06-15",
+"words": 1152,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a560b1df9e3a983bdfa2b92_blue_chip_blues.pdf"
+},
+{
+"id": "P20020715",
+"title": "Latticework - I",
+"date": "2002-07-15",
+"words": 1712,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a560b7ea0110f201eb1d042_latticework_-_i.pdf"
+},
+{
+"id": "P20020815",
+"title": "Latticework - II",
+"date": "2002-08-15",
+"words": 1160,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a560b4dc5b58232ba714538_latticework_-_ii.pdf"
+},
+{
+"id": "P20021030",
+"title": "Buffett Succeeds at Nothing",
+"date": "2002-10-30",
+"words": 1602,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a560bedfb70381e2bb05ae7_buffett_succeeds_at_nothing.pdf"
+},
+{
+"id": "P20021115",
+"title": "Decoding a Company's DNA",
+"date": "2002-11-15",
+"words": 991,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a560c19042c79bc5804990e_decoding_a_companys_dna.pdf"
+},
+{
+"id": "P20021212",
+"title": "The Danger in Buying the Biggest",
+"date": "2002-12-12",
+"words": 896,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a560c5487b599eaa5da992f_the_danger_in_buying_the_biggest.pdf"
+}
+]
+},
+{
+"year": 2003,
+"memos": [
+{
+"id": "P20030102",
+"title": "What Warren Buffett Can Teach Microsoft",
+"date": "2003-01-02",
+"words": 1150,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a560c83d0f10a242f0ea474_what_warren_buffett_can_teach_microsoft.pdf"
+},
+{
+"id": "P20030813",
+"title": "Steer Clear of the Short Side",
+"date": "2003-08-13",
+"words": 1107,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a560d7fc5b58232ba73376c_steer_clear_of_the_short_side.pdf"
+}
+]
+},
+{
+"year": 2004,
+"memos": [
+{
+"id": "P20040209",
+"title": "The Yellowstone Factor",
+"date": "2004-02-09",
+"words": 1036,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/69252b71ca87835d3c11587f_the_yellowstone_factor.pdf"
+}
+]
+},
+{
+"year": 2005,
+"memos": []
+},
+{
+"year": 2006,
+"memos": []
+},
+{
+"year": 2007,
+"memos": []
+},
+{
+"year": 2008,
+"memos": []
+},
+{
+"year": 2009,
+"memos": []
+},
+{
+"year": 2010,
+"memos": []
+},
+{
+"year": 2011,
+"memos": []
+},
+{
+"year": 2012,
+"memos": []
+},
+{
+"year": 2013,
+"memos": []
+},
+{
+"year": 2014,
+"memos": []
+},
+{
+"year": 2015,
+"memos": []
+},
+{
+"year": 2016,
+"memos": []
+},
+{
+"year": 2017,
+"memos": []
+},
+{
+"year": 2018,
+"memos": []
+},
+{
+"year": 2019,
+"memos": []
+},
+{
+"year": 2020,
+"memos": []
+},
+{
+"year": 2021,
+"memos": []
+},
+{
+"year": 2022,
+"memos": []
+},
+{
+"year": 2023,
+"memos": [
+{
+"id": "P20231113",
+"title": "Q&A at Clemson University (spoken)",
+"date": "2023-11-13",
+"words": 5611,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b92127f9eb91c1f206912_20231221_mohnish_pabrais_q_a_at_clemson_university_on_november_13_2023.pdf"
+},
+{
+"id": "P20231121",
+"title": "Q&A with Oxford University, Oxford Alpha Fund (spoken)",
+"date": "2023-11-21",
+"words": 6047,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b9238d3823e4b8814867b_20231228_mohnish_pabrais_q_a_with_oxford_university_-_oxford_alpha_fund_on_november_21_2023.pdf"
+},
+{
+"id": "P20231201",
+"title": "Interview at Morningstar, The Investor's Mind (spoken)",
+"date": "2023-12-01",
+"words": 4315,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b930a4156067fb9d4989c_20240130_mohnish_pabrai%E2%80%99s_interview_at_morningstar_the_investors_mind_on_december_1_2023.pdf"
+},
+{
+"id": "P20231221",
+"title": "Q&A with Dakshana scholars at JNV Kottayam (spoken)",
+"date": "2023-12-21",
+"words": 11739,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b925f324670c95bd08a7a_jnv_kottayam_transcript_21.12.2023_final.pdf"
+},
+{
+"id": "P20231224",
+"title": "Q&A with Dakshana scholars at JNV Bangalore Rural (spoken)",
+"date": "2023-12-24",
+"words": 8668,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b927f0dcb58f8ae78534a_jnv_bangalore_rural_24.12.2023_transcript_final.pdf"
+},
+{
+"id": "P20231224a",
+"title": "Q&A with Dakshana scholars at JNV Bangalore Urban (spoken)",
+"date": "2023-12-24",
+"words": 4514,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b92a0590c23f1b2b9e941_jnv_bangalore_urban_transcript_24.12.2024_youtube.pdf"
+},
+{
+"id": "P20231225",
+"title": "Presentation and Q&A at FLAME University (spoken)",
+"date": "2023-12-25",
+"words": 17235,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b92c7f49a4628602f90a1_20240212_mohnish_pabrais_presentation_and_q_a_at_the_flame_university_on_december_25_2023.pdf"
+},
+{
+"id": "P20231225a",
+"title": "Q&A with Dakshana scholars at JNV Pune (spoken)",
+"date": "2023-12-25",
+"words": 9386,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b92e8d6c7f92c88c8e837_jnv_pune_transcript_25.12.23_youtube.pdf"
+}
+]
+},
+{
+"year": 2024,
+"memos": [
+{
+"id": "P20240130",
+"title": "Q&A with London School of Economics (spoken)",
+"date": "2024-01-30",
+"words": 6039,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b933f0ce76ad8779e2a0d_20240219_mohnish_pabrais_q_a_with_london_school_of_economics_on_january_30_2024.pdf"
+},
+{
+"id": "P20240208",
+"title": "Session at the SumZero Virtual Investor Summit (spoken)",
+"date": "2024-02-08",
+"words": 6036,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b9372924a815a0b068a32_20240308_mohnish_pabrais_session_at_the_sumzero_virtual_investor_summit_2024_on_feb_8_2024_v2.pdf"
+},
+{
+"id": "P20240214",
+"title": "Session with Columbia Business School (CSIMA) (spoken)",
+"date": "2024-02-14",
+"words": 6577,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b9395a2c8994aa34c9312_20240307_mohnish_pabrais_session_with_columbia_business_school__csima__on_february_14_2024.pdf"
+},
+{
+"id": "P20240312",
+"title": "Session with MIT's Brass Rat Investments (spoken)",
+"date": "2024-03-12",
+"words": 7319,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b93dac0f664cd3d95f5fe_20240424_mohnish_pabrais_session_with_mits_brass_rat_investments_on_march_12_2024.pdf"
+},
+{
+"id": "P20240320",
+"title": "Session with YPO United Mosaic (spoken)",
+"date": "2024-03-20",
+"words": 6392,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b93b7d6c7f92c88c96c1c_20240409_mohnish_pabrais_session_with_ypo_united_mosaic_on_march_20_2024_v2.pdf"
+},
+{
+"id": "P20240401",
+"title": "Session at The Investor's Podcast (spoken)",
+"date": "2024-04-01",
+"words": 6622,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b93fb2dcb36301b9be7b7_20260119_mohnish_pabrais_session_at_the_investors_podcast_on_april_1_2024_reviewed_v2.pdf"
+},
+{
+"id": "P20240404",
+"title": "Interview at My First Million podcast (spoken)",
+"date": "2024-04-04",
+"words": 14403,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b94197e7e01d646f11696_20240522_mohnish_pabrais_interview_at_my_first_million_podcast_on_april_4_2024.pdf"
+},
+{
+"id": "P20240503",
+"title": "Session at the University of Nebraska Omaha (spoken)",
+"date": "2024-05-03",
+"words": 8877,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b943d0dcb58f8ae79b264_20240620_mohnish_pabrais_session_at_the_university_of_nebraska_omaha_on_may_3_2024_v2.pdf"
+},
+{
+"id": "P20240612",
+"title": "Session with the CFA Society United Kingdom (spoken)",
+"date": "2024-06-12",
+"words": 7302,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b94808322cb3d08e7ee4f_20240704_mohnish_pabrais_session_with_the_cfa_society_united_kingdom_on_june_12_2024.pdf"
+},
+{
+"id": "P20240619",
+"title": "Session with Rotary Bangalore Downtown (spoken)",
+"date": "2024-06-19",
+"words": 6083,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b945dc00560f70f903919_20240709_mohnish_pabrais_session_with_rotary_bangalore_downtown_on_june_19_2024_v3.pdf"
+},
+{
+"id": "P20240709",
+"title": "Session with YPO Delhi chapter (spoken)",
+"date": "2024-07-09",
+"words": 8291,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b94a3d3823e4b881622b1_20240802_mohnish_pabrais_session_with_ypo_delhi_chapter_on_july_9_2024.pdf"
+},
+{
+"id": "P20240924",
+"title": "Session at the Kevin and Justin Fin podcast (spoken)",
+"date": "2024-09-24",
+"words": 4886,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b94df977364687597c0d6_20241008_mohnish_pabrais_session_at_the_kevin_justin_fin_podcast_on_september_24_2024.pdf"
+},
+{
+"id": "P20241015",
+"title": "Guest lecture at University of Nebraska Omaha (spoken)",
+"date": "2024-10-15",
+"words": 7632,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b958ed3823e4b8816bb85_20241119_mohnish_pabrais_guest_lecture_at_university_of_nebraska_omaha_on_october_15_2024.pdf"
+},
+{
+"id": "P20241029",
+"title": "Talk with Greenhaven Road Partners fund (spoken)",
+"date": "2024-10-29",
+"words": 5139,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b95b2f675af09f74ceaa7_20241115_mohnish_pabrais_talk_with_greenhaven_road_partners_fund_on_october_29_2024.pdf"
+},
+{
+"id": "P20241115",
+"title": "Guest lecture with Microsoft (spoken)",
+"date": "2024-11-15",
+"words": 6565,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b9629fa5d6e03f544f9ce_20250122_mohnish_pabrais_guest_lecture_with_microsoft_on_november_15_2024.pdf"
+}
+]
+},
+{
+"year": 2025,
+"memos": [
+{
+"id": "P20250121",
+"title": "Interview at The Manual of Ideas (spoken)",
+"date": "2025-01-21",
+"words": 6910,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b9600324670c95bd2b97c_20250225_mohnish_pabrais_interview_at_the_manual_of_ideas_global_on_january_21_2025_v2.pdf"
+},
+{
+"id": "P20250131",
+"title": "Session with CIBS at University of Cambridge (spoken)",
+"date": "2025-01-31",
+"words": 5617,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b95dc0ce76ad877a02d9c_20250214_mohnish_pabrais_session_with_cibs_at_university_of_cambridge_on_january_31_2025.pdf"
+},
+{
+"id": "P20250215",
+"title": "Interview at The Money Mindset (spoken)",
+"date": "2025-02-15",
+"words": 9190,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b966f6ff4f2bb45903d3a_20250421_mohnish_pabrais_interview_at_the_money_mindset_on_february_15_2025.pdf"
+},
+{
+"id": "P20250225",
+"title": "Interview at The Capital Compounders show (spoken)",
+"date": "2025-02-25",
+"words": 6844,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b964ff46c40af53e00077_20250314_mohnish_pabrais_interview_at_the_capital_compounders_show_on_february_25_2025.pdf"
+},
+{
+"id": "P20250327",
+"title": "Talk at My First Million podcast (spoken)",
+"date": "2025-03-27",
+"words": 14487,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b96c49160988294e59cbc_20250507_mohnish_pabrais_talk_at_my_first_million_podcast_on_march_27_2025.pdf"
+},
+{
+"id": "P20250415",
+"title": "Interview at The Investor's Podcast (spoken)",
+"date": "2025-04-15",
+"words": 5901,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b970b562b3c5748b93c9d_20260119_mohnish_pabrais_interview_at_the_investors_podcast_on_april_15_2025_final_v2.pdf"
+},
+{
+"id": "P20250422",
+"title": "Session with Ashoka Investment Club (spoken)",
+"date": "2025-04-22",
+"words": 6176,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b96e79b86b5bc60bdd825_20250514_mohnish_pabrais_session_with_ashoka_investment_club_on_april_22_2025_v2.pdf"
+},
+{
+"id": "P20250502",
+"title": "Sessions at UNO (May 2, 2025) and Columbia Business School (March 25, 2025) (spoken)",
+"date": "2025-05-02",
+"words": 13584,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b973f9b86b5bc60be0964_20250611_mohnish_pabrais_sessions_at_uno_on_may_2_2025_and_CBS_on_march_25_2025_v2.pdf"
+},
+{
+"id": "P20250610",
+"title": "Session with SumZero (spoken)",
+"date": "2025-06-10",
+"words": 5978,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b97667e7e01d646f392b2_20250630_mohnish_pabrais_session_with_sumzero_on_june_10_2025_final.pdf"
+},
+{
+"id": "P20250713",
+"title": "Session at The Diary of a CEO (spoken)",
+"date": "2025-07-13",
+"words": 10403,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/692510ecdceac1b5daadf5e6_20250917_mohnish_pabrais_session_at_the_diary_of_a_ceo_on_july_13_2025_v3.pdf"
+},
+{
+"id": "P20251014",
+"title": "Fireside chat with Ben Graham Centre (spoken)",
+"date": "2025-10-14",
+"words": 3594,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b97d20194d64a174ec787_20251201_mohnish_pabrais_fireside_chat_with_ben_graham_centre_-_on_oct_14_2025.pdf"
+},
+{
+"id": "P20251225",
+"title": "Q&A with Dakshana scholars at JNV Pune (spoken)",
+"date": "2025-12-25",
+"words": 10373,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b98b0abbd99399b2f8dc3_20260417_mohnish_pabrais_q_a_session_with_dakshana_scholars_at_jnv_pune_on_december_25_2025.pdf"
+},
+{
+"id": "P20251225a",
+"title": "Q&A with Dakshana scholars at JNV Bangalore Urban (spoken)",
+"date": "2025-12-25",
+"words": 7491,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b998610eb8eff9b561833_20260602_mohnish_pabrais_q_a_session_at_jnv_bangalore_urban_on_december_25_2025_yt_fb.pdf"
+},
+{
+"id": "P20251226",
+"title": "Q&A with Dakshana Valley (spoken)",
+"date": "2025-12-26",
+"words": 9584,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b97fe19d95af100e27ad8_20260417_mohnish_pabrais_q_a_session_with_dakshana_valley_on_26_dec_2025_final.pdf"
+}
+]
+},
+{
+"year": 2026,
+"memos": [
+{
+"id": "P20260316",
+"title": "Mental models for running startups and businesses, SXSW (spoken)",
+"date": "2026-03-16",
+"words": 6202,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b98dfcea0c9ccc2180c84_20260417_mental_models_for_running_startups_and_businesses_sxsw_2026_on_march_16_2026_v4.pdf"
+},
+{
+"id": "P20260323",
+"title": "Interview with The Investor's Podcast (spoken)",
+"date": "2026-03-23",
+"words": 6437,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b99a459907c751a93ecf7_20260603_mohnish_pabrais_interview_with_the_investors_podcast_on_march_23_2026_v2.pdf"
+},
+{
+"id": "P20260421",
+"title": "Session at Heilbrunn Center (spoken)",
+"date": "2026-04-21",
+"words": 4707,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b99597e7e01d646f4d746_20260528_mohnish_pabrais_session_at_heilbrunn_center_on_april_21_2026_v3.pdf"
+},
+{
+"id": "P20260501",
+"title": "Session with University of Nebraska Omaha (spoken)",
+"date": "2026-05-01",
+"words": 10617,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b991bd3823e4b88190b51_20260525_mohnish_pabrais_session_with_university_of_nebraska_omaha_on_may_1_2026_v3.pdf"
+},
+{
+"id": "P20260505",
+"title": "Interview with Shaan Puri at My First Million (spoken)",
+"date": "2026-05-05",
+"words": 12479,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b99cc74269ac63cfaf48d_20260625_mohnish_pabrais_interview_with_shaan_puri_at_my_first_million_on_may_5_2026_v3.pdf"
+},
+{
+"id": "P20260608",
+"title": "Interview with Knowledge Inside (spoken)",
+"date": "2026-06-08",
+"words": 7010,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a4b99f8ab930171ce01e0a7_20260626_mohnish_pabrais_interview_with_knowledge_inside_on_june_8_2026.pdf"
+},
+{
+"id": "P20260721",
+"title": "Interview with New Money (spoken)",
+"date": "2026-07-21",
+"words": 5734,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6a8fecf911c6f0666682170e_20260819%20Mohnish%20Pabrai%27s%20Interview%20with%20New%20Money%20on%20July%2021%2C%202026.pdf"
+},
+{
+"id": "P20260819",
+"title": "Interview with Knowledge Inside, episode 1 (spoken)",
+"date": "2026-08-19",
+"words": 8316,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6ac3f477dc28413ffe31abd4_20260930%20Mohnish%20Pabrai%27s%20Interview%20with%20Knowledge%20Inside%20on%20August%2019%2C%202026%20-%20Episode%201.pdf"
+},
+{
+"id": "P20260819a",
+"title": "Interview with Knowledge Inside, episode 2 (spoken)",
+"date": "2026-08-19",
+"words": 4374,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6acd21b422d3e4d4747783ee_20261007%20Mohnish%20Pabrai%27s%20Interview%20with%20Knowledge%20Inside%20on%20August%2019%2C%202026%20-%20Episode%202.pdf"
+},
+{
+"id": "P20260825",
+"title": "Session with Copenhagen Business School (spoken)",
+"date": "2026-08-25",
+"words": 6600,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6aa12b39b075dd148c1d96e7_20260903%20Mohnish%20Pabrai%27s%20Session%20with%20Copenhagen%20Business%20School%20on%20August%2025%2C%202026.pdf"
+},
+{
+"id": "P20260929",
+"title": "Interview with New Money podcast (spoken)",
+"date": "2026-09-29",
+"words": 8378,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6b1180b34339f702d8dd8c80_20261123%20Mohnish%20Pabrai%27s%20Interview%20with%20New%20Money%20podcast%20on%20September%2029%2C%202026.pdf"
+},
+{
+"id": "P20261022",
+"title": "Interview with CNBC TV18 (spoken)",
+"date": "2026-10-22",
+"words": 2146,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6aeb5d7d8b685c3cf44b223f_20261102%20Mohnish%20Pabrai%27s%20Interview%20with%20CNBC%20TV18%20on%20October%2022%2C%202026.pdf"
+},
+{
+"id": "P20261202",
+"title": "Interview with CNBC TV18 (spoken)",
+"date": "2026-12-02",
+"words": 3031,
+"src": "https://cdn.prod.website-files.com/691db7fda7023478951386c6/6b2147e8c7dec54f46a6a7dc_20261210%20Mohnish%20Pabrai%27s%20Interview%20with%20CNBC%20TV18%20on%20December%202%2C%202026.pdf"
+}
+]
+}
+],
+"totals": {
+"letters": 61,
+"words": 390848,
+"first": 2001,
+"last": 2026
+},
+"themes": [
+{
+"id": "buffett",
+"family": "person",
+"label": "Buffett as teacher",
+"say": "Buffett is the figure he names most. He says a Buffett biography gave him an \"aha\" moment.",
+"quotes": [
+{
+"letter": "P20241015",
+"text": "The genesis of all that was that when I read the Buffett biography, there was an \"aha\" moment."
+},
+{
+"letter": "P20260501",
+"text": "The Buffett biographies are good because they explain a lot of things about how he went through it."
+}
+],
+"n": 50,
+"mentions": 468,
+"bits": "0101010011111111010111111111111111101111111111001111111111101",
+"era": [
+[
+6,
+11
+],
+[
+6,
+8
+],
+[
+15,
+15
+],
+[
+11,
+14
+],
+[
+12,
+13
+]
+]
+},
+{
+"id": "munger",
+"family": "person",
+"label": "Munger and his lessons",
+"say": "He credits Munger for judgment and for saying no.",
+"quotes": [
+{
+"letter": "P20240320",
+"text": "One of the things I have always felt is that I had a lot of faith in Charlie's judgment."
+},
+{
+"letter": "P20240312",
+"text": "One of the things I learned from Warren and Charlie is to be extremely good at saying \"no.\""
+}
+],
+"n": 50,
+"mentions": 870,
+"bits": "0011110001011101010111111111111111111111111011101111111111111",
+"era": [
+[
+5,
+11
+],
+[
+5,
+8
+],
+[
+15,
+15
+],
+[
+12,
+14
+],
+[
+13,
+13
+]
+]
+},
+{
+"id": "asia",
+"family": "world",
+"label": "China, Japan, Korea and Turkey",
+"say": "He goes to look at companies in Turkey, Korea and Japan, and says why he looks there.",
+"quotes": [
+{
+"letter": "P20231121",
+"text": "If I were looking at companies in Japan, I would want to look at businesses whose fortunes and revenues were tied to exports outside Japan versus the domestic market."
+},
+{
+"letter": "P20250215",
+"text": "For example, six years ago, I started making trips to Turkey."
+},
+{
+"letter": "P20260819",
+"text": "It is going to be unlikely that, if I am looking at markets around the world that I am going to find that Korea is the best all the time."
+}
+],
+"n": 34,
+"mentions": 494,
+"bits": "0000000000011001010110111111010011111110111000001111111101110",
+"era": [
+[
+0,
+11
+],
+[
+4,
+8
+],
+[
+11,
+15
+],
+[
+8,
+14
+],
+[
+11,
+13
+]
+]
+},
+{
+"id": "india",
+"family": "world",
+"label": "India",
+"say": "India is both his home market and the place his charity works.",
+"quotes": [
+{
+"letter": "P20261022",
+"text": "In the past, we have had 40% to 50% of our portfolio in India at times."
+},
+{
+"letter": "P20261022",
+"text": "One of the big positives for India is its tremendous entrepreneurial energy, tremendous management prowess, a great market, and great export prospects."
+}
+],
+"n": 34,
+"mentions": 371,
+"bits": "0000100000011011111110101101110010001011111111110110110010010",
+"era": [
+[
+1,
+11
+],
+[
+7,
+8
+],
+[
+9,
+15
+],
+[
+11,
+14
+],
+[
+6,
+13
+]
+]
+},
+{
+"id": "price",
+"family": "mkt",
+"label": "Price paid decides the result",
+"say": "What matters is the gap between price and value. Cheap markets draw him in.",
+"quotes": [
+{
+"letter": "P20260825",
+"text": "In 2018, I had noticed that the Turkish stock market was screening ultra-cheap."
+},
+{
+"letter": "P20250131",
+"text": "Whether the market goes up or down or flat, these businesses eventually will do as well or poorly in terms of returns as the underlying business does and these are undervalued bets."
+}
+],
+"n": 29,
+"mentions": 143,
+"bits": "0000000000011001010110000111010001111111111100001001110101101",
+"era": [
+[
+0,
+11
+],
+[
+4,
+8
+],
+[
+7,
+15
+],
+[
+10,
+14
+],
+[
+8,
+13
+]
+]
+},
+{
+"id": "compound",
+"family": "time",
+"label": "Compounding",
+"say": "He returns to compounding as the source of large results over many years.",
+"quotes": [
+{
+"letter": "P20260608",
+"text": "I realize that once you understand compounding, you are going to make a lot of money."
+},
+{
+"letter": "P20241115",
+"text": "I started playing a game of compounding exactly 30 years ago and it worked spectacularly well, it is amazing."
+}
+],
+"n": 27,
+"mentions": 166,
+"bits": "0000000000000011101000000100111101001111110101100110010111110",
+"era": [
+[
+0,
+11
+],
+[
+4,
+8
+],
+[
+6,
+15
+],
+[
+9,
+14
+],
+[
+8,
+13
+]
+]
+},
+{
+"id": "giving",
+"family": "person",
+"label": "Dakshana and giving back",
+"say": "Dakshana, the charity he founded, comes up often. He talks about spending his wealth on it.",
+"quotes": [
+{
+"letter": "P20260608",
+"text": "As I am compounding, I need to increase the rate at which I give away."
+},
+{
+"letter": "P20250415",
+"text": "It is very clear to me when I meet them that their passions for Dakshana vastly exceed mine."
+},
+{
+"letter": "P20261202",
+"text": "One hundred percent of the Dakshana Foundation philosophy, including the concept of starting it and trying to die penniless, which I am trying to do, comes from Warren and Charlie, mostly from Warren."
+}
+],
+"n": 26,
+"mentions": 457,
+"bits": "0000000000001111111000111000101011001111000011110001010010001",
+"era": [
+[
+0,
+11
+],
+[
+7,
+8
+],
+[
+7,
+15
+],
+[
+8,
+14
+],
+[
+4,
+13
+]
+]
+},
+{
+"id": "ai",
+"family": "world",
+"label": "AI and technology",
+"say": "Recent talks take up AI. He says he holds none of it and doubts some of the claims made for it.",
+"quotes": [
+{
+"letter": "P20261022",
+"text": "We have no AI bets, for example, because we have gone to areas of the markets that people have no interest in, and we have found tremendous value there."
+},
+{
+"letter": "P20260505",
+"text": "The idea that Betsy in HR is going to fire up some AI software, develop her own software, and get rid of Workday or whatever else they are using in HR is just a pipe dream."
+}
+],
+"n": 23,
+"mentions": 108,
+"bits": "0000000000000001000100100011010001111110001100100001111101110",
+"era": [
+[
+0,
+11
+],
+[
+1,
+8
+],
+[
+6,
+15
+],
+[
+8,
+14
+],
+[
+8,
+13
+]
+]
+},
+{
+"id": "clone",
+"family": "learn",
+"label": "Cloning what works",
+"say": "He says openly that he copies methods that work, and that most people do not follow through.",
+"quotes": [
+{
+"letter": "P20251014",
+"text": "The reason I did a terrible job with cloning is that I overdosed on Ben Graham for the longest period, and I underdosed on Charlie Munger."
+}
+],
+"n": 22,
+"mentions": 154,
+"bits": "0000001000001000001111110010000001000110100111111011100000000",
+"era": [
+[
+1,
+11
+],
+[
+2,
+8
+],
+[
+7,
+15
+],
+[
+8,
+14
+],
+[
+4,
+13
+]
+]
+},
+{
+"id": "models",
+"family": "learn",
+"label": "Mental models and the latticework",
+"say": "He collects ideas from many fields as named models and uses them together.",
+"quotes": [
+{
+"letter": "P20251225",
+"text": "The most important thing I learned is the concept of mental models."
+},
+{
+"letter": "P20251225",
+"text": "And I understood that when you start overlaying different mental models, something very powerful happens."
+},
+{
+"letter": "P20020715",
+"text": "Since the future drivers of most businesses are a function of a myriad of factors, one needs to draw upon a wide array of mental models to try to build a picture of what factors really matter."
+}
+],
+"n": 20,
+"mentions": 189,
+"bits": "0011110000001100000100110000000000100000100111111011100000000",
+"era": [
+[
+4,
+11
+],
+[
+2,
+8
+],
+[
+3,
+15
+],
+[
+7,
+14
+],
+[
+4,
+13
+]
+]
+},
+{
+"id": "concentrate",
+"family": "bets",
+"label": "A few big bets, not many small ones",
+"say": "He holds few stocks and bets large when he is sure. He also says where he thinks his own sizing rule was wrong.",
+"quotes": [
+{
+"letter": "P20231113",
+"text": "If you were going to look at a portfolio of stocks, once you get past about ten stocks in a portfolio, there are diminishing returns."
+},
+{
+"letter": "P20231121",
+"text": "Ten stocks, or eight stocks is perfectly fine."
+},
+{
+"letter": "P20250131",
+"text": "All the billionaires you see around, only got there because they were concentrated."
+},
+{
+"letter": "P20231225",
+"text": "If I were to do another edition of the Dhandho Investor, I would take out the Kelly formula; the inclusion of the Kelly formula is a mistake."
+}
+],
+"n": 18,
+"mentions": 85,
+"bits": "0000000000011000010001100101000000110110111000000101100001000",
+"era": [
+[
+0,
+11
+],
+[
+3,
+8
+],
+[
+4,
+15
+],
+[
+7,
+14
+],
+[
+4,
+13
+]
+]
+},
+{
+"id": "family",
+"family": "person",
+"label": "Parents, wife and children",
+"say": "He talks about his parents, a bankruptcy in his childhood, and his wife.",
+"quotes": [
+{
+"letter": "P20231201",
+"text": "Many years back, when I was 10 or 11 years old, my father had gone bankrupt."
+},
+{
+"letter": "P20231201",
+"text": "That is the path I wanted because I was trying to run away from the turbulence that I had seen with my parents."
+},
+{
+"letter": "P20260505",
+"text": "My dad used to say that to have a great life, you need one good wife and one good friend."
+}
+],
+"n": 17,
+"mentions": 106,
+"bits": "0000000000110111000000000111000000001010000110000001110010001",
+"era": [
+[
+1,
+11
+],
+[
+4,
+8
+],
+[
+3,
+15
+],
+[
+4,
+14
+],
+[
+5,
+13
+]
+]
+},
+{
+"id": "leverage",
+"family": "avoid",
+"label": "Leverage: debt in a business or a life",
+"say": "Debt is the risk he names most. He wants businesses with none, and says it is where his own worst losses came from.",
+"quotes": [
+{
+"letter": "P20260608",
+"text": "The most important thing when you are trying to make an investment is to make investments in companies that have zero leverage."
+},
+{
+"letter": "P20260819",
+"text": "When I look at the checklist, the single biggest reason businesses fail is leverage."
+},
+{
+"letter": "P20240503",
+"text": "One of the hallmarks of a great business is high returns on equity with no use of leverage."
+},
+{
+"letter": "P20231225",
+"text": "If I look back at the mistakes, probably the biggest area that I have had trouble within the past has been leverage."
+}
+],
+"n": 15,
+"mentions": 68,
+"bits": "0000010000000100010000000010000100011010011000000001110100100",
+"era": [
+[
+1,
+11
+],
+[
+2,
+8
+],
+[
+2,
+15
+],
+[
+5,
+14
+],
+[
+5,
+13
+]
+]
+},
+{
+"id": "moat",
+"family": "biz",
+"label": "The moat around a business",
+"say": "He looks for a lasting edge, such as a brand, and checks whether it is getting wider or narrower.",
+"quotes": [
+{
+"letter": "P20231121",
+"text": "Ideally, we would have a business where the moat is incredible, and overlaid on top of the moat is great management."
+},
+{
+"letter": "P20260929",
+"text": "The second reason things do not work is some sort of misunderstanding of the moat."
+},
+{
+"letter": "P20240130",
+"text": "It took me a while to understand that, but 20 or 30 years from now, I would expect the moat of Ferrari to be wider and deeper than it is today."
+}
+],
+"n": 12,
+"mentions": 65,
+"bits": "0000000000001000000100000000000000000001110100000001111100100",
+"era": [
+[
+0,
+11
+],
+[
+1,
+8
+],
+[
+1,
+15
+],
+[
+4,
+14
+],
+[
+6,
+13
+]
+]
+},
+{
+"id": "intrinsic",
+"family": "biz",
+"label": "Intrinsic value and free cash flow",
+"say": "He values a business by the cash it will produce, then compares that with the price.",
+"quotes": [
+{
+"letter": "P20240503",
+"text": "That is the intrinsic value of a business discounted to present value by some reasonable interest rate."
+},
+{
+"letter": "P20240401",
+"text": "You are selling based on market value, but the intrinsic value may be much different than that."
+},
+{
+"letter": "P20260501",
+"text": "The intrinsic value question requires us to stay within the circle of competence."
+}
+],
+"n": 12,
+"mentions": 76,
+"bits": "0011000001000000010000100110000001010001100000000001000000000",
+"era": [
+[
+3,
+11
+],
+[
+1,
+8
+],
+[
+4,
+15
+],
+[
+3,
+14
+],
+[
+1,
+13
+]
+]
+},
+{
+"id": "friends",
+"family": "person",
+"label": "Friends and peers: Spier, Li Lu, Akre",
+"say": "He names friends and fellow investors as teachers.",
+"quotes": [
+{
+"letter": "P20231225",
+"text": "The one big learning that I got from Nick Sleep is that when you identify and have ownership of a great business, or partial ownership of a great business, you are done."
+},
+{
+"letter": "P20260608",
+"text": "I asked my best friend, Guy Spier, if he wanted to be a co-bidder with me, because you can take 7 people to lunch."
+}
+],
+"n": 12,
+"mentions": 45,
+"bits": "0000000000001000010000000100000000010111010000000001010001100",
+"era": [
+[
+0,
+11
+],
+[
+2,
+8
+],
+[
+1,
+15
+],
+[
+5,
+14
+],
+[
+4,
+13
+]
+]
+},
+{
+"id": "nobrainer",
+"family": "bets",
+"label": "Wait for the no-brainer; the rest goes in the too-hard pile",
+"say": "Most ideas go into a too-hard pile. He acts only on the few that look obvious.",
+"quotes": [
+{
+"letter": "P20260505",
+"text": "A large number of those businesses, something like 90 or 95% or 98% of them, should go into the too-hard pile."
+},
+{
+"letter": "P20260721",
+"text": "The too-hard pile should be aggressively used because that is when you are being true to yourself."
+},
+{
+"letter": "P20231225",
+"text": "We can just stick to where it appears more of a no-brainer to me, and we see this play out."
+}
+],
+"n": 11,
+"mentions": 68,
+"bits": "0000010000000000000010000100000000001011111000000000101000000",
+"era": [
+[
+1,
+11
+],
+[
+0,
+8
+],
+[
+2,
+15
+],
+[
+6,
+14
+],
+[
+2,
+13
+]
+]
+},
+{
+"id": "compet",
+"family": "bets",
+"label": "Stay inside your circle of competence",
+"say": "He asks whether he understands the business well enough to value it, and passes if not.",
+"quotes": [
+{
+"letter": "P20260501",
+"text": "If we do not have clarity on what the asset is worth, we are not within our circle of competence."
+},
+{
+"letter": "P20260721",
+"text": "You have to have the discipline to know when you are within your circle of competence."
+},
+{
+"letter": "P20240130",
+"text": "A lot of these rabbit holes are not even in your circle of competence."
+}
+],
+"n": 11,
+"mentions": 71,
+"bits": "0000000000001000000100100010000000000010110000000011100000100",
+"era": [
+[
+0,
+11
+],
+[
+1,
+8
+],
+[
+3,
+15
+],
+[
+3,
+14
+],
+[
+4,
+13
+]
+]
+},
+{
+"id": "longterm",
+"family": "time",
+"label": "The long term and holding for years",
+"say": "Small choices made early and held for years add up.",
+"quotes": [
+{
+"letter": "P20260819",
+"text": "Small changes done early in life have huge impacts long term without having to give up anything."
+}
+],
+"n": 11,
+"mentions": 48,
+"bits": "0000000000000000000000000011010100100100010000000001100100100",
+"era": [
+[
+0,
+11
+],
+[
+0,
+8
+],
+[
+4,
+15
+],
+[
+3,
+14
+],
+[
+4,
+13
+]
+]
+},
+{
+"id": "owner",
+"family": "biz",
+"label": "Owner-operators and who allocates the capital",
+"say": "He prefers people who run the business and are good at deciding where its cash goes.",
+"quotes": [
+{
+"letter": "P20260819",
+"text": "What I did not know when I invested was that the people running the business were good capital allocators."
+},
+{
+"letter": "P20260505",
+"text": "Now it is run by a great operator and a pretty good capital allocator."
+}
+],
+"n": 10,
+"mentions": 38,
+"bits": "0000000000001000000000000100010000110000001000000001100001100",
+"era": [
+[
+0,
+11
+],
+[
+1,
+8
+],
+[
+2,
+15
+],
+[
+3,
+14
+],
+[
+4,
+13
+]
+]
+},
+{
+"id": "honest",
+"family": "biz",
+"label": "Honest management and integrity",
+"say": "He treats the honesty of the people running a company as a condition, not a plus.",
+"quotes": [
+{
+"letter": "P20260721",
+"text": "I would say that integrity of management, honesty of management, capability of management are non-negotiable."
+},
+{
+"letter": "P20260721",
+"text": "These have to be high-integrity people who have high capability."
+},
+{
+"letter": "P20260316",
+"text": "When hiring, the important variables are: high integrity, high intelligence, and high energy."
+}
+],
+"n": 10,
+"mentions": 39,
+"bits": "0000000000000010001000001000000001000010000100010000101000100",
+"era": [
+[
+0,
+11
+],
+[
+2,
+8
+],
+[
+2,
+15
+],
+[
+3,
+14
+],
+[
+3,
+13
+]
+]
+},
+{
+"id": "humor",
+"family": "person",
+"label": "Jokes and a light touch",
+"say": "A light touch: he tells stories against himself and about his friends.",
+"quotes": [
+{
+"letter": "P20250327",
+"text": "What happened later, which was funny, is that in 2009 I became friends with Charlie and then I started playing bridge with him."
+}
+],
+"n": 9,
+"mentions": 47,
+"bits": "0000000000000000010010010110000000000110000000000000100100000",
+"era": [
+[
+0,
+11
+],
+[
+1,
+8
+],
+[
+4,
+15
+],
+[
+2,
+14
+],
+[
+2,
+13
+]
+]
+},
+{
+"id": "index",
+"family": "avoid",
+"label": "For most people, an index fund",
+"say": "For people who will not study businesses, he says to buy a low-cost index fund.",
+"quotes": [
+{
+"letter": "P20260505",
+"text": "I am saying that you can take the approach of buying an index fund and be ahead of 90+% of the crowd."
+},
+{
+"letter": "P20250215",
+"text": "You buy a low-cost broad index fund and your dollar cost average into it or rupee cost average with the SIP every month, put some savings in, and you do not worry about the markets going up and down."
+}
+],
+"n": 7,
+"mentions": 22,
+"bits": "0000000000000000000000000110000000000000000000000100110010100",
+"era": [
+[
+0,
+11
+],
+[
+0,
+8
+],
+[
+2,
+15
+],
+[
+0,
+14
+],
+[
+5,
+13
+]
+]
+},
+{
+"id": "checklist",
+"family": "learn",
+"label": "The checklist, borrowed from aviation and medicine",
+"say": "He keeps a checklist of questions drawn from past failures, an idea he took from aviation.",
+"quotes": [
+{
+"letter": "P20260608",
+"text": "To give you a little bit of background, my checklist came from the aviation industry."
+},
+{
+"letter": "P20250502",
+"text": "When I studied the checklist, the number one reason for business failure is debt."
+},
+{
+"letter": "P20260929",
+"text": "Almost all the questions on the checklist did not come from being created in a vacuum."
+}
+],
+"n": 7,
+"mentions": 53,
+"bits": "0000000000000000000000000001000000000000010000000011010100100",
+"era": [
+[
+0,
+11
+],
+[
+0,
+8
+],
+[
+1,
+15
+],
+[
+1,
+14
+],
+[
+5,
+13
+]
+]
+},
+{
+"id": "mrmarket",
+"family": "mkt",
+"label": "Mr. Market and the auction",
+"say": "He describes the market as an auction that swings too far both ways, and says to use it.",
+"quotes": [
+{
+"letter": "P20231113",
+"text": "Auction-driven markets have this peculiar characteristic that they can swing extremely in both directions."
+},
+{
+"letter": "P20240404",
+"text": "In auction-driven markets, you repeatedly run into companies emerging from bankruptcy."
+}
+],
+"n": 7,
+"mentions": 29,
+"bits": "1000000000010000000000000111000000000000010000000001000000000",
+"era": [
+[
+1,
+11
+],
+[
+1,
+8
+],
+[
+3,
+15
+],
+[
+1,
+14
+],
+[
+1,
+13
+]
+]
+},
+{
+"id": "bubble",
+"family": "mkt",
+"label": "Bubbles and hype",
+"say": "He recalls seeing a bubble in 1999 and 2000 and staying out of it.",
+"quotes": [
+{
+"letter": "P20240612",
+"text": "I could see that we were in a very big bubble in early 2000, and late 99."
+},
+{
+"letter": "P20240401",
+"text": "I could see what was going to happen maybe three months ahead of what others could see, and I completely sidestepped the bubble and did well."
+}
+],
+"n": 7,
+"mentions": 32,
+"bits": "0000000000000000000001010110000000010000000000000000110000000",
+"era": [
+[
+0,
+11
+],
+[
+0,
+8
+],
+[
+4,
+15
+],
+[
+1,
+14
+],
+[
+2,
+13
+]
+]
+},
+{
+"id": "patience",
+"family": "time",
+"label": "Patience and doing nothing",
+"say": "Long stretches of waiting, then quick action when a good bet appears.",
+"quotes": [
+{
+"letter": "P20250131",
+"text": "Those are the important things; extreme patience coupled with extreme simplicity."
+},
+{
+"letter": "P20260505",
+"text": "The investing game is interesting because you need extreme patience with extreme decisiveness."
+},
+{
+"letter": "P20240404",
+"text": "We just need to be patient and wait for the times when something weird is causing a mispricing."
+}
+],
+"n": 7,
+"mentions": 36,
+"bits": "0000010000000000000000100100000000110000000000000000101000000",
+"era": [
+[
+1,
+11
+],
+[
+0,
+8
+],
+[
+2,
+15
+],
+[
+2,
+14
+],
+[
+2,
+13
+]
+]
+},
+{
+"id": "heads",
+"family": "bets",
+"label": "Heads I win, tails I do not lose much",
+"say": "A phrase he repeats: look for bets where the upside is large and the loss is small.",
+"quotes": [
+{
+"letter": "P20240503",
+"text": "\"Heads I win, tails I do not lose much,\" is the cornerstone of investing."
+},
+{
+"letter": "P20260501",
+"text": "We want to focus on situations where there is upside without downside."
+},
+{
+"letter": "P20260316",
+"text": "Whenever we are embarking on business ventures, Model 4 for me has always been the bedrock: Heads I win, tails, I do not lose much."
+}
+],
+"n": 6,
+"mentions": 17,
+"bits": "0000000000000000000000000010000000000000000100001001011000000",
+"era": [
+[
+0,
+11
+],
+[
+0,
+8
+],
+[
+1,
+15
+],
+[
+1,
+14
+],
+[
+4,
+13
+]
+]
+},
+{
+"id": "simple",
+"family": "biz",
+"label": "Simple businesses he can understand",
+"say": "A thesis he can state simply is one he can hold when the price drops.",
+"quotes": [
+{
+"letter": "P20250131",
+"text": "It is very important to be very patient, and it is very important to have extreme simplicity."
+},
+{
+"letter": "P20240612",
+"text": "It is hard enough to just figure out what one simple business is going to do long term."
+},
+{
+"letter": "P20250131",
+"text": "If you do not have extreme clarity and extreme simplicity in your thesis, then when the stock drops 50%, which a lot of stocks will drop 50% after you buy them, you will not have the patience to hold it because you will start second guessing all kinds of things."
+}
+],
+"n": 6,
+"mentions": 23,
+"bits": "0000000000000000010000100001000000010000000110000000000000000",
+"era": [
+[
+0,
+11
+],
+[
+1,
+8
+],
+[
+2,
+15
+],
+[
+3,
+14
+],
+[
+0,
+13
+]
+]
+},
+{
+"id": "fraud",
+"family": "avoid",
+"label": "Fraud and the chance of being fooled",
+"say": "He expects to be fooled sometimes, and prefers markets where the books can be trusted.",
+"quotes": [
+{
+"letter": "P20231225",
+"text": "I can almost assume in the US that if I lose money, it will not be because of fraud."
+},
+{
+"letter": "P20250422",
+"text": "The reality with this business is that anytime you enter the investing business, you are going to make a lot of mistakes, value traps, frauds; all part of the landscape."
+}
+],
+"n": 6,
+"mentions": 25,
+"bits": "0000000000100001010000000000000000001000100000000000000001000",
+"era": [
+[
+1,
+11
+],
+[
+2,
+8
+],
+[
+0,
+15
+],
+[
+2,
+14
+],
+[
+1,
+13
+]
+]
+},
+{
+"id": "read",
+"family": "learn",
+"label": "Reading, curiosity and learning from others",
+"say": "He learns by reading lives and letters of people who did it well.",
+"quotes": [
+{
+"letter": "P20251225",
+"text": "It is usually autobiographies or biographies about these individuals."
+}
+],
+"n": 6,
+"mentions": 25,
+"bits": "0000000000001000000000010000000100000000000001000001100000000",
+"era": [
+[
+0,
+11
+],
+[
+1,
+8
+],
+[
+2,
+15
+],
+[
+1,
+14
+],
+[
+2,
+13
+]
+]
+},
+{
+"id": "lowrisk",
+"family": "bets",
+"label": "Low risk, high return, and the gap between risk and uncertainty",
+"say": "He separates risk from uncertainty. A business can be hard to predict and still be safe to own.",
+"quotes": [
+{
+"letter": "P20260501",
+"text": "In the next model, the formula is that we have low risk in combination with high uncertainty."
+},
+{
+"letter": "P20250121",
+"text": "If you have comfort with uncertainty, a combination of high uncertainty with low risk is likely to give you a great reward if you are patient."
+},
+{
+"letter": "P20250121",
+"text": "I have talked about this several times and risk and uncertainty are two separate things, and a lot of investors get confused between the two."
+}
+],
+"n": 5,
+"mentions": 27,
+"bits": "0000000000000000000000000100000000100010000000000001000000100",
+"era": [
+[
+0,
+11
+],
+[
+0,
+8
+],
+[
+1,
+15
+],
+[
+2,
+14
+],
+[
+2,
+13
+]
+]
+},
+{
+"id": "macro",
+"family": "avoid",
+"label": "Forecasts and macro calls",
+"say": "He sets aside views on the economy and looks at the single business.",
+"quotes": [
+{
+"letter": "P20250502",
+"text": "For most investments that we would make, the micro would trump the macro."
+},
+{
+"letter": "P20240612",
+"text": "When you start overlaying, macro and CPI and interest rates and all that, it is just going to, for the most part, lead you astray."
+}
+],
+"n": 5,
+"mentions": 26,
+"bits": "0000000000000000000000100000010000100000010000000100000000000",
+"era": [
+[
+0,
+11
+],
+[
+0,
+8
+],
+[
+2,
+15
+],
+[
+2,
+14
+],
+[
+1,
+13
+]
+]
+},
+{
+"id": "special",
+"family": "biz",
+"label": "Special situations: spin-offs, turnarounds, distress",
+"say": "He likes odd corners of the market where few people look, and says so plainly.",
+"quotes": [
+{
+"letter": "P20250131",
+"text": "Almost the entire portfolio was anomalies; special situations and things."
+}
+],
+"n": 4,
+"mentions": 12,
+"bits": "0000001000000000000000000000000000110000000000000001000000000",
+"era": [
+[
+1,
+11
+],
+[
+0,
+8
+],
+[
+0,
+15
+],
+[
+2,
+14
+],
+[
+1,
+13
+]
+]
+},
+{
+"id": "spirit",
+"family": "person",
+"label": "Karma, yoga and the inner life",
+"say": "In talks to students he draws on the Bhagavad Gita and the idea of the karma yogi.",
+"quotes": [
+{
+"letter": "P20251226",
+"text": "So, Karma Yogi is a concept that comes from the Bhagavad Gita."
+}
+],
+"n": 4,
+"mentions": 48,
+"bits": "0000000000000000001000000000000000000000000001110000000000000",
+"era": [
+[
+0,
+11
+],
+[
+1,
+8
+],
+[
+0,
+15
+],
+[
+3,
+14
+],
+[
+0,
+13
+]
+]
+},
+{
+"id": "fees",
+"family": "avoid",
+"label": "Fees and how funds are paid",
+"say": "He admires fund structures with no management fee and criticises the usual ones.",
+"quotes": [
+{
+"letter": "P20240404",
+"text": "I love the Buffett partnerships where he did not charge management fees."
+}
+],
+"n": 3,
+"mentions": 19,
+"bits": "0000000000000000000000000100000000000000100010000000000000000",
+"era": [
+[
+0,
+11
+],
+[
+0,
+8
+],
+[
+1,
+15
+],
+[
+2,
+14
+],
+[
+0,
+13
+]
+]
+},
+{
+"id": "mistake",
+"family": "person",
+"label": "His own mistakes",
+"say": "He names his own errors, most often selling good businesses too early and overdoing one teacher's advice.",
+"quotes": [
+{
+"letter": "P20260819",
+"text": "But the biggest mistake I made was that I overdosed on Ben Graham, and underdosed on Charlie Munger."
+},
+{
+"letter": "P20250713",
+"text": "The biggest mistakes I have made are the ones that I sold and I should not have; when I should have circled the wagons, but I did not."
+},
+{
+"letter": "P20231225",
+"text": "I regret a lot of sales that I made of good businesses because they looked at what I considered overvalued, and it turned out I was wrong."
+}
+],
+"n": 3,
+"mentions": 14,
+"bits": "0000000000000000010000000000010000000000000100000000000000000",
+"era": [
+[
+0,
+11
+],
+[
+1,
+8
+],
+[
+1,
+15
+],
+[
+1,
+14
+],
+[
+0,
+13
+]
+]
+},
+{
+"id": "short",
+"family": "avoid",
+"label": "Shorting is a bad bet",
+"say": "In a 2003 article he argued that betting against a stock has poor odds, because the loss has no ceiling.",
+"quotes": [
+{
+"letter": "P20030813",
+"text": "When you look carefully at the economics of shorting, it makes no sense to take the bet."
+},
+{
+"letter": "P20030813",
+"text": "Once you short a stock, there is no way to predict when the price will fall."
+}
+],
+"n": 1,
+"mentions": 8,
+"bits": "0000000001000000000000000000000000000000000000000000000000000",
+"era": [
+[
+1,
+11
+],
+[
+0,
+8
+],
+[
+0,
+15
+],
+[
+0,
+14
+],
+[
+0,
+13
+]
+]
+}
+]
+}

@@ -508,6 +508,22 @@
         "121 checked quotations"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "id": "pabrai-talks",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "pabrai-talks.html",
+      "title": "What Mohnish Pabrai Kept Coming Back To",
+      "subtitle": "The ideas that recur across talks, interviews and articles",
+      "summary": "His own words from public talks, interviews and short articles, counted for the ideas that return: few bets, no debt, a checklist and learning by copying. His fund letters are private and were not read.",
+      "facts": [
+        "61 documents, 2001 to 2026",
+        "38 ideas",
+        "88 checked quotations"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }

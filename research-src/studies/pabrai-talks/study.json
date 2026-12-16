@@ -1,0 +1,217 @@
+{
+ "slug": "pabrai-talks",
+ "person": "Mohnish Pabrai",
+ "doc": [
+  "talk or article",
+  "talks and articles"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/pabrai-talks",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2001–04",
+   2001,
+   2005
+  ],
+  [
+   "2023",
+   2023,
+   2024
+  ],
+  [
+   "2024",
+   2024,
+   2025
+  ],
+  [
+   "2025",
+   2025,
+   2026
+  ],
+  [
+   "2026",
+   2026,
+   2027
+  ]
+ ],
+ "kicker": "A visual guide to the talks, interviews and articles",
+ "title": "What Mohnish Pabrai kept coming back to",
+ "byline": "in talks, interviews and articles",
+ "hero": "Mohnish Pabrai is the managing partner of Pabrai Investment Funds. Most of what is public from him is spoken: talks to students, investor clubs and podcast hosts, and he posts the transcripts on his own site. We read {N} of them, {first} to {last}, plus a few short articles he wrote in 2001 to 2004, and marked which ideas each one returns to. Only his own words are counted: every question and every other speaker was removed, and each one is by him alone, not co-signed. Most of the pages are speech, so they read like speech. His fund letters go only to his partners; they are private and were not read.",
+ "source_url": "https://www.chaiwithpabrai.com/transcripts",
+ "source_btn": "Read the transcripts on Chai with Pabrai",
+ "thesis": "He looks for bets where the loss is small and the gain is large, then waits. He also names his own mistakes.",
+ "lede": "Across talks to students, investor clubs and podcasts, he keeps returning to the same things: a few concentrated bets, no debt, a checklist built from past failures, and learning by copying people who did it well.",
+ "tiles": [
+  [
+   "{N}",
+   "Talks, interviews and articles read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words by him, roughly four novels"
+  ],
+  [
+   "{n:buffett} of {N}",
+   "Documents that bring in Buffett"
+  ],
+  [
+   "{n:clone} of {N}",
+   "Documents that talk about cloning what works"
+  ],
+  [
+   "{n:giving} of {N}",
+   "Documents that mention Dakshana or giving"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The 2001 to 2004 articles are short, about 1,000 words each, and the talks run 3,000 to 17,000 words. An idea has less room to appear in an article, so compare the early period with that in mind. There are no documents between 2005 and 2022.",
+ "vs": {
+  "title": "Rules he runs against the usual habits",
+  "explain": "Much of what he says is a description of common habits, followed by what he does instead.",
+  "left": "The usual habit",
+  "right": "What he says",
+  "rows": [
+   [
+    "Spread money across many names to feel safe.",
+    "concentrate:0"
+   ],
+   [
+    "Borrow to lift returns.",
+    "leverage:0"
+   ],
+   [
+    "Form a view on the economy first.",
+    "macro:0"
+   ],
+   [
+    "Chase the newest theme.",
+    "ai:0"
+   ]
+  ],
+  "take": "{q:heads:0}"
+ },
+ "rules": {
+  "title": "Five things he rules out",
+  "items": [
+   [
+    "Debt in a business",
+    "leverage:1"
+   ],
+   [
+    "Betting against a stock",
+    "short:0"
+   ],
+   [
+    "Macro calls",
+    "macro:0"
+   ],
+   [
+    "A thesis too tangled to hold",
+    "simple:2"
+   ],
+   [
+    "Management he cannot trust",
+    "honest:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the talks",
+  "explain": "These are investing talks, but many of the answers are about people: who he learned from, his parents, his charity and what he got wrong.",
+  "family": "person",
+  "extra": [
+   "read"
+  ]
+ },
+ "adds": {
+  "title": "What the talks add up to",
+  "explain": "Sorted by how each idea behaves across the {N} documents.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Buffett and Munger as his teachers",
+     "Look for little downside and large upside",
+     "Learn from people who already did it well"
+    ]
+   },
+   {
+    "title": "Louder in recent talks",
+    "items": [
+     "Countries such as Turkey, Korea and Japan",
+     "AI and technology questions from hosts",
+     "The investing checklist"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "From short stock columns in 2001 to 2004 to long talks to students and podcasts in 2023 to 2026",
+     "More on India, giving and his charity"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:heads:2}"
+ },
+ "source": {
+  "title": "Read and hear them yourself",
+  "para": "This page shows the pattern. The transcripts are of speech and may contain transcription slips, so check any line against the recording before you rely on it. He posts them free on his own site.",
+  "buttons": [
+   [
+    "Transcripts, talks and interviews",
+    "https://www.chaiwithpabrai.com/transcripts"
+   ],
+   [
+    "His articles",
+    "https://www.chaiwithpabrai.com/articles"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} documents, {first} to {last}, about {wordsk},000 words: 50 transcripts of public talks, Q&A sessions and interviews posted on chaiwithpabrai.com (marked as spoken, and they are speech, so they may contain transcription slips), and 11 short articles he wrote in 2001 to 2004 that he posts on the same site. All are free to read."
+  ],
+  [
+   "How the transcripts were cut.",
+   "Only the turns labelled as his were kept. Every question, host introduction and audience remark was removed. Interviews where a host asks and he answers are therefore a fraction of the full page. Where an unlabelled question sat inside his turn it may have stayed in. One file covers two sessions (Omaha and Columbia, 2025) and is dated by the first."
+  ],
+  [
+   "Dates.",
+   "Each talk takes the date of the event named in its title, not the date the transcript was posted. Articles take the date printed on them; the ones printed only with a month, such as 'November 2001 issue', are set to the 15th of that month."
+  ],
+  [
+   "What was left out.",
+   "His fund letters go only to his partners, they are private and were not read. His books were not used. Sixteen articles on the site without a printed date were left out so that no date is guessed. One article file had no readable text. Pages with a host's notice against copying, and anything behind a login, were skipped. No OCR was used."
+  ],
+  [
+   "Not counted twice.",
+   "Two of the Knowledge Inside episodes and two New Money interviews are separate sessions on the site, so each counts once. Some talks with the Dakshana students use a line of Hindi, which does not affect the counts."
+  ],
+  [
+   "Counts.",
+   "An idea counts for a document when its key words appear at least twice. That is a keyword screen, not a reading of every line. Quotations are his own sentences, checked against the text; lines where he retells Buffett, Munger or others were not used."
+  ]
+ ],
+ "affiliation": "Mohnish Pabrai or Pabrai Investment Funds",
+ "owner": "the transcripts and articles are © Mohnish Pabrai",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Mohnish Pabrai Kept Coming Back To",
+  "subtitle": "The ideas that recur across talks, interviews and articles",
+  "summary": "His own words from public talks, interviews and short articles, counted for the ideas that return: few bets, no debt, a checklist and learning by copying. His fund letters are private and were not read.",
+  "facts": [
+   "61 documents, 2001 to 2026",
+   "38 ideas",
+   "88 checked quotations"
+  ]
+ }
+}
