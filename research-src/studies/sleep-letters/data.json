@@ -1,0 +1,2215 @@
+{
+"families": [
+{
+"id": "biz",
+"label": "Businesses worth owning",
+"color": "--c-ride"
+},
+{
+"id": "price",
+"label": "Price and value",
+"color": "--c-right"
+},
+{
+"id": "port",
+"label": "Running the portfolio",
+"color": "--c-stk"
+},
+{
+"id": "fund",
+"label": "The partnership and its partners",
+"color": "--c-size"
+},
+{
+"id": "mind",
+"label": "Habits of mind",
+"color": "--c-old"
+},
+{
+"id": "person",
+"label": "The person in the letters",
+"color": "--c-feel"
+},
+{
+"id": "world",
+"label": "Places and events",
+"color": "--c-world"
+}
+],
+"eras": [
+{
+"label": "2002–03"
+},
+{
+"label": "2004–05"
+},
+{
+"label": "2006–07"
+},
+{
+"label": "2008–09"
+},
+{
+"label": "2010–11"
+},
+{
+"label": "2012–13"
+}
+],
+"min": 2,
+"letters": [
+{
+"id": "S20020118",
+"year": 2002,
+"title": "Letter to Partners, January 2002"
+},
+{
+"id": "S20020630",
+"year": 2002,
+"title": "Interim Report, June 2002"
+},
+{
+"id": "S20021231",
+"year": 2002,
+"title": "Year End Report, December 2002"
+},
+{
+"id": "S20030630",
+"year": 2003,
+"title": "Interim Report, June 2003"
+},
+{
+"id": "S20031231",
+"year": 2003,
+"title": "Annual Letter, December 2003"
+},
+{
+"id": "S20040630",
+"year": 2004,
+"title": "Interim Letter, June 2004"
+},
+{
+"id": "S20041231",
+"year": 2004,
+"title": "Annual Letter, December 2004"
+},
+{
+"id": "S20050630",
+"year": 2005,
+"title": "Interim Letter, June 2005"
+},
+{
+"id": "S20051231",
+"year": 2005,
+"title": "Annual Letter, December 2005"
+},
+{
+"id": "S20060630",
+"year": 2006,
+"title": "Interim Letter, June 2006"
+},
+{
+"id": "S20061231",
+"year": 2006,
+"title": "Annual Letter, December 2006"
+},
+{
+"id": "S20070630",
+"year": 2007,
+"title": "Interim Letter, June 2007"
+},
+{
+"id": "S20071231",
+"year": 2007,
+"title": "Annual Letter, December 2007"
+},
+{
+"id": "S20080630",
+"year": 2008,
+"title": "Interim Letter, June 2008"
+},
+{
+"id": "S20081231",
+"year": 2008,
+"title": "Annual Letter, December 2008"
+},
+{
+"id": "S20090630",
+"year": 2009,
+"title": "Interim Letter, June 2009"
+},
+{
+"id": "S20091231",
+"year": 2009,
+"title": "Annual Letter, December 2009"
+},
+{
+"id": "S20100630",
+"year": 2010,
+"title": "Interim Letter, June 2010"
+},
+{
+"id": "S20101231",
+"year": 2010,
+"title": "Annual Letter, December 2010"
+},
+{
+"id": "S20110630",
+"year": 2011,
+"title": "Interim Letter, June 2011"
+},
+{
+"id": "S20111231",
+"year": 2011,
+"title": "Annual Letter, December 2011"
+},
+{
+"id": "S20120630",
+"year": 2012,
+"title": "Interim Letter, June 2012"
+},
+{
+"id": "S20121231",
+"year": 2012,
+"title": "Annual Letter, December 2012"
+},
+{
+"id": "S20130630",
+"year": 2013,
+"title": "Interim Letter, June 2013"
+},
+{
+"id": "S20131231",
+"year": 2013,
+"title": "Annual Letter, December 2013"
+}
+],
+"years": [
+{
+"year": 2002,
+"memos": [
+{
+"id": "S20020118",
+"title": "Letter to Partners, January 2002",
+"date": "2002-01-18",
+"words": 1905,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20020630",
+"title": "Interim Report, June 2002",
+"date": "2002-06-30",
+"words": 3233,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20021231",
+"title": "Year End Report, December 2002",
+"date": "2002-12-31",
+"words": 3493,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+},
+{
+"year": 2003,
+"memos": [
+{
+"id": "S20030630",
+"title": "Interim Report, June 2003",
+"date": "2003-06-30",
+"words": 3487,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20031231",
+"title": "Annual Letter, December 2003",
+"date": "2003-12-31",
+"words": 4020,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+},
+{
+"year": 2004,
+"memos": [
+{
+"id": "S20040630",
+"title": "Interim Letter, June 2004",
+"date": "2004-06-30",
+"words": 3912,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20041231",
+"title": "Annual Letter, December 2004",
+"date": "2004-12-31",
+"words": 5353,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+},
+{
+"year": 2005,
+"memos": [
+{
+"id": "S20050630",
+"title": "Interim Letter, June 2005",
+"date": "2005-06-30",
+"words": 3949,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20051231",
+"title": "Annual Letter, December 2005",
+"date": "2005-12-31",
+"words": 4760,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+},
+{
+"year": 2006,
+"memos": [
+{
+"id": "S20060630",
+"title": "Interim Letter, June 2006",
+"date": "2006-06-30",
+"words": 2980,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20061231",
+"title": "Annual Letter, December 2006",
+"date": "2006-12-31",
+"words": 5104,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+},
+{
+"year": 2007,
+"memos": [
+{
+"id": "S20070630",
+"title": "Interim Letter, June 2007",
+"date": "2007-06-30",
+"words": 4086,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20071231",
+"title": "Annual Letter, December 2007",
+"date": "2007-12-31",
+"words": 4833,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+},
+{
+"year": 2008,
+"memos": [
+{
+"id": "S20080630",
+"title": "Interim Letter, June 2008",
+"date": "2008-06-30",
+"words": 6394,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20081231",
+"title": "Annual Letter, December 2008",
+"date": "2008-12-31",
+"words": 4833,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+},
+{
+"year": 2009,
+"memos": [
+{
+"id": "S20090630",
+"title": "Interim Letter, June 2009",
+"date": "2009-06-30",
+"words": 4395,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20091231",
+"title": "Annual Letter, December 2009",
+"date": "2009-12-31",
+"words": 3003,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+},
+{
+"year": 2010,
+"memos": [
+{
+"id": "S20100630",
+"title": "Interim Letter, June 2010",
+"date": "2010-06-30",
+"words": 3101,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20101231",
+"title": "Annual Letter, December 2010",
+"date": "2010-12-31",
+"words": 3146,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+},
+{
+"year": 2011,
+"memos": [
+{
+"id": "S20110630",
+"title": "Interim Letter, June 2011",
+"date": "2011-06-30",
+"words": 2333,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20111231",
+"title": "Annual Letter, December 2011",
+"date": "2011-12-31",
+"words": 3182,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+},
+{
+"year": 2012,
+"memos": [
+{
+"id": "S20120630",
+"title": "Interim Letter, June 2012",
+"date": "2012-06-30",
+"words": 2987,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20121231",
+"title": "Annual Letter, December 2012",
+"date": "2012-12-31",
+"words": 3025,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+},
+{
+"year": 2013,
+"memos": [
+{
+"id": "S20130630",
+"title": "Interim Letter, June 2013",
+"date": "2013-06-30",
+"words": 2953,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+},
+{
+"id": "S20131231",
+"title": "Annual Letter, December 2013",
+"date": "2013-12-31",
+"words": 3385,
+"src": "https://igyfoundation.org.uk/nomad-partnership-letters/"
+}
+]
+}
+],
+"totals": {
+"letters": 25,
+"words": 93852,
+"first": 2002,
+"last": 2013
+},
+"themes": [
+{
+"id": "fees",
+"family": "fund",
+"label": "Fees and what they pay for",
+"say": "He explains the fee terms in detail and presents them as fair to partners.",
+"quotes": [
+{
+"letter": "S20041231",
+"text": "We have a performance fee that is equitable, not egregious, in an era when egregious is the norm."
+},
+{
+"letter": "S20041231",
+"text": "It is so equitable that a famed US investor told us \"you won't make money like that\", meaning the management fee is too low."
+},
+{
+"letter": "S20060630",
+"text": "The cost-reimbursement management fee means we do not need to open to put bread on the table."
+},
+{
+"letter": "S20090630",
+"text": "It is a fair estimate that, if Nomad was a billion dollars in size, the management fee would halve in basis point terms."
+}
+],
+"n": 22,
+"mentions": 141,
+"bits": "0001111111111111111111111",
+"era": [
+[
+2,
+5
+],
+[
+4,
+4
+],
+[
+4,
+4
+],
+[
+4,
+4
+],
+[
+4,
+4
+],
+[
+4,
+4
+]
+]
+},
+{
+"id": "psych",
+"family": "mind",
+"label": "Psychology and bias",
+"say": "He draws on behavioural research and tries to guard against his own habits of thought.",
+"quotes": [
+{
+"letter": "S20061231",
+"text": "Any psychological security you receive from us should be a product of our attempts to be more rational than the crowd."
+},
+{
+"letter": "S20090630",
+"text": "It is an interesting subconscious psychological tendency that truths are often spoken with a whispered voice whilst shaky suppositions are shouted for all to hear."
+},
+{
+"letter": "S20121231",
+"text": "It is important to Zak and me to be in an ecosystem that gives us the mental freedom to think rationally and avoid the psychological pitfalls that pepper the industry."
+}
+],
+"n": 17,
+"mentions": 101,
+"bits": "0100111110111111110101001",
+"era": [
+[
+2,
+5
+],
+[
+4,
+4
+],
+[
+3,
+4
+],
+[
+4,
+4
+],
+[
+2,
+4
+],
+[
+2,
+4
+]
+]
+},
+{
+"id": "zak",
+"family": "person",
+"label": "Zak",
+"say": "He writes about the partnership as a pair with Qais Zakaria, known as Zak, and uses \"Zak and I\" through the later letters.",
+"quotes": [
+{
+"letter": "S20050630",
+"text": "Zak and I concentrate on the price to value ratio of the Partnership and ignore its performance as much as is practical, and we would encourage you to do the same."
+},
+{
+"letter": "S20051231",
+"text": "Zak and I love running the Partnership."
+},
+{
+"letter": "S20060630",
+"text": "Zak and I value your confidence in us very highly and thank you for your patience."
+},
+{
+"letter": "S20060630",
+"text": "The address may be temporary (it's Zak's home, office to follow in September) but Sleep, Zakaria and Company is where we expect Nomad to rest until we are all old and grey."
+}
+],
+"n": 17,
+"mentions": 126,
+"bits": "0000000011111111111111111",
+"era": [
+[
+0,
+5
+],
+[
+1,
+4
+],
+[
+4,
+4
+],
+[
+4,
+4
+],
+[
+4,
+4
+],
+[
+4,
+4
+]
+]
+},
+{
+"id": "asia",
+"family": "world",
+"label": "Far-flung holdings",
+"say": "The early portfolio is spread over Thailand, Hong Kong, the Philippines and Zimbabwe, and he explains each one in plain terms.",
+"quotes": [
+{
+"letter": "S20020118",
+"text": "The first is International Speedway in the US, and second is Matichon in Thailand."
+},
+{
+"letter": "S20050630",
+"text": "The firm has no debt and business conditions are awful (general inflation exceeds cement price inflation and product demand is low) but the company is priced on the Harare stock exchange at one seventieth (1/70th!) of its replacement cost."
+},
+{
+"letter": "S20080630",
+"text": "Not since the Asian crisis do I think that Zak and I have been so \"wrong\" as measured by subsequent declines in share prices, so quickly after purchase as we have been in the last twelve months."
+}
+],
+"n": 17,
+"mentions": 118,
+"bits": "1110011110110110111100101",
+"era": [
+[
+3,
+5
+],
+[
+4,
+4
+],
+[
+2,
+4
+],
+[
+3,
+4
+],
+[
+3,
+4
+],
+[
+2,
+4
+]
+]
+},
+{
+"id": "shortterm",
+"family": "fund",
+"label": "Against short-term thinking and reporting",
+"say": "He asks partners not to expect frequent reports or to judge results over short periods.",
+"quotes": [
+{
+"letter": "S20020118",
+"text": "Nomad's orientation is genuinely long term, and more regular reports, daily, weekly, monthly or otherwise, are likely to be of little value to you, and may even be counterproductive for us."
+},
+{
+"letter": "S20020630",
+"text": "The reason was that short term investors responded to the warning about next quarter's profits and missed the long-term outlook."
+},
+{
+"letter": "S20061231",
+"text": "We shy away from more frequent reporting which risks say-something syndrome and at worst may provide a meaningless comfort blanket."
+},
+{
+"letter": "S20070630",
+"text": "As ever, a stoic indifference to these short-term steps, both up and down, is the right way to think, and Zak and I would encourage you to mentally reallocate recent excess to leaner periods."
+}
+],
+"n": 16,
+"mentions": 83,
+"bits": "1111110110111110111000000",
+"era": [
+[
+5,
+5
+],
+[
+3,
+4
+],
+[
+3,
+4
+],
+[
+3,
+4
+],
+[
+2,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "conc",
+"family": "port",
+"label": "A few big positions",
+"say": "He keeps a small number of large holdings and says so plainly, including what that does to year-to-year results.",
+"quotes": [
+{
+"letter": "S20040630",
+"text": "A simplified version of the Kelly criterion is that investors should bet a proportion of the portfolio equal to 2.1 x p - 1.1, where p is the probability of being right."
+},
+{
+"letter": "S20061231",
+"text": "Today Nomad is close to fully invested and notably concentrated: the five largest holdings account for half the portfolio and the top ten around three quarters."
+},
+{
+"letter": "S20090630",
+"text": "The Partnership has twenty investments but a noticeable concentration in ten, which make up around eighty percent of the portfolio, and for those with sharp eyes around thirty percent of the Partnership in one investment."
+},
+{
+"letter": "S20091231",
+"text": "Our fund is concentrated, perhaps more than many other funds, and as such our results will be more volatile than many of our peers."
+}
+],
+"n": 15,
+"mentions": 49,
+"bits": "0000111010100001111111111",
+"era": [
+[
+1,
+5
+],
+[
+3,
+4
+],
+[
+1,
+4
+],
+[
+2,
+4
+],
+[
+4,
+4
+],
+[
+4,
+4
+]
+]
+},
+{
+"id": "patience",
+"family": "fund",
+"label": "Asking partners for patience",
+"say": "The partners' patience is described as the firm's real edge, and most letters end by thanking them for it.",
+"quotes": [
+{
+"letter": "S20020630",
+"text": "One of Nomad's key advantages will be the aggregate patience of its investor base."
+},
+{
+"letter": "S20061231",
+"text": "And one of the things the crowd is not, is patient."
+},
+{
+"letter": "S20061231",
+"text": "We must now have the patience to wait."
+},
+{
+"letter": "S20090630",
+"text": "It is this rational will to believe and be patient that perhaps marks Nomad out from its peers."
+}
+],
+"n": 15,
+"mentions": 52,
+"bits": "1111110111100001111100000",
+"era": [
+[
+5,
+5
+],
+[
+3,
+4
+],
+[
+2,
+4
+],
+[
+2,
+4
+],
+[
+3,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "incent",
+"family": "fund",
+"label": "Incentives and who is looking after whom",
+"say": "He returns to the gap between fund managers who trade for a living and the owners who build companies, and says incentives shape both.",
+"quotes": [
+{
+"letter": "S20070630",
+"text": "This principal (founder) agent (trading oriented fund manager) conflict is the deep reality of the markets and probably the dominant characteristic of our careers."
+},
+{
+"letter": "S20080630",
+"text": "Fund managers at such organizations may have a strong financial incentive not to stick their neck out, and instead wrap themselves in a grey cocoon of rented stock portfolios."
+},
+{
+"letter": "S20081231",
+"text": "What is interesting is the route out of the soup: incentives."
+},
+{
+"letter": "S20070630",
+"text": "There's that principal agent conflict again!"
+}
+],
+"n": 13,
+"mentions": 57,
+"bits": "0001110011000110100101111",
+"era": [
+[
+2,
+5
+],
+[
+2,
+4
+],
+[
+1,
+4
+],
+[
+3,
+4
+],
+[
+1,
+4
+],
+[
+4,
+4
+]
+]
+},
+{
+"id": "buffett",
+"family": "person",
+"label": "Buffett",
+"say": "Buffett and Berkshire Hathaway are a steady reference, from the early Buffett Partnership letters to stories about his habits.",
+"quotes": [
+{
+"letter": "S20020630",
+"text": "Some insight into our performance can be gleaned from the early Buffett Partnership letters to investors which we were fortunate enough to be sent recently."
+},
+{
+"letter": "S20071231",
+"text": "I am always relieved that Buffett's skills had to be learnt and honed, they were not simply innate!"
+},
+{
+"letter": "S20071231",
+"text": "Second, Buffett recognised that little lapses in discipline themselves have implications: in other words, he was watching out for drift."
+}
+],
+"n": 13,
+"mentions": 48,
+"bits": "0101111110101011001000010",
+"era": [
+[
+3,
+5
+],
+[
+4,
+4
+],
+[
+2,
+4
+],
+[
+2,
+4
+],
+[
+1,
+4
+],
+[
+1,
+4
+]
+]
+},
+{
+"id": "owners",
+"family": "biz",
+"label": "Founders and owner-minded managers",
+"say": "He prefers companies run by their founders or by managers who think like owners, and who are straight about their prospects.",
+"quotes": [
+{
+"letter": "S20020118",
+"text": "When we evaluate potential investments, we are looking for businesses trading at around half of their real business value, companies run by owner-oriented management and employing capital allocation strategies consistent with long term shareholder wealth creation."
+},
+{
+"letter": "S20070630",
+"text": "One reason for this is that the fund is over-whelmingly (over eighty-five percent) invested in firms run by their founders or first-generation management."
+},
+{
+"letter": "S20070630",
+"text": "We feel slightly foolish for not recognizing this trait in advance, but, of course, we would have a bias toward founder-managed businesses (duh!)."
+},
+{
+"letter": "S20040630",
+"text": "Entry is reserved for the intellectually honest and economically rational, but that alone is not enough."
+}
+],
+"n": 12,
+"mentions": 43,
+"bits": "0010011110010101010010110",
+"era": [
+[
+1,
+5
+],
+[
+4,
+4
+],
+[
+1,
+4
+],
+[
+2,
+4
+],
+[
+2,
+4
+],
+[
+2,
+4
+]
+]
+},
+{
+"id": "costco",
+"family": "biz",
+"label": "Costco",
+"say": "Costco is the company he returns to most. He describes how it is run, why its customers stay and why he keeps it as a large holding.",
+"quotes": [
+{
+"letter": "S20021231",
+"text": "This is a very simple and honest consumer proposition in the sense that the membership fee buys the customer's loyalty (and is almost all profit) and Costco in exchange sells goods whilst just covering operating costs."
+},
+{
+"letter": "S20041231",
+"text": "So, what attracted us to Costco is the predictability of outcome: we don't think it is going to fail for many years."
+},
+{
+"letter": "S20081231",
+"text": "This is why firms such as Costco enjoy sales per foot of retailing space four times greater than run-of-the-mill supermarkets."
+},
+{
+"letter": "S20050630",
+"text": "Costco's obsession with sharing scale benefits with the customer makes that company's future much more predictable and less risky than the average business and that is why it is our largest holding."
+}
+],
+"n": 11,
+"mentions": 94,
+"bits": "0010011100100001110010110",
+"era": [
+[
+1,
+5
+],
+[
+3,
+4
+],
+[
+1,
+4
+],
+[
+2,
+4
+],
+[
+2,
+4
+],
+[
+2,
+4
+]
+]
+},
+{
+"id": "amazon",
+"family": "biz",
+"label": "Amazon",
+"say": "Amazon is the second company that runs through the letters, and later the largest single holding. He explains why he thinks its price cuts and spending are an investment.",
+"quotes": [
+{
+"letter": "S20061231",
+"text": "In valuing the business at these prices, as occurred last summer, investors are saying to Amazon management \"your growth spending has no value, you may as well turn yourself into a cash cow\"!"
+},
+{
+"letter": "S20070630",
+"text": "Be that as it may, one effect of having one sixth of the Partnership invested in a volatile stock, such as Amazon, is that our results will also be more variable over the short term."
+},
+{
+"letter": "S20090630",
+"text": "Amazon for example struggles with institutional investor relations so much so that the good people that man the IR department do so knowing that the firm's founder, Jeff Bezos, thinks their role is all but a waste of time!"
+}
+],
+"n": 11,
+"mentions": 81,
+"bits": "0000000000111011111011010",
+"era": [
+[
+0,
+5
+],
+[
+0,
+4
+],
+[
+3,
+4
+],
+[
+3,
+4
+],
+[
+3,
+4
+],
+[
+2,
+4
+]
+]
+},
+{
+"id": "mistakes",
+"family": "mind",
+"label": "Owning up to mistakes",
+"say": "Mistakes get their own sections. He treats them as expected and says what he learned.",
+"quotes": [
+{
+"letter": "S20021231",
+"text": "Investment mistakes are inevitable and indeed to some extent desirable, and we have no interest in hiding them from you (or in portfolio window dressing) - as they say, it is what it is."
+},
+{
+"letter": "S20071231",
+"text": "In this letter we will discuss how we think about mistakes, why the response to the mistake is often more important than the mistake itself, and some of our investment mistakes."
+},
+{
+"letter": "S20091231",
+"text": "We do promise you this: we are human, we make mistakes, but our mistakes, we hope, are honest mistakes."
+},
+{
+"letter": "S20131231",
+"text": "In these letters we have therefore discussed business models, incentive compensation, capital allocation, mistakes, more mistakes, even more mistakes, lots on psychology and how to think, lots on attitude and so on."
+}
+],
+"n": 11,
+"mentions": 41,
+"bits": "0010100000001000011111111",
+"era": [
+[
+2,
+5
+],
+[
+0,
+4
+],
+[
+1,
+4
+],
+[
+0,
+4
+],
+[
+4,
+4
+],
+[
+4,
+4
+]
+]
+},
+{
+"id": "size",
+"family": "fund",
+"label": "Keeping the firm small",
+"say": "He puts performance ahead of gathering assets, and at one point proposes a way to shrink the fund.",
+"quotes": [
+{
+"letter": "S20040630",
+"text": "Job one, two and three for your manager is investment performance, not asset gathering."
+},
+{
+"letter": "S20031231",
+"text": "The largest non-Marathon investor in the Partnership noted that one of the reasons they chose to invest was precisely because of the emphasis placed on performance over asset gathering."
+},
+{
+"letter": "S20070630",
+"text": "Rightly or wrongly (and there is a perfectly rational case that we are wrong) we have an over-riding bias to keep our operation small."
+},
+{
+"letter": "S20070630",
+"text": "So, our suggestion is that a future capital raising would, in effect, be a rights issue of redeemable shares, which would give Zak and me the option of shrinking."
+}
+],
+"n": 10,
+"mentions": 34,
+"bits": "0010111111110010000000000",
+"era": [
+[
+2,
+5
+],
+[
+4,
+4
+],
+[
+3,
+4
+],
+[
+1,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "valuegap",
+"family": "price",
+"label": "Price is not value",
+"say": "He tries to estimate what a business is worth and buy when the share price sits well below that, and he says most investors never do the estimate.",
+"quotes": [
+{
+"letter": "S20020630",
+"text": "In aggregate we estimate our investments are currently priced by the market at 51% of their real worth, that is to say in our opinion we have bought dollar bills for 51 cents."
+},
+{
+"letter": "S20020630",
+"text": "This tale illustrates the dominant dynamic in the markets today: investment time frames are very compressed, and few investors it seems bother to assess the real value of a business but instead respond to the latest data point to determine share price direction."
+},
+{
+"letter": "S20090630",
+"text": "Investors use valuation heuristics rather than assess the real value of the business."
+},
+{
+"letter": "S20041231",
+"text": "There is no reason why business values and share prices should move hand in glove."
+}
+],
+"n": 9,
+"mentions": 29,
+"bits": "1101111000000111000000000",
+"era": [
+[
+4,
+5
+],
+[
+2,
+4
+],
+[
+0,
+4
+],
+[
+3,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "inaction",
+"family": "port",
+"label": "Doing very little",
+"say": "Low turnover and long holding periods are a feature, not a gap. In the last years he reports that trading has almost stopped.",
+"quotes": [
+{
+"letter": "S20060630",
+"text": "But we had not and indeed the three trades per month statistic (we did argue that we do not trade, we invest: this fell on deaf ears!) misrepresents the facts as our average holding period is around five years."
+},
+{
+"letter": "S20070630",
+"text": "In the spirit of trying not to make Exxon's mistake, we suspect that Nomad portfolio turnover will be particularly low going forward: we are quite happy with what we are currently sitting on."
+},
+{
+"letter": "S20091231",
+"text": "Almost no one does this, in part because it requires patience - and the locker room set does not do patience - but also because inactivity is the enemy of high fees."
+},
+{
+"letter": "S20130630",
+"text": "Our portfolio inaction continues and we are delighted to report that purchase and sale transactions have all but ground to a halt."
+}
+],
+"n": 9,
+"mentions": 40,
+"bits": "0001010001010100101000110",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+2,
+4
+],
+[
+2,
+4
+],
+[
+1,
+4
+],
+[
+2,
+4
+]
+]
+},
+{
+"id": "longterm",
+"family": "port",
+"label": "Decades, not quarters",
+"say": "Good businesses can stay cheap for years, and he writes as if the reader will hold for a decade or more.",
+"quotes": [
+{
+"letter": "S20090630",
+"text": "The shares of great companies can therefore be cheap, in some cases, for decades."
+},
+{
+"letter": "S20090630",
+"text": "Isn't it exciting that honest, simple, long-term investing is so, well, un-exciting."
+},
+{
+"letter": "S20090630",
+"text": "The trick, it seems to us, if one is to be a successful long-term investor, is to recognize the sources of enduring business success, get in early and own enough to make a difference."
+},
+{
+"letter": "S20070630",
+"text": "The real world is messy, and moves in a messy sort of way, and means that long term investors probably have to work harder at intellectual honesty so as not to mis-analyse cause and effect."
+}
+],
+"n": 9,
+"mentions": 35,
+"bits": "0101001110010111000000000",
+"era": [
+[
+2,
+5
+],
+[
+3,
+4
+],
+[
+1,
+4
+],
+[
+3,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "industry",
+"family": "fund",
+"label": "What is wrong with the fund industry",
+"say": "His criticism of the industry is steady: high fees, benchmark-hugging and clients who expect constant action.",
+"quotes": [
+{
+"letter": "S20040630",
+"text": "These are a sub-specie of professional fund managers that charge high active management fees whilst delivering index-like (i.e., non-active) performance."
+},
+{
+"letter": "S20061231",
+"text": "What we are saying is that because so many fund managers are constrained by their mandates excess returns ought to exist for the unconstrained."
+},
+{
+"letter": "S20090630",
+"text": "It is ignored because some fund managers are not trying to make clients rich per se, but instead their goal is to beat their peers or a benchmark."
+},
+{
+"letter": "S20090630",
+"text": "One common psychological trap that agents may fall into is that clients expect action, or to be more accurate, fund managers expect their clients to expect action!"
+}
+],
+"n": 9,
+"mentions": 43,
+"bits": "0000010100110101100101000",
+"era": [
+[
+0,
+5
+],
+[
+2,
+4
+],
+[
+2,
+4
+],
+[
+3,
+4
+],
+[
+1,
+4
+],
+[
+1,
+4
+]
+]
+},
+{
+"id": "thinkers",
+"family": "person",
+"label": "Other writers and thinkers",
+"say": "Darwin, Keynes, Lockhart and academics such as Zeckhauser are used to make a point about how to think.",
+"quotes": [
+{
+"letter": "S20031231",
+"text": "It is at least comforting to know that even Darwin, a man whose great insights came from his ability not to fool himself, was capable of a little exaggeration."
+},
+{
+"letter": "S20031231",
+"text": "So, in this letter we will take Bill Miller's advice and start by attempting to explain why the Partnership has performed well, whilst trying as best we can to avoid Darwin's error of fooling oneself."
+},
+{
+"letter": "S20071231",
+"text": "Taking a leaf from Lockhart's book, the question is, do Zak and I say too much?"
+},
+{
+"letter": "S20070630",
+"text": "In our opinion, Brian Arthur's Complex Adaptive System and the behavioral finance work pursued by the likes of Professor Richard Zeckhauser at Harvard are the new economics in waiting."
+}
+],
+"n": 9,
+"mentions": 43,
+"bits": "0000101110001101000101000",
+"era": [
+[
+1,
+5
+],
+[
+3,
+4
+],
+[
+1,
+4
+],
+[
+2,
+4
+],
+[
+1,
+4
+],
+[
+1,
+4
+]
+]
+},
+{
+"id": "bubble",
+"family": "price",
+"label": "Booms and what they leave behind",
+"say": "He watches for market frenzies, and for the neglected companies that sit on the other side of them.",
+"quotes": [
+{
+"letter": "S20020630",
+"text": "You should therefore be expecting us to do relatively well as the bubble collapses."
+},
+{
+"letter": "S20060630",
+"text": "In the dot com era these were companies with steady cash flow."
+},
+{
+"letter": "S20060630",
+"text": "Where is today's anti-bubble?"
+},
+{
+"letter": "S20091231",
+"text": "We would argue that locker room behaviour is more likely to be spotted by patient, generalist investors deploying common sense, as it helps to be outside the bubble to see the bubble."
+}
+],
+"n": 8,
+"mentions": 36,
+"bits": "0101001001100100101000000",
+"era": [
+[
+2,
+5
+],
+[
+1,
+4
+],
+[
+2,
+4
+],
+[
+2,
+4
+],
+[
+1,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "share",
+"family": "biz",
+"label": "Savings handed back to the customer",
+"say": "The idea he calls scale efficiencies shared: a company that passes its cost savings to customers wins their loyalty and grows. Costco is the model case.",
+"quotes": [
+{
+"letter": "S20021231",
+"text": "In addition, by sticking to a standard mark-up savings achieved through purchasing or scale are returned to the customer in the form of lower prices, which in turn encourages growth and extends scale advantages."
+},
+{
+"letter": "S20041231",
+"text": "Most companies pursue scale efficiencies, but few share them."
+},
+{
+"letter": "S20041231",
+"text": "Costco is the best example we can find of one of them: scale efficiencies shared."
+},
+{
+"letter": "S20100630",
+"text": "This saving is then returned to customers in the form of lower prices, the customer reciprocates and purchases more goods and so begins a virtuous feedback loop."
+}
+],
+"n": 7,
+"mentions": 33,
+"bits": "0010001000100011011000000",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+2,
+4
+],
+[
+2,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "forecast",
+"family": "mind",
+"label": "The market is unknowable, the business is not",
+"say": "He says he cannot say where the market goes, but claims a company's path over several years is easier to judge.",
+"quotes": [
+{
+"letter": "S20061231",
+"text": "For example, we have no idea where the market will end this year but given corporate strategies, capital allocation and starting valuations, I think we have some idea of how our companies will evolve over the next few years."
+},
+{
+"letter": "S20061231",
+"text": "That is not how it works in the equity market: in our opinion business outcomes can be more predictable several years out than they are in the near term."
+},
+{
+"letter": "S20050630",
+"text": "We spend a considerable portion of our waking hours thinking about how company behaviour can make the future more predictable and lower the risk of investment."
+}
+],
+"n": 7,
+"mentions": 21,
+"bits": "0000001101110101000000000",
+"era": [
+[
+0,
+5
+],
+[
+2,
+4
+],
+[
+3,
+4
+],
+[
+2,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "reading",
+"family": "mind",
+"label": "Reading what companies publish",
+"say": "Annual reports are his raw material, and the letters sign off with the line that he is going back to them.",
+"quotes": [
+{
+"letter": "S20030630",
+"text": "How then might a potential investor form a judgment whether they would like to become a shareholder without the benefit of an annual report?"
+},
+{
+"letter": "S20041231",
+"text": "...back to the annual reports."
+},
+{
+"letter": "S20090630",
+"text": "Back to those annual reports."
+},
+{
+"letter": "S20100630",
+"text": "Better get back to those annual reports."
+}
+],
+"n": 7,
+"mentions": 25,
+"bits": "0001001101001001001000000",
+"era": [
+[
+1,
+5
+],
+[
+2,
+4
+],
+[
+2,
+4
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "crisis",
+"family": "world",
+"label": "The 2008 crisis",
+"say": "The crisis shows up as a year of bad results, a bond insurer he sold, and a period of new subscriptions.",
+"quotes": [
+{
+"letter": "S20080630",
+"text": "In this Alice in Wonderland world, the stock's biggest attraction, its apparent cheapness, becomes the investor's Achilles heel, and it was for this reason that we sold our MBIA shares."
+},
+{
+"letter": "S20081231",
+"text": "It does indeed \"feel different\" when performance has been as poor as it was in 2008, but the rational mind will anchor on the notion that today the birds in the bush are very large indeed."
+}
+],
+"n": 7,
+"mentions": 42,
+"bits": "0000000000000111101001010",
+"era": [
+[
+0,
+5
+],
+[
+0,
+4
+],
+[
+0,
+4
+],
+[
+4,
+4
+],
+[
+1,
+4
+],
+[
+2,
+4
+]
+]
+},
+{
+"id": "capalloc",
+"family": "biz",
+"label": "What managers do with the cash",
+"say": "How a company spends its profits, on buying back shares, paying down debt or acquisitions, is one of the things he checks first.",
+"quotes": [
+{
+"letter": "S20020630",
+"text": "If Nomad is to have a competitive advantage over our peers this will come from the capital allocation skills of your manager (if any) and the patience of our investor base."
+},
+{
+"letter": "S20061231",
+"text": "Our view is that the discount that the shares trade at in the market is an asset to be harvested for the benefit of all shareholders through share repurchase."
+}
+],
+"n": 6,
+"mentions": 30,
+"bits": "0111110000100000000000000",
+"era": [
+[
+4,
+5
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "nolever",
+"family": "port",
+"label": "No leverage, no shorting, no hedge-fund tools",
+"say": "He says more than once that the partnership is not a hedge fund and does not borrow, short or use derivatives.",
+"quotes": [
+{
+"letter": "S20021231",
+"text": "It is worth noting also that the Partnership results have been achieved without leverage, shorting or financial derivatives of any kind, nor do we wish to employ such techniques."
+},
+{
+"letter": "S20031231",
+"text": "Nomad is not a hedge fund, it is an Investment Partnership, and the results below have been achieved without the investment Viagras that have become so popular with the get-rich-quick-crowd."
+},
+{
+"letter": "S20031231",
+"text": "It is for this reason we named Nomad an Investment Partnership and not a fund (and certainly not a hedge fund!)."
+}
+],
+"n": 6,
+"mentions": 24,
+"bits": "0010110101000000100000000",
+"era": [
+[
+2,
+5
+],
+[
+2,
+4
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "benchmark",
+"family": "mind",
+"label": "Results against an index",
+"say": "He reports an index beside the results, but says the aim is absolute return and the index is only context.",
+"quotes": [
+{
+"letter": "S20020118",
+"text": "We expect to beat the index handsomely over time, but only as a byproduct of our absolute return orientation."
+},
+{
+"letter": "S20021231",
+"text": "It is absolute returns that we are after, and on this score our results since inception are only fair."
+},
+{
+"letter": "S20090630",
+"text": "It is ignored because some fund managers are not trying to make clients rich per se, but instead their goal is to beat their peers or a benchmark."
+}
+],
+"n": 6,
+"mentions": 26,
+"bits": "1001101010100000000000000",
+"era": [
+[
+3,
+5
+],
+[
+2,
+4
+],
+[
+1,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "trust",
+"family": "biz",
+"label": "Customers who reciprocate",
+"say": "A recurring claim: when a company treats customers fairly, they spend more, which gives the company more scale to be fair with.",
+"quotes": [
+{
+"letter": "S20081231",
+"text": "Scale economics shared incentivises customer reciprocation, and customer reciprocation is a super-factor in business performance."
+},
+{
+"letter": "S20081231",
+"text": "The customer then reciprocates by purchasing more goods, which provides greater scale for the retailer who passes on the new savings as well."
+},
+{
+"letter": "S20080630",
+"text": "The customer, unsurprisingly, reciprocates, and the planes run (in airline terms) full."
+}
+],
+"n": 5,
+"mentions": 16,
+"bits": "0000001100000010010100000",
+"era": [
+[
+0,
+5
+],
+[
+2,
+4
+],
+[
+0,
+4
+],
+[
+1,
+4
+],
+[
+2,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "diversify",
+"family": "port",
+"label": "Against spreading too thin",
+"say": "He calls over-diversification an industry habit that serves marketing more than results.",
+"quotes": [
+{
+"letter": "S20070630",
+"text": "Investors are often guilty of chasing the new-new thing far from home sometimes in the name of diversification, or higher returns, or both."
+},
+{
+"letter": "S20071231",
+"text": "There is a second lesson embedded in the contrast between MDC and Bank X, and that is the popular wisdom that diversification lowers risk."
+},
+{
+"letter": "S20071231",
+"text": "Diversification used in this way tries to turn ignorance into an asset."
+}
+],
+"n": 5,
+"mentions": 23,
+"bits": "0000010000101001100000000",
+"era": [
+[
+0,
+5
+],
+[
+1,
+4
+],
+[
+2,
+4
+],
+[
+2,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "volatile",
+"family": "price",
+"label": "Share prices swing more than businesses",
+"say": "Quoted prices jump around much more than the businesses behind them, and he asks partners not to read those swings as risk.",
+"quotes": [
+{
+"letter": "S20040630",
+"text": "We can all observe that stock prices, set in an auction market, are more volatile than business values."
+},
+{
+"letter": "S20090630",
+"text": "Today I would update such a notice to read, \"share prices are more volatile than business values\", but the gist is the same: a reminder to focus on lasting value, not transitory prices."
+},
+{
+"letter": "S20071231",
+"text": "In our opinion, transient, historic, stock price quotation volatility is not the same as investment risk."
+},
+{
+"letter": "S20070630",
+"text": "The volatility does not bother Zak and me one jot."
+}
+],
+"n": 4,
+"mentions": 24,
+"bits": "0000010000010001001000000",
+"era": [
+[
+0,
+5
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "munger",
+"family": "person",
+"label": "Munger",
+"say": "Charlie Munger appears as a source of sayings and as a way to name ideas.",
+"quotes": [
+{
+"letter": "S20080630",
+"text": "Charlie Munger described an alternative model at this year's Wesco Financial annual general meeting."
+},
+{
+"letter": "S20081231",
+"text": "Charlie Munger, Berkshire Hathaway Vice-Chairman, was once asked how to get rich, presumably by someone of youth and modest means."
+},
+{
+"letter": "S20100630",
+"text": "The cumulative learning that results leads to what Berkshire Hathaway Vice-Chairman Charlie Munger calls \"worldly wisdom\"."
+}
+],
+"n": 4,
+"mentions": 15,
+"bits": "0010000100001100000000000",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+1,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "compound",
+"family": "biz",
+"label": "Compounding machines",
+"say": "He looks for businesses that keep growing their value year after year, and sees a good holding as something that compounds.",
+"quotes": [
+{
+"letter": "S20030630",
+"text": "Second is to be an owner of a business capable of compounding value from a static share base, such as Weetabix."
+},
+{
+"letter": "S20040630",
+"text": "This list is a group of wonderful, honestly run compounding machines."
+},
+{
+"letter": "S20041231",
+"text": "That is, one must see an investment not as a static balance sheet but as an evolving, compounding machine."
+}
+],
+"n": 3,
+"mentions": 9,
+"bits": "0000011010000000000000000",
+"era": [
+[
+0,
+5
+],
+[
+3,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "humour",
+"family": "person",
+"label": "A light touch",
+"say": "The letters joke about their own subject, from a fund that cannot stop buying cheap things to an app for doing nothing.",
+"quotes": [
+{
+"letter": "S20090630",
+"text": "The names we use to describe these models are not that catchy but please bear with us."
+},
+{
+"letter": "S20100630",
+"text": "My mistake in not recognising that these businesses share similar roots (\"D'oh!\" as Homer Simpson might say) might be termed by psychologists as a \"framing\" error."
+},
+{
+"letter": "S20070630",
+"text": "We feel slightly foolish for not recognizing this trait in advance, but, of course, we would have a bias toward founder-managed businesses (duh!)."
+}
+],
+"n": 3,
+"mentions": 19,
+"bits": "0000100000000000010000010",
+"era": [
+[
+1,
+5
+],
+[
+0,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+],
+[
+1,
+4
+],
+[
+1,
+4
+]
+]
+},
+{
+"id": "cigar",
+"family": "price",
+"label": "Cheap assets, then better businesses",
+"say": "The early portfolio leaned on very cheap assets. Over the years he moves toward growing businesses, and jokes about the old habit.",
+"quotes": [
+{
+"letter": "S20040630",
+"text": "This is the Philippines' largest cement company and has been priced in the market at around one quarter of the replacement cost of its assets."
+},
+{
+"letter": "S20050630",
+"text": "We have little more than a handful of distinct investment models, which overlap to some extent, and Zimcem is a good example of a second model namely, \"deep discount to replacement cost with latent pricing power\"."
+},
+{
+"letter": "S20090630",
+"text": "We estimate that around three-quarters of the portfolio is invested in growth businesses, which have the potential to compound for many years, and the balance in more cigar butt like investments (we just could not help it!)."
+},
+{
+"letter": "S20101231",
+"text": "Old habits die hard but, even so, Zak and I are finally attending classes in C.B.A., Cigar Butts Anonymous!"
+}
+],
+"n": 2,
+"mentions": 12,
+"bits": "0000000100000001000000000",
+"era": [
+[
+0,
+5
+],
+[
+1,
+4
+],
+[
+0,
+4
+],
+[
+1,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+},
+{
+"id": "cash",
+"family": "port",
+"label": "Cash while waiting",
+"say": "If nothing is cheap enough he holds cash and accepts that it does not match the long-term goal.",
+"quotes": [
+{
+"letter": "S20020118",
+"text": "Whilst we are conscious that holding cash does not meet our long-term investment goals (to say little of earning our incentive fees) we are in no hurry to invest the money in companies that do not meet our criteria."
+},
+{
+"letter": "S20020118",
+"text": "The markets are very volatile, and we expect to operate with some cash or bond holdings as a matter of course."
+}
+],
+"n": 2,
+"mentions": 9,
+"bits": "1000010000000000000000000",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+],
+[
+0,
+4
+]
+]
+}
+]
+}

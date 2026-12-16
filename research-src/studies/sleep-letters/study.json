@@ -1,0 +1,218 @@
+{
+ "slug": "sleep-letters",
+ "person": "Nick Sleep",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "title",
+ "corpus": "~/marketmoods-studies/sleep-letters",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2002–03",
+   2002,
+   2004
+  ],
+  [
+   "2004–05",
+   2004,
+   2006
+  ],
+  [
+   "2006–07",
+   2006,
+   2008
+  ],
+  [
+   "2008–09",
+   2008,
+   2010
+  ],
+  [
+   "2010–11",
+   2010,
+   2012
+  ],
+  [
+   "2012–13",
+   2012,
+   2014
+  ]
+ ],
+ "kicker": "A visual guide to the letters",
+ "title": "What Nick Sleep kept coming back to",
+ "byline": "to the partners of the Nomad Investment Partnership",
+ "hero": "Nick Sleep wrote to the partners of the Nomad Investment Partnership twice a year from 2002 to 2013, in the plural voice of \"we\": he and his co-manager Qais Zakaria (\"Zak\"). Every letter we counted is signed by Sleep alone. We read the {N} annual and interim letters in the free collection that the I.G.Y. Foundation publishes, and marked which ideas each one returns to. This page shows the pattern. The letters are free to read, and they are better than any summary of them.",
+ "source_url": "https://igyfoundation.org.uk/nomad-partnership-letters/",
+ "source_btn": "Read the letters at the I.G.Y. Foundation",
+ "thesis": "He does not try to guess the market. He looks for a few companies that share their savings with customers, and then he mostly does nothing.",
+ "lede": "The letters come back to the same few things: a share price is not the value of the business, customers reward companies that treat them fairly, patience is the edge, and mistakes are worth a section of their own.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, roughly a long novel"
+  ],
+  [
+   "{n:costco} of {N}",
+   "Letters that discuss Costco"
+  ],
+  [
+   "{n:amazon} of {N}",
+   "Letters that discuss Amazon"
+  ],
+  [
+   "{n:patience} of {N}",
+   "Letters that ask partners for patience"
+  ]
+ ],
+ "years": {
+  "title": "Two letters a year, for twelve years",
+  "explain": "Letters per year. Pick a year to see what he wrote, with a link to the collection where each letter sits.",
+  "take": "From 2003 every year has an interim letter in June and an annual letter at the end of December. 2002 has three: a first letter in January, then June and December."
+ },
+ "grid_note": "The letters run from about 1,900 to about 6,400 words, and the earliest are the shortest. An idea has more room to appear in some years than in others. Compare periods with that in mind.",
+ "vs": {
+  "title": "The crowd does the opposite",
+  "explain": "Much of what he writes describes what the fund industry does, followed by what the partnership does instead.",
+  "left": "What the industry does",
+  "right": "What the letters say",
+  "rows": [
+   [
+    "Judges a fund by this year's result.",
+    "shortterm:1"
+   ],
+   [
+    "Trades often.",
+    "inaction:1"
+   ],
+   [
+    "Spreads money across many holdings.",
+    "conc:3"
+   ],
+   [
+    "Collects as much money as it can.",
+    "size:0"
+   ]
+  ],
+  "take": "{q:valuegap:3}"
+ },
+ "rules": {
+  "title": "Five things he rules out",
+  "items": [
+   [
+    "Frequent reporting",
+    "shortterm:2"
+   ],
+   [
+    "Borrowing, shorting and derivatives",
+    "nolever:0"
+   ],
+   [
+    "Gathering assets for their own sake",
+    "size:0"
+   ],
+   [
+    "Spreading thin",
+    "diversify:2"
+   ],
+   [
+    "Hiding mistakes",
+    "mistakes:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are investment letters, but a good part of each one is about people: the teachers he reads, Buffett and Munger, his co-manager Zak, and the jokes he makes at his own expense.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} letters.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Fees, incentives and who is looking after whom",
+     "Psychology and how to think",
+     "Costco and Buffett as touchstones"
+    ]
+   },
+   {
+    "title": "Loudest early",
+    "items": [
+     "Patience and warnings against short-term thinking",
+     "Price set against real worth",
+     "What managers do with the cash"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Amazon enters in 2006 and stays",
+     "From cheap holdings across Asia to a handful of large ones",
+     "More on mistakes in the last four years",
+     "Less on fund size after 2008"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:forecast:0}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and the I.G.Y. Foundation publishes the whole collection free of charge.",
+  "buttons": [
+   [
+    "All the letters, 2002 to 2013",
+    "https://igyfoundation.org.uk/nomad-partnership-letters/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "The {N} annual and interim letters in the collection \"Nomad Investment Partnership Letters to Partners 2001 to 2014\", {first} to {last}, about {wordsk},000 words. The PDF was downloaded from the I.G.Y. Foundation site in December 2026 and cut into one text per letter."
+  ],
+  [
+   "Who wrote them.",
+   "Every letter we counted is signed by Nicholas (Nick) Sleep alone and is written in the plural voice, for himself and Qais Zakaria. None is signed by both. The 2006 annual letter also holds a closing section signed by Zakaria; we left it out, and we left out the two-page cover letter to Warren Buffett dated June 2014."
+  ],
+  [
+   "Dates.",
+   "Each letter is dated by the period it covers: June 30 for interim letters and December 31 for annual letters. The January 2002 letter is dated January 18, 2002, as printed."
+  ],
+  [
+   "What was left out.",
+   "Result tables, legal notices and disclosures, and everything after each sign-off except the footnote essays of the later letters: appendices, and material reproduced from talks or articles by others."
+  ],
+  [
+   "The texts.",
+   "The foundation's own published PDF, read by machine and converted to plain text. No letter was read by OCR. The authors lightly edited the letters for privacy before publishing, and ask readers to link to the foundation's versions."
+  ]
+ ],
+ "affiliation": "Nick Sleep, Qais Zakaria, Sleep, Zakaria and Company or the I.G.Y. Foundation",
+ "owner": "the letters are the work of Nick Sleep and Qais Zakaria and are published by the I.G.Y. Foundation",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Nick Sleep Kept Coming Back To",
+  "subtitle": "The ideas that recur across 12 years of Nomad letters",
+  "summary": "Twice a year he wrote to the partners of a small, concentrated fund. The same few ideas return: share prices are not business values, fair treatment of customers pays, and patience is the edge.",
+  "facts": [
+   "25 letters, 2002 to 2013",
+   "35 ideas",
+   "122 checked quotations"
+  ]
+ }
+}

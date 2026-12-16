@@ -300,6 +300,22 @@
         "70 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "sleep-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "sleep-letters.html",
+      "title": "What Nick Sleep Kept Coming Back To",
+      "subtitle": "The ideas that recur across 12 years of Nomad letters",
+      "summary": "Twice a year he wrote to the partners of a small, concentrated fund. The same few ideas return: share prices are not business values, fair treatment of customers pays, and patience is the edge.",
+      "facts": [
+        "25 letters, 2002 to 2013",
+        "35 ideas",
+        "122 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }
