@@ -151,6 +151,22 @@
         "124 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "dalio-essays",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "dalio-essays.html",
+      "title": "What Ray Dalio Kept Coming Back To",
+      "subtitle": "The ideas that recur across ten years of essays and papers",
+      "summary": "A count of the ideas in Ray Dalio's free essays and papers: big cycles, debt, wealth gaps and the stages of conflict, with checked quotations.",
+      "facts": [
+        "50 essays and papers, 2016 to 2026",
+        "40 ideas",
+        "87 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }

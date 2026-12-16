@@ -1,0 +1,2542 @@
+{
+"families": [
+{
+"id": "cycle",
+"label": "Cycles and history",
+"color": "--c-ride"
+},
+{
+"id": "money",
+"label": "Money, credit and debt",
+"color": "--c-right"
+},
+{
+"id": "wealth",
+"label": "Wealth, work and fairness",
+"color": "--c-cut"
+},
+{
+"id": "conflict",
+"label": "Politics and conflict",
+"color": "--c-stk"
+},
+{
+"id": "world",
+"label": "The world outside",
+"color": "--c-world"
+},
+{
+"id": "method",
+"label": "How he reasons",
+"color": "--c-old"
+},
+{
+"id": "person",
+"label": "The person in the essays",
+"color": "--c-feel"
+}
+],
+"eras": [
+{
+"label": "2016–17"
+},
+{
+"label": "2018–19"
+},
+{
+"label": "2020–21"
+},
+{
+"label": "2022–23"
+},
+{
+"label": "2024–25"
+},
+{
+"label": "2026"
+}
+],
+"min": 2,
+"letters": [
+{
+"id": "D20161219",
+"year": 2016,
+"title": "Reflections on the Trump Presidency, One Month after the Election"
+},
+{
+"id": "D20170322",
+"year": 2017,
+"title": "Populism: The Phenomenon"
+},
+{
+"id": "D20170512",
+"year": 2017,
+"title": "The Big Picture"
+},
+{
+"id": "D20171023",
+"year": 2017,
+"title": "Our Biggest Economic, Social, and Political Issue"
+},
+{
+"id": "D20171228",
+"year": 2017,
+"title": "Why Principles?"
+},
+{
+"id": "D20181106",
+"year": 2018,
+"title": "Productivity and Structural Reform: Why Countries Succeed and Fail"
+},
+{
+"id": "D20190405",
+"year": 2019,
+"title": "Why and How Capitalism Needs to Be Reformed (Parts 1 & 2)"
+},
+{
+"id": "D20190617",
+"year": 2019,
+"title": "What I Have For You"
+},
+{
+"id": "D20190717",
+"year": 2019,
+"title": "Paradigm Shifts"
+},
+{
+"id": "D20200423",
+"year": 2020,
+"title": "Chapter 2: The Big Cycle of Money, Credit, Debt, and Economic Activity"
+},
+{
+"id": "D20200603",
+"year": 2020,
+"title": "My Stream of Consciousness Thoughts About What's Going On"
+},
+{
+"id": "D20200716",
+"year": 2020,
+"title": "Chapter 5: The Big Cycles of the United States and the Dollar, Part 1"
+},
+{
+"id": "D20200721",
+"year": 2020,
+"title": "Chapter 5: The Big Cycles of the United States and the Dollar, Part 2"
+},
+{
+"id": "D20200916",
+"year": 2020,
+"title": "Chapter 6: The Big Cycle of China and Its Currency"
+},
+{
+"id": "D20220104",
+"year": 2022,
+"title": "The Changing World Order: The New Paradigm"
+},
+{
+"id": "D20220301",
+"year": 2022,
+"title": "The Changing World Order: Focusing on External Conflict and the Russia-Ukraine-NATO Situation"
+},
+{
+"id": "D20220317",
+"year": 2022,
+"title": "The Past Is Prologue: The Changing World Order; How the Sides Are Lining Up"
+},
+{
+"id": "D20220411",
+"year": 2022,
+"title": "How Can We Tell How the First Battle in the Long War for Control of the World Order Is Going?"
+},
+{
+"id": "D20221101",
+"year": 2022,
+"title": "The Changing World Order Is Approaching Stage 6 (The War Stage)"
+},
+{
+"id": "D20230426",
+"year": 2023,
+"title": "What I Think Is Going On 1) with China-US Relations, 2) with Their Relations with Other Countries, and 3) in China"
+},
+{
+"id": "D20231005",
+"year": 2023,
+"title": "The Failure of Kevin McCarthy is Another Step Away from Democracy and Toward Civil War"
+},
+{
+"id": "D20231127",
+"year": 2023,
+"title": "US Political Conflict: The Odds of Smart Bipartisan Leadership Are Rising"
+},
+{
+"id": "D20231221",
+"year": 2023,
+"title": "The Fourth Big Force: Climate Change"
+},
+{
+"id": "D20240116",
+"year": 2024,
+"title": "2024: A Pivotal Year on the Brink"
+},
+{
+"id": "D20240625",
+"year": 2024,
+"title": "Pick A Side And Fight For It, Keep Your Head Down, Or Flee"
+},
+{
+"id": "D20240709",
+"year": 2024,
+"title": "The Loss Of Trust In The Democratic Party And Next Steps"
+},
+{
+"id": "D20240826",
+"year": 2024,
+"title": "Where Will the Money and Productivity Come From?"
+},
+{
+"id": "D20241120",
+"year": 2024,
+"title": "What's Coming: The Changing Domestic and World Orders Under the Trump Administration"
+},
+{
+"id": "D20250326",
+"year": 2025,
+"title": "How Countries Go Broke: The Overall Big Cycle"
+},
+{
+"id": "D20250407",
+"year": 2025,
+"title": "Don't Make the Mistake of Thinking That What's Now Happening is Mostly About Tariffs"
+},
+{
+"id": "D20250513",
+"year": 2025,
+"title": "The Art of the Deals and the Forces Behind Them"
+},
+{
+"id": "D20250603",
+"year": 2025,
+"title": "How Countries Go Broke: The Big Cycle In a 5-Minute Read"
+},
+{
+"id": "D20250609",
+"year": 2025,
+"title": "Civil War?"
+},
+{
+"id": "D20250917",
+"year": 2025,
+"title": "It All Has Happened Before for the Same Reasons"
+},
+{
+"id": "D20251017",
+"year": 2025,
+"title": "My Answers to Your Questions about Gold"
+},
+{
+"id": "D20260126",
+"year": 2026,
+"title": "Money, Civil & International War, Minneapolis, and Beyond-in Perspective"
+},
+{
+"id": "D20260214",
+"year": 2026,
+"title": "It's Official: The World Order Has Broken Down"
+},
+{
+"id": "D20260224",
+"year": 2026,
+"title": "Investing In Light Of The Big Cycle"
+},
+{
+"id": "D20260316",
+"year": 2026,
+"title": "It All Comes Down to Who Controls the Strait of Hormuz: The \"Final Battle\""
+},
+{
+"id": "D20260407",
+"year": 2026,
+"title": "The Big Thing: We Are In A World War That Isn't Going To End Anytime Soon"
+},
+{
+"id": "D20260518",
+"year": 2026,
+"title": "Long Island University Commencement Speech"
+},
+{
+"id": "D20260604",
+"year": 2026,
+"title": "Why I Recommend Being a Global Macro Long-Short Investor"
+},
+{
+"id": "D20260610",
+"year": 2026,
+"title": "Principled Thinking and AI Need to Go Together"
+},
+{
+"id": "D20260615",
+"year": 2026,
+"title": "Investment Principles: What Should You Do Under Existing Conditions?"
+},
+{
+"id": "D20260618",
+"year": 2026,
+"title": "The Tribute System: The New World Order"
+},
+{
+"id": "D20260706",
+"year": 2026,
+"title": "My Reflections on July 4th as America Turns 250"
+},
+{
+"id": "D20260821",
+"year": 2026,
+"title": "How Countries Go Broke: The Dynamic Behind What is Happening Now"
+},
+{
+"id": "D20260831",
+"year": 2026,
+"title": "A Clear and Classic Big Test of U.S. Power"
+},
+{
+"id": "D20261013",
+"year": 2026,
+"title": "The Numbers Behind the Bond Bear Market (with a Look at Equities)"
+},
+{
+"id": "D20261109",
+"year": 2026,
+"title": "What I Think of The Results of the U.S. Midterm Elections"
+}
+],
+"years": [
+{
+"year": 2016,
+"memos": [
+{
+"id": "D20161219",
+"title": "Reflections on the Trump Presidency, One Month after the Election",
+"date": "2016-12-19",
+"words": 1574,
+"src": "https://www.linkedin.com/pulse/reflections-trump-presidency-one-month-after-election-ray-dalio"
+}
+]
+},
+{
+"year": 2017,
+"memos": [
+{
+"id": "D20170322",
+"title": "Populism: The Phenomenon",
+"date": "2017-03-22",
+"words": 24868,
+"src": "https://www.economicprinciples.org/downloads/bw-populism-the-phenomenon.pdf"
+},
+{
+"id": "D20170512",
+"title": "The Big Picture",
+"date": "2017-05-12",
+"words": 1678,
+"src": "https://www.linkedin.com/pulse/big-picture-ray-dalio"
+},
+{
+"id": "D20171023",
+"title": "Our Biggest Economic, Social, and Political Issue",
+"date": "2017-10-23",
+"words": 2638,
+"src": "https://www.linkedin.com/pulse/our-biggest-economic-social-political-issue-two-economies-ray-dalio"
+},
+{
+"id": "D20171228",
+"title": "Why Principles?",
+"date": "2017-12-28",
+"words": 1061,
+"src": "https://www.linkedin.com/pulse/why-principles-ray-dalio"
+}
+]
+},
+{
+"year": 2018,
+"memos": [
+{
+"id": "D20181106",
+"title": "Productivity and Structural Reform: Why Countries Succeed and Fail",
+"date": "2018-11-06",
+"words": 14900,
+"src": "https://www.economicprinciples.org/downloads/ray_dalio__how_the_economic_machine_works__leveragings_and_deleveragings.pdf"
+}
+]
+},
+{
+"year": 2019,
+"memos": [
+{
+"id": "D20190405",
+"title": "Why and How Capitalism Needs to Be Reformed (Parts 1 & 2)",
+"date": "2019-04-05",
+"words": 7527,
+"src": "https://www.linkedin.com/pulse/why-how-capitalism-needs-reformed-parts-1-2-ray-dalio"
+},
+{
+"id": "D20190617",
+"title": "What I Have For You",
+"date": "2019-06-17",
+"words": 1934,
+"src": "https://www.linkedin.com/pulse/what-i-have-offer-you-ray-dalio-1f"
+},
+{
+"id": "D20190717",
+"title": "Paradigm Shifts",
+"date": "2019-07-17",
+"words": 12072,
+"src": "https://www.economicprinciples.org/downloads/Paradigm-Shifts.pdf"
+}
+]
+},
+{
+"year": 2020,
+"memos": [
+{
+"id": "D20200423",
+"title": "Chapter 2: The Big Cycle of Money, Credit, Debt, and Economic Activity",
+"date": "2020-04-23",
+"words": 14540,
+"src": "https://www.linkedin.com/pulse/money-credit-debt-ray-dalio"
+},
+{
+"id": "D20200603",
+"title": "My Stream of Consciousness Thoughts About What's Going On",
+"date": "2020-06-03",
+"words": 2202,
+"src": "https://www.linkedin.com/pulse/my-stream-consciousness-thoughts-whats-going-ray-dalio"
+},
+{
+"id": "D20200716",
+"title": "Chapter 5: The Big Cycles of the United States and the Dollar, Part 1",
+"date": "2020-07-16",
+"words": 7428,
+"src": "https://www.linkedin.com/pulse/chapter-4-big-cycle-united-states-dollar-part-1-ray-dalio"
+},
+{
+"id": "D20200721",
+"title": "Chapter 5: The Big Cycles of the United States and the Dollar, Part 2",
+"date": "2020-07-21",
+"words": 10606,
+"src": "https://www.linkedin.com/pulse/big-cycle-united-states-dollar-part-2-ray-dalio"
+},
+{
+"id": "D20200916",
+"title": "Chapter 6: The Big Cycle of China and Its Currency",
+"date": "2020-09-16",
+"words": 16227,
+"src": "https://www.linkedin.com/pulse/chapter-6-big-cycle-china-its-currency-ray-dalio"
+}
+]
+},
+{
+"year": 2021,
+"memos": []
+},
+{
+"year": 2022,
+"memos": [
+{
+"id": "D20220104",
+"title": "The Changing World Order: The New Paradigm",
+"date": "2022-01-04",
+"words": 2494,
+"src": "https://www.linkedin.com/pulse/changing-world-order-new-paradigm-ray-dalio"
+},
+{
+"id": "D20220301",
+"title": "The Changing World Order: Focusing on External Conflict and the Russia-Ukraine-NATO Situation",
+"date": "2022-03-01",
+"words": 3217,
+"src": "https://www.linkedin.com/pulse/changing-world-order-focusing-external-conflict-situation-ray-dalio"
+},
+{
+"id": "D20220317",
+"title": "The Past Is Prologue: The Changing World Order; How the Sides Are Lining Up",
+"date": "2022-03-17",
+"words": 2383,
+"src": "https://www.linkedin.com/pulse/past-prologue-changing-world-order-how-sides-lining-up-ray-dalio"
+},
+{
+"id": "D20220411",
+"title": "How Can We Tell How the First Battle in the Long War for Control of the World Order Is Going?",
+"date": "2022-04-11",
+"words": 1721,
+"src": "https://www.linkedin.com/pulse/how-can-we-tell-first-battle-long-war-control-world-order-ray-dalio"
+},
+{
+"id": "D20221101",
+"title": "The Changing World Order Is Approaching Stage 6 (The War Stage)",
+"date": "2022-11-01",
+"words": 4369,
+"src": "https://www.linkedin.com/pulse/changing-world-order-approaching-stage-6-war-ray-dalio"
+}
+]
+},
+{
+"year": 2023,
+"memos": [
+{
+"id": "D20230426",
+"title": "What I Think Is Going On 1) with China-US Relations, 2) with Their Relations with Other Countries, and 3) in China",
+"date": "2023-04-26",
+"words": 4783,
+"src": "https://www.linkedin.com/pulse/what-i-think-going-1-china-us-relations-2-other-countries-ray-dalio"
+},
+{
+"id": "D20231005",
+"title": "The Failure of Kevin McCarthy is Another Step Away from Democracy and Toward Civil War",
+"date": "2023-10-05",
+"words": 1438,
+"src": "https://www.linkedin.com/pulse/failure-kevin-mccarthy-another-step-away-from-democracy-ray-dalio"
+},
+{
+"id": "D20231127",
+"title": "US Political Conflict: The Odds of Smart Bipartisan Leadership Are Rising",
+"date": "2023-11-27",
+"words": 1394,
+"src": "https://www.linkedin.com/pulse/us-political-conflict-odds-smart-bipartisan-leadership-ray-dalio-tal5e"
+},
+{
+"id": "D20231221",
+"title": "The Fourth Big Force: Climate Change",
+"date": "2023-12-21",
+"words": 2355,
+"src": "https://www.linkedin.com/pulse/fourth-big-force-climate-change-ray-dalio-vmt5e"
+}
+]
+},
+{
+"year": 2024,
+"memos": [
+{
+"id": "D20240116",
+"title": "2024: A Pivotal Year on the Brink",
+"date": "2024-01-16",
+"words": 4669,
+"src": "https://www.linkedin.com/pulse/2024-pivotal-year-brink-ray-dalio-fwgie"
+},
+{
+"id": "D20240625",
+"title": "Pick A Side And Fight For It, Keep Your Head Down, Or Flee",
+"date": "2024-06-25",
+"words": 9779,
+"src": "https://www.linkedin.com/pulse/pick-side-fight-keep-your-head-down-flee-ray-dalio-53fpe"
+},
+{
+"id": "D20240709",
+"title": "The Loss Of Trust In The Democratic Party And Next Steps",
+"date": "2024-07-09",
+"words": 1692,
+"src": "https://www.linkedin.com/pulse/loss-trust-democratic-party-next-steps-ray-dalio-zmnfe"
+},
+{
+"id": "D20240826",
+"title": "Where Will the Money and Productivity Come From?",
+"date": "2024-08-26",
+"words": 2263,
+"src": "https://www.linkedin.com/pulse/where-money-productivity-come-from-ray-dalio-fetve"
+},
+{
+"id": "D20241120",
+"title": "What's Coming: The Changing Domestic and World Orders Under the Trump Administration",
+"date": "2024-11-20",
+"words": 2425,
+"src": "https://www.linkedin.com/pulse/whats-coming-changing-domestic-world-orders-under-trump-ray-dalio-v4yge"
+}
+]
+},
+{
+"year": 2025,
+"memos": [
+{
+"id": "D20250326",
+"title": "How Countries Go Broke: The Overall Big Cycle",
+"date": "2025-03-26",
+"words": 5642,
+"src": "https://www.linkedin.com/pulse/how-countries-go-broke-overall-big-cycle-ray-dalio-r74fe"
+},
+{
+"id": "D20250407",
+"title": "Don't Make the Mistake of Thinking That What's Now Happening is Mostly About Tariffs",
+"date": "2025-04-07",
+"words": 1548,
+"src": "https://www.linkedin.com/pulse/dont-make-mistake-thinking-whats-now-happening-mostly-ray-dalio-w8dbe"
+},
+{
+"id": "D20250513",
+"title": "The Art of the Deals and the Forces Behind Them",
+"date": "2025-05-13",
+"words": 1583,
+"src": "https://www.linkedin.com/pulse/art-deals-forces-behind-them-ray-dalio-szbee"
+},
+{
+"id": "D20250603",
+"title": "How Countries Go Broke: The Big Cycle In a 5-Minute Read",
+"date": "2025-06-03",
+"words": 3380,
+"src": "https://www.linkedin.com/pulse/how-countries-go-broke-big-cycle-tiny-nutshell-ray-dalio-flnce"
+},
+{
+"id": "D20250609",
+"title": "Civil War?",
+"date": "2025-06-09",
+"words": 8270,
+"src": "https://www.linkedin.com/pulse/civil-war-ray-dalio-ippje"
+},
+{
+"id": "D20250917",
+"title": "It All Has Happened Before for the Same Reasons",
+"date": "2025-09-17",
+"words": 2458,
+"src": "https://www.linkedin.com/pulse/all-has-happened-before-same-reasons-ray-dalio-0alre"
+},
+{
+"id": "D20251017",
+"title": "My Answers to Your Questions about Gold",
+"date": "2025-10-17",
+"words": 3698,
+"src": "https://www.linkedin.com/pulse/my-answers-your-questions-gold-ray-dalio-hcr9e"
+}
+]
+},
+{
+"year": 2026,
+"memos": [
+{
+"id": "D20260126",
+"title": "Money, Civil & International War, Minneapolis, and Beyond-in Perspective",
+"date": "2026-01-26",
+"words": 6842,
+"src": "https://www.linkedin.com/pulse/money-civil-international-war-minneapolis-beyondin-ray-dalio-tofee"
+},
+{
+"id": "D20260214",
+"title": "It's Official: The World Order Has Broken Down",
+"date": "2026-02-14",
+"words": 7114,
+"src": "https://www.linkedin.com/pulse/its-official-world-order-has-broken-down-ray-dalio-cuofe"
+},
+{
+"id": "D20260224",
+"title": "Investing In Light Of The Big Cycle",
+"date": "2026-02-24",
+"words": 5516,
+"src": "https://www.linkedin.com/pulse/investing-light-big-cycle-ray-dalio-lpe8e"
+},
+{
+"id": "D20260316",
+"title": "It All Comes Down to Who Controls the Strait of Hormuz: The \"Final Battle\"",
+"date": "2026-03-16",
+"words": 2165,
+"src": "https://www.linkedin.com/pulse/all-comes-down-who-controls-strait-hormuz-final-battle-ray-dalio-ienne"
+},
+{
+"id": "D20260407",
+"title": "The Big Thing: We Are In A World War That Isn't Going To End Anytime Soon",
+"date": "2026-04-07",
+"words": 3940,
+"src": "https://www.linkedin.com/pulse/big-thing-we-world-war-isnt-going-end-anytime-soon-ray-dalio-sbrqe"
+},
+{
+"id": "D20260518",
+"title": "Long Island University Commencement Speech",
+"date": "2026-05-18",
+"words": 2284,
+"src": "https://www.linkedin.com/pulse/long-island-university-commencement-speech-ray-dalio-ujkge"
+},
+{
+"id": "D20260604",
+"title": "Why I Recommend Being a Global Macro Long-Short Investor",
+"date": "2026-06-04",
+"words": 891,
+"src": "https://www.linkedin.com/pulse/why-i-recommend-being-global-macro-long-short-investor-ray-dalio-liiae"
+},
+{
+"id": "D20260610",
+"title": "Principled Thinking and AI Need to Go Together",
+"date": "2026-06-10",
+"words": 896,
+"src": "https://www.linkedin.com/pulse/principled-thinking-ai-need-go-together-ray-dalio-jo84e"
+},
+{
+"id": "D20260615",
+"title": "Investment Principles: What Should You Do Under Existing Conditions?",
+"date": "2026-06-15",
+"words": 2723,
+"src": "https://www.linkedin.com/pulse/investment-principles-what-should-you-do-under-existing-ray-dalio-kokac"
+},
+{
+"id": "D20260618",
+"title": "The Tribute System: The New World Order",
+"date": "2026-06-18",
+"words": 5525,
+"src": "https://www.linkedin.com/pulse/tribute-system-new-world-order-ray-dalio-kraac"
+},
+{
+"id": "D20260706",
+"title": "My Reflections on July 4th as America Turns 250",
+"date": "2026-07-06",
+"words": 1440,
+"src": "https://www.linkedin.com/pulse/my-reflections-july-4th-america-turns-250-ray-dalio-4uhjc"
+},
+{
+"id": "D20260821",
+"title": "How Countries Go Broke: The Dynamic Behind What is Happening Now",
+"date": "2026-08-21",
+"words": 3467,
+"src": "https://www.linkedin.com/pulse/how-countries-go-broke-dynamic-behind-what-happening-now-ray-dalio-rvl6c"
+},
+{
+"id": "D20260831",
+"title": "A Clear and Classic Big Test of U.S. Power",
+"date": "2026-08-31",
+"words": 549,
+"src": "https://www.linkedin.com/pulse/clear-classic-big-test-us-power-ray-dalio-jghwc"
+},
+{
+"id": "D20261013",
+"title": "The Numbers Behind the Bond Bear Market (with a Look at Equities)",
+"date": "2026-10-13",
+"words": 5889,
+"src": "https://www.linkedin.com/pulse/numbers-behind-bond-bear-market-look-equities-ray-dalio-he3jc"
+},
+{
+"id": "D20261109",
+"title": "What I Think of The Results of the U.S. Midterm Elections",
+"date": "2026-11-09",
+"words": 1507,
+"src": "https://www.linkedin.com/pulse/what-i-think-results-us-midterm-elections-ray-dalio-2dnle"
+}
+]
+}
+],
+"totals": {
+"letters": 50,
+"words": 241564,
+"first": 2016,
+"last": 2026
+},
+"themes": [
+{
+"id": "china",
+"family": "world",
+"label": "China",
+"say": "China is the rising power in his story. He wrote a full chapter on its big cycle and returns to US-China relations often.",
+"quotes": [
+{
+"letter": "D20241120",
+"text": "Also, the realization that the United States is in an economic war and a geopolitical war, and could find itself in a military war, with China as well as with others like Russia, Iran, and North Korea, will have big effects on domestic security and domestic policies."
+},
+{
+"letter": "D20230426",
+"text": "Today's post is the follow-up I promised, focusing on the great power conflict and what's going on with China."
+}
+],
+"n": 36,
+"mentions": 924,
+"bits": "11100110111111111011010110011110111111110001100111",
+"era": [
+[
+3,
+5
+],
+[
+3,
+4
+],
+[
+5,
+5
+],
+[
+6,
+9
+],
+[
+9,
+12
+],
+[
+10,
+15
+]
+]
+},
+{
+"id": "worldorder",
+"family": "world",
+"label": "The world order",
+"say": "How countries rank and relate to one another changes over time. He says the current arrangement is under strain.",
+"quotes": [
+{
+"letter": "D20220317",
+"text": "In this post, I want to pass along what I'm seeing about the sides coalescing in a fight for control of the world order."
+},
+{
+"letter": "D20240116",
+"text": "As you will see, the world order is by and large changing according to the template."
+}
+],
+"n": 28,
+"mentions": 185,
+"bits": "00000001010111111111011110111110110111110000100000",
+"era": [
+[
+0,
+5
+],
+[
+1,
+4
+],
+[
+4,
+5
+],
+[
+8,
+9
+],
+[
+9,
+12
+],
+[
+6,
+15
+]
+]
+},
+{
+"id": "bigcycle",
+"family": "cycle",
+"label": "The Big Cycle",
+"say": "His main frame. Money, politics and world power each rise and fall in long, repeating patterns, and he reads the present as a point on that pattern.",
+"quotes": [
+{
+"letter": "D20250917",
+"text": "These events are all following my Big Cycle template that points toward breakdowns in monetary, political, and geopolitical orders."
+},
+{
+"letter": "D20200423",
+"text": "Typically the big cycles start with a new world order-i.e., a new way of operating both domestically and internationally that includes a new monetary system and new political systems."
+}
+],
+"n": 24,
+"mentions": 188,
+"bits": "00000000010111011010000110101111110111110000101001",
+"era": [
+[
+0,
+5
+],
+[
+0,
+4
+],
+[
+4,
+5
+],
+[
+3,
+9
+],
+[
+9,
+12
+],
+[
+8,
+15
+]
+]
+},
+{
+"id": "principles",
+"family": "method",
+"label": "Principles",
+"say": "He frames his ideas as principles: rules for dealing with how things work, written down so they can be tested.",
+"quotes": [
+{
+"letter": "D20171228",
+"text": "I'm now at a stage in my life where I want to pass along the principles that helped me be successful rather than to be more successful myself."
+},
+{
+"letter": "D20190617",
+"text": "By principled thinking I mean embracing reality, seeing how reality works and having effective ways for dealing with reality (i.e., principles)."
+}
+],
+"n": 23,
+"mentions": 127,
+"bits": "00001011110010110011000110101000110111111010000000",
+"era": [
+[
+1,
+5
+],
+[
+3,
+4
+],
+[
+2,
+5
+],
+[
+4,
+9
+],
+[
+6,
+12
+],
+[
+7,
+15
+]
+]
+},
+{
+"id": "centralbank",
+"family": "money",
+"label": "Central banks and the Fed",
+"say": "He watches what central banks do, and argues they usually act the way the past cases say they will.",
+"quotes": [
+{
+"letter": "D20250917",
+"text": "Because I have seen the dynamics that are now driving things in over 50 cases in history, I understand what central banks and central governments have done when they were in analogous positions because it is logical for them to do such things."
+},
+{
+"letter": "D20241120",
+"text": "If the Fed continues in its path to cut interest rates (which I don't think it should do), that will also shift a lot of cash that is saved in money market funds and other deposits into other markets, which will be stimulative to markets and the economy."
+}
+],
+"n": 22,
+"mentions": 332,
+"bits": "01110010110111100010000110010001111011000000001010",
+"era": [
+[
+3,
+5
+],
+[
+2,
+4
+],
+[
+4,
+5
+],
+[
+2,
+9
+],
+[
+7,
+12
+],
+[
+4,
+15
+]
+]
+},
+{
+"id": "civilwar",
+"family": "conflict",
+"label": "Internal conflict and civil war",
+"say": "The fights inside a country, and how they can end in breakdown, take up more of his later writing.",
+"quotes": [
+{
+"letter": "D20170512",
+"text": "So we fear that whatever the magnitude of the downturn that eventually comes, whenever it eventually comes, it will likely produce much greater social and political conflict than currently exists."
+},
+{
+"letter": "D20240625",
+"text": "The conflicts in the late part of Stage 5 typically build up to a crescendo that triggers the violent fighting that signifies the transition into what historians stamp as official civil war periods, which I am identifying as Stage 6 in the Big Cycle."
+}
+],
+"n": 22,
+"mentions": 303,
+"bits": "01100000100111110110111110100000100111000000100001",
+"era": [
+[
+2,
+5
+],
+[
+1,
+4
+],
+[
+3,
+5
+],
+[
+7,
+9
+],
+[
+4,
+12
+],
+[
+5,
+15
+]
+]
+},
+{
+"id": "book",
+"family": "person",
+"label": "His books",
+"say": "He points readers to his books, often to say where an idea is explained in full.",
+"quotes": [
+{
+"letter": "D20171228",
+"text": "Unfortunately, I can't explain all them in this limited space, which is why I wrote the book."
+},
+{
+"letter": "D20200423",
+"text": "I will publish the book this fall but felt that, as I was writing it, the learning I was getting from my research was very helpful in understanding what is happening right now, so I wanted to pass it along to you as a work-in-progress."
+}
+],
+"n": 22,
+"mentions": 96,
+"bits": "00000001010000111111000110100101110101110000001011",
+"era": [
+[
+0,
+5
+],
+[
+1,
+4
+],
+[
+1,
+5
+],
+[
+6,
+9
+],
+[
+7,
+12
+],
+[
+7,
+15
+]
+]
+},
+{
+"id": "debtcrisis",
+"family": "money",
+"label": "Debt crises",
+"say": "Debts that grow faster than incomes end badly. He returns to the cases where governments and borrowers could not pay.",
+"quotes": [
+{
+"letter": "D20200423",
+"text": "By producing money and giving it to debtors in need, central banks can prevent the debt crisis dynamic that I just explained."
+},
+{
+"letter": "D20190617",
+"text": "I wrote \"Principles for Navigating Big Debt Crises,\" which is for people who are interested in how debt cycles work and how to navigate them."
+}
+],
+"n": 21,
+"mentions": 182,
+"bits": "01100110110111000010000010001101101011001000001010",
+"era": [
+[
+2,
+5
+],
+[
+3,
+4
+],
+[
+4,
+5
+],
+[
+1,
+9
+],
+[
+6,
+12
+],
+[
+5,
+15
+]
+]
+},
+{
+"id": "printing",
+"family": "money",
+"label": "Printing money",
+"say": "When debts get too large, governments and central banks create money to ease them. He expects that to lower what money is worth.",
+"quotes": [
+{
+"letter": "D20240625",
+"text": "That leading indicator is turned on when governments that can't print money have to raise taxes and cut spending, or when those that can print money print a lot of it and buy a lot of government debt."
+},
+{
+"letter": "D20250513",
+"text": "In other words, this over-indebtedness will require governments to get more money via fiscal moves (i.e., taxes and spending) and/or via more debt monetization, which will have big impacts one way or another."
+}
+],
+"n": 19,
+"mentions": 137,
+"bits": "01000000110111110010000010001001101111000000001010",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+4,
+5
+],
+[
+3,
+9
+],
+[
+5,
+12
+],
+[
+5,
+15
+]
+]
+},
+{
+"id": "taxes",
+"family": "wealth",
+"label": "Taxes",
+"say": "Taxes come up as one of the ways governments raise money when they are short, and as a risk to wealth in hard times.",
+"quotes": [
+{
+"letter": "D20240826",
+"text": "We do know that those of the left will get some large amount of money by taxing the rich and companies, but we don't know how much it will be and whether it be in the form of wealth taxes as well as income taxes."
+},
+{
+"letter": "D20220301",
+"text": "Protecting one's wealth in times of war is difficult because normal economic activities are curtailed, traditionally safe investments are not safe, capital mobility is limited, and high taxes are imposed when people and countries are fighting for their survival."
+}
+],
+"n": 19,
+"mentions": 107,
+"bits": "01010010110100100000001110110000110111000001000010",
+"era": [
+[
+2,
+5
+],
+[
+2,
+4
+],
+[
+2,
+5
+],
+[
+2,
+9
+],
+[
+6,
+12
+],
+[
+5,
+15
+]
+]
+},
+{
+"id": "productivity",
+"family": "wealth",
+"label": "Productivity",
+"say": "Over the long run, he says, living standards follow how much people produce, so he keeps asking whether prosperity is broad.",
+"quotes": [
+{
+"letter": "D20170512",
+"text": "There are three big forces that drive economies: there's the normal business/short-term debt cycle that typically takes 5 to 10 years, there's the long-term debt cycle, and there's productivity."
+},
+{
+"letter": "D20240625",
+"text": "To have peace and prosperity, a society must have productivity that benefits most people."
+}
+],
+"n": 18,
+"mentions": 210,
+"bits": "00100110110111000000000110111000110100000000110000",
+"era": [
+[
+1,
+5
+],
+[
+3,
+4
+],
+[
+4,
+5
+],
+[
+0,
+9
+],
+[
+7,
+12
+],
+[
+3,
+15
+]
+]
+},
+{
+"id": "mechanics",
+"family": "method",
+"label": "Mechanics and templates",
+"say": "He explains events as cause and effect, and he lays his patterns out as templates that readers can check against the news.",
+"quotes": [
+{
+"letter": "D20260126",
+"text": "I am a global macro investor whose approach to betting on what is going to happen is to understand the mechanics of how things work by learning the lessons of history."
+},
+{
+"letter": "D20221101",
+"text": "In these 4,500 words, I will be packing in a lot to explain the mechanics of what is happening."
+}
+],
+"n": 18,
+"mentions": 90,
+"bits": "01100110110011000000000110101001110100000000001010",
+"era": [
+[
+2,
+5
+],
+[
+3,
+4
+],
+[
+3,
+5
+],
+[
+0,
+9
+],
+[
+7,
+12
+],
+[
+3,
+15
+]
+]
+},
+{
+"id": "inflation",
+"family": "money",
+"label": "Inflation",
+"say": "Prices rise as more money chases the same goods. He ties inflation to the debt cycle and to political fights over it.",
+"quotes": [
+{
+"letter": "D20200721",
+"text": "I remember inflation becoming the biggest political problem, which led President Nixon to create controls on prices and wages, which created great economic distortions that, along with Vietnam and Watergate, brought him down."
+},
+{
+"letter": "D20220411",
+"text": "As a result both inflation and rising interest rates are beginning a squeeze in buying power that is coming from both ends."
+}
+],
+"n": 17,
+"mentions": 235,
+"bits": "01100000110011110110010100000001001001000000001010",
+"era": [
+[
+2,
+5
+],
+[
+1,
+4
+],
+[
+3,
+5
+],
+[
+5,
+9
+],
+[
+3,
+12
+],
+[
+3,
+15
+]
+]
+},
+{
+"id": "capitalism",
+"family": "wealth",
+"label": "Capitalism and its fixes",
+"say": "He describes himself as a capitalist and also argues that it needs reform so that more people share in the results.",
+"quotes": [
+{
+"letter": "D20190405",
+"text": "At age 12 one might say that I became a capitalist because that's when I took the money I earned doing various jobs, like delivering newspapers, mowing lawns, and caddying and put it in the stock market when the stock market was hot."
+}
+],
+"n": 17,
+"mentions": 161,
+"bits": "01000010100111000001000011100010100111000000110000",
+"era": [
+[
+1,
+5
+],
+[
+2,
+4
+],
+[
+3,
+5
+],
+[
+1,
+9
+],
+[
+5,
+12
+],
+[
+5,
+15
+]
+]
+},
+{
+"id": "populism",
+"family": "conflict",
+"label": "Populism",
+"say": "Out of economic pain and wealth gaps come angry movements on the left and the right, and he compares the cases across history.",
+"quotes": [
+{
+"letter": "D20250326",
+"text": "Typically, this leads to intensifying populist conflicts between those of the hard right, those of the weak middle, and those of the hard left."
+},
+{
+"letter": "D20190717",
+"text": "Because the monetary policy caused asset prices to rise and because compensation didn't keep up, the wealth gap widened, a conflict between socialists and capitalists emerged, and there was the rise of populism and nationalism globally."
+}
+],
+"n": 17,
+"mentions": 228,
+"bits": "01000010100110010110000010101110110110000000000000",
+"era": [
+[
+1,
+5
+],
+[
+2,
+4
+],
+[
+2,
+5
+],
+[
+3,
+9
+],
+[
+7,
+12
+],
+[
+2,
+15
+]
+]
+},
+{
+"id": "democracy",
+"family": "conflict",
+"label": "Democracy under strain",
+"say": "He asks what keeps democratic systems working and what happens when they break down.",
+"quotes": [
+{
+"letter": "D20250407",
+"text": "History also shows that strong autocratic leaders emerge as classic democracy and classic rule of law are removed as barriers to autocratic leadership."
+},
+{
+"letter": "D20260126",
+"text": "Democracy has also been shown to break down in times of great conflict."
+}
+],
+"n": 17,
+"mentions": 153,
+"bits": "01000000001111000001100010101110110110000000000001",
+"era": [
+[
+1,
+5
+],
+[
+0,
+4
+],
+[
+4,
+5
+],
+[
+2,
+9
+],
+[
+7,
+12
+],
+[
+3,
+15
+]
+]
+},
+{
+"id": "empires",
+"family": "cycle",
+"label": "Empires rise and fall",
+"say": "Leading powers are his case studies. He compares the Dutch, British and American cases, and Chinese dynasties, to see what they share.",
+"quotes": [
+{
+"letter": "D20260214",
+"text": "From my study of Chinese dynasties and European empires, I've learned that the financial strength to outspend one's rivals is one of the most important strengths a country can have."
+},
+{
+"letter": "D20260316",
+"text": "The pattern of events that leads to the breakdown of empires is almost always the same."
+},
+{
+"letter": "D20240625",
+"text": "In fact, improvements in education and infrastructure, even those financed by debt, were essential ingredients behind the rises of virtually all empires, and declines in the quality of these investments were almost always ingredients behind empires' declines."
+}
+],
+"n": 16,
+"mentions": 99,
+"bits": "01000000010111110000000010001000100111100001100000",
+"era": [
+[
+1,
+5
+],
+[
+0,
+4
+],
+[
+4,
+5
+],
+[
+2,
+9
+],
+[
+3,
+12
+],
+[
+6,
+15
+]
+]
+},
+{
+"id": "rates",
+"family": "money",
+"label": "Interest rates",
+"say": "Where rates sit tells him where a country is in its debt cycle, and what central banks can still do.",
+"quotes": [
+{
+"letter": "D20170512",
+"text": "Real and nominal interest rates are low-as they should be given where we are in the longterm debt cycle."
+},
+{
+"letter": "D20220411",
+"text": "As a result both inflation and rising interest rates are beginning a squeeze in buying power that is coming from both ends."
+}
+],
+"n": 15,
+"mentions": 211,
+"bits": "01100000110010100110000100000001011001000000001010",
+"era": [
+[
+2,
+5
+],
+[
+1,
+4
+],
+[
+2,
+5
+],
+[
+3,
+9
+],
+[
+4,
+12
+],
+[
+3,
+15
+]
+]
+},
+{
+"id": "gold",
+"family": "money",
+"label": "Gold",
+"say": "He sees gold as money that holds its value when paper money loses value or the system is under strain.",
+"quotes": [
+{
+"letter": "D20200423",
+"text": "When that happened-on the evening of August 15, when President Nixon spoke to the nation and told the world that the dollar would no longer be tied to gold-I watched that on TV and thought, \"Oh my God, the monetary system as we know it is ending,\" and it was."
+},
+{
+"letter": "D20190717",
+"text": "I think these are unlikely to be good real returning investments and that those that will most likely do best will be those that do well when the value of money is being depreciated and domestic and international conflicts are significant, such as gold."
+}
+],
+"n": 15,
+"mentions": 322,
+"bits": "01000000110111010000000000000001011011100100001000",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+4,
+5
+],
+[
+1,
+9
+],
+[
+3,
+12
+],
+[
+5,
+15
+]
+]
+},
+{
+"id": "deficits",
+"family": "money",
+"label": "Budget deficits",
+"say": "Big government deficits are one of his main worries about the US, and he gives a target for cutting them.",
+"quotes": [
+{
+"letter": "D20250603",
+"text": "For example, if the budget deficit is lowered to about 3% of GDP from what I and most others project to be about 7% of GDP, that would reduce the risks a lot."
+},
+{
+"letter": "D20240625",
+"text": "To be more specific, when the government runs out of money (by running a big deficit, having large debts, and not having access to adequate credit), it has limited options."
+}
+],
+"n": 14,
+"mentions": 97,
+"bits": "01000000100111000000000010000011110110000000001010",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+3,
+5
+],
+[
+0,
+9
+],
+[
+5,
+12
+],
+[
+4,
+15
+]
+]
+},
+{
+"id": "wealthgap",
+"family": "wealth",
+"label": "The wealth gap",
+"say": "Large gaps in wealth and income appear again and again as a cause of political conflict.",
+"quotes": [
+{
+"letter": "D20171023",
+"text": "Because the economic, social, and political consequences of an economic downturn would likely be severe, if I were running Fed policy, I would want to take this into consideration and keep an eye on the economy of the bottom 60%."
+},
+{
+"letter": "D20200916",
+"text": "Also, as far as the wealth gap goes, we both see that it has been a big issue throughout history that can threaten all systems."
+},
+{
+"letter": "D20240625",
+"text": "From studying 50-plus civil wars and revolutions, it became clear that the single most reliable leading indicator of civil war or revolution is bankrupt government finances combined with big wealth gaps."
+}
+],
+"n": 14,
+"mentions": 178,
+"bits": "01010010110111100000000010000000100111000000000000",
+"era": [
+[
+2,
+5
+],
+[
+2,
+4
+],
+[
+4,
+5
+],
+[
+1,
+9
+],
+[
+2,
+12
+],
+[
+3,
+15
+]
+]
+},
+{
+"id": "bipartisan",
+"family": "conflict",
+"label": "Both sides",
+"say": "He says he does not take a side and keeps hoping for compromise between the political camps.",
+"quotes": [
+{
+"letter": "D20190405",
+"text": "I believe that we will do this in a bipartisan and skilled way or we will hurt each other."
+},
+{
+"letter": "D20200603",
+"text": "We would pursue the best path to achieving this goal through thoughtful disagreement and compromise rather than a desire for one side to force its solutions on the other side."
+}
+],
+"n": 13,
+"mentions": 89,
+"bits": "01000010001000000001110111100000000000010000010001",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+1,
+5
+],
+[
+3,
+9
+],
+[
+4,
+12
+],
+[
+3,
+15
+]
+]
+},
+{
+"id": "history",
+"family": "cycle",
+"label": "Learn from history",
+"say": "He argues that what looks new has usually happened before, and that studying earlier cases is the best guide to what comes next.",
+"quotes": [
+{
+"letter": "D20200916",
+"text": "My study of history and my thinking about cause/effect relationships are what have led me to my beliefs about what works well."
+},
+{
+"letter": "D20250917",
+"text": "What follows are all things I have recently seen in the news that I haven't seen through most of my lifetime but that I have seen many times before in my study of history."
+},
+{
+"letter": "D20231005",
+"text": "As you probably know, I believe that there are five major interrelated forces that are now driving most everything in ways that have never happened before in our lifetimes but have happened many times in history."
+}
+],
+"n": 12,
+"mentions": 48,
+"bits": "00000000000001000100100010101100110100110000000000",
+"era": [
+[
+0,
+5
+],
+[
+0,
+4
+],
+[
+1,
+5
+],
+[
+2,
+9
+],
+[
+6,
+12
+],
+[
+3,
+15
+]
+]
+},
+{
+"id": "dollar",
+"family": "money",
+"label": "The dollar and reserve currencies",
+"say": "Reserve currencies carry a country's power. He describes how each has lost its standing when its debts piled up.",
+"quotes": [
+{
+"letter": "D20250603",
+"text": "The dynamic I am describing explains how a reserve currency loses its effectiveness as a storehold of wealth."
+},
+{
+"letter": "D20200423",
+"text": "The last big long-term debt cycle, which is the one that we are now in, was designed in 1944 in Bretton Woods, New Hampshire, and was put in place in 1945 when World War II ended and we began the dollar/US-dominated world order."
+}
+],
+"n": 12,
+"mentions": 160,
+"bits": "01000000110111100100000000000001000000100000001010",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+4,
+5
+],
+[
+2,
+9
+],
+[
+1,
+12
+],
+[
+3,
+15
+]
+]
+},
+{
+"id": "reality",
+"family": "method",
+"label": "Reality and what is true",
+"say": "He starts from seeing how things actually are, and asks for open disagreement to get there.",
+"quotes": [
+{
+"letter": "D20171228",
+"text": "Reality works as reality works. In order to be successful, you need to know how reality works and operate by principles for dealing with it that get you what you want."
+},
+{
+"letter": "D20200916",
+"text": "This experience of my trying to see something (capitalism) through both my eyes and through Mao's eyes was another reminder for me of how important radical open-mindedness and thoughtful disagreement are in order to find out what is true."
+}
+],
+"n": 12,
+"mentions": 50,
+"bits": "00001011010101000001000100010000000100001000100000",
+"era": [
+[
+1,
+5
+],
+[
+2,
+4
+],
+[
+3,
+5
+],
+[
+1,
+9
+],
+[
+2,
+12
+],
+[
+3,
+15
+]
+]
+},
+{
+"id": "bubbles",
+"family": "cycle",
+"label": "Bubbles and busts",
+"say": "Borrowing to buy assets pushes prices up, until the borrowing cannot go on. He treats bubbles as a debt story first.",
+"quotes": [
+{
+"letter": "D20250326",
+"text": "But when their developments are supported by unsustainable credit growth, they tend to cause financial bubbles and busts."
+},
+{
+"letter": "D20200721",
+"text": "That was how it was done until 2008-i.e., interest rates were cut, and debts were increased faster than incomes to create an unsustainable bubble economy that peaked in 2007."
+}
+],
+"n": 11,
+"mentions": 79,
+"bits": "01000000110110000000000010001000101100000001000000",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+3,
+5
+],
+[
+0,
+9
+],
+[
+4,
+12
+],
+[
+2,
+15
+]
+]
+},
+{
+"id": "career",
+"family": "person",
+"label": "Fifty years of investing",
+"say": "He speaks from a long career and says where it leaves him: passing on what he knows.",
+"quotes": [
+{
+"letter": "D20250609",
+"text": "My perspective comes from my over 50 years of being a global macro investor and my study of the last 500 years of history."
+},
+{
+"letter": "D20190617",
+"text": "At this transition stage in my life, my main goal is to help others be successful by passing along these principles and tools."
+}
+],
+"n": 11,
+"mentions": 49,
+"bits": "01000011010001100000000000000000010001011000010000",
+"era": [
+[
+1,
+5
+],
+[
+2,
+4
+],
+[
+2,
+5
+],
+[
+1,
+9
+],
+[
+1,
+12
+],
+[
+4,
+15
+]
+]
+},
+{
+"id": "ai",
+"family": "world",
+"label": "Technology and AI",
+"say": "Technology is the other outside force. He writes about AI as a driver of markets and of the wealth gap.",
+"quotes": [
+{
+"letter": "D20240116",
+"text": "Looking back on 2023 with a bottom-up micro perspective, the big, well-financed, new-era disruptor companies (especially AI-related companies) did very well relative to old-era companies that are being disrupted."
+},
+{
+"letter": "D20260610",
+"text": "I have found that to be good enough, especially in investing, there is no getting around the fact that one needs to make decisions based on logical, understandable criteria that use both great human intelligences and artificial intelligences."
+}
+],
+"n": 9,
+"mentions": 62,
+"bits": "00000000000000000000000100011000001000000011110010",
+"era": [
+[
+0,
+5
+],
+[
+0,
+4
+],
+[
+0,
+5
+],
+[
+0,
+9
+],
+[
+4,
+12
+],
+[
+5,
+15
+]
+]
+},
+{
+"id": "stages",
+"family": "cycle",
+"label": "Which stage are we in",
+"say": "He numbers the stages of the cycle and says where he thinks countries are now, mostly the late stages that come before breakdown and war.",
+"quotes": [
+{
+"letter": "D20221101",
+"text": "Said differently, the US is clearly in late Stage 5 of the cycle (when there is disorder and intense conflict), which I will describe more completely later."
+},
+{
+"letter": "D20250326",
+"text": "This late-cycle stage, which I call Stage 5, comes just before the depression and war stage that brings about the end of the Big Cycle."
+},
+{
+"letter": "D20260126",
+"text": "For readers of the book, it should now be clear that we are on the brink of going from Stage 5 (pre-breakdown of the existing orders) to Stage 6 (breakdowns of the existing orders) of the Big Cycle."
+}
+],
+"n": 7,
+"mentions": 162,
+"bits": "00000000000000000010000110000000100110000000000001",
+"era": [
+[
+0,
+5
+],
+[
+0,
+4
+],
+[
+0,
+5
+],
+[
+1,
+9
+],
+[
+3,
+12
+],
+[
+3,
+15
+]
+]
+},
+{
+"id": "tariffs",
+"family": "conflict",
+"label": "Tariffs and trade fights",
+"say": "Trade barriers show up as both a historical lesson and a current event. He says tariffs are a symptom of deeper forces.",
+"quotes": [
+{
+"letter": "D20250407",
+"text": "Don't get me wrong, while these tariff announcements are very important developments and we all know that President Trump caused them, most people are losing sight of the underlying circumstances that got him elected president and brought these tariffs about."
+},
+{
+"letter": "D20200716",
+"text": "At the same time the US turned protectionist to safeguard jobs, so it raised tariffs (via the passage of the Smoot-Hawley Tariff Act) in 1930, which further depressed economic conditions in other countries."
+}
+],
+"n": 7,
+"mentions": 47,
+"bits": "01000000000100000000000100010110000010000000000000",
+"era": [
+[
+1,
+5
+],
+[
+0,
+4
+],
+[
+1,
+5
+],
+[
+0,
+9
+],
+[
+4,
+12
+],
+[
+1,
+15
+]
+]
+},
+{
+"id": "fiveforces",
+"family": "world",
+"label": "The big forces",
+"say": "From 2023 on, he organises his updates around a short list of big forces and how they interact.",
+"quotes": [
+{
+"letter": "D20240116",
+"text": "What follows are my quick thoughts about the status of the five big forces as they will likely affect 2024."
+},
+{
+"letter": "D20250917",
+"text": "I find that to understand the big things that are going on and where these big things are probably headed, it is most important to focus on the interactions of the big forces and not squint at the details or expect precision."
+}
+],
+"n": 7,
+"mentions": 30,
+"bits": "00000000000000010000000100001110010000010000000000",
+"era": [
+[
+0,
+5
+],
+[
+0,
+4
+],
+[
+0,
+5
+],
+[
+1,
+9
+],
+[
+5,
+12
+],
+[
+1,
+15
+]
+]
+},
+{
+"id": "bridgewater",
+"family": "person",
+"label": "Bridgewater",
+"say": "His firm appears as the place where he tested his ideas, and in disclaimers on some of the papers.",
+"quotes": [
+{
+"letter": "D20190617",
+"text": "The principles I accumulated along the way made me and my company Bridgewater successful beyond our wildest dreams."
+},
+{
+"letter": "D20171228",
+"text": "For that reason, I'm passing along a way of being with oneself and others that has been the reason behind my and Bridgewater's successes and can work equally well for most anyone."
+}
+],
+"n": 7,
+"mentions": 30,
+"bits": "00001001000010100000000000001000000000001010000000",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+1,
+5
+],
+[
+1,
+9
+],
+[
+1,
+12
+],
+[
+2,
+15
+]
+]
+},
+{
+"id": "unsustain",
+"family": "cycle",
+"label": "What cannot go on",
+"say": "He looks for trends that cannot continue and asks what happens when they stop.",
+"quotes": [
+{
+"letter": "D20220317",
+"text": "I think it won't be long before we find out what happens because the existing path is unsustainable."
+},
+{
+"letter": "D20240116",
+"text": "Meanwhile, the long-term debt cycle continues to progress toward greater levels of indebtedness (especially government debts), which will eventually be unsustainable and crisis-causing if not rectified."
+}
+],
+"n": 5,
+"mentions": 31,
+"bits": "01000000100000000000000000000101000000000000001000",
+"era": [
+[
+1,
+5
+],
+[
+1,
+4
+],
+[
+0,
+5
+],
+[
+0,
+9
+],
+[
+2,
+12
+],
+[
+1,
+15
+]
+]
+},
+{
+"id": "diversify",
+"family": "money",
+"label": "Balance and diversification",
+"say": "His answer to not knowing the future is a portfolio built to hold up in many conditions.",
+"quotes": [
+{
+"letter": "D20190717",
+"text": "It is for these reasons that we invest the way we do-i.e., it's why we built a balanced All Weather portfolio designed to hold relatively stable through the big undulations by being well-diversified and built a Pure Alpha portfolio to make tactical timing moves."
+},
+{
+"letter": "D20260224",
+"text": "I felt that I needed to understand these cycles well enough to tactically move or diversify my portfolio to be protected against them and/or to profit from them."
+}
+],
+"n": 5,
+"mentions": 46,
+"bits": "00000000100000100000000000000000001001000001000000",
+"era": [
+[
+0,
+5
+],
+[
+1,
+4
+],
+[
+0,
+5
+],
+[
+1,
+9
+],
+[
+1,
+12
+],
+[
+2,
+15
+]
+]
+},
+{
+"id": "climate",
+"family": "world",
+"label": "Climate",
+"say": "Climate is one of the forces he lists. He is doubtful that the stated goals will be met.",
+"quotes": [
+{
+"letter": "D20231221",
+"text": "Looking at these charts and knowing what I know about what's happening leads me to believe that there is virtually no chance that these climate and climate finance goals will be achieved."
+},
+{
+"letter": "D20240116",
+"text": "These four forces will affect trade and regulatory policies, economic and military alliances, and the costs of paying for and the disruptions caused by economic and military wars, climate, and a lot more that will affect markets and economies."
+}
+],
+"n": 5,
+"mentions": 53,
+"bits": "00000000000000000000011100001100000000000000000000",
+"era": [
+[
+0,
+5
+],
+[
+0,
+4
+],
+[
+0,
+5
+],
+[
+2,
+9
+],
+[
+3,
+12
+],
+[
+0,
+15
+]
+]
+},
+{
+"id": "paradigm",
+"family": "cycle",
+"label": "Paradigms and shifts",
+"say": "Markets run in long stretches that work one way, then change. He wants readers to spot the current stretch and ask what will end it.",
+"quotes": [
+{
+"letter": "D20190717",
+"text": "One of my investment principles is: Identify the paradigm you're in, examine if and how it is unsustainable, and visualize how the paradigm shift will transpire when that which is unsustainable stops."
+},
+{
+"letter": "D20190717",
+"text": "In paradigm shifts, most people get caught overextended doing something overly popular and get really hurt."
+},
+{
+"letter": "D20220411",
+"text": "History shows that these big cycles drive paradigm shifts and paradigm shifts drive big market movements, so they drive the positions we are in and much more."
+}
+],
+"n": 3,
+"mentions": 82,
+"bits": "00000000100000100100000000000000000000000000000000",
+"era": [
+[
+0,
+5
+],
+[
+1,
+4
+],
+[
+0,
+5
+],
+[
+2,
+9
+],
+[
+0,
+12
+],
+[
+0,
+15
+]
+]
+},
+{
+"id": "uncertain",
+"family": "method",
+"label": "Admitting what he doesn't know",
+"say": "Even with strong views, he says he might be wrong, and he keeps a plan for that case.",
+"quotes": [
+{
+"letter": "D20200716",
+"text": "While I might be wrong and we might not agree, that's all OK with me as long as I am describing the picture as accurately as I can."
+},
+{
+"letter": "D20220104",
+"text": "Also, please know that I am not sure that any expectations I have are right."
+},
+{
+"letter": "D20260224",
+"text": "If I can't confidently explain what happened in the past, or at least have a strategy for dealing with it in light of what I don't know, I consider myself dangerously negligent."
+}
+],
+"n": 3,
+"mentions": 29,
+"bits": "00000000000000000000000000000000001000000001000001",
+"era": [
+[
+0,
+5
+],
+[
+0,
+4
+],
+[
+0,
+5
+],
+[
+0,
+9
+],
+[
+1,
+12
+],
+[
+2,
+15
+]
+]
+},
+{
+"id": "mistakes",
+"family": "person",
+"label": "Mistakes",
+"say": "He says his mistakes taught him more than his wins.",
+"quotes": [
+{
+"letter": "D20260518",
+"text": "While I ran it for 50 years, built it into the largest hedge fund in the world, and then passed it along to the next generation, which is considered a great success story, I know that it was learning from my painful mistakes that made me successful."
+}
+],
+"n": 3,
+"mentions": 16,
+"bits": "00000100000000000000000000000000001000001000000000",
+"era": [
+[
+0,
+5
+],
+[
+1,
+4
+],
+[
+0,
+5
+],
+[
+0,
+9
+],
+[
+1,
+12
+],
+[
+1,
+15
+]
+]
+},
+{
+"id": "learned",
+"family": "person",
+"label": "What he has learned",
+"say": "He often says what he learned and from whom, including from historians and policy makers he met.",
+"quotes": [
+{
+"letter": "D20260518",
+"text": "If you want to learn in 15 minutes the most important things I've learned in the last 55 years, you can read or watch to my commencement speech below."
+},
+{
+"letter": "D20200916",
+"text": "What I am passing along here is just the latest iteration of my learning process."
+}
+],
+"n": 3,
+"mentions": 31,
+"bits": "00000000000001000000000100000000000000001000000000",
+"era": [
+[
+0,
+5
+],
+[
+0,
+4
+],
+[
+1,
+5
+],
+[
+0,
+9
+],
+[
+1,
+12
+],
+[
+1,
+15
+]
+]
+},
+{
+"id": "family",
+"family": "person",
+"label": "Family and early life",
+"say": "Family and his early years come up now and then, usually as a short story that makes a point.",
+"quotes": [
+{
+"letter": "D20200721",
+"text": "As a result of my personal losses and losses of clients, I had to let everyone in my fledgling Bridgewater Associates go and was so broke I had to borrow $4,000 from my dad to help pay for my family's bills."
+},
+{
+"letter": "D20190405",
+"text": "Since my wife and I focus especially in education and microfinance, my window is more in these areas than elsewhere though we have been exposed to many in other areas such as healthcare, the reform of the criminal justice system, environmental protection, etc."
+}
+],
+"n": 3,
+"mentions": 10,
+"bits": "00000010000000000000000010000000100000000000000000",
+"era": [
+[
+0,
+5
+],
+[
+1,
+4
+],
+[
+0,
+5
+],
+[
+0,
+9
+],
+[
+2,
+12
+],
+[
+0,
+15
+]
+]
+}
+]
+}

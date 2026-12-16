@@ -1,0 +1,223 @@
+{
+ "slug": "dalio-essays",
+ "person": "Ray Dalio",
+ "doc": [
+  "essay",
+  "essays"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/dalio-essays",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2016–17",
+   2016,
+   2018
+  ],
+  [
+   "2018–19",
+   2018,
+   2020
+  ],
+  [
+   "2020–21",
+   2020,
+   2022
+  ],
+  [
+   "2022–23",
+   2022,
+   2024
+  ],
+  [
+   "2024–25",
+   2024,
+   2026
+  ],
+  [
+   "2026",
+   2026,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the essays",
+ "title": "What Ray Dalio kept coming back to",
+ "byline": "essays and research papers, free to read",
+ "hero": "We read {N} essays and research papers that Ray Dalio or his firm made free to read online, from {first} to {last}, and marked which ideas each one returns to. This page shows the pattern. The essays are free, and they are better than any summary of them.",
+ "source_url": "https://www.economicprinciples.org/",
+ "source_btn": "Read more at Economic Principles",
+ "thesis": "He says the big changes in money, politics and world power have happened before and follow a pattern. Most of what he writes is an attempt to say where we are in it.",
+ "lede": "The essays come back to the same few things: debts grow until they cannot be paid, wealth gaps feed political anger, and countries move through the same stages that earlier powers did.",
+ "tiles": [
+  [
+   "{N}",
+   "Essays and papers read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, roughly three novels"
+  ],
+  [
+   "{n:china} of {N}",
+   "Essays that discuss China"
+  ],
+  [
+   "{n:civilwar} of {N}",
+   "Essays that discuss internal conflict or civil war"
+  ],
+  [
+   "{n:wealthgap} of {N}",
+   "Essays that discuss the wealth gap"
+  ]
+ ],
+ "years": {
+  "title": "How much he published each year",
+  "explain": "Essays and papers per year in this set. Pick a year to see what he wrote, with links to each piece.",
+  "take": "More than half of the set is from 2024 to 2026, and 2021 has no pieces, so read year-to-year changes with care."
+ },
+ "grid_note": "Four of the {N} are chapters of his 2021 book that he posted free as articles in 2020. They are long, so they carry more ideas than a short note does. The 2016 to 2019 pieces are few.",
+ "vs": {
+  "title": "What most people assume, and what he writes",
+  "explain": "Much of the writing is a reply to a common assumption. Here are five of them, each next to his own sentence.",
+  "left": "The common assumption",
+  "right": "What the essays say",
+  "rows": [
+   [
+    "Debt can keep growing, as it always has.",
+    "unsustain:1"
+   ],
+   [
+    "What is happening now has never happened before.",
+    "history:1"
+   ],
+   [
+    "The dollar will always be the money everyone wants.",
+    "dollar:0"
+   ],
+   [
+    "Wealth gaps are a side issue.",
+    "wealthgap:2"
+   ],
+   [
+    "Nobody can say where we are in the cycle.",
+    "stages:0"
+   ]
+  ],
+  "take": "{q:history:0}"
+ },
+ "rules": {
+  "title": "Five things he argues against",
+  "items": [
+   [
+    "Treating today as brand new",
+    "history:1"
+   ],
+   [
+    "Looking away from debt",
+    "unsustain:1"
+   ],
+   [
+    "Ignoring the wealth gap",
+    "wealthgap:2"
+   ],
+   [
+    "Reading events one at a time",
+    "fiveforces:1"
+   ],
+   [
+    "Being sure about the future",
+    "uncertain:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the essays",
+  "explain": "These are mostly about money and politics, but he also writes about himself: how he started, what went wrong, his family and his firm, and why he is writing at this point in his life.",
+  "family": "person",
+  "extra": [
+   "uncertain"
+  ]
+ },
+ "adds": {
+  "title": "What the essays add up to",
+  "explain": "Sorted by how each idea behaves across the {N} essays.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "China and its place in the world",
+     "Central banks and printing money",
+     "Taxes and who pays for the debt"
+    ]
+   },
+   {
+    "title": "Louder later",
+    "items": [
+     "The Big Cycle as his main frame, from 2020",
+     "The world order and the stages of the cycle, from 2022",
+     "Technology and AI, from 2024"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "From long research papers to shorter notes on current events",
+     "Less on the wealth gap and inflation, more on the world order",
+     "More pointers to his own books"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:bigcycle:0}"
+ },
+ "source": {
+  "title": "Read the essays themselves",
+  "para": "This page shows the pattern. The essays are where the reasoning lives. Dalio has made them free to read, on LinkedIn and on Economic Principles.",
+  "buttons": [
+   [
+    "Economic Principles",
+    "https://www.economicprinciples.org/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} essays and papers by Ray Dalio, {first}–{last}, about {wordsk},000 words. Forty-seven are his own LinkedIn articles; four of those are chapters of his 2021 book that he posted free in 2020. Three are research papers posted openly on Economic Principles: Populism: The Phenomenon, Productivity and Structural Reform, and Paradigm Shifts."
+  ],
+  [
+   "Co-authorship.",
+   "Populism: The Phenomenon (2017) and Productivity and Structural Reform (2018) were written with Bridgewater colleagues. The PDF files name Dalio as author, and the second says \"by Ray Dalio\". Much of Populism is profiles of historical figures prepared by a team. Both carry Bridgewater's usual disclaimers, which were removed."
+  ],
+  [
+   "What was left out.",
+   "His books, apart from the four chapters above. Bridgewater's client-only Daily Observations. A Daily Observations copy of the 2017 \"Two Economies\" piece, which duplicates his LinkedIn article. The first half of the 2019 capitalism article, which is repeated inside Parts 1 and 2. Articles by other writers on the same pages. A universal basic income primer and a book supplement on capital wars. His videos, interviews and speeches. One paper on monetary policy whose text did not extract cleanly. Four posts found only on his Substack, where the original dates could not be confirmed. The country-by-country tables of the 2018 productivity paper, which left its first 14,900 words."
+  ],
+  [
+   "Dates.",
+   "LinkedIn articles use the date LinkedIn shows. The two papers use the date in the PDF file, since they carry no printed publication date apart from Populism (22 March 2017)."
+  ],
+  [
+   "The texts.",
+   "Taken from the public LinkedIn pages and from PDFs on economicprinciples.org, converted to plain text by machine. Footnote numbers, disclaimers, related-article lists and chart labels were removed where possible."
+  ]
+ ],
+ "affiliation": "Ray Dalio or Bridgewater Associates",
+ "owner": "the essays are © Ray Dalio and, for the papers, Bridgewater Associates",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Ray Dalio Kept Coming Back To",
+  "subtitle": "The ideas that recur across ten years of essays and papers",
+  "summary": "A count of the ideas in Ray Dalio's free essays and papers: big cycles, debt, wealth gaps and the stages of conflict, with checked quotations.",
+  "facts": [
+   "50 essays and papers, 2016 to 2026",
+   "40 ideas",
+   "87 checked quotations"
+  ]
+ }
+}

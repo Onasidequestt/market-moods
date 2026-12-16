@@ -1,0 +1,737 @@
+{
+ "families": [
+  {
+   "id": "cycle",
+   "label": "Cycles and history",
+   "color": "--c-ride"
+  },
+  {
+   "id": "money",
+   "label": "Money, credit and debt",
+   "color": "--c-right"
+  },
+  {
+   "id": "wealth",
+   "label": "Wealth, work and fairness",
+   "color": "--c-cut"
+  },
+  {
+   "id": "conflict",
+   "label": "Politics and conflict",
+   "color": "--c-stk"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  },
+  {
+   "id": "method",
+   "label": "How he reasons",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the essays",
+   "color": "--c-feel"
+  }
+ ],
+ "themes": [
+  {
+   "id": "bigcycle",
+   "family": "cycle",
+   "label": "The Big Cycle",
+   "rx": "\\bbig cycles?\\b",
+   "say": "His main frame. Money, politics and world power each rise and fall in long, repeating patterns, and he reads the present as a point on that pattern.",
+   "quotes": [
+    {
+     "letter": "D20250917",
+     "text": "These events are all following my Big Cycle template that points toward breakdowns in monetary, political, and geopolitical orders."
+    },
+    {
+     "letter": "D20200423",
+     "text": "Typically the big cycles start with a new world order-i.e., a new way of operating both domestically and internationally that includes a new monetary system and new political systems."
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "family": "cycle",
+   "label": "Learn from history",
+   "rx": "happened before|history (repeats|rhymes)|(many|numerous) times (in|throughout) history|stud(y|ying|ied) (of )?(the )?(history|past)|lessons? (of|from) history|looking back (through|at) history",
+   "say": "He argues that what looks new has usually happened before, and that studying earlier cases is the best guide to what comes next.",
+   "quotes": [
+    {
+     "letter": "D20200916",
+     "text": "My study of history and my thinking about cause/effect relationships are what have led me to my beliefs about what works well."
+    },
+    {
+     "letter": "D20250917",
+     "text": "What follows are all things I have recently seen in the news that I haven't seen through most of my lifetime but that I have seen many times before in my study of history."
+    },
+    {
+     "letter": "D20231005",
+     "text": "As you probably know, I believe that there are five major interrelated forces that are now driving most everything in ways that have never happened before in our lifetimes but have happened many times in history."
+    }
+   ]
+  },
+  {
+   "id": "stages",
+   "family": "cycle",
+   "label": "Which stage are we in",
+   "rx": "\\bstage [1-6]\\b|\\b(early|late|middle|final|next) stages? of\\b|\\b(fifth|sixth) stage",
+   "say": "He numbers the stages of the cycle and says where he thinks countries are now, mostly the late stages that come before breakdown and war.",
+   "quotes": [
+    {
+     "letter": "D20221101",
+     "text": "Said differently, the US is clearly in late Stage 5 of the cycle (when there is disorder and intense conflict), which I will describe more completely later."
+    },
+    {
+     "letter": "D20250326",
+     "text": "This late-cycle stage, which I call Stage 5, comes just before the depression and war stage that brings about the end of the Big Cycle."
+    },
+    {
+     "letter": "D20260126",
+     "text": "For readers of the book, it should now be clear that we are on the brink of going from Stage 5 (pre-breakdown of the existing orders) to Stage 6 (breakdowns of the existing orders) of the Big Cycle."
+    }
+   ]
+  },
+  {
+   "id": "empires",
+   "family": "cycle",
+   "label": "Empires rise and fall",
+   "rx": "\\bempires?\\b|rise and decline|rise and fall",
+   "say": "Leading powers are his case studies. He compares the Dutch, British and American cases, and Chinese dynasties, to see what they share.",
+   "quotes": [
+    {
+     "letter": "D20260214",
+     "text": "From my study of Chinese dynasties and European empires, I've learned that the financial strength to outspend one's rivals is one of the most important strengths a country can have."
+    },
+    {
+     "letter": "D20260316",
+     "text": "The pattern of events that leads to the breakdown of empires is almost always the same."
+    },
+    {
+     "letter": "D20240625",
+     "text": "In fact, improvements in education and infrastructure, even those financed by debt, were essential ingredients behind the rises of virtually all empires, and declines in the quality of these investments were almost always ingredients behind empires' declines."
+    }
+   ]
+  },
+  {
+   "id": "paradigm",
+   "family": "cycle",
+   "label": "Paradigms and shifts",
+   "rx": "\\bparadigms?\\b",
+   "say": "Markets run in long stretches that work one way, then change. He wants readers to spot the current stretch and ask what will end it.",
+   "quotes": [
+    {
+     "letter": "D20190717",
+     "text": "One of my investment principles is: Identify the paradigm you're in, examine if and how it is unsustainable, and visualize how the paradigm shift will transpire when that which is unsustainable stops."
+    },
+    {
+     "letter": "D20190717",
+     "text": "In paradigm shifts, most people get caught overextended doing something overly popular and get really hurt."
+    },
+    {
+     "letter": "D20220411",
+     "text": "History shows that these big cycles drive paradigm shifts and paradigm shifts drive big market movements, so they drive the positions we are in and much more."
+    }
+   ]
+  },
+  {
+   "id": "bubbles",
+   "family": "cycle",
+   "label": "Bubbles and busts",
+   "rx": "\\bbubbles?\\b",
+   "say": "Borrowing to buy assets pushes prices up, until the borrowing cannot go on. He treats bubbles as a debt story first.",
+   "quotes": [
+    {
+     "letter": "D20250326",
+     "text": "But when their developments are supported by unsustainable credit growth, they tend to cause financial bubbles and busts."
+    },
+    {
+     "letter": "D20200721",
+     "text": "That was how it was done until 2008-i.e., interest rates were cut, and debts were increased faster than incomes to create an unsustainable bubble economy that peaked in 2007."
+    }
+   ]
+  },
+  {
+   "id": "unsustain",
+   "family": "cycle",
+   "label": "What cannot go on",
+   "rx": "unsustainable|can't (go on|continue)|cannot (go on|continue)",
+   "say": "He looks for trends that cannot continue and asks what happens when they stop.",
+   "quotes": [
+    {
+     "letter": "D20220317",
+     "text": "I think it won't be long before we find out what happens because the existing path is unsustainable."
+    },
+    {
+     "letter": "D20240116",
+     "text": "Meanwhile, the long-term debt cycle continues to progress toward greater levels of indebtedness (especially government debts), which will eventually be unsustainable and crisis-causing if not rectified."
+    }
+   ]
+  },
+  {
+   "id": "debtcrisis",
+   "family": "money",
+   "label": "Debt crises",
+   "rx": "debt (crises|crisis)|debt burdens?|debt (service|problem)|too much debt",
+   "say": "Debts that grow faster than incomes end badly. He returns to the cases where governments and borrowers could not pay.",
+   "quotes": [
+    {
+     "letter": "D20200423",
+     "text": "By producing money and giving it to debtors in need, central banks can prevent the debt crisis dynamic that I just explained."
+    },
+    {
+     "letter": "D20190617",
+     "text": "I wrote \"Principles for Navigating Big Debt Crises,\" which is for people who are interested in how debt cycles work and how to navigate them."
+    }
+   ]
+  },
+  {
+   "id": "printing",
+   "family": "money",
+   "label": "Printing money",
+   "rx": "printing (of )?money|print(ed|s)? (more )?money|monetiz|money printing",
+   "say": "When debts get too large, governments and central banks create money to ease them. He expects that to lower what money is worth.",
+   "quotes": [
+    {
+     "letter": "D20240625",
+     "text": "That leading indicator is turned on when governments that can't print money have to raise taxes and cut spending, or when those that can print money print a lot of it and buy a lot of government debt."
+    },
+    {
+     "letter": "D20250513",
+     "text": "In other words, this over-indebtedness will require governments to get more money via fiscal moves (i.e., taxes and spending) and/or via more debt monetization, which will have big impacts one way or another."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "money",
+   "label": "Inflation",
+   "rx": "\\binflation",
+   "say": "Prices rise as more money chases the same goods. He ties inflation to the debt cycle and to political fights over it.",
+   "quotes": [
+    {
+     "letter": "D20200721",
+     "text": "I remember inflation becoming the biggest political problem, which led President Nixon to create controls on prices and wages, which created great economic distortions that, along with Vietnam and Watergate, brought him down."
+    },
+    {
+     "letter": "D20220411",
+     "text": "As a result both inflation and rising interest rates are beginning a squeeze in buying power that is coming from both ends."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "money",
+   "label": "Interest rates",
+   "rx": "interest rates?",
+   "say": "Where rates sit tells him where a country is in its debt cycle, and what central banks can still do.",
+   "quotes": [
+    {
+     "letter": "D20170512",
+     "text": "Real and nominal interest rates are low-as they should be given where we are in the longterm debt cycle."
+    },
+    {
+     "letter": "D20220411",
+     "text": "As a result both inflation and rising interest rates are beginning a squeeze in buying power that is coming from both ends."
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "family": "money",
+   "label": "Gold",
+   "rx": "\\bgold\\b",
+   "say": "He sees gold as money that holds its value when paper money loses value or the system is under strain.",
+   "quotes": [
+    {
+     "letter": "D20200423",
+     "text": "When that happened-on the evening of August 15, when President Nixon spoke to the nation and told the world that the dollar would no longer be tied to gold-I watched that on TV and thought, \"Oh my God, the monetary system as we know it is ending,\" and it was."
+    },
+    {
+     "letter": "D20190717",
+     "text": "I think these are unlikely to be good real returning investments and that those that will most likely do best will be those that do well when the value of money is being depreciated and domestic and international conflicts are significant, such as gold."
+    }
+   ]
+  },
+  {
+   "id": "dollar",
+   "family": "money",
+   "label": "The dollar and reserve currencies",
+   "rx": "reserve currenc|\\bthe dollar\\b|dollar's",
+   "say": "Reserve currencies carry a country's power. He describes how each has lost its standing when its debts piled up.",
+   "quotes": [
+    {
+     "letter": "D20250603",
+     "text": "The dynamic I am describing explains how a reserve currency loses its effectiveness as a storehold of wealth."
+    },
+    {
+     "letter": "D20200423",
+     "text": "The last big long-term debt cycle, which is the one that we are now in, was designed in 1944 in Bretton Woods, New Hampshire, and was put in place in 1945 when World War II ended and we began the dollar/US-dominated world order."
+    }
+   ]
+  },
+  {
+   "id": "deficits",
+   "family": "money",
+   "label": "Budget deficits",
+   "rx": "\\bdeficits?\\b",
+   "say": "Big government deficits are one of his main worries about the US, and he gives a target for cutting them.",
+   "quotes": [
+    {
+     "letter": "D20250603",
+     "text": "For example, if the budget deficit is lowered to about 3% of GDP from what I and most others project to be about 7% of GDP, that would reduce the risks a lot."
+    },
+    {
+     "letter": "D20240625",
+     "text": "To be more specific, when the government runs out of money (by running a big deficit, having large debts, and not having access to adequate credit), it has limited options."
+    }
+   ]
+  },
+  {
+   "id": "centralbank",
+   "family": "money",
+   "label": "Central banks and the Fed",
+   "rx": "central banks?|\\bthe Fed\\b|federal reserve",
+   "say": "He watches what central banks do, and argues they usually act the way the past cases say they will.",
+   "quotes": [
+    {
+     "letter": "D20250917",
+     "text": "Because I have seen the dynamics that are now driving things in over 50 cases in history, I understand what central banks and central governments have done when they were in analogous positions because it is logical for them to do such things."
+    },
+    {
+     "letter": "D20241120",
+     "text": "If the Fed continues in its path to cut interest rates (which I don't think it should do), that will also shift a lot of cash that is saved in money market funds and other deposits into other markets, which will be stimulative to markets and the economy."
+    }
+   ]
+  },
+  {
+   "id": "diversify",
+   "family": "money",
+   "label": "Balance and diversification",
+   "rx": "diversif",
+   "say": "His answer to not knowing the future is a portfolio built to hold up in many conditions.",
+   "quotes": [
+    {
+     "letter": "D20190717",
+     "text": "It is for these reasons that we invest the way we do-i.e., it's why we built a balanced All Weather portfolio designed to hold relatively stable through the big undulations by being well-diversified and built a Pure Alpha portfolio to make tactical timing moves."
+    },
+    {
+     "letter": "D20260224",
+     "text": "I felt that I needed to understand these cycles well enough to tactically move or diversify my portfolio to be protected against them and/or to profit from them."
+    }
+   ]
+  },
+  {
+   "id": "wealthgap",
+   "family": "wealth",
+   "label": "The wealth gap",
+   "rx": "wealth gap|inequality|top 1%|top 40%|bottom 60%|income gap|have-?nots",
+   "say": "Large gaps in wealth and income appear again and again as a cause of political conflict.",
+   "quotes": [
+    {
+     "letter": "D20171023",
+     "text": "Because the economic, social, and political consequences of an economic downturn would likely be severe, if I were running Fed policy, I would want to take this into consideration and keep an eye on the economy of the bottom 60%."
+    },
+    {
+     "letter": "D20200916",
+     "text": "Also, as far as the wealth gap goes, we both see that it has been a big issue throughout history that can threaten all systems."
+    },
+    {
+     "letter": "D20240625",
+     "text": "From studying 50-plus civil wars and revolutions, it became clear that the single most reliable leading indicator of civil war or revolution is bankrupt government finances combined with big wealth gaps."
+    }
+   ]
+  },
+  {
+   "id": "productivity",
+   "family": "wealth",
+   "label": "Productivity",
+   "rx": "\\bproductivity\\b",
+   "say": "Over the long run, he says, living standards follow how much people produce, so he keeps asking whether prosperity is broad.",
+   "quotes": [
+    {
+     "letter": "D20170512",
+     "text": "There are three big forces that drive economies: there's the normal business/short-term debt cycle that typically takes 5 to 10 years, there's the long-term debt cycle, and there's productivity."
+    },
+    {
+     "letter": "D20240625",
+     "text": "To have peace and prosperity, a society must have productivity that benefits most people."
+    }
+   ]
+  },
+  {
+   "id": "capitalism",
+   "family": "wealth",
+   "label": "Capitalism and its fixes",
+   "rx": "\\bcapitalis",
+   "say": "He describes himself as a capitalist and also argues that it needs reform so that more people share in the results.",
+   "quotes": [
+    {
+     "letter": "D20190405",
+     "text": "At age 12 one might say that I became a capitalist because that's when I took the money I earned doing various jobs, like delivering newspapers, mowing lawns, and caddying and put it in the stock market when the stock market was hot."
+    }
+   ]
+  },
+  {
+   "id": "taxes",
+   "family": "wealth",
+   "label": "Taxes",
+   "rx": "\\btaxes\\b|\\btaxation|wealth tax|\\btax (rate|increase|cut)s?",
+   "say": "Taxes come up as one of the ways governments raise money when they are short, and as a risk to wealth in hard times.",
+   "quotes": [
+    {
+     "letter": "D20240826",
+     "text": "We do know that those of the left will get some large amount of money by taxing the rich and companies, but we don't know how much it will be and whether it be in the form of wealth taxes as well as income taxes."
+    },
+    {
+     "letter": "D20220301",
+     "text": "Protecting one's wealth in times of war is difficult because normal economic activities are curtailed, traditionally safe investments are not safe, capital mobility is limited, and high taxes are imposed when people and countries are fighting for their survival."
+    }
+   ]
+  },
+  {
+   "id": "populism",
+   "family": "conflict",
+   "label": "Populism",
+   "rx": "\\bpopulis",
+   "say": "Out of economic pain and wealth gaps come angry movements on the left and the right, and he compares the cases across history.",
+   "quotes": [
+    {
+     "letter": "D20250326",
+     "text": "Typically, this leads to intensifying populist conflicts between those of the hard right, those of the weak middle, and those of the hard left."
+    },
+    {
+     "letter": "D20190717",
+     "text": "Because the monetary policy caused asset prices to rise and because compensation didn't keep up, the wealth gap widened, a conflict between socialists and capitalists emerged, and there was the rise of populism and nationalism globally."
+    }
+   ]
+  },
+  {
+   "id": "civilwar",
+   "family": "conflict",
+   "label": "Internal conflict and civil war",
+   "rx": "civil war|internal (conflict|disorder)|civil conflict|political conflict|polariz",
+   "say": "The fights inside a country, and how they can end in breakdown, take up more of his later writing.",
+   "quotes": [
+    {
+     "letter": "D20170512",
+     "text": "So we fear that whatever the magnitude of the downturn that eventually comes, whenever it eventually comes, it will likely produce much greater social and political conflict than currently exists."
+    },
+    {
+     "letter": "D20240625",
+     "text": "The conflicts in the late part of Stage 5 typically build up to a crescendo that triggers the violent fighting that signifies the transition into what historians stamp as official civil war periods, which I am identifying as Stage 6 in the Big Cycle."
+    }
+   ]
+  },
+  {
+   "id": "democracy",
+   "family": "conflict",
+   "label": "Democracy under strain",
+   "rx": "\\bdemocracy\\b|autocra|dictator",
+   "say": "He asks what keeps democratic systems working and what happens when they break down.",
+   "quotes": [
+    {
+     "letter": "D20250407",
+     "text": "History also shows that strong autocratic leaders emerge as classic democracy and classic rule of law are removed as barriers to autocratic leadership."
+    },
+    {
+     "letter": "D20260126",
+     "text": "Democracy has also been shown to break down in times of great conflict."
+    }
+   ]
+  },
+  {
+   "id": "bipartisan",
+   "family": "conflict",
+   "label": "Both sides",
+   "rx": "bipartisan|non-?partisan|both sides|far left|far right|left and (the )?right",
+   "say": "He says he does not take a side and keeps hoping for compromise between the political camps.",
+   "quotes": [
+    {
+     "letter": "D20190405",
+     "text": "I believe that we will do this in a bipartisan and skilled way or we will hurt each other."
+    },
+    {
+     "letter": "D20200603",
+     "text": "We would pursue the best path to achieving this goal through thoughtful disagreement and compromise rather than a desire for one side to force its solutions on the other side."
+    }
+   ]
+  },
+  {
+   "id": "tariffs",
+   "family": "conflict",
+   "label": "Tariffs and trade fights",
+   "rx": "\\btariffs?\\b|trade war|mercantil",
+   "say": "Trade barriers show up as both a historical lesson and a current event. He says tariffs are a symptom of deeper forces.",
+   "quotes": [
+    {
+     "letter": "D20250407",
+     "text": "Don't get me wrong, while these tariff announcements are very important developments and we all know that President Trump caused them, most people are losing sight of the underlying circumstances that got him elected president and brought these tariffs about."
+    },
+    {
+     "letter": "D20200716",
+     "text": "At the same time the US turned protectionist to safeguard jobs, so it raised tariffs (via the passage of the Smoot-Hawley Tariff Act) in 1930, which further depressed economic conditions in other countries."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "family": "world",
+   "label": "China",
+   "rx": "\\bchina\\b|\\bchinese\\b",
+   "say": "China is the rising power in his story. He wrote a full chapter on its big cycle and returns to US-China relations often.",
+   "quotes": [
+    {
+     "letter": "D20241120",
+     "text": "Also, the realization that the United States is in an economic war and a geopolitical war, and could find itself in a military war, with China as well as with others like Russia, Iran, and North Korea, will have big effects on domestic security and domestic policies."
+    },
+    {
+     "letter": "D20230426",
+     "text": "Today's post is the follow-up I promised, focusing on the great power conflict and what's going on with China."
+    }
+   ]
+  },
+  {
+   "id": "worldorder",
+   "family": "world",
+   "label": "The world order",
+   "rx": "world order",
+   "say": "How countries rank and relate to one another changes over time. He says the current arrangement is under strain.",
+   "quotes": [
+    {
+     "letter": "D20220317",
+     "text": "In this post, I want to pass along what I'm seeing about the sides coalescing in a fight for control of the world order."
+    },
+    {
+     "letter": "D20240116",
+     "text": "As you will see, the world order is by and large changing according to the template."
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "family": "world",
+   "label": "Climate",
+   "rx": "\\bclimate\\b",
+   "say": "Climate is one of the forces he lists. He is doubtful that the stated goals will be met.",
+   "quotes": [
+    {
+     "letter": "D20231221",
+     "text": "Looking at these charts and knowing what I know about what's happening leads me to believe that there is virtually no chance that these climate and climate finance goals will be achieved."
+    },
+    {
+     "letter": "D20240116",
+     "text": "These four forces will affect trade and regulatory policies, economic and military alliances, and the costs of paying for and the disruptions caused by economic and military wars, climate, and a lot more that will affect markets and economies."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "family": "world",
+   "label": "Technology and AI",
+   "rx": "\\bAI\\b|artificial intelligence",
+   "say": "Technology is the other outside force. He writes about AI as a driver of markets and of the wealth gap.",
+   "quotes": [
+    {
+     "letter": "D20240116",
+     "text": "Looking back on 2023 with a bottom-up micro perspective, the big, well-financed, new-era disruptor companies (especially AI-related companies) did very well relative to old-era companies that are being disrupted."
+    },
+    {
+     "letter": "D20260610",
+     "text": "I have found that to be good enough, especially in investing, there is no getting around the fact that one needs to make decisions based on logical, understandable criteria that use both great human intelligences and artificial intelligences."
+    }
+   ]
+  },
+  {
+   "id": "fiveforces",
+   "family": "world",
+   "label": "The big forces",
+   "rx": "five big forces|big forces|five forces|(first|second|third|fourth|fifth) big force",
+   "say": "From 2023 on, he organises his updates around a short list of big forces and how they interact.",
+   "quotes": [
+    {
+     "letter": "D20240116",
+     "text": "What follows are my quick thoughts about the status of the five big forces as they will likely affect 2024."
+    },
+    {
+     "letter": "D20250917",
+     "text": "I find that to understand the big things that are going on and where these big things are probably headed, it is most important to focus on the interactions of the big forces and not squint at the details or expect precision."
+    }
+   ]
+  },
+  {
+   "id": "principles",
+   "family": "method",
+   "label": "Principles",
+   "rx": "\\bprinciple(s|d)? (is|are|for|that)|my principles?|principled|by principles",
+   "say": "He frames his ideas as principles: rules for dealing with how things work, written down so they can be tested.",
+   "quotes": [
+    {
+     "letter": "D20171228",
+     "text": "I'm now at a stage in my life where I want to pass along the principles that helped me be successful rather than to be more successful myself."
+    },
+    {
+     "letter": "D20190617",
+     "text": "By principled thinking I mean embracing reality, seeing how reality works and having effective ways for dealing with reality (i.e., principles)."
+    }
+   ]
+  },
+  {
+   "id": "reality",
+   "family": "method",
+   "label": "Reality and what is true",
+   "rx": "\\breality\\b|what('s| is) true|how (things|the world|the economy) (really )?works?",
+   "say": "He starts from seeing how things actually are, and asks for open disagreement to get there.",
+   "quotes": [
+    {
+     "letter": "D20171228",
+     "text": "Reality works as reality works. In order to be successful, you need to know how reality works and operate by principles for dealing with it that get you what you want."
+    },
+    {
+     "letter": "D20200916",
+     "text": "This experience of my trying to see something (capitalism) through both my eyes and through Mao's eyes was another reminder for me of how important radical open-mindedness and thoughtful disagreement are in order to find out what is true."
+    }
+   ]
+  },
+  {
+   "id": "uncertain",
+   "family": "method",
+   "label": "Admitting what he doesn't know",
+   "rx": "I (don't|do not) know|could be wrong|may be wrong|might be wrong|not sure|uncertain",
+   "say": "Even with strong views, he says he might be wrong, and he keeps a plan for that case.",
+   "quotes": [
+    {
+     "letter": "D20200716",
+     "text": "While I might be wrong and we might not agree, that's all OK with me as long as I am describing the picture as accurately as I can."
+    },
+    {
+     "letter": "D20220104",
+     "text": "Also, please know that I am not sure that any expectations I have are right."
+    },
+    {
+     "letter": "D20260224",
+     "text": "If I can't confidently explain what happened in the past, or at least have a strategy for dealing with it in light of what I don't know, I consider myself dangerously negligent."
+    }
+   ]
+  },
+  {
+   "id": "mechanics",
+   "family": "method",
+   "label": "Mechanics and templates",
+   "rx": "\\bmechanics?\\b|the machine|cause[- ](and[- ])?effect|archetypal|\\btemplate",
+   "say": "He explains events as cause and effect, and he lays his patterns out as templates that readers can check against the news.",
+   "quotes": [
+    {
+     "letter": "D20260126",
+     "text": "I am a global macro investor whose approach to betting on what is going to happen is to understand the mechanics of how things work by learning the lessons of history."
+    },
+    {
+     "letter": "D20221101",
+     "text": "In these 4,500 words, I will be packing in a lot to explain the mechanics of what is happening."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "person",
+   "label": "Mistakes",
+   "rx": "\\bmistakes?\\b|I (was|got) (it )?wrong|I (made|have made) errors?",
+   "say": "He says his mistakes taught him more than his wins.",
+   "quotes": [
+    {
+     "letter": "D20260518",
+     "text": "While I ran it for 50 years, built it into the largest hedge fund in the world, and then passed it along to the next generation, which is considered a great success story, I know that it was learning from my painful mistakes that made me successful."
+    }
+   ]
+  },
+  {
+   "id": "learned",
+   "family": "person",
+   "label": "What he has learned",
+   "rx": "\\bI (have )?learned\\b|\\bI've learned\\b|my (learning|experience)",
+   "say": "He often says what he learned and from whom, including from historians and policy makers he met.",
+   "quotes": [
+    {
+     "letter": "D20260518",
+     "text": "If you want to learn in 15 minutes the most important things I've learned in the last 55 years, you can read or watch to my commencement speech below."
+    },
+    {
+     "letter": "D20200916",
+     "text": "What I am passing along here is just the latest iteration of my learning process."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "Family and early life",
+   "rx": "\\bmy (wife|children|kids|son|sons|daughter|father|mother|dad|parents|grandchildren)\\b|\\bwhen I was (a )?(young|kid|boy|starting|your age)",
+   "say": "Family and his early years come up now and then, usually as a short story that makes a point.",
+   "quotes": [
+    {
+     "letter": "D20200721",
+     "text": "As a result of my personal losses and losses of clients, I had to let everyone in my fledgling Bridgewater Associates go and was so broke I had to borrow $4,000 from my dad to help pay for my family's bills."
+    },
+    {
+     "letter": "D20190405",
+     "text": "Since my wife and I focus especially in education and microfinance, my window is more in these areas than elsewhere though we have been exposed to many in other areas such as healthcare, the reform of the criminal justice system, environmental protection, etc."
+    }
+   ]
+  },
+  {
+   "id": "career",
+   "family": "person",
+   "label": "Fifty years of investing",
+   "rx": "\\bmy (career|life)\\b|over (my|the) (50|fifty)|(50|fifty) years|I've been (a|an|investing|in)\\b",
+   "say": "He speaks from a long career and says where it leaves him: passing on what he knows.",
+   "quotes": [
+    {
+     "letter": "D20250609",
+     "text": "My perspective comes from my over 50 years of being a global macro investor and my study of the last 500 years of history."
+    },
+    {
+     "letter": "D20190617",
+     "text": "At this transition stage in my life, my main goal is to help others be successful by passing along these principles and tools."
+    }
+   ]
+  },
+  {
+   "id": "bridgewater",
+   "family": "person",
+   "label": "Bridgewater",
+   "rx": "\\bbridgewater\\b",
+   "say": "His firm appears as the place where he tested his ideas, and in disclaimers on some of the papers.",
+   "quotes": [
+    {
+     "letter": "D20190617",
+     "text": "The principles I accumulated along the way made me and my company Bridgewater successful beyond our wildest dreams."
+    },
+    {
+     "letter": "D20171228",
+     "text": "For that reason, I'm passing along a way of being with oneself and others that has been the reason behind my and Bridgewater's successes and can work equally well for most anyone."
+    }
+   ]
+  },
+  {
+   "id": "book",
+   "family": "person",
+   "label": "His books",
+   "rx": "\\bmy (new |latest )?books?\\b|\\bthe book\\b",
+   "say": "He points readers to his books, often to say where an idea is explained in full.",
+   "quotes": [
+    {
+     "letter": "D20171228",
+     "text": "Unfortunately, I can't explain all them in this limited space, which is why I wrote the book."
+    },
+    {
+     "letter": "D20200423",
+     "text": "I will publish the book this fall but felt that, as I was writing it, the learning I was getting from my research was very helpful in understanding what is happening right now, so I wanted to pass it along to you as a work-in-progress."
+    }
+   ]
+  }
+ ]
+}
