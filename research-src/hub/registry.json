@@ -119,6 +119,22 @@
         "114 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "fink-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "fink-letters.html",
+      "title": "What Larry Fink Kept Coming Back To",
+      "subtitle": "The ideas that recur across 16 years of letters to CEOs and shareholders",
+      "summary": "He asks companies to plan for the long term and explain their purpose, and tells shareholders how BlackRock serves people saving for retirement. We marked which ideas return, letter by letter.",
+      "facts": [
+        "25 letters, 2010 to 2026",
+        "37 ideas",
+        "140 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }

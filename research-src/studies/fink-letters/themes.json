@@ -1,0 +1,939 @@
+{
+ "families": [
+  {
+   "id": "horizon",
+   "label": "The long view",
+   "color": "--c-ride"
+  },
+  {
+   "id": "savers",
+   "label": "Retirement and savers",
+   "color": "--c-right"
+  },
+  {
+   "id": "climate",
+   "label": "Climate and energy",
+   "color": "--c-cut"
+  },
+  {
+   "id": "gov",
+   "label": "Companies and their owners",
+   "color": "--c-stk"
+  },
+  {
+   "id": "prod",
+   "label": "Products and tools",
+   "color": "--c-size"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  },
+  {
+   "id": "person",
+   "label": "The person in the letters",
+   "color": "--c-feel"
+  },
+  {
+   "id": "firm",
+   "label": "The firm itself",
+   "color": "--c-old"
+  }
+ ],
+ "themes": [
+  {
+   "id": "longterm",
+   "family": "horizon",
+   "label": "The long term comes first",
+   "rx": "long[- ]term (investor|investing|horizon|growth|value|focus|perspective|thinking|returns?|approach|outcomes?|savers?|goals?|planning|orientation|capital|success|profitability|prosperity)|longer[- ]term|long[- ]termism",
+   "say": "The idea he returns to most. He asks companies, clients and his own firm to plan for decades, not quarters.",
+   "quotes": [
+    {
+     "letter": "L20141231a",
+     "text": "To meet our clients' needs, we believe the companies we invest in should similarly be focused on achieving sustainable returns over the longer term."
+    },
+    {
+     "letter": "L20161231a",
+     "text": "Reducing these pressures and working instead to invest in long-term growth remains an issue of paramount importance for BlackRock's clients, most of whom are saving for retirement and other long-term goals, as well as for the entire global economy."
+    },
+    {
+     "letter": "L20191231a",
+     "text": "I remain optimistic about the world's future and the prospects for investors and companies taking a long-term approach."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "My deep belief in the power of the capital markets and the importance of being invested in them is as strong as it was when we founded BlackRock 35 years ago."
+    }
+   ]
+  },
+  {
+   "id": "shortterm",
+   "family": "horizon",
+   "label": "Against short-termism",
+   "rx": "short[- ]term(ism)?|quarter-to-quarter|quarterly (earnings|results|targets)|near-term",
+   "say": "He names pressure for quick results as a risk to companies and to the people who own them.",
+   "quotes": [
+    {
+     "letter": "L20141231a",
+     "text": "Many commentators lament the short-term demands of the capital markets."
+    },
+    {
+     "letter": "L20151231a",
+     "text": "As I am sure you recognize, the effects of the short-termist phenomenon are troubling both to those seeking to save for long-term goals such as retirement and for our broader economy."
+    },
+    {
+     "letter": "L20181231a",
+     "text": "I have written before that companies have been too focused on quarterly results; similarly, shareholder engagement has been too focused on annual meetings and proxy votes."
+    },
+    {
+     "letter": "L20191231b",
+     "text": "I feel the pressure to react to the short term in my own daily routine: I wake up in the morning with dozens of news notifications on my phone."
+    }
+   ]
+  },
+  {
+   "id": "purpose",
+   "family": "horizon",
+   "label": "Purpose",
+   "rx": "\\bpurpose\\b|sense of purpose",
+   "say": "A company needs a purpose beyond profit, he says, and profit follows from serving it. It is most common in the letters of 2017 to 2022.",
+   "quotes": [
+    {
+     "letter": "L20181231a",
+     "text": "Society is demanding that companies, both public and private, serve a social purpose."
+    },
+    {
+     "letter": "L20181231a",
+     "text": "Without a sense of purpose, no company, either public or private, can achieve its full potential."
+    },
+    {
+     "letter": "L20191231a",
+     "text": "Purpose is not a mere tagline or marketing campaign; it is a company's fundamental reason for being - what it does every day to create value for its stakeholders."
+    },
+    {
+     "letter": "L20191231a",
+     "text": "Purpose is not the sole pursuit of profits but the animating force for achieving them."
+    }
+   ]
+  },
+  {
+   "id": "stakeholders",
+   "family": "horizon",
+   "label": "Stakeholders",
+   "rx": "stakeholders?",
+   "say": "Employees, customers and communities, as well as owners. He asks companies to show how they serve each.",
+   "quotes": [
+    {
+     "letter": "L20181231a",
+     "text": "Companies must benefit all of their stakeholders, including shareholders, employees, customers, and the communities in which they operate."
+    },
+    {
+     "letter": "L20191231a",
+     "text": "Profits are essential if a company is to effectively serve all of its stakeholders over time - not only shareholders, but also employees, customers, and communities."
+    },
+    {
+     "letter": "L20191231b",
+     "text": "Only by meeting the needs of our various stakeholders can BlackRock achieve sustainable profitability, and only by achieving sustainable profitability can we continue to meet our stakeholders' needs over the long term."
+    },
+    {
+     "letter": "L20191231a",
+     "text": "Stakeholders are pushing companies to wade into sensitive social and political issues - especially as they see governments failing to do so effectively."
+    }
+   ]
+  },
+  {
+   "id": "retirement",
+   "family": "savers",
+   "label": "Retirement",
+   "rx": "retirement (security|savings|income|crisis|gap|plans?|readiness|system|accounts?|outcomes?)|retire with|saving for retirement|prepare for retirement|retirement\\b",
+   "say": "Most of the money BlackRock manages is for retirement, and he returns again and again to whether people will have enough.",
+   "quotes": [
+    {
+     "letter": "L20171231a",
+     "text": "The retirement crisis is not an intractable problem."
+    },
+    {
+     "letter": "L20131231b",
+     "text": "Both corporate and public pension plans, as well as far too many individuals, face significant shortfalls in meeting future needs for retirement income."
+    },
+    {
+     "letter": "L20211231a",
+     "text": "Most of the money we manage is for retirement - for individuals and pension beneficiaries like teachers, firefighters, doctors, businesspeople, and many others."
+    },
+    {
+     "letter": "L20241231b",
+     "text": "This retirement paradox has a simple explanation: Even people who know how to save for retirement still don't know how to spend for it."
+    }
+   ]
+  },
+  {
+   "id": "longevity",
+   "family": "savers",
+   "label": "Living longer",
+   "rx": "longevity|living longer|live longer|life expectancy|aging population|ageing",
+   "say": "People live longer, so savings have to last longer. He calls it perhaps the defining investment challenge of our age.",
+   "quotes": [
+    {
+     "letter": "L20121231b",
+     "text": "The conundrum is how we manage our longevity."
+    },
+    {
+     "letter": "L20171231b",
+     "text": "Increased longevity has significant economic benefits, as aging populations will drive continued economic growth and innovation."
+    },
+    {
+     "letter": "L20191231a",
+     "text": "And nearly all countries are confronting greater longevity and how to pay for it."
+    },
+    {
+     "letter": "L20241231b",
+     "text": "People are living longer lives."
+    }
+   ]
+  },
+  {
+   "id": "pensions",
+   "family": "savers",
+   "label": "Pensions and Social Security",
+   "rx": "social security|pensions?\\b|defined (benefit|contribution)|401\\(k\\)",
+   "say": "The state of pension systems and workplace plans, in the US and elsewhere.",
+   "quotes": [
+    {
+     "letter": "L20131231b",
+     "text": "This funding crisis is also being compounded by the shift from employer-funded defined benefit (DB) plans to defined contribution (DC) plans that transfer the risk to individuals."
+    },
+    {
+     "letter": "L20191231a",
+     "text": "In some countries, particularly the United States, the shift to defined contribution plans changed the structure of that responsibility, leaving too many workers unprepared."
+    },
+    {
+     "letter": "L20241231b",
+     "text": "In the U.S., this problem's roots stretch back more than four decades when employers began switching from defined benefit plans - pensions - to defined contribution plans like 401(k)s."
+    }
+   ]
+  },
+  {
+   "id": "everyday",
+   "family": "savers",
+   "label": "Bringing in everyday savers",
+   "rx": "(individual|everyday|ordinary|average|working|retail) (savers|investors|people|families)|more people to (invest|participate|share)|democrati[sz]|first-time investors",
+   "say": "He wants more ordinary people to own a share of growth, not only the wealthy.",
+   "quotes": [
+    {
+     "letter": "L20251231b",
+     "text": "For the first time, ordinary people didn't just watch the economy grow around them."
+    },
+    {
+     "letter": "L20251231b",
+     "text": "The solution isn't to abandon markets; it's to expand them, to finish the market democratization that began 400 years ago and let more people own a meaningful stake in the growth happening around them."
+    },
+    {
+     "letter": "L20261231b",
+     "text": "Together, they make the case: If we want more people to share in future growth, we have to make long-term investing easier, broader, and more accessible."
+    },
+    {
+     "letter": "L20241231b",
+     "text": "And in February, we launched a pilot in our largest core S&P 500 ETF, enabling Voting Choice for individual investors for the first time."
+    }
+   ]
+  },
+  {
+   "id": "climaterisk",
+   "family": "climate",
+   "label": "Climate as investment risk",
+   "rx": "climate (risk|change|transition)|physical (climate )?risk|climate-related",
+   "say": "He treats climate as a risk to returns, and says it will change how capital is priced.",
+   "quotes": [
+    {
+     "letter": "L20201231a",
+     "text": "Climate change has become a defining factor in companies' long-term prospects."
+    },
+    {
+     "letter": "L20201231a",
+     "text": "Investors are increasingly reckoning with these questions and recognizing that climate risk is investment risk."
+    },
+    {
+     "letter": "L20201231a",
+     "text": "Indeed, climate change is almost invariably the top issue that clients around the world raise with BlackRock."
+    },
+    {
+     "letter": "L20221231a",
+     "text": "It's been two years since I wrote that climate risk is investment risk."
+    }
+   ]
+  },
+  {
+   "id": "netzero",
+   "family": "climate",
+   "label": "Net zero",
+   "rx": "net[- ]zero|decarboni[sz]|low-carbon|carbon (emissions|footprint|neutral)|energy transition",
+   "say": "The shift to a low-carbon economy, and what companies should say about their plans for it.",
+   "quotes": [
+    {
+     "letter": "L20211231a",
+     "text": "It's important to recognize that net zero demands a transformation of the entire economy."
+    },
+    {
+     "letter": "L20201231a",
+     "text": "Under any scenario, the energy transition will still take decades."
+    },
+    {
+     "letter": "L20201231a",
+     "text": "Governments and the private sector must work together to pursue a transition that is both fair and just - we cannot leave behind parts of society, or entire countries in developing markets, as we pursue the path to a low-carbon world."
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "family": "climate",
+   "label": "Energy supply and security",
+   "rx": "energy (security|prices?|markets?|supply|mix|crisis)|oil and gas|fossil|\\bcoal\\b|natural gas",
+   "say": "From the letters of 2020 on, he stresses that the energy transition has to keep power affordable and reliable.",
+   "quotes": [
+    {
+     "letter": "L20221231a",
+     "text": "And BlackRock does not pursue divestment from oil and gas companies as a policy."
+    },
+    {
+     "letter": "L20221231a",
+     "text": "And any plan that focuses solely on limiting supply and fails to address demand for hydrocarbons will drive up energy prices for those who can least afford it, resulting in greater polarization around climate change and eroding progress."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "Different countries and industries will move at different speeds, and oil and gas will play a vital role in meeting global energy demands through that journey."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "To ensure the continuity of affordable energy prices during the transition, fossil fuels like natural gas, with steps taken to mitigate methane emissions, will remain important sources of energy for many years ahead."
+    }
+   ]
+  },
+  {
+   "id": "sustainable",
+   "family": "climate",
+   "label": "Sustainable investing",
+   "rx": "sustainab(le|ility)",
+   "say": "His word for investing with long-term environmental and social factors in view.",
+   "quotes": [
+    {
+     "letter": "L20161231a",
+     "text": "Generating sustainable returns over time requires a sharper focus not only on governance, but also on environmental and social factors facing companies today."
+    },
+    {
+     "letter": "L20181231a",
+     "text": "As a fiduciary, BlackRock engages with companies to drive the sustainable, long-term growth that our clients need to meet their goals."
+    },
+    {
+     "letter": "L20211231a",
+     "text": "But the creation of sustainable index investments has enabled a massive acceleration of capital towards companies better prepared to address climate risk."
+    }
+   ]
+  },
+  {
+   "id": "disclosure",
+   "family": "climate",
+   "label": "Disclosure and data",
+   "rx": "disclosure|reporting standards|TCFD|SASB|transparen",
+   "say": "He asks companies to publish consistent information so owners can judge them.",
+   "quotes": [
+    {
+     "letter": "L20161231a",
+     "text": "We also believe that companies have an obligation to be open and transparent about their growth plans so that shareholders can evaluate them and companies' progress in executing on those plans."
+    },
+    {
+     "letter": "L20201231a",
+     "text": "Important progress improving disclosure has already been made - and many companies already do an exemplary job of integrating and reporting on sustainability - but we need to achieve more widespread and standardized adoption."
+    },
+    {
+     "letter": "L20211231a",
+     "text": "Because better sustainability disclosures are in companies' as well as investors' own interests, I urge companies to move quickly to issue them rather than waiting for regulators to impose them."
+    }
+   ]
+  },
+  {
+   "id": "fiduciary",
+   "family": "gov",
+   "label": "Acting as a fiduciary",
+   "rx": "fiduciar(y|ies)",
+   "say": "BlackRock acts for its clients, so its duty runs to them. He repeats that point in many letters.",
+   "quotes": [
+    {
+     "letter": "L20121231a",
+     "text": "To this end, and as a fiduciary for our clients, we seek to engage in dialogue with the leadership of these companies to address issues that may be raised during the proxy season."
+    },
+    {
+     "letter": "L20171231a",
+     "text": "As a fiduciary, I write on their behalf to advocate governance practices that BlackRock believes will maximize long-term value creation for their investments."
+    },
+    {
+     "letter": "L20201231b",
+     "text": "My co-founders, leadership team and I have spent tremendous time in making sure that we have instilled this deep fiduciary culture at BlackRock."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "Our fiduciary duty is to serve each and every client by seeking the best risk-adjusted returns within the investment guidelines they set for us."
+    }
+   ]
+  },
+  {
+   "id": "engage",
+   "family": "gov",
+   "label": "Engaging with companies",
+   "rx": "(engage|engages|engaged|engaging|engagement) (with|on)|proxy (voting|season)|stewardship",
+   "say": "BlackRock talks with the companies it owns and votes at their meetings. He explains how and why.",
+   "quotes": [
+    {
+     "letter": "L20121231a",
+     "text": "I also want to encourage you or your independent Board members, as appropriate, to engage with us if you anticipate any such issues might be raised for your company this proxy season."
+    },
+    {
+     "letter": "L20141231a",
+     "text": "I write today re-iterating our call for engagement with a particular focus on companies' strategies to drive longer term growth."
+    },
+    {
+     "letter": "L20161231b",
+     "text": "Investment Stewardship To engage effectively with companies in which we invest on behalf of our clients, we have built the industry's largest investment stewardship team."
+    },
+    {
+     "letter": "L20241231b",
+     "text": "We knew our clients would expect us to make independent proxy voting decisions, informed by our ongoing dialogue with companies - a philosophy that continues to underpin our stewardship efforts today."
+    }
+   ]
+  },
+  {
+   "id": "board",
+   "family": "gov",
+   "label": "Boards and governance",
+   "rx": "corporate governance|board (oversight|composition|diversity|accountab\\w+|effectiveness)|independent directors?",
+   "say": "Boards and governance practice. He says boards are essential to a company pursuing its purpose and its long-term plan.",
+   "quotes": [
+    {
+     "letter": "L20181231a",
+     "text": "Furthermore, the board is essential to helping a company articulate and pursue its purpose, as well as respond to the questions that are increasingly important to its investors, its consumers, and the communities in which it operates."
+    },
+    {
+     "letter": "L20181231b",
+     "text": "STRONG GOVERNANCE One of the key pillars of our long-term strategy is a strong corporate governance framework, including an effective and accountable Board of Directors."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "At the same time, we believe that adding more voices to corporate governance can further strengthen shareholder democracy."
+    }
+   ]
+  },
+  {
+   "id": "esg",
+   "family": "gov",
+   "label": "Environmental and social issues",
+   "rx": "environmental, social|\\bESG\\b|stakeholder capitalism|social impact|social issues",
+   "say": "How companies handle environmental and social matters. It is most common in the letters of 2017 to 2022.",
+   "quotes": [
+    {
+     "letter": "L20161231a",
+     "text": "BlackRock has been undertaking a multi-year effort to integrate ESG considerations into our investment processes, and we expect companies to have strategies to manage these issues."
+    },
+    {
+     "letter": "L20171231a",
+     "text": "Environmental, social, and governance (ESG) factors relevant to a company's business can provide essential insights into management effectiveness and thus a company's long-term prospects."
+    },
+    {
+     "letter": "L20191231a",
+     "text": "As wealth shifts and investing preferences change, environmental, social, and governance issues will be increasingly material to corporate valuations."
+    }
+   ]
+  },
+  {
+   "id": "etf",
+   "family": "prod",
+   "label": "ETFs",
+   "rx": "ETFs?\\b|exchange[- ]traded",
+   "say": "Funds that trade like shares. He describes them as a way to open markets to more people at low cost.",
+   "quotes": [
+    {
+     "letter": "L20141231b",
+     "text": "The shift to index and ETF investing reflects an appreciation that active managers seeking higher fees must offer value beyond replicating a benchmark."
+    },
+    {
+     "letter": "L20171231b",
+     "text": "BlackRock has long seen the value in fixed income ETFs and has invested for years in building this market, even as many in our industry questioned the opportunity."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "Over the past 20 years, bond ETFs have broken down many barriers to fixed income investing, simplifying how all types of investors access markets."
+    },
+    {
+     "letter": "L20251231b",
+     "text": "For BlackRock, that meant first developing better technology to manage risk, then expanding choice and lowering fees through products like exchange-traded funds (ETFs)."
+    }
+   ]
+  },
+  {
+   "id": "private",
+   "family": "prod",
+   "label": "Private markets",
+   "rx": "private (markets|assets|credit|equity|capital)|alternatives\\b|illiquid",
+   "say": "Alternatives, private equity, private credit and illiquid assets, and how to offer them to more investors.",
+   "quotes": [
+    {
+     "letter": "L20101231b",
+     "text": "To the contrary, we believe alternatives will be an important component of future asset allocation strategies."
+    },
+    {
+     "letter": "L20201231b",
+     "text": "Low yields, a shortage of long-duration instruments and a view that alpha is more attainable in private markets is driving client demand for illiquid alternatives, particularly from those who need to match long liabilities."
+    },
+    {
+     "letter": "L20241231b",
+     "text": "Whether it's executing on demand for much-needed infrastructure, or the growing role of private credit as banks and public lenders move away from the middle market, private capital will be essential."
+    },
+    {
+     "letter": "L20261231b",
+     "text": "We have scaled platforms across two of the fastest-growing sectors in private markets-infrastructure and private credit."
+    }
+   ]
+  },
+  {
+   "id": "infra",
+   "family": "prod",
+   "label": "Infrastructure",
+   "rx": "infrastructure",
+   "say": "Investing in infrastructure, and the case that it needs long-term capital and public policy support.",
+   "quotes": [
+    {
+     "letter": "L20121231b",
+     "text": "We need to build our infrastructure, educate our children, fund our retirements and improve our standard of living."
+    },
+    {
+     "letter": "L20151231b",
+     "text": "These initiatives show how infrastructure can offer long-term benefits to both investors and the economies where they spur economic growth and job creation."
+    },
+    {
+     "letter": "L20171231a",
+     "text": "We need government policy that supports these goals - including tax reform, infrastructure investment and strengthening retirement systems."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "Some of our clients want to take advantage of opportunities created in areas like infrastructure investments that will benefit both households and economies."
+    }
+   ]
+  },
+  {
+   "id": "active",
+   "family": "prod",
+   "label": "Active, index and alpha",
+   "rx": "active (management|managers?|strateg|investing|equity)|\\balpha\\b|index (funds?|investing|strateg)|passive",
+   "say": "How BlackRock mixes actively managed funds with index funds.",
+   "quotes": [
+    {
+     "letter": "L20121231b",
+     "text": "The intersection of index and active strategies across asset classes offers compelling opportunities to design effective investment solutions for clients."
+    },
+    {
+     "letter": "L20161231b",
+     "text": "It's critical to surface and harness the infinite number of insights hidden in that data to generate alpha for our clients."
+    },
+    {
+     "letter": "L20181231b",
+     "text": "We unified our active equity team so that both fundamental and systematic active equity investors could share learnings from their unique research techniques."
+    },
+    {
+     "letter": "L20241231b",
+     "text": "Our strategy remains centered on growing Aladdin, ETFs, and private markets, keeping alpha at the heart of BlackRock, leading in sustainable investing, and advising clients on their whole portfolio."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "family": "prod",
+   "label": "Artificial intelligence",
+   "rx": "artificial intelligence|\\bAI\\b|machine learning|generative",
+   "say": "Mentioned in a handful of letters, and in all four of the latest, as a source of demand for investment and a tool inside the firm.",
+   "quotes": [
+    {
+     "letter": "L20181231b",
+     "text": "The Lab will advance how BlackRock uses artificial intelligence and associated disciplines - machine learning, data science, natural language processing - to improve outcomes and drive progress for investors, clients, and the firm."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "Public policy is helping to keep chip manufacturing in the U.S., and the latest innovations in AI have become a new preoccupation."
+    },
+    {
+     "letter": "L20241231b",
+     "text": "We are particularly excited about the opportunity in fixed income and how artificial intelligence is propelling performance in our systematic investing businesses."
+    },
+    {
+     "letter": "L20251231b",
+     "text": "In Utah, Ohio, and Texas, utilities have already warned that AI-driven electricity demand will push their grids past capacity."
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "family": "prod",
+   "label": "Digital assets and tokenization",
+   "rx": "tokeni[sz]|bitcoin|crypto|digital asset|blockchain|stablecoin",
+   "say": "Only in the letters of 2023 to 2026, where he describes BlackRock's moves into digital assets and tokenized funds.",
+   "quotes": [
+    {
+     "letter": "L20231231b",
+     "text": "At BlackRock we continue to explore the digital assets ecosystem, especially areas most relevant to our clients such as permissioned blockchains and tokenization of stocks and bonds."
+    },
+    {
+     "letter": "L20241231b",
+     "text": "One recent example is offering people exposure to Bitcoin through ETFs."
+    },
+    {
+     "letter": "L20251231b",
+     "text": "The recent launch of our Bitcoin ETP is only the latest example, offering cryptocurrency exposure alongside the efficiency and price discovery features of an exchange-traded product wrapper."
+    },
+    {
+     "letter": "L20261231b",
+     "text": "BlackRock is also actively building in exciting newer technologies in financial markets, including digital assets and tokenized funds."
+    }
+   ]
+  },
+  {
+   "id": "aladdin",
+   "family": "prod",
+   "label": "Aladdin and technology",
+   "rx": "aladdin|technology (platform|investment|and data|infrastructure)|fintech",
+   "say": "The firm's risk and investing software, and its investment in technology.",
+   "quotes": [
+    {
+     "letter": "L20151231b",
+     "text": "We also are seeing increased global adoption of Aladdin technology, as investors around the world are looking to consolidate multiple legacy systems and establish a common technology language."
+    },
+    {
+     "letter": "L20171231b",
+     "text": "The purpose of Aladdin was to provide a single investment system and common source of data within BlackRock - allowing us to see clearer, work smarter and move faster."
+    },
+    {
+     "letter": "L20191231b",
+     "text": "We made the decision to emphasize technology and invested early and often in Aladdin, with the belief that it would transform the asset management industry."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "Our multi-decade investment into Aladdin continues to differentiate BlackRock as an asset manager and as a leading fintech provider."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "world",
+   "label": "Inflation, rates and central banks",
+   "rx": "inflation|interest rates?|central banks?|negative (rates|yields)|monetary policy|quantitative easing|\\bthe Fed\\b",
+   "say": "The effect of rate policy on savers and on markets.",
+   "quotes": [
+    {
+     "letter": "L20101231b",
+     "text": "The rapid response of central banks succeeded in preventing a descent into depression, but the liquidity they have poured into the system hasn't been put to work."
+    },
+    {
+     "letter": "L20161231b",
+     "text": "There has been plenty of discussion about how the extended period of low interest rates has contributed to inflation in asset prices."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "When I wrote last year, Russia had just invaded Ukraine, globalization was shifting, inflation was rising and interest rates were about to move sharply higher."
+    },
+    {
+     "letter": "L20251231b",
+     "text": "Not only are they not participating in the growth potential offered by the broader capital markets, but they're also often losing out on a real return as low interest rates in bank savings accounts are outpaced by inflation."
+    }
+   ]
+  },
+  {
+   "id": "crisis",
+   "family": "world",
+   "label": "The financial crisis",
+   "rx": "financial crisis|global financial crisis|credit crisis|Lehman|great depression",
+   "say": "References to the 2008 financial crisis are most common in the early letters.",
+   "quotes": [
+    {
+     "letter": "L20101231b",
+     "text": "Over the past two years, the world has been through a financial crisis of near-historic proportions."
+    },
+    {
+     "letter": "L20141231a",
+     "text": "It concerns us that, in the wake of the financial crisis, many companies have shied away from investing in the future growth of their companies."
+    },
+    {
+     "letter": "L20161231b",
+     "text": "Taken in totality, these and other risks create a level of fragility in the global economy that we have not seen since the lead-up to the financial crisis."
+    },
+    {
+     "letter": "L20181231a",
+     "text": "Since the financial crisis, those with capital have reaped enormous benefits."
+    }
+   ]
+  },
+  {
+   "id": "pandemic",
+   "family": "world",
+   "label": "The pandemic",
+   "rx": "pandemic|covid|coronavirus",
+   "say": "Appears from the letters of 2020 onward.",
+   "quotes": [
+    {
+     "letter": "L20201231b",
+     "text": "Since January, the coronavirus has overtaken our lives and transformed our world, presenting an unprecedented medical, economic and human challenge."
+    },
+    {
+     "letter": "L20211231a",
+     "text": "But over the past year, we experienced something even more far-reaching - a pandemic that has enveloped the entire globe and changed it permanently."
+    },
+    {
+     "letter": "L20221231a",
+     "text": "Our research shows that companies who forged strong bonds with their employees have seen lower levels of turnover and higher returns through the pandemic."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "BlackRock - and many corporations across sectors - successfully pivoted to working remotely during the pandemic."
+    }
+   ]
+  },
+  {
+   "id": "geopolitics",
+   "family": "world",
+   "label": "War, trade and geopolitics",
+   "rx": "geopolitic|\\bwar\\b|ukraine|russia|sanction|tariffs?|trade (war|tensions|policy)",
+   "say": "Conflict and trade policy as sources of market risk.",
+   "quotes": [
+    {
+     "letter": "L20121231b",
+     "text": "Markets remain skittish about geopolitical uncertainty and the slew of elections and leadership changes around the world that will occur this year."
+    },
+    {
+     "letter": "L20161231b",
+     "text": "Investors today are facing tremendous uncertainty fueled by slowing economic growth, technological disruption and social and geopolitical instability."
+    },
+    {
+     "letter": "L20191231b",
+     "text": "Against this backdrop of financial and geopolitical uncertainty, I believe that people are increasingly frustrated with the culture of investing and the structure of financial markets."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "Russia's invasion of Ukraine and growing geopolitical tensions have brought national and economic security front and center."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "family": "world",
+   "label": "China and other regions",
+   "rx": "china|chinese|\\bindia\\b|emerging markets?",
+   "say": "Growth outside the US, and China in particular.",
+   "quotes": [
+    {
+     "letter": "L20161231b",
+     "text": "Sell-offs in the Chinese markets and inconsistent policy responses have heightened investor frustration and uncertainty and threatened global growth."
+    },
+    {
+     "letter": "L20191231b",
+     "text": "In China, which is one of the largest future growth opportunities for BlackRock, we are focused on building an onshore presence."
+    },
+    {
+     "letter": "L20201231b",
+     "text": "We continue to invest in our presence in China and our local investment expertise, so we can help clients navigate this large and growing opportunity as they seek to increase exposure to China's onshore assets."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "In many emerging markets - like India, Brazil and parts of Africa - we are witnessing dramatic advances in digital payments, bringing down costs and advancing financial inclusion."
+    }
+   ]
+  },
+  {
+   "id": "regulation",
+   "family": "world",
+   "label": "Regulation and policy",
+   "rx": "regulat(ion|ions|ory|ors)|legislat|rule-?making",
+   "say": "Rules for markets and for company disclosure, and what policymakers should do.",
+   "quotes": [
+    {
+     "letter": "L20101231b",
+     "text": "Systemic risk oversight, regulation of the shadow banking system, and application of counter-cyclical capital and liquidity safeguards would be beneficial."
+    },
+    {
+     "letter": "L20141231b",
+     "text": "We have been active participants in the public debate on issues ranging from money market reform and ETF regulation to housing finance, market structure and liquidity."
+    },
+    {
+     "letter": "L20211231a",
+     "text": "Because better sustainability disclosures are in companies' as well as investors' own interests, I urge companies to move quickly to issue them rather than waiting for regulators to impose them."
+    },
+    {
+     "letter": "L20251231b",
+     "text": "The policymakers I talk to-and I talk to a lot-now see that the regulatory roadblocks aren't going to remove themselves."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "His own story",
+   "rx": "\\bmy (father|mother|parents|dad|mom|wife|sons?|daughters?|grandfather|children|kids|family|brother|sister|first|career|co-founders?|partners?)\\b|when I was (growing|young|a kid|a child|\\d+)",
+   "say": "Some letters open with a story from his own life: his parents, his first stock, his career.",
+   "quotes": [
+    {
+     "letter": "L20171231b",
+     "text": "My universe was small - school, the creek, my father's shoe store - and not just because I was 12 years old."
+    },
+    {
+     "letter": "L20181231b",
+     "text": "I remember all the times my brother and sister and I would ask our parents whether we were saving for a bigger house or a new car."
+    },
+    {
+     "letter": "L20181231b",
+     "text": "I bought my first stock, DuPont, when I was 13 years old."
+    },
+    {
+     "letter": "L20221231a",
+     "text": "When my partners and I founded BlackRock as a startup 34 years ago, I had no experience running a company."
+    }
+   ]
+  },
+  {
+   "id": "thanks",
+   "family": "person",
+   "label": "Saying thank you",
+   "rx": "\\b(thank|thanks|grateful|gratitude)\\b",
+   "say": "Many letters stop to thank clients, staff or directors.",
+   "quotes": [
+    {
+     "letter": "L20101231b",
+     "text": "Finally, I thank our clients for their continued confidence in BlackRock, for their interest in our expanded capabilities and the new ways we can work together, and for the trust they have placed in us."
+    },
+    {
+     "letter": "L20111231b",
+     "text": "I rely on their guidance and am enormously grateful for their devotion to our Company."
+    },
+    {
+     "letter": "L20111231b",
+     "text": "Finally, I would like to thank our clients for believing in BlackRock and entrusting us with their investments."
+    }
+   ]
+  },
+  {
+   "id": "convers",
+   "family": "person",
+   "label": "What he hears from people",
+   "rx": "I (met|spoke with|visited|traveled|have met|talked to)|conversations? with|I hear(d)? (it )?from|asking me|people (ask|tell) me",
+   "say": "In a few letters he says who he has been talking to: clients, business leaders and policymakers.",
+   "quotes": [
+    {
+     "letter": "L20191231b",
+     "text": "These were individuals I met in grocery stores, at the gym and during meetings, in places like Mexico City, Zurich, Tokyo and right at home in my neighborhood in New York City."
+    },
+    {
+     "letter": "L20231231b",
+     "text": "This is something I hear from nearly every corporate leader I speak with."
+    },
+    {
+     "letter": "L20241231b",
+     "text": "When I visited India in November, I met policymakers who lamented their fellow citizens' fondness for gold."
+    }
+   ]
+  },
+  {
+   "id": "optimism",
+   "family": "person",
+   "label": "Optimism",
+   "rx": "optimis|hopeful|reason for hope|I am hopeful|hope that",
+   "say": "In a few letters he says outright that he is optimistic, about the firm, about capitalism and about the long run.",
+   "quotes": [
+    {
+     "letter": "L20131231b",
+     "text": "Despite these headwinds, I am increasingly optimistic that the steps we have taken position BlackRock for outperformance through a wide range of market and investment cycles."
+    },
+    {
+     "letter": "L20191231b",
+     "text": "As a long-term optimist, I believe that some of the political and economic debates we are seeing, although certainly not all, can help play a role in establishing a fairer global economy."
+    },
+    {
+     "letter": "L20211231a",
+     "text": "I have great optimism about the future of capitalism and the future health of the economy - not in spite of the energy transition, but because of it."
+    },
+    {
+     "letter": "L20241231b",
+     "text": "All of these stories are only possible because of the power of the capital markets and the people who are hopeful enough to invest in them."
+    }
+   ]
+  },
+  {
+   "id": "back",
+   "family": "person",
+   "label": "Returning to his own earlier letters",
+   "rx": "as I (wrote|said|noted|have)|\\bI (wrote|have written|have argued|have said|said)\\b|(last year|two years ago|years ago|in \\d{4}),? I (wrote|argued|said|urged|asked)|I have (long )?(written|argued)",
+   "say": "He often points back to what he wrote in a previous year, and builds on it.",
+   "quotes": [
+    {
+     "letter": "L20141231a",
+     "text": "That is why, two years ago, I wrote to the CEOs of the companies in which BlackRock held significant investments on behalf of our clients urging them to engage with us on issues of corporate governance."
+    },
+    {
+     "letter": "L20181231a",
+     "text": "I have written before that companies have been too focused on quarterly results; similarly, shareholder engagement has been too focused on annual meetings and proxy votes."
+    },
+    {
+     "letter": "L20201231a",
+     "text": "As I have written in past letters, a company cannot achieve long-term profits without embracing purpose and considering the needs of a broad range of stakeholders."
+    },
+    {
+     "letter": "L20211231a",
+     "text": "I said then that as markets started to price climate risk into the value of securities, it would spark a fundamental reallocation of capital."
+    }
+   ]
+  },
+  {
+   "id": "talent",
+   "family": "firm",
+   "label": "People, talent and culture",
+   "rx": "\\btalent(ed)?\\b|succession|leadership team|our people|\\bculture\\b",
+   "say": "The firm's people, its culture and its leadership team, and the culture of other companies.",
+   "quotes": [
+    {
+     "letter": "L20101231b",
+     "text": "We invest in our people, from recruiting to retirement, and emphasize the importance of a vibrant culture built on shared values and a common mission."
+    },
+    {
+     "letter": "L20171231b",
+     "text": "Instilling and perpetuating these core principles is an extraordinarily talented and committed leadership team comprising individuals who I am proud to call my colleagues."
+    },
+    {
+     "letter": "L20201231b",
+     "text": "We have worked hard at BlackRock since our founding to avoid the star manager culture that has defined our industry for decades."
+    },
+    {
+     "letter": "L20261231b",
+     "text": "We're already benefiting from the fresh perspectives and experience of our new colleagues alongside our homegrown talent."
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "family": "firm",
+   "label": "BlackRock's own history",
+   "rx": "since (our|BlackRock's) (founding|IPO)|our founding|when we (founded|started|began)|\\d+ years (ago|since)|anniversary|our history",
+   "say": "He measures the firm against its past: its founding in 1988, its stock market listing and its mergers.",
+   "quotes": [
+    {
+     "letter": "L20151231b",
+     "text": "October marked our 15th anniversary as a public company, and over the years, our Board has been instrumental in helping guide BlackRock's leadership team in developing strategies for future growth."
+    },
+    {
+     "letter": "L20181231a",
+     "text": "As BlackRock approaches its 30th anniversary this year, I have had the opportunity to reflect on the most pressing issues facing investors today and how BlackRock must adapt to serve our clients more effectively."
+    },
+    {
+     "letter": "L20251231b",
+     "text": "But even 25 years since our IPO and 37 since our founding, this is in many ways just the beginning of the BlackRock story."
+    },
+    {
+     "letter": "L20261231b",
+     "text": "When we founded this company 38 years ago, we hoped that someday we might be able to recruit the best minds in the financial sector to join us."
+    }
+   ]
+  }
+ ]
+}

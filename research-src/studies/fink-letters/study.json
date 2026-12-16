@@ -1,0 +1,209 @@
+{
+ "slug": "fink-letters",
+ "person": "Larry Fink",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "title",
+ "corpus": "~/marketmoods-studies/fink-letters",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2010–12",
+   2010,
+   2013
+  ],
+  [
+   "2013–16",
+   2013,
+   2017
+  ],
+  [
+   "2017–19",
+   2017,
+   2020
+  ],
+  [
+   "2020–22",
+   2020,
+   2023
+  ],
+  [
+   "2023–26",
+   2023,
+   2027
+  ]
+ ],
+ "kicker": "A visual guide to the letters",
+ "title": "What Larry Fink kept coming back to",
+ "byline": "to CEOs and to shareholders",
+ "hero": "Larry Fink, the chairman and chief executive of BlackRock, writes a long yearly letter. For years there were two: one to the chief executives of companies BlackRock invests in, and one to BlackRock's shareholders. We read {N} of them, over {span} years, and marked which ideas each one returns to. This page shows the pattern. The letters are free to read, and they are better than any summary of them.",
+ "source_url": "https://www.blackrock.com/corporate/investor-relations/larry-fink-annual-chairmans-letter",
+ "source_btn": "Read the letters at BlackRock",
+ "thesis": "One idea never leaves the letters: think in decades, not quarters.",
+ "lede": "He asks chief executives to plan for the long term and to say what their company is for. He tells shareholders how BlackRock serves people saving for retirement. In both kinds of letter, the long view is the common thread.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all, about a long novel and a half"
+  ],
+  [
+   "{n:longterm} of {N}",
+   "Letters that make the case for the long term"
+  ],
+  [
+   "{n:retirement} of {N}",
+   "Letters that discuss retirement"
+  ],
+  [
+   "{n:climaterisk} of {N}",
+   "Letters that discuss climate as a risk, all from 2020 on"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The letters to CEOs of 2012 and 2014 are short, under 500 words, so an idea has less room to appear in each. The Chairman's letters of 2023 to 2026 run to 9,000 words or more. Compare periods with that in mind. The two kinds of letter also have different readers, so some change over time is a change in the mix.",
+ "vs": {
+  "title": "The pressures he names, and his answers",
+  "explain": "Many letters start from a pressure he sees on companies or savers, then say what should happen instead.",
+  "left": "The pressure he describes",
+  "right": "His answer",
+  "rows": [
+   [
+    "Companies are pushed to hit the next quarter's numbers.",
+    "shortterm:2"
+   ],
+   [
+    "A company's purpose is treated as a slogan.",
+    "purpose:2"
+   ],
+   [
+    "Climate is treated as a side issue for companies.",
+    "climaterisk:1"
+   ],
+   [
+    "Retirement risk shifts onto each worker.",
+    "pensions:1"
+   ]
+  ],
+  "take_label": "In his words.",
+  "take": "{q:longterm:0}"
+ },
+ "rules": {
+  "title": "Five things he warns against",
+  "items": [
+   [
+    "Short-termism",
+    "shortterm:1"
+   ],
+   [
+    "Purpose as a tagline",
+    "purpose:2"
+   ],
+   [
+    "Leaving people behind in the transition",
+    "netzero:2"
+   ],
+   [
+    "Workers left unprepared",
+    "pensions:1"
+   ],
+   [
+    "Hiding the plan from owners",
+    "disclosure:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are business letters, and he seldom writes about himself. When he does, it is his parents, his first stock, the people he thanks, and what he said in earlier years.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} letters.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Planning for the long term",
+     "Acting as a fiduciary for clients",
+     "What regulators and policymakers should do"
+    ]
+   },
+   {
+    "title": "Loud for a few years",
+    "items": [
+     "Purpose and stakeholders, around 2017 to 2022",
+     "Climate risk and net zero, from 2020",
+     "The pandemic, from 2020"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Letters grew from about 3,000 words to more than 9,000",
+     "AI and digital assets appear mostly in the 2023 to 2026 letters",
+     "Short-termism is common in 2013 to 2019 and rarer after"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:longterm:0}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and BlackRock publishes them free of charge.",
+  "buttons": [
+   [
+    "The latest Chairman's letter",
+    "https://www.blackrock.com/corporate/investor-relations/larry-fink-annual-chairmans-letter"
+   ],
+   [
+    "Letters to CEOs, 2012 to 2022",
+    "https://www.blackrock.com/corporate/investor-relations/2022-larry-fink-ceo-letter"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} letters signed by Larry Fink, {first} to {last}, about {wordsk},000 words: 10 letters to the CEOs of companies BlackRock invests in (2012, then 2014 to 2022) and 15 Chairman's letters (to shareholders for 2010 to 2020, to investors for 2023 to 2026)."
+  ],
+  [
+   "What was left out.",
+   "The Chairman's letters of 2021 and 2022, which sit in annual reports laid out as graphic pages that could not be read reliably by machine; there was no letter to CEOs for 2013 on BlackRock's list; and any shareholder letter before 2010, which BlackRock's site does not carry. Charts, notes, board pages and sections written by others were removed as far as practical."
+  ],
+  [
+   "How years are dated.",
+   "Each letter is dated 31 December of the year in its title, which is the year it was published. A Chairman's letter to shareholders appears in the annual report for the year before."
+  ],
+  [
+   "The texts.",
+   "Pages and PDFs published by BlackRock on blackrock.com and ir.blackrock.com, converted to plain text by machine. No archive copies were used. The annual-report PDFs use columns, so a few passages may read out of order."
+  ]
+ ],
+ "affiliation": "Larry Fink or BlackRock, Inc.",
+ "owner": "the letters are © BlackRock, Inc.",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Larry Fink Kept Coming Back To",
+  "subtitle": "The ideas that recur across 16 years of letters to CEOs and shareholders",
+  "summary": "He asks companies to plan for the long term and explain their purpose, and tells shareholders how BlackRock serves people saving for retirement. We marked which ideas return, letter by letter.",
+  "facts": [
+   "25 letters, 2010 to 2026",
+   "37 ideas",
+   "140 checked quotations"
+  ]
+ }
+}
