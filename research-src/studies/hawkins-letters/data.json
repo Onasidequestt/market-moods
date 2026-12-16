@@ -1,0 +1,2345 @@
+{
+"families": [
+{
+"id": "value",
+"label": "Price against value",
+"color": "--c-ride"
+},
+{
+"id": "act",
+"label": "Patience and when to act",
+"color": "--c-right"
+},
+{
+"id": "risk",
+"label": "Risk and volatility",
+"color": "--c-cut"
+},
+{
+"id": "biz",
+"label": "The businesses and their managers",
+"color": "--c-stk"
+},
+{
+"id": "yard",
+"label": "The yardstick",
+"color": "--c-size"
+},
+{
+"id": "fund",
+"label": "The Funds and the shareholders",
+"color": "--c-old"
+},
+{
+"id": "person",
+"label": "The signers' shared voice",
+"color": "--c-feel"
+},
+{
+"id": "world",
+"label": "The world outside",
+"color": "--c-world"
+}
+],
+"eras": [
+{
+"label": "1996–99"
+},
+{
+"label": "2000–04"
+},
+{
+"label": "2005–09"
+},
+{
+"label": "2010–16"
+}
+],
+"min": 2,
+"letters": [
+{
+"id": "L19960206b",
+"year": 1996,
+"title": "Letter to shareholders, Small-Cap Fund, February 1996 (annual report letter)"
+},
+{
+"id": "L19960416a",
+"year": 1996,
+"title": "Letter to shareholders, Partners Fund, April 1996 (quarterly letter)"
+},
+{
+"id": "L19960722a",
+"year": 1996,
+"title": "Letter to shareholders, Partners Fund, July 1996 (semi-annual report letter)"
+},
+{
+"id": "L19961010a",
+"year": 1996,
+"title": "Letter to shareholders, Partners Fund, October 1996 (quarterly letter)"
+},
+{
+"id": "L19970207c",
+"year": 1997,
+"title": "Letter to shareholders, Realty Fund, February 1997 (annual report letter)"
+},
+{
+"id": "L19970703a",
+"year": 1997,
+"title": "Letter to shareholders, July 1997 (semi-annual report letter)"
+},
+{
+"id": "L19971007a",
+"year": 1997,
+"title": "Letter to shareholders, October 1997 (quarterly letter)"
+},
+{
+"id": "L19980219a",
+"year": 1998,
+"title": "Letter to shareholders, February 1998 (annual report letter)"
+},
+{
+"id": "L19980511a",
+"year": 1998,
+"title": "Letter to shareholders, May 1998 (quarterly letter)"
+},
+{
+"id": "L19980723a",
+"year": 1998,
+"title": "Letter to shareholders, Partners Fund, July 1998 (semi-annual report letter)"
+},
+{
+"id": "L19981021a",
+"year": 1998,
+"title": "Letter to shareholders, October 1998 (quarterly letter)"
+},
+{
+"id": "L19990218a",
+"year": 1999,
+"title": "Letter to shareholders, February 1999 (annual report letter)"
+},
+{
+"id": "L19990407a",
+"year": 1999,
+"title": "Letter to shareholders, April 1999 (quarterly letter)"
+},
+{
+"id": "L19990722a",
+"year": 1999,
+"title": "Letter to shareholders, July 1999 (semi-annual report letter)"
+},
+{
+"id": "L19991021a",
+"year": 1999,
+"title": "Letter to shareholders, October 1999 (quarterly letter)"
+},
+{
+"id": "L20000214a",
+"year": 2000,
+"title": "Letter to shareholders, February 2000 (annual report letter)"
+},
+{
+"id": "L20000425a",
+"year": 2000,
+"title": "Letter to shareholders, April 2000 (quarterly letter)"
+},
+{
+"id": "L20000721a",
+"year": 2000,
+"title": "Letter to shareholders, July 2000 (semi-annual report letter)"
+},
+{
+"id": "L20001026a",
+"year": 2000,
+"title": "Letter to shareholders, October 2000 (quarterly letter)"
+},
+{
+"id": "L20010208a",
+"year": 2001,
+"title": "Letter to shareholders, February 2001 (annual report letter)"
+},
+{
+"id": "L20010501a",
+"year": 2001,
+"title": "Letter to shareholders, May 2001 (quarterly letter)"
+},
+{
+"id": "L20010717a",
+"year": 2001,
+"title": "Letter to shareholders, July 2001 (semi-annual report letter)"
+},
+{
+"id": "L20011025a",
+"year": 2001,
+"title": "Letter to shareholders, October 2001 (quarterly letter)"
+},
+{
+"id": "L20020207a",
+"year": 2002,
+"title": "Letter to shareholders, February 2002 (annual report letter)"
+},
+{
+"id": "L20020418a",
+"year": 2002,
+"title": "Letter to shareholders, April 2002 (quarterly letter)"
+},
+{
+"id": "L20020719a",
+"year": 2002,
+"title": "Letter to shareholders, July 2002 (semi-annual report letter)"
+},
+{
+"id": "L20021016a",
+"year": 2002,
+"title": "Letter to shareholders, October 2002 (quarterly letter)"
+},
+{
+"id": "L20030207a",
+"year": 2003,
+"title": "Letter to shareholders, February 2003 (annual report letter)"
+},
+{
+"id": "L20030501a",
+"year": 2003,
+"title": "Letter to shareholders, May 2003 (quarterly letter)"
+},
+{
+"id": "L20030730a",
+"year": 2003,
+"title": "Letter to shareholders, July 2003 (semi-annual report letter)"
+},
+{
+"id": "L20031021a",
+"year": 2003,
+"title": "Letter to shareholders, October 2003 (quarterly letter)"
+},
+{
+"id": "L20040217a",
+"year": 2004,
+"title": "Letter to shareholders, February 2004 (annual report letter)"
+},
+{
+"id": "L20040420a",
+"year": 2004,
+"title": "Letter to shareholders, April 2004 (quarterly letter)"
+},
+{
+"id": "L20040729a",
+"year": 2004,
+"title": "Letter to shareholders, July 2004 (semi-annual report letter)"
+},
+{
+"id": "L20041025a",
+"year": 2004,
+"title": "Letter to shareholders, October 2004 (quarterly letter)"
+},
+{
+"id": "L20050211a",
+"year": 2005,
+"title": "Letter to shareholders, February 2005 (annual report letter)"
+},
+{
+"id": "L20050426a",
+"year": 2005,
+"title": "Letter to shareholders, April 2005 (quarterly letter)"
+},
+{
+"id": "L20050817a",
+"year": 2005,
+"title": "Letter to shareholders, August 2005 (semi-annual report letter)"
+},
+{
+"id": "L20051114a",
+"year": 2005,
+"title": "Letter to shareholders, November 2005 (quarterly letter)"
+},
+{
+"id": "L20060221a",
+"year": 2006,
+"title": "Letter to shareholders, February 2006 (annual report letter)"
+},
+{
+"id": "L20060512a",
+"year": 2006,
+"title": "Letter to shareholders, May 2006 (quarterly letter)"
+},
+{
+"id": "L20060821a",
+"year": 2006,
+"title": "Letter to shareholders, August 2006 (semi-annual report letter)"
+},
+{
+"id": "L20061120a",
+"year": 2006,
+"title": "Letter to shareholders, November 2006 (quarterly letter)"
+},
+{
+"id": "L20070223a",
+"year": 2007,
+"title": "Letter to shareholders, February 2007 (annual report letter)"
+},
+{
+"id": "L20070822a",
+"year": 2007,
+"title": "Letter to shareholders, August 2007 (semi-annual report letter)"
+},
+{
+"id": "L20080221a",
+"year": 2008,
+"title": "Letter to shareholders, February 2008 (annual report letter)"
+},
+{
+"id": "L20080821a",
+"year": 2008,
+"title": "Letter to shareholders, August 2008 (semi-annual report letter)"
+},
+{
+"id": "L20090220a",
+"year": 2009,
+"title": "Letter to shareholders, February 2009 (annual report letter)"
+},
+{
+"id": "L20090821a",
+"year": 2009,
+"title": "Letter to shareholders, August 2009 (semi-annual report letter)"
+},
+{
+"id": "L20100222a",
+"year": 2010,
+"title": "Letter to shareholders, February 2010 (annual report letter)"
+},
+{
+"id": "L20100818a",
+"year": 2010,
+"title": "Letter to shareholders, August 2010 (semi-annual report letter)"
+},
+{
+"id": "L20110208a",
+"year": 2011,
+"title": "Letter to shareholders, February 2011 (annual report letter)"
+},
+{
+"id": "L20110729a",
+"year": 2011,
+"title": "Letter to shareholders, July 2011 (semi-annual report letter)"
+},
+{
+"id": "L20120210a",
+"year": 2012,
+"title": "Letter to shareholders, February 2012 (annual report letter)"
+},
+{
+"id": "L20120810a",
+"year": 2012,
+"title": "Letter to shareholders, August 2012 (semi-annual report letter)"
+},
+{
+"id": "L20130213a",
+"year": 2013,
+"title": "Letter to shareholders, February 2013 (annual report letter)"
+},
+{
+"id": "L20130809a",
+"year": 2013,
+"title": "Letter to shareholders, August 2013 (semi-annual report letter)"
+},
+{
+"id": "L20140210a",
+"year": 2014,
+"title": "Letter to shareholders, February 2014 (annual report letter)"
+},
+{
+"id": "L20140811a",
+"year": 2014,
+"title": "Letter to shareholders, August 2014 (semi-annual report letter)"
+},
+{
+"id": "L20150209a",
+"year": 2015,
+"title": "Letter to shareholders, February 2015 (annual report letter)"
+},
+{
+"id": "L20150714a",
+"year": 2015,
+"title": "Letter to shareholders, July 2015 (semi-annual report letter)"
+},
+{
+"id": "L20160210a",
+"year": 2016,
+"title": "Letter to shareholders, February 2016 (annual report letter)"
+}
+],
+"years": [
+{
+"year": 1996,
+"memos": [
+{
+"id": "L19960206b",
+"title": "Letter to shareholders, Small-Cap Fund, February 1996 (annual report letter)",
+"date": "1996-02-06",
+"words": 691,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014496000299/0000950144-96-000299.txt"
+},
+{
+"id": "L19960416a",
+"title": "Letter to shareholders, Partners Fund, April 1996 (quarterly letter)",
+"date": "1996-04-16",
+"words": 549,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014496001657/0000950144-96-001657.txt"
+},
+{
+"id": "L19960722a",
+"title": "Letter to shareholders, Partners Fund, July 1996 (semi-annual report letter)",
+"date": "1996-07-22",
+"words": 656,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014496004518/0000950144-96-004518.txt"
+},
+{
+"id": "L19961010a",
+"title": "Letter to shareholders, Partners Fund, October 1996 (quarterly letter)",
+"date": "1996-10-10",
+"words": 918,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014496007011/0000950144-96-007011.txt"
+}
+]
+},
+{
+"year": 1997,
+"memos": [
+{
+"id": "L19970207c",
+"title": "Letter to shareholders, Realty Fund, February 1997 (annual report letter)",
+"date": "1997-02-07",
+"words": 802,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014497000958/0000950144-97-000958.txt"
+},
+{
+"id": "L19970703a",
+"title": "Letter to shareholders, July 1997 (semi-annual report letter)",
+"date": "1997-07-03",
+"words": 1109,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014497008098/0000950144-97-008098.txt"
+},
+{
+"id": "L19971007a",
+"title": "Letter to shareholders, October 1997 (quarterly letter)",
+"date": "1997-10-07",
+"words": 692,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014497011207/0000950144-97-011207.txt"
+}
+]
+},
+{
+"year": 1998,
+"memos": [
+{
+"id": "L19980219a",
+"title": "Letter to shareholders, February 1998 (annual report letter)",
+"date": "1998-02-19",
+"words": 1411,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014498001884/0000950144-98-001884.txt"
+},
+{
+"id": "L19980511a",
+"title": "Letter to shareholders, May 1998 (quarterly letter)",
+"date": "1998-05-11",
+"words": 699,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014498005793/0000950144-98-005793.txt"
+},
+{
+"id": "L19980723a",
+"title": "Letter to shareholders, Partners Fund, July 1998 (semi-annual report letter)",
+"date": "1998-07-23",
+"words": 1332,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014498008715/0000950144-98-008715.txt"
+},
+{
+"id": "L19981021a",
+"title": "Letter to shareholders, October 1998 (quarterly letter)",
+"date": "1998-10-21",
+"words": 927,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014498011615/0000950144-98-011615.txt"
+}
+]
+},
+{
+"year": 1999,
+"memos": [
+{
+"id": "L19990218a",
+"title": "Letter to shareholders, February 1999 (annual report letter)",
+"date": "1999-02-18",
+"words": 1935,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014499002035/0000950144-99-002035.txt"
+},
+{
+"id": "L19990407a",
+"title": "Letter to shareholders, April 1999 (quarterly letter)",
+"date": "1999-04-07",
+"words": 1187,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014499004963/0000950144-99-004963.txt"
+},
+{
+"id": "L19990722a",
+"title": "Letter to shareholders, July 1999 (semi-annual report letter)",
+"date": "1999-07-22",
+"words": 840,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014499009055/0000950144-99-009055.txt"
+},
+{
+"id": "L19991021a",
+"title": "Letter to shareholders, October 1999 (quarterly letter)",
+"date": "1999-10-21",
+"words": 970,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014499012019/0000950144-99-012019.txt"
+}
+]
+},
+{
+"year": 2000,
+"memos": [
+{
+"id": "L20000214a",
+"title": "Letter to shareholders, February 2000 (annual report letter)",
+"date": "2000-02-14",
+"words": 2453,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014400002257/0000950144-00-002257.txt"
+},
+{
+"id": "L20000425a",
+"title": "Letter to shareholders, April 2000 (quarterly letter)",
+"date": "2000-04-25",
+"words": 1563,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014400005445/0000950144-00-005445.txt"
+},
+{
+"id": "L20000721a",
+"title": "Letter to shareholders, July 2000 (semi-annual report letter)",
+"date": "2000-07-21",
+"words": 1062,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014400008951/0000950144-00-008951.txt"
+},
+{
+"id": "L20001026a",
+"title": "Letter to shareholders, October 2000 (quarterly letter)",
+"date": "2000-10-26",
+"words": 1755,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014400012597/0000950144-00-012597.txt"
+}
+]
+},
+{
+"year": 2001,
+"memos": [
+{
+"id": "L20010208a",
+"title": "Letter to shareholders, February 2001 (annual report letter)",
+"date": "2001-02-08",
+"words": 1435,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014401002014/0000950144-01-002014.txt"
+},
+{
+"id": "L20010501a",
+"title": "Letter to shareholders, May 2001 (quarterly letter)",
+"date": "2001-05-01",
+"words": 882,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014401501386/0000950144-01-501386.txt"
+},
+{
+"id": "L20010717a",
+"title": "Letter to shareholders, July 2001 (semi-annual report letter)",
+"date": "2001-07-17",
+"words": 632,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014401504573/0000950144-01-504573.txt"
+},
+{
+"id": "L20011025a",
+"title": "Letter to shareholders, October 2001 (quarterly letter)",
+"date": "2001-10-25",
+"words": 1365,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014401508110/0000950144-01-508110.txt"
+}
+]
+},
+{
+"year": 2002,
+"memos": [
+{
+"id": "L20020207a",
+"title": "Letter to shareholders, February 2002 (annual report letter)",
+"date": "2002-02-07",
+"words": 1246,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014402001044/0000950144-02-001044.txt"
+},
+{
+"id": "L20020418a",
+"title": "Letter to shareholders, April 2002 (quarterly letter)",
+"date": "2002-04-18",
+"words": 1268,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014402004099/0000950144-02-004099.txt"
+},
+{
+"id": "L20020719a",
+"title": "Letter to shareholders, July 2002 (semi-annual report letter)",
+"date": "2002-07-19",
+"words": 628,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014402007492/0000950144-02-007492.txt"
+},
+{
+"id": "L20021016a",
+"title": "Letter to shareholders, October 2002 (quarterly letter)",
+"date": "2002-10-16",
+"words": 1054,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014402010526/0000950144-02-010526.txt"
+}
+]
+},
+{
+"year": 2003,
+"memos": [
+{
+"id": "L20030207a",
+"title": "Letter to shareholders, February 2003 (annual report letter)",
+"date": "2003-02-07",
+"words": 955,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014403001332/0000950144-03-001332.txt"
+},
+{
+"id": "L20030501a",
+"title": "Letter to shareholders, May 2003 (quarterly letter)",
+"date": "2003-05-01",
+"words": 2419,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014403005947/0000950144-03-005947.txt"
+},
+{
+"id": "L20030730a",
+"title": "Letter to shareholders, July 2003 (semi-annual report letter)",
+"date": "2003-07-30",
+"words": 442,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014403009071/0000950144-03-009071.txt"
+},
+{
+"id": "L20031021a",
+"title": "Letter to shareholders, October 2003 (quarterly letter)",
+"date": "2003-10-21",
+"words": 1559,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014403011656/0000950144-03-011656.txt"
+}
+]
+},
+{
+"year": 2004,
+"memos": [
+{
+"id": "L20040217a",
+"title": "Letter to shareholders, February 2004 (annual report letter)",
+"date": "2004-02-17",
+"words": 464,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014404001387/0000950144-04-001387.txt"
+},
+{
+"id": "L20040420a",
+"title": "Letter to shareholders, April 2004 (quarterly letter)",
+"date": "2004-04-20",
+"words": 991,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014404004126/0000950144-04-004126.txt"
+},
+{
+"id": "L20040729a",
+"title": "Letter to shareholders, July 2004 (semi-annual report letter)",
+"date": "2004-07-29",
+"words": 891,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014404007437/0000950144-04-007437.txt"
+},
+{
+"id": "L20041025a",
+"title": "Letter to shareholders, October 2004 (quarterly letter)",
+"date": "2004-10-25",
+"words": 1816,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014404009988/0000950144-04-009988.txt"
+}
+]
+},
+{
+"year": 2005,
+"memos": [
+{
+"id": "L20050211a",
+"title": "Letter to shareholders, February 2005 (annual report letter)",
+"date": "2005-02-11",
+"words": 1948,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014405001214/0000950144-05-001214.txt"
+},
+{
+"id": "L20050426a",
+"title": "Letter to shareholders, April 2005 (quarterly letter)",
+"date": "2005-04-26",
+"words": 529,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014405004367/0000950144-05-004367.txt"
+},
+{
+"id": "L20050817a",
+"title": "Letter to shareholders, August 2005 (semi-annual report letter)",
+"date": "2005-08-17",
+"words": 656,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014405008879/0000950144-05-008879.txt"
+},
+{
+"id": "L20051114a",
+"title": "Letter to shareholders, November 2005 (quarterly letter)",
+"date": "2005-11-14",
+"words": 828,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014405011714/0000950144-05-011714.txt"
+}
+]
+},
+{
+"year": 2006,
+"memos": [
+{
+"id": "L20060221a",
+"title": "Letter to shareholders, February 2006 (annual report letter)",
+"date": "2006-02-21",
+"words": 988,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014406001363/0000950144-06-001363.txt"
+},
+{
+"id": "L20060512a",
+"title": "Letter to shareholders, May 2006 (quarterly letter)",
+"date": "2006-05-12",
+"words": 355,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014406004910/0000950144-06-004910.txt"
+},
+{
+"id": "L20060821a",
+"title": "Letter to shareholders, August 2006 (semi-annual report letter)",
+"date": "2006-08-21",
+"words": 640,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014406008146/0000950144-06-008146.txt"
+},
+{
+"id": "L20061120a",
+"title": "Letter to shareholders, November 2006 (quarterly letter)",
+"date": "2006-11-20",
+"words": 497,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014406011060/0000950144-06-011060.txt"
+}
+]
+},
+{
+"year": 2007,
+"memos": [
+{
+"id": "L20070223a",
+"title": "Letter to shareholders, February 2007 (annual report letter)",
+"date": "2007-02-23",
+"words": 1008,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014407001554/0000950144-07-001554.txt"
+},
+{
+"id": "L20070822a",
+"title": "Letter to shareholders, August 2007 (semi-annual report letter)",
+"date": "2007-08-22",
+"words": 1478,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014407008082/0000950144-07-008082.txt"
+}
+]
+},
+{
+"year": 2008,
+"memos": [
+{
+"id": "L20080221a",
+"title": "Letter to shareholders, February 2008 (annual report letter)",
+"date": "2008-02-21",
+"words": 1279,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014408001268/0000950144-08-001268.txt"
+},
+{
+"id": "L20080821a",
+"title": "Letter to shareholders, August 2008 (semi-annual report letter)",
+"date": "2008-08-21",
+"words": 1182,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014408006616/0000950144-08-006616.txt"
+}
+]
+},
+{
+"year": 2009,
+"memos": [
+{
+"id": "L20090220a",
+"title": "Letter to shareholders, February 2009 (annual report letter)",
+"date": "2009-02-20",
+"words": 2294,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095014409001476/0000950144-09-001476.txt"
+},
+{
+"id": "L20090821a",
+"title": "Letter to shareholders, August 2009 (semi-annual report letter)",
+"date": "2009-08-21",
+"words": 1072,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095012309037089/0000950123-09-037089.txt"
+}
+]
+},
+{
+"year": 2010,
+"memos": [
+{
+"id": "L20100222a",
+"title": "Letter to shareholders, February 2010 (annual report letter)",
+"date": "2010-02-22",
+"words": 1846,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095012310015114/0000950123-10-015114.txt"
+},
+{
+"id": "L20100818a",
+"title": "Letter to shareholders, August 2010 (semi-annual report letter)",
+"date": "2010-08-18",
+"words": 1377,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095012310078801/0000950123-10-078801.txt"
+}
+]
+},
+{
+"year": 2011,
+"memos": [
+{
+"id": "L20110208a",
+"title": "Letter to shareholders, February 2011 (annual report letter)",
+"date": "2011-02-08",
+"words": 2416,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095012311015147/0000950123-11-015147.txt"
+},
+{
+"id": "L20110729a",
+"title": "Letter to shareholders, July 2011 (semi-annual report letter)",
+"date": "2011-07-29",
+"words": 1009,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095012311079089/0000950123-11-079089.txt"
+}
+]
+},
+{
+"year": 2012,
+"memos": [
+{
+"id": "L20120210a",
+"title": "Letter to shareholders, February 2012 (annual report letter)",
+"date": "2012-02-10",
+"words": 3966,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000095012312002999/0000950123-12-002999.txt"
+},
+{
+"id": "L20120810a",
+"title": "Letter to shareholders, August 2012 (semi-annual report letter)",
+"date": "2012-08-10",
+"words": 1937,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000119312512365212/0001193125-12-365212.txt"
+}
+]
+},
+{
+"year": 2013,
+"memos": [
+{
+"id": "L20130213a",
+"title": "Letter to shareholders, February 2013 (annual report letter)",
+"date": "2013-02-13",
+"words": 1126,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000119312513071051/0001193125-13-071051.txt"
+},
+{
+"id": "L20130809a",
+"title": "Letter to shareholders, August 2013 (semi-annual report letter)",
+"date": "2013-08-09",
+"words": 2015,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000119312513334181/0001193125-13-334181.txt"
+}
+]
+},
+{
+"year": 2014,
+"memos": [
+{
+"id": "L20140210a",
+"title": "Letter to shareholders, February 2014 (annual report letter)",
+"date": "2014-02-10",
+"words": 1392,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000119312514057396/0001193125-14-057396.txt"
+},
+{
+"id": "L20140811a",
+"title": "Letter to shareholders, August 2014 (semi-annual report letter)",
+"date": "2014-08-11",
+"words": 1419,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000119312514312891/0001193125-14-312891.txt"
+}
+]
+},
+{
+"year": 2015,
+"memos": [
+{
+"id": "L20150209a",
+"title": "Letter to shareholders, February 2015 (annual report letter)",
+"date": "2015-02-09",
+"words": 1991,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000119312515049166/0001193125-15-049166.txt"
+},
+{
+"id": "L20150714a",
+"title": "Letter to shareholders, July 2015 (semi-annual report letter)",
+"date": "2015-07-14",
+"words": 1246,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000119312515298888/0001193125-15-298888.txt"
+}
+]
+},
+{
+"year": 2016,
+"memos": [
+{
+"id": "L20160210a",
+"title": "Letter to shareholders, February 2016 (annual report letter)",
+"date": "2016-02-10",
+"words": 1588,
+"src": "https://www.sec.gov/Archives/edgar/data/806636/000119312516471623/0001193125-16-471623.txt"
+}
+]
+}
+],
+"totals": {
+"letters": 62,
+"words": 77680,
+"first": 1996,
+"last": 2016
+},
+"themes": [
+{
+"id": "apprais",
+"family": "value",
+"label": "Their own appraisal of what a business is worth",
+"say": "Every purchase and sale is tied to an appraisal they make themselves of a company's worth.",
+"quotes": [
+{
+"letter": "L19960416a",
+"text": "During this time we sold investments which reached our appraisal of their fair business values and had difficulty finding suitable replacements at appropriate discounts."
+},
+{
+"letter": "L20000214a",
+"text": "When we compare the appraisal of each company we own to its stock price, we have some of the cheapest, quality businesses that we have ever owned."
+},
+{
+"letter": "L20020418a",
+"text": "As long as we adhere to our price discipline of paying no more than 60% of appraisal for good businesses with qualified corporate managers, our ability to compound should not be impaired, even if the market's valuation headwinds oppose us."
+},
+{
+"letter": "L20080221a",
+"text": "These purchases were funded by a combination of cash inflows, sales of three stocks that reached appraisal, and scale-backs of holdings that were overweighted and/or were selling at close to 90% of our appraisal of intrinsic worth."
+}
+],
+"n": 35,
+"mentions": 158,
+"bits": "00110001000111111110001111111100000100010100011111001111111010",
+"era": [
+[
+7,
+15
+],
+[
+12,
+20
+],
+[
+7,
+14
+],
+[
+9,
+13
+]
+]
+},
+{
+"id": "compound",
+"family": "value",
+"label": "Value grows, and compounding does the work",
+"say": "What they want is the business's worth to rise year after year, and the price to catch up.",
+"quotes": [
+{
+"letter": "L19981021a",
+"text": "If we buy a company for half its value, if the value grows 12% per year through business operations, and if the share price rises to reflect corporate worth in the fifth year, we will compound capital at 29% per year."
+},
+{
+"letter": "L20020207a",
+"text": "Portfolio changes can provide greater return opportunity, but having the businesses we own grow their values is critical to long-term compounding."
+},
+{
+"letter": "L20110208a",
+"text": "In over three-and-one-half decades our investments that have outperformed most have been due in large part to capable, vested owner-operators who made decisions that increased business quality as well as value per share."
+}
+],
+"n": 34,
+"mentions": 113,
+"bits": "00001011111000001010000101001001111110111011011011011010101111",
+"era": [
+[
+6,
+15
+],
+[
+9,
+20
+],
+[
+10,
+14
+],
+[
+9,
+13
+]
+]
+},
+{
+"id": "benchmark",
+"family": "yard",
+"label": "Index and benchmark comparisons",
+"say": "They show results against indexes, while saying that short stretches say little.",
+"quotes": [
+{
+"letter": "L20010501a",
+"text": "Over the last ten years the bull market has driven a frenzy where relative performance has superceded absolute return objectives."
+},
+{
+"letter": "L20070223a",
+"text": "Each Fund has also materially outperformed its respective benchmark index over the long term, and the Partners Fund and Small-Cap Fund exceeded their indices over the last three and twelve months."
+},
+{
+"letter": "L20130809a",
+"text": "We are on track to deliver strong absolute results this year and are highly confident that our disciplines and current investments will post future relative returns that meet your and our long-term expectations."
+},
+{
+"letter": "L20140811a",
+"text": "Third, our calculations indicate the benchmark indices are selling at or above fair value, while the Funds trade at a discount to our appraised values."
+}
+],
+"n": 32,
+"mentions": 134,
+"bits": "00001011110000000101101010101100101110010001101100110011111111",
+"era": [
+[
+5,
+15
+],
+[
+10,
+20
+],
+[
+7,
+14
+],
+[
+10,
+13
+]
+]
+},
+{
+"id": "inflation10",
+"family": "yard",
+"label": "Inflation plus 10%",
+"say": "Their yearly aim is to earn the rate of inflation plus ten percentage points, and they say when they miss.",
+"quotes": [
+{
+"letter": "L20000214a",
+"text": "In 2000 we will be disappointed if we don't achieve our base-line objective of inflation plus 10% in all four Funds."
+},
+{
+"letter": "L20040420a",
+"text": "The International Fund was the only Fund, however, that performed above both its benchmark index and our annual bogey of inflation plus 10%."
+},
+{
+"letter": "L20070223a",
+"text": "For the fourth quarter, the year and the last decade all three Longleaf Funds have met or surpassed our absolute annual goal of inflation plus 10%."
+},
+{
+"letter": "L20120810a",
+"text": "Hypothetically, if we are right on two-thirds of our picks, and wrong without losing substantial permanent capital on the other third, we can achieve our inflation plus 10% goal as long as we adhere to our margin of safety discipline."
+}
+],
+"n": 26,
+"mentions": 82,
+"bits": "00000000000000000000000110000101100100111111111111111010011110",
+"era": [
+[
+0,
+15
+],
+[
+5,
+20
+],
+[
+12,
+14
+],
+[
+9,
+13
+]
+]
+},
+{
+"id": "ptov",
+"family": "value",
+"label": "Price-to-value ratio",
+"say": "They track one number for each Fund: the price of what they own against their own estimate of what it is worth.",
+"quotes": [
+{
+"letter": "L19990218a",
+"text": "Surprisingly, given the strength of the S&P 500, each Fund enters 1999 at or near its lowest price-to-value ratio this decade."
+},
+{
+"letter": "L19991021a",
+"text": "This progress has lowered the Funds' composite price-to-value ratios and increased implied future returns."
+},
+{
+"letter": "L20031021a",
+"text": "We therefore have higher cash positions in each Fund and price-to-value ratios have increased."
+},
+{
+"letter": "L20050426a",
+"text": "Because stock prices did not keep pace with those growing appraisals, our price-to-value ratios improved."
+}
+],
+"n": 25,
+"mentions": 90,
+"bits": "00000000001110111100001100011101101110010010011011001100000000",
+"era": [
+[
+4,
+15
+],
+[
+11,
+20
+],
+[
+7,
+14
+],
+[
+3,
+13
+]
+]
+},
+{
+"id": "tax",
+"family": "yard",
+"label": "Taxes and distributions",
+"say": "They explain what the Funds pay out and how taxes affect shareholders.",
+"quotes": [
+{
+"letter": "L19960206b",
+"text": "We are acutely aware of how long-term holding periods and tax deferral benefit the compounding process and our overall after tax return."
+},
+{
+"letter": "L19980723a",
+"text": "We have never known anyone who has successfully liquidated their equities, paid the required taxes, and reinvested at a large enough discount to justify the risks and come out ahead over the long-run."
+},
+{
+"letter": "L19981021a",
+"text": "After the distribution an investor will be purchasing a very small deferred tax liability and a large opportunity for long-term appreciation."
+},
+{
+"letter": "L19990218a",
+"text": "When we make the decision to sell, execution focuses on tax efficiency."
+}
+],
+"n": 25,
+"mentions": 133,
+"bits": "10001100111100110110001100100010001000000001100101100101101000",
+"era": [
+[
+8,
+15
+],
+[
+8,
+20
+],
+[
+3,
+14
+],
+[
+6,
+13
+]
+]
+},
+{
+"id": "discount",
+"family": "value",
+"label": "Buying at a discount",
+"say": "Cheap relative to worth is the starting point for any purchase.",
+"quotes": [
+{
+"letter": "L19981021a",
+"text": "Secondly, lower share prices and our commitment of cash reserves to a number of very undervalued businesses have reduced the composite price-to-value ratios for each Longleaf Fund to historically low levels."
+},
+{
+"letter": "L20000214a",
+"text": "Our strong optimism about the Longleaf portfolios, despite an overvalued market, is based on our compelling and undervalued holdings."
+},
+{
+"letter": "L20001026a",
+"text": "We took advantage of the market's bargains and built the foundation for a successful long-term record of compounding."
+},
+{
+"letter": "L20061120a",
+"text": "Several companies owned by the Funds sold at significant discounts to their appraised values, and we added to the Funds' stakes in many of those names."
+}
+],
+"n": 24,
+"mentions": 84,
+"bits": "00100001111011111010000011100000100001100001000000010100001111",
+"era": [
+[
+8,
+15
+],
+[
+7,
+20
+],
+[
+3,
+14
+],
+[
+6,
+13
+]
+]
+},
+{
+"id": "patience",
+"family": "act",
+"label": "Patience",
+"say": "They ask shareholders to judge results over years and say they will wait for the right price.",
+"quotes": [
+{
+"letter": "L19961010a",
+"text": "However, until their shares are offered at large discounts from our appraised values we will continue to remain patient."
+},
+{
+"letter": "L20000425a",
+"text": "Patience and a reasonable time horizon are prerequisites."
+},
+{
+"letter": "L20050211a",
+"text": "We are confident that our patience and discipline will be rewarded."
+},
+{
+"letter": "L20070223a",
+"text": "Patience and discipline have been required over the last three years as developed markets around the world have encountered little volatility, and equities have not been particularly cheap."
+}
+],
+"n": 23,
+"mentions": 71,
+"bits": "00010100000011101001011000000011101001000001010100110010010101",
+"era": [
+[
+5,
+15
+],
+[
+8,
+20
+],
+[
+4,
+14
+],
+[
+6,
+13
+]
+]
+},
+{
+"id": "volatility",
+"family": "risk",
+"label": "Volatility is not risk",
+"say": "Price swings are, to them, a chance to buy and not the same thing as losing money.",
+"quotes": [
+{
+"letter": "L19971007a",
+"text": "We and all our investment partners benefit from maintaining a long term perspective, especially in periods of volatility."
+},
+{
+"letter": "L20040729a",
+"text": "Volatility can offer as much opportunity to buy mispriced companies in certain industries as an overall bear market provides."
+},
+{
+"letter": "L20100818a",
+"text": "As our investment partners might expect, the widespread angst and concomitant volatility have helped us find new opportunities."
+}
+],
+"n": 19,
+"mentions": 73,
+"bits": "00000010001010100000000000000000011101000101011100010111001100",
+"era": [
+[
+4,
+15
+],
+[
+2,
+20
+],
+[
+7,
+14
+],
+[
+6,
+13
+]
+]
+},
+{
+"id": "mgmt",
+"family": "biz",
+"label": "Good people running the business",
+"say": "The people in charge count as much as the business, and they call managers their partners.",
+"quotes": [
+{
+"letter": "L19960206b",
+"text": "In 1995 we slept soundly knowing our business values were growing, our corporate partners were competent and that in most cases, share prices were closing the gap between price and value."
+},
+{
+"letter": "L20051114a",
+"text": "We are elated not only by the quality of our new investments, but also by the management teams we have gained as partners."
+},
+{
+"letter": "L20061120a",
+"text": "The transactions that we made increased the Funds' exposure to management teams in whom we have a high degree of confidence."
+},
+{
+"letter": "L20120210a",
+"text": "We own a select group of industry leaders with sustainable competitive advantages and vested CEO and board partners who are building shareholder value."
+}
+],
+"n": 18,
+"mentions": 75,
+"bits": "00001010000000010110000000011000000000100010000100010111110110",
+"era": [
+[
+2,
+15
+],
+[
+5,
+20
+],
+[
+3,
+14
+],
+[
+8,
+13
+]
+]
+},
+{
+"id": "realestate",
+"family": "world",
+"label": "Real estate",
+"say": "They invest in property companies where the price is right.",
+"quotes": [
+{
+"letter": "L19960416a",
+"text": "We believe strongly that there are many compelling long-term investment opportunities in the diverse real estate arena, and that over time this world will shift dramatically from private to public ownership."
+},
+{
+"letter": "L19971007a",
+"text": "Conversely, Longleaf Partners Realty Fund has not struggled to find qualifying investments."
+},
+{
+"letter": "L19980723a",
+"text": "The Realty Fund outperformed its benchmark and most of its peers in the first six months, but real estate funds were down through June, some severely."
+}
+],
+"n": 18,
+"mentions": 95,
+"bits": "01101111110011100111101000000000000000000000000000000100000010",
+"era": [
+[
+11,
+15
+],
+[
+5,
+20
+],
+[
+0,
+14
+],
+[
+2,
+13
+]
+]
+},
+{
+"id": "crisis",
+"family": "world",
+"label": "Crises and sell-offs",
+"say": "Market falls are described as the time they find the most to buy.",
+"quotes": [
+{
+"letter": "L19971007a",
+"text": "Market downturns present the opportune time to buy great businesses at low cost and provide the foundation for significant capital growth."
+},
+{
+"letter": "L20020719a",
+"text": "While the aftermath of the terrorist attacks in September of 2001 provided some irrational pricing, the downturn was brief, and more importantly, was accompanied by lower values at many businesses."
+},
+{
+"letter": "L20030207a",
+"text": "As one of the largest shareholder groups, we take some solace in the fact that the Longleaf Funds preserved capital in the bear market."
+},
+{
+"letter": "L20030730a",
+"text": "These principles helped guide us through the bear market."
+}
+],
+"n": 16,
+"mentions": 55,
+"bits": "00000010000000000010001000111100001000000000001111110101000000",
+"era": [
+[
+1,
+15
+],
+[
+7,
+20
+],
+[
+3,
+14
+],
+[
+5,
+13
+]
+]
+},
+{
+"id": "abroad",
+"family": "world",
+"label": "Investing outside the U.S.",
+"say": "They go abroad when the U.S. offers too little.",
+"quotes": [
+{
+"letter": "L20050211a",
+"text": "Our Japanese holdings are the most undervalued stocks we own, and our international on-deck list contains mostly Japanese names as well as a few other Asian companies we are watching."
+},
+{
+"letter": "L19980219a",
+"text": "We will commit a significant amount of our own capital for opportunistic reasons, not because we think we should have foreign exposure."
+},
+{
+"letter": "L20051114a",
+"text": "Because foreign markets have been much stronger than domestic markets in 2005, we are finding fewer significantly discounted stocks overseas, although several are in the queue of almost qualifying."
+},
+{
+"letter": "L20160210a",
+"text": "The deep discounts in many emerging markets (EM) are reflected in our holdings' exposure to EM revenues with over 15% in Small-Cap, over 30% in Partners and Global, and over 45% in International."
+}
+],
+"n": 15,
+"mentions": 96,
+"bits": "00000001110000000000000000001010000100000000000000110111101101",
+"era": [
+[
+3,
+15
+],
+[
+2,
+20
+],
+[
+1,
+14
+],
+[
+9,
+13
+]
+]
+},
+{
+"id": "cash",
+"family": "act",
+"label": "Holding cash when nothing qualifies",
+"say": "They keep cash rather than buy things that do not meet the test, and say so.",
+"quotes": [
+{
+"letter": "L19980219a",
+"text": "Cash levels are the residual of our attempt to own competitively entrenched businesses, managed by competent individuals when their shares are available at significantly discounted prices."
+},
+{
+"letter": "L20020418a",
+"text": "Today's environment does help explain why the cash levels in our portfolios are rising."
+},
+{
+"letter": "L20031021a",
+"text": "We therefore have higher cash positions in each Fund and price-to-value ratios have increased."
+},
+{
+"letter": "L20040729a",
+"text": "Because of rising cash reserves and nothing on the front burner to buy, Longleaf Partners Fund closed to new investors effective July 16, 2004."
+}
+],
+"n": 14,
+"mentions": 58,
+"bits": "00000101001000100000000010100010100110110000000000000000001100",
+"era": [
+[
+4,
+15
+],
+[
+4,
+20
+],
+[
+4,
+14
+],
+[
+2,
+13
+]
+]
+},
+{
+"id": "cite",
+"family": "person",
+"label": "The people and books they cite",
+"say": "They point to teachers and writers who shaped the approach.",
+"quotes": [
+{
+"letter": "L20001026a",
+"text": "Benjamin Graham's teachings stood ready -- financially sound, good businesses run by capable management teams and offered at steep discounts to intrinsic value present low-risk, high-return opportunities for the intelligent investor."
+},
+{
+"letter": "L20010208a",
+"text": "We will continue to execute Graham's disciplines as we have done over our 25- year history."
+}
+],
+"n": 13,
+"mentions": 71,
+"bits": "00000001010011100011000000100000101000000000000001000000001010",
+"era": [
+[
+5,
+15
+],
+[
+5,
+20
+],
+[
+0,
+14
+],
+[
+3,
+13
+]
+]
+},
+{
+"id": "margin",
+"family": "value",
+"label": "Margin of safety",
+"say": "They buy only when the price sits well below the appraisal, so there is room to be wrong.",
+"quotes": [
+{
+"letter": "L19960722a",
+"text": "The businesses we seek to own must be thoroughly understood; we must believe our appraisals are soundly based; and, the purchase prices must be significantly discounted from our appraisals in order to give us the concomitant margins of safety we require."
+},
+{
+"letter": "L20001026a",
+"text": "For the last 25 years we have increasingly seen the importance of the margin of safety in providing both our protection and our reward."
+},
+{
+"letter": "L20030730a",
+"text": "Rather than risk our capital or our partners' by paying too high of a price, we prefer to wait for a qualifying company with a wide margin of safety, even considering the low rate we earn on our cash in the interim."
+}
+],
+"n": 12,
+"mentions": 52,
+"bits": "00000000110100100011001000010000000000000000000100000010100010",
+"era": [
+[
+4,
+15
+],
+[
+4,
+20
+],
+[
+1,
+14
+],
+[
+3,
+13
+]
+]
+},
+{
+"id": "debt",
+"family": "risk",
+"label": "Debt and balance sheets",
+"say": "They want companies that can carry a bad year, and they are wary of borrowing.",
+"quotes": [
+{
+"letter": "L20070822a",
+"text": "Due to the structural differences between the Longleaf Funds and most private equity funds, the multiples being paid, and the leverage being employed, we believe that today's private equity deals carry significant risk with lower long-term return opportunity than Longleaf."
+},
+{
+"letter": "L20090220a",
+"text": "As we reviewed the Longleaf portfolios a year ago, we thought that a mild recession would do minimal or no damage given the competitive entrenchment and financial strength of most holdings."
+},
+{
+"letter": "L20110208a",
+"text": "A number of management teams increased corporate value by issuing cheap debt to repurchase heavily discounted shares."
+}
+],
+"n": 12,
+"mentions": 72,
+"bits": "00000000000000000000000000001010000000000001100100110110110010",
+"era": [
+[
+0,
+15
+],
+[
+2,
+20
+],
+[
+3,
+14
+],
+[
+7,
+13
+]
+]
+},
+{
+"id": "closing",
+"family": "fund",
+"label": "Closing and re-opening the Funds",
+"say": "They close a Fund to new money when they cannot find enough to buy, and re-open when they can.",
+"quotes": [
+{
+"letter": "L19990722a",
+"text": "This has been the case in the Partners Fund, which closed to new investors on June 1 to limit inflows."
+},
+{
+"letter": "L20000425a",
+"text": "We have otherwise been indifferent to inflows or have closed the Fund when qualifying investments with the required margins of safety were difficult to find."
+},
+{
+"letter": "L20040217a",
+"text": "Because of steadily rising cash inflows combined with the factors described above, the Board of Trustees has decided to close the International Fund effective February 6, 2004."
+},
+{
+"letter": "L20040729a",
+"text": "All three Funds are now closed, and while the Small-Cap Fund will never reopen, the Partners Fund and International Fund will remain closed until having new cash inflows will once again benefit existing shareholders."
+}
+],
+"n": 11,
+"mentions": 51,
+"bits": "00000000001100010000000010000010010110100100010000000000000000",
+"era": [
+[
+2,
+15
+],
+[
+4,
+20
+],
+[
+5,
+14
+],
+[
+0,
+13
+]
+]
+},
+{
+"id": "buyback",
+"family": "biz",
+"label": "Share repurchases",
+"say": "Companies that buy back their own cheap shares add value for those who stay.",
+"quotes": [
+{
+"letter": "L20000214a",
+"text": "While this statistic means nothing short-term, repurchases significantly raise intrinsic values-per-share (as the denominator shrinks faster than the numerator), and therefore increase our long- term return."
+},
+{
+"letter": "L20030501a",
+"text": "They have the best information to make objective appraisals and are acting on the large discrepancies between price and value with meaningful share repurchases."
+},
+{
+"letter": "L20051114a",
+"text": "As long as our corporate partners are aggressively buying back their shares, we are happy to have prices remain flat because the long-term payoff will be even greater."
+},
+{
+"letter": "L20080221a",
+"text": "They understand the importance of capital allocation to future value growth and are taking advantage of their financial strength and cheap stocks by aggressively repurchasing their shares."
+}
+],
+"n": 10,
+"mentions": 46,
+"bits": "00000000000000011000000000001000000000100010011000000100010010",
+"era": [
+[
+0,
+15
+],
+[
+3,
+20
+],
+[
+4,
+14
+],
+[
+3,
+13
+]
+]
+},
+{
+"id": "fcf",
+"family": "biz",
+"label": "Free cash flow",
+"say": "They look at the cash a business generates after it pays for itself.",
+"quotes": [
+{
+"letter": "L20000214a",
+"text": "When we add the wisely reinvested free cash flow coupon to the organic growth rate, the companies we own are capable of growing their intrinsic values in the mid-teens for a long time."
+},
+{
+"letter": "L20010208a",
+"text": "A company's price must be no more than 60% of what we believe the business is worth based on its ability to generate free cash flow, its liquidation value, and/or the level at which similar businesses have sold."
+},
+{
+"letter": "L20020207a",
+"text": "More importantly, the company maintains its ability to grow its value through the reinvestment of what will be an increasing free cash flow coupon."
+}
+],
+"n": 10,
+"mentions": 48,
+"bits": "00000000000000010000000100101000000000000000000001100101100001",
+"era": [
+[
+0,
+15
+],
+[
+4,
+20
+],
+[
+0,
+14
+],
+[
+6,
+13
+]
+]
+},
+{
+"id": "lag",
+"family": "yard",
+"label": "Lagging results",
+"say": "They report weak periods in plain terms.",
+"quotes": [
+{
+"letter": "L19960206b",
+"text": "As could be expected, however, our results lagged the previously hot, technology-led Wilshire 5000."
+},
+{
+"letter": "L20021016a",
+"text": "Broad market fear rather than business disappointments at particular holdings drove our poor short-term performance."
+},
+{
+"letter": "L20130809a",
+"text": "Rarely in Southeastern's 38 years have our 1, 5, and 10 year returns simultaneously lagged the benchmark, but currently the Partners Fund is in such a period."
+}
+],
+"n": 10,
+"mentions": 54,
+"bits": "00000000000000010000000000101000000000000000000100000101110101",
+"era": [
+[
+0,
+15
+],
+[
+3,
+20
+],
+[
+1,
+14
+],
+[
+6,
+13
+]
+]
+},
+{
+"id": "moat",
+"family": "biz",
+"label": "Competitive strength",
+"say": "They prefer businesses that are hard to copy.",
+"quotes": [
+{
+"letter": "L20000214a",
+"text": "The quality of the business and the competitive strength of the company have not been harmed."
+},
+{
+"letter": "L20030501a",
+"text": "Because the companies that we own have competitive advantages and produce free cash flow, even in this anemic economy they are increasing intrinsic values at well above what we would consider to be a normal discount rate."
+},
+{
+"letter": "L20090220a",
+"text": "Our appraisal inputs for the next year can be negative, and the businesses we own will still be worth much more over 5 years given their growth, competitive positions, financial flexibility, and capable management teams."
+},
+{
+"letter": "L20130809a",
+"text": "However, any appraisal incorporates critically important qualitative assumptions about a company's future competitive position and management's ability to effectively operate and wisely allocate capital for prudent building of intrinsic value per share."
+}
+],
+"n": 9,
+"mentions": 51,
+"bits": "00000000000000010000000000001000000000000000000110010100100011",
+"era": [
+[
+0,
+15
+],
+[
+2,
+20
+],
+[
+2,
+14
+],
+[
+5,
+13
+]
+]
+},
+{
+"id": "bubble",
+"family": "world",
+"label": "Bubbles and booms",
+"say": "They describe booms in technology and housing as times when the price stops matching worth.",
+"quotes": [
+{
+"letter": "L20010208a",
+"text": "The dot.com bubble was a true test of your commitment to Longleaf Partners Funds."
+},
+{
+"letter": "L20020719a",
+"text": "While the bubble's end was painful for those who let emotions dictate their investment decisions, the positions Longleaf built determined the next two years of successful compounding."
+},
+{
+"letter": "L20120810a",
+"text": "As with all investment bubbles, while it lasts, participants are rewarded, but when it collapses, which is always unexpected, the capital losses can be tremendous."
+}
+],
+"n": 9,
+"mentions": 38,
+"bits": "00000000000001010111000001000000001000000000000000000010000100",
+"era": [
+[
+1,
+15
+],
+[
+6,
+20
+],
+[
+0,
+14
+],
+[
+2,
+13
+]
+]
+},
+{
+"id": "rates",
+"family": "world",
+"label": "Interest rates and inflation",
+"say": "They note how rates and inflation touch values, without calling the next move.",
+"quotes": [
+{
+"letter": "L20020418a",
+"text": "In the last twenty years, undervalued equities greatly benefited as valuation levels exploded when inflation waned."
+},
+{
+"letter": "L20020418a",
+"text": "Given today's market valuation levels and quiescent inflation, however, our partners would be well served to adjust their budgetary and actuarial planning with lower return expectations."
+},
+{
+"letter": "L20030207a",
+"text": "Unfortunately our crystal ball does not forecast market moves, interest rates, wars, or other macro events."
+}
+],
+"n": 9,
+"mentions": 43,
+"bits": "00000000000000000011000010000000000100000000100010000100101000",
+"era": [
+[
+0,
+15
+],
+[
+3,
+20
+],
+[
+3,
+14
+],
+[
+3,
+13
+]
+]
+},
+{
+"id": "concentrate",
+"family": "act",
+"label": "Concentration",
+"say": "They put much of the money into a few companies they know best.",
+"quotes": [
+{
+"letter": "L19990218a",
+"text": "Taking positions that are 5% or more of a Fund's assets forces us to choose only our best ideas and ensures those businesses have a meaningful impact on the portfolio."
+},
+{
+"letter": "L20001026a",
+"text": "Because we run concentrated portfolios and our holdings do not move in synch with one another, we sometimes scale back a position which has appreciated to over 5% of the portfolio."
+},
+{
+"letter": "L19970703a",
+"text": "We have more flexibility to concentrate assets in our best investment ideas and more latitude to manage the risks and tax liabilities of the Funds."
+},
+{
+"letter": "L20030501a",
+"text": "Even with Longleaf's concentrated discipline our three Funds own 54 companies."
+}
+],
+"n": 8,
+"mentions": 29,
+"bits": "00000110000100000000001000000010000000000001000100000000000010",
+"era": [
+[
+3,
+15
+],
+[
+2,
+20
+],
+[
+2,
+14
+],
+[
+1,
+13
+]
+]
+},
+{
+"id": "noforecast",
+"family": "act",
+"label": "No forecasting",
+"say": "They say they cannot forecast the market or the economy and do not build decisions on it.",
+"quotes": [
+{
+"letter": "L19980723a",
+"text": "If forced to make market calls, we would have been wrong in each of the past four years."
+},
+{
+"letter": "L20011025a",
+"text": "We cannot accurately call a market bottom or predict what will happen in the world."
+},
+{
+"letter": "L20030207a",
+"text": "Unfortunately our crystal ball does not forecast market moves, interest rates, wars, or other macro events."
+},
+{
+"letter": "L20031021a",
+"text": "These observations are not a prediction about what the broad market will do, but they do provide some context for our current research struggle."
+}
+],
+"n": 8,
+"mentions": 35,
+"bits": "00000000010000000000000010111010000000000000010000000100000000",
+"era": [
+[
+1,
+15
+],
+[
+5,
+20
+],
+[
+1,
+14
+],
+[
+1,
+13
+]
+]
+},
+{
+"id": "thanks",
+"family": "person",
+"label": "Partnership with shareholders",
+"say": "They address readers as partners and thank them.",
+"quotes": [
+{
+"letter": "L19970703a",
+"text": "We thank all our investment partners for ten years of successful growth."
+},
+{
+"letter": "L19981021a",
+"text": "We appreciate your unwavering support and confidence."
+},
+{
+"letter": "L20010717a",
+"text": "We thank you for your support and your partnership."
+},
+{
+"letter": "L20030207a",
+"text": "We appreciate the patience, support, and commitment of our investment partners, especially over the last year."
+}
+],
+"n": 8,
+"mentions": 38,
+"bits": "00000110000001000001011000000000000001000000000100000000000000",
+"era": [
+[
+3,
+15
+],
+[
+3,
+20
+],
+[
+2,
+14
+],
+[
+0,
+13
+]
+]
+},
+{
+"id": "speculator",
+"family": "act",
+"label": "Short-term traders",
+"say": "They say short-term traders and performance chasers do not fit their funds.",
+"quotes": [
+{
+"letter": "L19980723a",
+"text": "Active asset allocators and market timers need not apply; we do all we can to discourage their involvement."
+},
+{
+"letter": "L19990722a",
+"text": "We take your commitment seriously and in turn commit that we will encourage long-term partners who embrace our philosophy and discourage speculators who chase performance."
+}
+],
+"n": 6,
+"mentions": 27,
+"bits": "00010101010100000000000000000010000000000000000000000000000000",
+"era": [
+[
+5,
+15
+],
+[
+1,
+20
+],
+[
+0,
+14
+],
+[
+0,
+13
+]
+]
+},
+{
+"id": "mistakes",
+"family": "person",
+"label": "Mistakes they own up to",
+"say": "They name their errors and the costs.",
+"quotes": [
+{
+"letter": "L20000214a",
+"text": "We also misjudged Host Marriott's ability to allocate capital."
+},
+{
+"letter": "L20001026a",
+"text": "Management can mislead us about their intentions as well as the realities confronting a business, and even honorable executives can make mistakes."
+},
+{
+"letter": "L20030501a",
+"text": "Out of these many judgments we ask ourselves constantly if our mistakes are measured by the handful or the dozens."
+}
+],
+"n": 5,
+"mentions": 27,
+"bits": "00000000000000010010000000001000000000000000000100000000000001",
+"era": [
+[
+0,
+15
+],
+[
+3,
+20
+],
+[
+1,
+14
+],
+[
+1,
+13
+]
+]
+},
+{
+"id": "ownmoney",
+"family": "person",
+"label": "Their own money in the Funds",
+"say": "They stress that they and their staff invest alongside the shareholders.",
+"quotes": [
+{
+"letter": "L19970703a",
+"text": "The employees and affiliates of Southeastern are the largest shareholders across our three funds with substantial personal capital invested alongside other shareholders."
+},
+{
+"letter": "L19980723a",
+"text": "Staying invested in the Funds is the best way to continue compounding the value of our own money."
+},
+{
+"letter": "L19991021a",
+"text": "We recently have added materially to our personal commitments in each of the four Longleaf Funds."
+},
+{
+"letter": "L20021016a",
+"text": "As Longleaf's largest shareholder group, we assure you we are not happy unless returns are positive and materially surpass inflation."
+}
+],
+"n": 4,
+"mentions": 30,
+"bits": "00001100000100000000000000000000000000000000100000000000000000",
+"era": [
+[
+3,
+15
+],
+[
+0,
+20
+],
+[
+1,
+14
+],
+[
+0,
+13
+]
+]
+},
+{
+"id": "sell",
+"family": "act",
+"label": "Selling at full value",
+"say": "Holdings are sold when the price reaches their appraisal, even good ones.",
+"quotes": [
+{
+"letter": "L19970703a",
+"text": "Substantial cash inflows and selling several fully valued holdings have increased cash levels."
+},
+{
+"letter": "L19981021a",
+"text": "Our investment decision to sell a holding occurs when its price approaches full value or when we can substantially improve our price-to-value relationship."
+},
+{
+"letter": "L19990218a",
+"text": "We sell a business when it reaches full value or if a materially better long-term opportunity presents itself."
+},
+{
+"letter": "L19990722a",
+"text": "We will sell stocks when they reach our appraisals."
+}
+],
+"n": 2,
+"mentions": 22,
+"bits": "00000100000100000000000000000000000000000000000000000000000000",
+"era": [
+[
+2,
+15
+],
+[
+0,
+20
+],
+[
+0,
+14
+],
+[
+0,
+13
+]
+]
+},
+{
+"id": "team",
+"family": "person",
+"label": "The people at Southeastern",
+"say": "They credit the people who do the research.",
+"quotes": [
+{
+"letter": "L19970703a",
+"text": "Our analyst team is working harder than at any time in memory yet finding fewer investment opportunities with the margin of safety we require."
+},
+{
+"letter": "L19980511a",
+"text": "Without exception, these businesses' share prices have compounded faster than the growth of their underlying corporate values, completing the very profitable evolution that our research team had hoped for when we decided to buy these stocks."
+},
+{
+"letter": "L19980723a",
+"text": "We have added an analyst to our team to lead the international effort."
+},
+{
+"letter": "L19980723a",
+"text": "Our research team has been hard at work spreading out numerous companies and visiting with managements throughout Asia."
+}
+],
+"n": 2,
+"mentions": 15,
+"bits": "00000000010000000000000000000000000000000000000001000000000000",
+"era": [
+[
+1,
+15
+],
+[
+0,
+20
+],
+[
+0,
+14
+],
+[
+1,
+13
+]
+]
+},
+{
+"id": "loss",
+"family": "risk",
+"label": "Avoiding permanent loss of capital",
+"say": "They put protecting capital ahead of chasing a return.",
+"quotes": [
+{
+"letter": "L19990218a",
+"text": "To protect our capital, we sell a business when no margin of safety exists between price and value."
+},
+{
+"letter": "L20030207a",
+"text": "As we enter 2003 the combined quantitative and qualitative strength of each Fund makes us highly confident that we will be able to protect capital and earn an adequate return over the next several years."
+},
+{
+"letter": "L20061120a",
+"text": "This positioning of the portfolios lowered the downside risk in each Fund and increased the return opportunity."
+}
+],
+"n": 1,
+"mentions": 12,
+"bits": "00000000000000000000000000000000000000000000000100000000000000",
+"era": [
+[
+0,
+15
+],
+[
+0,
+20
+],
+[
+1,
+14
+],
+[
+0,
+13
+]
+]
+}
+]
+}

@@ -412,6 +412,22 @@
         "136 checked quotations"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "id": "hawkins-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "hawkins-letters.html",
+      "title": "What Mason Hawkins and Staley Cates Kept Coming Back To",
+      "subtitle": "The ideas that recur across 20 years of Longleaf letters",
+      "summary": "The Longleaf Partners Funds letters, co-signed by O. Mason Hawkins and G. Staley Cates, counted for the ideas they return to.",
+      "facts": [
+        "62 letters, 1996 to 2016",
+        "33 ideas",
+        "117 checked quotations"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }

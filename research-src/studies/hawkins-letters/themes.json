@@ -1,0 +1,811 @@
+{
+ "families": [
+  {
+   "id": "value",
+   "label": "Price against value",
+   "color": "--c-ride"
+  },
+  {
+   "id": "act",
+   "label": "Patience and when to act",
+   "color": "--c-right"
+  },
+  {
+   "id": "risk",
+   "label": "Risk and volatility",
+   "color": "--c-cut"
+  },
+  {
+   "id": "biz",
+   "label": "The businesses and their managers",
+   "color": "--c-stk"
+  },
+  {
+   "id": "yard",
+   "label": "The yardstick",
+   "color": "--c-size"
+  },
+  {
+   "id": "fund",
+   "label": "The Funds and the shareholders",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The signers' shared voice",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "ptov",
+   "family": "value",
+   "label": "Price-to-value ratio",
+   "rx": "price[- ]to[- ]value|\\bP/V\\b",
+   "say": "They track one number for each Fund: the price of what they own against their own estimate of what it is worth.",
+   "quotes": [
+    {
+     "letter": "L19990218a",
+     "text": "Surprisingly, given the strength of the S&P 500, each Fund enters 1999 at or near its lowest price-to-value ratio this decade."
+    },
+    {
+     "letter": "L19991021a",
+     "text": "This progress has lowered the Funds' composite price-to-value ratios and increased implied future returns."
+    },
+    {
+     "letter": "L20031021a",
+     "text": "We therefore have higher cash positions in each Fund and price-to-value ratios have increased."
+    },
+    {
+     "letter": "L20050426a",
+     "text": "Because stock prices did not keep pace with those growing appraisals, our price-to-value ratios improved."
+    }
+   ]
+  },
+  {
+   "id": "apprais",
+   "family": "value",
+   "label": "Their own appraisal of what a business is worth",
+   "rx": "\\bappraisals?\\b|appraised",
+   "say": "Every purchase and sale is tied to an appraisal they make themselves of a company's worth.",
+   "quotes": [
+    {
+     "letter": "L19960416a",
+     "text": "During this time we sold investments which reached our appraisal of their fair business values and had difficulty finding suitable replacements at appropriate discounts."
+    },
+    {
+     "letter": "L20000214a",
+     "text": "When we compare the appraisal of each company we own to its stock price, we have some of the cheapest, quality businesses that we have ever owned."
+    },
+    {
+     "letter": "L20020418a",
+     "text": "As long as we adhere to our price discipline of paying no more than 60% of appraisal for good businesses with qualified corporate managers, our ability to compound should not be impaired, even if the market's valuation headwinds oppose us."
+    },
+    {
+     "letter": "L20080221a",
+     "text": "These purchases were funded by a combination of cash inflows, sales of three stocks that reached appraisal, and scale-backs of holdings that were overweighted and/or were selling at close to 90% of our appraisal of intrinsic worth."
+    }
+   ]
+  },
+  {
+   "id": "margin",
+   "family": "value",
+   "label": "Margin of safety",
+   "rx": "margin(s)? of safety",
+   "say": "They buy only when the price sits well below the appraisal, so there is room to be wrong.",
+   "quotes": [
+    {
+     "letter": "L19960722a",
+     "text": "The businesses we seek to own must be thoroughly understood; we must believe our appraisals are soundly based; and, the purchase prices must be significantly discounted from our appraisals in order to give us the concomitant margins of safety we require."
+    },
+    {
+     "letter": "L20001026a",
+     "text": "For the last 25 years we have increasingly seen the importance of the margin of safety in providing both our protection and our reward."
+    },
+    {
+     "letter": "L20030730a",
+     "text": "Rather than risk our capital or our partners' by paying too high of a price, we prefer to wait for a qualifying company with a wide margin of safety, even considering the low rate we earn on our cash in the interim."
+    }
+   ]
+  },
+  {
+   "id": "discount",
+   "family": "value",
+   "label": "Buying at a discount",
+   "rx": "significant(ly)? discount|steep discount|deep discount|undervalued|bargain|discounted prices",
+   "say": "Cheap relative to worth is the starting point for any purchase.",
+   "quotes": [
+    {
+     "letter": "L19981021a",
+     "text": "Secondly, lower share prices and our commitment of cash reserves to a number of very undervalued businesses have reduced the composite price-to-value ratios for each Longleaf Fund to historically low levels."
+    },
+    {
+     "letter": "L20000214a",
+     "text": "Our strong optimism about the Longleaf portfolios, despite an overvalued market, is based on our compelling and undervalued holdings."
+    },
+    {
+     "letter": "L20001026a",
+     "text": "We took advantage of the market's bargains and built the foundation for a successful long-term record of compounding."
+    },
+    {
+     "letter": "L20061120a",
+     "text": "Several companies owned by the Funds sold at significant discounts to their appraised values, and we added to the Funds' stakes in many of those names."
+    }
+   ]
+  },
+  {
+   "id": "compound",
+   "family": "value",
+   "label": "Value grows, and compounding does the work",
+   "rx": "compounding|compound (at|our|your|capital)|value (growth|per share)",
+   "say": "What they want is the business's worth to rise year after year, and the price to catch up.",
+   "quotes": [
+    {
+     "letter": "L19981021a",
+     "text": "If we buy a company for half its value, if the value grows 12% per year through business operations, and if the share price rises to reflect corporate worth in the fifth year, we will compound capital at 29% per year."
+    },
+    {
+     "letter": "L20020207a",
+     "text": "Portfolio changes can provide greater return opportunity, but having the businesses we own grow their values is critical to long-term compounding."
+    },
+    {
+     "letter": "L20110208a",
+     "text": "In over three-and-one-half decades our investments that have outperformed most have been due in large part to capable, vested owner-operators who made decisions that increased business quality as well as value per share."
+    }
+   ]
+  },
+  {
+   "id": "patience",
+   "family": "act",
+   "label": "Patience",
+   "rx": "\\bpatien(t|ce)\\b|long[- ]term (investor|horizon|perspective|partner|approach)",
+   "say": "They ask shareholders to judge results over years and say they will wait for the right price.",
+   "quotes": [
+    {
+     "letter": "L19961010a",
+     "text": "However, until their shares are offered at large discounts from our appraised values we will continue to remain patient."
+    },
+    {
+     "letter": "L20000425a",
+     "text": "Patience and a reasonable time horizon are prerequisites."
+    },
+    {
+     "letter": "L20050211a",
+     "text": "We are confident that our patience and discipline will be rewarded."
+    },
+    {
+     "letter": "L20070223a",
+     "text": "Patience and discipline have been required over the last three years as developed markets around the world have encountered little volatility, and equities have not been particularly cheap."
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "family": "act",
+   "label": "Holding cash when nothing qualifies",
+   "rx": "cash (reserves|levels?|position|balances?)|cash (rose|increased|builds?|is building)|raising cash|high cash|we (hold|held|have) cash",
+   "say": "They keep cash rather than buy things that do not meet the test, and say so.",
+   "quotes": [
+    {
+     "letter": "L19980219a",
+     "text": "Cash levels are the residual of our attempt to own competitively entrenched businesses, managed by competent individuals when their shares are available at significantly discounted prices."
+    },
+    {
+     "letter": "L20020418a",
+     "text": "Today's environment does help explain why the cash levels in our portfolios are rising."
+    },
+    {
+     "letter": "L20031021a",
+     "text": "We therefore have higher cash positions in each Fund and price-to-value ratios have increased."
+    },
+    {
+     "letter": "L20040729a",
+     "text": "Because of rising cash reserves and nothing on the front burner to buy, Longleaf Partners Fund closed to new investors effective July 16, 2004."
+    }
+   ]
+  },
+  {
+   "id": "sell",
+   "family": "act",
+   "label": "Selling at full value",
+   "rx": "fully valued|full(y)? (corporate |appraised )?value|sold .{0,40}(appraisal|reached)|reach(ed|es)? our appraisal",
+   "say": "Holdings are sold when the price reaches their appraisal, even good ones.",
+   "quotes": [
+    {
+     "letter": "L19970703a",
+     "text": "Substantial cash inflows and selling several fully valued holdings have increased cash levels."
+    },
+    {
+     "letter": "L19981021a",
+     "text": "Our investment decision to sell a holding occurs when its price approaches full value or when we can substantially improve our price-to-value relationship."
+    },
+    {
+     "letter": "L19990218a",
+     "text": "We sell a business when it reaches full value or if a materially better long-term opportunity presents itself."
+    },
+    {
+     "letter": "L19990722a",
+     "text": "We will sell stocks when they reach our appraisals."
+    }
+   ]
+  },
+  {
+   "id": "concentrate",
+   "family": "act",
+   "label": "Concentration",
+   "rx": "concentrat|best (investment )?ideas|focused portfolio",
+   "say": "They put much of the money into a few companies they know best.",
+   "quotes": [
+    {
+     "letter": "L19990218a",
+     "text": "Taking positions that are 5% or more of a Fund's assets forces us to choose only our best ideas and ensures those businesses have a meaningful impact on the portfolio."
+    },
+    {
+     "letter": "L20001026a",
+     "text": "Because we run concentrated portfolios and our holdings do not move in synch with one another, we sometimes scale back a position which has appreciated to over 5% of the portfolio."
+    },
+    {
+     "letter": "L19970703a",
+     "text": "We have more flexibility to concentrate assets in our best investment ideas and more latitude to manage the risks and tax liabilities of the Funds."
+    },
+    {
+     "letter": "L20030501a",
+     "text": "Even with Longleaf's concentrated discipline our three Funds own 54 companies."
+    }
+   ]
+  },
+  {
+   "id": "noforecast",
+   "family": "act",
+   "label": "No forecasting",
+   "rx": "forecast|predict|crystal ball|market call|timing the market|market timing",
+   "say": "They say they cannot forecast the market or the economy and do not build decisions on it.",
+   "quotes": [
+    {
+     "letter": "L19980723a",
+     "text": "If forced to make market calls, we would have been wrong in each of the past four years."
+    },
+    {
+     "letter": "L20011025a",
+     "text": "We cannot accurately call a market bottom or predict what will happen in the world."
+    },
+    {
+     "letter": "L20030207a",
+     "text": "Unfortunately our crystal ball does not forecast market moves, interest rates, wars, or other macro events."
+    },
+    {
+     "letter": "L20031021a",
+     "text": "These observations are not a prediction about what the broad market will do, but they do provide some context for our current research struggle."
+    }
+   ]
+  },
+  {
+   "id": "speculator",
+   "family": "act",
+   "label": "Short-term traders",
+   "rx": "speculator|market timer|short[- ]term (trader|focus|results|performance|oriented)|performance chas",
+   "say": "They say short-term traders and performance chasers do not fit their funds.",
+   "quotes": [
+    {
+     "letter": "L19980723a",
+     "text": "Active asset allocators and market timers need not apply; we do all we can to discourage their involvement."
+    },
+    {
+     "letter": "L19990722a",
+     "text": "We take your commitment seriously and in turn commit that we will encourage long-term partners who embrace our philosophy and discourage speculators who chase performance."
+    }
+   ]
+  },
+  {
+   "id": "volatility",
+   "family": "risk",
+   "label": "Volatility is not risk",
+   "rx": "volatil",
+   "say": "Price swings are, to them, a chance to buy and not the same thing as losing money.",
+   "quotes": [
+    {
+     "letter": "L19971007a",
+     "text": "We and all our investment partners benefit from maintaining a long term perspective, especially in periods of volatility."
+    },
+    {
+     "letter": "L20040729a",
+     "text": "Volatility can offer as much opportunity to buy mispriced companies in certain industries as an overall bear market provides."
+    },
+    {
+     "letter": "L20100818a",
+     "text": "As our investment partners might expect, the widespread angst and concomitant volatility have helped us find new opportunities."
+    }
+   ]
+  },
+  {
+   "id": "loss",
+   "family": "risk",
+   "label": "Avoiding permanent loss of capital",
+   "rx": "permanent (loss|impairment)|loss of capital|protect(ing)? (our |your )?capital|return of (your )?(principal|capital)|downside",
+   "say": "They put protecting capital ahead of chasing a return.",
+   "quotes": [
+    {
+     "letter": "L19990218a",
+     "text": "To protect our capital, we sell a business when no margin of safety exists between price and value."
+    },
+    {
+     "letter": "L20030207a",
+     "text": "As we enter 2003 the combined quantitative and qualitative strength of each Fund makes us highly confident that we will be able to protect capital and earn an adequate return over the next several years."
+    },
+    {
+     "letter": "L20061120a",
+     "text": "This positioning of the portfolios lowered the downside risk in each Fund and increased the return opportunity."
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "family": "risk",
+   "label": "Debt and balance sheets",
+   "rx": "\\bdebt\\b|leverage[d]?\\b|balance sheets?|financial(ly)? (strength|sound|strong)",
+   "say": "They want companies that can carry a bad year, and they are wary of borrowing.",
+   "quotes": [
+    {
+     "letter": "L20070822a",
+     "text": "Due to the structural differences between the Longleaf Funds and most private equity funds, the multiples being paid, and the leverage being employed, we believe that today's private equity deals carry significant risk with lower long-term return opportunity than Longleaf."
+    },
+    {
+     "letter": "L20090220a",
+     "text": "As we reviewed the Longleaf portfolios a year ago, we thought that a mild recession would do minimal or no damage given the competitive entrenchment and financial strength of most holdings."
+    },
+    {
+     "letter": "L20110208a",
+     "text": "A number of management teams increased corporate value by issuing cheap debt to repurchase heavily discounted shares."
+    }
+   ]
+  },
+  {
+   "id": "mgmt",
+   "family": "biz",
+   "label": "Good people running the business",
+   "rx": "good people|management (team|quality|incentive)|trustworthy|\\bCEO\\b|operating partner|corporate partners?",
+   "say": "The people in charge count as much as the business, and they call managers their partners.",
+   "quotes": [
+    {
+     "letter": "L19960206b",
+     "text": "In 1995 we slept soundly knowing our business values were growing, our corporate partners were competent and that in most cases, share prices were closing the gap between price and value."
+    },
+    {
+     "letter": "L20051114a",
+     "text": "We are elated not only by the quality of our new investments, but also by the management teams we have gained as partners."
+    },
+    {
+     "letter": "L20061120a",
+     "text": "The transactions that we made increased the Funds' exposure to management teams in whom we have a high degree of confidence."
+    },
+    {
+     "letter": "L20120210a",
+     "text": "We own a select group of industry leaders with sustainable competitive advantages and vested CEO and board partners who are building shareholder value."
+    }
+   ]
+  },
+  {
+   "id": "buyback",
+   "family": "biz",
+   "label": "Share repurchases",
+   "rx": "repurchas|buyback|buying back",
+   "say": "Companies that buy back their own cheap shares add value for those who stay.",
+   "quotes": [
+    {
+     "letter": "L20000214a",
+     "text": "While this statistic means nothing short-term, repurchases significantly raise intrinsic values-per-share (as the denominator shrinks faster than the numerator), and therefore increase our long- term return."
+    },
+    {
+     "letter": "L20030501a",
+     "text": "They have the best information to make objective appraisals and are acting on the large discrepancies between price and value with meaningful share repurchases."
+    },
+    {
+     "letter": "L20051114a",
+     "text": "As long as our corporate partners are aggressively buying back their shares, we are happy to have prices remain flat because the long-term payoff will be even greater."
+    },
+    {
+     "letter": "L20080221a",
+     "text": "They understand the importance of capital allocation to future value growth and are taking advantage of their financial strength and cheap stocks by aggressively repurchasing their shares."
+    }
+   ]
+  },
+  {
+   "id": "fcf",
+   "family": "biz",
+   "label": "Free cash flow",
+   "rx": "free cash flow|cash flow (per share|generat)",
+   "say": "They look at the cash a business generates after it pays for itself.",
+   "quotes": [
+    {
+     "letter": "L20000214a",
+     "text": "When we add the wisely reinvested free cash flow coupon to the organic growth rate, the companies we own are capable of growing their intrinsic values in the mid-teens for a long time."
+    },
+    {
+     "letter": "L20010208a",
+     "text": "A company's price must be no more than 60% of what we believe the business is worth based on its ability to generate free cash flow, its liquidation value, and/or the level at which similar businesses have sold."
+    },
+    {
+     "letter": "L20020207a",
+     "text": "More importantly, the company maintains its ability to grow its value through the reinvestment of what will be an increasing free cash flow coupon."
+    }
+   ]
+  },
+  {
+   "id": "moat",
+   "family": "biz",
+   "label": "Competitive strength",
+   "rx": "competitive (advantage|position|strength)|franchise|pricing power|barriers to entry|market share",
+   "say": "They prefer businesses that are hard to copy.",
+   "quotes": [
+    {
+     "letter": "L20000214a",
+     "text": "The quality of the business and the competitive strength of the company have not been harmed."
+    },
+    {
+     "letter": "L20030501a",
+     "text": "Because the companies that we own have competitive advantages and produce free cash flow, even in this anemic economy they are increasing intrinsic values at well above what we would consider to be a normal discount rate."
+    },
+    {
+     "letter": "L20090220a",
+     "text": "Our appraisal inputs for the next year can be negative, and the businesses we own will still be worth much more over 5 years given their growth, competitive positions, financial flexibility, and capable management teams."
+    },
+    {
+     "letter": "L20130809a",
+     "text": "However, any appraisal incorporates critically important qualitative assumptions about a company's future competitive position and management's ability to effectively operate and wisely allocate capital for prudent building of intrinsic value per share."
+    }
+   ]
+  },
+  {
+   "id": "inflation10",
+   "family": "yard",
+   "label": "Inflation plus 10%",
+   "rx": "inflation plus (10|ten)",
+   "say": "Their yearly aim is to earn the rate of inflation plus ten percentage points, and they say when they miss.",
+   "quotes": [
+    {
+     "letter": "L20000214a",
+     "text": "In 2000 we will be disappointed if we don't achieve our base-line objective of inflation plus 10% in all four Funds."
+    },
+    {
+     "letter": "L20040420a",
+     "text": "The International Fund was the only Fund, however, that performed above both its benchmark index and our annual bogey of inflation plus 10%."
+    },
+    {
+     "letter": "L20070223a",
+     "text": "For the fourth quarter, the year and the last decade all three Longleaf Funds have met or surpassed our absolute annual goal of inflation plus 10%."
+    },
+    {
+     "letter": "L20120810a",
+     "text": "Hypothetically, if we are right on two-thirds of our picks, and wrong without losing substantial permanent capital on the other third, we can achieve our inflation plus 10% goal as long as we adhere to our margin of safety discipline."
+    }
+   ]
+  },
+  {
+   "id": "benchmark",
+   "family": "yard",
+   "label": "Index and benchmark comparisons",
+   "rx": "benchmark|relative (performance|returns?|results)|outperform|beat the (S&P|index|market)",
+   "say": "They show results against indexes, while saying that short stretches say little.",
+   "quotes": [
+    {
+     "letter": "L20010501a",
+     "text": "Over the last ten years the bull market has driven a frenzy where relative performance has superceded absolute return objectives."
+    },
+    {
+     "letter": "L20070223a",
+     "text": "Each Fund has also materially outperformed its respective benchmark index over the long term, and the Partners Fund and Small-Cap Fund exceeded their indices over the last three and twelve months."
+    },
+    {
+     "letter": "L20130809a",
+     "text": "We are on track to deliver strong absolute results this year and are highly confident that our disciplines and current investments will post future relative returns that meet your and our long-term expectations."
+    },
+    {
+     "letter": "L20140811a",
+     "text": "Third, our calculations indicate the benchmark indices are selling at or above fair value, while the Funds trade at a discount to our appraised values."
+    }
+   ]
+  },
+  {
+   "id": "lag",
+   "family": "yard",
+   "label": "Lagging results",
+   "rx": "lagg(ed|ing)|underperform|trailed|disappoint|poor(ly)? (return|result|perform)|worst",
+   "say": "They report weak periods in plain terms.",
+   "quotes": [
+    {
+     "letter": "L19960206b",
+     "text": "As could be expected, however, our results lagged the previously hot, technology-led Wilshire 5000."
+    },
+    {
+     "letter": "L20021016a",
+     "text": "Broad market fear rather than business disappointments at particular holdings drove our poor short-term performance."
+    },
+    {
+     "letter": "L20130809a",
+     "text": "Rarely in Southeastern's 38 years have our 1, 5, and 10 year returns simultaneously lagged the benchmark, but currently the Partners Fund is in such a period."
+    }
+   ]
+  },
+  {
+   "id": "tax",
+   "family": "yard",
+   "label": "Taxes and distributions",
+   "rx": "capital gains|tax(es|able)?\\b|distributions?",
+   "say": "They explain what the Funds pay out and how taxes affect shareholders.",
+   "quotes": [
+    {
+     "letter": "L19960206b",
+     "text": "We are acutely aware of how long-term holding periods and tax deferral benefit the compounding process and our overall after tax return."
+    },
+    {
+     "letter": "L19980723a",
+     "text": "We have never known anyone who has successfully liquidated their equities, paid the required taxes, and reinvested at a large enough discount to justify the risks and come out ahead over the long-run."
+    },
+    {
+     "letter": "L19981021a",
+     "text": "After the distribution an investor will be purchasing a very small deferred tax liability and a large opportunity for long-term appreciation."
+    },
+    {
+     "letter": "L19990218a",
+     "text": "When we make the decision to sell, execution focuses on tax efficiency."
+    }
+   ]
+  },
+  {
+   "id": "closing",
+   "family": "fund",
+   "label": "Closing and re-opening the Funds",
+   "rx": "clos(e|ed|es|ing) (the |to |Longleaf )|re-?open|soft clos",
+   "say": "They close a Fund to new money when they cannot find enough to buy, and re-open when they can.",
+   "quotes": [
+    {
+     "letter": "L19990722a",
+     "text": "This has been the case in the Partners Fund, which closed to new investors on June 1 to limit inflows."
+    },
+    {
+     "letter": "L20000425a",
+     "text": "We have otherwise been indifferent to inflows or have closed the Fund when qualifying investments with the required margins of safety were difficult to find."
+    },
+    {
+     "letter": "L20040217a",
+     "text": "Because of steadily rising cash inflows combined with the factors described above, the Board of Trustees has decided to close the International Fund effective February 6, 2004."
+    },
+    {
+     "letter": "L20040729a",
+     "text": "All three Funds are now closed, and while the Small-Cap Fund will never reopen, the Partners Fund and International Fund will remain closed until having new cash inflows will once again benefit existing shareholders."
+    }
+   ]
+  },
+  {
+   "id": "ownmoney",
+   "family": "person",
+   "label": "Their own money in the Funds",
+   "rx": "our own (capital|money|assets)|as if it were our own|invested alongside|largest shareholders?|our (retirement plan|employees|personal)|commitment to the (Fund|Longleaf)",
+   "say": "They stress that they and their staff invest alongside the shareholders.",
+   "quotes": [
+    {
+     "letter": "L19970703a",
+     "text": "The employees and affiliates of Southeastern are the largest shareholders across our three funds with substantial personal capital invested alongside other shareholders."
+    },
+    {
+     "letter": "L19980723a",
+     "text": "Staying invested in the Funds is the best way to continue compounding the value of our own money."
+    },
+    {
+     "letter": "L19991021a",
+     "text": "We recently have added materially to our personal commitments in each of the four Longleaf Funds."
+    },
+    {
+     "letter": "L20021016a",
+     "text": "As Longleaf's largest shareholder group, we assure you we are not happy unless returns are positive and materially surpass inflation."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "person",
+   "label": "Mistakes they own up to",
+   "rx": "\\bmistakes?\\b|\\berrors?\\b|misjudg|we (were|was) wrong|our (miss|loss)|regret|disastrous",
+   "say": "They name their errors and the costs.",
+   "quotes": [
+    {
+     "letter": "L20000214a",
+     "text": "We also misjudged Host Marriott's ability to allocate capital."
+    },
+    {
+     "letter": "L20001026a",
+     "text": "Management can mislead us about their intentions as well as the realities confronting a business, and even honorable executives can make mistakes."
+    },
+    {
+     "letter": "L20030501a",
+     "text": "Out of these many judgments we ask ourselves constantly if our mistakes are measured by the handful or the dozens."
+    }
+   ]
+  },
+  {
+   "id": "cite",
+   "family": "person",
+   "label": "The people and books they cite",
+   "rx": "Graham|Buffett|Berkshire|Munger|Lincoln|Intelligent Investor|Security Analysis|Churchill|Locke|Shaw",
+   "say": "They point to teachers and writers who shaped the approach.",
+   "quotes": [
+    {
+     "letter": "L20001026a",
+     "text": "Benjamin Graham's teachings stood ready -- financially sound, good businesses run by capable management teams and offered at steep discounts to intrinsic value present low-risk, high-return opportunities for the intelligent investor."
+    },
+    {
+     "letter": "L20010208a",
+     "text": "We will continue to execute Graham's disciplines as we have done over our 25- year history."
+    }
+   ]
+  },
+  {
+   "id": "thanks",
+   "family": "person",
+   "label": "Partnership with shareholders",
+   "rx": "thank you|we thank|we appreciate|your partnership|your support|your commitment",
+   "say": "They address readers as partners and thank them.",
+   "quotes": [
+    {
+     "letter": "L19970703a",
+     "text": "We thank all our investment partners for ten years of successful growth."
+    },
+    {
+     "letter": "L19981021a",
+     "text": "We appreciate your unwavering support and confidence."
+    },
+    {
+     "letter": "L20010717a",
+     "text": "We thank you for your support and your partnership."
+    },
+    {
+     "letter": "L20030207a",
+     "text": "We appreciate the patience, support, and commitment of our investment partners, especially over the last year."
+    }
+   ]
+  },
+  {
+   "id": "team",
+   "family": "person",
+   "label": "The people at Southeastern",
+   "rx": "analyst team|our (research )?team|our analysts|colleagues|our staff|Southeastern's (employees|team|partners)",
+   "say": "They credit the people who do the research.",
+   "quotes": [
+    {
+     "letter": "L19970703a",
+     "text": "Our analyst team is working harder than at any time in memory yet finding fewer investment opportunities with the margin of safety we require."
+    },
+    {
+     "letter": "L19980511a",
+     "text": "Without exception, these businesses' share prices have compounded faster than the growth of their underlying corporate values, completing the very profitable evolution that our research team had hoped for when we decided to buy these stocks."
+    },
+    {
+     "letter": "L19980723a",
+     "text": "We have added an analyst to our team to lead the international effort."
+    },
+    {
+     "letter": "L19980723a",
+     "text": "Our research team has been hard at work spreading out numerous companies and visiting with managements throughout Asia."
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "family": "world",
+   "label": "Bubbles and booms",
+   "rx": "bubble|dot-?com|Nasdaq|internet|housing boom|speculative excess",
+   "say": "They describe booms in technology and housing as times when the price stops matching worth.",
+   "quotes": [
+    {
+     "letter": "L20010208a",
+     "text": "The dot.com bubble was a true test of your commitment to Longleaf Partners Funds."
+    },
+    {
+     "letter": "L20020719a",
+     "text": "While the bubble's end was painful for those who let emotions dictate their investment decisions, the positions Longleaf built determined the next two years of successful compounding."
+    },
+    {
+     "letter": "L20120810a",
+     "text": "As with all investment bubbles, while it lasts, participants are rewarded, but when it collapses, which is always unexpected, the capital losses can be tremendous."
+    }
+   ]
+  },
+  {
+   "id": "crisis",
+   "family": "world",
+   "label": "Crises and sell-offs",
+   "rx": "financial crisis|credit crisis|Lehman|crash|bear market|recession|Great Recession|downturn",
+   "say": "Market falls are described as the time they find the most to buy.",
+   "quotes": [
+    {
+     "letter": "L19971007a",
+     "text": "Market downturns present the opportune time to buy great businesses at low cost and provide the foundation for significant capital growth."
+    },
+    {
+     "letter": "L20020719a",
+     "text": "While the aftermath of the terrorist attacks in September of 2001 provided some irrational pricing, the downturn was brief, and more importantly, was accompanied by lower values at many businesses."
+    },
+    {
+     "letter": "L20030207a",
+     "text": "As one of the largest shareholder groups, we take some solace in the fact that the Longleaf Funds preserved capital in the bear market."
+    },
+    {
+     "letter": "L20030730a",
+     "text": "These principles helped guide us through the bear market."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "world",
+   "label": "Interest rates and inflation",
+   "rx": "interest rates?|\\bFed(eral Reserve)?\\b|inflation(?! plus)|deflation",
+   "say": "They note how rates and inflation touch values, without calling the next move.",
+   "quotes": [
+    {
+     "letter": "L20020418a",
+     "text": "In the last twenty years, undervalued equities greatly benefited as valuation levels exploded when inflation waned."
+    },
+    {
+     "letter": "L20020418a",
+     "text": "Given today's market valuation levels and quiescent inflation, however, our partners would be well served to adjust their budgetary and actuarial planning with lower return expectations."
+    },
+    {
+     "letter": "L20030207a",
+     "text": "Unfortunately our crystal ball does not forecast market moves, interest rates, wars, or other macro events."
+    }
+   ]
+  },
+  {
+   "id": "abroad",
+   "family": "world",
+   "label": "Investing outside the U.S.",
+   "rx": "foreign|Europe|\\bAsia\\b|Japan|emerging|non-U\\.S|outside (of )?the U\\.?S",
+   "say": "They go abroad when the U.S. offers too little.",
+   "quotes": [
+    {
+     "letter": "L20050211a",
+     "text": "Our Japanese holdings are the most undervalued stocks we own, and our international on-deck list contains mostly Japanese names as well as a few other Asian companies we are watching."
+    },
+    {
+     "letter": "L19980219a",
+     "text": "We will commit a significant amount of our own capital for opportunistic reasons, not because we think we should have foreign exposure."
+    },
+    {
+     "letter": "L20051114a",
+     "text": "Because foreign markets have been much stronger than domestic markets in 2005, we are finding fewer significantly discounted stocks overseas, although several are in the queue of almost qualifying."
+    },
+    {
+     "letter": "L20160210a",
+     "text": "The deep discounts in many emerging markets (EM) are reflected in our holdings' exposure to EM revenues with over 15% in Small-Cap, over 30% in Partners and Global, and over 45% in International."
+    }
+   ]
+  },
+  {
+   "id": "realestate",
+   "family": "world",
+   "label": "Real estate",
+   "rx": "real estate|\\bREIT|Realty",
+   "say": "They invest in property companies where the price is right.",
+   "quotes": [
+    {
+     "letter": "L19960416a",
+     "text": "We believe strongly that there are many compelling long-term investment opportunities in the diverse real estate arena, and that over time this world will shift dramatically from private to public ownership."
+    },
+    {
+     "letter": "L19971007a",
+     "text": "Conversely, Longleaf Partners Realty Fund has not struggled to find qualifying investments."
+    },
+    {
+     "letter": "L19980723a",
+     "text": "The Realty Fund outperformed its benchmark and most of its peers in the first six months, but real estate funds were down through June, some severely."
+    }
+   ]
+  }
+ ]
+}

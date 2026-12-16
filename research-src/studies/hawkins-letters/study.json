@@ -1,0 +1,207 @@
+{
+ "slug": "hawkins-letters",
+ "person": "Mason Hawkins and Staley Cates",
+ "pronoun": "they",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/hawkins-letters",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "1996–99",
+   1990,
+   2000
+  ],
+  [
+   "2000–04",
+   2000,
+   2005
+  ],
+  [
+   "2005–09",
+   2005,
+   2010
+  ],
+  [
+   "2010–16",
+   2010,
+   2020
+  ]
+ ],
+ "kicker": "A visual guide to the Longleaf letters",
+ "title": "What Mason Hawkins and Staley Cates kept coming back to",
+ "byline": "to Longleaf Partners Funds shareholders",
+ "hero": "These are the Longleaf Partners Funds letters to shareholders, and every one is signed by O. Mason Hawkins and G. Staley Cates together; seven early ones are also signed by C.T. Fitzpatrick. The words cannot be divided between the signers, so this page treats each letter as their shared voice and never credits a line to one man. We read {N} of their letters, {first} to {last}, and marked which ideas each one returns to. The letters stop in 2016 because later ones do not carry Hawkins's signature.",
+ "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000806636&type=N-CSR",
+ "source_btn": "Find the filings on SEC EDGAR",
+ "thesis": "They write as people who invest their own money next to their shareholders. The letters keep returning to what a business is worth, what it costs, and waiting until the two are far apart.",
+ "lede": "The letters come back to the same few things: an appraisal of worth, a price well below it, patience while the market catches up, and a refusal to forecast.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all"
+  ],
+  [
+   "{n:ptov} of {N}",
+   "Letters that cite the price-to-value ratio"
+  ],
+  [
+   "{n:inflation10} of {N}",
+   "Letters that restate the inflation-plus-10% goal"
+  ],
+  [
+   "{n:patience} of {N}",
+   "Letters that ask for patience"
+  ]
+ ],
+ "years": {
+  "title": "The letters come four times a year, then twice",
+  "explain": "Letters per year. Pick a year to see what the signers wrote, with links to each filing on SEC EDGAR.",
+  "take": "Early years have quarterly letters, which are short. Later years have two longer letters."
+ },
+ "grid_note": "The earliest letters are short, so an idea has less room to appear in each. Compare periods with that in mind.",
+ "vs": {
+  "title": "The crowd runs every rule in reverse",
+  "explain": "Much of what the letters say is a description of what investors do when prices are high, followed by the opposite.",
+  "left": "What many investors do",
+  "right": "What the letters say",
+  "rows": [
+   [
+    "Pay a high price because the story is good.",
+    "margin:2"
+   ],
+   [
+    "Sell when prices fall and the news is bad.",
+    "volatility:2"
+   ],
+   [
+    "Try to call the next turn in the market.",
+    "noforecast:2"
+   ],
+   [
+    "Put money to work even when nothing qualifies.",
+    "cash:0"
+   ]
+  ],
+  "take": "{q:patience:2}"
+ },
+ "rules": {
+  "title": "Five things they rule out",
+  "items": [
+   [
+    "Forecasting the market",
+    "noforecast:2"
+   ],
+   [
+    "Buying without a margin of safety",
+    "margin:0"
+   ],
+   [
+    "Forcing money into weak ideas",
+    "cash:0"
+   ],
+   [
+    "Chasing short-term results",
+    "speculator:1"
+   ],
+   [
+    "Holding on past full value",
+    "sell:3"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The signers in the letters",
+  "explain": "These are letters about investing, but part of each one is about the people behind them. This is the signers' shared voice: their own money in the Funds, mistakes they own up to, who they cite and their partnership with shareholders.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} letters.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "An appraisal of what each business is worth",
+     "A price well below it, with a margin of safety",
+     "Patience, and no attempt to forecast the market"
+    ]
+   },
+   {
+    "title": "Loudest when markets fall",
+    "items": [
+     "Volatility as a chance to buy",
+     "Cash held while waiting",
+     "Lagging results explained in plain terms"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Short quarterly notes became long semi-annual and annual letters",
+     "More on individual companies, buybacks and free cash flow in later years"
+    ]
+   }
+  ],
+  "take": "Their own short version: {q:margin:0}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and they are public filings.",
+  "buttons": [
+   [
+    "The filings on SEC EDGAR",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000806636&type=N-CSR"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "Who wrote them.",
+   "These are the Longleaf Partners Funds letters to shareholders. Every one is signed by O. Mason Hawkins and G. Staley Cates together, and seven letters from 1997 and 1998 are also signed by C.T. Fitzpatrick. We have no text that is Hawkins's alone, so the words cannot be divided between the signers. All quotations on this page come from these shared letters and are not credited to one man."
+  ],
+  [
+   "What was read.",
+   "The {N} letters, {first}–{last}, about {wordsk},000 words, taken from the Funds' filings with the U.S. Securities and Exchange Commission (N-30D, N-30B-2, N-CSR and N-CSRS). The letters stop in 2016 because later ones do not carry Hawkins's signature."
+  ],
+  [
+   "What was left out.",
+   "The fund-by-fund management discussions, financial tables and legal pages in each filing. Where several fund letters were filed on the same day, only the longest was kept, so repeated paragraphs are not counted twice. The letters were all filed together as reports; there is no sample, every signed letter found was used."
+  ],
+  [
+   "Dates.",
+   "A letter takes the date printed on it where it prints one (14 of the {N}). Otherwise it takes the date of the SEC filing, which can be a few days later."
+  ],
+  [
+   "The texts.",
+   "Each letter was cut out of the filing by machine and converted to plain text. Page headers were stripped, but a few small tables remain inside some letters. Quotations were taken from clean sentences only."
+  ]
+ ],
+ "affiliation": "Southeastern Asset Management or Longleaf Partners Funds",
+ "owner": "the letters are public filings and belong to their authors",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Mason Hawkins and Staley Cates Kept Coming Back To",
+  "subtitle": "The ideas that recur across 20 years of Longleaf letters",
+  "summary": "The Longleaf Partners Funds letters, co-signed by O. Mason Hawkins and G. Staley Cates, counted for the ideas they return to.",
+  "facts": [
+   "62 letters, 1996 to 2016",
+   "33 ideas",
+   "117 checked quotations"
+  ]
+ }
+}
