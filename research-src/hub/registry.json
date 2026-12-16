@@ -31,6 +31,18 @@
       "summary": "Thirty-seven ideas tracked through every letter Warren Buffett wrote to his partners and to Berkshire Hathaway shareholders: which ones he returned to most, which arrived later, and the passages behind each.",
       "facts": ["87 letters, 1957 to 2024", "37 ideas", "138 checked quotations"],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "marks-memos",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "marks-memos.html",
+      "title": "What Howard Marks Kept Coming Back To",
+      "subtitle": "The ideas that recur across 36 years of memos",
+      "summary": "Forty ideas tracked through every memo Howard Marks has published for Oaktree clients: cycles, the pendulum of investor mood, risk and the limits of forecasting, with the passages behind each and a year-by-year index of the memos.",
+      "facts": ["166 memos, 1990 to 2026", "40 ideas", "112 checked quotations"],
+      "updated": "2026-12-15"
     }
   ]
 }
