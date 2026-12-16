@@ -1,0 +1,886 @@
+{
+ "families": [
+  {
+   "id": "theory",
+   "label": "Reflexivity and fallibility",
+   "color": "--c-ride"
+  },
+  {
+   "id": "crisis",
+   "label": "Crashes, credit and regulation",
+   "color": "--c-right"
+  },
+  {
+   "id": "euro",
+   "label": "The euro and the European Union",
+   "color": "--c-cut"
+  },
+  {
+   "id": "open",
+   "label": "Open society and democracy",
+   "color": "--c-stk"
+  },
+  {
+   "id": "power",
+   "label": "Great powers and their neighbours",
+   "color": "--c-size"
+  },
+  {
+   "id": "aid",
+   "label": "Money, aid and rescue plans",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the essays",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "Other causes",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "reflexivity",
+   "family": "theory",
+   "label": "Reflexivity: thinking and events shape each other",
+   "rx": "\\breflexiv",
+   "say": "He holds that what people think about a market or a society changes the thing they are thinking about. That feedback is the centre of his own theory.",
+   "quotes": [
+    {
+     "letter": "S19950427",
+     "text": "I contend that reflexivity introduces an element of uncertainty both into the participants thinking and the actual course of events."
+    },
+    {
+     "letter": "S19880114",
+     "text": "The reason reflexive processes follow a dialectic pattern can be explained in general terms: The greater the uncertainty, the more people are influenced by the market trends; and the greater the influence of trend-following speculation, the more uncertain the situation becomes."
+    },
+    {
+     "letter": "S19950427",
+     "text": "I call these events reflexive."
+    }
+   ]
+  },
+  {
+   "id": "fallibility",
+   "family": "theory",
+   "label": "Fallibility: we can be wrong",
+   "rx": "\\bfallib",
+   "say": "He starts from the claim that human understanding is imperfect, and treats that as the basis for both his market views and his political ones.",
+   "quotes": [
+    {
+     "letter": "S19950427",
+     "text": "Fallibility plays the same role in human affairs as mutation does in biology."
+    },
+    {
+     "letter": "S19950427",
+     "text": "By contrast, a belief in our own fallibility can take us much further."
+    },
+    {
+     "letter": "S19970201",
+     "text": "We start with the recognition of our own fallibility, which extends not only to our mental constructs but also to our institutions."
+    },
+    {
+     "letter": "S19971202",
+     "text": "But fallibility is a universal human condition: once we acknowledge it, we have a common ground for the open society, which celebrates this diversity."
+    }
+   ]
+  },
+  {
+   "id": "boombust",
+   "family": "theory",
+   "label": "Boom and bust, bubbles",
+   "rx": "boom[ /-]+(and[ -])?bust|super-?bubble|bubbles?.{0,25}(burst|bursts|pop|deflat|inflat|form)",
+   "say": "He describes a typical sequence in which a trend feeds on itself, runs past what the facts support, and then reverses.",
+   "quotes": [
+    {
+     "letter": "S19930901",
+     "text": "The typical boom/bust sequence is initially self-reinforcing and, eventually, self-defeating, but it can be aborted or diverted at any point."
+    },
+    {
+     "letter": "S19930901",
+     "text": "The important point about my boom/bust theory is that there is nothing inevitable about it."
+    },
+    {
+     "letter": "S20030314",
+     "text": "Bubbles do not grow out of thin air. They have a solid basis in reality but reality is distorted by misconception."
+    }
+   ]
+  },
+  {
+   "id": "equilibrium",
+   "family": "theory",
+   "label": "Markets are not in equilibrium",
+   "rx": "\\bequilibri",
+   "say": "He disputes the textbook picture of markets that settle at a balance point, and says the real ones are usually moving away from it.",
+   "quotes": [
+    {
+     "letter": "S19870424",
+     "text": "In the world's financial markets, the tendency toward equilibrium that one reads about in textbooks is a myth."
+    },
+    {
+     "letter": "S19930901",
+     "text": "My theory relates to far-from-equilibrium conditions."
+    },
+    {
+     "letter": "S19880114",
+     "text": "These conclusions contradict the generally accepted view that market participants are supposed to act on the basis of rational expectations and markets are supposed to produce a permanent state of equilibrium-provided they are allowed to operate unhindered by regulation."
+    }
+   ]
+  },
+  {
+   "id": "misconceptions",
+   "family": "theory",
+   "label": "Mistakes and misconceptions drive events",
+   "rx": "misconception|misunderstanding|distorted view|false (belief|doctrine)",
+   "say": "He argues that history is shaped less by facts than by what people wrongly believe about them.",
+   "quotes": [
+    {
+     "letter": "S19930901",
+     "text": "The key to my theory is the role that mistakes and misconceptions play in shaping the course of events."
+    },
+    {
+     "letter": "S19950427",
+     "text": "The misconceptions and misunderstandings that go into our decisions help shape the events in which we participate."
+    },
+    {
+     "letter": "S19970201",
+     "text": "I mention this because social Darwinism is one of the misconceptions driving human affairs today."
+    }
+   ]
+  },
+  {
+   "id": "fundamentalism",
+   "family": "theory",
+   "label": "Doubts about free-market doctrine",
+   "rx": "market fundamentalis|laissez[- ]faire|magic of the market|self-correcting",
+   "say": "He criticises the belief that markets correct themselves if left alone, and says it is itself a misconception.",
+   "quotes": [
+    {
+     "letter": "S19970201",
+     "text": "The doctrine of laissez-faire capitalism holds that the common good is best served by the uninhibited pursuit of self-interest."
+    },
+    {
+     "letter": "S19971202",
+     "text": "Here is where I am at loggerheads with laissez-faire ideology, which contends that free markets are self-sustaining and that market excesses correct themselves, provided governments or regulators don't interfere with the self-correcting mechanism."
+    },
+    {
+     "letter": "S19950316",
+     "text": "The companion piece to realism in international relations was the concept of laissez-faire economics, which enjoyed a miraculous revival in the 1980s."
+    }
+   ]
+  },
+  {
+   "id": "leverage",
+   "family": "crisis",
+   "label": "Credit and leverage",
+   "rx": "excessive (credit|leverage)|over-?leverag|credit expansion|\\bleverag(e|ed|ing)\\b.{0,50}(crisis|bank|risk|crash|credit)",
+   "say": "He follows credit growth and borrowed money through the crises he writes about, as a cause of both the rise and the fall.",
+   "quotes": [
+    {
+     "letter": "S20081106",
+     "text": "The underlying trend in the super-bubble has been the ever-increasing use of credit and leverage."
+    },
+    {
+     "letter": "S20110815",
+     "text": "Eurozone banks became among the world's most over-leveraged - and the worst-affected by the crash of 2008."
+    },
+    {
+     "letter": "S20081106",
+     "text": "Financial engineering involved the creation of increasingly sophisticated instruments, or derivatives, for leveraging credit and \"managing\" risk in order to increase potential profit."
+    }
+   ]
+  },
+  {
+   "id": "derivatives",
+   "family": "crisis",
+   "label": "Derivatives and short selling",
+   "rx": "\\bderivatives?\\b|credit default swap|\\bCDS\\b|bear raid|\\bCDOs?\\b",
+   "say": "He writes about complex instruments and about bets against debt or institutions, and in 2008 and 2009 he called for tighter rules on them.",
+   "quotes": [
+    {
+     "letter": "S20081106",
+     "text": "Yet the market in credit default swaps has remained entirely unregulated."
+    },
+    {
+     "letter": "S20080122",
+     "text": "What started with subprime mortgages spread to all collateralised debt obligations, endangered municipal and mortgage insurance and reinsurance companies and threatened to unravel the multi-trillion-dollar credit default swap market."
+    },
+    {
+     "letter": "S20120910b",
+     "text": "To make matters worse, financial markets can actually drive such countries towards default through bear raids - short selling the bonds of these countries, driving their cost of borrowing higher and reinforcing the fear of impending default."
+    }
+   ]
+  },
+  {
+   "id": "recapitalise",
+   "family": "crisis",
+   "label": "Rescuing and recapitalising banks",
+   "rx": "recapitali[sz]|too big to fail|bad bank",
+   "say": "In the 2008 crisis and the euro crisis alike, he set out how banks should be rescued and who should pay.",
+   "quotes": [
+    {
+     "letter": "S20090209",
+     "text": "For these reasons it would be a mistake to take the \"bad bank\" route, especially when there is a way to adequately recapitalize the banks with currently available resources."
+    },
+    {
+     "letter": "S20090616",
+     "text": "If a bank is too big to fail, regulators must go even further to protect its capital from undue risk."
+    },
+    {
+     "letter": "S20090209",
+     "text": "Adequate recapitalization of the banking system now faces two seemingly insuperable obstacles."
+    }
+   ]
+  },
+  {
+   "id": "regulation",
+   "family": "crisis",
+   "label": "Regulation of financial markets",
+   "rx": "\\bregulat(ion|ors?|ory)\\b",
+   "say": "He holds that markets need rules and that regulators have to act against bubbles, not only after them.",
+   "quotes": [
+    {
+     "letter": "S19880316",
+     "text": "The longer markets develop without regulation, the more unstable they become, until eventually they crash."
+    },
+    {
+     "letter": "S20090616",
+     "text": "First, since markets are bubble-prone, regulators must accept responsibility for preventing bubbles from growing too big."
+    },
+    {
+     "letter": "S20091025",
+     "text": "So regulators cannot count on the market to correct its excesses."
+    },
+    {
+     "letter": "S20101005",
+     "text": "The Crash of 2008 was primarily a market failure and the fault of the regulators was that they failed to regulate."
+    }
+   ]
+  },
+  {
+   "id": "crash2008",
+   "family": "crisis",
+   "label": "The crash of 2008 and earlier crashes",
+   "rx": "crash of 2008|lehman|subprime|credit crisis|1987 crash|crash of 1987",
+   "say": "He treats the crashes of 1987 and 2008 as test cases for his theory, and returns to 2008 in many later pieces.",
+   "quotes": [
+    {
+     "letter": "S20091025",
+     "text": "The crash of 2008 was caused by the collapse of a super-bubble that has been growing since 1980."
+    },
+    {
+     "letter": "S20100409",
+     "text": "The crash of 2008 also falsified the Efficient Market Hypothesis because it was generated by internal developments within the financial markets, not by external shocks, as the hypothesis postulates."
+    },
+    {
+     "letter": "S20091209",
+     "text": "The failed rescue of Lehman Brothers was a game-changing event: financial markets actually ceased to function."
+    }
+   ]
+  },
+  {
+   "id": "reservecurrency",
+   "family": "crisis",
+   "label": "Reserve currencies and SDRs",
+   "rx": "international currency|\\bSDRs?\\b|reserve currency|special drawing|gold standard|bretton woods",
+   "say": "From 1987 he writes about the dollar as the world's reserve currency, and later about using IMF special drawing rights.",
+   "quotes": [
+    {
+     "letter": "S19870813",
+     "text": "Our present system has been based on the dollar as the international currency."
+    },
+    {
+     "letter": "S19880316",
+     "text": "The dollar is no longer suited to serve as the international reserve currency; but whether a new international currency system can be established without another Great Depression remains a compelling, open question."
+    },
+    {
+     "letter": "S20091210",
+     "text": "The key point is that it is possible to increase substantially the amount available to fight global warming in the developing world by using the existing allocations of SDRs, with interest payments on them guaranteed by the IMF's gold reserves."
+    }
+   ]
+  },
+  {
+   "id": "euro",
+   "family": "euro",
+   "label": "The euro and its crisis",
+   "rx": "\\beuro\\b|eurozone|euro area",
+   "say": "From 2010 the euro crisis is a frequent subject. He says the currency was launched incomplete and that the crisis exposed it.",
+   "quotes": [
+    {
+     "letter": "S20120124",
+     "text": "The euro was an incomplete currency and its architects knew it."
+    },
+    {
+     "letter": "S20110711",
+     "text": "But the euro was an incomplete currency: it had a central bank but no treasury."
+    },
+    {
+     "letter": "S20110915",
+     "text": "This sowed the seeds of the euro crisis because it revealed and activated a hidden weakness in the construction of the euro: the lack of a common treasury."
+    }
+   ]
+  },
+  {
+   "id": "eurobonds",
+   "family": "euro",
+   "label": "Eurobonds and a common treasury",
+   "rx": "eurobond|euro bond|debt reduction fund|european treasury|fiscal authority",
+   "say": "His main remedy for the euro is shared borrowing backed by all members, with conditions attached.",
+   "quotes": [
+    {
+     "letter": "S20100221",
+     "text": "The most effective solution would be to issue jointly and severally guaranteed eurobonds to refinance, say, 75 per cent of the maturing debt as long as Greece meets its targets, leaving Athens to finance the rest of its needs as best it can."
+    },
+    {
+     "letter": "S20110321a",
+     "text": "This could be accomplished by converting the bulk of their sovereign debt into Eurobonds."
+    },
+    {
+     "letter": "S20101214",
+     "text": "This would have the advantage of developing an active Eurobond market."
+    }
+   ]
+  },
+  {
+   "id": "germany",
+   "family": "euro",
+   "label": "Germany and the creditor countries",
+   "rx": "bundesbank|creditor countr|debtor countr|surplus countr|germany.{0,40}(creditworthy|lead|leave|responsib)",
+   "say": "He addresses Germany by name on the euro, and says the strongest economy carries the largest share of the decision.",
+   "quotes": [
+    {
+     "letter": "S20100623",
+     "text": "To be sure, Germany cannot be blamed for wanting a strong currency and a balanced budget."
+    },
+    {
+     "letter": "S20100623",
+     "text": "What would be the right policy for Germany to pursue? It cannot be expected to underwrite other countries' deficits indefinitely."
+    },
+    {
+     "letter": "S20140226",
+     "text": "Ukrainians have demonstrated their allegiance to a European Union that is itself hopelessly divided, with the euro crisis pitting creditor and debtor countries against one another."
+    }
+   ]
+  },
+  {
+   "id": "perpetual",
+   "family": "euro",
+   "label": "Perpetual bonds",
+   "rx": "perpetual bond",
+   "say": "In 2020 and 2021 he proposes bonds that never have to be repaid, as a way to pay for the pandemic response.",
+   "quotes": [
+    {
+     "letter": "S20200422",
+     "text": "The main innovation that Spain will introduce is the EU's issuance of perpetual bonds."
+    },
+    {
+     "letter": "S20200422",
+     "text": "As their name implies, the principal on perpetual bonds never has to be repaid, although in different circumstances it may be appropriate to redeem them."
+    }
+   ]
+  },
+  {
+   "id": "brexit",
+   "family": "euro",
+   "label": "Brexit",
+   "rx": "\\bbrexit",
+   "say": "In 2016 and 2017 he writes about the British vote to leave the EU and what it could mean for Britain and the Union.",
+   "quotes": [
+    {
+     "letter": "S20160621",
+     "text": "Brexit would make some people very rich but most voters considerably poorer."
+    },
+    {
+     "letter": "S20160625",
+     "text": "Brexit will open the floodgates for other anti-European forces within the Union."
+    },
+    {
+     "letter": "S20160621",
+     "text": "As a result, British voters are now grossly underestimating the true costs of Brexit."
+    }
+   ]
+  },
+  {
+   "id": "disintegration",
+   "family": "euro",
+   "label": "Disintegration",
+   "rx": "disintegrat|dissolution of the (european|eu)|break-?up of the",
+   "say": "He uses the word for the Soviet Union, for the European Union and for the euro.",
+   "quotes": [
+    {
+     "letter": "S19921112",
+     "text": "It was then that I began to foresee a process of disintegration without end."
+    },
+    {
+     "letter": "S20140102",
+     "text": "But the outlook is far from hopeless; the revival of a threat from Russia may reverse the prevailing trend toward European disintegration."
+    },
+    {
+     "letter": "S20120124",
+     "text": "We need to find a European solution for the euro crisis because national solutions would lead to the dissolution of the European Union, and that would be catastrophic; but we must also change the status quo."
+    }
+   ]
+  },
+  {
+   "id": "opensociety",
+   "family": "open",
+   "label": "Open society",
+   "rx": "open societ",
+   "say": "The idea at the centre of his writing. An open society is one where no one holds a monopoly on truth.",
+   "quotes": [
+    {
+     "letter": "S19930901",
+     "text": "Open society means a society based on the idea that nobody has a monopoly on truth; a society which is not dominated by the state or by any particular ideology, where minorities and minority opinions are respected."
+    },
+    {
+     "letter": "S19931101",
+     "text": "Open society is based on the recognition of this principle and closed society on its denial."
+    },
+    {
+     "letter": "S19931101",
+     "text": "In a closed society, one particular point of view prevails; but in an open society, every citizen is both allowed and required to have his own point of view."
+    }
+   ]
+  },
+  {
+   "id": "closed",
+   "family": "open",
+   "label": "Closed societies and authoritarian rule",
+   "rx": "closed societ|authoritarian|dictator|totalitarian",
+   "say": "He sets the open society against communism in the early essays, and against authoritarian governments in the later ones.",
+   "quotes": [
+    {
+     "letter": "S19930801",
+     "text": "Whether an open or a closed society prevails can be a matter of life or death."
+    },
+    {
+     "letter": "S20190124",
+     "text": "I've been concentrating on China, but open societies have many more enemies, Putin's Russia foremost among them."
+    },
+    {
+     "letter": "S20200123",
+     "text": "The strongest powers, the US, China and Russia remained in the hands of would-be or actual dictators and the ranks of authoritarian rulers continued to grow."
+    }
+   ]
+  },
+  {
+   "id": "democracy",
+   "family": "open",
+   "label": "Democracy",
+   "rx": "\\bdemocracy\\b",
+   "say": "He writes about democracy as something that has to be built and defended, in Eastern Europe in the 1990s and in the United States and Europe in the 2020s.",
+   "quotes": [
+    {
+     "letter": "S20220704",
+     "text": "The United States has been a constantly evolving democracy ever since it was founded in 1776, but its survival as a democracy is now gravely endangered."
+    },
+    {
+     "letter": "S19940801",
+     "text": "It is much easier to mobilize society behind a real or imagined national injury than behind an abstract idea like democracy or open society."
+    },
+    {
+     "letter": "S20230606",
+     "text": "So, it is appropriate to use a question mark in asking whether democracy can survive the polycrisis."
+    }
+   ]
+  },
+  {
+   "id": "ruleoflaw",
+   "family": "open",
+   "label": "Rule of law and civil society",
+   "rx": "rule of law|civil society|corruption",
+   "say": "He names the rule of law and a strong civil society as what an open society needs, and as what his foundations tried to support.",
+   "quotes": [
+    {
+     "letter": "S19940201",
+     "text": "This leads to a respect for the rule of law, to a society which is not dominated by the state, to the existence of democratic government, to a market economy and, above all, to respect for minorities and minority opinions."
+    },
+    {
+     "letter": "S19930901",
+     "text": "It requires time and effort to establish the rule of law, the institutions of civil society, and the critical way of thinking which are characteristic of an open society."
+    },
+    {
+     "letter": "S19950316",
+     "text": "Such a concept relies on a strong civil society and the rule of law."
+    }
+   ]
+  },
+  {
+   "id": "nationalism",
+   "family": "open",
+   "label": "Nationalism and ethnic identity",
+   "rx": "nationalis[mt]|ethnic (state|identity|cleansing)|xenophob",
+   "say": "He sets nationalism against the open society, from the Balkans in the 1990s to Europe in the 2010s.",
+   "quotes": [
+    {
+     "letter": "S19910913",
+     "text": "To deny them this emblem of sovereignty would inflame nationalist passions and destroy nascent democracy."
+    },
+    {
+     "letter": "S19931101",
+     "text": "Milosevic has provided the new paradigm: as head of the Communist Party in Serbia, he decided to change horses, and he discovered that nationalism is a much more vigorous animal than communism."
+    },
+    {
+     "letter": "S19921005",
+     "text": "My foundations seek to promote open societies while they, under the guise of nationalism, are interested in creating closed societies."
+    }
+   ]
+  },
+  {
+   "id": "russia",
+   "family": "power",
+   "label": "Russia and the Soviet Union",
+   "rx": "\\brussia|putin|soviet|gorbachev|yeltsin",
+   "say": "He writes on the Soviet Union from 1987, on Russia's 1990s, and on Putin's Russia from 2000.",
+   "quotes": [
+    {
+     "letter": "S20000413",
+     "text": "As the Russian experience has taught us, a weak state can be a threat to liberty."
+    },
+    {
+     "letter": "S20000413",
+     "text": "I contend that if the Western democracies had really engaged themselves, Russia could have been firmly established on the road toward a market economy and an open society."
+    },
+    {
+     "letter": "S19921112",
+     "text": "It would be a bargain compared with the amounts that will be spent on humanitarian aid as the former Soviet Union slips into the black hole of disintegration."
+    }
+   ]
+  },
+  {
+   "id": "ukraine",
+   "family": "power",
+   "label": "Ukraine",
+   "rx": "\\bukrain",
+   "say": "He writes about Ukraine from 1991 and most often from 2014, and links its fate to Europe's.",
+   "quotes": [
+    {
+     "letter": "S20140226",
+     "text": "Ukraine is situated half way between Russia and Europe."
+    },
+    {
+     "letter": "S20140226",
+     "text": "Neither Ukraine nor Europe can afford a replay."
+    },
+    {
+     "letter": "S20150916",
+     "text": "Losing it would cause irreparable harm: it could create a failed state of more than 40 million people and become another source of refugees. But by helping the new Ukraine, the European Union could save itself."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "family": "power",
+   "label": "China",
+   "rx": "\\bchin(a|ese)\\b|\\bxi jinping",
+   "say": "China appears as an exchange-rate question around 2010, as a partner in 2015, and as a one-party state in his later pieces.",
+   "quotes": [
+    {
+     "letter": "S20150616",
+     "text": "The Chinese economy replaced the American consumer as the motor of the global economy, largely by selling to the American consumer on credit."
+    },
+    {
+     "letter": "S20190124",
+     "text": "I've been concentrating on China, but open societies have many more enemies, Putin's Russia foremost among them."
+    },
+    {
+     "letter": "S20210814",
+     "text": "My foundation in China was unique in being granted near-total independence. I closed it in 1989, after I learned it had come under the control of the Chinese government and just before the Tiananmen Square massacre."
+    }
+   ]
+  },
+  {
+   "id": "balkans",
+   "family": "power",
+   "label": "Bosnia and the Balkans",
+   "rx": "bosnia|sarajevo|serb|yugoslav|balkan|kosovo|srebrenica",
+   "say": "He writes about the war in Bosnia in 1993 and after, both as a witness through his foundation and as a critic of Western policy.",
+   "quotes": [
+    {
+     "letter": "S19930801",
+     "text": "Sarajevo is more than a city of 300,000 inhabitants; it is a symbol of open society which is now threatened with destruction by the doctrine of the ethnic state."
+    },
+    {
+     "letter": "S19930801",
+     "text": "I propose lifting the siege of Sarajevo."
+    },
+    {
+     "letter": "S19950716",
+     "text": "Now that Srebrenica has been overrun and ethnically cleansed, the moment of truth has arrived."
+    }
+   ]
+  },
+  {
+   "id": "uspolicy",
+   "family": "power",
+   "label": "United States policy",
+   "rx": "\\btrump\\b|\\bbush\\b|\\bobama|reagan|american supremacy",
+   "say": "He comments on the policies of several US administrations, from Reagan's budget deficit to the Iraq war.",
+   "quotes": [
+    {
+     "letter": "S20030314",
+     "text": "This is how I view the Bush administration's pursuit of American supremacy."
+    },
+    {
+     "letter": "S20030314",
+     "text": "America must play a more constructive role if humanity is to make any progress."
+    },
+    {
+     "letter": "S19840523",
+     "text": "President Reagan seems to understand the workings of the Imperial Circle better than his economic advisers."
+    }
+   ]
+  },
+  {
+   "id": "imf",
+   "family": "aid",
+   "label": "The IMF and the World Bank",
+   "rx": "\\bimf\\b|international monetary fund|world bank",
+   "say": "He returns to the international lenders, including how aid is routed and who holds the votes.",
+   "quotes": [
+    {
+     "letter": "S19890702",
+     "text": "Our voting power in the IMF is out of line with our financial strength."
+    },
+    {
+     "letter": "S19891207",
+     "text": "Assistance would be best channeled through an international monetary institution specially organized for the purpose, and linked to the World Bank and the International Monetary Fund."
+    },
+    {
+     "letter": "S19840523",
+     "text": "If they continue to abide by the IMF prescription, discontent may well find expression in direct action."
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "family": "aid",
+   "label": "Debt and default",
+   "rx": "debt (relief|restructur|reduction|standstill)|\\bdefault(s|ed|ing)?\\b|sovereign debt",
+   "say": "He writes on sovereign debt from Latin America and Poland in the 1980s to Greece around 2010.",
+   "quotes": [
+    {
+     "letter": "S19910404",
+     "text": "Hungary needs debt relief just as much as Poland did, even though it cannot ask for it."
+    },
+    {
+     "letter": "S19870424",
+     "text": "The system would have broken down in 1982, for instance, if the monetary authorities had not banded together to prevent the wholesale default of over-indebted countries."
+    },
+    {
+     "letter": "S19971231",
+     "text": "The SDRs would not be inflationary because they would be used only in case of default; at that time they would replace money that had been lost."
+    }
+   ]
+  },
+  {
+   "id": "plans",
+   "family": "aid",
+   "label": "Specific plans and proposals",
+   "rx": "\\bi propose|my (proposal|plan)|marshall plan|a plan (for|to)|global new deal|seven point plan",
+   "say": "Many pieces end in a concrete proposal, and he often says in the first person what he would do.",
+   "quotes": [
+    {
+     "letter": "S19890707",
+     "text": "My proposal was received enthusiastically in Poland-both the government and the economic experts of Solidarity have endorsed it-but it encountered a much more reserved attitude among Western officials."
+    },
+    {
+     "letter": "S19921112",
+     "text": "I propose distributing social benefits in cash: in dollars or marks."
+    },
+    {
+     "letter": "S19910404",
+     "text": "I propose that the European Community, with the help of Japan and other interested parties, should guarantee a long-term loan of 10 billion ecus ($8.3 billion) for Hungary and make a gift of the interest on that loan for the first three years."
+    }
+   ]
+  },
+  {
+   "id": "popper",
+   "family": "person",
+   "label": "Karl Popper",
+   "rx": "\\bpopper",
+   "say": "He credits the philosopher Karl Popper with the idea of the open society and with much of his own thinking.",
+   "quotes": [
+    {
+     "letter": "S19950427",
+     "text": "I studied them in London and the ideas I formed under the influence of Karl Popper have guided me both in making money and in giving it away."
+    },
+    {
+     "letter": "S19971202",
+     "text": "There is a strong epistemological argument, elaborated by Karl Popper, in favor of the open society: Our understanding is inherently imperfect; ultimate truth, the perfect design for society, is beyond our reach."
+    },
+    {
+     "letter": "S20061120",
+     "text": "Popper was a philosopher of science and he argued that the ultimate truth is beyond the reach of the human intellect."
+    }
+   ]
+  },
+  {
+   "id": "philosophy",
+   "family": "person",
+   "label": "His own philosophy",
+   "rx": "philosoph",
+   "say": "He describes himself as a philosopher first, and says his philosophy shaped both his investing and his giving.",
+   "quotes": [
+    {
+     "letter": "S20091025",
+     "text": "The philosophy that has helped me both in making money as a hedge fund manager and in spending it as a policy oriented philanthropist is not about money but about the complicated relationship between thinking and reality."
+    },
+    {
+     "letter": "S20140113",
+     "text": "And while I was engaged in making money I did not lose my interest in philosophy."
+    },
+    {
+     "letter": "S19950427",
+     "text": "Having recognised the importance of making money, I may yet come to be recognised as a great philosopher-which would give me more satisfaction than the fortune I have made."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "Family and the war years",
+   "rx": "\\bmy (father|mother|family|childhood)|german occupation|occupation of hungary|\\bnazi",
+   "say": "He rarely writes about himself, but a few pieces refer to his parents and to the German occupation of Hungary in 1944.",
+   "quotes": [
+    {
+     "letter": "S20110622",
+     "text": "The formative experience of my life was the German occupation of Hungary in 1944."
+    },
+    {
+     "letter": "S19940901",
+     "text": "My father died at home in 1963."
+    },
+    {
+     "letter": "S19940901",
+     "text": "My mother's death was more recent."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "person",
+   "label": "Admitting error",
+   "rx": "\\bi was wrong|i (made|was making) (a|an) (mistake|error)|my (mistake|error)|i (was|am) mistaken|i misjudged",
+   "say": "Now and then he states where he judged wrongly. These passages are few.",
+   "quotes": [
+    {
+     "letter": "S20100409",
+     "text": "For instance, I predicted that the emerging market crisis of 1997 would lead to a collapse of global capitalism and I was wrong."
+    },
+    {
+     "letter": "S20100610",
+     "text": "For instance I thought the emerging market crisis of 1997-1998 would constitute the tipping point for the super-bubble, but I was wrong."
+    },
+    {
+     "letter": "S20190124",
+     "text": "In retrospect, it's clear that I made a mistake in trying to establish a foundation which operated in ways that were alien to people in China."
+    }
+   ]
+  },
+  {
+   "id": "philanthropy",
+   "family": "person",
+   "label": "His foundations and giving",
+   "rx": "philanthrop|my foundations?|open society (foundations|institute)",
+   "say": "He describes his own foundations and why he set them up, and answers critics of them.",
+   "quotes": [
+    {
+     "letter": "S19921005",
+     "text": "I have never sought recognition for my philanthropic activities and I am not seeking such recognition now."
+    },
+    {
+     "letter": "S19930801",
+     "text": "The only clean water that is available has been installed and maintained by my foundation."
+    },
+    {
+     "letter": "S19940201",
+     "text": "In my foundation, we regard technical aid to the formerly Communist countries as the last remaining bastion of the command economy."
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "family": "person",
+   "label": "Being an investor",
+   "rx": "making money|fortune i have made|made a fortune|hedge fund|my funds?\\b|quantum fund",
+   "say": "He mentions his own investing in a number of pieces, usually to explain how his theory was used.",
+   "quotes": [
+    {
+     "letter": "S20131001",
+     "text": "But as a hedge fund manager I have used it to develop specific theories about specific situations and my performance record testifies to their usefulness."
+    },
+    {
+     "letter": "S19970201",
+     "text": "Although I have made a fortune in the financial markets, I now fear that the untrammeled intensification of laissez-faire capitalism and the spread of market values into all areas of life is endangering our open and democratic society."
+    }
+   ]
+  },
+  {
+   "id": "refugees",
+   "family": "world",
+   "label": "Refugees and asylum",
+   "rx": "\\brefugee|asylum|migrant",
+   "say": "From 2015 he writes often on refugees reaching Europe and proposes how they should be received and shared out.",
+   "quotes": [
+    {
+     "letter": "S20160217",
+     "text": "The international community is still vastly underestimating what is needed to support refugees, both inside and outside the borders of the European Union."
+    },
+    {
+     "letter": "S20160912",
+     "text": "A single European asylum process would remove the incentives for asylum shopping and rebuild trust among member states."
+    },
+    {
+     "letter": "S20180603",
+     "text": "I have always advocated that the allocation of refugees within Europe should be entirely voluntary."
+    }
+   ]
+  },
+  {
+   "id": "roma",
+   "family": "world",
+   "label": "The Roma",
+   "rx": "\\broma\\b",
+   "say": "Several pieces cover the Roma in Europe, where he says his foundations have funded education and legal work.",
+   "quotes": [
+    {
+     "letter": "S20080916",
+     "text": "I can testify from personal knowledge that many Roma families and communities live in sub-human conditions."
+    },
+    {
+     "letter": "S20080916",
+     "text": "In no other area is the need for improvement as great as it is in the treatment of the Roma minority."
+    },
+    {
+     "letter": "S20080916",
+     "text": "Together with our partners we have established a Roma Education Fund, managed by the World Bank, which builds on education programs developed by my foundations and applies them on a larger scale."
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "family": "world",
+   "label": "Climate change",
+   "rx": "climate change|global warming|\\bcarbon\\b|kyoto",
+   "say": "He raises climate change as a funding problem in 2009 and 2010 and as the largest long-term issue in 2023.",
+   "quotes": [
+    {
+     "letter": "S20091210",
+     "text": "Funds are needed to invest in new low-carbon energy sources, reforestation and protection of rain forests, land-use changes, and adaptation and mitigation."
+    },
+    {
+     "letter": "S20101213",
+     "text": "Even as the top-down approach to tackling climate change is breaking down, a new bottom-up approach is emerging."
+    },
+    {
+     "letter": "S20230316",
+     "text": "Most importantly, it will allow the world to concentrate on its biggest problem, climate change."
+    }
+   ]
+  }
+ ]
+}

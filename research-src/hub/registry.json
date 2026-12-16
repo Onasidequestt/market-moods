@@ -167,6 +167,22 @@
         "84 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "soros-essays",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "soros-essays.html",
+      "title": "What George Soros Kept Coming Back To",
+      "subtitle": "The ideas that recur across four decades of essays and speeches",
+      "summary": "A count of the ideas in George Soros's essays and speeches: reflexivity, the euro, open society and Russia, with checked quotations.",
+      "facts": [
+        "141 essays and speeches, 1984 to 2023",
+        "40 ideas",
+        "120 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }
