@@ -1,0 +1,231 @@
+{
+ "slug": "druckenmiller-talks",
+ "person": "Stanley Druckenmiller",
+ "doc": [
+  "talk",
+  "talks"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/druckenmiller-talks",
+ "min": 1,
+ "skip": [],
+ "eras": [
+  [
+   "2009–13",
+   2009,
+   2014
+  ],
+  [
+   "2014–16",
+   2014,
+   2017
+  ],
+  [
+   "2017–21",
+   2017,
+   2022
+  ],
+  [
+   "2022",
+   2022,
+   2023
+  ],
+  [
+   "2023–24",
+   2023,
+   2025
+  ],
+  [
+   "2025–26",
+   2025,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the interviews and speeches",
+ "title": "What Stanley Druckenmiller keeps coming back to",
+ "byline": "in interviews and speeches",
+ "hero": "Stanley Druckenmiller does not publish letters, so this page is built from what he says in interviews and speeches. These are spoken words that other people transcribed: CNBC, Goldman Sachs, Morgan Stanley, the University of Southern California, Cove Street Capital and one newsletter writer. We read {N} of them, from {first} to {last}, and counted only his own words, not the interviewers' questions. The set is small and uneven, and the method notes below say where each text came from and what we looked for and could not find. The talks are better than any summary of them.",
+ "source_url": "https://www.cnbc.com/2024/05/07/cnbc-exclusive-cnbc-transcript-billionaire-investor-stanley-druckenmiller-speaks-with-cnbcs-squawk-box-today.html",
+ "source_btn": "Read one transcript, CNBC 2024",
+ "thesis": "He says markets follow the money central banks supply, and that how much you bet matters more than how often you are right.",
+ "lede": "Across these {N} talks a few things come back: the Fed and the money it creates, large positions in a few ideas, saying he has been wrong and changing his mind, and, in later talks, government debt and entitlements. Each idea rests on a handful of talks, so treat the counts as rough.",
+ "tiles": [
+  [
+   "{N}",
+   "Talks and interviews read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words by him, about one short novel"
+  ],
+  [
+   "{n:liquidity} of {N}",
+   "Talks that discuss liquidity"
+  ],
+  [
+   "{n:entitlements} of {N}",
+   "Talks that discuss entitlements"
+  ],
+  [
+   "{n:wrong} of {N}",
+   "Talks where he says he was wrong"
+  ]
+ ],
+ "years": null,
+ "vs": {
+  "title": "Four rules he says he does not follow",
+  "explain": "In several talks he states a common rule of investing and says why he does not follow it. The rule is on the left. His words are on the right.",
+  "left": "The common rule",
+  "right": "What he says",
+  "rows": [
+   [
+    "Spread your money widely to lower risk.",
+    "concentrate:0"
+   ],
+   [
+    "Be a contrarian.",
+    "crowd:0"
+   ],
+   [
+    "Always use a fixed stop-loss.",
+    "cutloss:0"
+   ],
+   [
+    "Aim to be right more often than wrong.",
+    "sizing:0"
+   ]
+  ],
+  "take": "His own short version of how he handles mistakes: {q:wrong:1}"
+ },
+ "rules": {
+  "title": "Five things he warns against",
+  "items": [
+   [
+    "Spreading money thinly",
+    "concentrate:1"
+   ],
+   [
+    "Being contrarian for its own sake",
+    "crowd:0"
+   ],
+   [
+    "Fixed stop-losses",
+    "cutloss:0"
+   ],
+   [
+    "Staying with a view when the facts change",
+    "openmind:0"
+   ],
+   [
+    "Mistaking luck for skill",
+    "luck:1"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the talks",
+  "explain": "These talks are about money, but he also tells how he started, who taught him, his family, the games he plays and what he got wrong.",
+  "family": "person",
+  "extra": [
+   "wrong",
+   "humility"
+  ]
+ },
+ "adds": {
+  "title": "What the talks add up to",
+  "explain": "Sorted by how each idea behaves across the {N} talks.",
+  "cols": [
+   {
+    "title": "Recurring",
+    "items": [
+     "Zero rates, bond buying and the Fed's errors, in {n:easymoney} of {N} talks",
+     "Bonds in {n:bonds} and currencies in {n:currency} of {N} talks",
+     "Saying plainly that he has been wrong, in {n:wrong} of {N} talks"
+    ]
+   },
+   {
+    "title": "Only in later talks",
+    "items": [
+     "Technology and AI, first in 2019, then in every 2023 to 2026 talk",
+     "Crypto, first in 2021",
+     "\"I'm not predicting this\", in four talks, all from 2022 on",
+     "Financial conditions, in the two 2024 talks only"
+    ]
+   },
+   {
+    "title": "What faded",
+    "items": [
+     "Liquidity as the headline, common from 2009 to 2022 and absent from the talks of 2023 on"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:sizing:0}"
+ },
+ "source": {
+  "title": "Read the talks themselves",
+  "para": "This page shows the pattern. The talks are where the reasoning lives. Each link below goes to a transcript published by its host.",
+  "buttons": [
+   [
+    "CNBC interview, May 2024",
+    "https://www.cnbc.com/2024/05/07/cnbc-exclusive-cnbc-transcript-billionaire-investor-stanley-druckenmiller-speaks-with-cnbcs-squawk-box-today.html"
+   ],
+   [
+    "USC Marshall keynote, May 2023 (PDF)",
+    "https://uscmarshallweb.s3-us-west-2.amazonaws.com/assets/uploads/s1/files/keynote_speech_of_stan_druckenmiller_at_the_37th_usc_marshall_center_for_investment_studies_annual_meeting_may_1_2023_hdmqn6eb4m.pdf"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} talks and interviews by Stanley Druckenmiller, {first}–{last}, about {wordsk},000 words of his own. Three are speeches or prepared remarks (Lost Tree Club 2015, Sohn Conference 2016, USC Marshall 2023). Ten are interviews or conversations. He does not publish letters, so this page is about what he says, not what he wrote."
+  ],
+  [
+   "Where each came from.",
+   "CNBC's own transcript pages: five interviews (2014, 2019, 2022, 2023, 2024); CNBC calls them unofficial, and the 2019 page is excerpts only. Goldman Sachs: the transcript PDF of Talks at GS (January 2021). Morgan Stanley: the transcript on its Hard Lessons page. The University of Southern California Marshall School: the text of the 2023 keynote. Cove Street Capital: its posted copies of the Lost Tree Club transcript and of the 2016 Sohn presentation. A newsletter, A Letter a Day by Kevin Gee: three conversations that its author transcribed himself (a 2009 Citi chat with Jeff Feig, Sohn 2022 with John Collison, and the 2024 Norges Bank \"In Good Company\" podcast with Nicolai Tangen), with the note that any errors are his. The link on each talk goes to the page or file it was read from."
+  ],
+  [
+   "Whose words were counted.",
+   "Only his. Speaker labels were used to drop interviewers and other speakers. In the newsletter transcripts only paragraphs labelled with his name were kept. In CNBC transcripts, paragraphs without a label that follow one of his were kept as his. The 2016 Sohn text is the presentation as printed, so it includes slide captions. Quotations are checked against his words only, and none is a line he reads from, or attributes to, someone else."
+  ],
+  [
+   "Dates.",
+   "The event date where the host gives one. The 2009 Citi chat is dated only to the year, so it is shown as 31 December. The Sohn 2022 date is the day the video was posted (10 June 2022). The Norges Bank date is the podcast release (6 November 2024). The Morgan Stanley date is the episode date on its page (27 February 2026); another site lists that talk as 2024, so its year could be wrong."
+  ],
+  [
+   "Machine reading.",
+   "The Lost Tree Club transcript exists online only as a 48-page scan. It was read by OCR (tesseract) and quotations come only from clean lines. Everything else was read from text or web pages. The Goldman Sachs PDF carries a notice that the transcript should not be copied or republished, so it was counted but no quotation on this page comes from it."
+  ],
+  [
+   "What we looked for and did not find.",
+   "No free full transcript with speaker labels turned up for: the Real Vision interview (2018, a subscription service), the Sohn 2023 conversation with Kiril Sokoloff, the Economic Club of New York (2019), DealBook 2015, the 2013 \"Generational Theft\" talks at NYU and Bowdoin, the USC Marshall 2021 keynote, Bloomberg interviews, Hoover Institution conversations, and the CNBC interviews of 2015 to 2018, 2020 and 2025, which have video but no transcript page that we could find. That does not mean no transcript exists."
+  ],
+  [
+   "What was rejected.",
+   "A site that posts 23 of his talks as transcripts made from YouTube captions with no speaker labels, so his words cannot be told from the interviewer's. A newsletter's notes on the 2013 Bowdoin talk, which are summaries. Transcripts posted by individual readers on forums. His 1988 Barron's interview and The New Market Wizards, which are in books."
+  ],
+  [
+   "Counts.",
+   "An idea counts for a talk when its key words appear at least once. With only {N} talks, one talk moves a count by about eight percentage points. The talks run from about 1,800 to about 10,300 words of his own, so an idea has more room to appear in the longer ones. The keyword screen is loose for words such as debt, Japan, currencies and the names of presidents. Read the counts as a rough guide."
+  ]
+ ],
+ "affiliation": "Stanley Druckenmiller or Duquesne Family Office",
+ "owner": "the transcripts belong to their publishers",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Stanley Druckenmiller Keeps Coming Back To",
+  "subtitle": "The ideas that recur across 13 interviews and speeches, 2009 to 2026",
+  "summary": "A count of the ideas in Stanley Druckenmiller's interviews and speeches, from liquidity and the Fed to concentration, being wrong and entitlements, with checked quotations. Built from transcripts that others published, counting only his own words.",
+  "facts": [
+   "13 talks and interviews, 2009 to 2026",
+   "39 ideas",
+   "103 checked quotations"
+  ]
+ },
+ "grid_note": "There is one talk in 2009 and one in 2026, and none from 2010 to 2013, 2017, 2018, 2020 or 2025. The first and last columns rest on one talk each. Compare periods with that in mind."
+}

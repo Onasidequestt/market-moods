@@ -231,6 +231,22 @@
         "Every quotation checked word for word"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "druckenmiller-talks",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "druckenmiller-talks.html",
+      "title": "What Stanley Druckenmiller Keeps Coming Back To",
+      "subtitle": "The ideas that recur across 13 interviews and speeches, 2009 to 2026",
+      "summary": "A count of the ideas in Stanley Druckenmiller's interviews and speeches, from liquidity and the Fed to concentration, being wrong and entitlements, with checked quotations. Built from transcripts that others published, counting only his own words.",
+      "facts": [
+        "13 talks and interviews, 2009 to 2026",
+        "39 ideas",
+        "103 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }

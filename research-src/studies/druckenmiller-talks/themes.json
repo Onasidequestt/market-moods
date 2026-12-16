@@ -1,0 +1,809 @@
+{
+ "families": [
+  {
+   "id": "fed",
+   "label": "Central banks and liquidity",
+   "color": "--c-ride"
+  },
+  {
+   "id": "money",
+   "label": "Inflation, bonds, currencies and recessions",
+   "color": "--c-old"
+  },
+  {
+   "id": "size",
+   "label": "Concentration and sizing",
+   "color": "--c-size"
+  },
+  {
+   "id": "cut",
+   "label": "Losses, mistakes and changing course",
+   "color": "--c-cut"
+  },
+  {
+   "id": "look",
+   "label": "Looking ahead and reading the market",
+   "color": "--c-right"
+  },
+  {
+   "id": "gov",
+   "label": "Debt, entitlements and the young",
+   "color": "--c-world"
+  },
+  {
+   "id": "person",
+   "label": "The person in the talks",
+   "color": "--c-feel"
+  },
+  {
+   "id": "tech",
+   "label": "Technology, commodities and other markets",
+   "color": "--c-stk"
+  }
+ ],
+ "themes": [
+  {
+   "id": "liquidity",
+   "family": "fed",
+   "label": "Liquidity moves markets",
+   "rx": "\\bliquidity\\b",
+   "say": "He treats the amount of money central banks supply as a main driver of markets, and says he watches it more than earnings.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "And whatever I do, focus on the central banks and focus on the movement of liquidity, that most people in the market are looking for earnings and conventional measures."
+    },
+    {
+     "letter": "D20091231",
+     "text": "My recollection is I just saw so much liquidity that was going to be provided worldwide that I was willing to go with the charts."
+    },
+    {
+     "letter": "D20220928",
+     "text": "We've had a bunch of myopic policies that have actually delayed the liquidity shrinkage."
+    }
+   ]
+  },
+  {
+   "id": "easymoney",
+   "family": "fed",
+   "label": "Zero rates and quantitative easing",
+   "rx": "\\bquantitative easing\\b|\\bQE\\b|\\bzero (interest )?rates?\\b|\\bnegative (interest )?rates?\\b|\\bmoney printing\\b|\\bprinting money\\b",
+   "say": "He comes back to the long period of near-zero rates and central bank bond buying, and what he thinks it did to companies, debt and markets.",
+   "quotes": [
+    {
+     "letter": "D20140716",
+     "text": "So the argument that we have to have zero rates because the debt is too high, it's a little scurrilous to me, because if rates stay at zero, the debt is going to explode."
+    },
+    {
+     "letter": "D20150118",
+     "text": "This is the first time in 102 years, A, the central bank bought bonds and, B, that we've had zero interest rates and we've had them for five or six years."
+    },
+    {
+     "letter": "D20220610",
+     "text": "But if you look across the landscape, there should have been many, many, many bankruptcies which have been buried by QE."
+    }
+   ]
+  },
+  {
+   "id": "fedwrong",
+   "family": "fed",
+   "label": "The Fed's mistakes",
+   "rx": "\\bFed\\b[^.]{0,80}\\b(mistakes?|trapped|behind the curve|too late|wrong|errors?|stuck)\\b|\\b(mistake|trapped)[^.]{0,60}\\b(Fed|Federal Reserve|central banks?)\\b",
+   "say": "He says the Federal Reserve has made large policy errors, and that his best trades came from spotting them.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "So, we had great conviction that the Federal Reserve was making a mistake with way too loose monetary policy."
+    },
+    {
+     "letter": "D20230501",
+     "text": "Trying to correct the biggest mistake in Fed history, in the last year they have now raised rates 500bps."
+    },
+    {
+     "letter": "D20241106",
+     "text": "To me, the Fed's job is to avoid the big, big mistakes, like the 70s, like the great financial crisis, like the big inflation we just had."
+    }
+   ]
+  },
+  {
+   "id": "finconditions",
+   "family": "fed",
+   "label": "Financial conditions",
+   "rx": "\\bfinancial conditions?\\b",
+   "say": "In his recent talks he reads financial conditions, meaning how easy or tight money is in practice, as a guide to what the Fed has to do next.",
+   "quotes": [
+    {
+     "letter": "D20240507",
+     "text": "Inflation was coming down, financial conditions were tightening."
+    },
+    {
+     "letter": "D20240507",
+     "text": "Instead, they set financial -- financial conditions on fire again."
+    },
+    {
+     "letter": "D20241106",
+     "text": "I would also say I'm revealing now that I'm more of a market animal than an economist--that we look at financial conditions."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "fed",
+   "label": "Interest rates",
+   "rx": "\\binterest rates?\\b|\\brate hikes?\\b|\\brates? cuts?\\b|\\bcutting rates\\b|\\braise rates\\b|\\braised rates\\b|\\bFed funds\\b",
+   "say": "He talks about where interest rates are and where they would need to go, and compares today with earlier rate cycles.",
+   "quotes": [
+    {
+     "letter": "D20140716",
+     "text": "If you want to spur growth, I don't think zero interest rates are the answer, because they have unintended consequences."
+    },
+    {
+     "letter": "D20150118",
+     "text": "I recall very vividly at the end of the fourth quarter of 2003 calling my staff in because interest rates, fed funds were one percent."
+    },
+    {
+     "letter": "D20220610",
+     "text": "But two undefeated records are number one, once inflation gets above 5%, it's never come down unless Fed funds have gotten above the CPI."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "money",
+   "label": "Inflation",
+   "rx": "\\binflation (is|was|has|will|would|could|came|coming|took|stays?|number|rate|expectations|fight|rate|data)\\b|\\b(the )?(70s|1970s|stagflation)\\b|\\bhigher inflation\\b|\\bslay the dragon\\b|\\bsmash inflation\\b",
+   "say": "He describes inflation through past episodes such as the 1970s and early 1980s, and says what he expects it to do now.",
+   "quotes": [
+    {
+     "letter": "D20091231",
+     "text": "And we had a crazy guy running the Fed named Paul Volcker who was going to do anything to smash inflation."
+    },
+    {
+     "letter": "D20220610",
+     "text": "But we've never had a soft landing after inflation has gotten above 4.5%."
+    },
+    {
+     "letter": "D20241106",
+     "text": "I'd say the other thing I'm focused on--I've been obsessed with whether we were in the 70s, really, since 2021, when this whole inflationary episode started."
+    }
+   ]
+  },
+  {
+   "id": "bonds",
+   "family": "money",
+   "label": "Bonds and the Treasury market",
+   "rx": "\\b(bond market|long bond|short(ing)? (the )?bonds?|bond yields?|10-year|ten-year|treasury (bonds?|yields?|market|issuance)|yield curve|30 year bonds?)\\b|\\bbonds\\b[^.]{0,40}\\b(short|yield|rally|trade)",
+   "say": "He pays attention to bond yields and the Treasury market, as a signal and as a place where he has traded.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "I took 50 percent of the capital and put it into 30-year treasury bonds yielding 14 percent, and I owned nothing else."
+    },
+    {
+     "letter": "D20220610",
+     "text": "The other signal, which I have found quite prescient from markets, is the bond market."
+    }
+   ]
+  },
+  {
+   "id": "currency",
+   "family": "money",
+   "label": "Currencies and the dollar",
+   "rx": "\\b(euro|yen|deutsche mark|rupiah|pound|renminbi|yuan)\\b|\\bdollar (is|was|has|will|up|down|strength|weakness)|\\bcurrency (move|trade|trades|market|moves)\\b|\\bshort(ing)? the (euro|yen|dollar)",
+   "say": "He talks about currency moves, the euro, the yen, the pound and the dollar, and the trades he made in them.",
+   "quotes": [
+    {
+     "letter": "D20220610",
+     "text": "The currency market is incredibly interesting to me."
+    },
+    {
+     "letter": "D20220928",
+     "text": "30 years ago we shorted the pound in the Quantum Fund."
+    },
+    {
+     "letter": "D20150118",
+     "text": "But it's funny because I went over there, I thought what I would learn would be like what makes the yen goes up, what makes the deutsche mark move, what makes this, and to my really big surprise, I was as proficient as he was, maybe more so, in predicting trends."
+    }
+   ]
+  },
+  {
+   "id": "recession",
+   "family": "money",
+   "label": "Recession and landing",
+   "rx": "\\brecession\\b|\\bhard landing\\b|\\bsoft landing\\b|\\bcrash\\b",
+   "say": "He talks about whether a recession or a hard landing is coming, and what history says about it.",
+   "quotes": [
+    {
+     "letter": "D20220610",
+     "text": "But we've never had a soft landing after inflation has gotten above 4.5%."
+    },
+    {
+     "letter": "D20220928",
+     "text": "So our central case is a hard landing by the end of '23."
+    }
+   ]
+  },
+  {
+   "id": "concentrate",
+   "family": "size",
+   "label": "Concentration over diversification",
+   "rx": "\\bconcentrat(e|ed|ion)\\b|\\beggs in one basket\\b|\\bdiversif(y|ied|ication)\\b",
+   "say": "He argues against spreading money thinly, and for putting most of it in a few ideas and watching them closely.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "I think diversification and all the stuff they're teaching at business school today is probably the most misguided concept everywhere."
+    },
+    {
+     "letter": "D20091231",
+     "text": "Well, I think diversification is really overrated."
+    },
+    {
+     "letter": "D20241106",
+     "text": "And I think I learned some lessons very early on--concentration--not to be afraid of concentration."
+    }
+   ]
+  },
+  {
+   "id": "sizing",
+   "family": "size",
+   "label": "How much you make when you are right",
+   "rx": "\\bposition siz(e|ing)\\b|\\bsize of (the|my) (position|bet)\\b|\\bbig(ger)? (position|bet)s?\\b|\\bhow much (you|I) (make|lose)|\\bbet big\\b",
+   "say": "He says the size of a position matters more than how often he is right.",
+   "quotes": [
+    {
+     "letter": "D20220610",
+     "text": "It's not whether you're right or wrong, it's how much you make when you're right, and how much you lose when you're wrong."
+    },
+    {
+     "letter": "D20091231",
+     "text": "What I am saying, Everything else equal, if you're playing with house money, and if you're doing well, and you're trading well, you should definitely take bigger positions than otherwise."
+    },
+    {
+     "letter": "D20220610",
+     "text": "And then when you're cold, the last thing you should do is try and make big bets to get back to even."
+    }
+   ]
+  },
+  {
+   "id": "conviction",
+   "family": "size",
+   "label": "Conviction",
+   "rx": "\\bconviction\\b",
+   "say": "He talks about acting hard on strong conviction, and about how often strong conviction has been wrong.",
+   "quotes": [
+    {
+     "letter": "D20260227",
+     "text": "I do like it when I have extreme conviction and no one else believes it."
+    },
+    {
+     "letter": "D20150118",
+     "text": "But you know what, I've thought a lot of things when I'm managing money with great, great conviction, and a lot of times I'm wrong."
+    },
+    {
+     "letter": "D20241106",
+     "text": "But I also don't have conviction that they've snuffed this thing out and won the battle."
+    }
+   ]
+  },
+  {
+   "id": "investigate",
+   "family": "size",
+   "label": "Invest, then investigate",
+   "rx": "\\binvestigate\\b",
+   "say": "He names a rule he took from George Soros: take a position first, then do the detailed research.",
+   "quotes": [
+    {
+     "letter": "D20240507",
+     "text": "It gave me enough of a description that I follow the old Soros rule, invest and then investigate."
+    },
+    {
+     "letter": "D20241106",
+     "text": "Soros used to call it Invest and then investigate."
+    }
+   ]
+  },
+  {
+   "id": "cutloss",
+   "family": "cut",
+   "label": "Selling when the reason is gone",
+   "rx": "\\bstop[- ]loss|\\bno longer (the case|true)|\\bwhy I bought\\b|\\bdon'?t care what I paid\\b|\\bI (sold|bailed|got out of)\\b|\\bsell it\\b|\\bI'?m selling\\b|\\bcut (my|your|the) losses",
+   "say": "He says he does not use fixed stop-losses, but sells when the reason he bought no longer holds.",
+   "quotes": [
+    {
+     "letter": "D20091231",
+     "text": "Yeah, I have never used a stop loss in my career."
+    },
+    {
+     "letter": "D20241106",
+     "text": "If the reason I bought a stock is no longer the case, I don't care what I paid for it."
+    },
+    {
+     "letter": "D20241106",
+     "text": "And if I think we made a mistake, I'll sell it."
+    }
+   ]
+  },
+  {
+   "id": "wrong",
+   "family": "cut",
+   "label": "Being wrong, often",
+   "rx": "\\b(I was|I'?m|I am|been|were|was) (completely |dead |totally |so |very )?wrong\\b|\\bI made (a|some|many) mistakes?\\b|\\bmy (biggest )?mistake\\b|\\bwrong a lot\\b",
+   "say": "He says plainly that he has been wrong many times, and gives examples.",
+   "quotes": [
+    {
+     "letter": "D20220928",
+     "text": "So, the other thing I will say is, I've been wrong a lot in my career, and when I do, I correct my mistake."
+    },
+    {
+     "letter": "D20241106",
+     "text": "I think my record is mainly because when I'm wrong, I changed my mind, not that I'm always right."
+    },
+    {
+     "letter": "D20231101",
+     "text": "By the way, I have been wrong on a lot of things and, you know, a 10-year forecast, you know, they are what they are."
+    }
+   ]
+  },
+  {
+   "id": "openmind",
+   "family": "cut",
+   "label": "Changing his mind",
+   "rx": "\\bchange (my|your) mind\\b|\\bopen[- ]minded(ness)?\\b",
+   "say": "He says an open mind, and a quick change of view when facts change, is a large part of his record.",
+   "quotes": [
+    {
+     "letter": "D20241106",
+     "text": "I think again, being open minded and having humility--the only reason you can change your mind is if you're not arrogant about a position--has mattered."
+    },
+    {
+     "letter": "D20260227",
+     "text": "But if you know anything about me, I tend to change my mind every three weeks."
+    },
+    {
+     "letter": "D20231101",
+     "text": "So, look, I'm open-minded to a really bad outcome, and I'm open-minded to a decent outcome."
+    }
+   ]
+  },
+  {
+   "id": "humility",
+   "family": "cut",
+   "label": "Humility and scars",
+   "rx": "\\bscars?\\b|\\bhumbl(e|ed|ing)\\b|\\bhumility\\b|\\barrogan(t|ce)\\b",
+   "say": "He talks about humility and about the lasting value of past losses.",
+   "quotes": [
+    {
+     "letter": "D20220610",
+     "text": "So right now I probably have more humility, in terms of my views going forward, than I've had, maybe ever."
+    },
+    {
+     "letter": "D20260227",
+     "text": "I don't unlearn anything because scars are something I always keep in mind because they can help you out."
+    },
+    {
+     "letter": "D20260227",
+     "text": "And I'm the great beneficiary of 40 years of scars and successes that I can go back on, and a lot of pattern recognition, because there's not much I haven't seen in this business."
+    }
+   ]
+  },
+  {
+   "id": "drawdown",
+   "family": "cut",
+   "label": "Down years and drawdowns",
+   "rx": "\\bdown (year|quarter|month)s?\\b|\\bdrawdowns?\\b|\\bpreserv(e|ation)\\b|\\bcapital\\b[^.]{0,30}\\b(lose|loss|protect)",
+   "say": "He talks about his record of no losing years, and about drawdowns and how much of the record was luck.",
+   "quotes": [
+    {
+     "letter": "D20091231",
+     "text": "And I'd never had a down year, and I'd had big drawdowns, but always from like up 40% to up 20% or something."
+    },
+    {
+     "letter": "D20241106",
+     "text": "When I had investors, because--they have this stuff in our industries called risk-weighted return--I'm not big on that, but I will say, it's a stressful job, and there's less stress if you don't have big drawdowns."
+    }
+   ]
+  },
+  {
+   "id": "eighteen",
+   "family": "look",
+   "label": "Looking 18 months ahead",
+   "rx": "\\b18 (months|to)|\\beighteen months\\b|\\b12 to 18\\b|\\b(12|18|24) to (18|24|36)\\b|\\bthree years\\b[^.]{0,40}\\btrade",
+   "say": "He says he tries to picture the world a year and a half out and trades toward that, not the present.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "He taught me that you have to visualize the situation 18 months from now, and whatever that is, that's where the price will be, not where it is today."
+    },
+    {
+     "letter": "D20220610",
+     "text": "Very nervous, because it's not the unique thesis it was six months ago in terms of looking out 18 months where these companies might be."
+    },
+    {
+     "letter": "D20260227",
+     "text": "Most trades I put on, I think in terms of 18 months to three years, that's how long I think they're probably going to evolve."
+    }
+   ]
+  },
+  {
+   "id": "charts",
+   "family": "look",
+   "label": "Charts next to fundamentals",
+   "rx": "\\bchart oriented\\b|\\b272 charts\\b|\\bfrom the charts\\b|\\bgo with the charts\\b|\\bprice action\\b|\\binvest just on a chart\\b",
+   "say": "He describes using charts and price action together with economic work, not alone.",
+   "quotes": [
+    {
+     "letter": "D20091231",
+     "text": "Okay, so every night, at about 4:30, I get 272 charts."
+    },
+    {
+     "letter": "D20091231",
+     "text": "When I make an investment decision, it's usually--sometimes, believe it or not: The idea comes from the charts, but I will never invest just on a chart."
+    }
+   ]
+  },
+  {
+   "id": "signals",
+   "family": "look",
+   "label": "Reading signals from markets",
+   "rx": "\\bsignals?\\b|\\bmarket (is )?(telling|tells)\\b",
+   "say": "He treats market prices, especially bonds and leading industries, as signals about the economy.",
+   "quotes": [
+    {
+     "letter": "D20220610",
+     "text": "The other signal, which I have found quite prescient from markets, is the bond market."
+    },
+    {
+     "letter": "D20220610",
+     "text": "And if the leading industries are turning up or turning down, that's a signal."
+    },
+    {
+     "letter": "D20091231",
+     "text": "And normally, the markets would give you a signal, and they would save you from yourself before it was too late."
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "family": "look",
+   "label": "Bubbles and short-term behavior",
+   "rx": "\\b(bubbles?|speculat(ion|ive))\\b|\\bshort[- ]term(ism)?\\b",
+   "say": "He uses the word bubble for asset prices and for a short-term mindset among investors, companies and governments.",
+   "quotes": [
+    {
+     "letter": "D20140716",
+     "text": "So anybody who says they are not a bubble, I just don't agree with it."
+    },
+    {
+     "letter": "D20220610",
+     "text": "And there's been such a broad asset bubble going into it."
+    },
+    {
+     "letter": "D20160504",
+     "text": "At the 2005 Ira Sohn Conference, looking at a more muted but similar deviation, I argued that the Greenspan Fed was sowing the seeds of an historical housing bubble fed by reckless subprime borrowing that would end very badly."
+    }
+   ]
+  },
+  {
+   "id": "crowd",
+   "family": "look",
+   "label": "The crowd and contrarianism",
+   "rx": "\\bcrowd\\b(?! out)|\\bconsensus\\b|\\bcontrarian(ism)?\\b",
+   "say": "He says being contrarian for its own sake is overrated, and that the crowd is right more often than people assume.",
+   "quotes": [
+    {
+     "letter": "D20091231",
+     "text": "The other thing I have found is that contrarian investing is way overrated."
+    },
+    {
+     "letter": "D20091231",
+     "text": "People tend to--it's intellectually cool to not be with the crowd, but the crowd makes money 80% of the time."
+    },
+    {
+     "letter": "D20260227",
+     "text": "I get some intellectual satisfaction out of playing in the 20%, but as a concept, I think contrarianism is overrated."
+    }
+   ]
+  },
+  {
+   "id": "notpredict",
+   "family": "look",
+   "label": "Not predicting, staying open",
+   "rx": "\\bI'?m not (predicting|forecasting)\\b|\\bnot predicting\\b|\\bcan'?t (forecast|predict)\\b",
+   "say": "He often says he is not predicting an outcome while saying he is open to it, and sizes his views to match.",
+   "quotes": [
+    {
+     "letter": "D20220610",
+     "text": "What the central banks globally have done the last 10 or 11 years...I'm not predicting this, John, but it leaves me open minded to something really bad."
+    },
+    {
+     "letter": "D20220928",
+     "text": "And I'm not predicting that, but I'm open-minded to it."
+    }
+   ]
+  },
+  {
+   "id": "entitlements",
+   "family": "gov",
+   "label": "Entitlements",
+   "rx": "\\bentitlements?\\b|\\bSocial Security\\b|\\bMedicare\\b",
+   "say": "He returns to Social Security and Medicare spending, how it has grown as a share of the budget, and what he says that means for everything else.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "You know, it's funny, if you go back to as late as 1970, entitlements were 28 percent of all federal outlays."
+    },
+    {
+     "letter": "D20230501",
+     "text": "Effectively, with entitlements compounding away, everything else gets squeezed."
+    },
+    {
+     "letter": "D20160504",
+     "text": "At the government level, the impeding of market signals has allowed politicians to continue to ignore badly needed entitlement and tax reform."
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "family": "gov",
+   "label": "Debt and deficits",
+   "rx": "\\b(national|federal) debt\\b|\\bdeficits?\\b|\\bdebt[- ]to[- ]GDP\\b|\\bfiscal (stimulus|spending|policy|troubles|outlook)\\b|\\binterest expense\\b",
+   "say": "He talks about government and economy-wide debt, deficits and the interest cost of both.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "From 1987 when Greenspan took over for Volcker, our economy went from 150 percent debt to GDP to 390 percent as we had these easy money policies moving people more and more out the risk curve."
+    },
+    {
+     "letter": "D20230501",
+     "text": "I came to USC just over a decade ago to talk about the fiscal troubles that lay ahead for our country."
+    }
+   ]
+  },
+  {
+   "id": "generations",
+   "family": "gov",
+   "label": "Fairness between generations",
+   "rx": "\\bgeneration(s|al)?\\b|\\bour (kids|children|grandchildren)\\b|\\bthe young\\b|\\bfor the young\\b|\\byounger\\b",
+   "say": "He says spending on older people is squeezing out younger ones, and has given talks to students about it.",
+   "quotes": [
+    {
+     "letter": "D20230501",
+     "text": "because it was people like YOU that were the most affected by the enormous generational inequality going on at the time."
+    },
+    {
+     "letter": "D20220928",
+     "text": "We're getting to the point now where the interest expense on the debt is so high that it's going to eat up our ability to basically service the next generation, and I'm not even sure about the current one."
+    }
+   ]
+  },
+  {
+   "id": "politicians",
+   "family": "gov",
+   "label": "Named presidents",
+   "rx": "\\bTrump\\b|\\bBiden\\b|\\bObama\\b|\\bReagan\\b|\\bClinton\\b|\\bWhite House\\b|\\bBidenomics\\b|\\bMnuchin\\b",
+   "say": "He names presidents and other officials, mostly when talking about spending, taxes and the Fed. We report only what he says.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "So, the next thing that happened when I started at Duquesne, Ronald Reagan had become President, and we had a radical man named Paul Volcker running the Federal Reserve."
+    },
+    {
+     "letter": "D20160504",
+     "text": "It is not a coincidence that strange bedfellows Tip O'Neill and Ronald Reagan produced the last major reforms in social security and taxes shortly thereafter."
+    },
+    {
+     "letter": "D20230501",
+     "text": "Meanwhile, here in the US, the only thing that Hillary Clinton, Biden and Trump can agree on is that entitlements should not be touched."
+    }
+   ]
+  },
+  {
+   "id": "soros",
+   "family": "person",
+   "label": "What he learned from Soros",
+   "rx": "\\bSoros\\b",
+   "say": "He credits George Soros as a teacher, mainly on sizing positions and acting on conviction.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "So, after that happened, my second mentor was George Soros, and unlike Speros Drelles, I imagine most of you have heard of George Soros."
+    },
+    {
+     "letter": "D20150118",
+     "text": "And had I known George Soros when I made the bond bet, I probably would have made a lot more money because I wouldn't have put 50 percent in the bonds, I probably would have put about 150 percent in the bonds."
+    },
+    {
+     "letter": "D20241106",
+     "text": "The one in Pittsburgh, and then Soros in terms of sizing."
+    }
+   ]
+  },
+  {
+   "id": "start",
+   "family": "person",
+   "label": "How he started",
+   "rx": "\\b(Ph\\.?D|dropout|dropped out|graduate school|Pittsburgh|Dreyfus)\\b",
+   "say": "He tells the story of dropping out of a PhD program, starting at a Pittsburgh bank and learning from early mentors.",
+   "quotes": [
+    {
+     "letter": "D20091231",
+     "text": "I dropped out of graduate school because I wanted to get a PhD in economics--it took me about a semester and a half to figure that wasn't going to work."
+    },
+    {
+     "letter": "D20150118",
+     "text": "So, when I went over to work for George, my idea was I was going to get my PhD in macro portfolio manager and then leave in a couple years or get fired like the nine predecessors had."
+    },
+    {
+     "letter": "D20260227",
+     "text": "Having said that, I had a great mentor in Pittsburgh when I started out and I find it very common that great investors have incredible mentors."
+    }
+   ]
+  },
+  {
+   "id": "luck",
+   "family": "person",
+   "label": "Luck and gifts",
+   "rx": "\\bgift\\b|\\blucky\\b|\\bluck\\b",
+   "say": "He credits luck, and a knack for compounding money, for part of his record.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "Now, I told you it was kind of dumb luck how I fell into this."
+    },
+    {
+     "letter": "D20091231",
+     "text": "I might have just gotten lucky for six years, because we were a bull market, playing a trend."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "Family and home",
+   "rx": "\\bmy (wife|kids|daughter|son|father|dad|mother|family|sisters)\\b|\\bFiona\\b",
+   "say": "He mentions his wife, children, parents and in-laws, often with humor.",
+   "quotes": [
+    {
+     "letter": "D20220610",
+     "text": "So I come back on Labor Day because my kids are going back to school and I'm sure my wife doesn't want me around the house."
+    },
+    {
+     "letter": "D20241106",
+     "text": "My mother-in-law said a long time ago I'm an idiot savant."
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "family": "person",
+   "label": "Games and competing",
+   "rx": "\\bbaseball\\b|\\bgolf\\b|\\btennis\\b|\\bhate to lose\\b|\\bgames\\b|\\bcompetitive\\b",
+   "say": "He describes himself as competitive and uses baseball and other games as comparisons.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "For those who follow baseball, I had a higher batting average; Soros had a much bigger slugging percentage."
+    },
+    {
+     "letter": "D20260227",
+     "text": "I love games, but I really hate to lose, so I'm just very driven."
+    },
+    {
+     "letter": "D20241106",
+     "text": "Yeah, I'm just--I'm a very competitive person, even if it's just my own money."
+    }
+   ]
+  },
+  {
+   "id": "team",
+   "family": "person",
+   "label": "Analysts and partners",
+   "rx": "\\banalysts?\\b|\\bmy partners?\\b|\\bhire(d)?\\b|\\bhiring\\b",
+   "say": "He talks about how analysts and partners feed his ideas, and about his own hiring.",
+   "quotes": [
+    {
+     "letter": "D20091231",
+     "text": "I am the worst hirer in the world."
+    },
+    {
+     "letter": "D20241106",
+     "text": "Then my young partners started talking more and more about AI."
+    },
+    {
+     "letter": "D20260227",
+     "text": "But honestly, when the analysts start talking about genetic sequencing and gene editing and proteins, it's going right over Stan's head."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "family": "tech",
+   "label": "Technology and AI",
+   "rx": "\\bAI\\b|\\bartificial intelligence\\b|\\bNvidia\\b|\\bpalantir\\b|\\bperplexity\\b|\\bAmazon\\b",
+   "say": "He talks about technology, from Amazon in the cloud era to AI and chip makers, and how he came to it.",
+   "quotes": [
+    {
+     "letter": "D20241106",
+     "text": "And they started--we noticed about three or four years ago that the kids that go to Stanford and MIT, the engineers, were shifting from crypto to AI."
+    },
+    {
+     "letter": "D20240507",
+     "text": "Well, first of all, I wasn't early with Nvidia."
+    },
+    {
+     "letter": "D20230501",
+     "text": "We led the PC revolution, we led the development of the internet, the move to mobile and cloud, and blockchain and are leading in Generative AI."
+    }
+   ]
+  },
+  {
+   "id": "commodities",
+   "family": "tech",
+   "label": "Commodities",
+   "rx": "\\bcopper\\b|\\bgold\\b|\\boil\\b|\\bcommodit(y|ies)\\b",
+   "say": "He talks about oil, gold and copper as markets he follows or trades.",
+   "quotes": [
+    {
+     "letter": "D20240507",
+     "text": "Copper is a pretty simple story, takes about 12 years, greenfield to produce copper, and you got EVs, the grid, data centers, and believe it or not munitions."
+    },
+    {
+     "letter": "D20220610",
+     "text": "And I also learned, particularly in bear markets, that I had to morph into bonds, into commodities, into foreign currencies, things like that."
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "family": "tech",
+   "label": "Crypto",
+   "rx": "\\bbitcoin\\b|\\bcrypto(currenc(y|ies))?\\b",
+   "say": "He voices doubts about crypto, and about Bitcoin as a currency.",
+   "quotes": [
+    {
+     "letter": "D20220610",
+     "text": "Crypto, everything that Charlie Munger says about it, I'm sympathetic to."
+    }
+   ]
+  },
+  {
+   "id": "abroad",
+   "family": "tech",
+   "label": "Japan",
+   "rx": "\\bJapan(ese)?\\b|\\bBank of Japan\\b",
+   "say": "He uses Japan as a warning about easy money and slow growth, and in 2024 says he has invested there.",
+   "quotes": [
+    {
+     "letter": "D20150118",
+     "text": "They've been talking about this Japan analogy for 10 or 15 years now or certainly since Bernanke took over."
+    },
+    {
+     "letter": "D20220610",
+     "text": "So, it could be just no growth and sideways for 15 or 20 years, like 66 to 82 in terms of the markets, or it could be something more pernicious, like we had in Japan."
+    },
+    {
+     "letter": "D20240507",
+     "text": "I'll just say we -- we've been, we've been invested in Japan, oh, since middle to late last year."
+    }
+   ]
+  },
+  {
+   "id": "buybacks",
+   "family": "tech",
+   "label": "Buybacks and corporate investment",
+   "rx": "\\bbuy ?backs?\\b",
+   "say": "He says companies borrowed to buy back stock instead of investing, and ties it to easy money.",
+   "quotes": [
+    {
+     "letter": "D20140716",
+     "text": "Instead of increasing investment to combat the threat, they've actually borrowed a lot of money to buy back stock."
+    },
+    {
+     "letter": "D20160504",
+     "text": "In 2012, buybacks and M&A were $1.25T while all R&D and office equipment spending was $1.55T."
+    }
+   ]
+  }
+ ]
+}
