@@ -1,0 +1,502 @@
+{
+ "families": [
+  {
+   "id": "stool",
+   "label": "The three-legged stool",
+   "color": "--c-ride"
+  },
+  {
+   "id": "price",
+   "label": "What to pay, and how long to wait",
+   "color": "--c-right"
+  },
+  {
+   "id": "risk",
+   "label": "Risk and the goal",
+   "color": "--c-cut"
+  },
+  {
+   "id": "know",
+   "label": "What can't be known",
+   "color": "--c-stk"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  },
+  {
+   "id": "person",
+   "label": "The person in the writing",
+   "color": "--c-feel"
+  }
+ ],
+ "themes": [
+  {
+   "id": "stool",
+   "family": "stool",
+   "label": "The three-legged stool",
+   "rx": "three[- ]legged stool|\\bstool\\b|\\bleg (one|two|three)\\b",
+   "say": "He explains his method as a stool with three legs: the business, the people running it, and what they can do with the cash. If one leg is missing, he says, it does not stand.",
+   "quotes": [
+    {
+     "letter": "F19971223",
+     "text": "I will use the analogy of an old fashioned milking stool, the kind that has only three legs, to explain our \"Growth/ Value\" moniker."
+    },
+    {
+     "letter": "Q20111231",
+     "text": "The three legs of the stool refer to the business, people, and reinvestment opportunities that exist in individual companies."
+    },
+    {
+     "letter": "Q20121231",
+     "text": "All of our internal conversations lead us back to the allure of the \"three-legged stool\" with which you are familiar."
+    },
+    {
+     "letter": "L20160930",
+     "text": "If that \"risk management\" approach sounds like the \"three-legged stool\" process by which we select our investments, that is because they are one and the same."
+    }
+   ]
+  },
+  {
+   "id": "moat",
+   "family": "stool",
+   "label": "A durable edge in the business",
+   "rx": "\\bmoat|competitive advantage|barriers? to entry|pricing power|tollbooth|durable (business )?model",
+   "say": "The first leg is the business itself. He looks for a lasting advantage that lets it keep earning well.",
+   "quotes": [
+    {
+     "letter": "F19971223",
+     "text": "The bottom line purpose of this guideline is to identify businesses, which have some inherent competitive advantage, and accordingly earn much higher rates of return on our owners' capital than businesses in general."
+    },
+    {
+     "letter": "F20090107",
+     "text": "Few businesses possess an \"economic moat\" formed by enduring competitive advantages."
+    },
+    {
+     "letter": "Q20110630",
+     "text": "And always, but increasingly so, we are on the lookout for businesses with superior pricing power that will be well positioned to maintain and grow \"real\" value in coming years."
+    }
+   ]
+  },
+  {
+   "id": "roc",
+   "family": "stool",
+   "label": "High returns on capital",
+   "rx": "return(s)? on (capital|equity|assets|invested)",
+   "say": "A high return on the money a business uses is his main sign that something special is going on.",
+   "quotes": [
+    {
+     "letter": "A19880719",
+     "text": "These businesses are ultimately identified by their extremely high returns on assets and capital."
+    },
+    {
+     "letter": "L20110930",
+     "text": "Higher than average returns on capital most often indicate that something unusual and special is going on in the business."
+    },
+    {
+     "letter": "F20090107",
+     "text": "Our experience reinforces the fact that it is these moats which enable the businesses to earn higher returns on capital than average."
+    }
+   ]
+  },
+  {
+   "id": "mgmt",
+   "family": "stool",
+   "label": "Managers who are honest and skilled",
+   "rx": "honest|integrity|trustworthy|capable and|skilled|shareholder[- ]oriented",
+   "say": "The second leg is the people. He wants managers who are capable, straight with owners and think like owners.",
+   "quotes": [
+    {
+     "letter": "F20070105",
+     "text": "Briefly, we look for high returns on capital businesses, run by honest, diligent and fair managers, where an opportunity exists to reinvest excess profits to continue to earn above average returns on capital."
+    },
+    {
+     "letter": "F20090107",
+     "text": "An even more select group of businesses have the aforementioned characteristics and are managed by honest, smart and shareholder oriented managers."
+    },
+    {
+     "letter": "Q20150630",
+     "text": "We believe that the best remedy for an uncertain world is a portfolio of exceptional businesses that are led by trustworthy and skilled managers."
+    },
+    {
+     "letter": "L20170331",
+     "text": "Is it managed by people who are capable and honest?"
+    }
+   ]
+  },
+  {
+   "id": "reinvest",
+   "family": "stool",
+   "label": "Reinvesting the profits",
+   "rx": "reinvest|re-invest",
+   "say": "The third leg is what the business does with its earnings. A company that can put them back to work at high rates is the kind he wants to own.",
+   "quotes": [
+    {
+     "letter": "A19880719",
+     "text": "The managers reinvest the naturally occurring excess capital as well as they run the business enterprise."
+    },
+    {
+     "letter": "F20090107",
+     "text": "Even fewer businesses have the opportunity to reinvest profits back into the business and earn a high rate of return on incremental invested capital."
+    },
+    {
+     "letter": "L20170331",
+     "text": "Does it enjoy great reinvestment opportunities such that it may continue on the path of compounding the owners' capital?"
+    }
+   ]
+  },
+  {
+   "id": "compound",
+   "family": "stool",
+   "label": "Compounding machines",
+   "rx": "compounding machine|compounder|compound (our|your|the|its|their|shareholder|capital)",
+   "say": "He calls a business that checks all three legs a compounding machine, and treats the fund's job as finding a few of them.",
+   "quotes": [
+    {
+     "letter": "F20011228",
+     "text": "And when we find these compounding machines, we do not want to pay too much for them."
+    },
+    {
+     "letter": "F20080701",
+     "text": "By only swinging at fat pitches and avoiding curveballs thrown far outside the strike zone, we attempt to compound your capital at an above average rate while incurring a below average level risk."
+    },
+    {
+     "letter": "Q20111231",
+     "text": "As patient, disciplined investors, we seek to take advantage of this volatility by purchasing what we consider potential \"compounding machines\" at reasonable valuations."
+    }
+   ]
+  },
+  {
+   "id": "pershare",
+   "family": "stool",
+   "label": "Value per share",
+   "rx": "per share|per unit of ownership|intrinsic value|free cash",
+   "say": "He measures a business by how much its value grows for each share, not by its total size or its share price.",
+   "quotes": [
+    {
+     "letter": "F20050106",
+     "text": "Each of the four had solid years building intrinsic value on a per share basis, our key metric for evaluating and monitoring securities."
+    },
+    {
+     "letter": "A20210406",
+     "text": "We have concluded that the only real way to measure the success of an investment is by identifying the real growth in economic value per unit of ownership."
+    },
+    {
+     "letter": "Q20150930",
+     "text": "We are business watchers, not market watchers, and we believe that the portfolio businesses can continue to exhibit above-average growth in economic value per share."
+    }
+   ]
+  },
+  {
+   "id": "pay",
+   "family": "price",
+   "label": "Not paying too much",
+   "rx": "overpay|pay(ing)? too much|price we pay|pay(ing)? a (fair|reasonable)|reasonable price|margin of safety|attractive(ly)? (price|valu)",
+   "say": "A good business is not a good buy at any price. He says he will wait for a price that leaves room for error.",
+   "quotes": [
+    {
+     "letter": "L20110930",
+     "text": "Simply put, we will not pay too much in relation to the free cash the business is likely to generate."
+    },
+    {
+     "letter": "L20180331",
+     "text": "Our simple view is that we will be successful (1) if the businesses we own are successful, and (2) if we do not overpay when buying shares of these businesses."
+    },
+    {
+     "letter": "F20080701",
+     "text": "In investing, patience often means the accumulation of large cash balances as we wait to purchase \"compounding machines\" at valuations that provide a margin of safety."
+    },
+    {
+     "letter": "F20060705",
+     "text": "So, I will continue to search for those few outstanding businesses which meet the investing requirements, and buy them only when attractively priced."
+    }
+   ]
+  },
+  {
+   "id": "patience",
+   "family": "price",
+   "label": "Patience and low turnover",
+   "rx": "patien|long[- ]term (view|outlook|investor|holder|oriented|commitment)|holding period|turnover|sit tight",
+   "say": "He plans to hold for years and trade little.",
+   "quotes": [
+    {
+     "letter": "F19981231",
+     "text": "While periods of short-term market volatility cannot be avoided, our long-term commitment to our investment discipline remains unchanged."
+    },
+    {
+     "letter": "L20170331",
+     "text": "Our record of modest turnover reflects well on our long-term focus and diligence in identifying business prospects for our concentrated portfolio."
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "family": "price",
+   "label": "Holding cash",
+   "rx": "cash (weighting|level|position|balance)|hold(ing)? cash|dry powder|cash and equivalents",
+   "say": "When good businesses are not cheap, the fund holds cash and waits. He treats the cash as a tool for later.",
+   "quotes": [
+    {
+     "letter": "F20060106",
+     "text": "In recent months, we have been able to put large amounts of our cash balances to work as prices declined - sharply in a few cases."
+    },
+    {
+     "letter": "Q20180630",
+     "text": "In other words, we treat cash as true \"dry powder\" even as we rarely seek to raise it by our actions."
+    },
+    {
+     "letter": "L20190930",
+     "text": "We would also emphasize that our cash position reflects only our view on recent valuations and not our pipeline of prospective investment ideas which is as robust as ever."
+    }
+   ]
+  },
+  {
+   "id": "conc",
+   "family": "price",
+   "label": "A concentrated portfolio",
+   "rx": "concentrat|fewer (holdings|positions|stocks)|handful of",
+   "say": "The fund holds a small number of businesses, on purpose, and says openly that this makes the share price bumpy.",
+   "quotes": [
+    {
+     "letter": "F19981231",
+     "text": "To help accomplish our goals in this environment we have chosen to further concentrate the assets in a smaller selection of truly outstanding businesses."
+    },
+    {
+     "letter": "F20001229",
+     "text": "Our style of holding concentrated positions means that our share price will be volatile on a daily basis going forward just as it has been all year."
+    },
+    {
+     "letter": "F20060106",
+     "text": "As in years past, concentration continues to be a hallmark of our investment style."
+    },
+    {
+     "letter": "L20150930",
+     "text": "Two outcomes of this investment approach are a portfolio that is relatively concentrated in our best ideas and that tends to change slowly."
+    }
+   ]
+  },
+  {
+   "id": "risk",
+   "family": "risk",
+   "label": "Risk is permanent loss",
+   "rx": "permanent (loss|impairment)|loss of capital|below[- ]average (level of )?risk|risk is|when we speak of risk",
+   "say": "He defines risk as losing capital for good, not as a price that moves up and down.",
+   "quotes": [
+    {
+     "letter": "L20110930",
+     "text": "When we speak of risk we are thinking about exposure to permanent loss of capital."
+    },
+    {
+     "letter": "L20110930",
+     "text": "When we speak of risk, we are not speaking of share price volatility."
+    },
+    {
+     "letter": "L20160930",
+     "text": "That also means our sense of \"below-average risk\" is largely subjective, a matter of judgment."
+    }
+   ]
+  },
+  {
+   "id": "vol",
+   "family": "risk",
+   "label": "Volatility as an opening",
+   "rx": "volatil",
+   "say": "Price swings are not the danger to him. He says they give a patient buyer the chance to act.",
+   "quotes": [
+    {
+     "letter": "L20110930",
+     "text": "Share price volatility provides us with opportunity."
+    },
+    {
+     "letter": "Q20100630",
+     "text": "The volatility in the quarter provided us the opportunity to build new positions and add to existing positions in the fund."
+    },
+    {
+     "letter": "Q20120630",
+     "text": "As events unfold, often changing on a daily basis, volatility will likely be the hallmark of world-wide markets."
+    }
+   ]
+  },
+  {
+   "id": "opp",
+   "family": "risk",
+   "label": "Buying when others sell",
+   "rx": "leaned? into|welcome the|presents? us with an opportunity|opportunity to add|opportunit(y|ies) (to|for) (buy|add|purchase|invest)|pain and fear",
+   "say": "He describes falling prices as a time to add to the businesses he already likes.",
+   "quotes": [
+    {
+     "letter": "Q20140930",
+     "text": "We actually welcome the current disruption in the market, as it presents us with an opportunity to add to our investments in several of our favorite holdings at more favorable valuations."
+    },
+    {
+     "letter": "L20170930",
+     "text": "In other words, great businesses are rare and so are the opportunities to purchase them advantageously."
+    },
+    {
+     "letter": "L20190930",
+     "text": "In short, we have not identified opportunities to buy - not if above-average returns are the priority - so we have not been buying."
+    }
+   ]
+  },
+  {
+   "id": "goal",
+   "family": "risk",
+   "label": "The stated goal",
+   "rx": "above[- ]average (rate|returns?)",
+   "say": "The same goal appears again and again: compound capital at an above-average rate with below-average risk.",
+   "quotes": [
+    {
+     "letter": "F20011228",
+     "text": "We remain totally committed to our goal of compounding our capital at an above average rate, while incurring a level of risk compatible with that goal."
+    },
+    {
+     "letter": "F20080103",
+     "text": "Our goal remains unchanged, and that is to compound our shareholders' capital at above average rates with below average risk."
+    },
+    {
+     "letter": "L20110930",
+     "text": "At Akre Focus Fund, our explicit goal is to compound capital at an above average rate while incurring a below average risk."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "know",
+   "label": "No forecasts",
+   "rx": "forecast|predict|crystal ball|no[- ]clue|market timing|prognosticat",
+   "say": "He says plainly that he cannot call the market or the economy, and does not try.",
+   "quotes": [
+    {
+     "letter": "F19981231",
+     "text": "We cannot predict where we will end this year or next."
+    },
+    {
+     "letter": "F19991230",
+     "text": "We don't try to predict in which direction the markets will head."
+    },
+    {
+     "letter": "F20070105",
+     "text": "As we have shared with you in the past, we have no-clue where the market is headed, or how small-cap stocks will perform in the coming year."
+    },
+    {
+     "letter": "Q20101231",
+     "text": "We are utterly unable to predict how the market will respond to all the crosscurrents affecting our world."
+    }
+   ]
+  },
+  {
+   "id": "shortterm",
+   "family": "know",
+   "label": "Short-term noise",
+   "rx": "beat by a penny|quarterly (earnings|results|miss)|short[- ]term (price|perform|fluctuat|focus|result)|speculat",
+   "say": "He sets short-term results and trading against the long view.",
+   "quotes": [
+    {
+     "letter": "F20060106",
+     "text": "We have no way of knowing whether the current shareholders are truly investing for the long-term (as we are!), or perhaps are just speculating on \"what's hot, and what's not\"."
+    },
+    {
+     "letter": "Q20140930",
+     "text": "This is thoroughly consistent with our long-term outlook as investors rather than speculators of stock prices."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "world",
+   "label": "Interest rates and inflation",
+   "rx": "interest rate|inflation|federal reserve|the Fed\\b|central bank|stagflation",
+   "say": "Rates and prices come up as background he watches, not as a basis for a call.",
+   "quotes": [
+    {
+     "letter": "Q20160630",
+     "text": "The one area that affects us all in our quest for investment returns is the persistently low level of interest rates."
+    },
+    {
+     "letter": "Q20100930",
+     "text": "Will we encounter further deflation as interest rates go to zero, as the FED maneuvers to stimulate growth through quantitative easing?"
+    }
+   ]
+  },
+  {
+   "id": "crisis",
+   "family": "world",
+   "label": "Crises and downturns",
+   "rx": "financial crisis|recession|pandemic|covid|bubble|crash",
+   "say": "The 2008 crisis and the 2020 pandemic are the two events he writes about most directly.",
+   "quotes": [
+    {
+     "letter": "L20170331",
+     "text": "With 20/20 hindsight, we observe that our country's emergence from the financial crisis has been a good time to invest."
+    },
+    {
+     "letter": "L20200930",
+     "text": "We wrote in March, as the COVID and related economic crisis was unfolding, that your behavior, especially during tough times, is a critical factor in the Fund's outcomes."
+    }
+   ]
+  },
+  {
+   "id": "buffett",
+   "family": "person",
+   "label": "Buffett, Berkshire and Graham",
+   "rx": "Buffett|Buffet\\b|Berkshire|Munger|Graham|Philip Fisher|Peter Lynch|Warren",
+   "say": "The writer he names as his main influence is Warren Buffett, and he says he has owned Berkshire Hathaway since 1977.",
+   "quotes": [
+    {
+     "letter": "A19880719",
+     "text": "Over the years, I have been most significantly influenced by the writings of Warren Buffet."
+    },
+    {
+     "letter": "A19880719",
+     "text": "Warren was a student of Ben Graham at Columbia where he learned the important balance sheet value method of investing."
+    },
+    {
+     "letter": "A19880719",
+     "text": "I am in the Buffett \"camp\" and accordingly try to find companies that fit these criteria."
+    }
+   ]
+  },
+  {
+   "id": "ownmoney",
+   "family": "person",
+   "label": "His own money alongside yours",
+   "rx": "own (money|capital)|members of my family|treat each dollar|as if it were our own|invested alongside",
+   "say": "He says again and again that his family and the firm invest alongside shareholders.",
+   "quotes": [
+    {
+     "letter": "F19991230",
+     "text": "Our goal is to remain flexible in our outlook, focused on quality businesses and remain dedicated with our own money as well as yours to achieve a solid, tax-efficient return on our capital."
+    },
+    {
+     "letter": "F20060106",
+     "text": "Members of my family, including me, have substantially increased our investments in the Fund recently."
+    },
+    {
+     "letter": "Q20121231",
+     "text": "Know that we treat each dollar as if it were our own, striving to achieve an above-average return while seeking to incur a below-average level of risk."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "person",
+   "label": "Owning up to misses",
+   "rx": "mistake|wrong|disappoint|did not appreciate|hindsight|lesson",
+   "say": "He is open about being disappointed, and about what he did not see coming in 2008.",
+   "quotes": [
+    {
+     "letter": "F19981231",
+     "text": "Although we are disappointed that the fund is down this year, our investment process has helped us accomplish this objective on a longer-term basis."
+    },
+    {
+     "letter": "F20090107",
+     "text": "We admittedly did not appreciate how a large asset and credit bubble could affect businesses seemingly unrelated to the proximate causes of the bubbles."
+    },
+    {
+     "letter": "F20090107",
+     "text": "In some cases, we believe we got the business analysis right and the macroeconomic analysis wrong."
+    }
+   ]
+  }
+ ]
+}

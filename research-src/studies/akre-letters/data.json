@@ -1,0 +1,2003 @@
+{
+"families": [
+{
+"id": "stool",
+"label": "The three-legged stool",
+"color": "--c-ride"
+},
+{
+"id": "price",
+"label": "What to pay, and how long to wait",
+"color": "--c-right"
+},
+{
+"id": "risk",
+"label": "Risk and the goal",
+"color": "--c-cut"
+},
+{
+"id": "know",
+"label": "What can't be known",
+"color": "--c-stk"
+},
+{
+"id": "world",
+"label": "The world outside",
+"color": "--c-world"
+},
+{
+"id": "person",
+"label": "The person in the writing",
+"color": "--c-feel"
+}
+],
+"eras": [
+{
+"label": "1988–2002"
+},
+{
+"label": "2005–09"
+},
+{
+"label": "2010–14"
+},
+{
+"label": "2015–21"
+}
+],
+"min": 1,
+"letters": [
+{
+"id": "A19880719",
+"year": 1988,
+"title": "1988 shareholder letter (published on the Akre Capital website)"
+},
+{
+"id": "F19971223",
+"year": 1997,
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 1997"
+},
+{
+"id": "F19981231",
+"year": 1998,
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 1998"
+},
+{
+"id": "F19991230",
+"year": 1999,
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 1999"
+},
+{
+"id": "F20001229",
+"year": 2000,
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 2000"
+},
+{
+"id": "F20011228",
+"year": 2001,
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 2001"
+},
+{
+"id": "F20021226",
+"year": 2002,
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 2002"
+},
+{
+"id": "F20050106",
+"year": 2005,
+"title": "FBR Small Cap / Focus Fund, annual report management overview (2005 filing)"
+},
+{
+"id": "F20050706",
+"year": 2005,
+"title": "FBR Small Cap / Focus Fund, semiannual report management overview (2005 filing)"
+},
+{
+"id": "F20060106",
+"year": 2006,
+"title": "FBR Small Cap / Focus Fund, annual report management overview (2006 filing)"
+},
+{
+"id": "F20060705",
+"year": 2006,
+"title": "FBR Small Cap / Focus Fund, semiannual report management overview (2006 filing)"
+},
+{
+"id": "F20070105",
+"year": 2007,
+"title": "FBR Small Cap / Focus Fund, annual report management overview (2007 filing)"
+},
+{
+"id": "F20070706",
+"year": 2007,
+"title": "FBR Small Cap / Focus Fund, semiannual report management overview (2007 filing)"
+},
+{
+"id": "F20080103",
+"year": 2008,
+"title": "FBR Small Cap / Focus Fund, annual report management overview (2008 filing)"
+},
+{
+"id": "F20080701",
+"year": 2008,
+"title": "FBR Small Cap / Focus Fund, semiannual report management overview (2008 filing)"
+},
+{
+"id": "F20090107",
+"year": 2009,
+"title": "FBR Small Cap / Focus Fund, annual report management overview (2009 filing)"
+},
+{
+"id": "F20090708",
+"year": 2009,
+"title": "FBR Small Cap / Focus Fund, semiannual report management overview (2009 filing)"
+},
+{
+"id": "Q20100630",
+"year": 2010,
+"title": "Quarterly commentary, Second quarter 2010"
+},
+{
+"id": "Q20100930",
+"year": 2010,
+"title": "Quarterly commentary, Third quarter 2010"
+},
+{
+"id": "Q20101231",
+"year": 2010,
+"title": "Quarterly commentary, Fourth quarter 2010"
+},
+{
+"id": "Q20110331",
+"year": 2011,
+"title": "Quarterly commentary, First quarter 2011"
+},
+{
+"id": "Q20110630",
+"year": 2011,
+"title": "Quarterly commentary, Second quarter 2011"
+},
+{
+"id": "L20110930",
+"year": 2011,
+"title": "Annual letter to shareholders, September 2011"
+},
+{
+"id": "Q20110930",
+"year": 2011,
+"title": "Quarterly commentary, Third quarter 2011"
+},
+{
+"id": "Q20111231",
+"year": 2011,
+"title": "Quarterly commentary, Fourth quarter 2011"
+},
+{
+"id": "Q20120331",
+"year": 2012,
+"title": "Quarterly commentary, First quarter 2012"
+},
+{
+"id": "Q20120630",
+"year": 2012,
+"title": "Quarterly commentary, Second quarter 2012"
+},
+{
+"id": "Q20120930",
+"year": 2012,
+"title": "Quarterly commentary, Third quarter 2012"
+},
+{
+"id": "Q20121231",
+"year": 2012,
+"title": "Quarterly commentary, Fourth quarter 2012"
+},
+{
+"id": "Q20130331",
+"year": 2013,
+"title": "Quarterly commentary, First quarter 2013"
+},
+{
+"id": "Q20130630",
+"year": 2013,
+"title": "Quarterly commentary, Second quarter 2013"
+},
+{
+"id": "Q20130930",
+"year": 2013,
+"title": "Quarterly commentary, Third quarter 2013"
+},
+{
+"id": "Q20131231",
+"year": 2013,
+"title": "Quarterly commentary, Fourth quarter 2013"
+},
+{
+"id": "Q20140331",
+"year": 2014,
+"title": "Quarterly commentary, First quarter 2014"
+},
+{
+"id": "Q20140630",
+"year": 2014,
+"title": "Quarterly commentary, Second quarter 2014"
+},
+{
+"id": "L20140930",
+"year": 2014,
+"title": "Annual letter to shareholders, September 2014"
+},
+{
+"id": "Q20140930",
+"year": 2014,
+"title": "Quarterly commentary, Third quarter 2014"
+},
+{
+"id": "Q20141231",
+"year": 2014,
+"title": "Quarterly commentary, Fourth quarter 2014"
+},
+{
+"id": "L20150331",
+"year": 2015,
+"title": "Semi-Annual letter to shareholders, March 2015"
+},
+{
+"id": "Q20150331",
+"year": 2015,
+"title": "Quarterly commentary, First quarter 2015"
+},
+{
+"id": "Q20150630",
+"year": 2015,
+"title": "Quarterly commentary, Second quarter 2015"
+},
+{
+"id": "L20150930",
+"year": 2015,
+"title": "Annual letter to shareholders, September 2015"
+},
+{
+"id": "Q20150930",
+"year": 2015,
+"title": "Quarterly commentary, Third quarter 2015"
+},
+{
+"id": "Q20151231",
+"year": 2015,
+"title": "Quarterly commentary, Fourth quarter 2015"
+},
+{
+"id": "L20160331",
+"year": 2016,
+"title": "Semi-Annual letter to shareholders, March 2016"
+},
+{
+"id": "Q20160331",
+"year": 2016,
+"title": "Quarterly commentary, First quarter 2016"
+},
+{
+"id": "Q20160630",
+"year": 2016,
+"title": "Quarterly commentary, Second quarter 2016"
+},
+{
+"id": "L20160930",
+"year": 2016,
+"title": "Annual letter to shareholders, September 2016"
+},
+{
+"id": "Q20160930",
+"year": 2016,
+"title": "Quarterly commentary, Third quarter 2016"
+},
+{
+"id": "Q20161231",
+"year": 2016,
+"title": "Quarterly commentary, Fourth quarter 2016"
+},
+{
+"id": "L20170331",
+"year": 2017,
+"title": "Semi-Annual letter to shareholders, March 2017"
+},
+{
+"id": "Q20170331",
+"year": 2017,
+"title": "Quarterly commentary, First quarter 2017"
+},
+{
+"id": "Q20170630",
+"year": 2017,
+"title": "Quarterly commentary, Second quarter 2017"
+},
+{
+"id": "L20170930",
+"year": 2017,
+"title": "Annual letter to shareholders, September 2017"
+},
+{
+"id": "Q20170930",
+"year": 2017,
+"title": "Quarterly commentary, Third quarter 2017"
+},
+{
+"id": "Q20171231",
+"year": 2017,
+"title": "Quarterly commentary, Fourth quarter 2017"
+},
+{
+"id": "L20180331",
+"year": 2018,
+"title": "Semi-Annual letter to shareholders, March 2018"
+},
+{
+"id": "Q20180331",
+"year": 2018,
+"title": "Quarterly commentary, First quarter 2018"
+},
+{
+"id": "Q20180630",
+"year": 2018,
+"title": "Quarterly commentary, Second quarter 2018"
+},
+{
+"id": "L20180930",
+"year": 2018,
+"title": "Annual letter to shareholders, September 2018"
+},
+{
+"id": "Q20180930",
+"year": 2018,
+"title": "Quarterly commentary, Third quarter 2018"
+},
+{
+"id": "Q20181231",
+"year": 2018,
+"title": "Quarterly commentary, Fourth quarter 2018"
+},
+{
+"id": "L20190331",
+"year": 2019,
+"title": "Semi-Annual letter to shareholders, March 2019"
+},
+{
+"id": "Q20190331",
+"year": 2019,
+"title": "Quarterly commentary, First quarter 2019"
+},
+{
+"id": "Q20190630",
+"year": 2019,
+"title": "Quarterly commentary, Second quarter 2019"
+},
+{
+"id": "L20190930",
+"year": 2019,
+"title": "Annual letter to shareholders, September 2019"
+},
+{
+"id": "Q20190930",
+"year": 2019,
+"title": "Quarterly commentary, Third quarter 2019"
+},
+{
+"id": "Q20191231",
+"year": 2019,
+"title": "Quarterly commentary, Fourth quarter 2019"
+},
+{
+"id": "L20200331",
+"year": 2020,
+"title": "Semi-Annual letter to shareholders, March 2020"
+},
+{
+"id": "Q20200331",
+"year": 2020,
+"title": "Quarterly commentary, First quarter 2020"
+},
+{
+"id": "Q20200630",
+"year": 2020,
+"title": "Quarterly commentary, Second quarter 2020"
+},
+{
+"id": "L20200930",
+"year": 2020,
+"title": "Annual letter to shareholders, September 2020"
+},
+{
+"id": "A20210406",
+"year": 2021,
+"title": "The Bottom Line of All Investing Is Rate of Return (white paper on the Akre Capital website)"
+}
+],
+"years": [
+{
+"year": 1988,
+"memos": [
+{
+"id": "A19880719",
+"title": "1988 shareholder letter (published on the Akre Capital website)",
+"date": "1988-07-19",
+"words": 594,
+"src": "https://www.akrecapital.com/1988-shareholder-letter/"
+}
+]
+},
+{
+"year": 1989,
+"memos": []
+},
+{
+"year": 1990,
+"memos": []
+},
+{
+"year": 1991,
+"memos": []
+},
+{
+"year": 1992,
+"memos": []
+},
+{
+"year": 1993,
+"memos": []
+},
+{
+"year": 1994,
+"memos": []
+},
+{
+"year": 1995,
+"memos": []
+},
+{
+"year": 1996,
+"memos": []
+},
+{
+"year": 1997,
+"memos": [
+{
+"id": "F19971223",
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 1997",
+"date": "1997-12-23",
+"words": 845,
+"src": "https://www.sec.gov/Archives/edgar/data/1015712/000104746997008594/"
+}
+]
+},
+{
+"year": 1998,
+"memos": [
+{
+"id": "F19981231",
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 1998",
+"date": "1998-12-31",
+"words": 529,
+"src": "https://www.sec.gov/Archives/edgar/data/1015712/000104746998045590/"
+}
+]
+},
+{
+"year": 1999,
+"memos": [
+{
+"id": "F19991230",
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 1999",
+"date": "1999-12-30",
+"words": 350,
+"src": "https://www.sec.gov/Archives/edgar/data/1015712/000091205799011005/"
+}
+]
+},
+{
+"year": 2000,
+"memos": [
+{
+"id": "F20001229",
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 2000",
+"date": "2000-12-29",
+"words": 252,
+"src": "https://www.sec.gov/Archives/edgar/data/1015712/000091205700055140/a2032542zn-30d.txt"
+}
+]
+},
+{
+"year": 2001,
+"memos": [
+{
+"id": "F20011228",
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 2001",
+"date": "2001-12-28",
+"words": 429,
+"src": "https://www.sec.gov/Archives/edgar/data/1015712/000092838501502953/dn30d.txt"
+}
+]
+},
+{
+"year": 2002,
+"memos": [
+{
+"id": "F20021226",
+"title": "FBR Small Cap fund, annual report manager letter, FY ended October 31, 2002",
+"date": "2002-12-26",
+"words": 442,
+"src": "https://www.sec.gov/Archives/edgar/data/1015712/000092838502003801/dn30d.htm"
+}
+]
+},
+{
+"year": 2003,
+"memos": []
+},
+{
+"year": 2004,
+"memos": []
+},
+{
+"year": 2005,
+"memos": [
+{
+"id": "F20050106",
+"title": "FBR Small Cap / Focus Fund, annual report management overview (2005 filing)",
+"date": "2005-01-06",
+"words": 482,
+"src": "https://www.sec.gov/Archives/edgar/data/1277946/000119312505002101/dncsr.htm"
+},
+{
+"id": "F20050706",
+"title": "FBR Small Cap / Focus Fund, semiannual report management overview (2005 filing)",
+"date": "2005-07-06",
+"words": 434,
+"src": "https://www.sec.gov/Archives/edgar/data/1277946/000120928605000062/e39110.htm"
+}
+]
+},
+{
+"year": 2006,
+"memos": [
+{
+"id": "F20060106",
+"title": "FBR Small Cap / Focus Fund, annual report management overview (2006 filing)",
+"date": "2006-01-06",
+"words": 600,
+"src": "https://www.sec.gov/Archives/edgar/data/1277946/000120928606000005/e43622.htm"
+},
+{
+"id": "F20060705",
+"title": "FBR Small Cap / Focus Fund, semiannual report management overview (2006 filing)",
+"date": "2006-07-05",
+"words": 404,
+"src": "https://www.sec.gov/Archives/edgar/data/1277946/000120928606000177/e49346.htm"
+}
+]
+},
+{
+"year": 2007,
+"memos": [
+{
+"id": "F20070105",
+"title": "FBR Small Cap / Focus Fund, annual report management overview (2007 filing)",
+"date": "2007-01-05",
+"words": 657,
+"src": "https://www.sec.gov/Archives/edgar/data/1277946/000120928607000006/e53012.htm"
+},
+{
+"id": "F20070706",
+"title": "FBR Small Cap / Focus Fund, semiannual report management overview (2007 filing)",
+"date": "2007-07-06",
+"words": 360,
+"src": "https://www.sec.gov/Archives/edgar/data/1277946/000120928607000184/e56349.htm"
+}
+]
+},
+{
+"year": 2008,
+"memos": [
+{
+"id": "F20080103",
+"title": "FBR Small Cap / Focus Fund, annual report management overview (2008 filing)",
+"date": "2008-01-03",
+"words": 619,
+"src": "https://www.sec.gov/Archives/edgar/data/1277946/000120928608000007/e60681.htm"
+},
+{
+"id": "F20080701",
+"title": "FBR Small Cap / Focus Fund, semiannual report management overview (2008 filing)",
+"date": "2008-07-01",
+"words": 844,
+"src": "https://www.sec.gov/Archives/edgar/data/1277946/000120928608000189/e63773.htm"
+}
+]
+},
+{
+"year": 2009,
+"memos": [
+{
+"id": "F20090107",
+"title": "FBR Small Cap / Focus Fund, annual report management overview (2009 filing)",
+"date": "2009-01-07",
+"words": 1110,
+"src": "https://www.sec.gov/Archives/edgar/data/1277946/000120928609000006/e68047.htm"
+},
+{
+"id": "F20090708",
+"title": "FBR Small Cap / Focus Fund, semiannual report management overview (2009 filing)",
+"date": "2009-07-08",
+"words": 602,
+"src": "https://www.sec.gov/Archives/edgar/data/1277946/000120928609000404/e70427.htm"
+}
+]
+},
+{
+"year": 2010,
+"memos": [
+{
+"id": "Q20100630",
+"title": "Quarterly commentary, Second quarter 2010",
+"date": "2010-06-30",
+"words": 265,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20100930",
+"title": "Quarterly commentary, Third quarter 2010",
+"date": "2010-09-30",
+"words": 346,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20101231",
+"title": "Quarterly commentary, Fourth quarter 2010",
+"date": "2010-12-31",
+"words": 321,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+}
+]
+},
+{
+"year": 2011,
+"memos": [
+{
+"id": "Q20110331",
+"title": "Quarterly commentary, First quarter 2011",
+"date": "2011-03-31",
+"words": 482,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20110630",
+"title": "Quarterly commentary, Second quarter 2011",
+"date": "2011-06-30",
+"words": 711,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "L20110930",
+"title": "Annual letter to shareholders, September 2011",
+"date": "2011-09-30",
+"words": 1248,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20110930",
+"title": "Quarterly commentary, Third quarter 2011",
+"date": "2011-09-30",
+"words": 678,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20111231",
+"title": "Quarterly commentary, Fourth quarter 2011",
+"date": "2011-12-31",
+"words": 385,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+}
+]
+},
+{
+"year": 2012,
+"memos": [
+{
+"id": "Q20120331",
+"title": "Quarterly commentary, First quarter 2012",
+"date": "2012-03-31",
+"words": 247,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20120630",
+"title": "Quarterly commentary, Second quarter 2012",
+"date": "2012-06-30",
+"words": 351,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20120930",
+"title": "Quarterly commentary, Third quarter 2012",
+"date": "2012-09-30",
+"words": 253,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20121231",
+"title": "Quarterly commentary, Fourth quarter 2012",
+"date": "2012-12-31",
+"words": 323,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+}
+]
+},
+{
+"year": 2013,
+"memos": [
+{
+"id": "Q20130331",
+"title": "Quarterly commentary, First quarter 2013",
+"date": "2013-03-31",
+"words": 379,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20130630",
+"title": "Quarterly commentary, Second quarter 2013",
+"date": "2013-06-30",
+"words": 226,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20130930",
+"title": "Quarterly commentary, Third quarter 2013",
+"date": "2013-09-30",
+"words": 226,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20131231",
+"title": "Quarterly commentary, Fourth quarter 2013",
+"date": "2013-12-31",
+"words": 333,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+}
+]
+},
+{
+"year": 2014,
+"memos": [
+{
+"id": "Q20140331",
+"title": "Quarterly commentary, First quarter 2014",
+"date": "2014-03-31",
+"words": 349,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20140630",
+"title": "Quarterly commentary, Second quarter 2014",
+"date": "2014-06-30",
+"words": 176,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "L20140930",
+"title": "Annual letter to shareholders, September 2014",
+"date": "2014-09-30",
+"words": 619,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20140930",
+"title": "Quarterly commentary, Third quarter 2014",
+"date": "2014-09-30",
+"words": 198,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20141231",
+"title": "Quarterly commentary, Fourth quarter 2014",
+"date": "2014-12-31",
+"words": 232,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+}
+]
+},
+{
+"year": 2015,
+"memos": [
+{
+"id": "L20150331",
+"title": "Semi-Annual letter to shareholders, March 2015",
+"date": "2015-03-31",
+"words": 661,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20150331",
+"title": "Quarterly commentary, First quarter 2015",
+"date": "2015-03-31",
+"words": 311,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20150630",
+"title": "Quarterly commentary, Second quarter 2015",
+"date": "2015-06-30",
+"words": 320,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "L20150930",
+"title": "Annual letter to shareholders, September 2015",
+"date": "2015-09-30",
+"words": 708,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20150930",
+"title": "Quarterly commentary, Third quarter 2015",
+"date": "2015-09-30",
+"words": 328,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20151231",
+"title": "Quarterly commentary, Fourth quarter 2015",
+"date": "2015-12-31",
+"words": 271,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+}
+]
+},
+{
+"year": 2016,
+"memos": [
+{
+"id": "L20160331",
+"title": "Semi-Annual letter to shareholders, March 2016",
+"date": "2016-03-31",
+"words": 1043,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20160331",
+"title": "Quarterly commentary, First quarter 2016",
+"date": "2016-03-31",
+"words": 208,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20160630",
+"title": "Quarterly commentary, Second quarter 2016",
+"date": "2016-06-30",
+"words": 208,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "L20160930",
+"title": "Annual letter to shareholders, September 2016",
+"date": "2016-09-30",
+"words": 869,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20160930",
+"title": "Quarterly commentary, Third quarter 2016",
+"date": "2016-09-30",
+"words": 232,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20161231",
+"title": "Quarterly commentary, Fourth quarter 2016",
+"date": "2016-12-31",
+"words": 291,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+}
+]
+},
+{
+"year": 2017,
+"memos": [
+{
+"id": "L20170331",
+"title": "Semi-Annual letter to shareholders, March 2017",
+"date": "2017-03-31",
+"words": 685,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20170331",
+"title": "Quarterly commentary, First quarter 2017",
+"date": "2017-03-31",
+"words": 539,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20170630",
+"title": "Quarterly commentary, Second quarter 2017",
+"date": "2017-06-30",
+"words": 684,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "L20170930",
+"title": "Annual letter to shareholders, September 2017",
+"date": "2017-09-30",
+"words": 846,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20170930",
+"title": "Quarterly commentary, Third quarter 2017",
+"date": "2017-09-30",
+"words": 618,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20171231",
+"title": "Quarterly commentary, Fourth quarter 2017",
+"date": "2017-12-31",
+"words": 301,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+}
+]
+},
+{
+"year": 2018,
+"memos": [
+{
+"id": "L20180331",
+"title": "Semi-Annual letter to shareholders, March 2018",
+"date": "2018-03-31",
+"words": 480,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20180331",
+"title": "Quarterly commentary, First quarter 2018",
+"date": "2018-03-31",
+"words": 441,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20180630",
+"title": "Quarterly commentary, Second quarter 2018",
+"date": "2018-06-30",
+"words": 328,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "L20180930",
+"title": "Annual letter to shareholders, September 2018",
+"date": "2018-09-30",
+"words": 664,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20180930",
+"title": "Quarterly commentary, Third quarter 2018",
+"date": "2018-09-30",
+"words": 521,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20181231",
+"title": "Quarterly commentary, Fourth quarter 2018",
+"date": "2018-12-31",
+"words": 428,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+}
+]
+},
+{
+"year": 2019,
+"memos": [
+{
+"id": "L20190331",
+"title": "Semi-Annual letter to shareholders, March 2019",
+"date": "2019-03-31",
+"words": 513,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20190331",
+"title": "Quarterly commentary, First quarter 2019",
+"date": "2019-03-31",
+"words": 493,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20190630",
+"title": "Quarterly commentary, Second quarter 2019",
+"date": "2019-06-30",
+"words": 326,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "L20190930",
+"title": "Annual letter to shareholders, September 2019",
+"date": "2019-09-30",
+"words": 623,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20190930",
+"title": "Quarterly commentary, Third quarter 2019",
+"date": "2019-09-30",
+"words": 291,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20191231",
+"title": "Quarterly commentary, Fourth quarter 2019",
+"date": "2019-12-31",
+"words": 294,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+}
+]
+},
+{
+"year": 2020,
+"memos": [
+{
+"id": "L20200331",
+"title": "Semi-Annual letter to shareholders, March 2020",
+"date": "2020-03-31",
+"words": 670,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+},
+{
+"id": "Q20200331",
+"title": "Quarterly commentary, First quarter 2020",
+"date": "2020-03-31",
+"words": 633,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "Q20200630",
+"title": "Quarterly commentary, Second quarter 2020",
+"date": "2020-06-30",
+"words": 721,
+"src": "https://www.akrefund.com/wp-content/uploads/2026/10/2026-09-30-Akre-Focus-Fund-Cumulation-of-Quarterly-Commentaries-Institutional-Only.pdf"
+},
+{
+"id": "L20200930",
+"title": "Annual letter to shareholders, September 2020",
+"date": "2020-09-30",
+"words": 808,
+"src": "https://www.akrefund.com/wp-content/uploads/2024/07/Akre-Focus-Fund-Cumulation-of-Letters-to-Shareholders-Institutional-Only_as-of-06.30.24.pdf"
+}
+]
+},
+{
+"year": 2021,
+"memos": [
+{
+"id": "A20210406",
+"title": "The Bottom Line of All Investing Is Rate of Return (white paper on the Akre Capital website)",
+"date": "2021-04-06",
+"words": 748,
+"src": "https://www.akrecapital.com/the-bottom-line-of-all-investing-is-rate-of-return/"
+}
+]
+}
+],
+"totals": {
+"letters": 73,
+"words": 36006,
+"first": 1988,
+"last": 2021
+},
+"themes": [
+{
+"id": "reinvest",
+"family": "stool",
+"label": "Reinvesting the profits",
+"say": "The third leg is what the business does with its earnings. A company that can put them back to work at high rates is the kind he wants to own.",
+"quotes": [
+{
+"letter": "A19880719",
+"text": "The managers reinvest the naturally occurring excess capital as well as they run the business enterprise."
+},
+{
+"letter": "F20090107",
+"text": "Even fewer businesses have the opportunity to reinvest profits back into the business and earn a high rate of return on incremental invested capital."
+},
+{
+"letter": "L20170331",
+"text": "Does it enjoy great reinvestment opportunities such that it may continue on the path of compounding the owners' capital?"
+}
+],
+"n": 29,
+"mentions": 51,
+"bits": "1111011000010001011100111000100001010011010110110010000001001100000000001",
+"era": [
+[
+6,
+7
+],
+[
+2,
+10
+],
+[
+9,
+21
+],
+[
+12,
+35
+]
+]
+},
+{
+"id": "goal",
+"family": "risk",
+"label": "The stated goal",
+"say": "The same goal appears again and again: compound capital at an above-average rate with below-average risk.",
+"quotes": [
+{
+"letter": "F20011228",
+"text": "We remain totally committed to our goal of compounding our capital at an above average rate, while incurring a level of risk compatible with that goal."
+},
+{
+"letter": "F20080103",
+"text": "Our goal remains unchanged, and that is to compound our shareholders' capital at above average rates with below average risk."
+},
+{
+"letter": "L20110930",
+"text": "At Akre Focus Fund, our explicit goal is to compound capital at an above average rate while incurring a below average risk."
+}
+],
+"n": 29,
+"mentions": 42,
+"bits": "0000111111010110000001101100110011000011000000111010010010000010010011000",
+"era": [
+[
+3,
+7
+],
+[
+6,
+10
+],
+[
+8,
+21
+],
+[
+12,
+35
+]
+]
+},
+{
+"id": "cash",
+"family": "price",
+"label": "Holding cash",
+"say": "When good businesses are not cheap, the fund holds cash and waits. He treats the cash as a tool for later.",
+"quotes": [
+{
+"letter": "F20060106",
+"text": "In recent months, we have been able to put large amounts of our cash balances to work as prices declined - sharply in a few cases."
+},
+{
+"letter": "Q20180630",
+"text": "In other words, we treat cash as true \"dry powder\" even as we rarely seek to raise it by our actions."
+},
+{
+"letter": "L20190930",
+"text": "We would also emphasize that our cash position reflects only our view on recent valuations and not our pipeline of prospective investment ideas which is as robust as ever."
+}
+],
+"n": 26,
+"mentions": 43,
+"bits": "0000000001000110011011111100000000000000000000000101000000101111111111110",
+"era": [
+[
+0,
+7
+],
+[
+3,
+10
+],
+[
+8,
+21
+],
+[
+15,
+35
+]
+]
+},
+{
+"id": "conc",
+"family": "price",
+"label": "A concentrated portfolio",
+"say": "The fund holds a small number of businesses, on purpose, and says openly that this makes the share price bumpy.",
+"quotes": [
+{
+"letter": "F19981231",
+"text": "To help accomplish our goals in this environment we have chosen to further concentrate the assets in a smaller selection of truly outstanding businesses."
+},
+{
+"letter": "F20001229",
+"text": "Our style of holding concentrated positions means that our share price will be volatile on a daily basis going forward just as it has been all year."
+},
+{
+"letter": "F20060106",
+"text": "As in years past, concentration continues to be a hallmark of our investment style."
+},
+{
+"letter": "L20150930",
+"text": "Two outcomes of this investment approach are a portfolio that is relatively concentrated in our best ideas and that tends to change slowly."
+}
+],
+"n": 26,
+"mentions": 36,
+"bits": "0111110011100100100000000000000000000000010010010111111001001101000001110",
+"era": [
+[
+5,
+7
+],
+[
+5,
+10
+],
+[
+0,
+21
+],
+[
+16,
+35
+]
+]
+},
+{
+"id": "pay",
+"family": "price",
+"label": "Not paying too much",
+"say": "A good business is not a good buy at any price. He says he will wait for a price that leaves room for error.",
+"quotes": [
+{
+"letter": "L20110930",
+"text": "Simply put, we will not pay too much in relation to the free cash the business is likely to generate."
+},
+{
+"letter": "L20180331",
+"text": "Our simple view is that we will be successful (1) if the businesses we own are successful, and (2) if we do not overpay when buying shares of these businesses."
+},
+{
+"letter": "F20080701",
+"text": "In investing, patience often means the accumulation of large cash balances as we wait to purchase \"compounding machines\" at valuations that provide a margin of safety."
+},
+{
+"letter": "F20060705",
+"text": "So, I will continue to search for those few outstanding businesses which meet the investing requirements, and buy them only when attractively priced."
+}
+],
+"n": 22,
+"mentions": 31,
+"bits": "0000011000100111011000100000110000000000000011101001100110001010000010000",
+"era": [
+[
+2,
+7
+],
+[
+4,
+10
+],
+[
+5,
+21
+],
+[
+11,
+35
+]
+]
+},
+{
+"id": "pershare",
+"family": "stool",
+"label": "Value per share",
+"say": "He measures a business by how much its value grows for each share, not by its total size or its share price.",
+"quotes": [
+{
+"letter": "F20050106",
+"text": "Each of the four had solid years building intrinsic value on a per share basis, our key metric for evaluating and monitoring securities."
+},
+{
+"letter": "A20210406",
+"text": "We have concluded that the only real way to measure the success of an investment is by identifying the real growth in economic value per unit of ownership."
+},
+{
+"letter": "Q20150930",
+"text": "We are business watchers, not market watchers, and we believe that the portfolio businesses can continue to exhibit above-average growth in economic value per share."
+}
+],
+"n": 21,
+"mentions": 52,
+"bits": "0100000100110101000000110100100010010010001100010000110000010001000000001",
+"era": [
+[
+1,
+7
+],
+[
+5,
+10
+],
+[
+6,
+21
+],
+[
+9,
+35
+]
+]
+},
+{
+"id": "compound",
+"family": "stool",
+"label": "Compounding machines",
+"say": "He calls a business that checks all three legs a compounding machine, and treats the fund's job as finding a few of them.",
+"quotes": [
+{
+"letter": "F20011228",
+"text": "And when we find these compounding machines, we do not want to pay too much for them."
+},
+{
+"letter": "F20080701",
+"text": "By only swinging at fat pitches and avoiding curveballs thrown far outside the strike zone, we attempt to compound your capital at an above average rate while incurring a below average level risk."
+},
+{
+"letter": "Q20111231",
+"text": "As patient, disciplined investors, we seek to take advantage of this volatility by purchasing what we consider potential \"compounding machines\" at reasonable valuations."
+}
+],
+"n": 20,
+"mentions": 35,
+"bits": "0101111100010111000011101000000010000000000000110010010000000010000000000",
+"era": [
+[
+5,
+7
+],
+[
+5,
+10
+],
+[
+5,
+21
+],
+[
+5,
+35
+]
+]
+},
+{
+"id": "vol",
+"family": "risk",
+"label": "Volatility as an opening",
+"say": "Price swings are not the danger to him. He says they give a patient buyer the chance to act.",
+"quotes": [
+{
+"letter": "L20110930",
+"text": "Share price volatility provides us with opportunity."
+},
+{
+"letter": "Q20100630",
+"text": "The volatility in the quarter provided us the opportunity to build new positions and add to existing positions in the fund."
+},
+{
+"letter": "Q20120630",
+"text": "As events unfold, often changing on a daily basis, volatility will likely be the hallmark of world-wide markets."
+}
+],
+"n": 20,
+"mentions": 43,
+"bits": "0010110000000000010000101010000000000010100010010001101001001101000001100",
+"era": [
+[
+3,
+7
+],
+[
+0,
+10
+],
+[
+4,
+21
+],
+[
+13,
+35
+]
+]
+},
+{
+"id": "forecast",
+"family": "know",
+"label": "No forecasts",
+"say": "He says plainly that he cannot call the market or the economy, and does not try.",
+"quotes": [
+{
+"letter": "F19981231",
+"text": "We cannot predict where we will end this year or next."
+},
+{
+"letter": "F19991230",
+"text": "We don't try to predict in which direction the markets will head."
+},
+{
+"letter": "F20070105",
+"text": "As we have shared with you in the past, we have no-clue where the market is headed, or how small-cap stocks will perform in the coming year."
+},
+{
+"letter": "Q20101231",
+"text": "We are utterly unable to predict how the market will respond to all the crosscurrents affecting our world."
+}
+],
+"n": 17,
+"mentions": 27,
+"bits": "0011000000010001010111000001000000100010000001100000000010000110000000100",
+"era": [
+[
+2,
+7
+],
+[
+2,
+10
+],
+[
+6,
+21
+],
+[
+7,
+35
+]
+]
+},
+{
+"id": "mgmt",
+"family": "stool",
+"label": "Managers who are honest and skilled",
+"say": "The second leg is the people. He wants managers who are capable, straight with owners and think like owners.",
+"quotes": [
+{
+"letter": "F20070105",
+"text": "Briefly, we look for high returns on capital businesses, run by honest, diligent and fair managers, where an opportunity exists to reinvest excess profits to continue to earn above average returns on capital."
+},
+{
+"letter": "F20090107",
+"text": "An even more select group of businesses have the aforementioned characteristics and are managed by honest, smart and shareholder oriented managers."
+},
+{
+"letter": "Q20150630",
+"text": "We believe that the best remedy for an uncertain world is a portfolio of exceptional businesses that are led by trustworthy and skilled managers."
+},
+{
+"letter": "L20170331",
+"text": "Is it managed by people who are capable and honest?"
+}
+],
+"n": 15,
+"mentions": 22,
+"bits": "0011000000010001011100000000100000010000111000000010100010000000000000000",
+"era": [
+[
+2,
+7
+],
+[
+2,
+10
+],
+[
+5,
+21
+],
+[
+6,
+35
+]
+]
+},
+{
+"id": "patience",
+"family": "price",
+"label": "Patience and low turnover",
+"say": "He plans to hold for years and trade little.",
+"quotes": [
+{
+"letter": "F19981231",
+"text": "While periods of short-term market volatility cannot be avoided, our long-term commitment to our investment discipline remains unchanged."
+},
+{
+"letter": "L20170331",
+"text": "Our record of modest turnover reflects well on our long-term focus and diligence in identifying business prospects for our concentrated portfolio."
+}
+],
+"n": 15,
+"mentions": 21,
+"bits": "0110000000000011000000001000000000001000011010010110000000010001000001000",
+"era": [
+[
+2,
+7
+],
+[
+2,
+10
+],
+[
+2,
+21
+],
+[
+9,
+35
+]
+]
+},
+{
+"id": "ownmoney",
+"family": "person",
+"label": "His own money alongside yours",
+"say": "He says again and again that his family and the firm invest alongside shareholders.",
+"quotes": [
+{
+"letter": "F19991230",
+"text": "Our goal is to remain flexible in our outlook, focused on quality businesses and remain dedicated with our own money as well as yours to achieve a solid, tax-efficient return on our capital."
+},
+{
+"letter": "F20060106",
+"text": "Members of my family, including me, have substantially increased our investments in the Fund recently."
+},
+{
+"letter": "Q20121231",
+"text": "Know that we treat each dollar as if it were our own, striving to achieve an above-average return while seeking to incur a below-average level of risk."
+}
+],
+"n": 14,
+"mentions": 25,
+"bits": "0001000001000000000000000000111111101101100000000000000000010000000000000",
+"era": [
+[
+1,
+7
+],
+[
+1,
+10
+],
+[
+9,
+21
+],
+[
+3,
+35
+]
+]
+},
+{
+"id": "stool",
+"family": "stool",
+"label": "The three-legged stool",
+"say": "He explains his method as a stool with three legs: the business, the people running it, and what they can do with the cash. If one leg is missing, he says, it does not stand.",
+"quotes": [
+{
+"letter": "F19971223",
+"text": "I will use the analogy of an old fashioned milking stool, the kind that has only three legs, to explain our \"Growth/ Value\" moniker."
+},
+{
+"letter": "Q20111231",
+"text": "The three legs of the stool refer to the business, people, and reinvestment opportunities that exist in individual companies."
+},
+{
+"letter": "Q20121231",
+"text": "All of our internal conversations lead us back to the allure of the \"three-legged stool\" with which you are familiar."
+},
+{
+"letter": "L20160930",
+"text": "If that \"risk management\" approach sounds like the \"three-legged stool\" process by which we select our investments, that is because they are one and the same."
+}
+],
+"n": 13,
+"mentions": 22,
+"bits": "0100000000000000000000111000100000010000010110010110100000000000000000000",
+"era": [
+[
+1,
+7
+],
+[
+0,
+10
+],
+[
+5,
+21
+],
+[
+7,
+35
+]
+]
+},
+{
+"id": "crisis",
+"family": "world",
+"label": "Crises and downturns",
+"say": "The 2008 crisis and the 2020 pandemic are the two events he writes about most directly.",
+"quotes": [
+{
+"letter": "L20170331",
+"text": "With 20/20 hindsight, we observe that our country's emergence from the financial crisis has been a good time to invest."
+},
+{
+"letter": "L20200930",
+"text": "We wrote in March, as the COVID and related economic crisis was unfolding, that your behavior, especially during tough times, is a critical factor in the Fund's outcomes."
+}
+],
+"n": 12,
+"mentions": 21,
+"bits": "0000000000000001100010000010010000000010000010000010000000000100000001110",
+"era": [
+[
+0,
+7
+],
+[
+2,
+10
+],
+[
+3,
+21
+],
+[
+7,
+35
+]
+]
+},
+{
+"id": "roc",
+"family": "stool",
+"label": "High returns on capital",
+"say": "A high return on the money a business uses is his main sign that something special is going on.",
+"quotes": [
+{
+"letter": "A19880719",
+"text": "These businesses are ultimately identified by their extremely high returns on assets and capital."
+},
+{
+"letter": "L20110930",
+"text": "Higher than average returns on capital most often indicate that something unusual and special is going on in the business."
+},
+{
+"letter": "F20090107",
+"text": "Our experience reinforces the fact that it is these moats which enable the businesses to earn higher returns on capital than average."
+}
+],
+"n": 11,
+"mentions": 15,
+"bits": "1010000000010001011000100000000001000000010000000010100000000000000000000",
+"era": [
+[
+2,
+7
+],
+[
+2,
+10
+],
+[
+4,
+21
+],
+[
+3,
+35
+]
+]
+},
+{
+"id": "mistakes",
+"family": "person",
+"label": "Owning up to misses",
+"say": "He is open about being disappointed, and about what he did not see coming in 2008.",
+"quotes": [
+{
+"letter": "F19981231",
+"text": "Although we are disappointed that the fund is down this year, our investment process has helped us accomplish this objective on a longer-term basis."
+},
+{
+"letter": "F20090107",
+"text": "We admittedly did not appreciate how a large asset and credit bubble could affect businesses seemingly unrelated to the proximate causes of the bubbles."
+},
+{
+"letter": "F20090107",
+"text": "In some cases, we believe we got the business analysis right and the macroeconomic analysis wrong."
+}
+],
+"n": 11,
+"mentions": 13,
+"bits": "1010000000010011100010000000000000000000010000010010000000100000000000000",
+"era": [
+[
+2,
+7
+],
+[
+4,
+10
+],
+[
+1,
+21
+],
+[
+4,
+35
+]
+]
+},
+{
+"id": "risk",
+"family": "risk",
+"label": "Risk is permanent loss",
+"say": "He defines risk as losing capital for good, not as a price that moves up and down.",
+"quotes": [
+{
+"letter": "L20110930",
+"text": "When we speak of risk we are thinking about exposure to permanent loss of capital."
+},
+{
+"letter": "L20110930",
+"text": "When we speak of risk, we are not speaking of share price volatility."
+},
+{
+"letter": "L20160930",
+"text": "That also means our sense of \"below-average risk\" is largely subjective, a matter of judgment."
+}
+],
+"n": 10,
+"mentions": 17,
+"bits": "0000000000000100000000111000110000000010000000010010010000000000000000000",
+"era": [
+[
+0,
+7
+],
+[
+1,
+10
+],
+[
+5,
+21
+],
+[
+4,
+35
+]
+]
+},
+{
+"id": "opp",
+"family": "risk",
+"label": "Buying when others sell",
+"say": "He describes falling prices as a time to add to the businesses he already likes.",
+"quotes": [
+{
+"letter": "Q20140930",
+"text": "We actually welcome the current disruption in the market, as it presents us with an opportunity to add to our investments in several of our favorite holdings at more favorable valuations."
+},
+{
+"letter": "L20170930",
+"text": "In other words, great businesses are rare and so are the opportunities to purchase them advantageously."
+},
+{
+"letter": "L20190930",
+"text": "In short, we have not identified opportunities to buy - not if above-average returns are the priority - so we have not been buying."
+}
+],
+"n": 9,
+"mentions": 11,
+"bits": "1000000000000000000001000000000000001000000010000000010000000011010010000",
+"era": [
+[
+1,
+7
+],
+[
+0,
+10
+],
+[
+2,
+21
+],
+[
+6,
+35
+]
+]
+},
+{
+"id": "buffett",
+"family": "person",
+"label": "Buffett, Berkshire and Graham",
+"say": "The writer he names as his main influence is Warren Buffett, and he says he has owned Berkshire Hathaway since 1977.",
+"quotes": [
+{
+"letter": "A19880719",
+"text": "Over the years, I have been most significantly influenced by the writings of Warren Buffet."
+},
+{
+"letter": "A19880719",
+"text": "Warren was a student of Ben Graham at Columbia where he learned the important balance sheet value method of investing."
+},
+{
+"letter": "A19880719",
+"text": "I am in the Buffett \"camp\" and accordingly try to find companies that fit these criteria."
+}
+],
+"n": 9,
+"mentions": 25,
+"bits": "1000000000000011001000000000000000000000000000000000010000001001000000101",
+"era": [
+[
+1,
+7
+],
+[
+2,
+10
+],
+[
+1,
+21
+],
+[
+5,
+35
+]
+]
+},
+{
+"id": "moat",
+"family": "stool",
+"label": "A durable edge in the business",
+"say": "The first leg is the business itself. He looks for a lasting advantage that lets it keep earning well.",
+"quotes": [
+{
+"letter": "F19971223",
+"text": "The bottom line purpose of this guideline is to identify businesses, which have some inherent competitive advantage, and accordingly earn much higher rates of return on our owners' capital than businesses in general."
+},
+{
+"letter": "F20090107",
+"text": "Few businesses possess an \"economic moat\" formed by enduring competitive advantages."
+},
+{
+"letter": "Q20110630",
+"text": "And always, but increasingly so, we are on the lookout for businesses with superior pricing power that will be well positioned to maintain and grow \"real\" value in coming years."
+}
+],
+"n": 8,
+"mentions": 14,
+"bits": "0100000000000001000001010010000000010000010000000000000000000010000000000",
+"era": [
+[
+1,
+7
+],
+[
+1,
+10
+],
+[
+4,
+21
+],
+[
+2,
+35
+]
+]
+},
+{
+"id": "shortterm",
+"family": "know",
+"label": "Short-term noise",
+"say": "He sets short-term results and trading against the long view.",
+"quotes": [
+{
+"letter": "F20060106",
+"text": "We have no way of knowing whether the current shareholders are truly investing for the long-term (as we are!), or perhaps are just speculating on \"what's hot, and what's not\"."
+},
+{
+"letter": "Q20140930",
+"text": "This is thoroughly consistent with our long-term outlook as investors rather than speculators of stock prices."
+}
+],
+"n": 8,
+"mentions": 8,
+"bits": "0000000001000110000000000000000000001010000000000100100000100000000000000",
+"era": [
+[
+0,
+7
+],
+[
+3,
+10
+],
+[
+1,
+21
+],
+[
+4,
+35
+]
+]
+},
+{
+"id": "rates",
+"family": "world",
+"label": "Interest rates and inflation",
+"say": "Rates and prices come up as background he watches, not as a basis for a call.",
+"quotes": [
+{
+"letter": "Q20160630",
+"text": "The one area that affects us all in our quest for investment returns is the persistently low level of interest rates."
+},
+{
+"letter": "Q20100930",
+"text": "Will we encounter further deflation as interest rates go to zero, as the FED maneuvers to stimulate growth through quantitative easing?"
+}
+],
+"n": 8,
+"mentions": 13,
+"bits": "0000000000000000101000000010000000000000000010100001000000010000000000010",
+"era": [
+[
+0,
+7
+],
+[
+1,
+10
+],
+[
+2,
+21
+],
+[
+5,
+35
+]
+]
+}
+]
+}

@@ -1,0 +1,203 @@
+{
+ "slug": "akre-letters",
+ "person": "Chuck Akre",
+ "doc": [
+  "document",
+  "documents"
+ ],
+ "cite": "title",
+ "corpus": "~/marketmoods-studies/akre-letters",
+ "min": 1,
+ "skip": [],
+ "eras": [
+  [
+   "1988–2002",
+   1988,
+   2003
+  ],
+  [
+   "2005–09",
+   2003,
+   2010
+  ],
+  [
+   "2010–14",
+   2010,
+   2015
+  ],
+  [
+   "2015–21",
+   2015,
+   2022
+  ]
+ ],
+ "kicker": "A visual guide to the letters",
+ "title": "What Chuck Akre kept coming back to",
+ "byline": "to his fund shareholders",
+ "hero": "Chuck Akre has written to the investors in his funds since 1988. This is a small body of writing: {N} documents and about 36,000 words. About half of them are co-signed with his partners. Those are John Neff, Chris Cerrone (on five of them) and a partner called only Tom. The rest he signed alone, or, for the older FBR fund pieces, they carry his name as portfolio manager but no signature. Letters signed only by the firm, or by others, were left out. We marked which ideas each document returns to.",
+ "source_url": "https://www.akrefund.com/documents-and-forms/",
+ "source_btn": "Read the commentaries at Akre Focus Fund",
+ "thesis": "He says almost nothing about where markets will go. He writes about what a good business looks like, what to pay for it, and how long to hold it.",
+ "lede": "In every period he comes back to the business, the people running it, and what they do with the cash. He names the three-legged stool itself in only {n:stool} of {N} documents.",
+ "tiles": [
+  [
+   "{N}",
+   "Documents read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, a small body of writing"
+  ],
+  [
+   "{n:stool} of {N}",
+   "Documents that name the three-legged stool"
+  ],
+  [
+   "{n:cash} of {N}",
+   "Documents that discuss holding cash"
+  ],
+  [
+   "{n:buffett} of {N}",
+   "Documents that mention Buffett, Berkshire or Graham"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The quarterly notes are short, about 300 words each, and the 1988 to 2009 pieces are few. An idea has less room to appear in a short document, so compare periods with that in mind.",
+ "vs": {
+  "title": "What the crowd does, and what he writes instead",
+  "explain": "A good part of what he writes is the opposite of common habits.",
+  "left": "What the crowd does",
+  "right": "What he writes",
+  "rows": [
+   [
+    "Pays up for a good story.",
+    "pay:0"
+   ],
+   [
+    "Tries to call the market.",
+    "forecast:2"
+   ],
+   [
+    "Treats price swings as the risk.",
+    "risk:1"
+   ],
+   [
+    "Spreads money across many names.",
+    "conc:1"
+   ]
+  ],
+  "take": "{q:risk:0}"
+ },
+ "rules": {
+  "title": "Five things he rules out",
+  "items": [
+   [
+    "Paying too much for a good business",
+    "pay:0"
+   ],
+   [
+    "Forecasting the market",
+    "forecast:2"
+   ],
+   [
+    "Mistaking price swings for risk",
+    "risk:1"
+   ],
+   [
+    "Spreading thin for its own sake",
+    "conc:0"
+   ],
+   [
+    "Trading on short-term noise",
+    "shortterm:1"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the writing",
+  "explain": "These are fund letters, so little is personal. What does show is who influenced him, that he puts his own money in, and where he says he missed.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the writing adds up to",
+  "explain": "Sorted by how each idea behaves across the {N} documents.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "The business, the people and the reinvestment of profits",
+     "Compounding capital at an above-average rate with below-average risk",
+     "Not paying too much",
+     "No forecasts"
+    ]
+   },
+   {
+    "title": "Louder in later years",
+    "items": [
+     "Holding cash while waiting for prices",
+     "Volatility seen as an opening to buy",
+     "Crises and downturns, in 2008 and 2020"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Early documents are by him alone; from late 2014 most are co-signed with partners",
+     "The 2010 to 2014 quarterly notes say little about concentration, which the earlier and later pieces discuss often"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:goal:1}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows a pattern. The letters and commentaries are where the reasoning lives, and the fund publishes them.",
+  "buttons": [
+   [
+    "Documents at Akre Focus Fund",
+    "https://www.akrefund.com/documents-and-forms/"
+   ],
+   [
+    "The firm's white papers",
+    "https://www.akrecapital.com/our-thinking/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} documents, {first} to {last}, about {wordsk},000 words after boilerplate was removed. They are 14 semi-annual and annual letters to shareholders (2011 and 2014 to 2020), 41 quarterly commentaries (2010 to 2020), 16 manager sections from the FBR funds' reports filed with the SEC (1997 to 2009), and two pieces from the Akre Capital website (a 1988 letter and a white paper)."
+  ],
+  [
+   "Who signed.",
+   "36 documents are signed \"Chuck Akre\" alone. 37 are co-signed: 26 by \"Chuck, Tom and John\", 5 by \"Chuck, John and Chris\", 4 by \"Chuck and John\" and 2 by \"Chuck, John and Tom\". John is John Neff, now the firm's chief executive and chief investment officer, and Chris is Chris Cerrone. Tom is named only as Tom. The 16 FBR sections carry his name as portfolio manager but have no signature, and we counted them as his."
+  ],
+  [
+   "What was left out.",
+   "Letters signed only \"Akre Capital Management, LLC\" or not signed at all (2010 to 2014), letters and commentaries signed by others (from 2021, after his name drops off), press interviews, and conference talks, which were not available to us. His 1988 letter had a later epilogue, which we cut."
+  ],
+  [
+   "Dates and texts.",
+   "Letters are dated to the end of the month printed on them, quarterly notes to the quarter end, FBR sections to their SEC filing date. Texts come from the firm's published PDFs and from SEC EDGAR, converted to plain text by machine; holdings tables and legal notices were stripped."
+  ]
+ ],
+ "affiliation": "Chuck Akre or Akre Capital Management",
+ "owner": "the letters and commentaries are © Akre Capital Management, LLC; the FBR sections are public SEC filings",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Chuck Akre Kept Coming Back To",
+  "subtitle": "The ideas that recur across 73 letters and commentaries, 1988 to 2021",
+  "summary": "A small body of fund letters, about half co-signed with his partners, read for the ideas they return to: the three-legged stool, the price paid and patience.",
+  "facts": [
+   "73 documents, 1988 to 2021",
+   "22 ideas",
+   "67 checked quotations"
+  ]
+ }
+}

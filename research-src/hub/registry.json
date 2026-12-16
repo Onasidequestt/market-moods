@@ -540,6 +540,22 @@
         "148 checked quotations"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "id": "akre-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "akre-letters.html",
+      "title": "What Chuck Akre Kept Coming Back To",
+      "subtitle": "The ideas that recur across 73 letters and commentaries, 1988 to 2021",
+      "summary": "A small body of fund letters, about half co-signed with his partners, read for the ideas they return to: the three-legged stool, the price paid and patience.",
+      "facts": [
+        "73 documents, 1988 to 2021",
+        "22 ideas",
+        "67 checked quotations"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }
