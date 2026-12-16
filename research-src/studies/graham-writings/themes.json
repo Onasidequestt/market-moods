@@ -1,0 +1,787 @@
+{
+ "families": [
+  {
+   "id": "val",
+   "label": "Price, value and earnings",
+   "color": "--c-right"
+  },
+  {
+   "id": "mkt",
+   "label": "The market and its moods",
+   "color": "--c-ride"
+  },
+  {
+   "id": "how",
+   "label": "How he would invest",
+   "color": "--c-size"
+  },
+  {
+   "id": "ana",
+   "label": "Analysts and their craft",
+   "color": "--c-stk"
+  },
+  {
+   "id": "own",
+   "label": "Owners and management",
+   "color": "--c-cut"
+  },
+  {
+   "id": "world",
+   "label": "The wider world",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the talks and letters",
+   "color": "--c-feel"
+  }
+ ],
+ "themes": [
+  {
+   "id": "marginsafety",
+   "family": "val",
+   "label": "Margin of safety",
+   "rx": "margins? of safety",
+   "say": "He names the margin of safety as part of the heart of true investment. It appears rarely in these texts, so the count is small.",
+   "quotes": [
+    {
+     "letter": "L19461101",
+     "text": "We find from experience, though, that where the past margin of safety that you demand for your security is high enough, in practically every such case the future will measure one."
+    },
+    {
+     "letter": "R19740915",
+     "text": "In my own thinking the concept of value, along with that of margin of safety, has always lain at the heart of true investment, while price expectations have been at the center of speculation."
+    },
+    {
+     "letter": "R19740915",
+     "text": "Its particular purpose in bond analysis is to determine whether the enterprise has a fair value so comfortably in excess of its debt as to provide an adequate margin of safety."
+    }
+   ]
+  },
+  {
+   "id": "pricevalue",
+   "family": "val",
+   "label": "Price against value",
+   "rx": "intrinsic value|underlying value|\\b(un|over)valued|(below|under|less than) (its |their )?(intrinsic |true |real )?(value|worth)\\b|worth (more|less) than (the |its |their )?(price|market)",
+   "say": "Price and value are different things. He looks for stocks selling below what the business is worth, and asks whether the whole market is above or below that.",
+   "quotes": [
+    {
+     "letter": "C19760901",
+     "text": "It consists of buying groups of stocks at less than their current or intrinsic value as indicated by one or more simple criteria."
+    },
+    {
+     "letter": "T19550303",
+     "text": "We have emphasized the purchase of securities selling under intrinsic value, and have gone to what is generally known as a special situation."
+    },
+    {
+     "letter": "T19550303",
+     "text": "With regard to the present level of stock prices, common stocks look high and are high, but they are not as high as they look."
+    }
+   ]
+  },
+  {
+   "id": "netcurrent",
+   "family": "val",
+   "label": "Net current assets and liquidating value",
+   "rx": "net[- ]current[- ]assets?|net quick assets?|liquidating value|quick assets|net-net|cash assets?|working-capital value",
+   "say": "Stocks that sell for less than the company's net quick or net current assets. This is his 1932 argument and his 1976 first method.",
+   "quotes": [
+    {
+     "letter": "C19760901",
+     "text": "My first, more limited, technique confines itself to the purchase of common stocks at less than their working-capital value, or net-current-asset value, giving no weight to the plant and other fixed assets, and deducting all liabilities in full from the current assets."
+    },
+    {
+     "letter": "F19320601",
+     "text": "And more significant still is the fact that an amazingly large percentage of all industrial companies are selling for less than their quick assets alone--leaving out their plant and other fixed assets entirely."
+    },
+    {
+     "letter": "F19320601",
+     "text": "This means that a great number of American businesses are quoted in liquidating value; that in the best recent judgment of Wall Street, these businesses are worth more dead than alive."
+    }
+   ]
+  },
+  {
+   "id": "bookvalue",
+   "family": "val",
+   "label": "Book value and asset value",
+   "rx": "book values?|asset values?",
+   "say": "What a company owns, as against what it earns. He warns against both extremes.",
+   "quotes": [
+    {
+     "letter": "F19320601",
+     "text": "It is undoubtedly true that the old-time investor laid too much stress upon book values and too little upon what the property could earn."
+    },
+    {
+     "letter": "F19320601",
+     "text": "A third reason that stocks now sell below their liquid asset value is the fear of future operating losses."
+    },
+    {
+     "letter": "C19760901",
+     "text": "You can use others--such as a current dividend return above seven per cent or book value more than 120 percent of price, etc."
+    }
+   ]
+  },
+  {
+   "id": "earningpower",
+   "family": "val",
+   "label": "Earning power and normal earnings",
+   "rx": "earning power|earnings power|normal (current )?earnings|average earnings|earnings record|capitaliz\\w+ (the )?(average |past |normal )?earnings",
+   "say": "What a business can earn in a normal year, rather than in its latest year or its best one.",
+   "quotes": [
+    {
+     "letter": "F19320601",
+     "text": "But since value has come to be associated exclusively with earning power, the stockholder no longer pays any attention to what his company owns--not even its money in the bank."
+    },
+    {
+     "letter": "F19320601",
+     "text": "It was a salutary step to ignore the figures at which the plants were carried on the books, unless they showed a commensurate earning power."
+    },
+    {
+     "letter": "J19740901",
+     "text": "This in turn would suggest a currently justified multiplier of, say, nine for the normal current earnings of the Dow."
+    }
+   ]
+  },
+  {
+   "id": "multiple",
+   "family": "val",
+   "label": "The price-earnings multiple",
+   "rx": "price-earnings|times (the )?(reported |latest |current |normal )?earnings|P-E ratio|earnings-to-price|earnings multiple|multipliers?",
+   "say": "How many times earnings he will pay, and how that limit is set.",
+   "quotes": [
+    {
+     "letter": "C19760901",
+     "text": "The criterion I prefer is seven times the reported earnings for the past 12 months."
+    },
+    {
+     "letter": "J19740901",
+     "text": "In that year the Dow sold as low as 165 or seven times earnings, while AAA bonds returned only 2.82 per cent."
+    },
+    {
+     "letter": "H19760306",
+     "text": "So typically my buying point would be double the current AAA interest rate with a maximum multiplier between 10 and 7."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "val",
+   "label": "Bond yields and interest rates",
+   "rx": "AAA bonds?|bond yields?|high-grade bonds?|interest rates?",
+   "say": "His rule links the multiple to what high-grade bonds yield: stocks should return about twice the bond rate.",
+   "quotes": [
+    {
+     "letter": "H19760306",
+     "text": "Basically, I want to double the interest rate in terms of earnings return."
+    },
+    {
+     "letter": "J19740901",
+     "text": "It seems logical to me that the earning/price ratio of stocks generally should bear a relationship to bond-interest rates."
+    },
+    {
+     "letter": "M19760920",
+     "text": "Just double the bond yield and divide the result into 100."
+    }
+   ]
+  },
+  {
+   "id": "dividends",
+   "family": "val",
+   "label": "Dividends and what they say",
+   "rx": "dividend (policy|payments?|record|rate|return|yield|payout)|payout",
+   "say": "Dividends and dividend policy as a clue to market prices.",
+   "quotes": [
+    {
+     "letter": "L19461015",
+     "text": "A question that we shall have to consider from time to time in the future is how valid is the dividend rate as a determinant of proper market prices."
+    },
+    {
+     "letter": "L19461015",
+     "text": "I have also had occasion recently to see rather startling evidence of the effect of dividend policy on prices in a number of the insurance companies."
+    }
+   ]
+  },
+  {
+   "id": "fluctuation",
+   "family": "mkt",
+   "label": "Prices swing past value",
+   "rx": "fluctuat\\w+|irrational|excessive (optimism|pessimism|apprehension)|market quotations?",
+   "say": "Stock prices swing too far in both directions. The investor can use that, not follow it.",
+   "quotes": [
+    {
+     "letter": "C19760901",
+     "text": "However, most of the time common stocks are subject to irrational and excessive price fluctuations in both directions, as the consequence of the ingrained tendency of most people to speculate or gamble--i.e., to give way to hope, fear and greed."
+    },
+    {
+     "letter": "F19320701",
+     "text": "Needless to say, managements are not responsible for market fluctuations, but they should take cognizance of excessively high or unduly low price levels for the shares."
+    },
+    {
+     "letter": "C19760901",
+     "text": "At bottom it is a technique by which true investors can exploit the recurrent excessive optimism and excessive apprehension of the speculative public."
+    }
+   ]
+  },
+  {
+   "id": "mood",
+   "family": "mkt",
+   "label": "Hope, fear and greed",
+   "rx": "hope,? fear|optimism|pessimism|psycholog\\w+|sentiment|enchantment|euphoria|speculative public|the crowd|\\bgreed\\b",
+   "say": "Hope, fear, greed and sentiment as the cause of the swings.",
+   "quotes": [
+    {
+     "letter": "H19760306",
+     "text": "I think this business of greed-the excessive hopes and fears and so on-will be with us as long as there will be people."
+    },
+    {
+     "letter": "H19760306",
+     "text": "The present optimism is going to be overdone, and the next pessimism will be overdone, and you are back on the Ferris Wheel-whatever you want to call it--Seesaw, Merry-Go-Round."
+    },
+    {
+     "letter": "T19550303",
+     "text": "With respect to the causes of the rise in the market since September 1953, my statement indicates I would emphasize very much the change in investment and speculative sentiment, more than any change in basic economic factors."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "mkt",
+   "label": "Nobody can forecast the market",
+   "rx": "(forecast|predict|foretell)\\w*|crystal ball|no (sound )?basis for believing",
+   "say": "He says nobody can reliably forecast the market, and that includes him.",
+   "quotes": [
+    {
+     "letter": "H19760306",
+     "text": "To me, that is not a very encouraging conclusion because if I have noticed anything over these 60 years on Wall Street, it is that people do not succeed in forecasting what's going to happen to the stock market."
+    },
+    {
+     "letter": "L19470221",
+     "text": "But I think you must agree with me that there is no sound basis for believing that anyone can be constantly right in forecasting the stock market."
+    },
+    {
+     "letter": "M19760920",
+     "text": "I have no particular confidence in my powers-or anyone else's to predict what will happen with the market, but I do know that if the price level is dangerously high, chances are you will get a serious correction."
+    }
+   ]
+  },
+  {
+   "id": "invspec",
+   "family": "mkt",
+   "label": "Investment against speculation",
+   "rx": "investment and speculation|speculation and investment|investors? (and|or) speculators?|speculator or (an )?investor|speculative (element|characteristic|operation|issues?|buying)|investment operation",
+   "say": "The line between investment and speculation, and how an operation falls on one side or the other.",
+   "quotes": [
+    {
+     "letter": "L19470221",
+     "text": "Speculative operations are all concerned with changes in price."
+    },
+    {
+     "letter": "L19470221",
+     "text": "The first is that speculative elements are of some importance in nearly all the work of the security analyst, and of considerable importance in part of his work; and that the over-all weight and significance of speculation has been growing over the past thirty years."
+    }
+   ]
+  },
+  {
+   "id": "margin",
+   "family": "mkt",
+   "label": "Buying on margin",
+   "rx": "on margin|margin (requirement|trading|account|purchase)s?",
+   "say": "Buying shares with borrowed money, which he treats as costly for most people and a thing regulators may limit.",
+   "quotes": [
+    {
+     "letter": "T19550303",
+     "text": "I feel in general speculation on margin is expensive to the public; and is sound only when it is practiced by people who have a great deal of experience and a great deal of ability."
+    },
+    {
+     "letter": "S19631115",
+     "text": "These abuses would include large public participation by small people who don't know what they are doing, high borrowings on margin, the renewal of the new-issues spree and so on."
+    }
+   ]
+  },
+  {
+   "id": "crashes",
+   "family": "mkt",
+   "label": "Booms, crashes and bear markets",
+   "rx": "\\b1929\\b|the crash|\\b1932\\b|debacle|bear market|great depression|new era|bull markets?|\\bboom\\b",
+   "say": "The boom of the 1920s, the crash, the bear markets and the 1973-74 fall, used as reference points.",
+   "quotes": [
+    {
+     "letter": "F19320601",
+     "text": "It is a strange, ironical aftermath of the \"new era\" madness of 1921-1929."
+    },
+    {
+     "letter": "J19740901",
+     "text": "The Dow Jones Industrial Average (DJIA), which stood at 90 in mid-1924, advanced to 381 by September 1929, from which high estate it collapsed -- as I remember only too well -- to an ignominious low of 41 in 1932."
+    },
+    {
+     "letter": "F19320601",
+     "text": "We must recognize, therefore, that the situation existing today is not typical of all bear markets."
+    }
+   ]
+  },
+  {
+   "id": "dow",
+   "family": "mkt",
+   "label": "The Dow-Jones average as a gauge",
+   "rx": "Dow[- ]Jones|\\bDJIA\\b|the Dow\\b|Standard (&|and) Poor|central value",
+   "say": "The Dow-Jones average as a yardstick, and his own way of estimating a central value for it.",
+   "quotes": [
+    {
+     "letter": "T19550303",
+     "text": "I have found it useful to estimate the central value of the Dow-Jones industrial average by the simple method of capitalizing 10-year average earnings at twice the interest rate for high-grade bonds."
+    },
+    {
+     "letter": "L19461101",
+     "text": "As near as we are able to determine a central value for the Dow-Jones industrials, we are inclined to believe that somewhere around the present level or a little bit higher perhaps might be a central level in the future."
+    }
+   ]
+  },
+  {
+   "id": "diversify",
+   "family": "how",
+   "label": "Diversification",
+   "rx": "diversif\\w+|large number of (stocks|issues)|the more stocks you have",
+   "say": "Spreading risk across many holdings, so that a set of sensible bets adds up to something safe.",
+   "quotes": [
+    {
+     "letter": "L19470221",
+     "text": "If the probabilities, as measure by our mathematical test, are definitely in favor of the speculation, then we can transform these separate intelligent speculations into investment by the simple device of diversification."
+    },
+    {
+     "letter": "L19470221",
+     "text": "Thus, in the end, the criterion of both intelligent and unintelligent speculation rests on the results of diversified experience."
+    },
+    {
+     "letter": "M19760920",
+     "text": "To give yourself the best odds statistically, the more stocks you have to play with, the better."
+    }
+   ]
+  },
+  {
+   "id": "ordinary",
+   "family": "how",
+   "label": "The ordinary investor and simple rules",
+   "rx": "(ordinary|average|individual|small|defensive|conservative|enterprising|passive) investors?|layman|simple (rule|criteri\\w+|formula|method|approach|technique)",
+   "say": "Plain rules for the ordinary investor, who has no time to study each company.",
+   "quotes": [
+    {
+     "letter": "C19760901",
+     "text": "Let me suggest three such rules: (1) The individual investor should act consistently as an investor and not as a speculator."
+    },
+    {
+     "letter": "J19740901",
+     "text": "I may be so bold as to suggest that this situation makes possible a quite simple approach to equity investment that is open to almost everyone from the small investor to the quite large pension fund manager."
+    },
+    {
+     "letter": "H19760306",
+     "text": "To try to buy groups of stocks that meet some simple criterion for being undervalued-regardless of the industry and with very little attention to the individual company."
+    }
+   ]
+  },
+  {
+   "id": "special",
+   "family": "how",
+   "label": "Special situations and arbitrage",
+   "rx": "special situations?|arbitrage|workouts?|spin-?off|tender offer",
+   "say": "Special situations such as reorganizations and liquidations, where the outcome depends less on the market.",
+   "quotes": [
+    {
+     "letter": "S19631115",
+     "text": "(3) Finally there is the wide field of \"special situations\"-reorganizations, mergers, take-overs, liquidations, etc."
+    },
+    {
+     "letter": "T19550303",
+     "text": "There is a slight distinction between an overvalued security as such, and a special situation."
+    },
+    {
+     "letter": "T19550303",
+     "text": "For example, the typical example of the special situation is a company in trusteeship undergoing reorganization."
+    }
+   ]
+  },
+  {
+   "id": "bargains",
+   "family": "how",
+   "label": "Bargain issues",
+   "rx": "\\bbargains?\\b|\\bcheap(ly)?\\b",
+   "say": "Looking for stocks that sell cheaply against what is behind them.",
+   "quotes": [
+    {
+     "letter": "F19320701",
+     "text": "If gold dollars without any strings attached could actually be purchased for 50 cents, plenty of publicity and plenty of buying power would quickly be marshaled to take advantage of the bargain."
+    },
+    {
+     "letter": "L19461101",
+     "text": "Whether that means that a person should avoid a bargain security because he thinks the general market is going down still further is quite another question; and I think that is largely a personal matter."
+    },
+    {
+     "letter": "F19320615",
+     "text": "It is undoubtedly helpful to the market price and hence to those constrained to sell, and the repurchase of shares at bargain prices presumably benefits the surviving stockholders."
+    }
+   ]
+  },
+  {
+   "id": "growth",
+   "family": "how",
+   "label": "Growth stocks and what to pay for them",
+   "rx": "growth[- ]stocks?|growth compan(y|ies)|growth (investor|philosophy)|growth prospects",
+   "say": "His doubts about paying up for growth stocks.",
+   "quotes": [
+    {
+     "letter": "L19470110",
+     "text": "The successful purchase of growth stocks requires two rather obvious conditions: First, that their prospect of growth be realized; and, second, that the market has not already pretty well discounted these growth prospects."
+    },
+    {
+     "letter": "L19470110",
+     "text": "And that is the selection of growth stocks, which for a long while was the most popular or rather the best-regarded type of activity by analysts."
+    }
+   ]
+  },
+  {
+   "id": "bondsstocks",
+   "family": "how",
+   "label": "Bonds, preferred stocks and common stocks",
+   "rx": "(bonds|stocks|equities) (and|or|versus|vs\\.?) (bonds|common stocks?|equities)|preferred stocks?|senior securit(y|ies)|Government bonds|stocks or bonds",
+   "say": "Choosing between bonds, preferred and common stocks, and holding cash or bonds when stocks look high.",
+   "quotes": [
+    {
+     "letter": "L19470110",
+     "text": "If you are pretty sure that the market is too high, it is a better policy to keep your money in cash or Government bonds than it is to put it in bargain stocks."
+    },
+    {
+     "letter": "J19740901",
+     "text": "Or he may conceivably decide on an entirely new sort of investment policy -- namely, to move from stocks or bonds into things: real estate, gold, commodities, valuable pictures and the like."
+    }
+   ]
+  },
+  {
+   "id": "temperament",
+   "family": "how",
+   "label": "Temperament, patience and independence",
+   "rx": "temperament|patience|firmness of character|think independently|\\bcourage\\b|stick to it",
+   "say": "Judgment, courage, patience and independence of mind as the traits that matter.",
+   "quotes": [
+    {
+     "letter": "H19760306",
+     "text": "One, you have to think correctly; and secondly, you have to think independently."
+    },
+    {
+     "letter": "R19740915",
+     "text": "What it does lack is judgment, courage and patience."
+    },
+    {
+     "letter": "R19740915",
+     "text": "Stick to it, and don't be led astray by Wall Street's fashions, its illusions, and its constant chase after the fast dollar."
+    }
+   ]
+  },
+  {
+   "id": "analystlimit",
+   "family": "ana",
+   "label": "What analysts cannot do",
+   "rx": "cannot expect|cannot be constantly|no sound basis|do not succeed|considerable amount of doubt|no particular claim to authority|constantly right",
+   "say": "The limits of what analysts and fund managers can achieve.",
+   "quotes": [
+    {
+     "letter": "H19760306",
+     "text": "But I have a considerable amount of doubt on the question of how successful analysts can be overall when applying these selectivity approaches."
+    },
+    {
+     "letter": "J19740901",
+     "text": "More and more institutions are likely to realize that they cannot expect better than market-average results from their equity portfolios unless they have the advantage of better-than-average financial and security analysts."
+    },
+    {
+     "letter": "R19740915",
+     "text": "I repeat that the ordinary analyst cannot expect long-term satisfactory results in the field of speculative issues, whether they are speculative by the company's circumstances or by the high price levels at which they habitually sell."
+    }
+   ]
+  },
+  {
+   "id": "accounts",
+   "family": "ana",
+   "label": "Reading the accounts",
+   "rx": "balance sheets?|income accounts?|accounting|reported earnings|depreciation|financial statements?",
+   "say": "Reading balance sheets and watching how accounting choices change reported earnings.",
+   "quotes": [
+    {
+     "letter": "F19320601",
+     "text": "It is doubtful, however, that the declines would have gone to the current extraordinary lengths if during the last decade investors had not lost the habit of looking at balance sheets."
+    },
+    {
+     "letter": "L19460915",
+     "text": "In analyzing a company's showing over the war period it is quite important that you should do it by the balance sheet method, or at least use the balance sheet as a check."
+    },
+    {
+     "letter": "F19320615",
+     "text": "Because of the superstitious reverence now accorded the earnings statement by both investors and speculators, wide variations in market prices can be occasioned by purely arbitrary differences in accounting methods."
+    }
+   ]
+  },
+  {
+   "id": "efficient",
+   "family": "ana",
+   "label": "Efficient markets and the professors",
+   "rx": "efficient (market|stock market)|random walk|\\bbeta\\b|index(ed)? funds?",
+   "say": "His reaction to efficient-market theory and to beta as a measure of risk.",
+   "quotes": [
+    {
+     "letter": "C19760901",
+     "text": "To that very limited extent I'm on the side of the \"efficient market\" school of thought now generally accepted by the professors."
+    },
+    {
+     "letter": "R19740915",
+     "text": "The idea of measuring investment risks by price fluctuations is repugnant to me, for the very reason that it confuses what the stock market says with what actually happens to the owners' stake in the business."
+    },
+    {
+     "letter": "R19740915",
+     "text": "What bothers me is that authorities now equate the Beta idea with the concept of \"risk.\" Price variability yes: risk no."
+    }
+   ]
+  },
+  {
+   "id": "institutions",
+   "family": "ana",
+   "label": "Institutions and fund managers",
+   "rx": "institutional|institutions|pension (funds?|executives)|mutual funds?|investment trusts?|fund managers?",
+   "say": "How institutions and fund managers behave, and why that leaves room for the small investor.",
+   "quotes": [
+    {
+     "letter": "C19760901",
+     "text": "On the contrary, the typical investor has a great advantage over the large institutions."
+    },
+    {
+     "letter": "J19740901",
+     "text": "The amplitude of price fluctuations has, if anything, been wider than before the institutions came into the market on a grand scale."
+    },
+    {
+     "letter": "H19760306",
+     "text": "I have a feeling that the way in which institutional funds should be managed, at least a number of them, would be to start with the index concept-the equivalent of index results, say 100 or 150 stocks out of the Standard & Poor's 500."
+    }
+   ]
+  },
+  {
+   "id": "owners",
+   "family": "own",
+   "label": "Stockholders as owners",
+   "rx": "part-owners?|owners? of (the|a|their) (business|company|corporation)|stockholders?'? (rights|interests|meeting)|proxy|proxies|shareholders?'? (rights|meeting)",
+   "say": "Stockholders are owners of a business, not holders of a quotation on a ticker.",
+   "quotes": [
+    {
+     "letter": "F19320601",
+     "text": "They have forgotten also that they are owners of a business and not merely owners of a quotation on the stock ticker."
+    },
+    {
+     "letter": "F19320615",
+     "text": "In the writer's view, all these strange happenings flow from the failure of the stockholder to realize that he occupies the same fundamental position and enjoys the same legal rights as the part-owner in a private business."
+    },
+    {
+     "letter": "F19320615",
+     "text": "Thousands of stockholders--the owners of their company's business--find themselves today in an absurd position."
+    }
+   ]
+  },
+  {
+   "id": "management",
+   "family": "own",
+   "label": "Management and the stockholder",
+   "rx": "(corporate|company|the) managements?|managements? (is|are|has|have|should|must|may|can|does|do|says)|directors and officers|officers and directors|\\bdirectors\\b|insiders?",
+   "say": "The relation between managements, directors and the stockholders they work for.",
+   "quotes": [
+    {
+     "letter": "F19320601",
+     "text": "On these questions the management's opinion may be weighty but it is not controlling."
+    },
+    {
+     "letter": "F19320615",
+     "text": "He has forgotten that his officers and directors are supposed to be his own representatives, working for his own best good."
+    },
+    {
+     "letter": "F19320701",
+     "text": "Directors are not dishonest, but they are human."
+    }
+   ]
+  },
+  {
+   "id": "liquidation",
+   "family": "own",
+   "label": "Idle cash and liquidation",
+   "rx": "liquidat\\w+|cash (reserves|holdings|balances)|idle cash|excess cash|stockholders' cash|buy(ing)? back|repurchase",
+   "say": "Idle cash in company treasuries and the case for paying it back or liquidating.",
+   "quotes": [
+    {
+     "letter": "F19320601",
+     "text": "If it isn't the business should be liquidated and each stockholder paid out his share of the cash plus whatever the other assets will bring."
+    },
+    {
+     "letter": "F19320615",
+     "text": "Let corporations return to their stockholders the surplus cash holdings not needed for the normal conduct of their business."
+    },
+    {
+     "letter": "F19320601",
+     "text": "Nevertheless, there must still be a basic error in this wholesale dumping of shares at a small fraction of liquidating value."
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "family": "own",
+   "label": "Debt and capital structure",
+   "rx": "capital structure|capitalization|funded debt|leverage|borrow(ed|ing|ings)\\b|bank loans",
+   "say": "Borrowing, bank loans and how a company is financed.",
+   "quotes": [
+    {
+     "letter": "F19320615",
+     "text": "The best form of borrowing has been replaced by the worst."
+    },
+    {
+     "letter": "F19320615",
+     "text": "They have paid off the cream of the country's commercial borrowings and substituted security loans in their place."
+    }
+   ]
+  },
+  {
+   "id": "reorg",
+   "family": "own",
+   "label": "Reorganizations and bankruptcy",
+   "rx": "reorganiz\\w+|bankruptcy|receivership|trustee",
+   "say": "Reorganizations and bankruptcy, mostly in the 1946 lectures and the 1955 testimony.",
+   "quotes": [
+    {
+     "letter": "F19320615",
+     "text": "Yet the proposed reorganization plan offers these creditors no cash at all, but only stock in a new company."
+    },
+    {
+     "letter": "L19461101",
+     "text": "So the problem of reorganization actually turns upon giving the proper amounts of new securities to the old preferred and common stock."
+    }
+   ]
+  },
+  {
+   "id": "taxes",
+   "family": "world",
+   "label": "Taxes, regulators and Congress",
+   "rx": "capital[- ]gains?|income tax|excess[- ]profits?|\\btaxes\\b|Federal Reserve|Securities and Exchange Commission|\\bSEC\\b|Congress|legislation",
+   "say": "Taxes, regulators and legislation as they touch the investor.",
+   "quotes": [
+    {
+     "letter": "T19550303",
+     "text": "I also have an idea with respect to temporary modifications of the capital-gains tax if it appears desirable to increase the supply of stocks for a temporary period of time."
+    },
+    {
+     "letter": "H19760306",
+     "text": "But we were forced by the SEC to distribute the stock among our stockholders because, according to a technicality in the law, an investment fund was not allowed more than 10 percent of an insurance company."
+    },
+    {
+     "letter": "J19740901",
+     "text": "It may take many years -- and new legislation -- for public confidence in Wall Street to be restored, and in the meantime stock prices may languish."
+    }
+   ]
+  },
+  {
+   "id": "war",
+   "family": "world",
+   "label": "War and postwar conditions",
+   "rx": "war (profits|accounting|reserves|period)|postwar|post-war|reconversion|excess profits",
+   "say": "War-time and post-war accounting and conditions, mostly in the 1946-47 lectures.",
+   "quotes": [
+    {
+     "letter": "L19460915",
+     "text": "Well, practically every corporation that I know of has filed Section 722 claims to try to cut down their excess profits taxes."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "world",
+   "label": "Inflation",
+   "rx": "inflation|purchasing power|cost of living",
+   "say": "Whether stocks protect against inflation.",
+   "quotes": [
+    {
+     "letter": "J19740901",
+     "text": "But it should be admitted that not only recently, but for many years and perhaps decades past, equities as a whole have failed to provide the protection against inflation that was expected from them."
+    },
+    {
+     "letter": "J19740901",
+     "text": "Do the prospects of continued inflation make equity purchases undesirable at present market prices or indeed at any conceivable level?"
+    }
+   ]
+  },
+  {
+   "id": "experience",
+   "family": "person",
+   "label": "Looking back on his years",
+   "rx": "I (remember|recall|have learned)|my (own )?(experience|career|firm|early|first)|in my (day|time|youth)|60 years|years on Wall Street|years in Wall Street|\\b50 years ago\\b",
+   "say": "He looks back on his decades in Wall Street.",
+   "quotes": [
+    {
+     "letter": "H19760306",
+     "text": "But all I can tell you after 60 years of experience, it seems to stand up under any of the tests that I would make up."
+    },
+    {
+     "letter": "J19740901",
+     "text": "The Dow Jones Industrial Average (DJIA), which stood at 90 in mid-1924, advanced to 381 by September 1929, from which high estate it collapsed -- as I remember only too well -- to an ignominious low of 41 in 1932."
+    }
+   ]
+  },
+  {
+   "id": "wit",
+   "family": "person",
+   "label": "Wit and literary asides",
+   "rx": "Falstaff|Bunyan|Virgil|Shakespeare|\\bLatin\\b|Horace|Aesop|proverb\\w*|\\bjokes?\\b|\\bhumou?r\\b|laundry|ferris|merry-go-round|seesaw|\\bmaxims?\\b|lagniappe|Macbeth|Hamlet",
+   "say": "Dry humour and literary asides.",
+   "quotes": [
+    {
+     "letter": "F19320601",
+     "text": "The logic of Wall Street is proverbially weak."
+    },
+    {
+     "letter": "F19320601",
+     "text": "The humor of the situation could be exploited further, but the need is not for witticism but for a straightforward presentation of the vitally important issues that face stockholders, managements, and bankers."
+    },
+    {
+     "letter": "J19740901",
+     "text": "Let me close with a quotation from Virgil, my favorite poet."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "person",
+   "label": "Mistakes he owns up to",
+   "rx": "I made an error|my mistake|I was wrong|which was a mistake|lowed money|I owed money|sweat through|contrary to my inward expectations|last time I made any (stock market )?predictions",
+   "say": "The few places where he owns a mistake or a failed prediction.",
+   "quotes": [
+    {
+     "letter": "L19470124",
+     "text": "I made an error in my previous statement that I want to correct."
+    },
+    {
+     "letter": "S19631115",
+     "text": "I would like to point out that the last time I made any stock market predictions was in the year 1914, when my firm judged me qualified to write their daily market letter, based on the fact that I had one month's experience in Wall Street."
+    }
+   ]
+  },
+  {
+   "id": "partners",
+   "family": "person",
+   "label": "Partners, textbook and classroom",
+   "rx": "Newman|\\bDodd\\b|Buffett|Columbia|my partner|our textbook|Graham and Dodd",
+   "say": "His partners, his textbook and his teaching at Columbia.",
+   "quotes": [
+    {
+     "letter": "C19760901",
+     "text": "This was a rewarding activity, say, 40 years ago, when our textbook \"Graham and Dodd\" was first published; but the situation has changed a great deal since then."
+    },
+    {
+     "letter": "H19760306",
+     "text": "Jerry Newman and I became active in the conduct of GEICO, although we both retired a number of years ago."
+    },
+    {
+     "letter": "H19760306",
+     "text": "I became a Lecturer at the Columbia School of Business for the extension courses."
+    }
+   ]
+  }
+ ]
+}

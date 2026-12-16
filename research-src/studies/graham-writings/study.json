@@ -1,0 +1,206 @@
+{
+ "slug": "graham-writings",
+ "person": "Benjamin Graham",
+ "doc": [
+  "piece",
+  "pieces"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/graham-writings",
+ "min": 1,
+ "skip": [],
+ "eras": [
+  [
+   "1932",
+   1930,
+   1940
+  ],
+  [
+   "1946–47",
+   1946,
+   1948
+  ],
+  [
+   "1955",
+   1950,
+   1960
+  ],
+  [
+   "1963–76",
+   1960,
+   1980
+  ]
+ ],
+ "kicker": "A visual guide to his lectures, testimony, articles and interviews",
+ "title": "What Benjamin Graham kept coming back to",
+ "byline": "in lectures, testimony, articles and interviews",
+ "hero": "This page reads {N} pieces by Benjamin Graham from {first} to {last}: ten lectures from 1946-47, Senate testimony, three 1932 Forbes articles, speeches, two journal articles and three late interviews. About {wordsk},000 words. The biggest single source is the ten-lecture series, close to half the words. His books were not read, so this is a partial picture. It marks which ideas each piece returns to.",
+ "source_url": "https://business.columbia.edu/heilbrunn/resources/archives",
+ "source_btn": "Read the 1946-47 lectures at Columbia Business School",
+ "thesis": "He separates price from value, and asks you to buy only when the gap is wide and you can check it with simple numbers.",
+ "lede": "Across these pieces he comes back to a few things: stock prices swing past value in both directions, nobody forecasts the swings, and a simple rule applied across many stocks beats cleverness on any one.",
+ "tiles": [
+  [
+   "{N}",
+   "Pieces read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, from lectures, testimony, articles and interviews"
+  ],
+  [
+   "{n:pricevalue} of {N}",
+   "Pieces that set price against value"
+  ],
+  [
+   "{n:forecast} of {N}",
+   "Pieces that doubt forecasting the market"
+  ],
+  [
+   "{n:netcurrent} of {N}",
+   "Pieces that discuss net current assets or liquidating value"
+  ]
+ ],
+ "years": null,
+ "grid_note": "Most of the text, about half, is one lecture series from 1946-47. Other sources are short, and several ideas appear in only a few pieces, so read counts as a rough guide, not a ranking.",
+ "vs": {
+  "title": "What the crowd does and what he says",
+  "explain": "Several of his points are the reverse of common habits.",
+  "left": "What the crowd does",
+  "right": "What he says",
+  "rows": [
+   [
+    "Treats every rise and fall as news.",
+    "fluctuation:0"
+   ],
+   [
+    "Trusts forecasts of the market.",
+    "forecast:1"
+   ],
+   [
+    "Pays up for growth.",
+    "growth:0"
+   ],
+   [
+    "Borrows to buy shares.",
+    "margin:0"
+   ]
+  ],
+  "take": "{q:mood:1}"
+ },
+ "rules": {
+  "title": "Five things he warns against",
+  "items": [
+   [
+    "Forecasting the market",
+    "forecast:1"
+   ],
+   [
+    "Buying on margin",
+    "margin:0"
+   ],
+   [
+    "Ignoring the balance sheet",
+    "accounts:0"
+   ],
+   [
+    "Treating shares as tickers, not businesses",
+    "owners:0"
+   ],
+   [
+    "Expecting analysts to beat the market easily",
+    "analystlimit:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the pieces",
+  "explain": "These are mostly investment talks, but he steps in sometimes: his years on Wall Street, his jokes, a few mistakes and the people he worked with.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the pieces add up to",
+  "explain": "Sorted by how each idea behaves across the {N} pieces.",
+  "cols": [
+   {
+    "title": "Present in most periods",
+    "items": [
+     "Price against value, and buying below what a business is worth",
+     "Prices swing too far in both directions",
+     "Doubt that the market can be forecast (from 1946 on)"
+    ]
+   },
+   {
+    "title": "Loud in one period",
+    "items": [
+     "Cash, liquidation and stockholders' rights in 1932",
+     "Reorganizations and war accounting in the 1946-47 lectures",
+     "Bond yields and a seven-times-earnings rule in the 1970s"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "From asset coverage to a simple earnings rule tied to bond yields",
+     "From company analysis to groups of stocks picked by one criterion"
+    ]
+   }
+  ],
+  "take": "In his own words: {q:forecast:1}"
+ },
+ "source": {
+  "title": "Read the sources themselves",
+  "para": "This page shows a pattern. The 1946-47 lectures are posted by Columbia Business School.",
+  "buttons": [
+   [
+    "Columbia lectures archive",
+    "https://business.columbia.edu/heilbrunn/resources/archives"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} pieces, {first} to {last}, about {wordsk},000 words: ten lectures (1946-47), his 1955 Senate testimony, three Forbes articles (1932), a 1963 lecture, a 1974 journal article, a 1974 seminar talk and three 1976 interviews. The ten lectures are close to half the words."
+  ],
+  [
+   "Where they came from.",
+   "The lectures are Columbia Business School's posted transcripts. The testimony is a US Government Printing Office hearing record (1955), read from a copy hosted by an investment firm. The Forbes articles, the 1974 article and the 1976 conversation are copies hosted by third-party sites, not by Forbes or the CFA Institute. The 1963 lecture is a PDF on a personal site, the 1974 seminar talk is on a blog, the March 1976 interview is in a 1977 paper hosted by Ivey Business School, and the Medical Economics piece is a PDF on a firm's blog."
+  ],
+  [
+   "What was kept.",
+   "Only his own words. Senators' and interviewers' questions were dropped, as were student questions in the lectures, editors' notes, tables and footnotes. Where an interview was a set of questions and answers, only the answers are counted."
+  ],
+  [
+   "What was not read.",
+   "His books, such as The Intelligent Investor and Security Analysis, and his memoir, which are in copyright. Not reachable: the 1958 speech The New Speculation in Common Stocks (only behind a login), the 1972 Forbes interview (login), and the Graham-Newman stockholder letters, which were found but are mostly proxy notices and financial statements signed jointly by the firm, so were left out. The three 1932 Forbes articles, the 1974 article, the 1976 conversation and the Medical Economics piece were published in copyright periodicals, and the copies used are open third-party postings."
+  ],
+  [
+   "Dates.",
+   "Dates printed on the piece are used. The lectures give only September 1946 to February 1947, so the ten are numbered in order and given placeholder dates (six in 1946, four in 1947). The two 1974 and the 1976 journal items use the first of the month or a mid-month date as a placeholder."
+  ],
+  [
+   "The texts.",
+   "Machine-converted or OCR text. Quotations are taken only from clean passages. The term Mr. Market does not appear in any of these pieces, so it is not an idea here."
+  ]
+ ],
+ "affiliation": "Benjamin Graham or his firms",
+ "owner": "several of the pieces are copyright of their publishers",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Benjamin Graham Kept Coming Back To",
+  "subtitle": "The ideas in 20 lectures, testimony, articles and interviews, 1932 to 1976",
+  "summary": "Twenty pieces by Benjamin Graham, counted for recurring ideas. Close to half the words are one 1946-47 lecture series. His books were not read.",
+  "facts": [
+   "20 pieces, 1932 to 1976",
+   "38 ideas",
+   "101 checked quotations"
+  ]
+ }
+}

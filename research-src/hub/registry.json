@@ -247,6 +247,22 @@
         "103 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "graham-writings",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "graham-writings.html",
+      "title": "What Benjamin Graham Kept Coming Back To",
+      "subtitle": "The ideas in 20 lectures, testimony, articles and interviews, 1932 to 1976",
+      "summary": "Twenty pieces by Benjamin Graham, counted for recurring ideas. Close to half the words are one 1946-47 lecture series. His books were not read.",
+      "facts": [
+        "20 pieces, 1932 to 1976",
+        "38 ideas",
+        "101 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }
