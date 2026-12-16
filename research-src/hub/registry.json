@@ -316,6 +316,22 @@
         "122 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "smith-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "smith-letters.html",
+      "title": "What Terry Smith Kept Coming Back To",
+      "subtitle": "The ideas that recur across 16 years of Fundsmith letters",
+      "summary": "A fund manager who writes to the owners of his fund each year. He says he buys good companies, tries not to overpay and tries to do nothing, and he says he does not forecast.",
+      "facts": [
+        "28 letters and notes, 2011 to 2026",
+        "33 ideas",
+        "99 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }

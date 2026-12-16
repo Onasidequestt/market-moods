@@ -1,0 +1,205 @@
+{
+ "slug": "smith-letters",
+ "person": "Terry Smith",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "title",
+ "corpus": "~/marketmoods-studies/smith-letters",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2011–12",
+   2011,
+   2013
+  ],
+  [
+   "2013–15",
+   2013,
+   2016
+  ],
+  [
+   "2016–19",
+   2016,
+   2020
+  ],
+  [
+   "2020–21",
+   2020,
+   2022
+  ],
+  [
+   "2022–23",
+   2022,
+   2024
+  ],
+  [
+   "2024–26",
+   2024,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the letters",
+ "title": "What Terry Smith kept coming back to",
+ "byline": "to Fundsmith owners",
+ "hero": "Terry Smith writes to the owners of the Fundsmith Equity Fund each year, and half-year letters since 2021. We read the {N} letters and notes that Fundsmith publishes on its own site, {first} to {last}, and marked which ideas each one returns to. One of the {N} is co-signed with Julian Robins. The rest he wrote and signed alone. This page shows the pattern. The letters are free to read, and they are better than any summary of them.",
+ "source_url": "https://www.fundsmith.co.uk/documents/",
+ "source_btn": "Read the letters at Fundsmith",
+ "thesis": "He says he does not forecast. He buys good companies, tries not to overpay, and then tries to do nothing.",
+ "lede": "The letters come back to the same few things: companies that earn high returns on capital, a price that matches the cash they produce, very little trading, and a steady dislike of forecasts, fees and jargon.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters and notes read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all"
+  ],
+  [
+   "{n:threesteps} of {N}",
+   "Documents that return to the three steps: buy, do not overpay, do nothing"
+  ],
+  [
+   "{n:forecast} of {N}",
+   "Documents that discuss forecasts and why he avoids them"
+  ],
+  [
+   "{n:teachers} of {N}",
+   "Documents that bring in Buffett, Munger or another teacher"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The letters run from about 600 to about 8,100 words, and the half-year letters are the shortest, so an idea has more room to appear in some documents than in others. Compare periods with that in mind.",
+ "vs": {
+  "title": "What he says the industry does, and what he does",
+  "explain": "Much of what he writes describes a habit of the fund industry, followed by what Fundsmith does instead.",
+  "left": "What the industry does",
+  "right": "What the letters say",
+  "rows": [
+   [
+    "Predicts the market and the economy.",
+    "forecast:2"
+   ],
+   [
+    "Trades often and chases the short term.",
+    "threesteps:1"
+   ],
+   [
+    "Buys back shares and calls it value.",
+    "buybacks:1"
+   ],
+   [
+    "Counts only the headline fee.",
+    "fees:1"
+   ]
+  ],
+  "take": "{q:forecast:2}"
+ },
+ "rules": {
+  "title": "Four things he rules out",
+  "items": [
+   [
+    "Forecasting",
+    "forecast:2"
+   ],
+   [
+    "Trading often",
+    "threesteps:1"
+   ],
+   [
+    "Banks and cyclicals",
+    "cyclic:0"
+   ],
+   [
+    "Buzzwords",
+    "jargon:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are fund letters, but a good part of each one is about people and about him: who he cites, who he answers, what he regrets and the words he cannot stand.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} documents.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Doing nothing, and trading very little",
+     "Price set against the cash a company produces",
+     "No forecasts"
+    ]
+   },
+   {
+    "title": "Louder in some years",
+    "items": [
+     "Share buybacks (mostly 2011 and 2012)",
+     "Inflation (mostly 2022 and 2023)",
+     "The pandemic (2020 to 2023)"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Debt, dividends and buybacks fade after the first years",
+     "Software and AI, then weight-loss drugs from 2023",
+     "Index funds return as a topic in 2024 to 2026"
+    ]
+   }
+  ],
+  "take": "In his words: {q:threesteps:0}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and Fundsmith publishes them free of charge.",
+  "buttons": [
+   [
+    "Letters and documents at Fundsmith",
+    "https://www.fundsmith.co.uk/documents/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} documents from the Documents page of fundsmith.co.uk: the annual letters to owners of the Fundsmith Equity Fund for 2010 to 2025, seven half-year or special letters (March 2020, then one each mid-year from 2021 to 2026), four notes by Terry Smith, and one note co-signed with Julian Robins. About {wordsk},000 words. Where a letter prints a day (the 2010, 2011, 2019, 2020 and 2021 annual letters) that day is used. The other annual letters show only a month and are dated 31 December of the year they cover, so the 2010 letter sits under 2011 and the 2019 letter under 2020. Three notes that show only a month (January 2013, October 2013, January 2022) are dated the first of that month."
+  ],
+  [
+   "Who wrote it.",
+   "The letters carry his name as chief executive of Fundsmith LLP. One note, the Unilever and GSK post mortem of January 2022, is signed by Terry Smith and Julian Robins; that is 1 document of {N}, about 3 per cent of the words, and it is the only one with a second name. No other co-signed documents were found."
+  ],
+  [
+   "What was left out.",
+   "Performance tables, the closing disclaimers, the attribution appendix of the 2026 half-year letter, and two cropped newspaper clippings on the Documents page. Fundsmith also posts his newspaper columns on its news pages; they were not used. Most letters repeat some fixed paragraphs each year, so the counts reflect that."
+  ],
+  [
+   "The texts.",
+   "Fundsmith's own PDF files, converted to plain text by machine. No document needed OCR. The April 2011 note on share buybacks carries a Private & Confidential mark in its heading but is published on the same Documents page."
+  ]
+ ],
+ "affiliation": "Terry Smith or Fundsmith LLP",
+ "owner": "the letters are © Fundsmith LLP",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Terry Smith Kept Coming Back To",
+  "subtitle": "The ideas that recur across 16 years of Fundsmith letters",
+  "summary": "A fund manager who writes to the owners of his fund each year. He says he buys good companies, tries not to overpay and tries to do nothing, and he says he does not forecast.",
+  "facts": [
+   "28 letters and notes, 2011 to 2026",
+   "33 ideas",
+   "99 checked quotations"
+  ]
+ }
+}
