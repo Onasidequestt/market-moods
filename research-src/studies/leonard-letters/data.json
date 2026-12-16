@@ -1,0 +1,2170 @@
+{
+"families": [
+{
+"id": "money",
+"label": "Where the cash goes",
+"color": "--c-size"
+},
+{
+"id": "run",
+"label": "How the businesses are run",
+"color": "--c-ride"
+},
+{
+"id": "score",
+"label": "How he keeps score",
+"color": "--c-stk"
+},
+{
+"id": "market",
+"label": "The software business and its rivals",
+"color": "--c-cut"
+},
+{
+"id": "study",
+"label": "What he studies and doubts",
+"color": "--c-old"
+},
+{
+"id": "owners",
+"label": "Shareholders and the board",
+"color": "--c-right"
+},
+{
+"id": "person",
+"label": "The person in the letters",
+"color": "--c-feel"
+},
+{
+"id": "world",
+"label": "The world outside",
+"color": "--c-world"
+}
+],
+"eras": [
+{
+"label": "2007–08"
+},
+{
+"label": "2009–11"
+},
+{
+"label": "2012–14"
+},
+{
+"label": "2015–17"
+},
+{
+"label": "2018–21"
+}
+],
+"min": 1,
+"letters": [
+{
+"id": "L20070508",
+"year": 2007,
+"title": "Q1 2007 letter to shareholders"
+},
+{
+"id": "L20070630",
+"year": 2007,
+"title": "Q2 2007 letter to shareholders"
+},
+{
+"id": "L20070930",
+"year": 2007,
+"title": "Q3 2007 letter to shareholders"
+},
+{
+"id": "L20080305",
+"year": 2008,
+"title": "Q4 2007 letter to shareholders"
+},
+{
+"id": "L20080507",
+"year": 2008,
+"title": "Q1 2008 letter to shareholders"
+},
+{
+"id": "L20080807",
+"year": 2008,
+"title": "Q2 2008 letter to shareholders"
+},
+{
+"id": "L20081106",
+"year": 2008,
+"title": "Q3 2008 letter to shareholders"
+},
+{
+"id": "L20090304",
+"year": 2009,
+"title": "Q4 2008 letter to shareholders"
+},
+{
+"id": "L20090506",
+"year": 2009,
+"title": "Q1 2009 letter to shareholders"
+},
+{
+"id": "L20100325",
+"year": 2010,
+"title": "2009 letter to shareholders"
+},
+{
+"id": "L20110502",
+"year": 2011,
+"title": "2010 letter to shareholders"
+},
+{
+"id": "L20120502",
+"year": 2012,
+"title": "2011 letter to shareholders"
+},
+{
+"id": "L20130501",
+"year": 2013,
+"title": "2012 letter to shareholders"
+},
+{
+"id": "L20140430",
+"year": 2014,
+"title": "2013 letter to shareholders"
+},
+{
+"id": "L20150406",
+"year": 2015,
+"title": "2014 letter to shareholders"
+},
+{
+"id": "L20160426",
+"year": 2016,
+"title": "2015 letter to shareholders"
+},
+{
+"id": "L20170425",
+"year": 2017,
+"title": "2016 letter to shareholders"
+},
+{
+"id": "L20180420",
+"year": 2018,
+"title": "2017 letter to shareholders"
+},
+{
+"id": "Q20180628",
+"year": 2018,
+"title": "Investor Q&A answers, June 2018"
+},
+{
+"id": "Q20180725",
+"year": 2018,
+"title": "Investor Q&A answers, July 2018"
+},
+{
+"id": "Q20180919",
+"year": 2018,
+"title": "Investor Q&A answers, September 2018"
+},
+{
+"id": "Q20181004",
+"year": 2018,
+"title": "Investor Q&A answers, October 2018"
+},
+{
+"id": "Q20190220",
+"year": 2019,
+"title": "Investor Q&A answers, February 2019 (special dividend)"
+},
+{
+"id": "L20210215",
+"year": 2021,
+"title": "2021 letter to shareholders"
+}
+],
+"years": [
+{
+"year": 2007,
+"memos": [
+{
+"id": "L20070508",
+"title": "Q1 2007 letter to shareholders",
+"date": "2007-05-08",
+"words": 1393,
+"src": "https://www.csisoftware.com/investor-relations/"
+},
+{
+"id": "L20070630",
+"title": "Q2 2007 letter to shareholders",
+"date": "2007-06-30",
+"words": 865,
+"src": "https://www.csisoftware.com/investor-relations/"
+},
+{
+"id": "L20070930",
+"title": "Q3 2007 letter to shareholders",
+"date": "2007-09-30",
+"words": 858,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2008,
+"memos": [
+{
+"id": "L20080305",
+"title": "Q4 2007 letter to shareholders",
+"date": "2008-03-05",
+"words": 1217,
+"src": "https://www.csisoftware.com/investor-relations/"
+},
+{
+"id": "L20080507",
+"title": "Q1 2008 letter to shareholders",
+"date": "2008-05-07",
+"words": 849,
+"src": "https://www.csisoftware.com/investor-relations/"
+},
+{
+"id": "L20080807",
+"title": "Q2 2008 letter to shareholders",
+"date": "2008-08-07",
+"words": 477,
+"src": "https://www.csisoftware.com/investor-relations/"
+},
+{
+"id": "L20081106",
+"title": "Q3 2008 letter to shareholders",
+"date": "2008-11-06",
+"words": 705,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2009,
+"memos": [
+{
+"id": "L20090304",
+"title": "Q4 2008 letter to shareholders",
+"date": "2009-03-04",
+"words": 1323,
+"src": "https://www.csisoftware.com/investor-relations/"
+},
+{
+"id": "L20090506",
+"title": "Q1 2009 letter to shareholders",
+"date": "2009-05-06",
+"words": 873,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2010,
+"memos": [
+{
+"id": "L20100325",
+"title": "2009 letter to shareholders",
+"date": "2010-03-25",
+"words": 2218,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2011,
+"memos": [
+{
+"id": "L20110502",
+"title": "2010 letter to shareholders",
+"date": "2011-05-02",
+"words": 794,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2012,
+"memos": [
+{
+"id": "L20120502",
+"title": "2011 letter to shareholders",
+"date": "2012-05-02",
+"words": 2244,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2013,
+"memos": [
+{
+"id": "L20130501",
+"title": "2012 letter to shareholders",
+"date": "2013-05-01",
+"words": 4065,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2014,
+"memos": [
+{
+"id": "L20140430",
+"title": "2013 letter to shareholders",
+"date": "2014-04-30",
+"words": 2885,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2015,
+"memos": [
+{
+"id": "L20150406",
+"title": "2014 letter to shareholders",
+"date": "2015-04-06",
+"words": 2808,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2016,
+"memos": [
+{
+"id": "L20160426",
+"title": "2015 letter to shareholders",
+"date": "2016-04-26",
+"words": 6198,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2017,
+"memos": [
+{
+"id": "L20170425",
+"title": "2016 letter to shareholders",
+"date": "2017-04-25",
+"words": 5751,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2018,
+"memos": [
+{
+"id": "L20180420",
+"title": "2017 letter to shareholders",
+"date": "2018-04-20",
+"words": 4736,
+"src": "https://www.csisoftware.com/investor-relations/"
+},
+{
+"id": "Q20180628",
+"title": "Investor Q&A answers, June 2018",
+"date": "2018-06-28",
+"words": 300,
+"src": "https://www.csisoftware.com/investor-relations/"
+},
+{
+"id": "Q20180725",
+"title": "Investor Q&A answers, July 2018",
+"date": "2018-07-25",
+"words": 1507,
+"src": "https://www.csisoftware.com/investor-relations/"
+},
+{
+"id": "Q20180919",
+"title": "Investor Q&A answers, September 2018",
+"date": "2018-09-19",
+"words": 1736,
+"src": "https://www.csisoftware.com/investor-relations/"
+},
+{
+"id": "Q20181004",
+"title": "Investor Q&A answers, October 2018",
+"date": "2018-10-04",
+"words": 481,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2019,
+"memos": [
+{
+"id": "Q20190220",
+"title": "Investor Q&A answers, February 2019 (special dividend)",
+"date": "2019-02-20",
+"words": 453,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+},
+{
+"year": 2020,
+"memos": []
+},
+{
+"year": 2021,
+"memos": [
+{
+"id": "L20210215",
+"title": "2021 letter to shareholders",
+"date": "2021-02-15",
+"words": 771,
+"src": "https://www.csisoftware.com/investor-relations/"
+}
+]
+}
+],
+"totals": {
+"letters": 24,
+"words": 45507,
+"first": 2007,
+"last": 2021
+},
+"themes": [
+{
+"id": "ani",
+"family": "score",
+"label": "His own yardsticks beside GAAP",
+"say": "He supplies his own measures next to the official accounts and explains each one.",
+"quotes": [
+{
+"letter": "L20080305",
+"text": "I don't think GAAP comes anywhere close to reflecting this spectrum and timing of outcomes."
+},
+{
+"letter": "L20100325",
+"text": "We have tried to supplement GAAP by providing you with our own calculations of Adjusted Net Income, Average Invested Capital, ROIC, Organic Net Revenue Growth, and Attrition (the \"CSI Metrics\") amongst others."
+},
+{
+"letter": "L20100325",
+"text": "Internally we think about Adjusted Net Income as the cash profits we generate after paying cash taxes."
+},
+{
+"letter": "L20180420",
+"text": "Keep in mind that you don't need to use any single metric to judge our performance."
+}
+],
+"n": 19,
+"mentions": 126,
+"bits": "111111111111111111001000",
+"era": [
+[
+7,
+7
+],
+[
+4,
+4
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "roic",
+"family": "money",
+"label": "Return on invested capital",
+"say": "The same measure runs through the letters from 2007 to 2018: the profit earned on the capital shareholders have put in. He expects it to fall as the company grows.",
+"quotes": [
+{
+"letter": "L20080305",
+"text": "Our favourite single metric for measuring our corporate performance is the sum of ROIC and Organic Net Revenue Growth (\"ROIC+OGr\")."
+},
+{
+"letter": "L20100325",
+"text": "If you add Organic Net Revenue Growth to ROIC, you get what we believe is a proxy for the annual increase in Shareholders' value."
+},
+{
+"letter": "L20120502",
+"text": "I expect to see our ROIC decrease in the coming decade as margins moderate and we deploy more capital."
+},
+{
+"letter": "L20140430",
+"text": "Growing organically while generating a high ROIC is, to my mind, the toughest task in the software business."
+}
+],
+"n": 18,
+"mentions": 112,
+"bits": "111110110111111111010010",
+"era": [
+[
+6,
+7
+],
+[
+3,
+4
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "organic",
+"family": "score",
+"label": "Organic growth",
+"say": "Growth that does not come from buying a business. He reports it every period and is open when it is low.",
+"quotes": [
+{
+"letter": "L20070930",
+"text": "While Organic growth appears to be recovering, it is not yet in the 5% to10% range that we are targeting."
+},
+{
+"letter": "L20170425",
+"text": "When we study organic growth, there are no easy answers from CSI's data."
+},
+{
+"letter": "L20180420",
+"text": "Constellation's Organic Net Revenue growth has averaged only 2% during the last decade."
+}
+],
+"n": 18,
+"mentions": 186,
+"bits": "111111111111111111000000",
+"era": [
+[
+7,
+7
+],
+[
+4,
+4
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "vms",
+"family": "market",
+"label": "Many small vertical software businesses",
+"say": "The thing the company buys: software for one narrow industry, in large numbers.",
+"quotes": [
+{
+"letter": "L20080807",
+"text": "We believe that the situation has now reversed, and we are sorely tempted to buy as many attractive vertical market software businesses as and while we can."
+},
+{
+"letter": "L20100325",
+"text": "We have been a serial acquirer of inherently attractive small vertical market software businesses in a large number of different verticals."
+},
+{
+"letter": "L20210215",
+"text": "Most of these businesses are blessed with big moats and long-tenured employees and customers."
+}
+],
+"n": 16,
+"mentions": 118,
+"bits": "001011101101101111011011",
+"era": [
+[
+4,
+7
+],
+[
+2,
+4
+],
+[
+2,
+3
+],
+[
+3,
+3
+],
+[
+5,
+7
+]
+]
+},
+{
+"id": "board",
+"family": "owners",
+"label": "What a board is for",
+"say": "He says a board of a high-performing company should help build value, and that governance alone is not enough. He argues against fixed limits on how long a director may serve.",
+"quotes": [
+{
+"letter": "L20180420",
+"text": "Governance is still necessary, but it is not sufficient."
+},
+{
+"letter": "L20180420",
+"text": "Helping extend the extraordinary track record of building intrinsic value should be the board's primary function."
+},
+{
+"letter": "L20180420",
+"text": "We believe that when you limit a competent Director's term, you limit their opportunity to learn and hence to add value."
+}
+],
+"n": 15,
+"mentions": 122,
+"bits": "001010000111111111101011",
+"era": [
+[
+2,
+7
+],
+[
+2,
+4
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+5,
+7
+]
+]
+},
+{
+"id": "maint",
+"family": "score",
+"label": "Maintenance revenue as the base",
+"say": "Recurring support payments are the number he watches for the health of the business, more than one-off licence sales.",
+"quotes": [
+{
+"letter": "L20070630",
+"text": "We focus on growing Maintenance revenue because we believe that it is less volatile and more profitable than Professional Service and License revenues."
+},
+{
+"letter": "L20070508",
+"text": "We believe that (adjusted for cash and debt) maintenance revenues are the best indicator of Intrinsic Value."
+},
+{
+"letter": "L20110502",
+"text": "Maintenance is the most profitable part of our business and can provide an insight into whether the long-term intrinsic value of our business is increasing or decreasing."
+}
+],
+"n": 14,
+"mentions": 94,
+"bits": "111100100111111111000000",
+"era": [
+[
+5,
+7
+],
+[
+2,
+4
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "intrinsic",
+"family": "score",
+"label": "Intrinsic value",
+"say": "He keeps returning to what the business is worth, and separates that from the share price.",
+"quotes": [
+{
+"letter": "L20070930",
+"text": "I believe that the intrinsic value of the business continued to increase at an attractive pace, despite the volatility in the stock price."
+},
+{
+"letter": "L20120502",
+"text": "This analysis isn't perfect, but I believe it is a fair illustration of the trends in our maintenance base and, ultimately, the trends underlying the intrinsic value of our business."
+},
+{
+"letter": "L20180420",
+"text": "I have difficulty forecasting long-term growth in Constellation's intrinsic value per share that exceeds 12% per annum."
+}
+],
+"n": 14,
+"mentions": 44,
+"bits": "101010000111111111011000",
+"era": [
+[
+3,
+7
+],
+[
+2,
+4
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "rivals",
+"family": "market",
+"label": "Rivals, private equity and copycats",
+"say": "The market for software businesses gets more crowded across the letters, and by 2018 he says he will share less about how the company buys.",
+"quotes": [
+{
+"letter": "L20070508",
+"text": "Despite the increased competition for acquisitions, we anticipate that our increased focus and discipline around the M&A process will allow us to generate a record year for acquisitions in '07."
+},
+{
+"letter": "L20150406",
+"text": "Our confidence is growing that we can compete effectively with Private Equity firms for larger vertical market software company acquisitions."
+},
+{
+"letter": "L20180420",
+"text": "We believe that sharing our tactics and best practices with a host of Constellation emulators is not in our best interest."
+}
+],
+"n": 13,
+"mentions": 34,
+"bits": "100100011110101111001001",
+"era": [
+[
+2,
+7
+],
+[
+4,
+4
+],
+[
+1,
+3
+],
+[
+3,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "credit",
+"family": "person",
+"label": "Credit to others",
+"say": "He gives credit to the operating managers and employees, and says they run the company better than he could.",
+"quotes": [
+{
+"letter": "L20150406",
+"text": "While I may not be travelling as much as before nor putting in as many hours, CSI has lots of seasoned and accomplished managers at the Operating Group level who have become far better coaches, culture bearers, and hypothesis generators than I ever was."
+},
+{
+"letter": "L20170425",
+"text": "They've developed their teams, put their own unique stamp on their groups and done a magnificent job of growing CSI's revenue and FCF per share by more than tenfold."
+},
+{
+"letter": "L20210215",
+"text": "I am incredibly proud of what they have accomplished."
+}
+],
+"n": 13,
+"mentions": 22,
+"bits": "000000111111111111000001",
+"era": [
+[
+1,
+7
+],
+[
+4,
+4
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "recession",
+"family": "world",
+"label": "Downturns as buying chances",
+"say": "He treats hard times as the time to buy, and says the best purchases have come then.",
+"quotes": [
+{
+"letter": "L20100325",
+"text": "I only wish we had acquired more maintenance during the recession before acquisition prices rebounded."
+},
+{
+"letter": "L20130501",
+"text": "Our most attractive acquisitions from corporate vendors seem to have happened during recessions."
+},
+{
+"letter": "L20140430",
+"text": "Nevertheless, it is clear that acquisitions have added tremendous shareholder value over the years, particularly during times of economic crisis and/or recession."
+}
+],
+"n": 13,
+"mentions": 25,
+"bits": "100001111111111100010000",
+"era": [
+[
+3,
+7
+],
+[
+4,
+4
+],
+[
+3,
+3
+],
+[
+2,
+3
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "hurdle",
+"family": "money",
+"label": "A minimum return every deal must clear",
+"say": "He sets a floor for the return on each purchase. He then tracks the return that each purchase actually earns, and says forecasts are the weak point.",
+"quotes": [
+{
+"letter": "L20080305",
+"text": "One crude indicator is a quarterly IRR calculation that we do on all acquisitions that we completed since 2004."
+},
+{
+"letter": "L20080305",
+"text": "IRR by its very nature requires forecasts, and hence is going to have subjectivity."
+},
+{
+"letter": "L20160426",
+"text": "We update the IRR forecasts for our acquisitions every quarter."
+},
+{
+"letter": "L20160426",
+"text": "We are using a lower hurdle rate for larger transactions, but have retained our original hurdles for most of our acquisitions."
+}
+],
+"n": 12,
+"mentions": 75,
+"bits": "100100000100111111001011",
+"era": [
+[
+2,
+7
+],
+[
+1,
+4
+],
+[
+2,
+3
+],
+[
+3,
+3
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "divs",
+"family": "money",
+"label": "Dividends",
+"say": "He treats the dividend as a tool, and says so. Over the years it is introduced, defended, questioned and, in 2021, put on notice.",
+"quotes": [
+{
+"letter": "L20130501",
+"text": "The dividend was a tactic, not a strategic move."
+},
+{
+"letter": "L20140430",
+"text": "We have not dismissed the idea of cutting the dividend should other attractive sources of capital not be available."
+},
+{
+"letter": "Q20190220",
+"text": "Those factors seemed to combine to make this the right time to pay a special dividend."
+},
+{
+"letter": "L20210215",
+"text": "The obvious first step is to stop special dividends in all but the most compelling circumstances."
+}
+],
+"n": 12,
+"mentions": 41,
+"bits": "000100000101111110101011",
+"era": [
+[
+1,
+7
+],
+[
+1,
+4
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "pay",
+"family": "run",
+"label": "Pay and the bonus plan",
+"say": "The bonus is tied to measures he cares about, and employees who earn it must buy company shares. He describes cutting his own pay in 2015.",
+"quotes": [
+{
+"letter": "L20070930",
+"text": "We align compensation with this belief, basing our corporate bonus plan upon ROIC and Net Revenue Growth."
+},
+{
+"letter": "L20090304",
+"text": "This, however, does point out one of the attractive features of our bonus plan - when one of our businesses suffers a downturn, its costs are automatically trimmed due to lower bonuses."
+},
+{
+"letter": "L20140430",
+"text": "Our employee bonus plan requires that all employees who make more than a threshold level of compensation invest in CSI shares and hold those shares for an average of at least 4 years."
+},
+{
+"letter": "L20150406",
+"text": "Last year I asked the board to reduce my salary to zero and to lower my bonus factor."
+}
+],
+"n": 12,
+"mentions": 86,
+"bits": "011101010001011101010010",
+"era": [
+[
+4,
+7
+],
+[
+1,
+4
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "bigdeals",
+"family": "money",
+"label": "Bigger deals and new fields",
+"say": "The company began with many small purchases. The later letters ask where larger sums can go, inside software and outside it.",
+"quotes": [
+{
+"letter": "L20100325",
+"text": "If we persist in this strategy (let's call it the \"many verticals\" strategy), we will continue to add new verticals and to make many more small acquisitions each year."
+},
+{
+"letter": "L20210215",
+"text": "We are building a small, dedicated team at head office to pursue large VMS acquisitions and to work with M&A brokers."
+},
+{
+"letter": "L20210215",
+"text": "We are seeking attractive returns, a sustainable advantage, and the ability to deploy large amounts of capital outside of VMS."
+}
+],
+"n": 11,
+"mentions": 27,
+"bits": "000000001101111111010001",
+"era": [
+[
+0,
+7
+],
+[
+2,
+4
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "owner",
+"family": "run",
+"label": "Own for good",
+"say": "The company buys to keep. He sets this against buyers who borrow heavily and sell within a few years.",
+"quotes": [
+{
+"letter": "L20070630",
+"text": "Our preference is to acquire businesses in their entirety, and to own them forever."
+},
+{
+"letter": "L20080507",
+"text": "Constellation's objective is to be a perpetual owner of inherently attractive software businesses."
+},
+{
+"letter": "L20210215",
+"text": "Most of our competitors maximise financial leverage and flip their acquisitions within 3-7 years."
+}
+],
+"n": 11,
+"mentions": 22,
+"bits": "010110000100110111010001",
+"era": [
+[
+3,
+7
+],
+[
+1,
+4
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "attrition",
+"family": "score",
+"label": "Customers who stay",
+"say": "Each year the company measures how much recurring revenue it loses. He reads low losses as proof that customers are loyal and the products matter to them.",
+"quotes": [
+{
+"letter": "L20080305",
+"text": "We have the preliminary data in from our annual attrition survey, and we were pleased that over half of the growth in Maintenance revenue was Organic last year."
+},
+{
+"letter": "L20100325",
+"text": "Our attrition rates also illustrate the long-term nature of our client relationships."
+},
+{
+"letter": "L20110502",
+"text": "No matter how you look at it, our customers stay with us for a very long time, suggesting both the high switching costs and the real customer loyalty benefits that are inherent in our businesses."
+}
+],
+"n": 11,
+"mentions": 51,
+"bits": "110100000111111110000000",
+"era": [
+[
+3,
+7
+],
+[
+2,
+4
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+0,
+7
+]
+]
+},
+{
+"id": "agm",
+"family": "owners",
+"label": "Come to the annual meeting",
+"say": "Many letters end by naming the date of the annual meeting and asking shareholders to come and ask questions.",
+"quotes": [
+{
+"letter": "L20070508",
+"text": "Don't hesitate to pose any questions that you may have either on our quarterly conference call, or during the question period following our Annual General Meeting."
+},
+{
+"letter": "L20160426",
+"text": "You might get some interesting dialog with the Operating Group managers at the AGM if you bring up this topic."
+},
+{
+"letter": "L20170425",
+"text": "This might be a lively discussion topic for shareholders to raise with our management team during the Annual General Meeting (AGM)."
+}
+],
+"n": 11,
+"mentions": 21,
+"bits": "100000001111111111000000",
+"era": [
+[
+1,
+7
+],
+[
+3,
+4
+],
+[
+3,
+3
+],
+[
+3,
+3
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "forecast",
+"family": "study",
+"label": "The limits of forecasts",
+"say": "He relies on forecasts for return calculations and keeps pointing out that they are often too hopeful.",
+"quotes": [
+{
+"letter": "L20080305",
+"text": "Nevertheless, we try to beat the unwarranted optimism out of the forecasts, and as time passes, we can increasingly cross-reference history with forecasts."
+},
+{
+"letter": "L20130501",
+"text": "We tracked their progress every quarter, and pretty much every quarter the forecast IRR's eroded."
+},
+{
+"letter": "L20160426",
+"text": "The more \"history\", and the less \"forecast\" that we have for each acquisition IRR, the better a measure it becomes of a manager's investment performance."
+}
+],
+"n": 10,
+"mentions": 20,
+"bits": "100100110100110111000000",
+"era": [
+[
+3,
+7
+],
+[
+2,
+4
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "humble",
+"family": "person",
+"label": "Doubt and humility",
+"say": "He says out loud what he does not know, and where his own judgment may fail.",
+"quotes": [
+{
+"letter": "L20070930",
+"text": "I believe that we have the judgment to maintain our investment discipline, and the humility to adjust our growth objectives downwards if we don't think that they are achievable."
+},
+{
+"letter": "L20130501",
+"text": "I don't think we are sufficiently humble not to try."
+},
+{
+"letter": "L20140430",
+"text": "He helped me appreciate the efficiency, speed, and inherent conceit of intuitive judgment, and its infrequent but often abject failures."
+},
+{
+"letter": "L20130501",
+"text": "I'm not sure if there's an optimal structure and size for an Operating Group."
+}
+],
+"n": 10,
+"mentions": 17,
+"bits": "001100100001110111100000",
+"era": [
+[
+3,
+7
+],
+[
+0,
+4
+],
+[
+3,
+3
+],
+[
+2,
+3
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "holders",
+"family": "owners",
+"label": "Kinds of shareholder",
+"say": "He sorts owners into those who trade, those who track an index, and the few who study the company, and says which he wants.",
+"quotes": [
+{
+"letter": "L20180420",
+"text": "These traders are buying our shares because they hope they will be able to sell them at higher prices in three months or six months."
+},
+{
+"letter": "L20180420",
+"text": "They buy our stock because we are part of whatever index they are emulating."
+}
+],
+"n": 9,
+"mentions": 25,
+"bits": "010010000101110101001000",
+"era": [
+[
+2,
+7
+],
+[
+1,
+4
+],
+[
+3,
+3
+],
+[
+1,
+3
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "autonomy",
+"family": "run",
+"label": "Let the managers run their businesses",
+"say": "The central idea of how the company runs: each business has its own manager, and head office stays out of the way.",
+"quotes": [
+{
+"letter": "L20100325",
+"text": "We've handled our geometric growth to date by largely abdicating management to the general managers of each of our vertical businesses."
+},
+{
+"letter": "L20130501",
+"text": "This delegation to the point of abdication philosophy (first discussed in the 2010 Letter to Shareholders) seems to have worked so far."
+},
+{
+"letter": "L20160426",
+"text": "We continue to believe that autonomy and responsibility attract and motivate the best managers and employees."
+},
+{
+"letter": "L20210215",
+"text": "We allow tremendous autonomy to our business unit managers."
+}
+],
+"n": 8,
+"mentions": 22,
+"bits": "000000000100100111010101",
+"era": [
+[
+0,
+7
+],
+[
+1,
+4
+],
+[
+1,
+3
+],
+[
+2,
+3
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "trust",
+"family": "run",
+"label": "Trust and culture",
+"say": "Trust is the reason he gives for why a company of many small businesses can work without much central control.",
+"quotes": [
+{
+"letter": "L20120502",
+"text": "A long-term orientation requires a high degree of mutual trust between the company and all of its constituents."
+},
+{
+"letter": "L20150406",
+"text": "Nevertheless, CSI does have a compelling asset that is difficult to both replicate and maintain: We have 199 separately tracked business units and an open, collegial, and analytical culture."
+},
+{
+"letter": "L20160426",
+"text": "My hunch is that it takes an unusually trusting culture and a long investment horizon to support a multitude of small businesses and their entrepreneurial leaders."
+}
+],
+"n": 8,
+"mentions": 30,
+"bits": "000000000001011111010001",
+"era": [
+[
+0,
+7
+],
+[
+0,
+4
+],
+[
+2,
+3
+],
+[
+3,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "moat",
+"family": "market",
+"label": "Moats",
+"say": "What protects a software business from rivals, and how little protects a company that merely buys such businesses.",
+"quotes": [
+{
+"letter": "L20150406",
+"text": "While there are terrific moats around our individual business units, the barrier to starting a \"conglomerate of vertical market software businesses\" is pretty much a cheque book and a telephone."
+},
+{
+"letter": "L20180420",
+"text": "We like VMS businesses because they are asset-light, have robust moats, and attract the sort of managers and employees with whom we enjoy working."
+},
+{
+"letter": "Q20180919",
+"text": "Alerting potential competitors to investment opportunities that we find interesting feels like a way to deliberately introduce leaks into our moat."
+}
+],
+"n": 8,
+"mentions": 15,
+"bits": "000000000010011111001001",
+"era": [
+[
+0,
+7
+],
+[
+1,
+4
+],
+[
+1,
+3
+],
+[
+3,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "fx",
+"family": "world",
+"label": "Currency",
+"say": "The company reports in US dollars with many costs in Canadian dollars, and he explains what that does to results.",
+"quotes": [
+{
+"letter": "L20090506",
+"text": "The gist of the matter, is that with disproportionate expenses in Canadian dollars and revenues in US dollars, we run a fundamental and unhedged foreign exchange position."
+},
+{
+"letter": "L20090304",
+"text": "I'm sensitive to the fact that our OGr historically benefited from currency shifts, so I don't want to over-emphasize this point."
+},
+{
+"letter": "L20100325",
+"text": "Foreign exchange changes during the last couple of years have been significant and also complicate the analysis."
+}
+],
+"n": 8,
+"mentions": 18,
+"bits": "001000011100001110001000",
+"era": [
+[
+1,
+7
+],
+[
+3,
+4
+],
+[
+0,
+3
+],
+[
+3,
+3
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "excess",
+"family": "money",
+"label": "Cash that cannot be put to work",
+"say": "Several letters come back to the problem of having more cash than deals that meet the minimum return, and to what to do about it.",
+"quotes": [
+{
+"letter": "L20150406",
+"text": "Of course, what may appear to be prudent funding when it leads to excess cash of $100 million, may appear to be foolhardy funding if it has $1 billion floating around in our coffers."
+},
+{
+"letter": "L20170425",
+"text": "ROIC was depressed because we were unable to invest all of our FCF during 2016 and so were carrying excess cash by year-end, and because we made a number of larger acquisitions with lower returns over the last couple of years."
+},
+{
+"letter": "Q20180628",
+"text": "We would definitely consider special dividends if we felt we had excess cash."
+}
+],
+"n": 7,
+"mentions": 17,
+"bits": "000000000100001011100011",
+"era": [
+[
+0,
+7
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+2,
+3
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "coach",
+"family": "run",
+"label": "Coaching and best practices",
+"say": "Head office does not direct. It coaches, and it passes on what has worked in other businesses.",
+"quotes": [
+{
+"letter": "L20100325",
+"text": "We coach the managers of our newly acquired businesses in how to grow their businesses and make them even better."
+},
+{
+"letter": "L20130501",
+"text": "The Operating Groups serve extremely valuable functions as coaches, capital deployers, occasional recruiters and \"single point of management failure\" insurance."
+},
+{
+"letter": "L20170425",
+"text": "When our BU managers encounter natural limits we coach them on how to get the most leverage from their skills and team."
+}
+],
+"n": 7,
+"mentions": 43,
+"bits": "100000000101101011000000",
+"era": [
+[
+1,
+7
+],
+[
+1,
+4
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "fcf",
+"family": "score",
+"label": "Free cash flow",
+"say": "In the later letters free cash flow becomes the number he would stake his name on, and the question is how much of it can be invested.",
+"quotes": [
+{
+"letter": "L20160426",
+"text": "The HPCs have invested almost their entire Free Cash Flow (\"FCF\") in acquisitions during the last decade."
+},
+{
+"letter": "L20170425",
+"text": "Equally important, we would like to see the company investing all of its FCF (and perhaps more) in acquisitions."
+},
+{
+"letter": "L20180420",
+"text": "If I had to stake my reputation on one of those as the best proxy for the annual increase in intrinsic value, I would go with the increase in FCF per share."
+}
+],
+"n": 7,
+"mentions": 37,
+"bits": "000000000000110111001001",
+"era": [
+[
+0,
+7
+],
+[
+0,
+4
+],
+[
+2,
+3
+],
+[
+2,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "science",
+"family": "study",
+"label": "Research, data and books",
+"say": "Later letters lean on academic work and on data, and he is open about how weak most business knowledge is.",
+"quotes": [
+{
+"letter": "L20160426",
+"text": "The progress in business knowledge is painfully slow and is fraught with guru's generalising from plausible anecdotes."
+},
+{
+"letter": "L20160426",
+"text": "At CSI we spend time on non-randomised observational studies (the red haired step-child of RCTs) trying to spot business practices that actually add value rather than overhead."
+},
+{
+"letter": "L20170425",
+"text": "One of my research acquaintances says that most people keep torturing the data until it confesses."
+},
+{
+"letter": "L20180420",
+"text": "Long-term studies suggest that the underlying predictions or assumptions for visions are nearly always impractically vague or outright wrong (see Tetlock's \"Superforecasting\")."
+}
+],
+"n": 7,
+"mentions": 28,
+"bits": "100000000000010111001010",
+"era": [
+[
+1,
+7
+],
+[
+0,
+4
+],
+[
+1,
+3
+],
+[
+2,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "price",
+"family": "owners",
+"label": "The share price",
+"say": "He says he prefers to write about the business and not the stock, but the 2012 to 2014 letters discuss the price at length.",
+"quotes": [
+{
+"letter": "L20120502",
+"text": "I used to maintain that if we concentrated on fundamentals, then our stock price would take care of itself."
+},
+{
+"letter": "L20120502",
+"text": "However, when CSI's stock price gets too high, I think we have the potential to lose our most valuable cohort - our senior managers."
+},
+{
+"letter": "L20140430",
+"text": "Ideally, we'd like CSI's stock price to appreciate in tandem with our fundamental economics."
+}
+],
+"n": 7,
+"mentions": 29,
+"bits": "001000000101110001001000",
+"era": [
+[
+1,
+7
+],
+[
+1,
+4
+],
+[
+3,
+3
+],
+[
+0,
+3
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "fail",
+"family": "person",
+"label": "Failures and mistakes",
+"say": "He names failures, but not often, and usually in a sentence rather than a section.",
+"quotes": [
+{
+"letter": "Q20180725",
+"text": "They are hard on my ego, chew up my energy, but save me from making fatal mistakes and consistently making the same mistakes."
+}
+],
+"n": 7,
+"mentions": 9,
+"bits": "000100000000110101010010",
+"era": [
+[
+1,
+7
+],
+[
+0,
+4
+],
+[
+2,
+3
+],
+[
+1,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "bureau",
+"family": "run",
+"label": "Against bureaucracy",
+"say": "He names the alternative to autonomy, central control, and argues against it.",
+"quotes": [
+{
+"letter": "L20120502",
+"text": "We trust our managers and employees and hence try to encumber them with as little bureaucracy as possible."
+},
+{
+"letter": "L20150406",
+"text": "Clearly trust trumped central bureaucracy in our case."
+},
+{
+"letter": "L20160426",
+"text": "If trust falters the BU's can be choked by bureaucracy."
+},
+{
+"letter": "L20210215",
+"text": "Our Operating Group Managers have done a spectacular job of growing CSI's market share of acquisitions within this portion of the VMS sector, without succumbing to the siren song of increased centralisation, bureaucracy, and control."
+}
+],
+"n": 6,
+"mentions": 15,
+"bits": "000000000001001110000101",
+"era": [
+[
+0,
+7
+],
+[
+0,
+4
+],
+[
+1,
+3
+],
+[
+3,
+3
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "buyback",
+"family": "money",
+"label": "Share buybacks",
+"say": "He is wary of buybacks. His reasons are about who gains: insiders, short-term sellers, or long-term owners.",
+"quotes": [
+{
+"letter": "L20140430",
+"text": "Buybacks are tempting to management and boards: they tend to improve the lot of managers and insiders, while being applauded by the business press."
+},
+{
+"letter": "Q20180628",
+"text": "Buybacks of under-valued stock feel to me like insiders preying upon their weakest shareholders using superior information."
+},
+{
+"letter": "Q20180628",
+"text": "Buybacks of over-valued stock hurt your continuing shareholders, so I can't see us doing that."
+},
+{
+"letter": "Q20180919",
+"text": "My sense from the research is that most buybacks help short-term sellers rather than long-term owners."
+}
+],
+"n": 5,
+"mentions": 26,
+"bits": "000000000000010101101000",
+"era": [
+[
+0,
+7
+],
+[
+0,
+4
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "saas",
+"family": "market",
+"label": "Software as a service",
+"say": "How the shift from licences to subscriptions changes the numbers: more recurring revenue, but, in his telling, more churn and less profit.",
+"quotes": [
+{
+"letter": "L20130501",
+"text": "As SaaS and other alternative economic models become an ever-larger portion of our maintenance streams, the economics of our businesses will become somewhat less attractive and there will be downward pressure on ROIC."
+},
+{
+"letter": "L20150406",
+"text": "Unfortunately, our SaaS'y businesses have higher average attrition, lower profitability and require a far higher percentage of new name client acquisition per annum to maintain their revenues."
+},
+{
+"letter": "L20150406",
+"text": "We continue to buy and invest in SaaS businesses and products."
+}
+],
+"n": 5,
+"mentions": 14,
+"bits": "000000000000111110000000",
+"era": [
+[
+0,
+7
+],
+[
+0,
+4
+],
+[
+2,
+3
+],
+[
+3,
+3
+],
+[
+0,
+7
+]
+]
+},
+{
+"id": "books",
+"family": "person",
+"label": "Books and thinkers he points to",
+"say": "He sometimes recommends books to shareholders, mostly on how people judge and decide.",
+"quotes": [
+{
+"letter": "L20140430",
+"text": "Currently, I'm shamelessly flogging Daniel Kahneman's Thinking Fast and Slow."
+},
+{
+"letter": "L20160426",
+"text": "I sometimes recommend books."
+},
+{
+"letter": "L20160426",
+"text": "The first book is a moving, idiosyncratic and dryly amusing autobiography of a brilliant and erudite outsider that makes you wish you'd known the man firsthand."
+}
+],
+"n": 5,
+"mentions": 21,
+"bits": "000000000000011101000100",
+"era": [
+[
+0,
+7
+],
+[
+0,
+4
+],
+[
+1,
+3
+],
+[
+2,
+3
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "hpc",
+"family": "study",
+"label": "High-performance conglomerates",
+"say": "From 2015 he studies other conglomerates with long records of strong returns, to see what Constellation does well and where it could improve.",
+"quotes": [
+{
+"letter": "L20160426",
+"text": "We study the HPCs because they help us understand what CSI does well, where we might improve, and what alternatives we could pursue."
+},
+{
+"letter": "L20160426",
+"text": "Only one other HPC has followed a strategy of buying hundreds of small businesses and managing them autonomously."
+},
+{
+"letter": "L20170425",
+"text": "Last year I used our study of high-performance conglomerates (\"HPC's\") as a framework for this letter."
+}
+],
+"n": 4,
+"mentions": 47,
+"bits": "000000000000001111000000",
+"era": [
+[
+0,
+7
+],
+[
+0,
+4
+],
+[
+0,
+3
+],
+[
+3,
+3
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "sale",
+"family": "owners",
+"label": "The strategic review of 2011",
+"say": "In April 2011 the board announced a review of strategic alternatives. The two letters that follow describe what it did to employees, customers and the share price.",
+"quotes": [
+{
+"letter": "L20110502",
+"text": "I'm proud of the company that our employees and shareholders have built, and will be more than a little sad if it is sold."
+},
+{
+"letter": "L20120502",
+"text": "When a company is put on the block, employees worry, and trust erodes."
+},
+{
+"letter": "L20120502",
+"text": "Our employees, customers and long-term shareholders endured 9 months of these Process related uncertainties last year."
+}
+],
+"n": 4,
+"mentions": 7,
+"bits": "000000100011010000000000",
+"era": [
+[
+1,
+7
+],
+[
+1,
+4
+],
+[
+2,
+3
+],
+[
+0,
+3
+],
+[
+0,
+7
+]
+]
+},
+{
+"id": "mean",
+"family": "score",
+"label": "Reversion to the mean",
+"say": "He names the argument that high returns fade, grants it some merit, and does not claim to know how it will turn out.",
+"quotes": [
+{
+"letter": "L20140430",
+"text": "ROIC isn't one of those metrics that is necessarily subject to \"reversion to the mean\"."
+},
+{
+"letter": "L20170425",
+"text": "I don't know if the analysts and journalists who predict reversion to average performance for CSI will be proved correct in the next few years."
+},
+{
+"letter": "L20180420",
+"text": "The reversion to the mean argument still has merit."
+}
+],
+"n": 3,
+"mentions": 5,
+"bits": "000000000000010011000000",
+"era": [
+[
+0,
+7
+],
+[
+0,
+4
+],
+[
+1,
+3
+],
+[
+1,
+3
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "humour",
+"family": "person",
+"label": "A tall tale",
+"say": "One letter is written as a shaggy dog story told backwards. It is the one place where he plays with the form.",
+"quotes": [
+{
+"letter": "L20090304",
+"text": "Shaggy dog stories are wildly tangential tales that end with underwhelming and/or irrelevant punch lines."
+},
+{
+"letter": "L20090304",
+"text": "In my reverse shaggy dog story, we are going to start with the overwhelming punch line and then tell relevant tangential tales."
+}
+],
+"n": 1,
+"mentions": 5,
+"bits": "000000010000000000000000",
+"era": [
+[
+0,
+7
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+0,
+3
+],
+[
+0,
+7
+]
+]
+}
+]
+}

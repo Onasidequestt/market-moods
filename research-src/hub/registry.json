@@ -348,6 +348,22 @@
         "91 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "leonard-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "leonard-letters.html",
+      "title": "What Mark Leonard Kept Coming Back To",
+      "subtitle": "The ideas that recur across 14 years of letters to shareholders",
+      "summary": "The founder of Constellation Software wrote to shareholders about a minimum return on every purchase, managers who run their own businesses, and which numbers he trusts, and said plainly what he does not know.",
+      "facts": [
+        "24 documents, 2007 to 2021",
+        "38 ideas",
+        "120 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }

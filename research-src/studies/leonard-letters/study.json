@@ -1,0 +1,207 @@
+{
+ "slug": "leonard-letters",
+ "person": "Mark Leonard",
+ "doc": [
+  "document",
+  "documents"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/leonard-letters",
+ "min": 1,
+ "skip": [],
+ "eras": [
+  [
+   "2007–08",
+   2007,
+   2009
+  ],
+  [
+   "2009–11",
+   2009,
+   2012
+  ],
+  [
+   "2012–14",
+   2012,
+   2015
+  ],
+  [
+   "2015–17",
+   2015,
+   2018
+  ],
+  [
+   "2018–21",
+   2018,
+   2022
+  ]
+ ],
+ "kicker": "A visual guide to the letters",
+ "title": "What Mark Leonard kept coming back to",
+ "byline": "to shareholders of Constellation Software",
+ "hero": "Mark Leonard signed the shareholder letters of Constellation Software Inc. as its President. He signed each letter alone. We read the {N} documents below, {first} to {last}: 19 letters, plus five sets of his written answers to shareholder questions from 2018 and 2019. We marked which ideas each one returns to. This page shows the pattern. The letters are free to read, and they are better than any summary of them.",
+ "source_url": "https://www.csisoftware.com/investor-relations/",
+ "source_btn": "Read the letters at Constellation Software",
+ "thesis": "He does not write about the share price if he can help it. He writes about how a software company is run, how its cash is used, and which numbers he trusts.",
+ "lede": "The letters come back to the same few things: a minimum return on every purchase, managers who run their own businesses, a small set of numbers he reports every year, and plain admissions of what he does not know.",
+ "tiles": [
+  [
+   "{N}",
+   "Documents read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all, about the length of a short book"
+  ],
+  [
+   "{n:autonomy} of {N}",
+   "Documents that discuss letting managers run their own businesses"
+  ],
+  [
+   "{n:roic} of {N}",
+   "Documents that report return on invested capital"
+  ],
+  [
+   "{n:agm} of {N}",
+   "Documents that invite shareholders to ask questions at the annual meeting"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The letters run from about 800 words to about 6,200 words, and the written answers are shorter still. An idea has more room to appear in a long letter. Compare periods with that in mind.",
+ "vs": {
+  "title": "He argues against what others do",
+  "explain": "Some of what he writes is a description of common practice, followed by why Constellation does it differently.",
+  "left": "What he says others do",
+  "right": "What the letters say",
+  "rows": [
+   [
+    "Borrow heavily and sell the business within a few years.",
+    "owner:2"
+   ],
+   [
+    "Centralise functions to gain scale.",
+    "bureau:1"
+   ],
+   [
+    "Spend spare cash on buying back shares.",
+    "buyback:1"
+   ],
+   [
+    "Limit how long a director can serve.",
+    "board:2"
+   ]
+  ],
+  "take": "{q:autonomy:3}"
+ },
+ "rules": {
+  "title": "Five things he argues against",
+  "items": [
+   [
+    "Buying back undervalued shares",
+    "buyback:1"
+   ],
+   [
+    "Heavy borrowing and quick resale",
+    "owner:2"
+   ],
+   [
+    "Central control and bureaucracy",
+    "bureau:1"
+   ],
+   [
+    "Fixed limits on a director's term",
+    "board:2"
+   ],
+   [
+    "Relying on one measure alone",
+    "ani:3"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are business letters, but some of each one is about him: what he reads, what he doubts, who he credits, and one letter written as a joke.",
+  "family": "person",
+  "extra": [
+   "pay"
+  ]
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} documents.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Organic growth, return on capital and Adjusted Net Income as the scorecard",
+     "What the business is worth, apart from the share price",
+     "A minimum return on every purchase"
+    ]
+   },
+   {
+    "title": "Louder in some years",
+    "items": [
+     "Buying in a recession, loudest 2009 to 2014",
+     "The share price and the 2011 review of strategic alternatives",
+     "Dividends, spare cash and where to put it, from 2012 on"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Quarterly letters to May 2009, then one a year",
+     "Autonomy, trust and bureaucracy come up more from 2012 on",
+     "From 2015, studies of other conglomerates and academic research",
+     "From 2018, written answers to questions, and an annual letter described as the last"
+    ]
+   }
+  ],
+  "take": "In his words: {q:owner:0}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and Constellation Software publishes each one free of charge.",
+  "buttons": [
+   [
+    "All letters, {first} to today",
+    "https://www.csisoftware.com/investor-relations/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "The {N} documents below, {first}–{last}, about {wordsk},000 words. 19 are the President's letters on Constellation Software's investor pages: quarterly letters from Q1 2007 to Q1 2009, annual letters from 2009 to 2017, and a letter of February 2021. Each letter is signed by Mark Leonard alone, so none is co-signed. The other 5 documents are his written answers to shareholder questions, posted on the same site between June 2018 and February 2019. They are about 10 per cent of the words."
+  ],
+  [
+   "What was left out.",
+   "The tables, glossaries and legal notices that follow each letter; the shareholders' questions in the question-and-answer files, which others wrote; question-and-answer files that carry no signature or that name other people as the author of some answers (April, May, August, October and November 2018, August 2020 and September 2021); the quarterly management discussion reports, which the company writes; and the annual meetings, which the site posts only as audio or video, so they were not read. The 2018 letter's appended list of qualities sought in a director was cut."
+  ],
+  [
+   "Dates.",
+   "Each letter is dated by the signing date printed in it, except the Q2 2007 and Q3 2007 letters, which carry no date: those are dated 30 June and 30 September 2007, the end of the quarter. The question-and-answer files are dated by the date shown on the company's page for each one. The letters from 2009 on are named for the year they report on, but dated when signed, so the 2016 letter appears under 2017."
+  ],
+  [
+   "The texts.",
+   "Constellation Software's own PDF files, converted to plain text by machine. No document needed OCR. In the answer files his answers are signed only with his initials, which were removed."
+  ]
+ ],
+ "affiliation": "Mark Leonard or Constellation Software",
+ "owner": "the letters are © Constellation Software Inc.",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Mark Leonard Kept Coming Back To",
+  "subtitle": "The ideas that recur across 14 years of letters to shareholders",
+  "summary": "The founder of Constellation Software wrote to shareholders about a minimum return on every purchase, managers who run their own businesses, and which numbers he trusts, and said plainly what he does not know.",
+  "facts": [
+   "24 documents, 2007 to 2021",
+   "38 ideas",
+   "120 checked quotations"
+  ]
+ }
+}
