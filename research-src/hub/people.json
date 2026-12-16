@@ -119,10 +119,6 @@
   "name": "Chuck Akre",
   "who": "Founder of Akre Capital Management in Virginia. Featured because he is known for a simple test for businesses that can grow their value for many years, which he calls the three-legged stool."
  },
- "spier-letters": {
-  "name": "Guy Spier",
-  "who": "Manager of the Aquamarine Fund in Zurich. Featured because he writes openly about his own habits and mistakes as an investor."
- },
  "damodaran-blog": {
   "name": "Aswath Damodaran",
   "who": "Professor of finance at New York University's Stern School of Business. Featured because he teaches how to value companies and has shared his working, numbers included, on a free blog since 2008."
@@ -138,5 +134,9 @@
  "pabrai-letters": {
   "name": "Mohnish Pabrai",
   "who": "Founder of the Pabrai Investment Funds. Featured because he openly copies the methods of Warren Buffett and Charlie Munger and explains his thinking in public talks."
+ },
+ "spier-talks": {
+  "name": "Guy Spier",
+  "who": "Manager of the Aquamarine Fund in Zurich. Featured because he talks openly about his own habits and mistakes as an investor. His fund letters are not openly published, so this study uses his talks and interviews."
  }
 }

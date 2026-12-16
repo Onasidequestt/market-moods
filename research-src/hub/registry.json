@@ -460,6 +460,22 @@
         "101 checked quotations"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "id": "bogle-speeches",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "bogle-speeches.html",
+      "title": "What John Bogle Kept Coming Back To",
+      "subtitle": "The ideas that recur across 14 years of speeches",
+      "summary": "A sample of speeches by the Vanguard founder, counted for the ideas that return: costs, index funds, stewardship and who owns the company.",
+      "facts": [
+        "105 speeches, 1996 to 2009",
+        "38 ideas",
+        "106 checked quotations"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }

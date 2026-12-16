@@ -1,0 +1,204 @@
+{
+ "slug": "bogle-speeches",
+ "person": "John Bogle",
+ "doc": [
+  "speech",
+  "speeches"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/bogle-speeches",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "1996–99",
+   1996,
+   2000
+  ],
+  [
+   "2000–01",
+   2000,
+   2002
+  ],
+  [
+   "2002–03",
+   2002,
+   2004
+  ],
+  [
+   "2004–05",
+   2004,
+   2006
+  ],
+  [
+   "2006–09",
+   2006,
+   2010
+  ]
+ ],
+ "kicker": "A visual guide to the speeches",
+ "title": "What John Bogle kept coming back to",
+ "byline": "in speeches, 1996 to 2009",
+ "hero": "John Bogle founded Vanguard and gave speeches for decades. The Bogle Financial Markets Research Center, run by Vanguard, once posted many of them. We read an even sample of {N} speeches, {first} to {last}, and marked which ideas each one returns to. Each speech is by him alone; none is co-signed. The speeches are free to read, and they are better than any summary of them.",
+ "source_url": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/bogle_speeches.html",
+ "source_btn": "Read the speeches in the archive",
+ "thesis": "He says investors cannot control the market but can control what they pay. That, and keeping it simple, is the speeches' main point.",
+ "lede": "The speeches come back to a short list: costs come out of the return, funds as a group trail the market by what they cost, and owners and managers should serve those whose money it is.",
+ "tiles": [
+  [
+   "{N}",
+   "Speeches read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, roughly six novels"
+  ],
+  [
+   "{n:costmatters} of {N}",
+   "Speeches that say costs matter"
+  ],
+  [
+   "{n:indexfunds} of {N}",
+   "Speeches that discuss index funds"
+  ],
+  [
+   "{n:stewardship} of {N}",
+   "Speeches on stewardship and fiduciary duty"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The sample takes up to nine speeches from each year, so busy years are thinner here than in the archive. The first and last periods also have fewer speeches. Compare periods with that in mind.",
+ "vs": {
+  "title": "What the speeches set side by side",
+  "explain": "Many of his points are a pair: the habit he sees in the industry, and the one he asks for.",
+  "left": "What he says the industry does",
+  "right": "What the speeches say",
+  "rows": [
+   [
+    "Sells the fund with the best recent record.",
+    "pastperf:0"
+   ],
+   [
+    "Trades a lot inside the fund.",
+    "turnover:0"
+   ],
+   [
+    "Calls itself a profession while acting like a business.",
+    "profession:0"
+   ],
+   [
+    "Treats owners as customers.",
+    "stewardship:0"
+   ]
+  ],
+  "take": "{q:costmatters:3}"
+ },
+ "rules": {
+  "title": "Five things he rules out",
+  "items": [
+   [
+    "Paying for past performance",
+    "pastperf:0"
+   ],
+   [
+    "Market timing by forecast",
+    "forecast:1"
+   ],
+   [
+    "Hidden costs",
+    "grossnet:2"
+   ],
+   [
+    "Salesmanship over stewardship",
+    "marketing:2"
+   ],
+   [
+    "Speculation passed off as investing",
+    "speculation:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the speeches",
+  "explain": "These are speeches about money, but he also speaks about who taught him, who he cites, his family, his luck, and the heart transplant.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the speeches add up to",
+  "explain": "Sorted by how each idea behaves across the {N} speeches.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Costs matter",
+     "Funds as a group trail the market by their costs",
+     "Stewardship should come before salesmanship"
+    ]
+   },
+   {
+    "title": "Louder after 2002",
+    "items": [
+     "Owners' capitalism and corporate governance",
+     "Fund scandals and trust",
+     "Executive pay"
+    ]
+   },
+   {
+    "title": "Louder before 2000",
+    "items": [
+     "Reversion to the mean in fund returns",
+     "Past performance as a guide to funds",
+     "Index funds and bond funds as the main subject"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:grossnet:2}"
+ },
+ "source": {
+  "title": "Read the speeches themselves",
+  "para": "This page shows the pattern. The speeches are where the reasoning lives. The archive copies below are of pages Vanguard once published.",
+  "buttons": [
+   [
+    "The speeches archive (Internet Archive copy)",
+    "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/bogle_speeches.html"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} speeches by John Bogle, {first}-{last}, about {wordsk},000 words, taken from the Bogle Financial Markets Research Center pages that Vanguard once published at vanguard.com/bogle_site. Those pages now only open through the Internet Archive (web.archive.org), and the page links go there. The archive pages we could read held 133 distinct speeches of 1,500 words or more; we took an even sample across all years, up to nine per year, so every year from 1996 to 2009 is represented. 2008 has only one speech in what remains of the archive."
+  ],
+  [
+   "What was left out.",
+   "Duplicate postings of the same speech, short notes, exhibits, a citation read at an honorary degree, a transcript of a conversation, and a book review about him by another writer. Footnotes and legal notices were removed."
+  ],
+  [
+   "Dates.",
+   "Each date is the date in the archive's file name, which is normally the date the speech was given. A few were posted later; for example one 'Relentless Rules' page is filed 2006 although it covers a 2005 speech."
+  ],
+  [
+   "The texts.",
+   "Pages copied from the Internet Archive and converted to plain text by machine. Each speech is by Bogle alone."
+  ]
+ ],
+ "affiliation": "John Bogle or Vanguard",
+ "owner": "the speeches are © Bogle Financial Center",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What John Bogle Kept Coming Back To",
+  "subtitle": "The ideas that recur across 14 years of speeches",
+  "summary": "A sample of speeches by the Vanguard founder, counted for the ideas that return: costs, index funds, stewardship and who owns the company.",
+  "facts": [
+   "105 speeches, 1996 to 2009",
+   "38 ideas",
+   "106 checked quotations"
+  ]
+ }
+}

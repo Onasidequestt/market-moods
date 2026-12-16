@@ -1,0 +1,812 @@
+{
+ "families": [
+  {
+   "id": "cost",
+   "label": "Costs and the arithmetic",
+   "color": "--c-ride"
+  },
+  {
+   "id": "index",
+   "label": "Indexing and simplicity",
+   "color": "--c-right"
+  },
+  {
+   "id": "spec",
+   "label": "Investing versus speculating",
+   "color": "--c-cut"
+  },
+  {
+   "id": "mkt",
+   "label": "What drives returns",
+   "color": "--c-stk"
+  },
+  {
+   "id": "gov",
+   "label": "Owners, directors and governance",
+   "color": "--c-size"
+  },
+  {
+   "id": "ind",
+   "label": "The fund industry",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the speeches",
+   "color": "--c-feel"
+  },
+  {
+   "id": "values",
+   "label": "Character and the wider world",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "costmatters",
+   "family": "cost",
+   "label": "Costs matter more than anything",
+   "rx": "costs? matter|humble arithmetic|cost matters hypothesis",
+   "say": "He says the cost of owning a fund is the most reliable thing an investor can know in advance, and that it comes straight out of the return.",
+   "quotes": [
+    {
+     "letter": "B19970517",
+     "text": "Simply put: costs matter ."
+    },
+    {
+     "letter": "B19980318",
+     "text": "The analysis of the relationship of bond fund cost to returns, it seems to me, it is pretty conclusive; cost matters."
+    },
+    {
+     "letter": "B20040105",
+     "text": "Whether we like its decision or not, the jury is in, and has rendered its verdict: Costs matter ."
+    },
+    {
+     "letter": "B20060101",
+     "text": "Gross returns in the financial markets minus the costs of financial intermediation equal the net returns actually delivered to investors."
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "family": "cost",
+   "label": "Fees and sales charges",
+   "rx": "expense ratios?|management fees?|advisory fees?|sales loads?|12b-1|front-end load",
+   "say": "He lists the fees one by one: management fees, sales loads and distribution charges.",
+   "quotes": [
+    {
+     "letter": "B20011022",
+     "text": "The index fund could merely buy all of the stocks in the market and hold them forever, paying no advisory fees, engaging in no costly portfolio trading, holding administrative and marketing costs to rock-bottom levels, and charging no sales loads."
+    },
+    {
+     "letter": "B20050102",
+     "text": "These distribution fees have, in part, replaced traditional front-end sales charges."
+    },
+    {
+     "letter": "B20030224",
+     "text": "Mutual funds must report to their owners not only the direct costs of mutual fund investing (such as management fees and sales loads), but the indirect costs, including the costs of past and expected portfolio turnover and its attendant tax impact."
+    }
+   ]
+  },
+  {
+   "id": "turnover",
+   "family": "cost",
+   "label": "Trading inside the fund",
+   "rx": "portfolio turnover|turnover rate|turnover costs",
+   "say": "Funds that trade often pay for it in costs and taxes, and the owner pays in the end.",
+   "quotes": [
+    {
+     "letter": "B19990130",
+     "text": "The average portfolio manager in this business lasts but five years at the helm of a fund, and when the new manager takes over, the result is high portfolio turnover, costly and tax-inefficient."
+    },
+    {
+     "letter": "B20020425",
+     "text": "And we know pretty much what those costs are: management fees, operating expenses, sales charges, portfolio turnover costs, out-of-pocket fees, and cash drag."
+    },
+    {
+     "letter": "B20040528",
+     "text": "The excessive tax costs to which funds unnecessarily subject their shareholders as the result of their incessant, often mindless, turnover."
+    }
+   ]
+  },
+  {
+   "id": "grossnet",
+   "family": "cost",
+   "label": "Gross return minus cost is net return",
+   "rx": "gross returns?|net returns?|net of (all )?(costs|expenses|fees)|intermediation",
+   "say": "The market's return, less what the fund takes out, is what the investor keeps. Funds as a group cannot beat the market before costs, so after costs they must trail it.",
+   "quotes": [
+    {
+     "letter": "B19960508",
+     "text": "The hardly complex case for indexing rests on these assumptions: That all managers as a group must by definition provide average gross returns, just as a representative index does."
+    },
+    {
+     "letter": "B20020117",
+     "text": "Both common sense and the historical record tell us that equity mutual funds as a group earn gross returns on their portfolios that equal the returns generated in the stock market, but only before fund costs are deducted."
+    },
+    {
+     "letter": "B20050210",
+     "text": "That humble arithmetic, gross return, minus cost, equals net return, has destroyed their wealth in almost precisely the measure in which our CMH suggests."
+    }
+   ]
+  },
+  {
+   "id": "indexfunds",
+   "family": "index",
+   "label": "Index funds",
+   "rx": "index funds?",
+   "say": "Buy the whole market at the lowest possible cost and keep it. This is the idea he returns to most.",
+   "quotes": [
+    {
+     "letter": "B19981026",
+     "text": "Why don't they demand that the advisor make available low-cost, passively managed index funds, which have, for obvious reasons, outpaced high-cost, actively managed funds?"
+    },
+    {
+     "letter": "B20051207",
+     "text": "Since that first index fund was formed all those years ago, indexing has come of age."
+    },
+    {
+     "letter": "B20031027",
+     "text": "Indeed, whenever fund gross returns are commodity-like (for example, in stock index funds and bond index funds), the same kind of \"locked-in\" relationship of returns to costs prevails."
+    }
+   ]
+  },
+  {
+   "id": "simplicity",
+   "family": "index",
+   "label": "Simplicity",
+   "rx": "simplicity|keep it simple|simple (strategy|approach|solution)",
+   "say": "A plain plan that an investor can understand and stick to works better than a clever one.",
+   "quotes": [
+    {
+     "letter": "B19980224",
+     "text": "Above all, investors must come to recognize the paradox that, more than ever in this day of complexity, simplicity underlies the best strategies."
+    },
+    {
+     "letter": "B20020410",
+     "text": "The simple solution to the problem of market-lagging performance was all too obvious: We would form an index fund that would simply match the stock market itself."
+    },
+    {
+     "letter": "B19991016",
+     "text": "The simplicity of a good plan, on the other hand, can work not only effectively, but economically."
+    }
+   ]
+  },
+  {
+   "id": "staycourse",
+   "family": "index",
+   "label": "Stay the course",
+   "rx": "buy[- ]and[- ]hold|stay the course|hold (it|them) forever|hold (for|over) the long",
+   "say": "Once the plan is set, hold it through good markets and bad.",
+   "quotes": [
+    {
+     "letter": "B19970517",
+     "text": "Sometimes it takes a lot of courage to stay the course when fickle taste is in the saddle, but we stood staunch by our conviction that, in the long run, reality will inevitably override perception."
+    },
+    {
+     "letter": "B19990130",
+     "text": "For the long-term investor who wants to stay the course, reliance on a sensible balance of stocks and bonds is essential, more important today, I believe, than for as far back in market history as most of you here can remember."
+    },
+    {
+     "letter": "B20030114",
+     "text": "As \"buy and hold\" turned to \"pick and choose,\" the average fund owner who once held a single equity fund came to hold four."
+    }
+   ]
+  },
+  {
+   "id": "broad",
+   "family": "index",
+   "label": "Owning the whole market",
+   "rx": "total (stock )?market|broadly diversif|broad diversification",
+   "say": "Broad diversification across the total market removes the risk of picking the wrong stock, sector or manager.",
+   "quotes": [
+    {
+     "letter": "B19980129",
+     "text": "Indeed, it is the extraordinarily broad diversification, the total, absolutely complete, diversity, of the total stock market index fund that commends it to investors."
+    },
+    {
+     "letter": "B19980329",
+     "text": "First, true indexing works best against the total stock market, and the all-market fund is only at the beginning of its acceptance."
+    },
+    {
+     "letter": "B20001204",
+     "text": "Finally, broad diversification, low cost, minimal portfolio turnover, and tax-efficiency conquer all."
+    }
+   ]
+  },
+  {
+   "id": "active",
+   "family": "index",
+   "label": "Active against passive",
+   "rx": "active(ly)? manage|passive(ly)? manage|beat the market|beats? the managers",
+   "say": "Active managers as a group earn the market return before costs, so the low-cost passive fund wins on arithmetic.",
+   "quotes": [
+    {
+     "letter": "B20011021",
+     "text": "Conceptually, there's no reason to debate whether or not passive management beats active management."
+    },
+    {
+     "letter": "B19991110",
+     "text": "It does just what its sister stock index funds are designed to do: Outpace the results of high-cost active managers who ply their trade in the same investment fields."
+    },
+    {
+     "letter": "B20041026",
+     "text": "For all that portfolio turnover in actively managed mutual funds is notoriously tax-inefficient."
+    }
+   ]
+  },
+  {
+   "id": "speculation",
+   "family": "spec",
+   "label": "Investment versus speculation",
+   "rx": "speculat(ion|or|ors|ive|e)\\b",
+   "say": "Investing is owning businesses for what they earn. Speculating is trading on what prices will do next. He treats the second as the greater danger.",
+   "quotes": [
+    {
+     "letter": "B20000515",
+     "text": "I mince no words: Fund managers, once long-term investors, have become short-term speculators ."
+    },
+    {
+     "letter": "B20020612",
+     "text": "Investors have focused on short-term speculation based on the hope that the price of a stock will rise, rather than long-term investment based on the faith that value of a corporation will increase."
+    },
+    {
+     "letter": "B20040930",
+     "text": "If investing for the longest possible time horizon was the original paradigm, surely using index funds as trading vehicles can only be described as short-term speculation."
+    }
+   ]
+  },
+  {
+   "id": "longterm",
+   "family": "spec",
+   "label": "The long term",
+   "rx": "long-term (investor|investing|perspective|horizon|view|holding)|time horizon|patience",
+   "say": "The time frame decides the outcome: over a long horizon costs and the market's return dominate.",
+   "quotes": [
+    {
+     "letter": "B19970401",
+     "text": "The idea was to appeal to long-term investors and avoid the \"hot money\" of speculators."
+    },
+    {
+     "letter": "B20011021",
+     "text": "Indeed for the long-term investor, cost is the difference between success and failure."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "spec",
+   "label": "Forecasts and market timing",
+   "rx": "forecast|predict|crystal ball|market timing|timing the market|market timers?",
+   "say": "Nobody has shown he can forecast the market or time it, he says, and funds that try have not done it.",
+   "quotes": [
+    {
+     "letter": "B19991110",
+     "text": "Ever the contrarian, I was deeply skeptical that any manager could consistently forecast interest rates with accuracy, and thus significantly outpace the famously efficient bond market over the long run."
+    },
+    {
+     "letter": "B20001204",
+     "text": "But you know as well as I that there's simply no evidence that funds have been successful at market timing."
+    },
+    {
+     "letter": "B20051207",
+     "text": "Intermediation costs, it turns out, are the only reliable predictors of the future relative returns of mutual funds."
+    }
+   ]
+  },
+  {
+   "id": "pastperf",
+   "family": "spec",
+   "label": "Past performance",
+   "rx": "past performance|chas\\w+ (past |recent )?(performance|returns?)|hot (fund|manager)s?",
+   "say": "A fund's record tells you little about what comes next, yet investors chase it.",
+   "quotes": [
+    {
+     "letter": "B19990617",
+     "text": "The simple fact, however, is this: The past performance of a mutual fund has no predictive value ."
+    },
+    {
+     "letter": "B19970613",
+     "text": "The mutual fund world is one in which forecasting relative (to say nothing of absolute) returns based on past performance is indeed a fool's game, in general, a zero sum relative game."
+    },
+    {
+     "letter": "B20010215",
+     "text": "Yet investors, foolishly captivated by powerful past performance, rely heavily on the Morning-Stars in selecting funds."
+    }
+   ]
+  },
+  {
+   "id": "reversion",
+   "family": "mkt",
+   "label": "Reversion to the mean",
+   "rx": "reversion to the mean|regression to the mean",
+   "say": "Unusually good results tend to fall back toward average. He calls it the law of gravity of the financial markets.",
+   "quotes": [
+    {
+     "letter": "B19960508",
+     "text": "The other part is that mutual fund returns follow that immutable principle of the financial markets: regression to the mean."
+    },
+    {
+     "letter": "B19990130",
+     "text": "Regression to the mean, I call it the law of gravity in the financial markets, is measurable and apparently almost inevitable."
+    },
+    {
+     "letter": "B19971003",
+     "text": "We've documented the returns of these giant actively managed funds, and we see just what you would expect: profound regression to the mean."
+    }
+   ]
+  },
+  {
+   "id": "fundamentals",
+   "family": "mkt",
+   "label": "Dividends, earnings and valuation",
+   "rx": "dividend yield|earnings growth|price[- ]earnings|speculative return|investment return",
+   "say": "Stock returns come from three sources: the dividend, the growth in earnings, and the change in what investors will pay for those earnings.",
+   "quotes": [
+    {
+     "letter": "B19991005",
+     "text": "Stock returns are inevitably the result of the initial cash dividend yield, the future rate of earnings growth, and the multiple that investors place on the earnings resulting from that growth."
+    },
+    {
+     "letter": "B20011022",
+     "text": "While the methodology is the same, dividend yield plus earnings growth plus change in P/E, the confidence level is minuscule in such an explosive field."
+    },
+    {
+     "letter": "B20060406",
+     "text": "This dual nature of returns is clearly reflected in stock market history."
+    }
+   ]
+  },
+  {
+   "id": "bonds",
+   "family": "mkt",
+   "label": "Bonds and bond funds",
+   "rx": "bond (funds?|market|investors?)",
+   "say": "The same cost logic applies to bonds, where he says the case for a low-cost fund is even clearer.",
+   "quotes": [
+    {
+     "letter": "B19990310",
+     "text": "Like money market funds, bond funds tend to provide returns consistent with the maturity and quality characteristics of their portfolios."
+    },
+    {
+     "letter": "B20010321",
+     "text": "One failing is the industry's near-shunning of bond funds just when investors needed them most."
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "family": "mkt",
+   "label": "Bubbles and crises",
+   "rx": "bubble|financial crisis|market crash|great crash",
+   "say": "He returns to the dot-com bubble and the 2008 crisis as evidence for his other points.",
+   "quotes": [
+    {
+     "letter": "B20011022",
+     "text": "While we forgot it during the great tech bubble, the value of a technology stock, like any stock, and any stock market , is simply the discounted value of its future cash flow."
+    },
+    {
+     "letter": "B20071130",
+     "text": "We actually can measure how costly this short-lived bubble was for fund investors."
+    },
+    {
+     "letter": "B20050102",
+     "text": "Second, they have paid a selection penalty by pouring money into aggressive growth funds investing in the New Economy during the bubble while withdrawing money from value funds favoring the Old Economy."
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "family": "mkt",
+   "label": "What history shows",
+   "rx": "history (shows|tells|teaches)|lessons? of history|historical record|market history",
+   "say": "He appeals to long records, often the whole span of the fund industry, rather than to recent results.",
+   "quotes": [
+    {
+     "letter": "B20010215",
+     "text": "Of course, some outstanding managers remain, but history tells us that they are the exception that proves the rule."
+    },
+    {
+     "letter": "B20030224",
+     "text": "Yet history tells us that higher dividend payouts are actually associated with higher future returns on stocks."
+    },
+    {
+     "letter": "B19991016",
+     "text": "And the lesson of history shows us that some mutual funds have in fact outpaced the market."
+    }
+   ]
+  },
+  {
+   "id": "ownerscap",
+   "family": "gov",
+   "label": "Owners' capitalism and managers' capitalism",
+   "rx": "owners'? capitalism|managers'? capitalism",
+   "say": "He says corporate power moved from the owners of companies to their managers, and wants it moved back.",
+   "quotes": [
+    {
+     "letter": "B20030224",
+     "text": "Clearly, owners ' capitalism had been superceded by managers ' capitalism, and managers' capitalism has created great distortions in our society."
+    },
+    {
+     "letter": "B20040121",
+     "text": "The recent fund scandals provide tangible evidence of the triumph of managers capitalism over owners capitalism in mutual fund America, an unhappy parallel to what we have observed in corporate America itself."
+    },
+    {
+     "letter": "B20050310",
+     "text": "And it is the lassitude of these owners that has permitted managers' capitalism to sit in the saddle and ride corporate America."
+    }
+   ]
+  },
+  {
+   "id": "governance",
+   "family": "gov",
+   "label": "Corporate governance",
+   "rx": "corporate governance|fund directors|independent directors",
+   "say": "Boards should answer to the owners. He applies this to companies and to the funds that own them.",
+   "quotes": [
+    {
+     "letter": "B19980224",
+     "text": "One day, sooner rather than later, the traditional corporate governance structure must be brought to this industry."
+    },
+    {
+     "letter": "B20031001",
+     "text": "Similarly, if business executives were angels, no corporate governance would be necessary ."
+    },
+    {
+     "letter": "B20051015",
+     "text": "Owners must give a damn about the rights and responsibilities of corporate governance."
+    }
+   ]
+  },
+  {
+   "id": "stewardship",
+   "family": "gov",
+   "label": "Stewardship and fiduciary duty",
+   "rx": "stewardship|fiduciar\\w+",
+   "say": "A manager of other people's money owes them loyalty first. He sets stewardship against salesmanship.",
+   "quotes": [
+    {
+     "letter": "B20001016",
+     "text": "In my own mutual fund industry, I know that the age of professional stewardship will return."
+    },
+    {
+     "letter": "B20040420",
+     "text": "The kind of stewardship that demands that fund directors effectively represent the shareholders who elect them and to whom they are responsible under the law is rarely found in this industry."
+    },
+    {
+     "letter": "B20060208",
+     "text": "Our traditional guiding star of stewardship was transmogrified into a new star, salesmanship ."
+    }
+   ]
+  },
+  {
+   "id": "conflicts",
+   "family": "gov",
+   "label": "Conflicts of interest",
+   "rx": "conflicts? of interest",
+   "say": "He points to the places where the manager's interest and the client's interest differ.",
+   "quotes": [
+    {
+     "letter": "B20040420",
+     "text": "They call attention to the profound conflicts of interest that exist between mutual fund managers and mutual fund shareholders conflicts that arise from an inherently flawed governance structure in which fund owners, in practice, have little voice."
+    },
+    {
+     "letter": "B20051015",
+     "text": "But these agents, beset by conflicts of interest and their own agendas, failed to represent their principals."
+    },
+    {
+     "letter": "B20030224",
+     "text": "But over the past decade, to that seemingly unavoidable conflict of interest has been added the conflict of being business partners with their clients, providing management consulting services whose revenues often dwarf their audit fees."
+    }
+   ]
+  },
+  {
+   "id": "execpay",
+   "family": "gov",
+   "label": "Executive pay and stock options",
+   "rx": "executive compensation|CEO pay|stock options?",
+   "say": "He links pay for company executives to the weak voice of owners.",
+   "quotes": [
+    {
+     "letter": "B19981026",
+     "text": "The reliance on market returns as the ultimate standard gives rise to an important issue in corporate governance: the emergence of stock options as the driving force in executive compensation."
+    },
+    {
+     "letter": "B20040226",
+     "text": "It is high time that owners began to demand that executive compensation be related to the real business achievements of executives in building long-term corporate value ."
+    }
+   ]
+  },
+  {
+   "id": "mutual",
+   "family": "ind",
+   "label": "The mutual structure",
+   "rx": "mutual structure|mutualiz\\w+|\\bat cost\\b",
+   "say": "Vanguard is owned by the funds, and the funds by their shareholders, so the firm runs at cost. He holds it up as the answer to the conflict above.",
+   "quotes": [
+    {
+     "letter": "B19981117",
+     "text": "With the extraordinarily low operating expenses that became our hallmark, a product of our mutual structure and our cost discipline, offering our shares without sales commissions proved a timely step."
+    },
+    {
+     "letter": "B20030614",
+     "text": "Second, the simple, but unique, shareholder-owned mutual structure that has enabled us to become the world's lowest cost provider of financial services."
+    },
+    {
+     "letter": "B20040528",
+     "text": "After a contentious debate lasting seven months, we won the battle to administer the funds on a truly mutual basis, under which they would be operated, at cost, by their own wholly-owned subsidiary."
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "family": "ind",
+   "label": "Salesmanship over stewardship",
+   "rx": "marketing (culture|driven|ethic|and sales)|salesmanship|salesm[ae]n",
+   "say": "He says the fund industry turned from managing money to gathering assets.",
+   "quotes": [
+    {
+     "letter": "B19971003",
+     "text": "The idea, in this age of marketing, is to build a nationally recognizable name, a \"franchise.\" Simply put, marketing, not management, has become the industry watchword."
+    },
+    {
+     "letter": "B20020425",
+     "text": "And we must restore a proper balance between stewardship and salesmanship."
+    },
+    {
+     "letter": "B20070612",
+     "text": "Over the past half-century-plus, the mission of the fund business has turned from managing assets to gathering assets, from stewardship to salesmanship."
+    }
+   ]
+  },
+  {
+   "id": "profession",
+   "family": "ind",
+   "label": "A profession or a business",
+   "rx": "business\\b.{0,20}\\bprofession\\b|\\bprofession\\b.{0,20}\\bbusiness\\b",
+   "say": "Money management was once a profession with some business in it. He says it has become a business with a little profession left.",
+   "quotes": [
+    {
+     "letter": "B19990310",
+     "text": "It is this industry's failure to find the proper balance between the conflicting interests of investing as a business and investing as a profession of which I shall speak this evening."
+    },
+    {
+     "letter": "B20001016",
+     "text": "But the heart of the matter is that there is a difference, however difficult to measure, between a business and a profession."
+    }
+   ]
+  },
+  {
+   "id": "scandal",
+   "family": "ind",
+   "label": "Scandals and trust",
+   "rx": "scandal\\w*|late trading|Spitzer",
+   "say": "The fund trading scandals come up again and again, as proof that the owners' interest was second.",
+   "quotes": [
+    {
+     "letter": "B20040420",
+     "text": "Disgusting as they are to someone like me who has made fund management his lifes work, the recent market timing scandals have a good side."
+    },
+    {
+     "letter": "B20050102",
+     "text": "This scandal exemplifies the extent to which salesmanship has triumphed over stewardship."
+    },
+    {
+     "letter": "B20060101",
+     "text": "Our reputation for integrity, sadly, has been tarred by the brush of a broad-ranging series of scandals."
+    }
+   ]
+  },
+  {
+   "id": "innovation",
+   "family": "ind",
+   "label": "New products and ETFs",
+   "rx": "exchange-traded|\\bETFs?\\b|financial innovation|product proliferation|new products",
+   "say": "He is wary of new products and of index funds used as trading tools.",
+   "quotes": [
+    {
+     "letter": "B19980224",
+     "text": "And we create untested \"new products\" that are apt to be attractive only for a moment in time."
+    },
+    {
+     "letter": "B20001204",
+     "text": "While indexing of all types continues to grow, much of the recent growth has come, not through conventional index funds, but through novel index funds known as ETFs (exchange-traded funds)."
+    },
+    {
+     "letter": "B20051207",
+     "text": "I'm also amused by the idea of the classic ETF as a temporary holding between manager changes."
+    }
+   ]
+  },
+  {
+   "id": "smith",
+   "family": "person",
+   "label": "Adam Smith",
+   "rx": "adam smith",
+   "say": "He cites Adam Smith often, for the invisible hand and for its limits.",
+   "quotes": [
+    {
+     "letter": "B20020612",
+     "text": "Adam Smith believed that it was part of human nature to strive for economic growth."
+    },
+    {
+     "letter": "B20031001",
+     "text": "Adam Smith, that patron saint of capitalism, would not have been surprised by this outcome."
+    },
+    {
+     "letter": "B20061101",
+     "text": "One is what I call the \"Adam Smith Solution,\" the Invisible Hand of competition that he described in The Wealth of Nations ."
+    }
+   ]
+  },
+  {
+   "id": "wellington",
+   "family": "person",
+   "label": "Wellington and being fired",
+   "rx": "wellington (management|fund)|walter (l\\. )?morgan|fired",
+   "say": "He began at Wellington, was removed as its head in 1974, and started Vanguard from there.",
+   "quotes": [
+    {
+     "letter": "B19980224",
+     "text": "I was a man with a somewhat checkered record of accomplishment, having been fired as the head of Wellington Management Company scarcely three years earlier."
+    },
+    {
+     "letter": "B20000309",
+     "text": "Nonetheless, removed from my position as head of Wellington Management Company, I decided to pursue an unprecedented course of action."
+    }
+   ]
+  },
+  {
+   "id": "princeton",
+   "family": "person",
+   "label": "The Princeton thesis",
+   "rx": "princeton",
+   "say": "His 1951 senior thesis on mutual funds, and the university that gave him a scholarship, are where he says it began.",
+   "quotes": [
+    {
+     "letter": "B19970401",
+     "text": "When I was a junior at Princeton University looking for an idea for my senior thesis, I sought a topic that literally no one had ever written about in a serious academic paper."
+    },
+    {
+     "letter": "B19981117",
+     "text": "I won admission to Princeton, and, to make it financially possible for me to go there, the University gave me both a full scholarship and a job."
+    },
+    {
+     "letter": "B20040528",
+     "text": "Were there no Princeton, there would be no Vanguard."
+    }
+   ]
+  },
+  {
+   "id": "heart",
+   "family": "person",
+   "label": "His heart transplant",
+   "rx": "heart transplant|new heart|my heart|second chance",
+   "say": "He speaks of the 1996 heart transplant that, in his words, gave him a second chance at life.",
+   "quotes": [
+    {
+     "letter": "B20031027",
+     "text": "Only seven months earlier, I was the beneficiary of a heart transplant, a miracle that gave me a second chance at life ."
+    },
+    {
+     "letter": "B20041111",
+     "text": "While I've had, well, a change of heart since then, I assure you that my new heart is in the same place as the old one, and I continue on my seemingly career-long crusade to build a better world for investors."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "Family and the family motto",
+   "rx": "my (wife|children|son|sons|brother|grandchild\\w*|family|mother|father)|press on,? regardless",
+   "say": "His family comes in as motto, as upbringing, and as the reader he has in mind.",
+   "quotes": [
+    {
+     "letter": "B19981117",
+     "text": "My father soon moved to New York, and my mother, terminally ill, remained in Philadelphia."
+    },
+    {
+     "letter": "B20030423",
+     "text": "If there were a single phrase that best articulates the attitude of a business that both deserves and rewards a great workforce, it would be \"press on regardless.\" It is a rule of life that my family has held high, my motto for as long as I can remember."
+    },
+    {
+     "letter": "B20090330",
+     "text": "When the time comes, I'm hoping that my son, in turn, will read it to his son, your classmate."
+    }
+   ]
+  },
+  {
+   "id": "cites",
+   "family": "person",
+   "label": "Who he cites",
+   "rx": "Samuelson|Malkiel|Keynes|Buffett|Ben Graham|Volcker",
+   "say": "Economists and investors he leans on: Samuelson, Keynes, Buffett and others.",
+   "quotes": [
+    {
+     "letter": "B20021018",
+     "text": "My introduction to economics came in my sophomore year when I opened the first edition of Paul Samuelson's Economics: An Introductory Analysis ."
+    },
+    {
+     "letter": "B20041111",
+     "text": "Keynes helped us make this distinction by pointing out that the state of long-term expectation is a combination of enterprise (\"forecasting the prospective yield of assets over their whole life\") and speculation (\"forecasting the psychology of the market\")."
+    },
+    {
+     "letter": "B20061027",
+     "text": "Keynes was deeply concerned about the societal implications of the growing role of short-term speculation on stock prices."
+    }
+   ]
+  },
+  {
+   "id": "luck",
+   "family": "person",
+   "label": "Luck",
+   "rx": "\\bluck\\b|\\blucky\\b|serendipity|I (was|am) wrong|my (biggest )?mistake",
+   "say": "He puts his own career, and the good years of the market, down in part to luck.",
+   "quotes": [
+    {
+     "letter": "B19970517",
+     "text": "I've said a thousand times, \"never confuse genius with luck and a bull market,\" and we've surely enjoyed both."
+    },
+    {
+     "letter": "B20010613",
+     "text": "What a thrill it is for me to help others walk along the lucky path that I have trod through life ."
+    }
+   ]
+  },
+  {
+   "id": "character",
+   "family": "values",
+   "label": "Character and ethics",
+   "rx": "character|integrity|ethic|moral",
+   "say": "He argues that markets and firms run on character, and that rules cannot replace it.",
+   "quotes": [
+    {
+     "letter": "B19970904",
+     "text": "A structure in which the client is treated not as a mere customer, but as an owner, has a wonderful mission and even ethical virtues."
+    },
+    {
+     "letter": "B20041111",
+     "text": "Our founding fathers believed in high moral standards, in a just society, and in the virtuous conduct of our affairs."
+    },
+    {
+     "letter": "B20061027",
+     "text": "But I do care, and care deeply, about integrity in financial reporting."
+    }
+   ]
+  },
+  {
+   "id": "leadership",
+   "family": "values",
+   "label": "Leadership and the crew",
+   "rx": "leadership|entrepreneur\\w*|\\bcrew\\b",
+   "say": "He writes about leadership, entrepreneurs and the people who work at Vanguard, whom he calls the crew.",
+   "quotes": [
+    {
+     "letter": "B19970517",
+     "text": "And we care about our crew (we don't much care for the term \"employee\"), another set of human beings, giving them the same commitment of loyalty that they give to the firm."
+    },
+    {
+     "letter": "B20020410",
+     "text": "When I read Lord Nelson's inspirational congratulatory dispatch to his crew, signed on the deck of his flagship, HMS Vanguard , I knew immediately that I had found the name for my new company."
+    }
+   ]
+  },
+  {
+   "id": "retirement",
+   "family": "values",
+   "label": "Saving for retirement",
+   "rx": "social security|retirement|401\\(?k\\)?",
+   "say": "Most people invest to retire, so he judges fund costs by what they leave of a lifetime of saving.",
+   "quotes": [
+    {
+     "letter": "B20050210",
+     "text": "Our investment system, our government retirement programs, our private retirement programs, indeed, all of the securities owned by our stockowners as a group, is plagued by the same relentless rules."
+    },
+    {
+     "letter": "B19970904",
+     "text": "These three salutary tax changes helped cause wide shifts in individual savings preferences and brought new focus on saving for retirement."
+    }
+   ]
+  }
+ ]
+}

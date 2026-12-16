@@ -1,0 +1,3082 @@
+{
+"families": [
+{
+"id": "cost",
+"label": "Costs and the arithmetic",
+"color": "--c-ride"
+},
+{
+"id": "index",
+"label": "Indexing and simplicity",
+"color": "--c-right"
+},
+{
+"id": "spec",
+"label": "Investing versus speculating",
+"color": "--c-cut"
+},
+{
+"id": "mkt",
+"label": "What drives returns",
+"color": "--c-stk"
+},
+{
+"id": "gov",
+"label": "Owners, directors and governance",
+"color": "--c-size"
+},
+{
+"id": "ind",
+"label": "The fund industry",
+"color": "--c-old"
+},
+{
+"id": "person",
+"label": "The person in the speeches",
+"color": "--c-feel"
+},
+{
+"id": "values",
+"label": "Character and the wider world",
+"color": "--c-world"
+}
+],
+"eras": [
+{
+"label": "1996–99"
+},
+{
+"label": "2000–01"
+},
+{
+"label": "2002–03"
+},
+{
+"label": "2004–05"
+},
+{
+"label": "2006–09"
+}
+],
+"min": 2,
+"letters": [
+{
+"id": "B19960508",
+"year": 1996,
+"title": "Be Not the First...Nor Yet the Last"
+},
+{
+"id": "B19970401",
+"year": 1997,
+"title": "The First Index Mutual Fund"
+},
+{
+"id": "B19970403",
+"year": 1997,
+"title": "To What Avail? Computer Technology and Mutual Funds"
+},
+{
+"id": "B19970517",
+"year": 1997,
+"title": "On Leadership"
+},
+{
+"id": "B19970613",
+"year": 1997,
+"title": "The Implications of Style Analysis on Mutual Fund Performance Evaluation"
+},
+{
+"id": "B19970717",
+"year": 1997,
+"title": "The Investment Outlook and Strategies in Our Global World"
+},
+{
+"id": "B19970904",
+"year": 1997,
+"title": "Mutual Funds and Life Insurance: Contrasts and Parallels"
+},
+{
+"id": "B19970916",
+"year": 1997,
+"title": "Reflections on the Spirit of Entrepreneurship"
+},
+{
+"id": "B19971003",
+"year": 1997,
+"title": "The Investment Implications of the Great Mutual Fund Boom"
+},
+{
+"id": "B19971112",
+"year": 1997,
+"title": "Mutual Funds: Parallaxes and Taxes"
+},
+{
+"id": "B19980129",
+"year": 1998,
+"title": "Bogle on Investment Performance and the Law of Gravity: Reversion to the Mean"
+},
+{
+"id": "B19980224",
+"year": 1998,
+"title": "Honoring Our $4 Trillion Trust: Mutual Funds in the 21st Century"
+},
+{
+"id": "B19980318",
+"year": 1998,
+"title": "Bond Funds: Treadmill to Oblivion?"
+},
+{
+"id": "B19980329",
+"year": 1998,
+"title": "The Search for the Holy Grail"
+},
+{
+"id": "B19980521",
+"year": 1998,
+"title": "The Four Dimensions of Investment Return"
+},
+{
+"id": "B19981026",
+"year": 1998,
+"title": "Creating Shareholder Value"
+},
+{
+"id": "B19981117",
+"year": 1998,
+"title": "Acres of Diamonds"
+},
+{
+"id": "B19990130",
+"year": 1999,
+"title": "Investing with Simplicity"
+},
+{
+"id": "B19990310",
+"year": 1999,
+"title": "Investment Management Business...or Profession and What Role Does the Law Play"
+},
+{
+"id": "B19990503",
+"year": 1999,
+"title": "Globalization of Mutual Funds: Perspective, Prospects, and Trust"
+},
+{
+"id": "B19990604",
+"year": 1999,
+"title": "Gentlemen...to Save our Business From Ruin, We Must Reduce Expenses"
+},
+{
+"id": "B19990617",
+"year": 1999,
+"title": "Adam Smith, the Invisible Hand, and the Mutual Fund Industry"
+},
+{
+"id": "B19991005",
+"year": 1999,
+"title": "The Economics of the Mutual Fund Industry: For Fund Investors...For Fund Managers"
+},
+{
+"id": "B19991016",
+"year": 1999,
+"title": "The Dream of a Perfect Plan"
+},
+{
+"id": "B19991110",
+"year": 1999,
+"title": "Give the Bond Fund Investor a Fair Shake"
+},
+{
+"id": "B19991207",
+"year": 1999,
+"title": "Human Beings: Essential Link in the Service-Profit Chain"
+},
+{
+"id": "B20000202",
+"year": 2000,
+"title": "Technology: Follower or Leader? Bane or Blessing?"
+},
+{
+"id": "B20000309",
+"year": 2000,
+"title": "The Power of Words, Ideas, Ideals, and Books"
+},
+{
+"id": "B20000406",
+"year": 2000,
+"title": "Risk Control in an Era of Confidence"
+},
+{
+"id": "B20000505",
+"year": 2000,
+"title": "A Businessman-Philosopher Considers the New Millennium"
+},
+{
+"id": "B20000515",
+"year": 2000,
+"title": "Mutual Funds at the Millennium: Fund Directors and Fund Myths"
+},
+{
+"id": "B20000615",
+"year": 2000,
+"title": "Bread and Circuses"
+},
+{
+"id": "B20001016",
+"year": 2000,
+"title": "Public Accounting: Profession or Business"
+},
+{
+"id": "B20001019",
+"year": 2000,
+"title": "The Vanguard Story: Luck, Leadership, and Strategy"
+},
+{
+"id": "B20001204",
+"year": 2000,
+"title": "What Can Active Managers Learn from Index Funds?"
+},
+{
+"id": "B20010128",
+"year": 2001,
+"title": "Mutual Fund Directors"
+},
+{
+"id": "B20010215",
+"year": 2001,
+"title": "The Stock Market Universe- Stars, Comets, and the Sun"
+},
+{
+"id": "B20010321",
+"year": 2001,
+"title": "After the Fall: What's Next for the Stock Market and the Mutual Fund Industry"
+},
+{
+"id": "B20010416",
+"year": 2001,
+"title": "A Tale of Two Cities"
+},
+{
+"id": "B20010513",
+"year": 2001,
+"title": "When Commitment Leads, Providence Follows"
+},
+{
+"id": "B20010613",
+"year": 2001,
+"title": "One in Mission"
+},
+{
+"id": "B20011002",
+"year": 2001,
+"title": "What Will Survive Of Us Is Love"
+},
+{
+"id": "B20011021",
+"year": 2001,
+"title": "Three Challenges of Investing"
+},
+{
+"id": "B20011022",
+"year": 2001,
+"title": "The Marriage of Information Technology and Investing"
+},
+{
+"id": "B20020117",
+"year": 2002,
+"title": "Energy and Persistence Conquer All Things"
+},
+{
+"id": "B20020214",
+"year": 2002,
+"title": "Just When We Need It Most..."
+},
+{
+"id": "B20020410",
+"year": 2002,
+"title": "Leadership: Creating a Firm with Character"
+},
+{
+"id": "B20020425",
+"year": 2002,
+"title": "The End of Mutual Fund Dominance"
+},
+{
+"id": "B20020430",
+"year": 2002,
+"title": "An Index Fundamentalist Goes Back to the Drawing Board"
+},
+{
+"id": "B20020612",
+"year": 2002,
+"title": "Honoring Adam Smith"
+},
+{
+"id": "B20020626",
+"year": 2002,
+"title": "The Telltale Chart"
+},
+{
+"id": "B20021018",
+"year": 2002,
+"title": "The Perils of Numeracy"
+},
+{
+"id": "B20021031",
+"year": 2002,
+"title": "The Investment Dilemma of the Philanthropic Investor"
+},
+{
+"id": "B20030114",
+"year": 2003,
+"title": "The Mutual Fund Industry in 2003: Back to the Future"
+},
+{
+"id": "B20030224",
+"year": 2003,
+"title": "What Went Wrong in Corporate America?"
+},
+{
+"id": "B20030423",
+"year": 2003,
+"title": "Twelve Rules for Building a Great Work Force"
+},
+{
+"id": "B20030601",
+"year": 2003,
+"title": "Choosing the Right Path"
+},
+{
+"id": "B20030611",
+"year": 2003,
+"title": "Owners Capitalism vs. Managers Capitalism"
+},
+{
+"id": "B20030614",
+"year": 2003,
+"title": "Chasing the Rabbit"
+},
+{
+"id": "B20031001",
+"year": 2003,
+"title": "Somebody's Gotta Keep an Eye on These Geniuses"
+},
+{
+"id": "B20031027",
+"year": 2003,
+"title": "It's an Ill Wind That Blows No Good"
+},
+{
+"id": "B20031121",
+"year": 2003,
+"title": "Corporate Governance and Mutual Fund Governance - Reflections at a Time of Crisis"
+},
+{
+"id": "B20040105",
+"year": 2004,
+"title": "Has Your Fund Manager Betrayed Your Trust?"
+},
+{
+"id": "B20040121",
+"year": 2004,
+"title": "Re-Mutualizing the Mutual Fund Industry"
+},
+{
+"id": "B20040226",
+"year": 2004,
+"title": "Corporate Governance: The New Reality"
+},
+{
+"id": "B20040420",
+"year": 2004,
+"title": "Resource Allocation and Strategic Planning at the Securities and Exchange Commission"
+},
+{
+"id": "B20040505",
+"year": 2004,
+"title": "Mutual Funds in the Coming Century"
+},
+{
+"id": "B20040528",
+"year": 2004,
+"title": "Vanguard, Child of Princeton"
+},
+{
+"id": "B20040930",
+"year": 2004,
+"title": "Convergence! The Great Paradox"
+},
+{
+"id": "B20041026",
+"year": 2004,
+"title": "Character Counts in Business, in Markets, and in Each Firm"
+},
+{
+"id": "B20041111",
+"year": 2004,
+"title": "A New Era for Corporate America, for Mutual Funds, and for Investors"
+},
+{
+"id": "B20050102",
+"year": 2005,
+"title": "The Mutual Fund Industry 60 Years Later: For Better or Worse?"
+},
+{
+"id": "B20050202",
+"year": 2005,
+"title": "In Investing, You Get What You Don't Pay For"
+},
+{
+"id": "B20050210",
+"year": 2005,
+"title": "The Relentless Rules of Humble Arithmetic"
+},
+{
+"id": "B20050310",
+"year": 2005,
+"title": "Corporate Governance: What's Next?"
+},
+{
+"id": "B20050411",
+"year": 2005,
+"title": "The Ownership of Corporate America"
+},
+{
+"id": "B20050524",
+"year": 2005,
+"title": "The Arithmetic of Mutual Fund Investing Is More Important Than Ever"
+},
+{
+"id": "B20051003",
+"year": 2005,
+"title": "The Amazing Disappearance of the Individual Stockholder"
+},
+{
+"id": "B20051015",
+"year": 2005,
+"title": "The Uncanny Ability to Recognize the Obvious"
+},
+{
+"id": "B20051207",
+"year": 2005,
+"title": "The Chief Cornerstone"
+},
+{
+"id": "B20060101",
+"year": 2006,
+"title": "The Relentless Rules of Humble Arithmetic"
+},
+{
+"id": "B20060125",
+"year": 2006,
+"title": "Capitalism, Entrepreneurship, and Investing: The 18th Century vs. the 21st Century"
+},
+{
+"id": "B20060208",
+"year": 2006,
+"title": "The Battle for the Soul of Capitalism"
+},
+{
+"id": "B20060224",
+"year": 2006,
+"title": "How a Profession with Elements of a Business Became a Business with Elements of a Profession"
+},
+{
+"id": "B20060406",
+"year": 2006,
+"title": "Investment Wisdom and Human Values"
+},
+{
+"id": "B20061026",
+"year": 2006,
+"title": "What's Happened to the Mutual Fund Industry?"
+},
+{
+"id": "B20061027",
+"year": 2006,
+"title": "A Tale of Two Markets"
+},
+{
+"id": "B20061101",
+"year": 2006,
+"title": "Ethical Principles and Ethical Principals"
+},
+{
+"id": "B20061116",
+"year": 2006,
+"title": "Reflections on the Importance of History, Milestones, Men, and a Moral"
+},
+{
+"id": "B20070220",
+"year": 2007,
+"title": "Designing a New Mutual Fund Industry"
+},
+{
+"id": "B20070227",
+"year": 2007,
+"title": "Vanguard: Saga of Heroes"
+},
+{
+"id": "B20070417",
+"year": 2007,
+"title": "Stewardship vs. Salesmanship, Bond Mutual Funds Gone Awry"
+},
+{
+"id": "B20070518",
+"year": 2007,
+"title": "Enough: Commencement Address, McDonough School of Business"
+},
+{
+"id": "B20070612",
+"year": 2007,
+"title": "A Question So Important That It Should Be Hard to Think About Anything Else"
+},
+{
+"id": "B20071011",
+"year": 2007,
+"title": "Black Monday and Black Swans"
+},
+{
+"id": "B20071015",
+"year": 2007,
+"title": "High Standards of Commercial Honor"
+},
+{
+"id": "B20071130",
+"year": 2007,
+"title": "When Does Innovation Go Too Far?"
+},
+{
+"id": "B20081014",
+"year": 2008,
+"title": "Economics, Politics, and the Financial Markets"
+},
+{
+"id": "B20090212",
+"year": 2009,
+"title": "Fixing a Broken Financial System"
+},
+{
+"id": "B20090313",
+"year": 2009,
+"title": "Building a Fiduciary Society"
+},
+{
+"id": "B20090330",
+"year": 2009,
+"title": "If You Can Trust Yourself…"
+},
+{
+"id": "B20090401",
+"year": 2009,
+"title": "The Fiduciary Principle: No Man Can Serve Two Masters"
+},
+{
+"id": "B20090430",
+"year": 2009,
+"title": "Aspiring to Build a Better Financial World"
+},
+{
+"id": "B20090513",
+"year": 2009,
+"title": "The Culture That Gave Rise To The Current Financial Crisis"
+},
+{
+"id": "B20090528",
+"year": 2009,
+"title": "When a Man Comes to Himself"
+}
+],
+"years": [
+{
+"year": 1996,
+"memos": [
+{
+"id": "B19960508",
+"title": "Be Not the First...Nor Yet the Last",
+"date": "1996-05-08",
+"words": 4253,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19960508.html"
+}
+]
+},
+{
+"year": 1997,
+"memos": [
+{
+"id": "B19970401",
+"title": "The First Index Mutual Fund",
+"date": "1997-04-01",
+"words": 14017,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19970401.html"
+},
+{
+"id": "B19970403",
+"title": "To What Avail? Computer Technology and Mutual Funds",
+"date": "1997-04-03",
+"words": 4426,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19970403.html"
+},
+{
+"id": "B19970517",
+"title": "On Leadership",
+"date": "1997-05-17",
+"words": 2553,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19970517.html"
+},
+{
+"id": "B19970613",
+"title": "The Implications of Style Analysis on Mutual Fund Performance Evaluation",
+"date": "1997-06-13",
+"words": 3683,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19970613.html"
+},
+{
+"id": "B19970717",
+"title": "The Investment Outlook and Strategies in Our Global World",
+"date": "1997-07-17",
+"words": 1995,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19970717.html"
+},
+{
+"id": "B19970904",
+"title": "Mutual Funds and Life Insurance: Contrasts and Parallels",
+"date": "1997-09-04",
+"words": 3948,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19970904.html"
+},
+{
+"id": "B19970916",
+"title": "Reflections on the Spirit of Entrepreneurship",
+"date": "1997-09-16",
+"words": 3601,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19970916.html"
+},
+{
+"id": "B19971003",
+"title": "The Investment Implications of the Great Mutual Fund Boom",
+"date": "1997-10-03",
+"words": 6402,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19971003.html"
+},
+{
+"id": "B19971112",
+"title": "Mutual Funds: Parallaxes and Taxes",
+"date": "1997-11-12",
+"words": 6184,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19971112.html"
+}
+]
+},
+{
+"year": 1998,
+"memos": [
+{
+"id": "B19980129",
+"title": "Bogle on Investment Performance and the Law of Gravity: Reversion to the Mean",
+"date": "1998-01-29",
+"words": 5646,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19980129.html"
+},
+{
+"id": "B19980224",
+"title": "Honoring Our $4 Trillion Trust: Mutual Funds in the 21st Century",
+"date": "1998-02-24",
+"words": 5785,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19980224.html"
+},
+{
+"id": "B19980318",
+"title": "Bond Funds: Treadmill to Oblivion?",
+"date": "1998-03-18",
+"words": 5598,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19980318.html"
+},
+{
+"id": "B19980329",
+"title": "The Search for the Holy Grail",
+"date": "1998-03-29",
+"words": 5370,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19980329.html"
+},
+{
+"id": "B19980521",
+"title": "The Four Dimensions of Investment Return",
+"date": "1998-05-21",
+"words": 5116,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19980521.html"
+},
+{
+"id": "B19981026",
+"title": "Creating Shareholder Value",
+"date": "1998-10-26",
+"words": 6176,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19981026.html"
+},
+{
+"id": "B19981117",
+"title": "Acres of Diamonds",
+"date": "1998-11-17",
+"words": 3460,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19981117.html"
+}
+]
+},
+{
+"year": 1999,
+"memos": [
+{
+"id": "B19990130",
+"title": "Investing with Simplicity",
+"date": "1999-01-30",
+"words": 7268,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19990130.html"
+},
+{
+"id": "B19990310",
+"title": "Investment Management Business...or Profession and What Role Does the Law Play",
+"date": "1999-03-10",
+"words": 3529,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19990310.html"
+},
+{
+"id": "B19990503",
+"title": "Globalization of Mutual Funds: Perspective, Prospects, and Trust",
+"date": "1999-05-03",
+"words": 3332,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19990503.html"
+},
+{
+"id": "B19990604",
+"title": "Gentlemen...to Save our Business From Ruin, We Must Reduce Expenses",
+"date": "1999-06-04",
+"words": 2476,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19990604.html"
+},
+{
+"id": "B19990617",
+"title": "Adam Smith, the Invisible Hand, and the Mutual Fund Industry",
+"date": "1999-06-17",
+"words": 2372,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19990617.html"
+},
+{
+"id": "B19991005",
+"title": "The Economics of the Mutual Fund Industry: For Fund Investors...For Fund Managers",
+"date": "1999-10-05",
+"words": 5518,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19991005.html"
+},
+{
+"id": "B19991016",
+"title": "The Dream of a Perfect Plan",
+"date": "1999-10-16",
+"words": 5890,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19991016.html"
+},
+{
+"id": "B19991110",
+"title": "Give the Bond Fund Investor a Fair Shake",
+"date": "1999-11-10",
+"words": 2859,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/lib/sp19991110.html"
+},
+{
+"id": "B19991207",
+"title": "Human Beings: Essential Link in the Service-Profit Chain",
+"date": "1999-12-07",
+"words": 5955,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp19991207.html"
+}
+]
+},
+{
+"year": 2000,
+"memos": [
+{
+"id": "B20000202",
+"title": "Technology: Follower or Leader? Bane or Blessing?",
+"date": "2000-02-02",
+"words": 4917,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20000202.html"
+},
+{
+"id": "B20000309",
+"title": "The Power of Words, Ideas, Ideals, and Books",
+"date": "2000-03-09",
+"words": 5129,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20000309.html"
+},
+{
+"id": "B20000406",
+"title": "Risk Control in an Era of Confidence",
+"date": "2000-04-06",
+"words": 6601,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20000406.html"
+},
+{
+"id": "B20000505",
+"title": "A Businessman-Philosopher Considers the New Millennium",
+"date": "2000-05-05",
+"words": 2768,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20000505.html"
+},
+{
+"id": "B20000515",
+"title": "Mutual Funds at the Millennium: Fund Directors and Fund Myths",
+"date": "2000-05-15",
+"words": 5994,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20000515.html"
+},
+{
+"id": "B20000615",
+"title": "Bread and Circuses",
+"date": "2000-06-15",
+"words": 4141,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20000615.html"
+},
+{
+"id": "B20001016",
+"title": "Public Accounting: Profession or Business",
+"date": "2000-10-16",
+"words": 3987,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20001016.html"
+},
+{
+"id": "B20001019",
+"title": "The Vanguard Story: Luck, Leadership, and Strategy",
+"date": "2000-10-19",
+"words": 5817,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20001019.html"
+},
+{
+"id": "B20001204",
+"title": "What Can Active Managers Learn from Index Funds?",
+"date": "2000-12-04",
+"words": 5994,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20001204.html"
+}
+]
+},
+{
+"year": 2001,
+"memos": [
+{
+"id": "B20010128",
+"title": "Mutual Fund Directors",
+"date": "2001-01-28",
+"words": 2036,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20010128.html"
+},
+{
+"id": "B20010215",
+"title": "The Stock Market Universe- Stars, Comets, and the Sun",
+"date": "2001-02-15",
+"words": 6283,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20010215.html"
+},
+{
+"id": "B20010321",
+"title": "After the Fall: What's Next for the Stock Market and the Mutual Fund Industry",
+"date": "2001-03-21",
+"words": 4984,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20010321.html"
+},
+{
+"id": "B20010416",
+"title": "A Tale of Two Cities",
+"date": "2001-04-16",
+"words": 4894,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20010416.html"
+},
+{
+"id": "B20010513",
+"title": "When Commitment Leads, Providence Follows",
+"date": "2001-05-13",
+"words": 2096,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20010513.html"
+},
+{
+"id": "B20010613",
+"title": "One in Mission",
+"date": "2001-06-13",
+"words": 1687,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20010613.html"
+},
+{
+"id": "B20011002",
+"title": "What Will Survive Of Us Is Love",
+"date": "2001-10-02",
+"words": 4440,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20011002.html"
+},
+{
+"id": "B20011021",
+"title": "Three Challenges of Investing",
+"date": "2001-10-21",
+"words": 4459,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20011021.html"
+},
+{
+"id": "B20011022",
+"title": "The Marriage of Information Technology and Investing",
+"date": "2001-10-22",
+"words": 7053,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20011022.html"
+}
+]
+},
+{
+"year": 2002,
+"memos": [
+{
+"id": "B20020117",
+"title": "Energy and Persistence Conquer All Things",
+"date": "2002-01-17",
+"words": 3919,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20020117.html"
+},
+{
+"id": "B20020214",
+"title": "Just When We Need It Most...",
+"date": "2002-02-14",
+"words": 8149,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20020214.html"
+},
+{
+"id": "B20020410",
+"title": "Leadership: Creating a Firm with Character",
+"date": "2002-04-10",
+"words": 5907,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20020410.html"
+},
+{
+"id": "B20020425",
+"title": "The End of Mutual Fund Dominance",
+"date": "2002-04-25",
+"words": 3955,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20020425.html"
+},
+{
+"id": "B20020430",
+"title": "An Index Fundamentalist Goes Back to the Drawing Board",
+"date": "2002-04-30",
+"words": 3713,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20020430.html"
+},
+{
+"id": "B20020612",
+"title": "Honoring Adam Smith",
+"date": "2002-06-12",
+"words": 2145,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20020612a.html"
+},
+{
+"id": "B20020626",
+"title": "The Telltale Chart",
+"date": "2002-06-26",
+"words": 5800,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20020626.html"
+},
+{
+"id": "B20021018",
+"title": "The Perils of Numeracy",
+"date": "2002-10-18",
+"words": 6657,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20021018.html"
+},
+{
+"id": "B20021031",
+"title": "The Investment Dilemma of the Philanthropic Investor",
+"date": "2002-10-31",
+"words": 5647,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20021031.html"
+}
+]
+},
+{
+"year": 2003,
+"memos": [
+{
+"id": "B20030114",
+"title": "The Mutual Fund Industry in 2003: Back to the Future",
+"date": "2003-01-14",
+"words": 5372,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20030114.html"
+},
+{
+"id": "B20030224",
+"title": "What Went Wrong in Corporate America?",
+"date": "2003-02-24",
+"words": 7615,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20030224.html"
+},
+{
+"id": "B20030423",
+"title": "Twelve Rules for Building a Great Work Force",
+"date": "2003-04-23",
+"words": 5040,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20030423.html"
+},
+{
+"id": "B20030601",
+"title": "Choosing the Right Path",
+"date": "2003-06-01",
+"words": 2592,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20030601.html"
+},
+{
+"id": "B20030611",
+"title": "Owners Capitalism vs. Managers Capitalism",
+"date": "2003-06-11",
+"words": 3298,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20030611.html"
+},
+{
+"id": "B20030614",
+"title": "Chasing the Rabbit",
+"date": "2003-06-14",
+"words": 1501,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20030614.html"
+},
+{
+"id": "B20031001",
+"title": "Somebody's Gotta Keep an Eye on These Geniuses",
+"date": "2003-10-01",
+"words": 7048,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20031001.html"
+},
+{
+"id": "B20031027",
+"title": "It's an Ill Wind That Blows No Good",
+"date": "2003-10-27",
+"words": 7066,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20031027.html"
+},
+{
+"id": "B20031121",
+"title": "Corporate Governance and Mutual Fund Governance - Reflections at a Time of Crisis",
+"date": "2003-11-21",
+"words": 5735,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20031121.html"
+}
+]
+},
+{
+"year": 2004,
+"memos": [
+{
+"id": "B20040105",
+"title": "Has Your Fund Manager Betrayed Your Trust?",
+"date": "2004-01-05",
+"words": 6081,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20040105.html"
+},
+{
+"id": "B20040121",
+"title": "Re-Mutualizing the Mutual Fund Industry",
+"date": "2004-01-21",
+"words": 8508,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20040121.html"
+},
+{
+"id": "B20040226",
+"title": "Corporate Governance: The New Reality",
+"date": "2004-02-26",
+"words": 4531,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20040226.html"
+},
+{
+"id": "B20040420",
+"title": "Resource Allocation and Strategic Planning at the Securities and Exchange Commission",
+"date": "2004-04-20",
+"words": 3117,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20040420.html"
+},
+{
+"id": "B20040505",
+"title": "Mutual Funds in the Coming Century",
+"date": "2004-05-05",
+"words": 5405,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20040505.html"
+},
+{
+"id": "B20040528",
+"title": "Vanguard, Child of Princeton",
+"date": "2004-05-28",
+"words": 4494,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20040528.htm"
+},
+{
+"id": "B20040930",
+"title": "Convergence! The Great Paradox",
+"date": "2004-09-30",
+"words": 8835,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20040930.htm"
+},
+{
+"id": "B20041026",
+"title": "Character Counts in Business, in Markets, and in Each Firm",
+"date": "2004-10-26",
+"words": 6422,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20041026.htm"
+},
+{
+"id": "B20041111",
+"title": "A New Era for Corporate America, for Mutual Funds, and for Investors",
+"date": "2004-11-11",
+"words": 5689,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20041111.htm"
+}
+]
+},
+{
+"year": 2005,
+"memos": [
+{
+"id": "B20050102",
+"title": "The Mutual Fund Industry 60 Years Later: For Better or Worse?",
+"date": "2005-01-02",
+"words": 6033,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20050102.htm"
+},
+{
+"id": "B20050202",
+"title": "In Investing, You Get What You Don't Pay For",
+"date": "2005-02-02",
+"words": 3150,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20050202.htm"
+},
+{
+"id": "B20050210",
+"title": "The Relentless Rules of Humble Arithmetic",
+"date": "2005-02-10",
+"words": 6633,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20050210.htm"
+},
+{
+"id": "B20050310",
+"title": "Corporate Governance: What's Next?",
+"date": "2005-03-10",
+"words": 5613,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20050310.htm"
+},
+{
+"id": "B20050411",
+"title": "The Ownership of Corporate America",
+"date": "2005-04-11",
+"words": 4357,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20050411.htm"
+},
+{
+"id": "B20050524",
+"title": "The Arithmetic of Mutual Fund Investing Is More Important Than Ever",
+"date": "2005-05-24",
+"words": 4389,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20050524.htm"
+},
+{
+"id": "B20051003",
+"title": "The Amazing Disappearance of the Individual Stockholder",
+"date": "2005-10-03",
+"words": 1547,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20051003.htm"
+},
+{
+"id": "B20051015",
+"title": "The Uncanny Ability to Recognize the Obvious",
+"date": "2005-10-15",
+"words": 3591,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20051015.htm"
+},
+{
+"id": "B20051207",
+"title": "The Chief Cornerstone",
+"date": "2005-12-07",
+"words": 5560,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20051207.htm"
+}
+]
+},
+{
+"year": 2006,
+"memos": [
+{
+"id": "B20060101",
+"title": "The Relentless Rules of Humble Arithmetic",
+"date": "2006-01-01",
+"words": 7415,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20060101.htm"
+},
+{
+"id": "B20060125",
+"title": "Capitalism, Entrepreneurship, and Investing: The 18th Century vs. the 21st Century",
+"date": "2006-01-25",
+"words": 5044,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20060125.htm"
+},
+{
+"id": "B20060208",
+"title": "The Battle for the Soul of Capitalism",
+"date": "2006-02-08",
+"words": 4042,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20060208.htm"
+},
+{
+"id": "B20060224",
+"title": "How a Profession with Elements of a Business Became a Business with Elements of a Profession",
+"date": "2006-02-24",
+"words": 5375,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20060224.htm"
+},
+{
+"id": "B20060406",
+"title": "Investment Wisdom and Human Values",
+"date": "2006-04-06",
+"words": 6253,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20060406.htm"
+},
+{
+"id": "B20061026",
+"title": "What's Happened to the Mutual Fund Industry?",
+"date": "2006-10-26",
+"words": 4789,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20061026.htm"
+},
+{
+"id": "B20061027",
+"title": "A Tale of Two Markets",
+"date": "2006-10-27",
+"words": 3375,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20061027.htm"
+},
+{
+"id": "B20061101",
+"title": "Ethical Principles and Ethical Principals",
+"date": "2006-11-01",
+"words": 4154,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20061101.htm"
+},
+{
+"id": "B20061116",
+"title": "Reflections on the Importance of History, Milestones, Men, and a Moral",
+"date": "2006-11-16",
+"words": 3201,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20061116.htm"
+}
+]
+},
+{
+"year": 2007,
+"memos": [
+{
+"id": "B20070220",
+"title": "Designing a New Mutual Fund Industry",
+"date": "2007-02-20",
+"words": 5621,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20070220.htm"
+},
+{
+"id": "B20070227",
+"title": "Vanguard: Saga of Heroes",
+"date": "2007-02-27",
+"words": 8104,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20070227.htm"
+},
+{
+"id": "B20070417",
+"title": "Stewardship vs. Salesmanship, Bond Mutual Funds Gone Awry",
+"date": "2007-04-17",
+"words": 5817,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20070417.html"
+},
+{
+"id": "B20070518",
+"title": "Enough: Commencement Address, McDonough School of Business",
+"date": "2007-05-18",
+"words": 1715,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20070518.htm"
+},
+{
+"id": "B20070612",
+"title": "A Question So Important That It Should Be Hard to Think About Anything Else",
+"date": "2007-06-12",
+"words": 2940,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20070612.html"
+},
+{
+"id": "B20071011",
+"title": "Black Monday and Black Swans",
+"date": "2007-10-11",
+"words": 7276,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20071011.html"
+},
+{
+"id": "B20071015",
+"title": "High Standards of Commercial Honor",
+"date": "2007-10-15",
+"words": 8325,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20071015.html"
+},
+{
+"id": "B20071130",
+"title": "When Does Innovation Go Too Far?",
+"date": "2007-11-30",
+"words": 4426,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20071130.html"
+}
+]
+},
+{
+"year": 2008,
+"memos": [
+{
+"id": "B20081014",
+"title": "Economics, Politics, and the Financial Markets",
+"date": "2008-10-14",
+"words": 2428,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20081014.html"
+}
+]
+},
+{
+"year": 2009,
+"memos": [
+{
+"id": "B20090212",
+"title": "Fixing a Broken Financial System",
+"date": "2009-02-12",
+"words": 5323,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20090212.html"
+},
+{
+"id": "B20090313",
+"title": "Building a Fiduciary Society",
+"date": "2009-03-13",
+"words": 4558,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20090313.html"
+},
+{
+"id": "B20090330",
+"title": "If You Can Trust Yourself…",
+"date": "2009-03-30",
+"words": 2672,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20090330.html"
+},
+{
+"id": "B20090401",
+"title": "The Fiduciary Principle: No Man Can Serve Two Masters",
+"date": "2009-04-01",
+"words": 6320,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20090401.html"
+},
+{
+"id": "B20090430",
+"title": "Aspiring to Build a Better Financial World",
+"date": "2009-04-30",
+"words": 5552,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20090430.html"
+},
+{
+"id": "B20090513",
+"title": "The Culture That Gave Rise To The Current Financial Crisis",
+"date": "2009-05-13",
+"words": 5946,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20090513.html"
+},
+{
+"id": "B20090528",
+"title": "When a Man Comes to Himself",
+"date": "2009-05-28",
+"words": 2192,
+"src": "https://web.archive.org/web/2010/http://www.vanguard.com/bogle_site/sp20090528.html"
+}
+]
+}
+],
+"totals": {
+"letters": 105,
+"words": 518669,
+"first": 1996,
+"last": 2009
+},
+"themes": [
+{
+"id": "fees",
+"family": "cost",
+"label": "Fees and sales charges",
+"say": "He lists the fees one by one: management fees, sales loads and distribution charges.",
+"quotes": [
+{
+"letter": "B20011022",
+"text": "The index fund could merely buy all of the stocks in the market and hold them forever, paying no advisory fees, engaging in no costly portfolio trading, holding administrative and marketing costs to rock-bottom levels, and charging no sales loads."
+},
+{
+"letter": "B20050102",
+"text": "These distribution fees have, in part, replaced traditional front-end sales charges."
+},
+{
+"letter": "B20030224",
+"text": "Mutual funds must report to their owners not only the direct costs of mutual fund investing (such as management fees and sales loads), but the indirect costs, including the costs of past and expected portfolio turnover and its attendant tax impact."
+}
+],
+"n": 69,
+"mentions": 517,
+"bits": "111010101101111101111111111100100111110000111011100011100000111101111111110011111111110001110101100001010",
+"era": [
+[
+21,
+26
+],
+[
+10,
+18
+],
+[
+9,
+18
+],
+[
+15,
+18
+],
+[
+14,
+25
+]
+]
+},
+{
+"id": "indexfunds",
+"family": "index",
+"label": "Index funds",
+"say": "Buy the whole market at the lowest possible cost and keep it. This is the idea he returns to most.",
+"quotes": [
+{
+"letter": "B19981026",
+"text": "Why don't they demand that the advisor make available low-cost, passively managed index funds, which have, for obvious reasons, outpaced high-cost, actively managed funds?"
+},
+{
+"letter": "B20051207",
+"text": "Since that first index fund was formed all those years ago, indexing has come of age."
+},
+{
+"letter": "B20031027",
+"text": "Indeed, whenever fund gross returns are commodity-like (for example, in stock index funds and bond index funds), the same kind of \"locked-in\" relationship of returns to costs prevails."
+}
+],
+"n": 68,
+"mentions": 936,
+"bits": "111111011111111111111011110110110110100100111011101010010001111110011101110010111111110001110001100000001",
+"era": [
+[
+24,
+26
+],
+[
+10,
+18
+],
+[
+10,
+18
+],
+[
+12,
+18
+],
+[
+12,
+25
+]
+]
+},
+{
+"id": "character",
+"family": "values",
+"label": "Character and ethics",
+"say": "He argues that markets and firms run on character, and that rules cannot replace it.",
+"quotes": [
+{
+"letter": "B19970904",
+"text": "A structure in which the client is treated not as a mere customer, but as an owner, has a wonderful mission and even ethical virtues."
+},
+{
+"letter": "B20041111",
+"text": "Our founding fathers believed in high moral standards, in a just society, and in the virtuous conduct of our affairs."
+},
+{
+"letter": "B20061027",
+"text": "But I do care, and care deeply, about integrity in financial reporting."
+}
+],
+"n": 68,
+"mentions": 593,
+"bits": "100100000011001111101101011111001011011001001111011101111101111111001111011000001110101110111111101011111",
+"era": [
+[
+13,
+26
+],
+[
+10,
+18
+],
+[
+15,
+18
+],
+[
+10,
+18
+],
+[
+20,
+25
+]
+]
+},
+{
+"id": "speculation",
+"family": "spec",
+"label": "Investment versus speculation",
+"say": "Investing is owning businesses for what they earn. Speculating is trading on what prices will do next. He treats the second as the greater danger.",
+"quotes": [
+{
+"letter": "B20000515",
+"text": "I mince no words: Fund managers, once long-term investors, have become short-term speculators ."
+},
+{
+"letter": "B20020612",
+"text": "Investors have focused on short-term speculation based on the hope that the price of a stock will rise, rather than long-term investment based on the faith that value of a corporation will increase."
+},
+{
+"letter": "B20040930",
+"text": "If investing for the longest possible time horizon was the original paradigm, surely using index funds as trading vehicles can only be described as short-term speculation."
+}
+],
+"n": 63,
+"mentions": 483,
+"bits": "010001000111000101000010001110111010111000110101011111101101110100001111111010011010111101100111111111111",
+"era": [
+[
+8,
+26
+],
+[
+12,
+18
+],
+[
+13,
+18
+],
+[
+10,
+18
+],
+[
+20,
+25
+]
+]
+},
+{
+"id": "fundamentals",
+"family": "mkt",
+"label": "Dividends, earnings and valuation",
+"say": "Stock returns come from three sources: the dividend, the growth in earnings, and the change in what investors will pay for those earnings.",
+"quotes": [
+{
+"letter": "B19991005",
+"text": "Stock returns are inevitably the result of the initial cash dividend yield, the future rate of earnings growth, and the multiple that investors place on the earnings resulting from that growth."
+},
+{
+"letter": "B20011022",
+"text": "While the methodology is the same, dividend yield plus earnings growth plus change in P/E, the confidence level is minuscule in such an explosive field."
+},
+{
+"letter": "B20060406",
+"text": "This dual nature of returns is clearly reflected in stock market history."
+}
+],
+"n": 50,
+"mentions": 605,
+"bits": "101001000010001101010010011010111000111001111101001110100000100100001110111010011000101100001111011100010",
+"era": [
+[
+10,
+26
+],
+[
+11,
+18
+],
+[
+8,
+18
+],
+[
+9,
+18
+],
+[
+12,
+25
+]
+]
+},
+{
+"id": "longterm",
+"family": "spec",
+"label": "The long term",
+"say": "The time frame decides the outcome: over a long horizon costs and the market's return dominate.",
+"quotes": [
+{
+"letter": "B19970401",
+"text": "The idea was to appeal to long-term investors and avoid the \"hot money\" of speculators."
+},
+{
+"letter": "B20011021",
+"text": "Indeed for the long-term investor, cost is the difference between success and failure."
+}
+],
+"n": 48,
+"mentions": 195,
+"bits": "011100001111011001001000011010100110010001010101000011100101110110001001010000011110010101100001011101010",
+"era": [
+[
+12,
+26
+],
+[
+8,
+18
+],
+[
+9,
+18
+],
+[
+6,
+18
+],
+[
+13,
+25
+]
+]
+},
+{
+"id": "stewardship",
+"family": "gov",
+"label": "Stewardship and fiduciary duty",
+"say": "A manager of other people's money owes them loyalty first. He sets stewardship against salesmanship.",
+"quotes": [
+{
+"letter": "B20001016",
+"text": "In my own mutual fund industry, I know that the age of professional stewardship will return."
+},
+{
+"letter": "B20040420",
+"text": "The kind of stewardship that demands that fund directors effectively represent the shareholders who elect them and to whom they are responsible under the law is rarely found in this industry."
+},
+{
+"letter": "B20060208",
+"text": "Our traditional guiding star of stewardship was transmogrified into a new star, salesmanship ."
+}
+],
+"n": 46,
+"mentions": 340,
+"bits": "000000000001000100111000010110100010010000000001000001101101111111100111011101101011100101110001000111110",
+"era": [
+[
+6,
+26
+],
+[
+5,
+18
+],
+[
+8,
+18
+],
+[
+13,
+18
+],
+[
+14,
+25
+]
+]
+},
+{
+"id": "cites",
+"family": "person",
+"label": "Who he cites",
+"say": "Economists and investors he leans on: Samuelson, Keynes, Buffett and others.",
+"quotes": [
+{
+"letter": "B20021018",
+"text": "My introduction to economics came in my sophomore year when I opened the first edition of Paul Samuelson's Economics: An Introductory Analysis ."
+},
+{
+"letter": "B20041111",
+"text": "Keynes helped us make this distinction by pointing out that the state of long-term expectation is a combination of enterprise (\"forecasting the prospective yield of assets over their whole life\") and speculation (\"forecasting the psychology of the market\")."
+},
+{
+"letter": "B20061027",
+"text": "Keynes was deeply concerned about the societal implications of the growing role of short-term speculation on stock prices."
+}
+],
+"n": 44,
+"mentions": 257,
+"bits": "011000001100010101000000000110100100001000110100000111100101000000111111011100111011101100001110100000110",
+"era": [
+[
+7,
+26
+],
+[
+7,
+18
+],
+[
+7,
+18
+],
+[
+11,
+18
+],
+[
+12,
+25
+]
+]
+},
+{
+"id": "grossnet",
+"family": "cost",
+"label": "Gross return minus cost is net return",
+"say": "The market's return, less what the fund takes out, is what the investor keeps. Funds as a group cannot beat the market before costs, so after costs they must trail it.",
+"quotes": [
+{
+"letter": "B19960508",
+"text": "The hardly complex case for indexing rests on these assumptions: That all managers as a group must by definition provide average gross returns, just as a representative index does."
+},
+{
+"letter": "B20020117",
+"text": "Both common sense and the historical record tell us that equity mutual funds as a group earn gross returns on their portfolios that equal the returns generated in the stock market, but only before fund costs are deducted."
+},
+{
+"letter": "B20050210",
+"text": "That humble arithmetic, gross return, minus cost, equals net return, has destroyed their wealth in almost precisely the measure in which our CMH suggests."
+}
+],
+"n": 42,
+"mentions": 263,
+"bits": "110010000101111000000000000000010010010000111000100110000011000100001110010111111101110001011110110100000",
+"era": [
+[
+8,
+26
+],
+[
+5,
+18
+],
+[
+6,
+18
+],
+[
+10,
+18
+],
+[
+13,
+25
+]
+]
+},
+{
+"id": "forecast",
+"family": "spec",
+"label": "Forecasts and market timing",
+"say": "Nobody has shown he can forecast the market or time it, he says, and funds that try have not done it.",
+"quotes": [
+{
+"letter": "B19991110",
+"text": "Ever the contrarian, I was deeply skeptical that any manager could consistently forecast interest rates with accuracy, and thus significantly outpace the famously efficient bond market over the long run."
+},
+{
+"letter": "B20001204",
+"text": "But you know as well as I that there's simply no evidence that funds have been successful at market timing."
+},
+{
+"letter": "B20051207",
+"text": "Intermediation costs, it turns out, are the only reliable predictors of the future relative returns of mutual funds."
+}
+],
+"n": 40,
+"mentions": 241,
+"bits": "110011000101010001000001000110000010111000010101001011000000111001011111000010010000101101000011000000110",
+"era": [
+[
+9,
+26
+],
+[
+7,
+18
+],
+[
+7,
+18
+],
+[
+9,
+18
+],
+[
+8,
+25
+]
+]
+},
+{
+"id": "bonds",
+"family": "mkt",
+"label": "Bonds and bond funds",
+"say": "The same cost logic applies to bonds, where he says the case for a low-cost fund is even clearer.",
+"quotes": [
+{
+"letter": "B19990310",
+"text": "Like money market funds, bond funds tend to provide returns consistent with the maturity and quality characteristics of their portfolios."
+},
+{
+"letter": "B20010321",
+"text": "One failing is the industry's near-shunning of bond funds just when investors needed them most."
+}
+],
+"n": 40,
+"mentions": 396,
+"bits": "110000110001101001111010110100000100010000010011000010010000000000011100001010100101000001110111100001011",
+"era": [
+[
+14,
+26
+],
+[
+4,
+18
+],
+[
+4,
+18
+],
+[
+6,
+18
+],
+[
+12,
+25
+]
+]
+},
+{
+"id": "bubble",
+"family": "mkt",
+"label": "Bubbles and crises",
+"say": "He returns to the dot-com bubble and the 2008 crisis as evidence for his other points.",
+"quotes": [
+{
+"letter": "B20011022",
+"text": "While we forgot it during the great tech bubble, the value of a technology stock, like any stock, and any stock market , is simply the discounted value of its future cash flow."
+},
+{
+"letter": "B20071130",
+"text": "We actually can measure how costly this short-lived bubble was for fund investors."
+},
+{
+"letter": "B20050102",
+"text": "Second, they have paid a selection penalty by pouring money into aggressive growth funds investing in the New Economy during the bubble while withdrawing money from value funds favoring the Old Economy."
+}
+],
+"n": 38,
+"mentions": 197,
+"bits": "010000000000000000000000000000110000111000010101001111100101100001011111011010011000101000000010111101110",
+"era": [
+[
+1,
+26
+],
+[
+6,
+18
+],
+[
+10,
+18
+],
+[
+10,
+18
+],
+[
+11,
+25
+]
+]
+},
+{
+"id": "leadership",
+"family": "values",
+"label": "Leadership and the crew",
+"say": "He writes about leadership, entrepreneurs and the people who work at Vanguard, whom he calls the crew.",
+"quotes": [
+{
+"letter": "B19970517",
+"text": "And we care about our crew (we don't much care for the term \"employee\"), another set of human beings, giving them the same commitment of loyalty that they give to the firm."
+},
+{
+"letter": "B20020410",
+"text": "When I read Lord Nelson's inspirational congratulatory dispatch to his crew, signed on the deck of his flagship, HMS Vanguard , I knew immediately that I had found the name for my new company."
+}
+],
+"n": 38,
+"mentions": 377,
+"bits": "000100010000001110000100111101010101000001011010011001010010000110010101000000100110010100100010101100000",
+"era": [
+[
+8,
+26
+],
+[
+8,
+18
+],
+[
+7,
+18
+],
+[
+6,
+18
+],
+[
+9,
+25
+]
+]
+},
+{
+"id": "turnover",
+"family": "cost",
+"label": "Trading inside the fund",
+"say": "Funds that trade often pay for it in costs and taxes, and the owner pays in the end.",
+"quotes": [
+{
+"letter": "B19990130",
+"text": "The average portfolio manager in this business lasts but five years at the helm of a fund, and when the new manager takes over, the result is high portfolio turnover, costly and tax-inefficient."
+},
+{
+"letter": "B20020425",
+"text": "And we know pretty much what those costs are: management fees, operating expenses, sales charges, portfolio turnover costs, out-of-pocket fees, and cash drag."
+},
+{
+"letter": "B20040528",
+"text": "The excessive tax costs to which funds unnecessarily subject their shareholders as the result of their incessant, often mindless, turnover."
+}
+],
+"n": 37,
+"mentions": 184,
+"bits": "111000001100011101101011100110100111110000100001000001000000101000001101001000010000110001010001000000000",
+"era": [
+[
+14,
+26
+],
+[
+9,
+18
+],
+[
+3,
+18
+],
+[
+6,
+18
+],
+[
+5,
+25
+]
+]
+},
+{
+"id": "governance",
+"family": "gov",
+"label": "Corporate governance",
+"say": "Boards should answer to the owners. He applies this to companies and to the funds that own them.",
+"quotes": [
+{
+"letter": "B19980224",
+"text": "One day, sooner rather than later, the traditional corporate governance structure must be brought to this industry."
+},
+{
+"letter": "B20031001",
+"text": "Similarly, if business executives were angels, no corporate governance would be necessary ."
+},
+{
+"letter": "B20051015",
+"text": "Owners must give a damn about the rights and responsibilities of corporate governance."
+}
+],
+"n": 34,
+"mentions": 237,
+"bits": "000000001001100100100010000000100001000000000100010001101101111111100001001101000010000100110000001101010",
+"era": [
+[
+6,
+26
+],
+[
+2,
+18
+],
+[
+9,
+18
+],
+[
+9,
+18
+],
+[
+8,
+25
+]
+]
+},
+{
+"id": "retirement",
+"family": "values",
+"label": "Saving for retirement",
+"say": "Most people invest to retire, so he judges fund costs by what they leave of a lifetime of saving.",
+"quotes": [
+{
+"letter": "B20050210",
+"text": "Our investment system, our government retirement programs, our private retirement programs, indeed, all of the securities owned by our stockowners as a group, is plagued by the same relentless rules."
+},
+{
+"letter": "B19970904",
+"text": "These three salutary tax changes helped cause wide shifts in individual savings preferences and brought new focus on saving for retirement."
+}
+],
+"n": 31,
+"mentions": 260,
+"bits": "011000100111000100010001001010010000000000010100000100100001000000100000010101001110100001001011100100000",
+"era": [
+[
+9,
+26
+],
+[
+4,
+18
+],
+[
+4,
+18
+],
+[
+4,
+18
+],
+[
+10,
+25
+]
+]
+},
+{
+"id": "broad",
+"family": "index",
+"label": "Owning the whole market",
+"say": "Broad diversification across the total market removes the risk of picking the wrong stock, sector or manager.",
+"quotes": [
+{
+"letter": "B19980129",
+"text": "Indeed, it is the extraordinarily broad diversification, the total, absolutely complete, diversity, of the total stock market index fund that commends it to investors."
+},
+{
+"letter": "B19980329",
+"text": "First, true indexing works best against the total stock market, and the all-market fund is only at the beginning of its acceptance."
+},
+{
+"letter": "B20001204",
+"text": "Finally, broad diversification, low cost, minimal portfolio turnover, and tax-efficiency conquer all."
+}
+],
+"n": 28,
+"mentions": 114,
+"bits": "110000001111010101000010000000000010100000000000001010000000001000001001110010111000010000010101100000000",
+"era": [
+[
+10,
+26
+],
+[
+2,
+18
+],
+[
+2,
+18
+],
+[
+8,
+18
+],
+[
+6,
+25
+]
+]
+},
+{
+"id": "wellington",
+"family": "person",
+"label": "Wellington and being fired",
+"say": "He began at Wellington, was removed as its head in 1974, and started Vanguard from there.",
+"quotes": [
+{
+"letter": "B19980224",
+"text": "I was a man with a somewhat checkered record of accomplishment, having been fired as the head of Wellington Management Company scarcely three years earlier."
+},
+{
+"letter": "B20000309",
+"text": "Nonetheless, removed from my position as head of Wellington Management Company, I decided to pursue an unprecedented course of action."
+}
+],
+"n": 28,
+"mentions": 175,
+"bits": "010100110001000011000100100100000100000110001010000101000000000100010000000000000101000010100101000011010",
+"era": [
+[
+9,
+26
+],
+[
+4,
+18
+],
+[
+4,
+18
+],
+[
+2,
+18
+],
+[
+9,
+25
+]
+]
+},
+{
+"id": "princeton",
+"family": "person",
+"label": "The Princeton thesis",
+"say": "His 1951 senior thesis on mutual funds, and the university that gave him a scholarship, are where he says it began.",
+"quotes": [
+{
+"letter": "B19970401",
+"text": "When I was a junior at Princeton University looking for an idea for my senior thesis, I sought a topic that literally no one had ever written about in a serious academic paper."
+},
+{
+"letter": "B19981117",
+"text": "I won admission to Princeton, and, to make it financially possible for me to go there, the University gave me both a full scholarship and a job."
+},
+{
+"letter": "B20040528",
+"text": "Were there no Princeton, there would be no Vanguard."
+}
+],
+"n": 27,
+"mentions": 143,
+"bits": "010000010000000010000100000100100100000110001010000111000000000000010010000000000011001110100101000010101",
+"era": [
+[
+4,
+26
+],
+[
+5,
+18
+],
+[
+5,
+18
+],
+[
+2,
+18
+],
+[
+11,
+25
+]
+]
+},
+{
+"id": "active",
+"family": "index",
+"label": "Active against passive",
+"say": "Active managers as a group earn the market return before costs, so the low-cost passive fund wins on arithmetic.",
+"quotes": [
+{
+"letter": "B20011021",
+"text": "Conceptually, there's no reason to debate whether or not passive management beats active management."
+},
+{
+"letter": "B19991110",
+"text": "It does just what its sister stock index funds are designed to do: Outpace the results of high-cost active managers who ply their trade in the same investment fields."
+},
+{
+"letter": "B20041026",
+"text": "For all that portfolio turnover in actively managed mutual funds is notoriously tax-inefficient."
+}
+],
+"n": 26,
+"mentions": 177,
+"bits": "110010011100110101000001000100000110000000100100100000000000000000001100010000111001010000010000000000000",
+"era": [
+[
+11,
+26
+],
+[
+4,
+18
+],
+[
+2,
+18
+],
+[
+5,
+18
+],
+[
+4,
+25
+]
+]
+},
+{
+"id": "costmatters",
+"family": "cost",
+"label": "Costs matter more than anything",
+"say": "He says the cost of owning a fund is the most reliable thing an investor can know in advance, and that it comes straight out of the return.",
+"quotes": [
+{
+"letter": "B19970517",
+"text": "Simply put: costs matter ."
+},
+{
+"letter": "B19980318",
+"text": "The analysis of the relationship of bond fund cost to returns, it seems to me, it is pretty conclusive; cost matters."
+},
+{
+"letter": "B20040105",
+"text": "Whether we like its decision or not, the jury is in, and has rendered its verdict: Costs matter ."
+},
+{
+"letter": "B20060101",
+"text": "Gross returns in the financial markets minus the costs of financial intermediation equal the net returns actually delivered to investors."
+}
+],
+"n": 25,
+"mentions": 116,
+"bits": "010010100001101001000000010100000000010000100000100000000000100000010110010010101001110000010000100000000",
+"era": [
+[
+8,
+26
+],
+[
+3,
+18
+],
+[
+2,
+18
+],
+[
+6,
+18
+],
+[
+6,
+25
+]
+]
+},
+{
+"id": "mutual",
+"family": "ind",
+"label": "The mutual structure",
+"say": "Vanguard is owned by the funds, and the funds by their shareholders, so the firm runs at cost. He holds it up as the answer to the conflict above.",
+"quotes": [
+{
+"letter": "B19981117",
+"text": "With the extraordinarily low operating expenses that became our hallmark, a product of our mutual structure and our cost discipline, offering our shares without sales commissions proved a timely step."
+},
+{
+"letter": "B20030614",
+"text": "Second, the simple, but unique, shareholder-owned mutual structure that has enabled us to become the world's lowest cost provider of financial services."
+},
+{
+"letter": "B20040528",
+"text": "After a contentious debate lasting seven months, we won the battle to administer the funds on a truly mutual basis, under which they would be operated, at cost, by their own wholly-owned subsidiary."
+}
+],
+"n": 19,
+"mentions": 97,
+"bits": "000100110000000010000000110100000100000000001010000000010000010100111000000000100000000001100000000000000",
+"era": [
+[
+6,
+26
+],
+[
+2,
+18
+],
+[
+4,
+18
+],
+[
+5,
+18
+],
+[
+2,
+25
+]
+]
+},
+{
+"id": "execpay",
+"family": "gov",
+"label": "Executive pay and stock options",
+"say": "He links pay for company executives to the weak voice of owners.",
+"quotes": [
+{
+"letter": "B19981026",
+"text": "The reliance on market returns as the ultimate standard gives rise to an important issue in corporate governance: the emergence of stock options as the driving force in executive compensation."
+},
+{
+"letter": "B20040226",
+"text": "It is high time that owners began to demand that executive compensation be related to the real business achievements of executives in building long-term corporate value ."
+}
+],
+"n": 18,
+"mentions": 109,
+"bits": "000000000000000100000000000000001000001000000100000100101101010010000000001100000000001101000000000001100",
+"era": [
+[
+1,
+26
+],
+[
+2,
+18
+],
+[
+7,
+18
+],
+[
+3,
+18
+],
+[
+5,
+25
+]
+]
+},
+{
+"id": "ownerscap",
+"family": "gov",
+"label": "Owners' capitalism and managers' capitalism",
+"say": "He says corporate power moved from the owners of companies to their managers, and wants it moved back.",
+"quotes": [
+{
+"letter": "B20030224",
+"text": "Clearly, owners ' capitalism had been superceded by managers ' capitalism, and managers' capitalism has created great distortions in our society."
+},
+{
+"letter": "B20040121",
+"text": "The recent fund scandals provide tangible evidence of the triumph of managers capitalism over owners capitalism in mutual fund America, an unhappy parallel to what we have observed in corporate America itself."
+},
+{
+"letter": "B20050310",
+"text": "And it is the lassitude of these owners that has permitted managers' capitalism to sit in the saddle and ride corporate America."
+}
+],
+"n": 17,
+"mentions": 98,
+"bits": "000000000000000000000000000000000000000000000000000000101101110110000010011000001111100000100000000000000",
+"era": [
+[
+0,
+26
+],
+[
+0,
+18
+],
+[
+6,
+18
+],
+[
+5,
+18
+],
+[
+6,
+25
+]
+]
+},
+{
+"id": "pastperf",
+"family": "spec",
+"label": "Past performance",
+"say": "A fund's record tells you little about what comes next, yet investors chase it.",
+"quotes": [
+{
+"letter": "B19990617",
+"text": "The simple fact, however, is this: The past performance of a mutual fund has no predictive value ."
+},
+{
+"letter": "B19970613",
+"text": "The mutual fund world is one in which forecasting relative (to say nothing of absolute) returns based on past performance is indeed a fool's game, in general, a zero sum relative game."
+},
+{
+"letter": "B20010215",
+"text": "Yet investors, foolishly captivated by powerful past performance, rely heavily on the Morning-Stars in selecting funds."
+}
+],
+"n": 16,
+"mentions": 56,
+"bits": "000010001010010001000101001000000010110000110000000000000000101000000000000000000000000001000000000000000",
+"era": [
+[
+7,
+26
+],
+[
+6,
+18
+],
+[
+1,
+18
+],
+[
+1,
+18
+],
+[
+1,
+25
+]
+]
+},
+{
+"id": "scandal",
+"family": "ind",
+"label": "Scandals and trust",
+"say": "The fund trading scandals come up again and again, as proof that the owners' interest was second.",
+"quotes": [
+{
+"letter": "B20040420",
+"text": "Disgusting as they are to someone like me who has made fund management his lifes work, the recent market timing scandals have a good side."
+},
+{
+"letter": "B20050102",
+"text": "This scandal exemplifies the extent to which salesmanship has triumphed over stewardship."
+},
+{
+"letter": "B20060101",
+"text": "Our reputation for integrity, sadly, has been tarred by the brush of a broad-ranging series of scandals."
+}
+],
+"n": 16,
+"mentions": 109,
+"bits": "000000000000000000000000000000000000000000000000000000000001111101100111011000001000000000010001000001000",
+"era": [
+[
+0,
+26
+],
+[
+0,
+18
+],
+[
+3,
+18
+],
+[
+9,
+18
+],
+[
+4,
+25
+]
+]
+},
+{
+"id": "conflicts",
+"family": "gov",
+"label": "Conflicts of interest",
+"say": "He points to the places where the manager's interest and the client's interest differ.",
+"quotes": [
+{
+"letter": "B20040420",
+"text": "They call attention to the profound conflicts of interest that exist between mutual fund managers and mutual fund shareholders conflicts that arise from an inherently flawed governance structure in which fund owners, in practice, have little voice."
+},
+{
+"letter": "B20051015",
+"text": "But these agents, beset by conflicts of interest and their own agendas, failed to represent their principals."
+},
+{
+"letter": "B20030224",
+"text": "But over the past decade, to that seemingly unavoidable conflict of interest has been added the conflict of being business partners with their clients, providing management consulting services whose revenues often dwarf their audit fees."
+}
+],
+"n": 15,
+"mentions": 60,
+"bits": "000000000001000100110000000000000000000000000000000000000001100011000000000100000000000001000000001101110",
+"era": [
+[
+4,
+26
+],
+[
+0,
+18
+],
+[
+2,
+18
+],
+[
+3,
+18
+],
+[
+6,
+25
+]
+]
+},
+{
+"id": "profession",
+"family": "ind",
+"label": "A profession or a business",
+"say": "Money management was once a profession with some business in it. He says it has become a business with a little profession left.",
+"quotes": [
+{
+"letter": "B19990310",
+"text": "It is this industry's failure to find the proper balance between the conflicting interests of investing as a business and investing as a profession of which I shall speak this evening."
+},
+{
+"letter": "B20001016",
+"text": "But the heart of the matter is that there is a difference, however difficult to measure, between a business and a profession."
+}
+],
+"n": 15,
+"mentions": 37,
+"bits": "000000000000000000010000000000001000000000000100000000000000001100000001010000101001000000101110000100000",
+"era": [
+[
+1,
+26
+],
+[
+1,
+18
+],
+[
+1,
+18
+],
+[
+5,
+18
+],
+[
+7,
+25
+]
+]
+},
+{
+"id": "staycourse",
+"family": "index",
+"label": "Stay the course",
+"say": "Once the plan is set, hold it through good markets and bad.",
+"quotes": [
+{
+"letter": "B19970517",
+"text": "Sometimes it takes a lot of courage to stay the course when fickle taste is in the saddle, but we stood staunch by our conviction that, in the long run, reality will inevitably override perception."
+},
+{
+"letter": "B19990130",
+"text": "For the long-term investor who wants to stay the course, reliance on a sensible balance of stocks and bonds is essential, more important today, I believe, than for as far back in market history as most of you here can remember."
+},
+{
+"letter": "B20030114",
+"text": "As \"buy and hold\" turned to \"pick and choose,\" the average fund owner who once held a single equity fund came to hold four."
+}
+],
+"n": 12,
+"mentions": 58,
+"bits": "000000000100010001000000000010010000101000010000000000000000000000001000100010000000010000000000000000000",
+"era": [
+[
+3,
+26
+],
+[
+5,
+18
+],
+[
+0,
+18
+],
+[
+3,
+18
+],
+[
+1,
+25
+]
+]
+},
+{
+"id": "innovation",
+"family": "ind",
+"label": "New products and ETFs",
+"say": "He is wary of new products and of index funds used as trading tools.",
+"quotes": [
+{
+"letter": "B19980224",
+"text": "And we create untested \"new products\" that are apt to be attractive only for a moment in time."
+},
+{
+"letter": "B20001204",
+"text": "While indexing of all types continues to grow, much of the recent growth has come, not through conventional index funds, but through novel index funds known as ETFs (exchange-traded funds)."
+},
+{
+"letter": "B20051207",
+"text": "I'm also amused by the idea of the classic ETF as a temporary holding between manager changes."
+}
+],
+"n": 12,
+"mentions": 154,
+"bits": "000000000001000000000000000000000010100000000000000000000000000000001000000010010001010001000101100000000",
+"era": [
+[
+1,
+26
+],
+[
+2,
+18
+],
+[
+0,
+18
+],
+[
+3,
+18
+],
+[
+6,
+25
+]
+]
+},
+{
+"id": "luck",
+"family": "person",
+"label": "Luck",
+"say": "He puts his own career, and the good years of the market, down in part to luck.",
+"quotes": [
+{
+"letter": "B19970517",
+"text": "I've said a thousand times, \"never confuse genius with luck and a bull market,\" and we've surely enjoyed both."
+},
+{
+"letter": "B20010613",
+"text": "What a thrill it is for me to help others walk along the lucky path that I have trod through life ."
+}
+],
+"n": 12,
+"mentions": 75,
+"bits": "000100000000000000000000000000000100100010000010000001000010000000010000000000000000100000110000000010000",
+"era": [
+[
+1,
+26
+],
+[
+3,
+18
+],
+[
+3,
+18
+],
+[
+1,
+18
+],
+[
+4,
+25
+]
+]
+},
+{
+"id": "simplicity",
+"family": "index",
+"label": "Simplicity",
+"say": "A plain plan that an investor can understand and stick to works better than a clever one.",
+"quotes": [
+{
+"letter": "B19980224",
+"text": "Above all, investors must come to recognize the paradox that, more than ever in this day of complexity, simplicity underlies the best strategies."
+},
+{
+"letter": "B20020410",
+"text": "The simple solution to the problem of market-lagging performance was all too obvious: We would form an index fund that would simply match the stock market itself."
+},
+{
+"letter": "B19991016",
+"text": "The simplicity of a good plan, on the other hand, can work not only effectively, but economically."
+}
+],
+"n": 11,
+"mentions": 57,
+"bits": "000000000001000011000010010100000010000000000010001000000000000000000100000000000000010000000000000000000",
+"era": [
+[
+5,
+26
+],
+[
+2,
+18
+],
+[
+2,
+18
+],
+[
+1,
+18
+],
+[
+1,
+25
+]
+]
+},
+{
+"id": "smith",
+"family": "person",
+"label": "Adam Smith",
+"say": "He cites Adam Smith often, for the invisible hand and for its limits.",
+"quotes": [
+{
+"letter": "B20020612",
+"text": "Adam Smith believed that it was part of human nature to strive for economic growth."
+},
+{
+"letter": "B20031001",
+"text": "Adam Smith, that patron saint of capitalism, would not have been surprised by this outcome."
+},
+{
+"letter": "B20061101",
+"text": "One is what I call the \"Adam Smith Solution,\" the Invisible Hand of competition that he described in The Wealth of Nations ."
+}
+],
+"n": 10,
+"mentions": 70,
+"bits": "000000000000000000000100000001000000000000000000010000100001000000000000000000000010000110100000000000100",
+"era": [
+[
+1,
+26
+],
+[
+1,
+18
+],
+[
+3,
+18
+],
+[
+0,
+18
+],
+[
+5,
+25
+]
+]
+},
+{
+"id": "reversion",
+"family": "mkt",
+"label": "Reversion to the mean",
+"say": "Unusually good results tend to fall back toward average. He calls it the law of gravity of the financial markets.",
+"quotes": [
+{
+"letter": "B19960508",
+"text": "The other part is that mutual fund returns follow that immutable principle of the financial markets: regression to the mean."
+},
+{
+"letter": "B19990130",
+"text": "Regression to the mean, I call it the law of gravity in the financial markets, is measurable and apparently almost inevitable."
+},
+{
+"letter": "B19971003",
+"text": "We've documented the returns of these giant actively managed funds, and we see just what you would expect: profound regression to the mean."
+}
+],
+"n": 9,
+"mentions": 43,
+"bits": "110000001000010000000001000000000000100000000000001000000000000000001000000000000000100000000000000000000",
+"era": [
+[
+5,
+26
+],
+[
+1,
+18
+],
+[
+1,
+18
+],
+[
+1,
+18
+],
+[
+1,
+25
+]
+]
+},
+{
+"id": "marketing",
+"family": "ind",
+"label": "Salesmanship over stewardship",
+"say": "He says the fund industry turned from managing money to gathering assets.",
+"quotes": [
+{
+"letter": "B19971003",
+"text": "The idea, in this age of marketing, is to build a nationally recognizable name, a \"franchise.\" Simply put, marketing, not management, has become the industry watchword."
+},
+{
+"letter": "B20020425",
+"text": "And we must restore a proper balance between stewardship and salesmanship."
+},
+{
+"letter": "B20070612",
+"text": "Over the past half-century-plus, the mission of the fund business has turned from managing assets to gathering assets, from stewardship to salesmanship."
+}
+],
+"n": 9,
+"mentions": 55,
+"bits": "000000000000000000000000000000000000000000000000000001100001001000000001000000001001000000010001000000000",
+"era": [
+[
+0,
+26
+],
+[
+0,
+18
+],
+[
+3,
+18
+],
+[
+2,
+18
+],
+[
+4,
+25
+]
+]
+},
+{
+"id": "family",
+"family": "person",
+"label": "Family and the family motto",
+"say": "His family comes in as motto, as upbringing, and as the reader he has in mind.",
+"quotes": [
+{
+"letter": "B19981117",
+"text": "My father soon moved to New York, and my mother, terminally ill, remained in Philadelphia."
+},
+{
+"letter": "B20030423",
+"text": "If there were a single phrase that best articulates the attitude of a business that both deserves and rewards a great workforce, it would be \"press on regardless.\" It is a rule of life that my family has held high, my motto for as long as I can remember."
+},
+{
+"letter": "B20090330",
+"text": "When the time comes, I'm hoping that my son, in turn, will read it to his son, your classmate."
+}
+],
+"n": 8,
+"mentions": 40,
+"bits": "000000000000000010000000000000000000000011000000000000010000000000000010000000000000000100100000000010000",
+"era": [
+[
+1,
+26
+],
+[
+2,
+18
+],
+[
+1,
+18
+],
+[
+1,
+18
+],
+[
+3,
+25
+]
+]
+},
+{
+"id": "history",
+"family": "mkt",
+"label": "What history shows",
+"say": "He appeals to long records, often the whole span of the fund industry, rather than to recent results.",
+"quotes": [
+{
+"letter": "B20010215",
+"text": "Of course, some outstanding managers remain, but history tells us that they are the exception that proves the rule."
+},
+{
+"letter": "B20030224",
+"text": "Yet history tells us that higher dividend payouts are actually associated with higher future returns on stocks."
+},
+{
+"letter": "B19991016",
+"text": "And the lesson of history shows us that some mutual funds have in fact outpaced the market."
+}
+],
+"n": 7,
+"mentions": 34,
+"bits": "000000000011000000000000000000000000101000000000001100000000000000000000000000000000000000000010000000000",
+"era": [
+[
+2,
+26
+],
+[
+2,
+18
+],
+[
+2,
+18
+],
+[
+0,
+18
+],
+[
+1,
+25
+]
+]
+},
+{
+"id": "heart",
+"family": "person",
+"label": "His heart transplant",
+"say": "He speaks of the 1996 heart transplant that, in his words, gave him a second chance at life.",
+"quotes": [
+{
+"letter": "B20031027",
+"text": "Only seven months earlier, I was the beneficiary of a heart transplant, a miracle that gave me a second chance at life ."
+},
+{
+"letter": "B20041111",
+"text": "While I've had, well, a change of heart since then, I assure you that my new heart is in the same place as the old one, and I continue on my seemingly career-long crusade to build a better world for investors."
+}
+],
+"n": 6,
+"mentions": 22,
+"bits": "000100000001000000000000000000000000000110000000000000000000100000000010000000000000000000000000000000000",
+"era": [
+[
+2,
+26
+],
+[
+2,
+18
+],
+[
+1,
+18
+],
+[
+1,
+18
+],
+[
+0,
+25
+]
+]
+}
+]
+}
