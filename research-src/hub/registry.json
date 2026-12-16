@@ -364,6 +364,22 @@
         "120 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "bezos-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "bezos-letters.html",
+      "title": "What Jeff Bezos Kept Coming Back To",
+      "subtitle": "The ideas that recur across 24 years of letters to Amazon shareholders",
+      "summary": "Every shareholder letter from 1997 to 2020, counted for the ideas that return: the customer, the long term, cash flow, and failure as the price of invention.",
+      "facts": [
+        "24 letters, 1997 to 2020",
+        "38 ideas",
+        "125 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }

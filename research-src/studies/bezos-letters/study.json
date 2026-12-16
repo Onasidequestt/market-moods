@@ -1,0 +1,212 @@
+{
+ "slug": "bezos-letters",
+ "person": "Jeff Bezos",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "year",
+ "corpus": "~/marketmoods-studies/bezos-letters",
+ "min": 1,
+ "skip": [],
+ "eras": [
+  [
+   "1997–2000",
+   1997,
+   2001
+  ],
+  [
+   "2001–04",
+   2001,
+   2005
+  ],
+  [
+   "2005–09",
+   2005,
+   2010
+  ],
+  [
+   "2010–14",
+   2010,
+   2015
+  ],
+  [
+   "2015–17",
+   2015,
+   2018
+  ],
+  [
+   "2018–20",
+   2018,
+   2021
+  ]
+ ],
+ "kicker": "A visual guide to the letters",
+ "title": "What Jeff Bezos kept coming back to",
+ "byline": "to Amazon shareholders",
+ "hero": "Jeff Bezos wrote a letter to Amazon's shareholders every year from 1997 to 2020. He signed each one alone. We read all {N} of them, {first} to {last}, and marked which ideas each one returns to. This page shows the pattern. The letters are free to read, and they are better than any summary of them.",
+ "source_url": "https://www.aboutamazon.com/about-us/shareholder-letters",
+ "source_btn": "Read the letters at Amazon",
+ "thesis": "He asks the same few questions every year: what does the customer need, what will matter in ten years, and what can we try that might fail.",
+ "lede": "The letters come back to the same things: put the customer first, think in years, judge the business by cash, and treat failure as the price of invention.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all"
+  ],
+  [
+   "{n:day1} of {N}",
+   "Letters that say it is still \"Day 1\""
+  ],
+  [
+   "{n:fcf} of {N}",
+   "Letters that discuss cash flow"
+  ],
+  [
+   "{n:thanks} of {N}",
+   "Letters that thank customers, staff or owners"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The letters run from about 700 to about 4,400 words, so an idea has more room to appear in some years than in others. Compare periods with that in mind.",
+ "vs": {
+  "title": "What he sets against the usual habit",
+  "explain": "Several passages describe a common way of running a company and then say what Amazon does instead.",
+  "left": "The usual habit",
+  "right": "What the letters say",
+  "rows": [
+   [
+    "Watch the rival and match the move.",
+    "competitors:2"
+   ],
+   [
+    "Report earnings as the main number.",
+    "fcf:2"
+   ],
+   [
+    "Treat a failed project as a stain.",
+    "failure:2"
+   ],
+   [
+    "Make every decision slowly and carefully.",
+    "decisions:1"
+   ]
+  ],
+  "take": "{q:fcf:2}"
+ },
+ "rules": {
+  "title": "Five things the letters argue against",
+  "items": [
+   [
+    "Earnings as the main number",
+    "fcf:2"
+   ],
+   [
+    "Slow decisions on small matters",
+    "decisions:1"
+   ],
+   [
+    "Managing to a proxy",
+    "proxies:1"
+   ],
+   [
+    "Lowering the bar",
+    "standards:3"
+   ],
+   [
+    "Paying for a short-term gain with the long run",
+    "longterm:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are business letters and he says little about himself. What shows is how he thanks people, how he names mistakes, what he finds fun, and how often he looks back at the first letter.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} letters.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Invention, in every period",
+     "Thanks to customers, staff and owners",
+     "Scale and operating efficiency"
+    ]
+   },
+   {
+    "title": "Loudest in particular years",
+    "items": [
+     "Free cash flow and returns on capital, in 2001 to 2009",
+     "One-way doors and proxies, in 2015 and 2016",
+     "High standards, in 2017"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "From the Internet and e-commerce to AWS, devices and sellers",
+     "Later letters cover staff, safety and climate"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:longterm:0}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and Amazon publishes them free of charge.",
+  "buttons": [
+   [
+    "All letters, {first} to {last}",
+    "https://www.aboutamazon.com/about-us/shareholder-letters"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "All {N} letters Jeff Bezos wrote to shareholders as Amazon's chief executive, {first} to {last}, about {wordsk},000 words. Letters from 2021 on are by Andy Jassy and are not included."
+  ],
+  [
+   "Where the texts come from.",
+   "Letters for 1997 to 2015 are the copies Amazon filed with the U.S. Securities and Exchange Commission (EDGAR) in its annual-report and April 8-K filings. Letters for 2016 to 2020 are the versions on Amazon's own website. Each was converted to plain text by machine."
+  ],
+  [
+   "What was left out.",
+   "Most of the later letters were followed by a reprint of the 1997 letter. The reprints were removed so nothing is counted twice, along with headings, financial tables and the legal notices that came with each filing."
+  ],
+  [
+   "Dates.",
+   "The letters carry no day. Each is dated December 31 of the year it covers, though Amazon published it in the spring after."
+  ],
+  [
+   "Authorship.",
+   "Each letter is signed by Jeff Bezos alone. None is co-signed."
+  ]
+ ],
+ "affiliation": "Jeff Bezos or Amazon",
+ "owner": "the letters are © Amazon.com, Inc.",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Jeff Bezos Kept Coming Back To",
+  "subtitle": "The ideas that recur across 24 years of letters to Amazon shareholders",
+  "summary": "Every shareholder letter from 1997 to 2020, counted for the ideas that return: the customer, the long term, cash flow, and failure as the price of invention.",
+  "facts": [
+   "24 letters, 1997 to 2020",
+   "38 ideas",
+   "125 checked quotations"
+  ]
+ }
+}
