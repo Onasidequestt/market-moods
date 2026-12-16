@@ -29,7 +29,6 @@ page = f'''<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0610">
-<meta name="robots" content="noindex">
 <script src="../assets/theme.js"></script>
 <title>What Buffett kept coming back to | Market Moods Research</title>
 <meta name="description" content="A visual guide to the ideas Warren Buffett returned to most across {N} letters to partners and shareholders, {D["totals"]["first"]} to {D["totals"]["last"]}. Independent research; not investment advice.">
@@ -40,7 +39,6 @@ page = f'''<!doctype html>
 <a class="skip" href="#main">Skip to the guide</a>
 <main id="main">
 <div class="topbar"><a class="mm" href="../index.html">Market Moods</a><nav aria-label="Site"><a class="pill" href="./">&lsaquo; All research</a><button class="pill" type="button" data-theme-toggle aria-label="Switch to light mode">Light</button></nav></div>
-<p class="draft"><b>Draft for review.</b> Not linked from the site yet. Counts come from a keyword screen and are approximate.</p>
 
 <section class="hero">
   <p class="kick">A visual guide to the letters</p>

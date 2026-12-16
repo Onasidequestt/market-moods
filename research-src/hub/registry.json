@@ -19,6 +19,18 @@
       "summary": "Fifteen recurring themes in Warren Buffett's shareholder letters, with the passages behind them, seven mechanism diagrams, a timeline, four small calculators and the hypotheses they raise for Market Moods.",
       "facts": ["Letters 1977 to 2024", "87 checked passages", "Preliminary edition"],
       "updated": "2026-12-13"
+    },
+    {
+      "id": "buffett-themes",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "buffett-themes.html",
+      "title": "What Buffett Kept Coming Back To",
+      "subtitle": "The ideas that recur across 68 years of letters",
+      "summary": "Thirty-seven ideas tracked through every letter Warren Buffett wrote to his partners and to Berkshire Hathaway shareholders: which ones he returned to most, which arrived later, and the passages behind each.",
+      "facts": ["87 letters, 1957 to 2024", "37 ideas", "138 checked quotations"],
+      "updated": "2026-12-15"
     }
   ]
 }
