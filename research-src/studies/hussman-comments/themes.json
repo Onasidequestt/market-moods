@@ -1,0 +1,976 @@
+{
+ "families": [
+  {
+   "id": "value",
+   "label": "What stocks are worth",
+   "color": "--c-ride"
+  },
+  {
+   "id": "cycle",
+   "label": "Cycles, bubbles and extremes",
+   "color": "--c-right"
+  },
+  {
+   "id": "guard",
+   "label": "Guarding against loss",
+   "color": "--c-cut"
+  },
+  {
+   "id": "method",
+   "label": "Evidence and method",
+   "color": "--c-stk"
+  },
+  {
+   "id": "money",
+   "label": "Central banks, rates and debt",
+   "color": "--c-size"
+  },
+  {
+   "id": "mkts",
+   "label": "Other markets and flows",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the comments",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The world outside the market",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "valuation",
+   "family": "value",
+   "label": "Valuation sets the return",
+   "rx": "extreme valuations?|rich valuations?|elevated valuations?|valuations? (are|remain|is) (extreme|elevated|rich|stretched|high|obscene)|valuation (extreme|measures?)|reliable valuation|valuation(s)? matter",
+   "say": "He keeps returning to the price paid for stocks. He treats rich valuations as the main fact about what comes next.",
+   "quotes": [
+    {
+     "letter": "H20040209",
+     "text": "Have investors really come to tolerate anything short of the most extreme valuations in history?"
+    },
+    {
+     "letter": "H20150706",
+     "text": "Now, we'll be the first to agree that when such covers emerge on popular magazines after historically reliable valuation measures have moved well beyond historical norms, they can be a useful confirmation of overdone sentiment."
+    },
+    {
+     "letter": "H20220210",
+     "text": "When the investment horizon begins at extreme valuations, and doesn't end at the same extremes, the retreat in valuations acts as a headwind that consumes the return that would otherwise be provided by dividends and growth in fundamentals."
+    },
+    {
+     "letter": "H20120423",
+     "text": "Our attention to profit margins and the use of normalized valuation measures is nothing new, nor is our view that record profit margins have corrupted many widely-followed valuation measures."
+    }
+   ]
+  },
+  {
+   "id": "decade",
+   "family": "value",
+   "label": "The next ten to twelve years",
+   "rx": "(next|coming|subsequent) (10|ten|12|twelve)[- ]?(to[- ]\\d+[- ])?years?|12-year|10-year (total )?(return|period|horizon)|(10|12)-year (market|S&P|annual)",
+   "say": "He frames returns over ten to twelve years, not over the next quarter, and says that is the span over which price matters.",
+   "quotes": [
+    {
+     "letter": "H20101122",
+     "text": "This one suggests that poor market returns over a 10-year period, in and of themselves, can be taken as evidence that market returns over the following decade will be glorious."
+    },
+    {
+     "letter": "H20170703",
+     "text": "As a result, reliable valuation measures are typically strongly correlated with actual subsequent market returns over a 12-year horizon, even if they have less impact on market returns during occasional speculative episodes."
+    },
+    {
+     "letter": "H20171009",
+     "text": "If you pay $100 today for that future $100 cash flow, you'll earn nothing on your investment over the next 12 years."
+    },
+    {
+     "letter": "H20180904",
+     "text": "At present, our estimate for S&P 500 12-year total returns is clearly negative."
+    }
+   ]
+  },
+  {
+   "id": "revenue",
+   "family": "value",
+   "label": "Price to sales and market cap to GDP",
+   "rx": "price[/-]to[- ]revenue|price/revenue|revenue multiple|market cap(italization)?[- ]to[- ](GDP|gross)|MarketCap/GDP|price/sales|price-to-sales",
+   "say": "He favours measures that compare the whole market's price with sales or output, and he lines them up against old peaks.",
+   "quotes": [
+    {
+     "letter": "H20140203",
+     "text": "Yes, this is presently the case for numerous historically reliable measures, including price/revenue, market cap/GDP, Tobin's Q, and a variety of properly normalized earnings-based measures."
+    },
+    {
+     "letter": "H20140630",
+     "text": "Reliable valuation measures such as market capitalization to GDP and the S&P 500 price/revenue ratio - that are unaffected by cyclical swings in profit margins - are now far above their 2007 peaks."
+    },
+    {
+     "letter": "H20230221",
+     "text": "The 2022 decline did nothing but remove the most extreme froth from valuations, leaving the price/sales multiple of the S&P 500 above the level it reached at the 2000 bubble peak, and at the same level observed at market peaks in 2018 and 2020."
+    },
+    {
+     "letter": "H20171009",
+     "text": "Our preferred measure is MarketCap/GVA, which I introduced in 2015, and we calculate as the ratio of nonfinancial market capitalization to corporate gross value-added (corporate revenues, excluding the double-counting of intermediate inputs) including estimated foreign revenues."
+    }
+   ]
+  },
+  {
+   "id": "margins",
+   "family": "value",
+   "label": "Profit margins",
+   "rx": "profit margins?|corporate profits? (as a share|to GDP|margin)|net margins?",
+   "say": "He asks how long today's profit margins can stay far above their long-run level, and what a return to normal would mean for prices.",
+   "quotes": [
+    {
+     "letter": "H20100913",
+     "text": "For our part, we remain focused on identifying companies with stable revenues, stable profit margins, and a record of distributing cash flows or reinvesting them for growth."
+    },
+    {
+     "letter": "H20230906",
+     "text": "We can easily allow for the possibility that future profit margins may be moderately and even permanently above their historical norms, but that assumption is not nearly enough to justify current extremes."
+    },
+    {
+     "letter": "H20250720",
+     "text": "Simply observe corporate profit margins, for example, and the fact that they haven't eroded in years, and it's natural to imagine that they've simply established permanent highs beyond all historical experience."
+    },
+    {
+     "letter": "H20220210",
+     "text": "Stated another way, for any given S&P 500 price/earnings multiple, the higher the profit margin, the worse the subsequent market returns."
+    }
+   ]
+  },
+  {
+   "id": "earnings",
+   "family": "value",
+   "label": "What earnings really are",
+   "rx": "operating earnings|reported earnings|peak earnings|earnings (quality|multiple|yield)|forward operating|\\bnormalized earnings",
+   "say": "He questions which earnings figure to use and why a single year's forward estimate is a weak guide.",
+   "quotes": [
+    {
+     "letter": "H20070709",
+     "text": "As I've noted previously, adjusting earnings yields one-for-one with interest rates has no basis in theory, and destroys, rather than improves, the information content that earnings yields have for explaining subsequent returns."
+    },
+    {
+     "letter": "H20110705",
+     "text": "This has the lovely benefit of depriving forward operating earnings of any tie to long-term historical evidence."
+    },
+    {
+     "letter": "H20240923",
+     "text": "Even if one accepts analyst estimates of year-ahead S&P 500 operating earnings at face value, current valuations are at rare extremes."
+    }
+   ]
+  },
+  {
+   "id": "cashflows",
+   "family": "value",
+   "label": "Stocks as claims on cash flows",
+   "rx": "stream of (expected |future |long-term |deliverable )*(cash flows|dividends)|present value|discounted cash|claim on (a|the|future|long|an)",
+   "say": "He describes a share as a claim on a long stream of cash flows, and says price should be judged against that stream.",
+   "quotes": [
+    {
+     "letter": "H20100913",
+     "text": "As I've said before, a security is nothing more than a stream of cash flows that will actually be delivered to investors over time."
+    },
+    {
+     "letter": "H20170515",
+     "text": "They are a claim on a very, very, long-term stream of cash flows that will be delivered into the hands of investors in the future."
+    },
+    {
+     "letter": "H20210201",
+     "text": "I've often observed that a security is nothing but a claim on a future stream of cash flows that investors expect to be delivered into their hands over time."
+    },
+    {
+     "letter": "H20260426",
+     "text": "Every valuation multiple, at its core, is just shorthand for a proper discounted cash flow analysis."
+    }
+   ]
+  },
+  {
+   "id": "nowhere",
+   "family": "value",
+   "label": "Long trips to nowhere",
+   "rx": "trip to nowhere|lost decade|round[- ]trip|zero or negative|negative (total )?returns?|no (net )?(gain|progress|return)|going nowhere|\\bflat\\b over",
+   "say": "He describes long spells in which the market, bought at high prices, goes little or nowhere.",
+   "quotes": [
+    {
+     "letter": "H20091123",
+     "text": "As a result, long-term investors in the S&P 500 have achieved negative total returns over a full decade."
+    },
+    {
+     "letter": "H20201201",
+     "text": "The chart above provides insight into why I view a very long trip to nowhere as likely in the years ahead."
+    },
+    {
+     "letter": "H20210715",
+     "text": "I expect that they will suffer for it, not only in the form of steep losses over the completion of the market cycle, but also in the form of a long, interesting trip to nowhere for nearly 20 years."
+    },
+    {
+     "letter": "H20220429",
+     "text": "Likewise, if the possibility of a 10- to 20-year trip to nowhere for the S&P 500 Index seems preposterous, a bit of arithmetic may be useful."
+    }
+   ]
+  },
+  {
+   "id": "mcycle",
+   "family": "cycle",
+   "label": "The full market cycle",
+   "rx": "full market cycle|complete market cycle|market cycles?\\b|peak[- ]to[- ]trough|bull[- ]and[- ]bear",
+   "say": "He wants results judged across a full run from one peak or trough to the next, not over a few months.",
+   "quotes": [
+    {
+     "letter": "H20040209",
+     "text": "Historically, secular moves involve 3 or 4 full market cycles."
+    },
+    {
+     "letter": "H20120702",
+     "text": "Because bull and bear markets can only be confirmed in hindsight, we prefer in practice to focus on the broad set of observable evidence at every point in time."
+    },
+    {
+     "letter": "H20150914",
+     "text": "In the market cycle since 2009, however, central banks aggressively and intentionally promoted speculation by holding interest rates at zero."
+    },
+    {
+     "letter": "H20240923",
+     "text": "Instead, we try to align our investment stance with observable, measurable market conditions as they change over the market cycle."
+    }
+   ]
+  },
+  {
+   "id": "syndrome",
+   "family": "cycle",
+   "label": "Overvalued, overbought, overbullish",
+   "rx": "overvalued,? overbought|overbought,? overbullish|overvalued.{0,40}overbought|overvalued, overbought, over",
+   "say": "He uses a three-part label for a market that is expensive, stretched upward and widely hopeful.",
+   "quotes": [
+    {
+     "letter": "H20070205",
+     "text": "Unfortunately, the present combination of overvalued, overbought, and overbullish conditions has produced average returns below Treasury yields."
+    },
+    {
+     "letter": "H20120206",
+     "text": "Our shareholders generally have a clear understanding that we will tend to lag in overvalued markets that are overbought and overbullish, or where economic risks are high."
+    },
+    {
+     "letter": "H20150706",
+     "text": "Once investors have shifted toward risk-aversion following extreme valuation and an extended period of overvalued, overbought, overbullish conditions, the markets have not reliably responded even to aggressive Federal Reserve easing."
+    },
+    {
+     "letter": "H20180201",
+     "text": "Notably, the market has lost value, even since 2009, when overvalued, overbought, overbullish conditions were joined by divergent internals."
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "family": "cycle",
+   "label": "Bubbles",
+   "rx": "\\bbubbles?\\b",
+   "say": "He returns to bubbles of the past and asks how today's market compares with them.",
+   "quotes": [
+    {
+     "letter": "H20040209",
+     "text": "If the feedback is particularly strong, you can get bubbles and self-fulfilling plunges, but most of the time, feedback simply reinforces existing trends without destabilizing the market."
+    },
+    {
+     "letter": "H20200225",
+     "text": "Indeed, it is a hallmark of financial bubbles that actual market returns in the years preceding the speculative peak tend to be higher than the returns that investors would have expected, based on typical historical relationships between valuations and subsequent returns."
+    },
+    {
+     "letter": "H20241117",
+     "text": "The problem for investors is that every bubble - every one - is associated with new era thinking."
+    },
+    {
+     "letter": "H20170821",
+     "text": "A few weeks ago, I observed that the price/revenue multiple of the S&P 500 had advanced to the highest point in history, outside of the March 2000 peak of the technology bubble."
+    }
+   ]
+  },
+  {
+   "id": "spec",
+   "family": "cycle",
+   "label": "Speculation",
+   "rx": "speculative (excess|bubble|frenzy|mania|peak|extreme|environment|era|episode|behavior|enthusiasm|yield|appetite|demand|fever)s?|\\bspeculators?\\b|\\bmania\\b|\\bfrenzy\\b",
+   "say": "He separates investing from speculation and writes about people who reach for yield or chase a rally.",
+   "quotes": [
+    {
+     "letter": "H20071126",
+     "text": "This is a much different perspective than the one held by many speculators, who seem to believe that it is unacceptable to miss any rally."
+    },
+    {
+     "letter": "H20160912",
+     "text": "The recent speculative episode has brought this ratio beyond every extreme in history with the exception of the 1929 and 2000 market peaks."
+    },
+    {
+     "letter": "H20180904",
+     "text": "Equally important, many yield-seeking speculators were drawn to a dividend yield on the S&P 500 that exceeded Treasury bill rates in recent years."
+    },
+    {
+     "letter": "H20230906",
+     "text": "The Fed and the FDIC have tried to mitigate some of the early damage of the recent bubble, particularly as it affects depositors, but the losses to yield-seeking speculators in bonds have already emerged, and the losses to yield-seeking speculators in equities have only started."
+    }
+   ]
+  },
+  {
+   "id": "meanrev",
+   "family": "cycle",
+   "label": "Return to the average",
+   "rx": "mean[- ]revert|reversion|reverts? (to|toward)|historical (norm|extremes?|average|norms)|return to (their )?(historical|long-term)",
+   "say": "He writes about measures returning to their long-run norms, and what that does to returns on the way.",
+   "quotes": [
+    {
+     "letter": "H20160627",
+     "text": "Unfortunately, financial and monetary extremes have already been taken too far to allow a return to long-term stability along anything other than a difficult road."
+    },
+    {
+     "letter": "H20180201",
+     "text": "This does not, for even a moment, change the fact that the most reliable measures of valuation are now an average of 3.0 times their historical norms."
+    },
+    {
+     "letter": "H20211108",
+     "text": "Investors should also consider what might happen if valuations merely touch their historical norms - even 20 years from today - and growth in fundamentals matches that of the past 20 years."
+    },
+    {
+     "letter": "H20230619",
+     "text": "At each point in history, the distance between the S&P 500 and that green line mirrors the distance between MarketCap/GVA and its historical norm."
+    }
+   ]
+  },
+  {
+   "id": "hedge",
+   "family": "guard",
+   "label": "Hedging",
+   "rx": "\\bhedg(e|es|ed|ing)\\b|put options?|index puts",
+   "say": "He describes using hedges to cut how much of the market's swing the funds take, and how he adjusts them.",
+   "quotes": [
+    {
+     "letter": "H20030907",
+     "text": "We have, however, taken the opportunity from the recent market advance to increase our hedge to cover about 2/3 of our stock portfolio, meaning that we are now accepting only 1/3 of the impact of market fluctuations inherent in the stock portfolio that we hold."
+    },
+    {
+     "letter": "H20160912",
+     "text": "My view is that investors should presently make room in their portfolios for safe, low-duration assets, hedged equities, and alternative strategies that have a modest or even negative correlation with conventional securities."
+    },
+    {
+     "letter": "H20241117",
+     "text": "In addition to that core discipline, I've found it hard to suppress my enthusiasm about a forceful and - as a former options mathematician - analytically elegant hedging adaptation we introduced in September."
+    },
+    {
+     "letter": "H20260601",
+     "text": "On one hand, we've adapted our hedging approach to be far more constructive and flexible - yet still risk-conscious - than I would have imagined was possible in previous market cycles, including the dot-com and mortgage bubbles."
+    }
+   ]
+  },
+  {
+   "id": "loss",
+   "family": "guard",
+   "label": "Losses and bear markets",
+   "rx": "\\bbear market|\\bdrawdown|\\bcrash|\\bcollapse|\\bplunge|\\bmarket loss",
+   "say": "He writes about the size of losses that past market cycles have ended in.",
+   "quotes": [
+    {
+     "letter": "H20130701",
+     "text": "Market crashes are always driven by a spike in risk premiums from previously inadequate levels."
+    },
+    {
+     "letter": "H20160418",
+     "text": "From present valuations, a market loss of that magnitude would not be a worst-case scenario, but merely a run-of-the-mill completion of the current market cycle."
+    },
+    {
+     "letter": "H20181101",
+     "text": "We've always recognized that valuations are enormously informative about long-term investment returns, and about potential market losses over the completion of any market cycle."
+    },
+    {
+     "letter": "H20260426",
+     "text": "As I've observed across decades of market cycles, a market collapse is nothing more than risk-aversion meeting a market that's not priced to tolerate risk."
+    }
+   ]
+  },
+  {
+   "id": "defense",
+   "family": "guard",
+   "label": "Defensive and in cash",
+   "rx": "treasury bills|T-bills|\\bdefensive|safe[- ]haven|\\bholding cash|raise cash|moved to cash|\\bhedged",
+   "say": "He explains when the funds are defensive or hold safe assets, and what that costs while markets rise.",
+   "quotes": [
+    {
+     "letter": "H20070709",
+     "text": "Of course, the S&P 500 has lagged Treasury bills since 2000, but it's clear that this model would require an implausible amount of patience from investors and leaves far too much on the table."
+    },
+    {
+     "letter": "H20141124",
+     "text": "It's the periods outside of these conditions that have been neutral or challenging for defensive stances, on average."
+    },
+    {
+     "letter": "H20181101",
+     "text": "Until internals deteriorate explicitly, a neutral stance is as defensive as our outlook now becomes in those conditions."
+    },
+    {
+     "letter": "H20180904",
+     "text": "Again, given current valuation extremes in stocks, unfavorable market internals, and a relatively flat yield curve in bonds, I believe that lowly, humble cash has substantial option value, because it offers the opportunity to respond to potentially deep market losses."
+    }
+   ]
+  },
+  {
+   "id": "buyhold",
+   "family": "guard",
+   "label": "Buy and hold and being fully invested",
+   "rx": "buy[- ]and[- ]hold|fully invested|stay(ing)? invested|passive (investors?|approach|strateg)",
+   "say": "He treats buy-and-hold as a fair method with a price: investors must be ready for deep losses along the way.",
+   "quotes": [
+    {
+     "letter": "H20040913",
+     "text": "In general, buy-and-hold isn't a bad strategy, and is surely better than the strategy of constantly leaping from hot fund to hot fund on the basis of short-term performance."
+    },
+    {
+     "letter": "H20130916",
+     "text": "Even a buy-and-hold strategy imposes an effective, though very difficult, full-cycle discipline."
+    },
+    {
+     "letter": "H20240923",
+     "text": "Instead, investors have become convinced that it is enough to buy and hold stocks with no thought about price, valuation, or the relationship between market conditions and market outcomes."
+    },
+    {
+     "letter": "H20110705",
+     "text": "The benefit of controlled risk and the avoidance of deep drawdowns is that it is often possible to recover lost ground rapidly, particularly relative to a passive buy-and-hold."
+    }
+   ]
+  },
+  {
+   "id": "discipline",
+   "family": "guard",
+   "label": "Discipline and patience",
+   "rx": "\\bdisciplined?\\b|\\bpatien(ce|t)|\\bevidence-based|\\bsystematic",
+   "say": "He describes his method as a fixed discipline that does not depend on a call about the next move.",
+   "quotes": [
+    {
+     "letter": "H20031124",
+     "text": "After recovering from my gag reflex, the answer I give is always the same - our performance is the result of literally thousands of small actions, taken deliberately day-after-day following a carefully planned discipline."
+    },
+    {
+     "letter": "H20160418",
+     "text": "Meanwhile, we're very familiar with the seeds that have been planted by the recent speculative episode, and we believe that the best approach for investors here is to wait for the rain, and be patient for the harvest to follow."
+    },
+    {
+     "letter": "H20201201",
+     "text": "Nothing in our investment discipline requires a retreat to palatable valuations, and we can navigate a world without them."
+    },
+    {
+     "letter": "H20261110",
+     "text": "On this point, it's very important to understand what our investment discipline is intended to do."
+    }
+   ]
+  },
+  {
+   "id": "riskreward",
+   "family": "guard",
+   "label": "Risk, reward and expected return",
+   "rx": "(risk|reward)[- ]to[- ](reward|risk)|compensat\\w+ (for|investors for) (the )?(risk|downside)|risk[- ]premium|\\bexpected returns?|prospective returns?",
+   "say": "He asks what return an investor can expect for the risk taken, and says that changes with the price paid.",
+   "quotes": [
+    {
+     "letter": "H20040419",
+     "text": "You simply never take a position that could plausibly result in an intolerable or unacceptable loss, regardless of the rate of expected return."
+    },
+    {
+     "letter": "H20110207",
+     "text": "One could have performed quite well over the full period by recognizing that while prospective returns may be very attractive at market troughs, they are no longer attractive - and sometimes abysmal - once a substantial advance has occurred."
+    },
+    {
+     "letter": "H20130916",
+     "text": "The central element to any discipline is a careful analysis of market cycles across history, and the estimation of prospective return and risk on the basis of that analysis."
+    },
+    {
+     "letter": "H20250814",
+     "text": "In order to restore historically run-of-the-mill expected returns, valuations would need to retreat toward their own run-of-the-mill norms."
+    }
+   ]
+  },
+  {
+   "id": "internals",
+   "family": "method",
+   "label": "Market internals",
+   "rx": "market internals|\\binternals\\b|market action|breadth\\b",
+   "say": "He reads the broad behaviour of many stocks and security types, not the index alone, as a sign of how investors feel about risk.",
+   "quotes": [
+    {
+     "letter": "H20100201",
+     "text": "On the basis of our measures of valuation and market action, the case for risk taking here remains weak, despite the modest decline from the January highs."
+    },
+    {
+     "letter": "H20141124",
+     "text": "So unless one believes there's something magical about quantitative easing that goes beyond any well-articulated or identifiable transmission mechanism, it's quite a good idea to pay close attention to market internals and risk premiums here."
+    },
+    {
+     "letter": "H20170821",
+     "text": "For that, one has to consider the preferences of investors toward speculation or risk-aversion, which we infer from the uniformity or divergence of market internals across a broad range of securities."
+    },
+    {
+     "letter": "H20230221",
+     "text": "We can maintain strategic flexibility, even amid rich valuations, by responding to changes in the uniformity or divergence of market internals."
+    }
+   ]
+  },
+  {
+   "id": "uniform",
+   "family": "method",
+   "label": "Uniform deterioration and divergence",
+   "rx": "uniform|\\bdispersion|\\bdivergen|\\bdeterioration",
+   "say": "He looks at whether the signs across many securities agree, or pull apart.",
+   "quotes": [
+    {
+     "letter": "H20180406",
+     "text": "For our part, two sorts of measures are useful; one dealing with the uniformity or divergence of price behavior, and the other dealing with overextended extremes."
+    },
+    {
+     "letter": "H20200420",
+     "text": "Yes, if market internals become uniformly favorable, even at these valuations, our investment outlook would shift to a more neutral view."
+    },
+    {
+     "letter": "H20220429",
+     "text": "For that reason, our most reliable gauge of speculation versus risk-aversion is the uniformity or divergence of market internals - across thousands of individual stocks, industries, sectors, and security types, including debt securities of varying creditworthiness."
+    },
+    {
+     "letter": "H20150914",
+     "text": "For the past few quarters, we've actually seen that explicit deterioration in market internals."
+    }
+   ]
+  },
+  {
+   "id": "stats",
+   "family": "method",
+   "label": "Statistics and data",
+   "rx": "\\bcorrelation|\\bregression|\\bstatistic|econometric|out-of-sample|sufficient statistic|\\bdata set|\\bhistorical record",
+   "say": "He leans on measured relationships and tests, and says so when a claim has no data behind it.",
+   "quotes": [
+    {
+     "letter": "H20160912",
+     "text": "When investors ignore the correlation between indicators and outcomes, they make themselves the victims of anyone with an opinion."
+    },
+    {
+     "letter": "H20180406",
+     "text": "Attributing the market change of the day to the particular news of the day is an exercise in spurious correlation."
+    },
+    {
+     "letter": "H20071126",
+     "text": "They are all well-known to be related to economic weakness (not the result of spurious data-mining), but they do not have great usefulness individually."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "method",
+   "label": "Forecasts and their limits",
+   "rx": "\\bforecast|\\bprediction|\\bpredict|\\bcall(ing)? (a )?(market )?top|market timing",
+   "say": "He says his approach does not rest on forecasts. He describes responding to conditions he can observe.",
+   "quotes": [
+    {
+     "letter": "H20050418",
+     "text": "Despite the apparent association, though, between the recent deterioration in the Market Climate and last week's market plunge, I've got to emphasize that an unfavorable Market Climate does not imply a useful forecast for short-term market returns."
+    },
+    {
+     "letter": "H20190626",
+     "text": "That may change, but rather than trying to predict internals, we respond to shifts when we actually observe them."
+    },
+    {
+     "letter": "H20211108",
+     "text": "Emphatically, our own investment discipline doesn't require forecasts or rely on projections."
+    },
+    {
+     "letter": "H20250404",
+     "text": "While we don't rely on forecasts, we do use a broad range of estimation methods to benchmark our expectations."
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "family": "money",
+   "label": "The Fed and central banks",
+   "rx": "the Fed\\b|Federal Reserve|\\bcentral banks?|Greenspan|Bernanke|Yellen|Powell|\\bFOMC",
+   "say": "He writes about central banks and the effects of their policy on investor behaviour.",
+   "quotes": [
+    {
+     "letter": "H20040419",
+     "text": "I've previously explained why the Fed is irrelevant when it comes to actually affecting the volume of lending in the banking system."
+    },
+    {
+     "letter": "H20130916",
+     "text": "The Federal Reserve has now enabled the creation of a third equity bubble in hardly more than a decade."
+    },
+    {
+     "letter": "H20151123",
+     "text": "But from an investment standpoint, the actions of the Fed, either way, are not nearly as important to monitor as the behavior of market internals."
+    },
+    {
+     "letter": "H20201201",
+     "text": "Unfortunately, central bankers are typically so narrowly focused on trying to exploit the weak relationship between monetary easing and employment gains that they become blind to the very powerful relationship between monetary easing and yield-seeking speculation."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "money",
+   "label": "Interest rates",
+   "rx": "(low|lower|zero|falling|rising|higher|short-term|long-term) interest rates?|interest rates? (are|have|remain|do|don't|fall|rise|and|on)|low yields?|Treasury yields?",
+   "say": "He examines whether low interest rates justify high stock prices.",
+   "quotes": [
+    {
+     "letter": "H20150209",
+     "text": "Again, as I noted in The Line Between Rational Speculation and Market Collapse, investors should remember that the Fed did not tighten in 1929, but instead began cutting interest rates on February 11, 1930 - nearly two and a half years before the market bottomed."
+    },
+    {
+     "letter": "H20201201",
+     "text": "Investors have become so intolerant of the frying pan of zero interest rates that they're now only too willing to launch themselves into the fire."
+    },
+    {
+     "letter": "H20230221",
+     "text": "Second, low interest rates also helped to boost profit margins during the past decade."
+    },
+    {
+     "letter": "H20070709",
+     "text": "Importantly, low interest rates are of no help to stocks when stock valuations are rich."
+    }
+   ]
+  },
+  {
+   "id": "qe",
+   "family": "money",
+   "label": "Money creation and stimulus",
+   "rx": "quantitative easing|\\bQE\\b|monetary base|money (supply|printing)|\\bstimulus|balance sheet",
+   "say": "He writes about money creation, bond buying and stimulus, and how they affect risk-taking.",
+   "quotes": [
+    {
+     "letter": "H20120423",
+     "text": "Keep in mind that when the Fed engages in quantitative easing, it purchases Treasury securities and pays for them by creating new base money."
+    },
+    {
+     "letter": "H20140421",
+     "text": "The Federal Reserve's policy of quantitative easing has starved investors of all sources of safe return, provoking them to reach for yield in more speculative assets, including equities, leveraged loans, covenant-lite debt, and other securities."
+    },
+    {
+     "letter": "H20170821",
+     "text": "Suffice it to say that I don't believe that quantitative easing or low interest rates have ushered in a durable change in the relationship between reliable valuation measures and subsequent market returns."
+    },
+    {
+     "letter": "H20230906",
+     "text": "The Fed has done only half its job, and seems insistent on maintaining a ruinously bloated balance sheet."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "money",
+   "label": "Inflation",
+   "rx": "\\binflation|\\bdeflation|\\bCPI\\b",
+   "say": "He discusses inflation and its effects on valuations and on the central bank.",
+   "quotes": [
+    {
+     "letter": "H20100201",
+     "text": "The larger and longer-term macroeconomic concern remains the risk of substantial inflation in the second half of this decade."
+    },
+    {
+     "letter": "H20160418",
+     "text": "This weak inverse relationship is entirely captured by the inflation-disinflation cycle from 1972 to 1997."
+    },
+    {
+     "letter": "H20201016",
+     "text": "Historically, the first casualty of rising inflation has been collapsing valuations."
+    },
+    {
+     "letter": "H20221016",
+     "text": "A long period of low inflation and labor market slack gave the Fed latitude to pound on the monetary accelerator for more than a decade."
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "family": "money",
+   "label": "Debt and deficits",
+   "rx": "\\bdebt\\b|\\bdeficits?\\b",
+   "say": "He writes about debt and government and household deficits and how they feed through to profits and markets.",
+   "quotes": [
+    {
+     "letter": "H20100628",
+     "text": "Our policy makers have spent their ammunition in the attempt to bail out bondholders and to create an entirely deficit-financed appearance of economic strength."
+    },
+    {
+     "letter": "H20201016",
+     "text": "Inefficient projects that would never survive the hurdle of normal interest rates suddenly become viable, particularly activities involving leveraged buyouts, speculative real-estate, and debt-financed stock buybacks, where interest is the primary cost of doing business."
+    },
+    {
+     "letter": "H20251028",
+     "text": "As I'll detail later in this comment, the corporate profitability that investors presently attribute to productivity and innovation is actually the accounting result of record government and household deficits."
+    }
+   ]
+  },
+  {
+   "id": "credit",
+   "family": "money",
+   "label": "Credit spreads and junk bonds",
+   "rx": "credit spreads?|\\bjunk\\b|high[- ]yield|credit (conditions|markets?|quality|cycle)|\\bdefaults?\\b",
+   "say": "He watches credit spreads and lower-quality bonds as early signs of strain.",
+   "quotes": [
+    {
+     "letter": "H20060910",
+     "text": "With no persistent benefit from capital gains, fixed income investors have been stretching for yield, allowing risky corporate bonds to trade at nearly the same yields as default-free Treasuries."
+    },
+    {
+     "letter": "H20141124",
+     "text": "A shift toward increasing internal dispersion and widening credit spreads leaves risky, overvalued, overbought, overbullish markets extremely vulnerable to air-pockets, free-falls, and crashes."
+    },
+    {
+     "letter": "H20151123",
+     "text": "The earliest indications of an oncoming economic shift are observable in the financial markets, particularly in changes in the uniformity or divergence of broad market internals, and widening or narrowing of credit spreads between debt securities of varying creditworthiness."
+    },
+    {
+     "letter": "H20180627",
+     "text": "I've also noted the importance of factors such as credit spreads and European banks, which I view as more salient aspects of financial risk than the rather vague ebb-and-flow of concerns over tariffs and trade."
+    }
+   ]
+  },
+  {
+   "id": "bonds",
+   "family": "mkts",
+   "label": "Bonds and duration",
+   "rx": "bond (yields?|market|prices?|returns?|investors?)|Treasury (bonds?|securities|market)|\\bduration\\b",
+   "say": "He discusses bond yields and how much they pay compared with Treasury bills.",
+   "quotes": [
+    {
+     "letter": "H20150427",
+     "text": "Liquidity in both the stock and bond markets is thinning considerably."
+    },
+    {
+     "letter": "H20190204",
+     "text": "What's often forgotten is that once debt or money is created, it remains outstanding until it is retired, or until an oversupply finally provokes a loss of confidence that we observe as inflation or plunging bond prices."
+    },
+    {
+     "letter": "H20230619",
+     "text": "Meanwhile, our measures of market internals remain unfavorable, interest rates are nowhere near zero, long-term bond yields - as we'll see - remain inadequate, and recession risk is quickly increasing."
+    },
+    {
+     "letter": "H20260219",
+     "text": "In the bond market, we presently view 10-year Treasury yields as only marginally adequate - providing no material edge relative to T-bills on a risk-adjusted basis."
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "family": "mkts",
+   "label": "Gold and precious metals",
+   "rx": "\\bgold\\b|precious metals|\\bXAU\\b|\\bsilver\\b",
+   "say": "He writes about gold and precious metals shares, including when the funds held them.",
+   "quotes": [
+    {
+     "letter": "H20030907",
+     "text": "In gold, however, we took last week's strength as an opportunity to liquidate most of our holdings in precious metals stocks."
+    },
+    {
+     "letter": "H20110705",
+     "text": "The clear area where we are observing strong expected return/risk profile is in the area of precious metals shares."
+    },
+    {
+     "letter": "H20240204",
+     "text": "Our view of precious metals shares is generally favorable, but remember they're more volatile, and that upward pressure on bond yields can be a headwind, as we saw after last week's employment report."
+    },
+    {
+     "letter": "H20250720",
+     "text": "Meanwhile, remember that precious metals shares tend to have significant short-term volatility."
+    }
+   ]
+  },
+  {
+   "id": "passive",
+   "family": "mkts",
+   "label": "Index funds and who is buying",
+   "rx": "index funds?|\\bETFs?|\\bpassive|\\bindexing|\\bretail (investors?|traders?|participants?)",
+   "say": "He addresses index funds and other passive approaches, and what high prices mean for them.",
+   "quotes": [
+    {
+     "letter": "H20181101",
+     "text": "This is clearly not a favorable outlook for passive investors."
+    },
+    {
+     "letter": "H20170703",
+     "text": "As I've often emphasized, I have no objection to passive investment strategies, provided that those strategies are appropriate to the actual risk-tolerance, temperament, and investment horizon of each investor."
+    },
+    {
+     "letter": "H20210201",
+     "text": "The companion error was a growing enthusiasm for price-insensitive, passive investment approaches."
+    },
+    {
+     "letter": "H20180201",
+     "text": "Presently, depressed interest rates simply add insult to injury, because both stocks and bonds are now at valuations that imply dismal future returns for passive investors."
+    }
+   ]
+  },
+  {
+   "id": "recession",
+   "family": "world",
+   "label": "Recession and jobs",
+   "rx": "\\brecession|\\bunemployment|\\bpayrolls|\\bjobless|\\bleading indicators?|\\bISM\\b|\\bPMI\\b",
+   "say": "He follows jobs, leading indicators and recession risk alongside market data.",
+   "quotes": [
+    {
+     "letter": "H20060910",
+     "text": "Overall, the behavior of credit spreads is consistent with growing recession risks, but not with imminent risk."
+    },
+    {
+     "letter": "H20190626",
+     "text": "In many prior economic cycles, inflation was often a problem until a recession was well underway, so rate cuts often began after the stock market had lost considerable value."
+    },
+    {
+     "letter": "H20200420",
+     "text": "As I've noted in prior downturns, a recession is typically a period where the mix of goods and services that is demanded by the economy no longer properly matches the mix of goods and services that is supplied."
+    },
+    {
+     "letter": "H20110912",
+     "text": "Material restructuring of mortgage debt and sovereign debt, as painful as it might be in the short run, is really the only way to remove the drag of deleveraging and the weight of credit uncertainty that have anchored the economy in unemployment."
+    }
+   ]
+  },
+  {
+   "id": "global",
+   "family": "world",
+   "label": "Other countries and currencies",
+   "rx": "\\bChina|\\bEurope|\\bJapan|\\bemerging|\\bforeign|\\bdollar\\b|\\bcurrenc",
+   "say": "He writes about other countries and currencies when they bear on markets at home.",
+   "quotes": [
+    {
+     "letter": "H20150209",
+     "text": "On Friday, the knee-jerk reaction was that stronger employment will prompt the Federal Reserve to raise interest rates sooner, creating a scramble to get out of yield-sensitive Treasury bonds and utilities, to buy dollars, and to sell foreign currencies and gold."
+    },
+    {
+     "letter": "H20160627",
+     "text": "As long-time followers know, I've often expressed concern over what I see as an untenable structure underlying the European Union."
+    },
+    {
+     "letter": "H20101122",
+     "text": "Although such operations are perfectly sensible from the standpoint of economic theory, I doubt very much that we will see anything like this in Japan, if only because it is more straightforward for the Diet to vote subsidies or tax cuts directly."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "family": "world",
+   "label": "Technology and new-era talk",
+   "rx": "\\bAI\\b|artificial intelligence|\\bdot[- ]?com|\\bNasdaq|\\bMagnificent|\\bnew era|\\bnew economy|\\bthis time",
+   "say": "He discusses new-era arguments and, in recent years, technology and artificial intelligence.",
+   "quotes": [
+    {
+     "letter": "H20131125",
+     "text": "Despite historical mean-reversion in profit margins (which tend to collapse over the full course of the business cycle), maybe this time is different."
+    },
+    {
+     "letter": "H20141124",
+     "text": "Don't imagine that we haven't incorporated them into our work, and don't imagine that things will go well for those who ignore these distinctions in the unhesitating belief that this time is different."
+    },
+    {
+     "letter": "H20251028",
+     "text": "As I've noted before, investors rediscover the idea of a 'new era' at every speculative peak."
+    },
+    {
+     "letter": "H20261110",
+     "text": "That's particularly true today, when many investment approaches are loaded on precisely the same narrow set of investment risks related to technology and artificial intelligence."
+    }
+   ]
+  },
+  {
+   "id": "cited",
+   "family": "person",
+   "label": "Who he cites",
+   "rx": "Buffett|Graham\\b|Dodd|Templeton|Keynes|Tobin|Minsky|Hayek|Friedman|Kalecki|Samuelson|Shiller",
+   "say": "He names the authors and economists whose work he builds on or argues with.",
+   "quotes": [
+    {
+     "letter": "H20140915",
+     "text": "It's useful to understand that it was Graham and Dodd that originated the practice of normalizing earnings over the business cycle, which is a practice embedded in the most historically reliable valuation measures we identify."
+    },
+    {
+     "letter": "H20180406",
+     "text": "Both Benjamin Graham and Roger Babson were careful to distinguish investment from speculation."
+    },
+    {
+     "letter": "H20160912",
+     "text": "Buffett hasn't mentioned this measure in quite some time, but that's certainly not because it has been any less valuable in recent market cycles."
+    },
+    {
+     "letter": "H20110207",
+     "text": "Rather, Keynes' learned his lesson as a result of steep losses that resulted from holding a poorly diversified portfolio - apparently on margin - during a market plunge, years after the Depression trough of 1932."
+    }
+   ]
+  },
+  {
+   "id": "stories",
+   "family": "person",
+   "label": "Stories and cartoons",
+   "rx": "\\bcartoon|\\bCoyote|\\bLooney|\\bAlice\\b|Wonderland|\\bWizard\\b|\\bTitanic|\\bTinker|\\bmusical chairs|\\bmovie|\\bfairy|\\bmyth\\b|\\bhippo|\\blemmings|\\bparable|\\bfable",
+   "say": "Now and then he uses a picture or a film to make a point.",
+   "quotes": [
+    {
+     "letter": "H20131125",
+     "text": "We have seen numerous variants of this movie before, and we should have learned the ending by now."
+    },
+    {
+     "letter": "H20170327",
+     "text": "It will simply disappear, like a game of musical chairs where players think they've won by finding chairs as the music stops, and suddenly feel them dissolving as if they had never existed in the first place."
+    },
+    {
+     "letter": "H20150914",
+     "text": "This is all rather inevitable except in the eyes of those who haven't watched and memorized a dozen adaptations of the same movie."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "person",
+   "label": "His own misses",
+   "rx": "\\b(my|our) (own )?(mistakes?|errors?|misjudg\\w+)|I was wrong|we (were|have been) wrong|humbling|humbled|admittedly|admitted (error|stumble|difficulty)|painful lesson|(my|our) stress[- ]test",
+   "say": "He says directly when his own approach cost the funds, and gives the reason he thinks it happened.",
+   "quotes": [
+    {
+     "letter": "H20120917",
+     "text": "So we have been wrong, and uncomfortably so, during this advance."
+    },
+    {
+     "letter": "H20141124",
+     "text": "Admittedly, I relied too heavily on the wicked historical record of these syndromes."
+    },
+    {
+     "letter": "H20150914",
+     "text": "Our own rather painful lesson from the recent cycle was that in the presence of QE, one must actually wait for internals to explicitly deteriorate before taking a hard-negative outlook on stocks."
+    },
+    {
+     "letter": "H20180201",
+     "text": "Second, our own admitted difficulty in the advancing period since 2009 did not reflect a shortfall in either our measures of valuation or our measures of market internals."
+    }
+   ]
+  },
+  {
+   "id": "again",
+   "family": "person",
+   "label": "Coming back to what he said before",
+   "rx": "\\bI've (often|long|repeatedly|frequently|previously|emphasized)|\\bI have (often|long|repeatedly|frequently|previously|emphasized|noted)|\\bas I('ve| have) (noted|said|written|emphasized)|\\bregular readers|\\bI (often|repeatedly|frequently) (emphasize|note|say|stress)",
+   "say": "He points back to what he has said before and repeats the points he thinks matter.",
+   "quotes": [
+    {
+     "letter": "H20031124",
+     "text": "As I've frequently noted, investing on the basis of any particular model, without carefully understanding the quality of the data and the reasons why that approach should be effective, is to invest on the basis of superstition rather than analysis."
+    },
+    {
+     "letter": "H20070430",
+     "text": "As I've noted before, these points of overvalued, overbought and overbullish conditions are often followed, at least over the short-term, by further gains of a few percent, but invite deep and abrupt declines that can erase weeks or months of upside progress in a few days."
+    },
+    {
+     "letter": "H20230319",
+     "text": "As I've noted during previous bubbles, a market collapse is nothing but risk-aversion meeting an inadequate risk-premium; rising yield pressure meeting an inadequate yield."
+    },
+    {
+     "letter": "H20250404",
+     "text": "I've often said that asking us whether stocks are in a bull market or a bear market is a bit like asking Christopher Columbus what sort of trees are planted at the edge of the earth."
+    }
+   ]
+  }
+ ]
+}

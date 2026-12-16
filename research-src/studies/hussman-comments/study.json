@@ -1,0 +1,207 @@
+{
+ "slug": "hussman-comments",
+ "person": "John Hussman",
+ "doc": [
+  "comment",
+  "comments"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/hussman-comments",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2003–06",
+   2003,
+   2007
+  ],
+  [
+   "2007–10",
+   2007,
+   2011
+  ],
+  [
+   "2011–14",
+   2011,
+   2015
+  ],
+  [
+   "2015–18",
+   2015,
+   2019
+  ],
+  [
+   "2019–22",
+   2019,
+   2023
+  ],
+  [
+   "2023–26",
+   2023,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the market comments",
+ "title": "What John Hussman kept coming back to",
+ "byline": "to readers of the Hussman Funds website",
+ "hero": "John Hussman writes a market comment for the Hussman Funds website. They came out weekly until late 2017 and about monthly since. He is the only author. We read a sample of {N} of them, about five from each year, {first} to {last}, and marked which ideas each one returns to. This page shows the pattern. The comments are free to read, and they are better than any summary of them.",
+ "source_url": "https://www.hussmanfunds.com/market-comment-archive/",
+ "source_btn": "Read the comments at Hussman Funds",
+ "thesis": "He says his method does not rest on forecasts. He writes about what stocks are worth, how many securities are moving together, and what that has meant in past market cycles.",
+ "lede": "The comments come back to the same few things: the price paid for stocks sets the return over the next decade, market cycles are judged from peak to peak, and the behaviour of many stocks at once tells him more than the index alone.",
+ "tiles": [
+  [
+   "{N}",
+   "Comments read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, roughly seven novels"
+  ],
+  [
+   "{n:valuation} of {N}",
+   "Comments that discuss extreme or reliable valuation measures"
+  ],
+  [
+   "{n:internals} of {N}",
+   "Comments that discuss market internals"
+  ],
+  [
+   "{n:hedge} of {N}",
+   "Comments that discuss hedging"
+  ]
+ ],
+ "years": null,
+ "grid_note": "This is a sample of about five comments a year, so a whole archive of several hundred would show more. The comments run from about 100 to about 11,000 words, so an idea has more room to appear in some than in others. Compare periods with that in mind.",
+ "vs": {
+  "title": "What he sets against the usual habits",
+  "explain": "Much of what he writes describes a common habit of investors, followed by what he says instead.",
+  "left": "What the crowd does",
+  "right": "What the comments say",
+  "rows": [
+   [
+    "Buys and holds with no thought of price.",
+    "buyhold:2"
+   ],
+   [
+    "Chases a rally for fear of missing it.",
+    "spec:0"
+   ],
+   [
+    "Explains each day's move by the day's news.",
+    "stats:1"
+   ],
+   [
+    "Says this time is different.",
+    "tech:1"
+   ]
+  ],
+  "take": "{q:forecast:2}"
+ },
+ "rules": {
+  "title": "Five things he sets aside",
+  "items": [
+   [
+    "Forecasts as the basis of the method",
+    "forecast:2"
+   ],
+   [
+    "The news of the day as an explanation",
+    "stats:1"
+   ],
+   [
+    "Buying with no thought of price",
+    "buyhold:2"
+   ],
+   [
+    "Reaching for yield",
+    "spec:2"
+   ],
+   [
+    "Taking risk with no expected reward",
+    "riskreward:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the comments",
+  "explain": "These are market comments, but a few ideas are about him: who he cites, the pictures he uses, the times he says his approach cost the funds, and how often he points back to what he wrote before.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the comments add up to",
+  "explain": "Sorted by how each idea behaves across the {N} comments.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Market internals and their uniformity or divergence",
+     "Losses over the completion of a market cycle",
+     "Treasury bonds and defensive positions"
+    ]
+   },
+   {
+    "title": "Louder in some years",
+    "items": [
+     "Hedging, in 2003 to 2010 and again in 2023 to 2026",
+     "Quantitative easing and the Fed, mostly from 2011 to 2018",
+     "Debt and deficits, most of all in 2011 to 2014",
+     "Index funds and passive investing, mostly in 2019 to 2022"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "The wording on valuation and a ten-to-twelve-year horizon is common from 2011 and rare before",
+     "Price to sales and MarketCap/GVA appear as favoured measures in later years",
+     "The phrase overvalued, overbought, overbullish does not appear in the 2023 to 2026 sample",
+     "Technology and AI appear far more in 2023 to 2026"
+    ]
+   }
+  ],
+  "take": "In his words: {q:forecast:3}"
+ },
+ "source": {
+  "title": "Read the comments themselves",
+  "para": "This page shows the pattern. The comments are where the reasoning lives, and Hussman Funds publishes each one on its website free of charge.",
+  "buttons": [
+   [
+    "All comments, {first} to today",
+    "https://www.hussmanfunds.com/market-comment-archive/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "A sample of {N} weekly and monthly market comments by John Hussman from hussmanfunds.com, {first}–{last}, about {wordsk},000 words. The archive holds several hundred, so about five from each year were taken, spread evenly through the year, and six from 2017. This is a sample, not every comment. Each is dated by the date on its page or in its web address."
+  ],
+  [
+   "What was left out.",
+   "The quarterly digests that cover 2000 to 2002; the shorter Brief Observations posts; charts, captions and tables; block quotes and italic passages where he quotes others or his own earlier comments; and the standard fund disclosure paragraphs. A few comments carry paragraphs about fund holdings; those were left in because he wrote them."
+  ],
+  [
+   "The texts.",
+   "Pages on hussmanfunds.com, converted to plain text by machine. No document needed OCR. Short quotations are used with attribution and a link, as the site's reprint policy allows. All comments are signed by him alone."
+  ]
+ ],
+ "affiliation": "John Hussman or Hussman Funds",
+ "owner": "the comments are © Hussman Strategic Advisors",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What John Hussman Kept Coming Back To",
+  "subtitle": "The ideas that recur across a sample of market comments, 2003 to 2026",
+  "summary": "A fund manager who writes a market comment for his firm's website. He asks what stocks are worth, reads the behaviour of many securities at once, and says his method does not rest on forecasts.",
+  "facts": [
+   "121 comments, 2003 to 2026",
+   "38 ideas",
+   "148 checked quotations"
+  ]
+ }
+}

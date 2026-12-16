@@ -1,0 +1,3643 @@
+{
+"families": [
+{
+"id": "value",
+"label": "What stocks are worth",
+"color": "--c-ride"
+},
+{
+"id": "cycle",
+"label": "Cycles, bubbles and extremes",
+"color": "--c-right"
+},
+{
+"id": "guard",
+"label": "Guarding against loss",
+"color": "--c-cut"
+},
+{
+"id": "method",
+"label": "Evidence and method",
+"color": "--c-stk"
+},
+{
+"id": "money",
+"label": "Central banks, rates and debt",
+"color": "--c-size"
+},
+{
+"id": "mkts",
+"label": "Other markets and flows",
+"color": "--c-old"
+},
+{
+"id": "person",
+"label": "The person in the comments",
+"color": "--c-feel"
+},
+{
+"id": "world",
+"label": "The world outside the market",
+"color": "--c-world"
+}
+],
+"eras": [
+{
+"label": "2003–06"
+},
+{
+"label": "2007–10"
+},
+{
+"label": "2011–14"
+},
+{
+"label": "2015–18"
+},
+{
+"label": "2019–22"
+},
+{
+"label": "2023–26"
+}
+],
+"min": 2,
+"letters": [
+{
+"id": "H20030907",
+"year": 2003,
+"title": "General Equilibrium"
+},
+{
+"id": "H20031005",
+"year": 2003,
+"title": "New Reports"
+},
+{
+"id": "H20031026",
+"year": 2003,
+"title": "Theory of Relativity"
+},
+{
+"id": "H20031124",
+"year": 2003,
+"title": "Force of Habit"
+},
+{
+"id": "H20031222",
+"year": 2003,
+"title": "Bait & Tackle"
+},
+{
+"id": "H20040209",
+"year": 2004,
+"title": "Eat More Hay. Ten Million Horses Can’t be Wrong"
+},
+{
+"id": "H20040419",
+"year": 2004,
+"title": "Perception is Reality"
+},
+{
+"id": "H20040706",
+"year": 2004,
+"title": "Stronger Earnings are Likely. So What?"
+},
+{
+"id": "H20040913",
+"year": 2004,
+"title": "Time Inconsistency"
+},
+{
+"id": "H20041122",
+"year": 2004,
+"title": "Canaries in the Coalmine"
+},
+{
+"id": "H20050207",
+"year": 2005,
+"title": "Useless Risk"
+},
+{
+"id": "H20050418",
+"year": 2005,
+"title": "How Hedging Works"
+},
+{
+"id": "H20050627",
+"year": 2005,
+"title": "It Ain’t Gonna Happen That Way"
+},
+{
+"id": "H20050912",
+"year": 2005,
+"title": "The S&P 500 as a Stream of Payments"
+},
+{
+"id": "H20051121",
+"year": 2005,
+"title": "Diminishing Participation and Garbage Stocks"
+},
+{
+"id": "H20060130",
+"year": 2006,
+"title": "Where Else are Investors Going to Go?"
+},
+{
+"id": "H20060417",
+"year": 2006,
+"title": "Market Action and Information"
+},
+{
+"id": "H20060626",
+"year": 2006,
+"title": "Recession Risks are No Longer Dormant (but not yet acute)"
+},
+{
+"id": "H20060910",
+"year": 2006,
+"title": "Magnifying the Trivial"
+},
+{
+"id": "H20061118",
+"year": 2006,
+"title": "When Value Mavens Lag"
+},
+{
+"id": "H20070205",
+"year": 2007,
+"title": "It’s All Fun and Games Until Someone Gets Hurt"
+},
+{
+"id": "H20070430",
+"year": 2007,
+"title": "Double Counting"
+},
+{
+"id": "H20070709",
+"year": 2007,
+"title": "Interest Rate Intuition"
+},
+{
+"id": "H20070917",
+"year": 2007,
+"title": "The Fed: Magical Fairies and Pixie Dust"
+},
+{
+"id": "H20071126",
+"year": 2007,
+"title": "Financial Markets Anticipate Recessions Before They are Obvious"
+},
+{
+"id": "H20080203",
+"year": 2008,
+"title": "A Writeoff Recession and a Dollar Crisis"
+},
+{
+"id": "H20080421",
+"year": 2008,
+"title": "Intentionally Avoiding the “Risk Trade”"
+},
+{
+"id": "H20080630",
+"year": 2008,
+"title": "Projected Long-Term Market Returns are Still Tame"
+},
+{
+"id": "H20080915",
+"year": 2008,
+"title": "Lehman – Only the Stock and Bondholders Should Expect Losses (not Customers)"
+},
+{
+"id": "H20081124",
+"year": 2008,
+"title": "The Cornerstone of Capitalism"
+},
+{
+"id": "H20090209",
+"year": 2009,
+"title": "There is No Substitute for Mortgage Debt Restructuring"
+},
+{
+"id": "H20090427",
+"year": 2009,
+"title": "Money Doesn’t Grow on Trees"
+},
+{
+"id": "H20090706",
+"year": 2009,
+"title": "Brief Holiday Update"
+},
+{
+"id": "H20090914",
+"year": 2009,
+"title": "Conditional Expectations and September Seasonality"
+},
+{
+"id": "H20091123",
+"year": 2009,
+"title": "Alert for Tanks"
+},
+{
+"id": "H20100201",
+"year": 2010,
+"title": "Reported Earnings versus “Owner Earnings”"
+},
+{
+"id": "H20100419",
+"year": 2010,
+"title": "Earning More by Setting Aside Less"
+},
+{
+"id": "H20100628",
+"year": 2010,
+"title": "Recession Warning"
+},
+{
+"id": "H20100913",
+"year": 2010,
+"title": "Impulse Response"
+},
+{
+"id": "H20101122",
+"year": 2010,
+"title": "Outside the Oval / The Case Against the Fed"
+},
+{
+"id": "H20110207",
+"year": 2011,
+"title": "Misquoting Keynes"
+},
+{
+"id": "H20110425",
+"year": 2011,
+"title": "Monetary Policy in 3-D"
+},
+{
+"id": "H20110705",
+"year": 2011,
+"title": "Chutes and Ladders"
+},
+{
+"id": "H20110912",
+"year": 2011,
+"title": "Fed Policy: No Theory, No Evidence, No Transmission Mechanism"
+},
+{
+"id": "H20111121",
+"year": 2011,
+"title": "Why the ECB Won’t (and Shouldn’t) Just Print"
+},
+{
+"id": "H20120206",
+"year": 2012,
+"title": "Notes on Risk Management – Warts and All"
+},
+{
+"id": "H20120423",
+"year": 2012,
+"title": "Run, Don’t Walk"
+},
+{
+"id": "H20120702",
+"year": 2012,
+"title": "Anatomy of a Bear"
+},
+{
+"id": "H20120917",
+"year": 2012,
+"title": "Low-Water Mark"
+},
+{
+"id": "H20121126",
+"year": 2012,
+"title": "Overlooking Overvaluation"
+},
+{
+"id": "H20130204",
+"year": 2013,
+"title": "A Reluctant Bear’s Guide to the Universe"
+},
+{
+"id": "H20130422",
+"year": 2013,
+"title": "The Endgame is Forced Liquidation"
+},
+{
+"id": "H20130701",
+"year": 2013,
+"title": "All of the Above"
+},
+{
+"id": "H20130916",
+"year": 2013,
+"title": "Baby Steps"
+},
+{
+"id": "H20131125",
+"year": 2013,
+"title": "An Open Letter to the FOMC: Recognizing the Valuation Bubble in Equities"
+},
+{
+"id": "H20140203",
+"year": 2014,
+"title": "Pushing Luck"
+},
+{
+"id": "H20140421",
+"year": 2014,
+"title": "The Federal Reserve’s Two-Legged Stool"
+},
+{
+"id": "H20140630",
+"year": 2014,
+"title": "The Delusion of Perpetual Motion"
+},
+{
+"id": "H20140915",
+"year": 2014,
+"title": "A Warning from Graham and Dodd"
+},
+{
+"id": "H20141124",
+"year": 2014,
+"title": "A Most Important Distinction"
+},
+{
+"id": "H20150209",
+"year": 2015,
+"title": "Expect a Decade of 1.7% Portfolio Returns from a Conventional Asset Mix"
+},
+{
+"id": "H20150427",
+"year": 2015,
+"title": "Fair Value on the S&P 500 Has Three Digits"
+},
+{
+"id": "H20150706",
+"year": 2015,
+"title": "Judging the Future at a Speculative Peak"
+},
+{
+"id": "H20150914",
+"year": 2015,
+"title": "The Beauty of Truth and the Beast of Dogma"
+},
+{
+"id": "H20151123",
+"year": 2015,
+"title": "Dispersion Dynamics"
+},
+{
+"id": "H20160201",
+"year": 2016,
+"title": "The Gas Pedal Is Useless When The Spark Plugs Are Gone"
+},
+{
+"id": "H20160418",
+"year": 2016,
+"title": "Permanently High Plateaus Have Poor Precedents"
+},
+{
+"id": "H20160627",
+"year": 2016,
+"title": "Brexit and the Bubble in Search of a Pin"
+},
+{
+"id": "H20160912",
+"year": 2016,
+"title": "Party Like It’s 1999 (and 1929)"
+},
+{
+"id": "H20161121",
+"year": 2016,
+"title": "Action and Reaction"
+},
+{
+"id": "H20170130",
+"year": 2017,
+"title": "On Governance"
+},
+{
+"id": "H20170327",
+"year": 2017,
+"title": "Dissolving Musical Chairs"
+},
+{
+"id": "H20170515",
+"year": 2017,
+"title": "Paying Twice"
+},
+{
+"id": "H20170703",
+"year": 2017,
+"title": "Mesas, Valleys, Plateaus, and Cliffs"
+},
+{
+"id": "H20170821",
+"year": 2017,
+"title": "Imaginary Growth Assumptions and the Steep Adjustment Ahead"
+},
+{
+"id": "H20171009",
+"year": 2017,
+"title": "Why Market Valuations are Not Justified by Low Interest Rates"
+},
+{
+"id": "H20180201",
+"year": 2018,
+"title": "Measuring the Bubble"
+},
+{
+"id": "H20180406",
+"year": 2018,
+"title": "Risk-Aversion Meets a Hypervalued Market"
+},
+{
+"id": "H20180627",
+"year": 2018,
+"title": "Mind the Trap Door"
+},
+{
+"id": "H20180904",
+"year": 2018,
+"title": "Eternal Sunshine of the Spotless Mind"
+},
+{
+"id": "H20181101",
+"year": 2018,
+"title": "The Heart of the Matter"
+},
+{
+"id": "H20190204",
+"year": 2019,
+"title": "Turtles All the Way Down"
+},
+{
+"id": "H20190503",
+"year": 2019,
+"title": "Why a 60-65% Market Loss Would Be Run-Of-The-Mill"
+},
+{
+"id": "H20190626",
+"year": 2019,
+"title": "Warning: Federal Reserve Easing Ahead"
+},
+{
+"id": "H20190906",
+"year": 2019,
+"title": "Going Nowhere in an Interesting Way"
+},
+{
+"id": "H20191203",
+"year": 2019,
+"title": "The Meaning of Valuation"
+},
+{
+"id": "H20200225",
+"year": 2020,
+"title": "Make Good Choices!"
+},
+{
+"id": "H20200420",
+"year": 2020,
+"title": "Containing the Crisis"
+},
+{
+"id": "H20200712",
+"year": 2020,
+"title": "Fundamentally Unsound"
+},
+{
+"id": "H20201016",
+"year": 2020,
+"title": "Herd Mentality"
+},
+{
+"id": "H20201201",
+"year": 2020,
+"title": "Hypervaluation and the Option Value of Cash"
+},
+{
+"id": "H20210201",
+"year": 2021,
+"title": "Detached Parabolas and Open Trap Doors"
+},
+{
+"id": "H20210411",
+"year": 2021,
+"title": "Always a Reckoning"
+},
+{
+"id": "H20210715",
+"year": 2021,
+"title": "What Triggered the Crash?"
+},
+{
+"id": "H20210912",
+"year": 2021,
+"title": "Maladaptive Beliefs"
+},
+{
+"id": "H20211108",
+"year": 2021,
+"title": "When Bubble Meets Trouble"
+},
+{
+"id": "H20220210",
+"year": 2022,
+"title": "Top Dollar For Top Dollar"
+},
+{
+"id": "H20220429",
+"year": 2022,
+"title": "Repricing a Market Priced for Zero"
+},
+{
+"id": "H20220815",
+"year": 2022,
+"title": "The Structural Drivers of Investment Returns"
+},
+{
+"id": "H20221016",
+"year": 2022,
+"title": "Estimating Downside Market Risk"
+},
+{
+"id": "H20221202",
+"year": 2022,
+"title": "December 2022 Portfolio Notes"
+},
+{
+"id": "H20230221",
+"year": 2023,
+"title": "Headed For The Tail"
+},
+{
+"id": "H20230319",
+"year": 2023,
+"title": "Edge of the Edge"
+},
+{
+"id": "H20230619",
+"year": 2023,
+"title": "Grasping at the Suds of Yesterday’s Bubble"
+},
+{
+"id": "H20230906",
+"year": 2023,
+"title": "Central Bankers Wandering in the Woods"
+},
+{
+"id": "H20231120",
+"year": 2023,
+"title": "Soft Selling a Hard Landing"
+},
+{
+"id": "H20240204",
+"year": 2024,
+"title": "Cluster of Woe"
+},
+{
+"id": "H20240506",
+"year": 2024,
+"title": "This Is Where You Start Bear Markets From"
+},
+{
+"id": "H20240721",
+"year": 2024,
+"title": "You’re Soaking in It"
+},
+{
+"id": "H20240923",
+"year": 2024,
+"title": "Asking a Better Question"
+},
+{
+"id": "H20241117",
+"year": 2024,
+"title": "The Turtle and the Pendulum"
+},
+{
+"id": "H20250107",
+"year": 2025,
+"title": "Pressing for Yet More"
+},
+{
+"id": "H20250404",
+"year": 2025,
+"title": "Humpty Dumpty Was Pushed"
+},
+{
+"id": "H20250720",
+"year": 2025,
+"title": "The Impression of Invincibility"
+},
+{
+"id": "H20250814",
+"year": 2025,
+"title": "The Bubble Term"
+},
+{
+"id": "H20251028",
+"year": 2025,
+"title": "An Unsustainable Equilibrium"
+},
+{
+"id": "H20260219",
+"year": 2026,
+"title": "How I Learned To Love the Bubble (Even Before it Bursts)"
+},
+{
+"id": "H20260426",
+"year": 2026,
+"title": "Causes and Conditions"
+},
+{
+"id": "H20260601",
+"year": 2026,
+"title": "Record Extremes, Alternative Investments, and the Hippo"
+},
+{
+"id": "H20260908",
+"year": 2026,
+"title": "The Road Up and the Road Down are the Very Same Road"
+},
+{
+"id": "H20261110",
+"year": 2026,
+"title": "The Free Money Bubble"
+}
+],
+"years": [
+{
+"year": 2003,
+"memos": [
+{
+"id": "H20030907",
+"title": "General Equilibrium",
+"date": "2003-09-07",
+"words": 1800,
+"src": "https://hussmanfunds.com/wmc/wmc030907.htm"
+},
+{
+"id": "H20031005",
+"title": "New Reports",
+"date": "2003-10-05",
+"words": 359,
+"src": "https://hussmanfunds.com/wmc/wmc031005.htm"
+},
+{
+"id": "H20031026",
+"title": "Theory of Relativity",
+"date": "2003-10-26",
+"words": 1147,
+"src": "https://hussmanfunds.com/wmc/wmc031026.htm"
+},
+{
+"id": "H20031124",
+"title": "Force of Habit",
+"date": "2003-11-24",
+"words": 2198,
+"src": "https://hussmanfunds.com/wmc/wmc031124.htm"
+},
+{
+"id": "H20031222",
+"title": "Bait & Tackle",
+"date": "2003-12-22",
+"words": 2006,
+"src": "https://hussmanfunds.com/wmc/wmc031222.htm"
+}
+]
+},
+{
+"year": 2004,
+"memos": [
+{
+"id": "H20040209",
+"title": "Eat More Hay. Ten Million Horses Can’t be Wrong",
+"date": "2004-02-09",
+"words": 1750,
+"src": "https://hussmanfunds.com/wmc/wmc040209.htm"
+},
+{
+"id": "H20040419",
+"title": "Perception is Reality",
+"date": "2004-04-19",
+"words": 3069,
+"src": "https://hussmanfunds.com/wmc/wmc040419.htm"
+},
+{
+"id": "H20040706",
+"title": "Stronger Earnings are Likely. So What?",
+"date": "2004-07-06",
+"words": 2066,
+"src": "https://hussmanfunds.com/wmc/wmc040706.htm"
+},
+{
+"id": "H20040913",
+"title": "Time Inconsistency",
+"date": "2004-09-13",
+"words": 1839,
+"src": "https://hussmanfunds.com/wmc/wmc040913.htm"
+},
+{
+"id": "H20041122",
+"title": "Canaries in the Coalmine",
+"date": "2004-11-22",
+"words": 164,
+"src": "https://hussmanfunds.com/wmc/wmc041122.htm"
+}
+]
+},
+{
+"year": 2005,
+"memos": [
+{
+"id": "H20050207",
+"title": "Useless Risk",
+"date": "2005-02-07",
+"words": 1045,
+"src": "https://hussmanfunds.com/wmc/wmc050207.htm"
+},
+{
+"id": "H20050418",
+"title": "How Hedging Works",
+"date": "2005-04-18",
+"words": 3588,
+"src": "https://hussmanfunds.com/wmc/wmc050418.htm"
+},
+{
+"id": "H20050627",
+"title": "It Ain’t Gonna Happen That Way",
+"date": "2005-06-27",
+"words": 109,
+"src": "https://hussmanfunds.com/wmc/wmc050627.htm"
+},
+{
+"id": "H20050912",
+"title": "The S&P 500 as a Stream of Payments",
+"date": "2005-09-12",
+"words": 1811,
+"src": "https://hussmanfunds.com/wmc/wmc050912.htm"
+},
+{
+"id": "H20051121",
+"title": "Diminishing Participation and Garbage Stocks",
+"date": "2005-11-21",
+"words": 184,
+"src": "https://hussmanfunds.com/wmc/wmc051121.htm"
+}
+]
+},
+{
+"year": 2006,
+"memos": [
+{
+"id": "H20060130",
+"title": "Where Else are Investors Going to Go?",
+"date": "2006-01-30",
+"words": 2127,
+"src": "https://hussmanfunds.com/wmc/wmc060130.htm"
+},
+{
+"id": "H20060417",
+"title": "Market Action and Information",
+"date": "2006-04-17",
+"words": 1408,
+"src": "https://hussmanfunds.com/wmc/wmc060417.htm"
+},
+{
+"id": "H20060626",
+"title": "Recession Risks are No Longer Dormant (but not yet acute)",
+"date": "2006-06-26",
+"words": 1334,
+"src": "https://hussmanfunds.com/wmc/wmc060626.htm"
+},
+{
+"id": "H20060910",
+"title": "Magnifying the Trivial",
+"date": "2006-09-10",
+"words": 1420,
+"src": "https://hussmanfunds.com/wmc/wmc060910.htm"
+},
+{
+"id": "H20061118",
+"title": "When Value Mavens Lag",
+"date": "2006-11-18",
+"words": 120,
+"src": "https://hussmanfunds.com/wmc/wmc061118.htm"
+}
+]
+},
+{
+"year": 2007,
+"memos": [
+{
+"id": "H20070205",
+"title": "It’s All Fun and Games Until Someone Gets Hurt",
+"date": "2007-02-05",
+"words": 1930,
+"src": "https://hussmanfunds.com/wmc/wmc070205.htm"
+},
+{
+"id": "H20070430",
+"title": "Double Counting",
+"date": "2007-04-30",
+"words": 3543,
+"src": "https://hussmanfunds.com/wmc/wmc070430.htm"
+},
+{
+"id": "H20070709",
+"title": "Interest Rate Intuition",
+"date": "2007-07-09",
+"words": 2009,
+"src": "https://hussmanfunds.com/wmc/wmc070709.htm"
+},
+{
+"id": "H20070917",
+"title": "The Fed: Magical Fairies and Pixie Dust",
+"date": "2007-09-17",
+"words": 1707,
+"src": "https://hussmanfunds.com/wmc/wmc070917.htm"
+},
+{
+"id": "H20071126",
+"title": "Financial Markets Anticipate Recessions Before They are Obvious",
+"date": "2007-11-26",
+"words": 1930,
+"src": "https://hussmanfunds.com/wmc/wmc071126.htm"
+}
+]
+},
+{
+"year": 2008,
+"memos": [
+{
+"id": "H20080203",
+"title": "A Writeoff Recession and a Dollar Crisis",
+"date": "2008-02-03",
+"words": 3238,
+"src": "https://hussmanfunds.com/wmc/wmc080203.htm"
+},
+{
+"id": "H20080421",
+"title": "Intentionally Avoiding the “Risk Trade”",
+"date": "2008-04-21",
+"words": 1339,
+"src": "https://hussmanfunds.com/wmc/wmc080421.htm"
+},
+{
+"id": "H20080630",
+"title": "Projected Long-Term Market Returns are Still Tame",
+"date": "2008-06-30",
+"words": 923,
+"src": "https://hussmanfunds.com/wmc/wmc080630.htm"
+},
+{
+"id": "H20080915",
+"title": "Lehman – Only the Stock and Bondholders Should Expect Losses (not Customers)",
+"date": "2008-09-15",
+"words": 1706,
+"src": "https://hussmanfunds.com/wmc/wmc080915.htm"
+},
+{
+"id": "H20081124",
+"title": "The Cornerstone of Capitalism",
+"date": "2008-11-24",
+"words": 2496,
+"src": "https://hussmanfunds.com/wmc/wmc081124.htm"
+}
+]
+},
+{
+"year": 2009,
+"memos": [
+{
+"id": "H20090209",
+"title": "There is No Substitute for Mortgage Debt Restructuring",
+"date": "2009-02-09",
+"words": 1645,
+"src": "https://hussmanfunds.com/wmc/wmc090209.htm"
+},
+{
+"id": "H20090427",
+"title": "Money Doesn’t Grow on Trees",
+"date": "2009-04-27",
+"words": 1529,
+"src": "https://hussmanfunds.com/wmc/wmc090427.htm"
+},
+{
+"id": "H20090706",
+"title": "Brief Holiday Update",
+"date": "2009-07-06",
+"words": 850,
+"src": "https://hussmanfunds.com/wmc/wmc090706.htm"
+},
+{
+"id": "H20090914",
+"title": "Conditional Expectations and September Seasonality",
+"date": "2009-09-14",
+"words": 1663,
+"src": "https://hussmanfunds.com/wmc/wmc090914.htm"
+},
+{
+"id": "H20091123",
+"title": "Alert for Tanks",
+"date": "2009-11-23",
+"words": 1657,
+"src": "https://hussmanfunds.com/wmc/wmc091123.htm"
+}
+]
+},
+{
+"year": 2010,
+"memos": [
+{
+"id": "H20100201",
+"title": "Reported Earnings versus “Owner Earnings”",
+"date": "2010-02-01",
+"words": 1892,
+"src": "https://hussmanfunds.com/wmc/wmc100201.htm"
+},
+{
+"id": "H20100419",
+"title": "Earning More by Setting Aside Less",
+"date": "2010-04-19",
+"words": 1566,
+"src": "https://hussmanfunds.com/wmc/wmc100419.htm"
+},
+{
+"id": "H20100628",
+"title": "Recession Warning",
+"date": "2010-06-28",
+"words": 3476,
+"src": "https://hussmanfunds.com/wmc/wmc100628.htm"
+},
+{
+"id": "H20100913",
+"title": "Impulse Response",
+"date": "2010-09-13",
+"words": 1879,
+"src": "https://hussmanfunds.com/wmc/wmc100913.htm"
+},
+{
+"id": "H20101122",
+"title": "Outside the Oval / The Case Against the Fed",
+"date": "2010-11-22",
+"words": 4260,
+"src": "https://hussmanfunds.com/wmc/wmc101122.htm"
+}
+]
+},
+{
+"year": 2011,
+"memos": [
+{
+"id": "H20110207",
+"title": "Misquoting Keynes",
+"date": "2011-02-07",
+"words": 3114,
+"src": "https://hussmanfunds.com/wmc/wmc110207.htm"
+},
+{
+"id": "H20110425",
+"title": "Monetary Policy in 3-D",
+"date": "2011-04-25",
+"words": 2283,
+"src": "https://hussmanfunds.com/wmc/wmc110425.htm"
+},
+{
+"id": "H20110705",
+"title": "Chutes and Ladders",
+"date": "2011-07-05",
+"words": 3037,
+"src": "https://hussmanfunds.com/wmc/wmc110705.htm"
+},
+{
+"id": "H20110912",
+"title": "Fed Policy: No Theory, No Evidence, No Transmission Mechanism",
+"date": "2011-09-12",
+"words": 1927,
+"src": "https://hussmanfunds.com/wmc/wmc110912.htm"
+},
+{
+"id": "H20111121",
+"title": "Why the ECB Won’t (and Shouldn’t) Just Print",
+"date": "2011-11-21",
+"words": 3991,
+"src": "https://hussmanfunds.com/wmc/wmc111121.htm"
+}
+]
+},
+{
+"year": 2012,
+"memos": [
+{
+"id": "H20120206",
+"title": "Notes on Risk Management – Warts and All",
+"date": "2012-02-06",
+"words": 5705,
+"src": "https://hussmanfunds.com/wmc/wmc120206.htm"
+},
+{
+"id": "H20120423",
+"title": "Run, Don’t Walk",
+"date": "2012-04-23",
+"words": 2789,
+"src": "https://hussmanfunds.com/wmc/wmc120423.htm"
+},
+{
+"id": "H20120702",
+"title": "Anatomy of a Bear",
+"date": "2012-07-02",
+"words": 2185,
+"src": "https://hussmanfunds.com/wmc/wmc120702.htm"
+},
+{
+"id": "H20120917",
+"title": "Low-Water Mark",
+"date": "2012-09-17",
+"words": 2078,
+"src": "https://hussmanfunds.com/wmc/wmc120917.htm"
+},
+{
+"id": "H20121126",
+"title": "Overlooking Overvaluation",
+"date": "2012-11-26",
+"words": 3019,
+"src": "https://hussmanfunds.com/wmc/wmc121126.htm"
+}
+]
+},
+{
+"year": 2013,
+"memos": [
+{
+"id": "H20130204",
+"title": "A Reluctant Bear’s Guide to the Universe",
+"date": "2013-02-04",
+"words": 3735,
+"src": "https://hussmanfunds.com/wmc/wmc130204.htm"
+},
+{
+"id": "H20130422",
+"title": "The Endgame is Forced Liquidation",
+"date": "2013-04-22",
+"words": 2163,
+"src": "https://hussmanfunds.com/wmc/wmc130422.htm"
+},
+{
+"id": "H20130701",
+"title": "All of the Above",
+"date": "2013-07-01",
+"words": 3553,
+"src": "https://hussmanfunds.com/wmc/wmc130701.htm"
+},
+{
+"id": "H20130916",
+"title": "Baby Steps",
+"date": "2013-09-16",
+"words": 2713,
+"src": "https://hussmanfunds.com/wmc/wmc130916.htm"
+},
+{
+"id": "H20131125",
+"title": "An Open Letter to the FOMC: Recognizing the Valuation Bubble in Equities",
+"date": "2013-11-25",
+"words": 3863,
+"src": "https://hussmanfunds.com/wmc/wmc131125.htm"
+}
+]
+},
+{
+"year": 2014,
+"memos": [
+{
+"id": "H20140203",
+"title": "Pushing Luck",
+"date": "2014-02-03",
+"words": 1563,
+"src": "https://hussmanfunds.com/wmc/wmc140203.htm"
+},
+{
+"id": "H20140421",
+"title": "The Federal Reserve’s Two-Legged Stool",
+"date": "2014-04-21",
+"words": 3665,
+"src": "https://hussmanfunds.com/wmc/wmc140421.htm"
+},
+{
+"id": "H20140630",
+"title": "The Delusion of Perpetual Motion",
+"date": "2014-06-30",
+"words": 2511,
+"src": "https://hussmanfunds.com/wmc/wmc140630.htm"
+},
+{
+"id": "H20140915",
+"title": "A Warning from Graham and Dodd",
+"date": "2014-09-15",
+"words": 2569,
+"src": "https://hussmanfunds.com/wmc/wmc140915.htm"
+},
+{
+"id": "H20141124",
+"title": "A Most Important Distinction",
+"date": "2014-11-24",
+"words": 2106,
+"src": "https://hussmanfunds.com/wmc/wmc141124.htm"
+}
+]
+},
+{
+"year": 2015,
+"memos": [
+{
+"id": "H20150209",
+"title": "Expect a Decade of 1.7% Portfolio Returns from a Conventional Asset Mix",
+"date": "2015-02-09",
+"words": 3093,
+"src": "https://hussmanfunds.com/wmc/wmc150209.htm"
+},
+{
+"id": "H20150427",
+"title": "Fair Value on the S&P 500 Has Three Digits",
+"date": "2015-04-27",
+"words": 3303,
+"src": "https://hussmanfunds.com/wmc/wmc150427.htm"
+},
+{
+"id": "H20150706",
+"title": "Judging the Future at a Speculative Peak",
+"date": "2015-07-06",
+"words": 886,
+"src": "https://hussmanfunds.com/wmc/wmc150706.htm"
+},
+{
+"id": "H20150914",
+"title": "The Beauty of Truth and the Beast of Dogma",
+"date": "2015-09-14",
+"words": 3701,
+"src": "https://hussmanfunds.com/wmc/wmc150914.htm"
+},
+{
+"id": "H20151123",
+"title": "Dispersion Dynamics",
+"date": "2015-11-23",
+"words": 1953,
+"src": "https://hussmanfunds.com/wmc/wmc151123.htm"
+}
+]
+},
+{
+"year": 2016,
+"memos": [
+{
+"id": "H20160201",
+"title": "The Gas Pedal Is Useless When The Spark Plugs Are Gone",
+"date": "2016-02-01",
+"words": 1853,
+"src": "https://hussmanfunds.com/wmc/wmc160201.htm"
+},
+{
+"id": "H20160418",
+"title": "Permanently High Plateaus Have Poor Precedents",
+"date": "2016-04-18",
+"words": 2008,
+"src": "https://hussmanfunds.com/wmc/wmc160418.htm"
+},
+{
+"id": "H20160627",
+"title": "Brexit and the Bubble in Search of a Pin",
+"date": "2016-06-27",
+"words": 2440,
+"src": "https://hussmanfunds.com/wmc/wmc160627.htm"
+},
+{
+"id": "H20160912",
+"title": "Party Like It’s 1999 (and 1929)",
+"date": "2016-09-12",
+"words": 3754,
+"src": "https://hussmanfunds.com/wmc/wmc160912.htm"
+},
+{
+"id": "H20161121",
+"title": "Action and Reaction",
+"date": "2016-11-21",
+"words": 1741,
+"src": "https://hussmanfunds.com/wmc/wmc161121.htm"
+}
+]
+},
+{
+"year": 2017,
+"memos": [
+{
+"id": "H20170130",
+"title": "On Governance",
+"date": "2017-01-30",
+"words": 4231,
+"src": "https://hussmanfunds.com/wmc/wmc170130.htm"
+},
+{
+"id": "H20170327",
+"title": "Dissolving Musical Chairs",
+"date": "2017-03-27",
+"words": 1468,
+"src": "https://hussmanfunds.com/wmc/wmc170327.htm"
+},
+{
+"id": "H20170515",
+"title": "Paying Twice",
+"date": "2017-05-15",
+"words": 1531,
+"src": "https://hussmanfunds.com/wmc/wmc170515.htm"
+},
+{
+"id": "H20170703",
+"title": "Mesas, Valleys, Plateaus, and Cliffs",
+"date": "2017-07-03",
+"words": 2945,
+"src": "https://hussmanfunds.com/wmc/wmc170703.htm"
+},
+{
+"id": "H20170821",
+"title": "Imaginary Growth Assumptions and the Steep Adjustment Ahead",
+"date": "2017-08-21",
+"words": 3536,
+"src": "https://hussmanfunds.com/wmc/wmc170821.htm"
+},
+{
+"id": "H20171009",
+"title": "Why Market Valuations are Not Justified by Low Interest Rates",
+"date": "2017-10-09",
+"words": 7132,
+"src": "https://hussmanfunds.com/wmc/wmc171009.htm"
+}
+]
+},
+{
+"year": 2018,
+"memos": [
+{
+"id": "H20180201",
+"title": "Measuring the Bubble",
+"date": "2018-02-01",
+"words": 4137,
+"src": "https://www.hussmanfunds.com/comment/mc180201/"
+},
+{
+"id": "H20180406",
+"title": "Risk-Aversion Meets a Hypervalued Market",
+"date": "2018-04-06",
+"words": 5969,
+"src": "https://www.hussmanfunds.com/comment/mc180406/"
+},
+{
+"id": "H20180627",
+"title": "Mind the Trap Door",
+"date": "2018-06-27",
+"words": 2971,
+"src": "https://www.hussmanfunds.com/comment/mc180627/"
+},
+{
+"id": "H20180904",
+"title": "Eternal Sunshine of the Spotless Mind",
+"date": "2018-09-04",
+"words": 3617,
+"src": "https://www.hussmanfunds.com/comment/mc180904/"
+},
+{
+"id": "H20181101",
+"title": "The Heart of the Matter",
+"date": "2018-11-01",
+"words": 4468,
+"src": "https://www.hussmanfunds.com/comment/mc181101/"
+}
+]
+},
+{
+"year": 2019,
+"memos": [
+{
+"id": "H20190204",
+"title": "Turtles All the Way Down",
+"date": "2019-02-04",
+"words": 5208,
+"src": "https://www.hussmanfunds.com/comment/mc190204/"
+},
+{
+"id": "H20190503",
+"title": "Why a 60-65% Market Loss Would Be Run-Of-The-Mill",
+"date": "2019-05-03",
+"words": 4559,
+"src": "https://www.hussmanfunds.com/comment/mc190503/"
+},
+{
+"id": "H20190626",
+"title": "Warning: Federal Reserve Easing Ahead",
+"date": "2019-06-26",
+"words": 5709,
+"src": "https://www.hussmanfunds.com/comment/mc190626/"
+},
+{
+"id": "H20190906",
+"title": "Going Nowhere in an Interesting Way",
+"date": "2019-09-06",
+"words": 4661,
+"src": "https://www.hussmanfunds.com/comment/mc190906/"
+},
+{
+"id": "H20191203",
+"title": "The Meaning of Valuation",
+"date": "2019-12-03",
+"words": 3093,
+"src": "https://www.hussmanfunds.com/comment/mc191203/"
+}
+]
+},
+{
+"year": 2020,
+"memos": [
+{
+"id": "H20200225",
+"title": "Make Good Choices!",
+"date": "2020-02-25",
+"words": 3611,
+"src": "https://www.hussmanfunds.com/comment/mc200225/"
+},
+{
+"id": "H20200420",
+"title": "Containing the Crisis",
+"date": "2020-04-20",
+"words": 7643,
+"src": "https://www.hussmanfunds.com/comment/mc200420/"
+},
+{
+"id": "H20200712",
+"title": "Fundamentally Unsound",
+"date": "2020-07-12",
+"words": 7864,
+"src": "https://www.hussmanfunds.com/comment/mc200712/"
+},
+{
+"id": "H20201016",
+"title": "Herd Mentality",
+"date": "2020-10-16",
+"words": 7443,
+"src": "https://www.hussmanfunds.com/comment/mc201016/"
+},
+{
+"id": "H20201201",
+"title": "Hypervaluation and the Option Value of Cash",
+"date": "2020-12-01",
+"words": 5654,
+"src": "https://www.hussmanfunds.com/comment/mc201201/"
+}
+]
+},
+{
+"year": 2021,
+"memos": [
+{
+"id": "H20210201",
+"title": "Detached Parabolas and Open Trap Doors",
+"date": "2021-02-01",
+"words": 5846,
+"src": "https://www.hussmanfunds.com/comment/mc210201/"
+},
+{
+"id": "H20210411",
+"title": "Always a Reckoning",
+"date": "2021-04-11",
+"words": 5823,
+"src": "https://www.hussmanfunds.com/comment/mc210411/"
+},
+{
+"id": "H20210715",
+"title": "What Triggered the Crash?",
+"date": "2021-07-15",
+"words": 6670,
+"src": "https://www.hussmanfunds.com/comment/mc210715/"
+},
+{
+"id": "H20210912",
+"title": "Maladaptive Beliefs",
+"date": "2021-09-12",
+"words": 3777,
+"src": "https://www.hussmanfunds.com/comment/mc210912/"
+},
+{
+"id": "H20211108",
+"title": "When Bubble Meets Trouble",
+"date": "2021-11-08",
+"words": 5439,
+"src": "https://www.hussmanfunds.com/comment/mc211108/"
+}
+]
+},
+{
+"year": 2022,
+"memos": [
+{
+"id": "H20220210",
+"title": "Top Dollar For Top Dollar",
+"date": "2022-02-10",
+"words": 4855,
+"src": "https://www.hussmanfunds.com/comment/mc220210/"
+},
+{
+"id": "H20220429",
+"title": "Repricing a Market Priced for Zero",
+"date": "2022-04-29",
+"words": 7052,
+"src": "https://www.hussmanfunds.com/comment/mc220429/"
+},
+{
+"id": "H20220815",
+"title": "The Structural Drivers of Investment Returns",
+"date": "2022-08-15",
+"words": 6019,
+"src": "https://www.hussmanfunds.com/comment/mc220815/"
+},
+{
+"id": "H20221016",
+"title": "Estimating Downside Market Risk",
+"date": "2022-10-16",
+"words": 3578,
+"src": "https://www.hussmanfunds.com/comment/mc221016/"
+},
+{
+"id": "H20221202",
+"title": "December 2022 Portfolio Notes",
+"date": "2022-12-02",
+"words": 248,
+"src": "https://www.hussmanfunds.com/comment/portfolio/pn221202/"
+}
+]
+},
+{
+"year": 2023,
+"memos": [
+{
+"id": "H20230221",
+"title": "Headed For The Tail",
+"date": "2023-02-21",
+"words": 7139,
+"src": "https://www.hussmanfunds.com/comment/mc230221/"
+},
+{
+"id": "H20230319",
+"title": "Edge of the Edge",
+"date": "2023-03-19",
+"words": 6673,
+"src": "https://www.hussmanfunds.com/comment/mc230319/"
+},
+{
+"id": "H20230619",
+"title": "Grasping at the Suds of Yesterday’s Bubble",
+"date": "2023-06-19",
+"words": 4929,
+"src": "https://www.hussmanfunds.com/comment/mc230619/"
+},
+{
+"id": "H20230906",
+"title": "Central Bankers Wandering in the Woods",
+"date": "2023-09-06",
+"words": 6625,
+"src": "https://www.hussmanfunds.com/comment/mc230906/"
+},
+{
+"id": "H20231120",
+"title": "Soft Selling a Hard Landing",
+"date": "2023-11-20",
+"words": 3135,
+"src": "https://www.hussmanfunds.com/comment/mc231120/"
+}
+]
+},
+{
+"year": 2024,
+"memos": [
+{
+"id": "H20240204",
+"title": "Cluster of Woe",
+"date": "2024-02-04",
+"words": 2291,
+"src": "https://www.hussmanfunds.com/comment/mc240204/"
+},
+{
+"id": "H20240506",
+"title": "This Is Where You Start Bear Markets From",
+"date": "2024-05-06",
+"words": 3939,
+"src": "https://www.hussmanfunds.com/comment/mc240506/"
+},
+{
+"id": "H20240721",
+"title": "You’re Soaking in It",
+"date": "2024-07-21",
+"words": 6638,
+"src": "https://www.hussmanfunds.com/comment/mc240721/"
+},
+{
+"id": "H20240923",
+"title": "Asking a Better Question",
+"date": "2024-09-23",
+"words": 3729,
+"src": "https://www.hussmanfunds.com/comment/mc240923/"
+},
+{
+"id": "H20241117",
+"title": "The Turtle and the Pendulum",
+"date": "2024-11-17",
+"words": 5538,
+"src": "https://www.hussmanfunds.com/comment/mc241117/"
+}
+]
+},
+{
+"year": 2025,
+"memos": [
+{
+"id": "H20250107",
+"title": "Pressing for Yet More",
+"date": "2025-01-07",
+"words": 5051,
+"src": "https://www.hussmanfunds.com/comment/mc250107/"
+},
+{
+"id": "H20250404",
+"title": "Humpty Dumpty Was Pushed",
+"date": "2025-04-04",
+"words": 4391,
+"src": "https://www.hussmanfunds.com/comment/mc250404/"
+},
+{
+"id": "H20250720",
+"title": "The Impression of Invincibility",
+"date": "2025-07-20",
+"words": 3040,
+"src": "https://www.hussmanfunds.com/comment/mc250720/"
+},
+{
+"id": "H20250814",
+"title": "The Bubble Term",
+"date": "2025-08-14",
+"words": 3761,
+"src": "https://www.hussmanfunds.com/comment/mc250814/"
+},
+{
+"id": "H20251028",
+"title": "An Unsustainable Equilibrium",
+"date": "2025-10-28",
+"words": 4366,
+"src": "https://www.hussmanfunds.com/comment/mc251028/"
+}
+]
+},
+{
+"year": 2026,
+"memos": [
+{
+"id": "H20260219",
+"title": "How I Learned To Love the Bubble (Even Before it Bursts)",
+"date": "2026-02-19",
+"words": 6598,
+"src": "https://www.hussmanfunds.com/comment/mc260219/"
+},
+{
+"id": "H20260426",
+"title": "Causes and Conditions",
+"date": "2026-04-26",
+"words": 3807,
+"src": "https://www.hussmanfunds.com/comment/mc260426/"
+},
+{
+"id": "H20260601",
+"title": "Record Extremes, Alternative Investments, and the Hippo",
+"date": "2026-06-01",
+"words": 6257,
+"src": "https://www.hussmanfunds.com/comment/mc260601/"
+},
+{
+"id": "H20260908",
+"title": "The Road Up and the Road Down are the Very Same Road",
+"date": "2026-09-08",
+"words": 8281,
+"src": "https://www.hussmanfunds.com/comment/mc260908/"
+},
+{
+"id": "H20261110",
+"title": "The Free Money Bubble",
+"date": "2026-11-10",
+"words": 3493,
+"src": "https://www.hussmanfunds.com/comment/mc261110/"
+}
+]
+}
+],
+"totals": {
+"letters": 121,
+"words": 400521,
+"first": 2003,
+"last": 2026
+},
+"themes": [
+{
+"id": "loss",
+"family": "guard",
+"label": "Losses and bear markets",
+"say": "He writes about the size of losses that past market cycles have ended in.",
+"quotes": [
+{
+"letter": "H20130701",
+"text": "Market crashes are always driven by a spike in risk premiums from previously inadequate levels."
+},
+{
+"letter": "H20160418",
+"text": "From present valuations, a market loss of that magnitude would not be a worst-case scenario, but merely a run-of-the-mill completion of the current market cycle."
+},
+{
+"letter": "H20181101",
+"text": "We've always recognized that valuations are enormously informative about long-term investment returns, and about potential market losses over the completion of any market cycle."
+},
+{
+"letter": "H20260426",
+"text": "As I've observed across decades of market cycles, a market collapse is nothing more than risk-aversion meeting a market that's not priced to tolerate risk."
+}
+],
+"n": 96,
+"mentions": 906,
+"bits": "1010110000110001001011101111111101000100101001111111111111111111111110101111111111111111111111111111011111111111111111111",
+"era": [
+[
+8,
+20
+],
+[
+13,
+20
+],
+[
+17,
+20
+],
+[
+19,
+21
+],
+[
+19,
+20
+],
+[
+20,
+20
+]
+]
+},
+{
+"id": "internals",
+"family": "method",
+"label": "Market internals",
+"say": "He reads the broad behaviour of many stocks and security types, not the index alone, as a sign of how investors feel about risk.",
+"quotes": [
+{
+"letter": "H20100201",
+"text": "On the basis of our measures of valuation and market action, the case for risk taking here remains weak, despite the modest decline from the January highs."
+},
+{
+"letter": "H20141124",
+"text": "So unless one believes there's something magical about quantitative easing that goes beyond any well-articulated or identifiable transmission mechanism, it's quite a good idea to pay close attention to market internals and risk premiums here."
+},
+{
+"letter": "H20170821",
+"text": "For that, one has to consider the preferences of investors toward speculation or risk-aversion, which we infer from the uniformity or divergence of market internals across a broad range of securities."
+},
+{
+"letter": "H20230221",
+"text": "We can maintain strategic flexibility, even amid rich valuations, by responding to changes in the uniformity or divergence of market internals."
+}
+],
+"n": 94,
+"mentions": 1042,
+"bits": "1111101110110101101011011111011101110111101001010000110000111111111111010111111111111111111111111111011111111111110111110",
+"era": [
+[
+14,
+20
+],
+[
+16,
+20
+],
+[
+8,
+20
+],
+[
+19,
+21
+],
+[
+19,
+20
+],
+[
+18,
+20
+]
+]
+},
+{
+"id": "global",
+"family": "world",
+"label": "Other countries and currencies",
+"say": "He writes about other countries and currencies when they bear on markets at home.",
+"quotes": [
+{
+"letter": "H20150209",
+"text": "On Friday, the knee-jerk reaction was that stronger employment will prompt the Federal Reserve to raise interest rates sooner, creating a scramble to get out of yield-sensitive Treasury bonds and utilities, to buy dollars, and to sell foreign currencies and gold."
+},
+{
+"letter": "H20160627",
+"text": "As long-time followers know, I've often expressed concern over what I see as an untenable structure underlying the European Union."
+},
+{
+"letter": "H20101122",
+"text": "Although such operations are perfectly sensible from the standpoint of economic theory, I doubt very much that we will see anything like this in Japan, if only because it is more straightforward for the Diet to vote subsidies or tax cuts directly."
+}
+],
+"n": 78,
+"mentions": 713,
+"bits": "1001101100010000010001010111101111111101110110110011110000011001110111110010011011111111111101111110011011111001111101011",
+"era": [
+[
+7,
+20
+],
+[
+15,
+20
+],
+[
+11,
+20
+],
+[
+13,
+21
+],
+[
+17,
+20
+],
+[
+15,
+20
+]
+]
+},
+{
+"id": "bonds",
+"family": "mkts",
+"label": "Bonds and duration",
+"say": "He discusses bond yields and how much they pay compared with Treasury bills.",
+"quotes": [
+{
+"letter": "H20150427",
+"text": "Liquidity in both the stock and bond markets is thinning considerably."
+},
+{
+"letter": "H20190204",
+"text": "What's often forgotten is that once debt or money is created, it remains outstanding until it is retired, or until an oversupply finally provokes a loss of confidence that we observe as inflation or plunging bond prices."
+},
+{
+"letter": "H20230619",
+"text": "Meanwhile, our measures of market internals remain unfavorable, interest rates are nowhere near zero, long-term bond yields - as we'll see - remain inadequate, and recession risk is quickly increasing."
+},
+{
+"letter": "H20260219",
+"text": "In the bond market, we presently view 10-year Treasury yields as only marginally adequate - providing no material edge relative to T-bills on a risk-adjusted basis."
+}
+],
+"n": 77,
+"mentions": 441,
+"bits": "1111111100110101101011111011001000110111011101100000101001101100100010000001100101111011111011111111011111110111011011111",
+"era": [
+[
+14,
+20
+],
+[
+13,
+20
+],
+[
+9,
+20
+],
+[
+7,
+21
+],
+[
+17,
+20
+],
+[
+17,
+20
+]
+]
+},
+{
+"id": "uniform",
+"family": "method",
+"label": "Uniform deterioration and divergence",
+"say": "He looks at whether the signs across many securities agree, or pull apart.",
+"quotes": [
+{
+"letter": "H20180406",
+"text": "For our part, two sorts of measures are useful; one dealing with the uniformity or divergence of price behavior, and the other dealing with overextended extremes."
+},
+{
+"letter": "H20200420",
+"text": "Yes, if market internals become uniformly favorable, even at these valuations, our investment outlook would shift to a more neutral view."
+},
+{
+"letter": "H20220429",
+"text": "For that reason, our most reliable gauge of speculation versus risk-aversion is the uniformity or divergence of market internals - across thousands of individual stocks, industries, sectors, and security types, including debt securities of varying creditworthiness."
+},
+{
+"letter": "H20150914",
+"text": "For the past few quarters, we've actually seen that explicit deterioration in market internals."
+}
+],
+"n": 76,
+"mentions": 475,
+"bits": "0011001000000001100010001010000000001111101001101100110000011111110111110111111111111111111111111111011111111111110111100",
+"era": [
+[
+5,
+20
+],
+[
+7,
+20
+],
+[
+9,
+20
+],
+[
+19,
+21
+],
+[
+19,
+20
+],
+[
+17,
+20
+]
+]
+},
+{
+"id": "fed",
+"family": "money",
+"label": "The Fed and central banks",
+"say": "He writes about central banks and the effects of their policy on investor behaviour.",
+"quotes": [
+{
+"letter": "H20040419",
+"text": "I've previously explained why the Fed is irrelevant when it comes to actually affecting the volume of lending in the banking system."
+},
+{
+"letter": "H20130916",
+"text": "The Federal Reserve has now enabled the creation of a third equity bubble in hardly more than a decade."
+},
+{
+"letter": "H20151123",
+"text": "But from an investment standpoint, the actions of the Fed, either way, are not nearly as important to monitor as the behavior of market internals."
+},
+{
+"letter": "H20201201",
+"text": "Unfortunately, central bankers are typically so narrowly focused on trying to exploit the weak relationship between monetary easing and employment gains that they become blind to the very powerful relationship between monetary easing and yield-seeking speculation."
+}
+],
+"n": 76,
+"mentions": 1314,
+"bits": "0000001100100100000000110000000000000101111111101110111111011111111111100111110111111101111111111111011111111101101100011",
+"era": [
+[
+4,
+20
+],
+[
+4,
+20
+],
+[
+17,
+20
+],
+[
+18,
+21
+],
+[
+18,
+20
+],
+[
+15,
+20
+]
+]
+},
+{
+"id": "defense",
+"family": "guard",
+"label": "Defensive and in cash",
+"say": "He explains when the funds are defensive or hold safe assets, and what that costs while markets rise.",
+"quotes": [
+{
+"letter": "H20070709",
+"text": "Of course, the S&P 500 has lagged Treasury bills since 2000, but it's clear that this model would require an implausible amount of patience from investors and leaves far too much on the table."
+},
+{
+"letter": "H20141124",
+"text": "It's the periods outside of these conditions that have been neutral or challenging for defensive stances, on average."
+},
+{
+"letter": "H20181101",
+"text": "Until internals deteriorate explicitly, a neutral stance is as defensive as our outlook now becomes in those conditions."
+},
+{
+"letter": "H20180904",
+"text": "Again, given current valuation extremes in stocks, unfavorable market internals, and a relatively flat yield curve in bonds, I believe that lowly, humble cash has substantial option value, because it offers the opportunity to respond to potentially deep market losses."
+}
+],
+"n": 75,
+"mentions": 372,
+"bits": "0111111100110101101011111111110001001001011011110110100000010000100010000001011110001010111111111101111111111111110111110",
+"era": [
+[
+13,
+20
+],
+[
+13,
+20
+],
+[
+10,
+20
+],
+[
+7,
+21
+],
+[
+14,
+20
+],
+[
+18,
+20
+]
+]
+},
+{
+"id": "rates",
+"family": "money",
+"label": "Interest rates",
+"say": "He examines whether low interest rates justify high stock prices.",
+"quotes": [
+{
+"letter": "H20150209",
+"text": "Again, as I noted in The Line Between Rational Speculation and Market Collapse, investors should remember that the Fed did not tighten in 1929, but instead began cutting interest rates on February 11, 1930 - nearly two and a half years before the market bottomed."
+},
+{
+"letter": "H20201201",
+"text": "Investors have become so intolerant of the frying pan of zero interest rates that they're now only too willing to launch themselves into the fire."
+},
+{
+"letter": "H20230221",
+"text": "Second, low interest rates also helped to boost profit margins during the past decade."
+},
+{
+"letter": "H20070709",
+"text": "Importantly, low interest rates are of no help to stocks when stock valuations are rich."
+}
+],
+"n": 74,
+"mentions": 479,
+"bits": "1000101000010000000010111110100100000011110101101010111001111101011110100111111111011100101111111111011111011111011011011",
+"era": [
+[
+4,
+20
+],
+[
+10,
+20
+],
+[
+13,
+20
+],
+[
+16,
+21
+],
+[
+15,
+20
+],
+[
+16,
+20
+]
+]
+},
+{
+"id": "mcycle",
+"family": "cycle",
+"label": "The full market cycle",
+"say": "He wants results judged across a full run from one peak or trough to the next, not over a few months.",
+"quotes": [
+{
+"letter": "H20040209",
+"text": "Historically, secular moves involve 3 or 4 full market cycles."
+},
+{
+"letter": "H20120702",
+"text": "Because bull and bear markets can only be confirmed in hindsight, we prefer in practice to focus on the broad set of observable evidence at every point in time."
+},
+{
+"letter": "H20150914",
+"text": "In the market cycle since 2009, however, central banks aggressively and intentionally promoted speculation by holding interest rates at zero."
+},
+{
+"letter": "H20240923",
+"text": "Instead, we try to align our investment stance with observable, measurable market conditions as they change over the market cycle."
+}
+],
+"n": 72,
+"mentions": 411,
+"bits": "0000010000000000001010001010000000000000000001110110111011111111011110111111111111111111111111111110011111011111111011111",
+"era": [
+[
+2,
+20
+],
+[
+3,
+20
+],
+[
+12,
+20
+],
+[
+19,
+21
+],
+[
+18,
+20
+],
+[
+18,
+20
+]
+]
+},
+{
+"id": "debt",
+"family": "money",
+"label": "Debt and deficits",
+"say": "He writes about debt and government and household deficits and how they feed through to profits and markets.",
+"quotes": [
+{
+"letter": "H20100628",
+"text": "Our policy makers have spent their ammunition in the attempt to bail out bondholders and to create an entirely deficit-financed appearance of economic strength."
+},
+{
+"letter": "H20201016",
+"text": "Inefficient projects that would never survive the hurdle of normal interest rates suddenly become viable, particularly activities involving leveraged buyouts, speculative real-estate, and debt-financed stock buybacks, where interest is the primary cost of doing business."
+},
+{
+"letter": "H20251028",
+"text": "As I'll detail later in this comment, the corporate profitability that investors presently attribute to productivity and innovation is actually the accounting result of record government and household deficits."
+}
+],
+"n": 72,
+"mentions": 689,
+"bits": "1000100100000000010001010100111110000101111110111111111110011010101111100011010001111001111111111100011111101001111101011",
+"era": [
+[
+4,
+20
+],
+[
+10,
+20
+],
+[
+17,
+20
+],
+[
+11,
+21
+],
+[
+15,
+20
+],
+[
+15,
+20
+]
+]
+},
+{
+"id": "valuation",
+"family": "value",
+"label": "Valuation sets the return",
+"say": "He keeps returning to the price paid for stocks. He treats rich valuations as the main fact about what comes next.",
+"quotes": [
+{
+"letter": "H20040209",
+"text": "Have investors really come to tolerate anything short of the most extreme valuations in history?"
+},
+{
+"letter": "H20150706",
+"text": "Now, we'll be the first to agree that when such covers emerge on popular magazines after historically reliable valuation measures have moved well beyond historical norms, they can be a useful confirmation of overdone sentiment."
+},
+{
+"letter": "H20220210",
+"text": "When the investment horizon begins at extreme valuations, and doesn't end at the same extremes, the retreat in valuations acts as a headwind that consumes the return that would otherwise be provided by dividends and growth in fundamentals."
+},
+{
+"letter": "H20120423",
+"text": "Our attention to profit margins and the use of normalized valuation measures is nothing new, nor is our view that record profit margins have corrupted many widely-followed valuation measures."
+}
+],
+"n": 71,
+"mentions": 570,
+"bits": "0000000000000000001010101000000000000001001001101100001111111110000111111111111110111111111111111111011111111111111111111",
+"era": [
+[
+1,
+20
+],
+[
+4,
+20
+],
+[
+11,
+20
+],
+[
+17,
+21
+],
+[
+18,
+20
+],
+[
+20,
+20
+]
+]
+},
+{
+"id": "inflation",
+"family": "money",
+"label": "Inflation",
+"say": "He discusses inflation and its effects on valuations and on the central bank.",
+"quotes": [
+{
+"letter": "H20100201",
+"text": "The larger and longer-term macroeconomic concern remains the risk of substantial inflation in the second half of this decade."
+},
+{
+"letter": "H20160418",
+"text": "This weak inverse relationship is entirely captured by the inflation-disinflation cycle from 1972 to 1997."
+},
+{
+"letter": "H20201016",
+"text": "Historically, the first casualty of rising inflation has been collapsing valuations."
+},
+{
+"letter": "H20221016",
+"text": "A long period of low inflation and labor market slack gave the Fed latitude to pound on the monetary accelerator for more than a decade."
+}
+],
+"n": 71,
+"mentions": 652,
+"bits": "0000101110100101101011100110011011011100110110100110111010010101101011000111010101111000111011111111011111011101101000010",
+"era": [
+[
+9,
+20
+],
+[
+12,
+20
+],
+[
+12,
+20
+],
+[
+11,
+21
+],
+[
+15,
+20
+],
+[
+12,
+20
+]
+]
+},
+{
+"id": "bubble",
+"family": "cycle",
+"label": "Bubbles",
+"say": "He returns to bubbles of the past and asks how today's market compares with them.",
+"quotes": [
+{
+"letter": "H20040209",
+"text": "If the feedback is particularly strong, you can get bubbles and self-fulfilling plunges, but most of the time, feedback simply reinforces existing trends without destabilizing the market."
+},
+{
+"letter": "H20200225",
+"text": "Indeed, it is a hallmark of financial bubbles that actual market returns in the years preceding the speculative peak tend to be higher than the returns that investors would have expected, based on typical historical relationships between valuations and subsequent returns."
+},
+{
+"letter": "H20241117",
+"text": "The problem for investors is that every bubble - every one - is associated with new era thinking."
+},
+{
+"letter": "H20170821",
+"text": "A few weeks ago, I observed that the price/revenue multiple of the S&P 500 had advanced to the highest point in history, outside of the March 2000 peak of the technology bubble."
+}
+],
+"n": 69,
+"mentions": 662,
+"bits": "0000010000100100000000000000100100110001000000011110011011111111101110110111110110101110111111111110011111011111111111111",
+"era": [
+[
+3,
+20
+],
+[
+5,
+20
+],
+[
+10,
+20
+],
+[
+17,
+21
+],
+[
+15,
+20
+],
+[
+19,
+20
+]
+]
+},
+{
+"id": "hedge",
+"family": "guard",
+"label": "Hedging",
+"say": "He describes using hedges to cut how much of the market's swing the funds take, and how he adjusts them.",
+"quotes": [
+{
+"letter": "H20030907",
+"text": "We have, however, taken the opportunity from the recent market advance to increase our hedge to cover about 2/3 of our stock portfolio, meaning that we are now accepting only 1/3 of the impact of market fluctuations inherent in the stock portfolio that we hold."
+},
+{
+"letter": "H20160912",
+"text": "My view is that investors should presently make room in their portfolios for safe, low-duration assets, hedged equities, and alternative strategies that have a modest or even negative correlation with conventional securities."
+},
+{
+"letter": "H20241117",
+"text": "In addition to that core discipline, I've found it hard to suppress my enthusiasm about a forceful and - as a former options mathematician - analytically elegant hedging adaptation we introduced in September."
+},
+{
+"letter": "H20260601",
+"text": "On one hand, we've adapted our hedging approach to be far more constructive and flexible - yet still risk-conscious - than I would have imagined was possible in previous market cycles, including the dot-com and mortgage bubbles."
+}
+],
+"n": 62,
+"mentions": 347,
+"bits": "0111111110110101101011111111111011111101001011110000000000010000100010000101100000000010011010010000000100011111111111110",
+"era": [
+[
+14,
+20
+],
+[
+18,
+20
+],
+[
+6,
+20
+],
+[
+5,
+21
+],
+[
+5,
+20
+],
+[
+14,
+20
+]
+]
+},
+{
+"id": "riskreward",
+"family": "guard",
+"label": "Risk, reward and expected return",
+"say": "He asks what return an investor can expect for the risk taken, and says that changes with the price paid.",
+"quotes": [
+{
+"letter": "H20040419",
+"text": "You simply never take a position that could plausibly result in an intolerable or unacceptable loss, regardless of the rate of expected return."
+},
+{
+"letter": "H20110207",
+"text": "One could have performed quite well over the full period by recognizing that while prospective returns may be very attractive at market troughs, they are no longer attractive - and sometimes abysmal - once a substantial advance has occurred."
+},
+{
+"letter": "H20130916",
+"text": "The central element to any discipline is a careful analysis of market cycles across history, and the estimation of prospective return and risk on the basis of that analysis."
+},
+{
+"letter": "H20250814",
+"text": "In order to restore historically run-of-the-mill expected returns, valuations would need to retreat toward their own run-of-the-mill norms."
+}
+],
+"n": 61,
+"mentions": 328,
+"bits": "0000001000100000001001100000000000000001101000111111111111011110000010000111111100011010111011111111011111010111011011101",
+"era": [
+[
+3,
+20
+],
+[
+3,
+20
+],
+[
+15,
+20
+],
+[
+11,
+21
+],
+[
+14,
+20
+],
+[
+15,
+20
+]
+]
+},
+{
+"id": "discipline",
+"family": "guard",
+"label": "Discipline and patience",
+"say": "He describes his method as a fixed discipline that does not depend on a call about the next move.",
+"quotes": [
+{
+"letter": "H20031124",
+"text": "After recovering from my gag reflex, the answer I give is always the same - our performance is the result of literally thousands of small actions, taken deliberately day-after-day following a carefully planned discipline."
+},
+{
+"letter": "H20160418",
+"text": "Meanwhile, we're very familiar with the seeds that have been planted by the recent speculative episode, and we believe that the best approach for investors here is to wait for the rain, and be patient for the harvest to follow."
+},
+{
+"letter": "H20201201",
+"text": "Nothing in our investment discipline requires a retreat to palatable valuations, and we can navigate a world without them."
+},
+{
+"letter": "H20261110",
+"text": "On this point, it's very important to understand what our investment discipline is intended to do."
+}
+],
+"n": 59,
+"mentions": 370,
+"bits": "0001000010000000000000101000000001000000101011000010010000100001101110100011011011001111110111111111011111111111111111111",
+"era": [
+[
+2,
+20
+],
+[
+3,
+20
+],
+[
+7,
+20
+],
+[
+11,
+21
+],
+[
+16,
+20
+],
+[
+20,
+20
+]
+]
+},
+{
+"id": "recession",
+"family": "world",
+"label": "Recession and jobs",
+"say": "He follows jobs, leading indicators and recession risk alongside market data.",
+"quotes": [
+{
+"letter": "H20060910",
+"text": "Overall, the behavior of credit spreads is consistent with growing recession risks, but not with imminent risk."
+},
+{
+"letter": "H20190626",
+"text": "In many prior economic cycles, inflation was often a problem until a recession was well underway, so rate cuts often began after the stock market had lost considerable value."
+},
+{
+"letter": "H20200420",
+"text": "As I've noted in prior downturns, a recession is typically a period where the mix of goods and services that is demanded by the economy no longer properly matches the mix of goods and services that is supplied."
+},
+{
+"letter": "H20110912",
+"text": "Material restructuring of mortgage debt and sovereign debt, as painful as it might be in the short run, is really the only way to remove the drag of deleveraging and the weight of credit uncertainty that have anchored the economy in unemployment."
+}
+],
+"n": 58,
+"mentions": 607,
+"bits": "1000000100000000010000011111000010000111100101110110111000001001110101100011110101111101100010100111011111111110100000010",
+"era": [
+[
+3,
+20
+],
+[
+9,
+20
+],
+[
+10,
+20
+],
+[
+12,
+21
+],
+[
+12,
+20
+],
+[
+12,
+20
+]
+]
+},
+{
+"id": "margins",
+"family": "value",
+"label": "Profit margins",
+"say": "He asks how long today's profit margins can stay far above their long-run level, and what a return to normal would mean for prices.",
+"quotes": [
+{
+"letter": "H20100913",
+"text": "For our part, we remain focused on identifying companies with stable revenues, stable profit margins, and a record of distributing cash flows or reinvesting them for growth."
+},
+{
+"letter": "H20230906",
+"text": "We can easily allow for the possibility that future profit margins may be moderately and even permanently above their historical norms, but that assumption is not nearly enough to justify current extremes."
+},
+{
+"letter": "H20250720",
+"text": "Simply observe corporate profit margins, for example, and the fact that they haven't eroded in years, and it's natural to imagine that they've simply established permanent highs beyond all historical experience."
+},
+{
+"letter": "H20220210",
+"text": "Stated another way, for any given S&P 500 price/earnings multiple, the higher the profit margin, the worse the subsequent market returns."
+}
+],
+"n": 54,
+"mentions": 356,
+"bits": "0000000110100000001001010100100100000010001000100101011111000100000000101111111100011000100010011110010110111111011111111",
+"era": [
+[
+4,
+20
+],
+[
+6,
+20
+],
+[
+9,
+20
+],
+[
+10,
+21
+],
+[
+8,
+20
+],
+[
+17,
+20
+]
+]
+},
+{
+"id": "decade",
+"family": "value",
+"label": "The next ten to twelve years",
+"say": "He frames returns over ten to twelve years, not over the next quarter, and says that is the span over which price matters.",
+"quotes": [
+{
+"letter": "H20101122",
+"text": "This one suggests that poor market returns over a 10-year period, in and of themselves, can be taken as evidence that market returns over the following decade will be glorious."
+},
+{
+"letter": "H20170703",
+"text": "As a result, reliable valuation measures are typically strongly correlated with actual subsequent market returns over a 12-year horizon, even if they have less impact on market returns during occasional speculative episodes."
+},
+{
+"letter": "H20171009",
+"text": "If you pay $100 today for that future $100 cash flow, you'll earn nothing on your investment over the next 12 years."
+},
+{
+"letter": "H20180904",
+"text": "At present, our estimate for S&P 500 12-year total returns is clearly negative."
+}
+],
+"n": 53,
+"mentions": 310,
+"bits": "0000000000000000000000000001010000000001100001000110001011101100000010111101110110111111111011111111011111011111011100000",
+"era": [
+[
+0,
+20
+],
+[
+3,
+20
+],
+[
+8,
+20
+],
+[
+12,
+21
+],
+[
+17,
+20
+],
+[
+13,
+20
+]
+]
+},
+{
+"id": "meanrev",
+"family": "cycle",
+"label": "Return to the average",
+"say": "He writes about measures returning to their long-run norms, and what that does to returns on the way.",
+"quotes": [
+{
+"letter": "H20160627",
+"text": "Unfortunately, financial and monetary extremes have already been taken too far to allow a return to long-term stability along anything other than a difficult road."
+},
+{
+"letter": "H20180201",
+"text": "This does not, for even a moment, change the fact that the most reliable measures of valuation are now an average of 3.0 times their historical norms."
+},
+{
+"letter": "H20211108",
+"text": "Investors should also consider what might happen if valuations merely touch their historical norms - even 20 years from today - and growth in fundamentals matches that of the past 20 years."
+},
+{
+"letter": "H20230619",
+"text": "At each point in history, the distance between the S&P 500 and that green line mirrors the distance between MarketCap/GVA and its historical norm."
+}
+],
+"n": 53,
+"mentions": 260,
+"bits": "0000010110000001000001000000100000010000001000000100001110011001100010011011110110111100111110111110011110011111011110010",
+"era": [
+[
+4,
+20
+],
+[
+3,
+20
+],
+[
+6,
+20
+],
+[
+12,
+21
+],
+[
+14,
+20
+],
+[
+14,
+20
+]
+]
+},
+{
+"id": "stats",
+"family": "method",
+"label": "Statistics and data",
+"say": "He leans on measured relationships and tests, and says so when a claim has no data behind it.",
+"quotes": [
+{
+"letter": "H20160912",
+"text": "When investors ignore the correlation between indicators and outcomes, they make themselves the victims of anyone with an opinion."
+},
+{
+"letter": "H20180406",
+"text": "Attributing the market change of the day to the particular news of the day is an exercise in spurious correlation."
+},
+{
+"letter": "H20071126",
+"text": "They are all well-known to be related to economic weakness (not the result of spurious data-mining), but they do not have great usefulness individually."
+}
+],
+"n": 53,
+"mentions": 262,
+"bits": "0000000100000000001001000000000000000100101001101010001111001101101010011111111010110011100011001111011110111110010011100",
+"era": [
+[
+2,
+20
+],
+[
+2,
+20
+],
+[
+10,
+20
+],
+[
+15,
+21
+],
+[
+11,
+20
+],
+[
+13,
+20
+]
+]
+},
+{
+"id": "forecast",
+"family": "method",
+"label": "Forecasts and their limits",
+"say": "He says his approach does not rest on forecasts. He describes responding to conditions he can observe.",
+"quotes": [
+{
+"letter": "H20050418",
+"text": "Despite the apparent association, though, between the recent deterioration in the Market Climate and last week's market plunge, I've got to emphasize that an unfavorable Market Climate does not imply a useful forecast for short-term market returns."
+},
+{
+"letter": "H20190626",
+"text": "That may change, but rather than trying to predict internals, we respond to shifts when we actually observe them."
+},
+{
+"letter": "H20211108",
+"text": "Emphatically, our own investment discipline doesn't require forecasts or rely on projections."
+},
+{
+"letter": "H20250404",
+"text": "While we don't rely on forecasts, we do use a broad range of estimation methods to benchmark our expectations."
+}
+],
+"n": 51,
+"mentions": 240,
+"bits": "0001111100010001000001011100000001100010100101001100010001000001000000000000010101110100100111100111011101111100111110110",
+"era": [
+[
+7,
+20
+],
+[
+7,
+20
+],
+[
+7,
+20
+],
+[
+3,
+21
+],
+[
+12,
+20
+],
+[
+15,
+20
+]
+]
+},
+{
+"id": "qe",
+"family": "money",
+"label": "Money creation and stimulus",
+"say": "He writes about money creation, bond buying and stimulus, and how they affect risk-taking.",
+"quotes": [
+{
+"letter": "H20120423",
+"text": "Keep in mind that when the Fed engages in quantitative easing, it purchases Treasury securities and pays for them by creating new base money."
+},
+{
+"letter": "H20140421",
+"text": "The Federal Reserve's policy of quantitative easing has starved investors of all sources of safe return, provoking them to reach for yield in more speculative assets, including equities, leveraged loans, covenant-lite debt, and other securities."
+},
+{
+"letter": "H20170821",
+"text": "Suffice it to say that I don't believe that quantitative easing or low interest rates have ushered in a durable change in the relationship between reliable valuation measures and subsequent market returns."
+},
+{
+"letter": "H20230906",
+"text": "The Fed has done only half its job, and seems insistent on maintaining a ruinously bloated balance sheet."
+}
+],
+"n": 48,
+"mentions": 402,
+"bits": "0000000100000000100001010100010001000101111110101010111110011001111100000001000001011001100101001100001111001100101000010",
+"era": [
+[
+2,
+20
+],
+[
+7,
+20
+],
+[
+14,
+20
+],
+[
+7,
+21
+],
+[
+9,
+20
+],
+[
+9,
+20
+]
+]
+},
+{
+"id": "spec",
+"family": "cycle",
+"label": "Speculation",
+"say": "He separates investing from speculation and writes about people who reach for yield or chase a rally.",
+"quotes": [
+{
+"letter": "H20071126",
+"text": "This is a much different perspective than the one held by many speculators, who seem to believe that it is unacceptable to miss any rally."
+},
+{
+"letter": "H20160912",
+"text": "The recent speculative episode has brought this ratio beyond every extreme in history with the exception of the 1929 and 2000 market peaks."
+},
+{
+"letter": "H20180904",
+"text": "Equally important, many yield-seeking speculators were drawn to a dividend yield on the S&P 500 that exceeded Treasury bill rates in recent years."
+},
+{
+"letter": "H20230906",
+"text": "The Fed and the FDIC have tried to mitigate some of the early damage of the recent bubble, particularly as it affects depositors, but the losses to yield-seeking speculators in bonds have already emerged, and the losses to yield-seeking speculators in equities have only started."
+}
+],
+"n": 46,
+"mentions": 191,
+"bits": "0000000000000000000000000000010000000000100000000000011110100111101110100110110010000011110101011111001110011111001111111",
+"era": [
+[
+0,
+20
+],
+[
+1,
+20
+],
+[
+6,
+20
+],
+[
+13,
+21
+],
+[
+11,
+20
+],
+[
+15,
+20
+]
+]
+},
+{
+"id": "earnings",
+"family": "value",
+"label": "What earnings really are",
+"say": "He questions which earnings figure to use and why a single year's forward estimate is a weak guide.",
+"quotes": [
+{
+"letter": "H20070709",
+"text": "As I've noted previously, adjusting earnings yields one-for-one with interest rates has no basis in theory, and destroys, rather than improves, the information content that earnings yields have for explaining subsequent returns."
+},
+{
+"letter": "H20110705",
+"text": "This has the lovely benefit of depriving forward operating earnings of any tie to long-term historical evidence."
+},
+{
+"letter": "H20240923",
+"text": "Even if one accepts analyst estimates of year-ahead S&P 500 operating earnings at face value, current valuations are at rare extremes."
+}
+],
+"n": 40,
+"mentions": 248,
+"bits": "0000010110000001001001100100010100010001001001100110001101000000000000011000011000000000000001011010010101101100011111100",
+"era": [
+[
+5,
+20
+],
+[
+7,
+20
+],
+[
+8,
+20
+],
+[
+4,
+21
+],
+[
+4,
+20
+],
+[
+12,
+20
+]
+]
+},
+{
+"id": "credit",
+"family": "money",
+"label": "Credit spreads and junk bonds",
+"say": "He watches credit spreads and lower-quality bonds as early signs of strain.",
+"quotes": [
+{
+"letter": "H20060910",
+"text": "With no persistent benefit from capital gains, fixed income investors have been stretching for yield, allowing risky corporate bonds to trade at nearly the same yields as default-free Treasuries."
+},
+{
+"letter": "H20141124",
+"text": "A shift toward increasing internal dispersion and widening credit spreads leaves risky, overvalued, overbought, overbullish markets extremely vulnerable to air-pockets, free-falls, and crashes."
+},
+{
+"letter": "H20151123",
+"text": "The earliest indications of an oncoming economic shift are observable in the financial markets, particularly in changes in the uniformity or divergence of broad market internals, and widening or narrowing of credit spreads between debt securities of varying creditworthiness."
+},
+{
+"letter": "H20180627",
+"text": "I've also noted the importance of factors such as credit spreads and European banks, which I view as more salient aspects of financial risk than the rather vague ebb-and-flow of concerns over tariffs and trade."
+}
+],
+"n": 39,
+"mentions": 192,
+"bits": "0000000100110000011011011000100001110101010111010000100000011111100000100100011000001001100100001000001010000000010000000",
+"era": [
+[
+5,
+20
+],
+[
+10,
+20
+],
+[
+7,
+20
+],
+[
+9,
+21
+],
+[
+5,
+20
+],
+[
+3,
+20
+]
+]
+},
+{
+"id": "gold",
+"family": "mkts",
+"label": "Gold and precious metals",
+"say": "He writes about gold and precious metals shares, including when the funds held them.",
+"quotes": [
+{
+"letter": "H20030907",
+"text": "In gold, however, we took last week's strength as an opportunity to liquidate most of our holdings in precious metals stocks."
+},
+{
+"letter": "H20110705",
+"text": "The clear area where we are observing strong expected return/risk profile is in the area of precious metals shares."
+},
+{
+"letter": "H20240204",
+"text": "Our view of precious metals shares is generally favorable, but remember they're more volatile, and that upward pressure on bond yields can be a headwind, as we saw after last week's employment report."
+},
+{
+"letter": "H20250720",
+"text": "Meanwhile, remember that precious metals shares tend to have significant short-term volatility."
+}
+],
+"n": 38,
+"mentions": 218,
+"bits": "1000101100110001000001101110101001101100111011100001000000001000000000000000000001110000000000000100000100010101010011001",
+"era": [
+[
+7,
+20
+],
+[
+11,
+20
+],
+[
+7,
+20
+],
+[
+1,
+21
+],
+[
+4,
+20
+],
+[
+8,
+20
+]
+]
+},
+{
+"id": "cited",
+"family": "person",
+"label": "Who he cites",
+"say": "He names the authors and economists whose work he builds on or argues with.",
+"quotes": [
+{
+"letter": "H20140915",
+"text": "It's useful to understand that it was Graham and Dodd that originated the practice of normalizing earnings over the business cycle, which is a practice embedded in the most historically reliable valuation measures we identify."
+},
+{
+"letter": "H20180406",
+"text": "Both Benjamin Graham and Roger Babson were careful to distinguish investment from speculation."
+},
+{
+"letter": "H20160912",
+"text": "Buffett hasn't mentioned this measure in quite some time, but that's certainly not because it has been any less valuable in recent market cycles."
+},
+{
+"letter": "H20110207",
+"text": "Rather, Keynes' learned his lesson as a result of steep losses that resulted from holding a poorly diversified portfolio - apparently on margin - during a market plunge, years after the Depression trough of 1932."
+}
+],
+"n": 35,
+"mentions": 195,
+"bits": "0000000000000000000000000000000000010000101001001110000111100100001010000001100001010000000111010110010100001111100110110",
+"era": [
+[
+0,
+20
+],
+[
+1,
+20
+],
+[
+10,
+20
+],
+[
+5,
+21
+],
+[
+8,
+20
+],
+[
+11,
+20
+]
+]
+},
+{
+"id": "tech",
+"family": "world",
+"label": "Technology and new-era talk",
+"say": "He discusses new-era arguments and, in recent years, technology and artificial intelligence.",
+"quotes": [
+{
+"letter": "H20131125",
+"text": "Despite historical mean-reversion in profit margins (which tend to collapse over the full course of the business cycle), maybe this time is different."
+},
+{
+"letter": "H20141124",
+"text": "Don't imagine that we haven't incorporated them into our work, and don't imagine that things will go well for those who ignore these distinctions in the unhesitating belief that this time is different."
+},
+{
+"letter": "H20251028",
+"text": "As I've noted before, investors rediscover the idea of a 'new era' at every speculative peak."
+},
+{
+"letter": "H20261110",
+"text": "That's particularly true today, when many investment approaches are loaded on precisely the same narrow set of investment risks related to technology and artificial intelligence."
+}
+],
+"n": 34,
+"mentions": 192,
+"bits": "0000010000000000000000000000010000100100000000010001001000011100001010000111000000100010000000000110010101101011111101111",
+"era": [
+[
+1,
+20
+],
+[
+3,
+20
+],
+[
+4,
+20
+],
+[
+7,
+21
+],
+[
+4,
+20
+],
+[
+15,
+20
+]
+]
+},
+{
+"id": "revenue",
+"family": "value",
+"label": "Price to sales and market cap to GDP",
+"say": "He favours measures that compare the whole market's price with sales or output, and he lines them up against old peaks.",
+"quotes": [
+{
+"letter": "H20140203",
+"text": "Yes, this is presently the case for numerous historically reliable measures, including price/revenue, market cap/GDP, Tobin's Q, and a variety of properly normalized earnings-based measures."
+},
+{
+"letter": "H20140630",
+"text": "Reliable valuation measures such as market capitalization to GDP and the S&P 500 price/revenue ratio - that are unaffected by cyclical swings in profit margins - are now far above their 2007 peaks."
+},
+{
+"letter": "H20230221",
+"text": "The 2022 decline did nothing but remove the most extreme froth from valuations, leaving the price/sales multiple of the S&P 500 above the level it reached at the 2000 bubble peak, and at the same level observed at market peaks in 2018 and 2020."
+},
+{
+"letter": "H20171009",
+"text": "Our preferred measure is MarketCap/GVA, which I introduced in 2015, and we calculate as the ratio of nonfinancial market capitalization to corporate gross value-added (corporate revenues, excluding the double-counting of intermediate inputs) including estimated foreign revenues."
+}
+],
+"n": 32,
+"mentions": 163,
+"bits": "0000000100000000000000000000000000000000000000000000001111100100000000101011010000100000010110001110010111000011011111110",
+"era": [
+[
+1,
+20
+],
+[
+0,
+20
+],
+[
+5,
+20
+],
+[
+6,
+21
+],
+[
+7,
+20
+],
+[
+13,
+20
+]
+]
+},
+{
+"id": "cashflows",
+"family": "value",
+"label": "Stocks as claims on cash flows",
+"say": "He describes a share as a claim on a long stream of cash flows, and says price should be judged against that stream.",
+"quotes": [
+{
+"letter": "H20100913",
+"text": "As I've said before, a security is nothing more than a stream of cash flows that will actually be delivered to investors over time."
+},
+{
+"letter": "H20170515",
+"text": "They are a claim on a very, very, long-term stream of cash flows that will be delivered into the hands of investors in the future."
+},
+{
+"letter": "H20210201",
+"text": "I've often observed that a security is nothing but a claim on a future stream of cash flows that investors expect to be delivered into their hands over time."
+},
+{
+"letter": "H20260426",
+"text": "Every valuation multiple, at its core, is just shorthand for a proper discounted cash flow analysis."
+}
+],
+"n": 32,
+"mentions": 163,
+"bits": "0000000000000100000000000000010000010000001000000000001011000000000000011011111000000100110110111010010100001110001101010",
+"era": [
+[
+1,
+20
+],
+[
+2,
+20
+],
+[
+4,
+20
+],
+[
+7,
+21
+],
+[
+9,
+20
+],
+[
+9,
+20
+]
+]
+},
+{
+"id": "syndrome",
+"family": "cycle",
+"label": "Overvalued, overbought, overbullish",
+"say": "He uses a three-part label for a market that is expensive, stretched upward and widely hopeful.",
+"quotes": [
+{
+"letter": "H20070205",
+"text": "Unfortunately, the present combination of overvalued, overbought, and overbullish conditions has produced average returns below Treasury yields."
+},
+{
+"letter": "H20120206",
+"text": "Our shareholders generally have a clear understanding that we will tend to lag in overvalued markets that are overbought and overbullish, or where economic risks are high."
+},
+{
+"letter": "H20150706",
+"text": "Once investors have shifted toward risk-aversion following extreme valuation and an extended period of overvalued, overbought, overbullish conditions, the markets have not reliably responded even to aggressive Federal Reserve easing."
+},
+{
+"letter": "H20180201",
+"text": "Notably, the market has lost value, even since 2009, when overvalued, overbought, overbullish conditions were joined by divergent internals."
+}
+],
+"n": 31,
+"mentions": 128,
+"bits": "0000000000000000000011000000000000000001100001101011110100110101000000000001111110111011101001010000000000000000000000000",
+"era": [
+[
+0,
+20
+],
+[
+3,
+20
+],
+[
+11,
+20
+],
+[
+8,
+21
+],
+[
+9,
+20
+],
+[
+0,
+20
+]
+]
+},
+{
+"id": "passive",
+"family": "mkts",
+"label": "Index funds and who is buying",
+"say": "He addresses index funds and other passive approaches, and what high prices mean for them.",
+"quotes": [
+{
+"letter": "H20181101",
+"text": "This is clearly not a favorable outlook for passive investors."
+},
+{
+"letter": "H20170703",
+"text": "As I've often emphasized, I have no objection to passive investment strategies, provided that those strategies are appropriate to the actual risk-tolerance, temperament, and investment horizon of each investor."
+},
+{
+"letter": "H20210201",
+"text": "The companion error was a growing enthusiasm for price-insensitive, passive investment approaches."
+},
+{
+"letter": "H20180201",
+"text": "Presently, depressed interest rates simply add insult to injury, because both stocks and bonds are now at valuations that imply dismal future returns for passive investors."
+}
+],
+"n": 23,
+"mentions": 127,
+"bits": "0000000000000000000000000000000000000000000000000000000000100000000000110100100110011011111101010011001000011000000000100",
+"era": [
+[
+0,
+20
+],
+[
+0,
+20
+],
+[
+1,
+20
+],
+[
+6,
+21
+],
+[
+12,
+20
+],
+[
+4,
+20
+]
+]
+},
+{
+"id": "again",
+"family": "person",
+"label": "Coming back to what he said before",
+"say": "He points back to what he has said before and repeats the points he thinks matter.",
+"quotes": [
+{
+"letter": "H20031124",
+"text": "As I've frequently noted, investing on the basis of any particular model, without carefully understanding the quality of the data and the reasons why that approach should be effective, is to invest on the basis of superstition rather than analysis."
+},
+{
+"letter": "H20070430",
+"text": "As I've noted before, these points of overvalued, overbought and overbullish conditions are often followed, at least over the short-term, by further gains of a few percent, but invite deep and abrupt declines that can erase weeks or months of upside progress in a few days."
+},
+{
+"letter": "H20230319",
+"text": "As I've noted during previous bubbles, a market collapse is nothing but risk-aversion meeting an inadequate risk-premium; rising yield pressure meeting an inadequate yield."
+},
+{
+"letter": "H20250404",
+"text": "I've often said that asking us whether stocks are in a bull market or a bear market is a bit like asking Christopher Columbus what sort of trees are planted at the edge of the earth."
+}
+],
+"n": 21,
+"mentions": 92,
+"bits": "0000000000000000000001000010000000000010101000000000000000000000000010000100000000010001010111011000010001001010100000010",
+"era": [
+[
+0,
+20
+],
+[
+3,
+20
+],
+[
+2,
+20
+],
+[
+2,
+21
+],
+[
+8,
+20
+],
+[
+6,
+20
+]
+]
+},
+{
+"id": "nowhere",
+"family": "value",
+"label": "Long trips to nowhere",
+"say": "He describes long spells in which the market, bought at high prices, goes little or nowhere.",
+"quotes": [
+{
+"letter": "H20091123",
+"text": "As a result, long-term investors in the S&P 500 have achieved negative total returns over a full decade."
+},
+{
+"letter": "H20201201",
+"text": "The chart above provides insight into why I view a very long trip to nowhere as likely in the years ahead."
+},
+{
+"letter": "H20210715",
+"text": "I expect that they will suffer for it, not only in the form of steep losses over the completion of the market cycle, but also in the form of a long, interesting trip to nowhere for nearly 20 years."
+},
+{
+"letter": "H20220429",
+"text": "Likewise, if the possibility of a 10- to 20-year trip to nowhere for the S&P 500 Index seems preposterous, a bit of arithmetic may be useful."
+}
+],
+"n": 19,
+"mentions": 68,
+"bits": "0000000000000000000000000000000000100001100001000000000010110100000000000000000000001000011111001111000000000000000010000",
+"era": [
+[
+0,
+20
+],
+[
+2,
+20
+],
+[
+5,
+20
+],
+[
+1,
+21
+],
+[
+10,
+20
+],
+[
+1,
+20
+]
+]
+},
+{
+"id": "buyhold",
+"family": "guard",
+"label": "Buy and hold and being fully invested",
+"say": "He treats buy-and-hold as a fair method with a price: investors must be ready for deep losses along the way.",
+"quotes": [
+{
+"letter": "H20040913",
+"text": "In general, buy-and-hold isn't a bad strategy, and is surely better than the strategy of constantly leaping from hot fund to hot fund on the basis of short-term performance."
+},
+{
+"letter": "H20130916",
+"text": "Even a buy-and-hold strategy imposes an effective, though very difficult, full-cycle discipline."
+},
+{
+"letter": "H20240923",
+"text": "Instead, investors have become convinced that it is enough to buy and hold stocks with no thought about price, valuation, or the relationship between market conditions and market outcomes."
+},
+{
+"letter": "H20110705",
+"text": "The benefit of controlled risk and the avoidance of deep drawdowns is that it is often possible to recover lost ground rapidly, particularly relative to a passive buy-and-hold."
+}
+],
+"n": 14,
+"mentions": 61,
+"bits": "0000010010000000000000100000000000000000001000000000010000100000000000100000000110000010111000010000000000000000000000000",
+"era": [
+[
+2,
+20
+],
+[
+1,
+20
+],
+[
+3,
+20
+],
+[
+3,
+21
+],
+[
+5,
+20
+],
+[
+0,
+20
+]
+]
+},
+{
+"id": "mistakes",
+"family": "person",
+"label": "His own misses",
+"say": "He says directly when his own approach cost the funds, and gives the reason he thinks it happened.",
+"quotes": [
+{
+"letter": "H20120917",
+"text": "So we have been wrong, and uncomfortably so, during this advance."
+},
+{
+"letter": "H20141124",
+"text": "Admittedly, I relied too heavily on the wicked historical record of these syndromes."
+},
+{
+"letter": "H20150914",
+"text": "Our own rather painful lesson from the recent cycle was that in the presence of QE, one must actually wait for internals to explicitly deteriorate before taking a hard-negative outlook on stocks."
+},
+{
+"letter": "H20180201",
+"text": "Second, our own admitted difficulty in the advancing period since 2009 did not reflect a shortfall in either our measures of valuation or our measures of market internals."
+}
+],
+"n": 5,
+"mentions": 32,
+"bits": "0000000000000000000000000000000000000000000000000000000000100000000000000001000100000001000000000000000000001000000000000",
+"era": [
+[
+0,
+20
+],
+[
+0,
+20
+],
+[
+1,
+20
+],
+[
+2,
+21
+],
+[
+1,
+20
+],
+[
+1,
+20
+]
+]
+},
+{
+"id": "stories",
+"family": "person",
+"label": "Stories and cartoons",
+"say": "Now and then he uses a picture or a film to make a point.",
+"quotes": [
+{
+"letter": "H20131125",
+"text": "We have seen numerous variants of this movie before, and we should have learned the ending by now."
+},
+{
+"letter": "H20170327",
+"text": "It will simply disappear, like a game of musical chairs where players think they've won by finding chairs as the music stops, and suddenly feel them dissolving as if they had never existed in the first place."
+},
+{
+"letter": "H20150914",
+"text": "This is all rather inevitable except in the eyes of those who haven't watched and memorized a dozen adaptations of the same movie."
+}
+],
+"n": 4,
+"mentions": 22,
+"bits": "0000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000001000000000000000000000000110",
+"era": [
+[
+0,
+20
+],
+[
+0,
+20
+],
+[
+1,
+20
+],
+[
+0,
+21
+],
+[
+1,
+20
+],
+[
+2,
+20
+]
+]
+}
+]
+}

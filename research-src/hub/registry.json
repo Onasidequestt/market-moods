@@ -524,6 +524,22 @@
         "88 checked quotations"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "id": "hussman-comments",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "hussman-comments.html",
+      "title": "What John Hussman Kept Coming Back To",
+      "subtitle": "The ideas that recur across a sample of market comments, 2003 to 2026",
+      "summary": "A fund manager who writes a market comment for his firm's website. He asks what stocks are worth, reads the behaviour of many securities at once, and says his method does not rest on forecasts.",
+      "facts": [
+        "121 comments, 2003 to 2026",
+        "38 ideas",
+        "148 checked quotations"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }
