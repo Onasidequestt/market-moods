@@ -1,0 +1,787 @@
+{
+ "families": [
+  {
+   "id": "value",
+   "label": "Price, value and bargains",
+   "color": "--c-size"
+  },
+  {
+   "id": "risk",
+   "label": "Risk and not losing",
+   "color": "--c-cut"
+  },
+  {
+   "id": "wait",
+   "label": "Cash, patience and the crowd",
+   "color": "--c-ride"
+  },
+  {
+   "id": "know",
+   "label": "What cannot be known",
+   "color": "--c-stk"
+  },
+  {
+   "id": "money",
+   "label": "Rates, credit and the Fed",
+   "color": "--c-old"
+  },
+  {
+   "id": "biz",
+   "label": "Businesses and how they are run",
+   "color": "--c-right"
+  },
+  {
+   "id": "person",
+   "label": "The person in the letters",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "cheap",
+   "family": "value",
+   "label": "Buy at a discount",
+   "rx": "\\bbargains?\\b|\\bcheap\\b|inexpensive|\\bdiscount to\\b|\\bundervalued\\b",
+   "say": "He wants to pay much less than a business is worth. When nothing is cheap, he says so.",
+   "quotes": [
+    {
+     "letter": "S20010331",
+     "text": "We wish to own what is inexpensive today, not what might be so years from now."
+    },
+    {
+     "letter": "S20100423",
+     "text": "Stocks and corporate debt are not cheap enough in the face of a future that does not seem to have priced in uncertainty."
+    },
+    {
+     "letter": "S20170728",
+     "text": "Other parts of the world are less expensive - not to be confused with inexpensive."
+    }
+   ]
+  },
+  {
+   "id": "intrinsic",
+   "family": "value",
+   "label": "What a business is worth",
+   "rx": "intrinsic value|business value|true value|private[- ]market value",
+   "say": "Price is weighed against a view of what the business is really worth, not against what the market will pay next week.",
+   "quotes": [
+    {
+     "letter": "S20070423",
+     "text": "We try not to pay more than 65% of a company's intrinsic value, depending on the quality of the business."
+    },
+    {
+     "letter": "S20081014",
+     "text": "Ideally, we like to buy when their sellers are under duress, as that is the time that business value exceeds stock value by its greatest magnitude."
+    },
+    {
+     "letter": "S20070423",
+     "text": "Presumably, private market value is generally greater than public market value, thereby making the margin of safety possibly even greater."
+    }
+   ]
+  },
+  {
+   "id": "pe",
+   "family": "value",
+   "label": "Earnings multiples",
+   "rx": "price[- ]to[- ]earnings|\\bP/E\\b|earnings multiple",
+   "say": "The price-to-earnings ratio is a constant reference point, for single companies and for the whole market.",
+   "quotes": [
+    {
+     "letter": "S20010331",
+     "text": "We believe that the earnings denominator of the P/E ratio may be overstated due to employee stock options and aggressive accounting."
+    },
+    {
+     "letter": "S20160725",
+     "text": "We don't know what the future has in store but we take some additional comfort in the fact that our portfolio trades at a sizeable discount to the market on both a P/E and a Price/Book basis."
+    }
+   ]
+  },
+  {
+   "id": "fcf",
+   "family": "value",
+   "label": "Free cash flow",
+   "rx": "free cash flow|cash[- ]flow (yield|multiple)s?",
+   "say": "He looks at the cash a company really produces after it pays for what it needs.",
+   "quotes": [
+    {
+     "letter": "S20081014",
+     "text": "We're looking for the others - the ones with less financial leverage, less exposure to the consumer, better pricing power, strong free cash flow and the ability to use that cash wisely."
+    }
+   ]
+  },
+  {
+   "id": "expensive",
+   "family": "value",
+   "label": "Markets that cost too much",
+   "rx": "overvalued|richly valued|rich valuation|\\bexpensive\\b|stretched valuation|\\bdear\\b|\\bfrothy\\b",
+   "say": "A large share of the letters explain why he finds prices too high to commit more money.",
+   "quotes": [
+    {
+     "letter": "S20010331",
+     "text": "We are thankful that the ridiculous technology company valuations have been left behind; however, valuations today remain relatively expensive when compared to historic norms."
+    },
+    {
+     "letter": "S20120718",
+     "text": "We find stocks neither particularly cheap, nor unusually expensive, so we sit in purgatory - waiting."
+    },
+    {
+     "letter": "S20160725",
+     "text": "We used to own many of these companies but they became too expensive and we sold them in order to purchase less expensive businesses."
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "family": "value",
+   "label": "Good, growing businesses",
+   "rx": "high[- ]quality|quality (business|compan)|good,? growing business|strong balance sheets?|returns on capital",
+   "say": "He looks for sound businesses with strong finances, bought at a low price.",
+   "quotes": [
+    {
+     "letter": "S20010331",
+     "text": "We do not look for what is being sold but what good, growing business we may instead purchase at a discount."
+    },
+    {
+     "letter": "S20190201",
+     "text": "Shares in a good, growing business purchased at a reasonable price should perform well over time."
+    }
+   ]
+  },
+  {
+   "id": "mos",
+   "family": "value",
+   "label": "Margin of safety",
+   "rx": "margin of safety",
+   "say": "The gap between price and worth is the cushion against being wrong.",
+   "quotes": [
+    {
+     "letter": "S20170115",
+     "text": "Anxiety creates selling pressure and lower prices, which allows us to invest with a margin of safety."
+    },
+    {
+     "letter": "S20180723",
+     "text": "Buying growing businesses with an adequate margin of safety is just as much a value investment as buying, say, a financial firm at a discount to tangible book value or a holding company at a discount to readily ascertainable net asset value."
+    },
+    {
+     "letter": "S20190201",
+     "text": "To put more capital to work, we require a larger margin of safety than what the market currently offers."
+    }
+   ]
+  },
+  {
+   "id": "permloss",
+   "family": "risk",
+   "label": "Permanent loss of capital",
+   "rx": "permanent (loss|impairment)|loss of capital|impairment of capital|capital preservation|preserv\\w+ (of )?capital|return of capital|lose (money|capital)|losing (money|capital)",
+   "say": "The risk he names most is losing money for good, not prices moving around.",
+   "quotes": [
+    {
+     "letter": "S20150126",
+     "text": "Rather than letting the market and its price fluctuations drive us, we steer a process that will hopefully allow equity-like rates of return over time while avoiding permanent impairments of capital."
+    },
+    {
+     "letter": "S20160628",
+     "text": "It's our job to structure a portfolio that will do well over time but that seeks to avoid a permanent impairment of capital."
+    },
+    {
+     "letter": "S20130122",
+     "text": "Worrywarts by nature, we continue to seek to deliver equity returns while trying to avoid permanent losses of capital."
+    }
+   ]
+  },
+  {
+   "id": "downside",
+   "family": "risk",
+   "label": "Looking at the downside first",
+   "rx": "\\bdownside\\b|worst[- ]case|what (can|could) go wrong",
+   "say": "Each idea is tested first by asking what it could lose.",
+   "quotes": [
+    {
+     "letter": "S20080507",
+     "text": "Our cash hoard has not grown because of our top down point of view, but due to our inability to find comfort in the upside versus the downside for the individual investments we analyze."
+    },
+    {
+     "letter": "S20160725",
+     "text": "It still sets up for an attractive risk/reward, i.e., the upside potential is greater than the downside risk in our view."
+    }
+   ]
+  },
+  {
+   "id": "lessrisk",
+   "family": "risk",
+   "label": "Stock-like returns with less risk",
+   "rx": "equity[- ]like|less risk|lower risk|with less volatility|equity returns",
+   "say": "The fund's stated aim, repeated in many letters, is returns like stocks with less risk than stocks.",
+   "quotes": [
+    {
+     "letter": "S20020331",
+     "text": "We endeavor to continue providing equity rates of return with less risk than the stock market."
+    },
+    {
+     "letter": "S20040422",
+     "text": "You can trust that we will always operate within our circle of competence as we work to continue to provide attractive investment returns with less risk than the stock market."
+    }
+   ]
+  },
+  {
+   "id": "hedge",
+   "family": "risk",
+   "label": "Hedges and short positions",
+   "rx": "\\bhedg(e|es|ed|ing)\\b(?! funds?)|\\bshort positions?\\b|\\bshorts\\b|sold short|shorting|short sale",
+   "say": "Short positions and hedges are tools to soften losses when markets fall.",
+   "quotes": [
+    {
+     "letter": "S20010331",
+     "text": "Selling short allows an investor to sell shares that they do not own with the hopeful expectation that they will be able to replace them with the same number of lower-priced shares at a future date."
+    },
+    {
+     "letter": "S20010930",
+     "text": "We have made more liberal use of shorting stocks to help dampen volatility and provide some (only some) downside protection."
+    }
+   ]
+  },
+  {
+   "id": "leverage",
+   "family": "risk",
+   "label": "Borrowed money",
+   "rx": "\\bleverag\\w*|highly indebted|overleverag",
+   "say": "He distrusts borrowed money in companies, banks and households.",
+   "quotes": [
+    {
+     "letter": "S20020819",
+     "text": "That might not seem like much but banks are highly leveraged entities with equity typically supporting assets that are twelve times greater."
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "family": "wait",
+   "label": "Holding cash",
+   "rx": "dry powder|raise cash|build(ing)? cash|cash (hoard|drag|levels?|position|balance|cushion|reserves?|residual)|our cash\\b|(high|large|larger|higher|elevated|excess) cash|hold(ing)? (a lot of )?cash",
+   "say": "When he finds little to buy, cash builds up. He treats that as a result of discipline and not as a call on the market.",
+   "quotes": [
+    {
+     "letter": "S20020331",
+     "text": "Cash is not a macro decision, but rather a by-product of fewer investments that meet our required hurdles, i.e., good, growing businesses, run by effective, shareholder-friendly management teams, trading at low absolute (not relative) valuations."
+    },
+    {
+     "letter": "S20031023",
+     "text": "Holding cash penalizes performance if the stock market does well; conversely, it benefits returns if the stock market declines."
+    },
+    {
+     "letter": "S20041025",
+     "text": "We remain with a large cash cushion as we await the inevitable, but not necessarily timely, opportunities."
+    },
+    {
+     "letter": "S20050421",
+     "text": "As we have stated previously, we do not hold cash as a market-timing decision."
+    }
+   ]
+  },
+  {
+   "id": "patience",
+   "family": "wait",
+   "label": "Patience",
+   "rx": "\\bpatien(t|ce|tly)\\b|wait and hope|\\bawait(ing)?\\b|fat pitch|strike zone|\\bbatter\\b",
+   "say": "He is willing to wait, sometimes for years, until prices are right.",
+   "quotes": [
+    {
+     "letter": "S20031023",
+     "text": "Now, with few seeds and infertile soil, we patiently await the next opportunity."
+    },
+    {
+     "letter": "S20070423",
+     "text": "The virtue of patience is that we will wait and act, rather than react."
+    },
+    {
+     "letter": "S20150625",
+     "text": "Since we haven't yet learned to bend time, we must patiently wait for opportunities."
+    },
+    {
+     "letter": "S20090424",
+     "text": "We look forward to committing risk capital as we patiently await slow, fat pitches in our strike zone."
+    }
+   ]
+  },
+  {
+   "id": "contrarian",
+   "family": "wait",
+   "label": "Going against the crowd",
+   "rx": "contrarian|out[- ]of[- ]favor|unloved|unpopular|against the (crowd|grain)|\\bherd\\b",
+   "say": "He buys what is out of favor and is wary of what everyone likes.",
+   "quotes": [
+    {
+     "letter": "S20130720",
+     "text": "There may be valid reasons that justify why a company is out of favor, but we work to establish that it is either ephemeral or already accounted for in the price."
+    },
+    {
+     "letter": "S20170115",
+     "text": "Owning the unloved can be trying at times as these companies may be suffering from general economic weakness, industry malaise or internal missteps."
+    },
+    {
+     "letter": "S20140725",
+     "text": "Thanks to a constant philosophy and clear process, we believe we are well-positioned to execute on our Contrarian Value Strategy."
+    }
+   ]
+  },
+  {
+   "id": "complacent",
+   "family": "wait",
+   "label": "Complacency and euphoria",
+   "rx": "complacen|euphori|\\bbubbles?\\b|speculat\\w+|\\bmania\\b|exuberan",
+   "say": "He warns when optimism looks too high and risk is being ignored.",
+   "quotes": [
+    {
+     "letter": "S20180723",
+     "text": "Stocks are no bargain anywhere, but complacency seems to be most everywhere - a potentially combustible combination."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "know",
+   "label": "Forecasts",
+   "rx": "\\bforecast\\w*|\\bpredict\\w*|crystal ball",
+   "say": "He says he cannot predict, and that those who claim to are often wrong.",
+   "quotes": [
+    {
+     "letter": "S20021024",
+     "text": "We can neither predict market bottoms nor, for that matter, individual stock bottoms."
+    },
+    {
+     "letter": "S20130122",
+     "text": "We know that we can't determine the outcome, let alone predict the timing."
+    },
+    {
+     "letter": "S20150625",
+     "text": "Predicting seven of the last three recessions made me realize that I wasn't very good at it."
+    },
+    {
+     "letter": "S20180122",
+     "text": "When we model a company's potential outcomes, we do not try to predict earnings this year or next, let alone this quarter."
+    }
+   ]
+  },
+  {
+   "id": "surprise",
+   "family": "know",
+   "label": "Not being surprised",
+   "rx": "surpris\\w+",
+   "say": "A favorite phrase is that he would not be surprised if something happened. He plans for outcomes instead of betting on one.",
+   "quotes": [
+    {
+     "letter": "S20081014",
+     "text": "That we were not surprised by what's transpired might make it easier for us to have this perspective."
+    },
+    {
+     "letter": "S20150625",
+     "text": "I don't know how or when it ends but we wouldn't be surprised if there are some tears."
+    },
+    {
+     "letter": "S20150625",
+     "text": "But also don't be surprised that the United States prospers over time (but not without the aforementioned volatility)."
+    }
+   ]
+  },
+  {
+   "id": "unknown",
+   "family": "know",
+   "label": "Uncertainty",
+   "rx": "\\buncertain\\w*|\\bunknown\\w*|unpredictab\\w+|cannot know|can't know|don't know",
+   "say": "Much of what matters cannot be known in advance.",
+   "quotes": [
+    {
+     "letter": "S20140122",
+     "text": "We don't know what the precise earnings growth will be for any company, although our research leaves us with a reasonable range in a base case."
+    },
+    {
+     "letter": "S20150625",
+     "text": "We don't know when our projected value might be realized and we wouldn't be surprised if it all doesn't go according to plan."
+    },
+    {
+     "letter": "S20190729",
+     "text": "A decade ago we didn't know what the markets, interest rates and the economy would look like today."
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "family": "money",
+   "label": "The Federal Reserve",
+   "rx": "Federal Reserve|\\bthe Fed\\b|monetary policy|quantitative easing|\\bQE\\b|central banks?",
+   "say": "The Fed and other central banks are a steady subject, mostly in how their policy shapes prices.",
+   "quotes": [
+    {
+     "letter": "S20090424",
+     "text": "The resulting impaired balance sheets render a central bank's efforts to stimulate a flagging economy impotent."
+    },
+    {
+     "letter": "S20140725",
+     "text": "The Federal Reserve continues to keep interest rates low and to quantitatively ease albeit with some negligible tapering."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "money",
+   "label": "Interest rates",
+   "rx": "interest rates?|yield curve|\\bzero rates?\\b|rate hikes?|rate cuts?",
+   "say": "He watches what interest rates do to what assets are worth.",
+   "quotes": [
+    {
+     "letter": "S20010930",
+     "text": "Some have argued that the stock market is either inexpensive today or fairly priced, given that interest rates are so low."
+    },
+    {
+     "letter": "S20130122",
+     "text": "However, we've shared our skepticism as to the sustainability of low interest rates, and we believe earnings growth will be anemic when compared to the past."
+    },
+    {
+     "letter": "S20160120",
+     "text": "The universal policy response has been to both print money and drop interest rates to all-time lows."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "money",
+   "label": "Inflation",
+   "rx": "\\binflation\\w*",
+   "say": "Inflation comes up in nearly every period, from worry to hindsight.",
+   "quotes": [
+    {
+     "letter": "S20120118",
+     "text": "Continued monetary easing could (and will) lead to a substantial monetary overhang that could, if the public loses trust in money, lead to an inflationary bubble."
+    },
+    {
+     "letter": "S20120718",
+     "text": "Given all of these different risks, questionable accounting, and inappropriate policy measures, many of which are conflicting, we have struggled with whether we will have inflation or deflation."
+    }
+   ]
+  },
+  {
+   "id": "credit",
+   "family": "money",
+   "label": "Credit and high-yield bonds",
+   "rx": "high[- ]yield|credit spreads?|\\bjunk\\b|credit markets?|distressed|credit (cycle|quality|default)",
+   "say": "The fund holds bonds as well as stocks, and the letters often explain why credit looks attractive or not.",
+   "quotes": [
+    {
+     "letter": "S20010331",
+     "text": "We continue to believe that having an investment in high-yield and convertible bonds is an excellent way to provide good rates of return without perfect correlation to the stock market indices."
+    },
+    {
+     "letter": "S20040422",
+     "text": "As high-yield bond prices have rallied in the last year and a half, we have gradually reduced our exposure to where it sits at just 8.4% today."
+    },
+    {
+     "letter": "S20200205",
+     "text": "The investment grade, or IG, bond market today has the lowest yield and lowest credit quality in its history."
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "family": "money",
+   "label": "Debt and deficits",
+   "rx": "\\bdebt\\b|\\bdeficits?\\b",
+   "say": "Government, household and corporate debt run through the letters.",
+   "quotes": [
+    {
+     "letter": "S20090424",
+     "text": "This answer, however, seems to have been overwhelmed by the Fed's response of papering over the problem by printing money to fill the gaps left by the frozen debt markets."
+    }
+   ]
+  },
+  {
+   "id": "mgmt",
+   "family": "biz",
+   "label": "Management and capital allocation",
+   "rx": "management teams?|capital allocation|shareholder[- ]friendly|(?<!asset )(?<!portfolio )(?<!risk )(?<!investment )(?<!wealth )\\bmanagements?\\b(?! (fee|company|business|of (the |your )?(fund|portfolio|capital|risk|money)))",
+   "say": "He judges how those running a business use its money.",
+   "quotes": [
+    {
+     "letter": "S20080427",
+     "text": "That hardly seems fair since the majority of the benefit of the excessive risk taking on behalf of these financial institutions accrued to the management teams."
+    }
+   ]
+  },
+  {
+   "id": "buyback",
+   "family": "biz",
+   "label": "Share buybacks",
+   "rx": "buybacks?|repurchas\\w+ (of )?(its |their |our )?(own )?(shares|stock)|share repurchases?",
+   "say": "Whether a company uses its cash well, including to buy back its shares.",
+   "quotes": [
+    {
+     "letter": "S20180122",
+     "text": "Mergers and leveraged buyouts have reduced the number of public companies and public companies have been active repurchasers of their own shares."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "family": "biz",
+   "label": "Technology and the internet",
+   "rx": "\\btechnolog\\w+|\\binternet\\b|\\bartificial intelligence\\b|\\bAI\\b|\\bsoftware\\b",
+   "say": "From the dot-com years to artificial intelligence, he returns to technology and the prices paid for it.",
+   "quotes": [
+    {
+     "letter": "S20010331",
+     "text": "Believe it or not, we would like to see more investor capitulation in technology land."
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "family": "biz",
+   "label": "Oil and energy",
+   "rx": "\\boil\\b|natural gas|\\bdrilling\\b|\\benergy\\b",
+   "say": "Energy companies are a recurring place where he finds value.",
+   "quotes": [
+    {
+     "letter": "S20070423",
+     "text": "The business of energy production is one of declining supply and increasing demand."
+    },
+    {
+     "letter": "S20090424",
+     "text": "We continue to find the shares of the various energy companies particularly attractive."
+    }
+   ]
+  },
+  {
+   "id": "banks",
+   "family": "biz",
+   "label": "Banks and finance",
+   "rx": "(?<!central )\\bbanks?\\b|financial (crisis|sector|stocks|companies)|\\binsurers?\\b|mortgages?",
+   "say": "Banks and lenders are examined for what they might hide.",
+   "quotes": [
+    {
+     "letter": "S20020819",
+     "text": "Meanwhile, some banks may be incorrectly perceived as bulwarks of strength."
+    },
+    {
+     "letter": "S20080427",
+     "text": "We have moved from a commercial bank centered, highly regulated financial system, to an enormously more complicated and highly engineered system."
+    },
+    {
+     "letter": "S20170115",
+     "text": "Going back to the Fund's inception, we have had an on/off affair with lenders (e.g., banks and thrifts)."
+    }
+   ]
+  },
+  {
+   "id": "benchmark",
+   "family": "biz",
+   "label": "Benchmarks and indexes",
+   "rx": "benchmarks?\\b|index fund|\\bpassive\\b",
+   "say": "He explains why the fund should not be judged against a single stock index.",
+   "quotes": [
+    {
+     "letter": "S20170115",
+     "text": "We don't suggest that passive management is bad and that active management is good."
+    },
+    {
+     "letter": "S20170115",
+     "text": "In our view, these investors exchange the higher fees of actively-managed funds for an illusory peace of mind associated with passive investing."
+    }
+   ]
+  },
+  {
+   "id": "cycle",
+   "family": "biz",
+   "label": "Full market cycles",
+   "rx": "market cycle|full cycle|through the cycle|full[- ]market[- ]cycle|\\bbull market|\\bbear market",
+   "say": "He says results should be judged across a whole up-and-down cycle.",
+   "quotes": [
+    {
+     "letter": "S20150714",
+     "text": "Since the Fund began, our focus has been to seek long-term performance over a market cycle rather than short-term results."
+    },
+    {
+     "letter": "S20150126",
+     "text": "Nevertheless, we take comfort in knowing our process is strong and that over a full-market cycle, we will prevail as we have in preceding cycles."
+    }
+   ]
+  },
+  {
+   "id": "buffett",
+   "family": "person",
+   "label": "Who he cites",
+   "rx": "Buffett|Munger|Berkshire|Graham|Klarman|Druckenmiller|Marks",
+   "say": "The investors he names, and what he borrows from them.",
+   "quotes": [
+    {
+     "letter": "S20020331",
+     "text": "Warren Buffett recently lowered the pension earnings assumptions for his portfolio of companies to 6.5%."
+    },
+    {
+     "letter": "S20031023",
+     "text": "Warren Buffett is sitting with $24 billion in cash earning just 1%."
+    },
+    {
+     "letter": "S20140725",
+     "text": "Patient investors have created more than one great family fortune over time and over diverse industries by disregarding present performance in an effort to create wealth at some point in the future; e.g., Buffett, Crown, Tisch, Koch, Frère and Pritzker, just to name a few."
+    }
+   ]
+  },
+  {
+   "id": "stewards",
+   "family": "person",
+   "label": "Stewardship and trust",
+   "rx": "alongside (of )?you|our own (money|capital)|\\bstewards?\\b|\\bstewardship\\b|trust you|your trust|continued (trust|support|confidence)|thank you for your|entrusted",
+   "say": "He says often that he invests his own money next to clients' and thanks them for trust.",
+   "quotes": [
+    {
+     "letter": "S20031023",
+     "text": "We are pleased but not complacent with our role as stewards of your capital."
+    },
+    {
+     "letter": "S20051025",
+     "text": "As fate decrees, we will make mistakes despite our best efforts, but we will continue to try to keep them to a minimum as we strive to keep your trust as stewards of your capital."
+    },
+    {
+     "letter": "S20081014",
+     "text": "We invest alongside of you and although we'd be disingenuous to say that we weren't concerned about the short term, it does not impact our long-term sense of comfort that we will be able to provide solid rates of return."
+    }
+   ]
+  },
+  {
+   "id": "mistake",
+   "family": "person",
+   "label": "Owning mistakes",
+   "rx": "\\bmistakes?\\b|\\bwe (were|got it) wrong\\b|\\bmea culpa\\b|\\bI was wrong\\b|\\bI erred\\b|\\bour error\\b",
+   "say": "He names his own errors and lessons plainly.",
+   "quotes": [
+    {
+     "letter": "S20020331",
+     "text": "However, we, as all investors, are prone to making the occasional investment mistake."
+    },
+    {
+     "letter": "S20121031",
+     "text": "We take our mea culpa and move on, hopefully learning from our mistakes."
+    },
+    {
+     "letter": "S20230426",
+     "text": "Fortunately, I have avoided major, life-altering investment mistakes for our investors and myself."
+    }
+   ]
+  },
+  {
+   "id": "team",
+   "family": "person",
+   "label": "Partners and colleagues",
+   "rx": "my partner|our (analysts|team|partners|research team)|\\bBob Rodriguez\\b|my colleagues?|Landecker|Selmo|Atwood",
+   "say": "The people he works beside.",
+   "quotes": [
+    {
+     "letter": "S20160120",
+     "text": "Members of our team have spent a tremendous amount of time since last summer analyzing distressed debt opportunities across the energy complex but we have failed to find a level of comfort to take any significant position."
+    },
+    {
+     "letter": "S20091020",
+     "text": "Your portfolio has performed well despite its conservative posture, thanks to our team's strong security selection, particularly in high yield and distressed credits with particular appreciation for the stalwart efforts of our associates Brian Selmo and John Peetz."
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "family": "person",
+   "label": "Looking back on his own life",
+   "rx": "\\bI (remember|recall|learned|grew up|started|began|joined|used to)\\b|when I (was|started|began)|\\bmy (career|first|father|mother|wife|kids|children|daughter|son|grandfather)\\b|our (kids|children)",
+   "say": "Moments from his own past and family.",
+   "quotes": [
+    {
+     "letter": "S20140122",
+     "text": "I remember when I was in high school, the local McDonald's was largely staffed with my peers looking for some pocket money."
+    },
+    {
+     "letter": "S20150625",
+     "text": "I spent way too much time when I was younger trying to figure out the economy."
+    },
+    {
+     "letter": "S20230426",
+     "text": "I like to think I'm a good listener and open to change, though my wife might argue otherwise."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "family": "world",
+   "label": "China",
+   "rx": "\\bChina\\b|Chinese",
+   "say": "China is discussed as a market, a lender and a risk.",
+   "quotes": [
+    {
+     "letter": "S20050421",
+     "text": "The prospects for China over the next century appear phenomenal but that speaks little of the odds for investment success."
+    },
+    {
+     "letter": "S20120118",
+     "text": "But at the end of the day, China is the world's largest creditor nation, with $3.2 trillion in foreign exchange reserves."
+    },
+    {
+     "letter": "S20120718",
+     "text": "China has its share of challenges as well, including their own housing bubble and unsustainable infrastructure spending."
+    }
+   ]
+  },
+  {
+   "id": "europe",
+   "family": "world",
+   "label": "Europe",
+   "rx": "\\bEurope\\w*|\\bEuro\\b|\\bBrexit\\b|\\bGermany\\b",
+   "say": "Euro-zone debt and the European economy come up in several periods.",
+   "quotes": [
+    {
+     "letter": "S20120718",
+     "text": "The European Union isn't much better, having seriously misjudged the depth of its financial crisis."
+    }
+   ]
+  },
+  {
+   "id": "crisis",
+   "family": "world",
+   "label": "The financial crisis",
+   "rx": "financial crisis|credit crisis|\\bLehman\\b|\\bsubprime\\b|\\bBear Stearns\\b|housing bubble|\\bTARP\\b",
+   "say": "The 2007 to 2009 crisis, and the warnings before it.",
+   "quotes": [
+    {
+     "letter": "S20081014",
+     "text": "Readers of our past commentaries should not be surprised that a once-in-a-generation financial crisis is upon us."
+    }
+   ]
+  },
+  {
+   "id": "origin",
+   "family": "person",
+   "label": "Since the fund began",
+   "rx": "since (its |the Fund's )?inception|since I (began|started)|since the Fund began|Crescent Management|when I started|I began the",
+   "say": "How long the approach has run, and how it began.",
+   "quotes": [
+    {
+     "letter": "S20041025",
+     "text": "Small-capitalization stocks have been less expensive by most valuation measures when compared to mid- and large-capitalization companies since I began the Crescent Fund more than eleven years ago."
+    }
+   ]
+  },
+  {
+   "id": "covid",
+   "family": "world",
+   "label": "The pandemic",
+   "rx": "pandemic|\\bCOVID(-19)?\\b|coronavirus|lockdown",
+   "say": "The 2020 shock and the recovery after it.",
+   "quotes": [
+    {
+     "letter": "S20200730",
+     "text": "We never believed COVID-19 posed existential risk to the global economy, confident that we will eventually reach the other side as we always do."
+    }
+   ]
+  }
+ ]
+}

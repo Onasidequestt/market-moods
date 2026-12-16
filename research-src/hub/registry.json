@@ -556,6 +556,22 @@
         "67 checked quotations"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "id": "romick-commentary",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "romick-commentary.html",
+      "title": "What Steven Romick Kept Coming Back To",
+      "subtitle": "The ideas that recur across 25 years of Crescent Fund letters",
+      "summary": "The manager of the FPA Crescent Fund writes about price against worth, avoiding permanent loss and waiting with cash. 49 of 68 documents are his alone. The rest are signed with his co-managers.",
+      "facts": [
+        "68 documents, 2001 to 2026",
+        "41 ideas",
+        "93 checked quotations"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }

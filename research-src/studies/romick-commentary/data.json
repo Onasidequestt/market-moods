@@ -1,0 +1,2912 @@
+{
+"families": [
+{
+"id": "value",
+"label": "Price, value and bargains",
+"color": "--c-size"
+},
+{
+"id": "risk",
+"label": "Risk and not losing",
+"color": "--c-cut"
+},
+{
+"id": "wait",
+"label": "Cash, patience and the crowd",
+"color": "--c-ride"
+},
+{
+"id": "know",
+"label": "What cannot be known",
+"color": "--c-stk"
+},
+{
+"id": "money",
+"label": "Rates, credit and the Fed",
+"color": "--c-old"
+},
+{
+"id": "biz",
+"label": "Businesses and how they are run",
+"color": "--c-right"
+},
+{
+"id": "person",
+"label": "The person in the letters",
+"color": "--c-feel"
+},
+{
+"id": "world",
+"label": "The world outside",
+"color": "--c-world"
+}
+],
+"eras": [
+{
+"label": "2001–04"
+},
+{
+"label": "2005–08"
+},
+{
+"label": "2009–12"
+},
+{
+"label": "2013–16"
+},
+{
+"label": "2017–20"
+},
+{
+"label": "2021–26"
+}
+],
+"min": 2,
+"letters": [
+{
+"id": "S20010331",
+"year": 2001,
+"title": "Crescent shareholder letter, March 2001"
+},
+{
+"id": "S20010930",
+"year": 2001,
+"title": "Crescent shareholder letter, September 2001"
+},
+{
+"id": "S20020331",
+"year": 2002,
+"title": "Crescent shareholder letter, March 2002"
+},
+{
+"id": "S20020819",
+"year": 2002,
+"title": "Accounting Issues Hiding in Plain View"
+},
+{
+"id": "S20021024",
+"year": 2002,
+"title": "Crescent shareholder letter, October 2002"
+},
+{
+"id": "S20030421",
+"year": 2003,
+"title": "Crescent shareholder letter, April 2003"
+},
+{
+"id": "S20031023",
+"year": 2003,
+"title": "Crescent shareholder letter, October 2003"
+},
+{
+"id": "S20040422",
+"year": 2004,
+"title": "Crescent shareholder letter, April 2004"
+},
+{
+"id": "S20040423",
+"year": 2004,
+"title": "The Case for Cash"
+},
+{
+"id": "S20041025",
+"year": 2004,
+"title": "Crescent shareholder letter, October 2004"
+},
+{
+"id": "S20050421",
+"year": 2005,
+"title": "Crescent shareholder letter, April 2005"
+},
+{
+"id": "S20051025",
+"year": 2005,
+"title": "Crescent shareholder letter, October 2005"
+},
+{
+"id": "S20060423",
+"year": 2006,
+"title": "Crescent shareholder letter, April 2006"
+},
+{
+"id": "S20061020",
+"year": 2006,
+"title": "Crescent shareholder letter, October 2006"
+},
+{
+"id": "S20070423",
+"year": 2007,
+"title": "Crescent shareholder letter, April 2007"
+},
+{
+"id": "S20071014",
+"year": 2007,
+"title": "Crescent shareholder letter, October 2007"
+},
+{
+"id": "S20080427",
+"year": 2008,
+"title": "Crescent shareholder letter, April 2008"
+},
+{
+"id": "S20080507",
+"year": 2008,
+"title": "The Raw Deal (speech to the Value Investing Congress)"
+},
+{
+"id": "T20080923",
+"year": 2008,
+"title": "The Elephant(s) in the Room"
+},
+{
+"id": "S20081014",
+"year": 2008,
+"title": "Crescent shareholder letter, October 2008"
+},
+{
+"id": "S20090424",
+"year": 2009,
+"title": "Crescent shareholder letter, April 2009"
+},
+{
+"id": "S20091020",
+"year": 2009,
+"title": "Crescent shareholder letter, October 2009"
+},
+{
+"id": "S20100423",
+"year": 2010,
+"title": "Crescent shareholder letter, April 2010"
+},
+{
+"id": "S20101018",
+"year": 2010,
+"title": "Crescent shareholder letter, October 2010"
+},
+{
+"id": "S20110419",
+"year": 2011,
+"title": "Crescent shareholder letter, April 2011"
+},
+{
+"id": "S20110503",
+"year": 2011,
+"title": "Wait and Hope (speech to the Value Investing Congress)"
+},
+{
+"id": "S20111018",
+"year": 2011,
+"title": "Crescent shareholder letter, October 2011"
+},
+{
+"id": "S20120118",
+"year": 2012,
+"title": "Crescent shareholder letter, January 2012"
+},
+{
+"id": "S20120718",
+"year": 2012,
+"title": "Crescent shareholder letter, July 2012"
+},
+{
+"id": "S20121031",
+"year": 2012,
+"title": "Blind Faith"
+},
+{
+"id": "S20130122",
+"year": 2013,
+"title": "Crescent shareholder letter, January 2013"
+},
+{
+"id": "S20130720",
+"year": 2013,
+"title": "Crescent shareholder letter, July 2013"
+},
+{
+"id": "S20140122",
+"year": 2014,
+"title": "Crescent shareholder letter, January 2014"
+},
+{
+"id": "S20140725",
+"year": 2014,
+"title": "Crescent shareholder letter, July 2014"
+},
+{
+"id": "S20150126",
+"year": 2015,
+"title": "Crescent shareholder letter, January 2015"
+},
+{
+"id": "S20150625",
+"year": 2015,
+"title": "Don't Be Surprised (speech to the CFA Society of Chicago)"
+},
+{
+"id": "S20150714",
+"year": 2015,
+"title": "Crescent shareholder letter, July 2015"
+},
+{
+"id": "S20160120",
+"year": 2016,
+"title": "Crescent shareholder letter, January 2016"
+},
+{
+"id": "S20160628",
+"year": 2016,
+"title": "Will Brexit spark a much-needed market revaluation?"
+},
+{
+"id": "S20160725",
+"year": 2016,
+"title": "Crescent shareholder letter, July 2016"
+},
+{
+"id": "S20170115",
+"year": 2017,
+"title": "Crescent shareholder letter, January 2017"
+},
+{
+"id": "S20170728",
+"year": 2017,
+"title": "Crescent shareholder letter, July 2017"
+},
+{
+"id": "S20180122",
+"year": 2018,
+"title": "Crescent shareholder letter, January 2018"
+},
+{
+"id": "S20180723",
+"year": 2018,
+"title": "Crescent shareholder letter, July 2018"
+},
+{
+"id": "T20190102",
+"year": 2019,
+"title": "Risk Is Where You're Not Looking"
+},
+{
+"id": "S20190201",
+"year": 2019,
+"title": "Crescent shareholder letter, February 2019"
+},
+{
+"id": "S20190729",
+"year": 2019,
+"title": "Crescent shareholder letter, July 2019"
+},
+{
+"id": "S20200205",
+"year": 2020,
+"title": "Crescent shareholder letter, February 2020"
+},
+{
+"id": "S20200730",
+"year": 2020,
+"title": "Crescent shareholder letter, July 2020"
+},
+{
+"id": "S20210129",
+"year": 2021,
+"title": "Crescent shareholder letter, January 2021"
+},
+{
+"id": "T20210727",
+"year": 2021,
+"title": "Crescent shareholder letter, July 2021"
+},
+{
+"id": "T20220131",
+"year": 2022,
+"title": "Crescent shareholder letter, January 2022"
+},
+{
+"id": "T20220727",
+"year": 2022,
+"title": "Crescent shareholder letter, July 2022"
+},
+{
+"id": "T20230125",
+"year": 2023,
+"title": "Crescent shareholder letter, January 2022"
+},
+{
+"id": "S20230426",
+"year": 2023,
+"title": "Keynote speech, Morningstar Investment Conference"
+},
+{
+"id": "T20230808",
+"year": 2023,
+"title": "Crescent shareholder letter, August 2023"
+},
+{
+"id": "T20231025",
+"year": 2023,
+"title": "Crescent portfolio managers' commentary, October 2023"
+},
+{
+"id": "T20240131",
+"year": 2024,
+"title": "Crescent shareholder letter, January 2024"
+},
+{
+"id": "T20240425",
+"year": 2024,
+"title": "Crescent portfolio managers' commentary, April 2024"
+},
+{
+"id": "T20240725",
+"year": 2024,
+"title": "Crescent portfolio managers' commentary, July 2024"
+},
+{
+"id": "T20241030",
+"year": 2024,
+"title": "Crescent portfolio managers' commentary, October 2024"
+},
+{
+"id": "T20250128",
+"year": 2025,
+"title": "Crescent portfolio managers' commentary, January 2025"
+},
+{
+"id": "T20250423",
+"year": 2025,
+"title": "Crescent portfolio managers' commentary, April 2025"
+},
+{
+"id": "T20250725",
+"year": 2025,
+"title": "Crescent portfolio managers' commentary, July 2025"
+},
+{
+"id": "T20251028",
+"year": 2025,
+"title": "Crescent portfolio managers' commentary, October 2025"
+},
+{
+"id": "T20260129",
+"year": 2026,
+"title": "Crescent portfolio managers' commentary, January 2026"
+},
+{
+"id": "T20260730",
+"year": 2026,
+"title": "Crescent portfolio managers' commentary, July 2026"
+},
+{
+"id": "T20261009",
+"year": 2026,
+"title": "Crescent portfolio managers' commentary, October 2026"
+}
+],
+"years": [
+{
+"year": 2001,
+"memos": [
+{
+"id": "S20010331",
+"title": "Crescent shareholder letter, March 2001",
+"date": "2001-03-31",
+"words": 2010,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000092701601501213/dn30d.txt"
+},
+{
+"id": "S20010930",
+"title": "Crescent shareholder letter, September 2001",
+"date": "2001-09-30",
+"words": 2578,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000092701601503985/dn30d.txt"
+}
+]
+},
+{
+"year": 2002,
+"memos": [
+{
+"id": "S20020331",
+"title": "Crescent shareholder letter, March 2002",
+"date": "2002-03-31",
+"words": 1454,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000092701602003005/dn30d.txt"
+},
+{
+"id": "S20020819",
+"title": "Accounting Issues Hiding in Plain View",
+"date": "2002-08-19",
+"words": 1725,
+"src": "https://fpa.com/wp-content/uploads/accounting_issues_hiding_in_plain_view.pdf"
+},
+{
+"id": "S20021024",
+"title": "Crescent shareholder letter, October 2002",
+"date": "2002-10-24",
+"words": 1309,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000104746902005179/a2094479zn-30d.txt"
+}
+]
+},
+{
+"year": 2003,
+"memos": [
+{
+"id": "S20030421",
+"title": "Crescent shareholder letter, April 2003",
+"date": "2003-04-21",
+"words": 1439,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000104746903019801/a2112046zn-30d.txt"
+},
+{
+"id": "S20031023",
+"title": "Crescent shareholder letter, October 2003",
+"date": "2003-10-23",
+"words": 1989,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000104746903039619/a2123121zn-csrs.txt"
+}
+]
+},
+{
+"year": 2004,
+"memos": [
+{
+"id": "S20040422",
+"title": "Crescent shareholder letter, April 2004",
+"date": "2004-04-22",
+"words": 1569,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000104746904019493/a2137172zn-csr.txt"
+},
+{
+"id": "S20040423",
+"title": "The Case for Cash",
+"date": "2004-04-23",
+"words": 672,
+"src": "https://fpa.com/wp-content/uploads/the_case_for_cash.pdf"
+},
+{
+"id": "S20041025",
+"title": "Crescent shareholder letter, October 2004",
+"date": "2004-10-25",
+"words": 2110,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000104746904036305/a2147002zn-csrs.txt"
+}
+]
+},
+{
+"year": 2005,
+"memos": [
+{
+"id": "S20050421",
+"title": "Crescent shareholder letter, April 2005",
+"date": "2005-04-21",
+"words": 2787,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000104746905015421/a2158297zn-csr.txt"
+},
+{
+"id": "S20051025",
+"title": "Crescent shareholder letter, October 2005",
+"date": "2005-10-25",
+"words": 1575,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465905059754/a05-19595_1ncsrs.htm"
+}
+]
+},
+{
+"year": 2006,
+"memos": [
+{
+"id": "S20060423",
+"title": "Crescent shareholder letter, April 2006",
+"date": "2006-04-23",
+"words": 2477,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465906040483/a06-8305_2ncsr.htm"
+},
+{
+"id": "S20061020",
+"title": "Crescent shareholder letter, October 2006",
+"date": "2006-10-20",
+"words": 2293,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465906080338/a06-21355_1ncsrs.htm"
+}
+]
+},
+{
+"year": 2007,
+"memos": [
+{
+"id": "S20070423",
+"title": "Crescent shareholder letter, April 2007",
+"date": "2007-04-23",
+"words": 2498,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465907044511/a07-9225_2ncsr.htm"
+},
+{
+"id": "S20071014",
+"title": "Crescent shareholder letter, October 2007",
+"date": "2007-10-14",
+"words": 1968,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465907085513/a07-26528_1ncsrs.htm"
+}
+]
+},
+{
+"year": 2008,
+"memos": [
+{
+"id": "S20080427",
+"title": "Crescent shareholder letter, April 2008",
+"date": "2008-04-27",
+"words": 4008,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465908035489/a08-8978_2ncsr.htm"
+},
+{
+"id": "S20080507",
+"title": "The Raw Deal (speech to the Value Investing Congress)",
+"date": "2008-05-07",
+"words": 2747,
+"src": "https://fpa.com/wp-content/uploads/the_raw_deal.pdf"
+},
+{
+"id": "T20080923",
+"title": "The Elephant(s) in the Room",
+"date": "2008-09-23",
+"words": 2295,
+"src": "https://fpa.com/wp-content/uploads/the_elephant_in_the_room.pdf"
+},
+{
+"id": "S20081014",
+"title": "Crescent shareholder letter, October 2008",
+"date": "2008-10-14",
+"words": 5256,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465908072270/a08-23793_1ncsrs.htm"
+}
+]
+},
+{
+"year": 2009,
+"memos": [
+{
+"id": "S20090424",
+"title": "Crescent shareholder letter, April 2009",
+"date": "2009-04-24",
+"words": 5147,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465909035583/a09-9385_4ncsr.htm"
+},
+{
+"id": "S20091020",
+"title": "Crescent shareholder letter, October 2009",
+"date": "2009-10-20",
+"words": 3215,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465909067042/a09-29505_2ncsrs.htm"
+}
+]
+},
+{
+"year": 2010,
+"memos": [
+{
+"id": "S20100423",
+"title": "Crescent shareholder letter, April 2010",
+"date": "2010-04-23",
+"words": 2707,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465910030075/a10-6965_2ncsr.htm"
+},
+{
+"id": "S20101018",
+"title": "Crescent shareholder letter, October 2010",
+"date": "2010-10-18",
+"words": 1037,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465910059929/a10-18660_2ncsrs.htm"
+}
+]
+},
+{
+"year": 2011,
+"memos": [
+{
+"id": "S20110419",
+"title": "Crescent shareholder letter, April 2011",
+"date": "2011-04-19",
+"words": 2969,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465911030789/a11-8114_2ncsr.htm"
+},
+{
+"id": "S20110503",
+"title": "Wait and Hope (speech to the Value Investing Congress)",
+"date": "2011-05-03",
+"words": 5351,
+"src": "https://fpa.com/wp-content/uploads/value_investing_congress_wait_and_hope_5-11_live_v5-6_for_website.pdf"
+},
+{
+"id": "S20111018",
+"title": "Crescent shareholder letter, October 2011",
+"date": "2011-10-18",
+"words": 1396,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465911065959/a11-29468_2ncsrs.htm"
+}
+]
+},
+{
+"year": 2012,
+"memos": [
+{
+"id": "S20120118",
+"title": "Crescent shareholder letter, January 2012",
+"date": "2012-01-18",
+"words": 4866,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465912010791/a12-2780_2ncsr.htm"
+},
+{
+"id": "S20120718",
+"title": "Crescent shareholder letter, July 2012",
+"date": "2012-07-18",
+"words": 4375,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465912058798/a12-15928_2ncsrs.htm"
+},
+{
+"id": "S20121031",
+"title": "Blind Faith",
+"date": "2012-10-31",
+"words": 1385,
+"src": "https://fpa.com/wp-content/uploads/blind-faith-final-10-31-12.pdf"
+}
+]
+},
+{
+"year": 2013,
+"memos": [
+{
+"id": "S20130122",
+"title": "Crescent shareholder letter, January 2013",
+"date": "2013-01-22",
+"words": 5272,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465913012588/a13-1950_2ncsr.htm"
+},
+{
+"id": "S20130720",
+"title": "Crescent shareholder letter, July 2013",
+"date": "2013-07-20",
+"words": 3233,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465913064557/a13-16227_3ncsrs.htm"
+}
+]
+},
+{
+"year": 2014,
+"memos": [
+{
+"id": "S20140122",
+"title": "Crescent shareholder letter, January 2014",
+"date": "2014-01-22",
+"words": 3905,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465914012145/a14-1100_2ncsr.htm"
+},
+{
+"id": "S20140725",
+"title": "Crescent shareholder letter, July 2014",
+"date": "2014-07-25",
+"words": 2536,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465914062663/a14-16560_3ncsrs.htm"
+}
+]
+},
+{
+"year": 2015,
+"memos": [
+{
+"id": "S20150126",
+"title": "Crescent shareholder letter, January 2015",
+"date": "2015-01-26",
+"words": 2549,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465915015886/a15-1029_2ncsr.htm"
+},
+{
+"id": "S20150625",
+"title": "Don't Be Surprised (speech to the CFA Society of Chicago)",
+"date": "2015-06-25",
+"words": 6680,
+"src": "https://fpa.com/wp-content/uploads/cfa-society-of-chicago-june-2015-final1.pdf"
+},
+{
+"id": "S20150714",
+"title": "Crescent shareholder letter, July 2015",
+"date": "2015-07-14",
+"words": 1128,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465915062967/a15-14359_4ncsrs.htm"
+}
+]
+},
+{
+"year": 2016,
+"memos": [
+{
+"id": "S20160120",
+"title": "Crescent shareholder letter, January 2016",
+"date": "2016-01-20",
+"words": 5240,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465916102637/a16-1274_2ncsr.htm"
+},
+{
+"id": "S20160628",
+"title": "Will Brexit spark a much-needed market revaluation?",
+"date": "2016-06-28",
+"words": 1266,
+"src": "https://fpa.com/wp-content/uploads/brexit-special-commentary-6-28-2016_final.pdf"
+},
+{
+"id": "S20160725",
+"title": "Crescent shareholder letter, July 2016",
+"date": "2016-07-25",
+"words": 1863,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465916142197/a16-14778_2ncsrs.htm"
+}
+]
+},
+{
+"year": 2017,
+"memos": [
+{
+"id": "S20170115",
+"title": "Crescent shareholder letter, January 2017",
+"date": "2017-01-15",
+"words": 4147,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465917013987/a17-1908_3ncsr.htm"
+},
+{
+"id": "S20170728",
+"title": "Crescent shareholder letter, July 2017",
+"date": "2017-07-28",
+"words": 2702,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465917055692/a17-16944_3ncsrs.htm"
+}
+]
+},
+{
+"year": 2018,
+"memos": [
+{
+"id": "S20180122",
+"title": "Crescent shareholder letter, January 2018",
+"date": "2018-01-22",
+"words": 4139,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465918014860/a18-3278_3ncsr.htm"
+},
+{
+"id": "S20180723",
+"title": "Crescent shareholder letter, July 2018",
+"date": "2018-07-23",
+"words": 3920,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465918055568/a18-15405_3ncsrs.htm"
+}
+]
+},
+{
+"year": 2019,
+"memos": [
+{
+"id": "T20190102",
+"title": "Risk Is Where You're Not Looking",
+"date": "2019-01-02",
+"words": 5707,
+"src": "https://fpa.com/wp-content/uploads/risk-is-where-youre-not-looking.pdf"
+},
+{
+"id": "S20190201",
+"title": "Crescent shareholder letter, February 2019",
+"date": "2019-02-01",
+"words": 3451,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465919013547/a19-2351_3ncsr.htm"
+},
+{
+"id": "S20190729",
+"title": "Crescent shareholder letter, July 2019",
+"date": "2019-07-29",
+"words": 3726,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465919047890/a19-12666_4ncsrs.htm"
+}
+]
+},
+{
+"year": 2020,
+"memos": [
+{
+"id": "S20200205",
+"title": "Crescent shareholder letter, February 2020",
+"date": "2020-02-05",
+"words": 5395,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465920031262/a20-5545_5ncsr.htm"
+},
+{
+"id": "S20200730",
+"title": "Crescent shareholder letter, July 2020",
+"date": "2020-07-30",
+"words": 3632,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465920102506/tm2024140-1_ncsrs.htm"
+}
+]
+},
+{
+"year": 2021,
+"memos": [
+{
+"id": "S20210129",
+"title": "Crescent shareholder letter, January 2021",
+"date": "2021-01-29",
+"words": 4056,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465921033730/tm213679d1_ncsr.htm"
+},
+{
+"id": "T20210727",
+"title": "Crescent shareholder letter, July 2021",
+"date": "2021-07-27",
+"words": 3562,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465921114507/tm2123032d1_ncsrs.htm"
+}
+]
+},
+{
+"year": 2022,
+"memos": [
+{
+"id": "T20220131",
+"title": "Crescent shareholder letter, January 2022",
+"date": "2022-01-31",
+"words": 2936,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465922032369/tm222459d1_ncsr.htm"
+},
+{
+"id": "T20220727",
+"title": "Crescent shareholder letter, July 2022",
+"date": "2022-07-27",
+"words": 3175,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465922098167/tm2221931d1_ncsrs.htm"
+}
+]
+},
+{
+"year": 2023,
+"memos": [
+{
+"id": "T20230125",
+"title": "Crescent shareholder letter, January 2022",
+"date": "2023-01-25",
+"words": 2846,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465923030705/tm232459d1_ncsr.htm"
+},
+{
+"id": "S20230426",
+"title": "Keynote speech, Morningstar Investment Conference",
+"date": "2023-04-26",
+"words": 4612,
+"src": "https://fpa.com/wp-content/uploads/Steven-Romick-Morningstar-Keynote-Speech-2023-04-vFINAL.pdf"
+},
+{
+"id": "T20230808",
+"title": "Crescent shareholder letter, August 2023",
+"date": "2023-08-08",
+"words": 1971,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465923099256/tm2322545d1_ncsrs.htm"
+},
+{
+"id": "T20231025",
+"title": "Crescent portfolio managers' commentary, October 2023",
+"date": "2023-10-25",
+"words": 697,
+"src": "https://fpa.com/wp-content/uploads/fpa-crescent-fund-commentary-2023-09.pdf"
+}
+]
+},
+{
+"year": 2024,
+"memos": [
+{
+"id": "T20240131",
+"title": "Crescent shareholder letter, January 2024",
+"date": "2024-01-31",
+"words": 1557,
+"src": "https://www.sec.gov/Archives/edgar/data/924727/000110465924032250/tm242306d1_ncsr.htm"
+},
+{
+"id": "T20240425",
+"title": "Crescent portfolio managers' commentary, April 2024",
+"date": "2024-04-25",
+"words": 956,
+"src": "https://fpa.com/wp-content/uploads/fpa-crescent-fund-commentary-2024-03.pdf"
+},
+{
+"id": "T20240725",
+"title": "Crescent portfolio managers' commentary, July 2024",
+"date": "2024-07-25",
+"words": 2841,
+"src": "https://fpa.com/wp-content/uploads/fpa-crescent-fund-commentary-2024-06.pdf"
+},
+{
+"id": "T20241030",
+"title": "Crescent portfolio managers' commentary, October 2024",
+"date": "2024-10-30",
+"words": 753,
+"src": "https://fpa.com/wp-content/uploads/fpa-crescent-fund-commentary-2024-09.pdf"
+}
+]
+},
+{
+"year": 2025,
+"memos": [
+{
+"id": "T20250128",
+"title": "Crescent portfolio managers' commentary, January 2025",
+"date": "2025-01-28",
+"words": 2836,
+"src": "https://fpa.com/wp-content/uploads/fpa-crescent-fund-commentary-2024-12-6.pdf"
+},
+{
+"id": "T20250423",
+"title": "Crescent portfolio managers' commentary, April 2025",
+"date": "2025-04-23",
+"words": 744,
+"src": "https://fpa.com/wp-content/uploads/fpa-crescent-fund-commentary-2025-03.pdf"
+},
+{
+"id": "T20250725",
+"title": "Crescent portfolio managers' commentary, July 2025",
+"date": "2025-07-25",
+"words": 1875,
+"src": "https://fpa.com/wp-content/uploads/fpa-crescent-fund-commentary-2025-06.pdf"
+},
+{
+"id": "T20251028",
+"title": "Crescent portfolio managers' commentary, October 2025",
+"date": "2025-10-28",
+"words": 1580,
+"src": "https://fpa.com/wp-content/uploads/FPA-Crescent-Fund-Commentary-2025-09-1.pdf"
+}
+]
+},
+{
+"year": 2026,
+"memos": [
+{
+"id": "T20260129",
+"title": "Crescent portfolio managers' commentary, January 2026",
+"date": "2026-01-29",
+"words": 2571,
+"src": "https://fpa.com/wp-content/uploads/FPA-Crescent-Fund-Commentary-2025-12.pdf"
+},
+{
+"id": "T20260730",
+"title": "Crescent portfolio managers' commentary, July 2026",
+"date": "2026-07-30",
+"words": 3372,
+"src": "https://fpa.com/wp-content/uploads/FPA-Crescent-Fund-Commentary-2026-06.pdf"
+},
+{
+"id": "T20261009",
+"title": "Crescent portfolio managers' commentary, October 2026",
+"date": "2026-10-09",
+"words": 318,
+"src": "https://fpa.com/wp-content/uploads/FPA-Crescent-Fund-Commentary-2026-09.pdf"
+}
+]
+}
+],
+"totals": {
+"letters": 68,
+"words": 190956,
+"first": 2001,
+"last": 2026
+},
+"themes": [
+{
+"id": "debt",
+"family": "money",
+"label": "Debt and deficits",
+"say": "Government, household and corporate debt run through the letters.",
+"quotes": [
+{
+"letter": "S20090424",
+"text": "This answer, however, seems to have been overwhelmed by the Fed's response of papering over the problem by printing money to fill the gaps left by the frozen debt markets."
+}
+],
+"n": 39,
+"mentions": 377,
+"bits": "10001111001100111111111011011110110101000011111111000110110000010000",
+"era": [
+[
+5,
+10
+],
+[
+8,
+10
+],
+[
+8,
+10
+],
+[
+5,
+10
+],
+[
+7,
+9
+],
+[
+6,
+19
+]
+]
+},
+{
+"id": "banks",
+"family": "biz",
+"label": "Banks and finance",
+"say": "Banks and lenders are examined for what they might hide.",
+"quotes": [
+{
+"letter": "S20020819",
+"text": "Meanwhile, some banks may be incorrectly perceived as bulwarks of strength."
+},
+{
+"letter": "S20080427",
+"text": "We have moved from a commercial bank centered, highly regulated financial system, to an enormously more complicated and highly engineered system."
+},
+{
+"letter": "S20170115",
+"text": "Going back to the Fund's inception, we have had an on/off affair with lenders (e.g., banks and thrifts)."
+}
+],
+"n": 36,
+"mentions": 305,
+"bits": "00010001001110111111111001011011110101011110111110011011000000000000",
+"era": [
+[
+2,
+10
+],
+[
+9,
+10
+],
+[
+6,
+10
+],
+[
+7,
+10
+],
+[
+8,
+9
+],
+[
+4,
+19
+]
+]
+},
+{
+"id": "credit",
+"family": "money",
+"label": "Credit and high-yield bonds",
+"say": "The fund holds bonds as well as stocks, and the letters often explain why credit looks attractive or not.",
+"quotes": [
+{
+"letter": "S20010331",
+"text": "We continue to believe that having an investment in high-yield and convertible bonds is an excellent way to provide good rates of return without perfect correlation to the stock market indices."
+},
+{
+"letter": "S20040422",
+"text": "As high-yield bond prices have rallied in the last year and a half, we have gradually reduced our exposure to where it sits at just 8.4% today."
+},
+{
+"letter": "S20200205",
+"text": "The investment grade, or IG, bond market today has the lowest yield and lowest credit quality in its history."
+}
+],
+"n": 35,
+"mentions": 342,
+"bits": "01011111000100011001111000011011011001001111111111011110000001000000",
+"era": [
+[
+6,
+10
+],
+[
+4,
+10
+],
+[
+5,
+10
+],
+[
+5,
+10
+],
+[
+9,
+9
+],
+[
+6,
+19
+]
+]
+},
+{
+"id": "rates",
+"family": "money",
+"label": "Interest rates",
+"say": "He watches what interest rates do to what assets are worth.",
+"quotes": [
+{
+"letter": "S20010930",
+"text": "Some have argued that the stock market is either inexpensive today or fairly priced, given that interest rates are so low."
+},
+{
+"letter": "S20130122",
+"text": "However, we've shared our skepticism as to the sustainability of low interest rates, and we believe earnings growth will be anemic when compared to the past."
+},
+{
+"letter": "S20160120",
+"text": "The universal policy response has been to both print money and drop interest rates to all-time lows."
+}
+],
+"n": 34,
+"mentions": 176,
+"bits": "00010010001010011011101001011111111101001110101111001111010000000000",
+"era": [
+[
+2,
+10
+],
+[
+6,
+10
+],
+[
+6,
+10
+],
+[
+7,
+10
+],
+[
+7,
+9
+],
+[
+6,
+19
+]
+]
+},
+{
+"id": "pe",
+"family": "value",
+"label": "Earnings multiples",
+"say": "The price-to-earnings ratio is a constant reference point, for single companies and for the whole market.",
+"quotes": [
+{
+"letter": "S20010331",
+"text": "We believe that the earnings denominator of the P/E ratio may be overstated due to employee stock options and aggressive accounting."
+},
+{
+"letter": "S20160725",
+"text": "We don't know what the future has in store but we take some additional comfort in the fact that our portfolio trades at a sizeable discount to the market on both a P/E and a Price/Book basis."
+}
+],
+"n": 29,
+"mentions": 166,
+"bits": "11000110000010010001001111010011011101010101001111000100000101010000",
+"era": [
+[
+4,
+10
+],
+[
+3,
+10
+],
+[
+5,
+10
+],
+[
+7,
+10
+],
+[
+5,
+9
+],
+[
+5,
+19
+]
+]
+},
+{
+"id": "cheap",
+"family": "value",
+"label": "Buy at a discount",
+"say": "He wants to pay much less than a business is worth. When nothing is cheap, he says so.",
+"quotes": [
+{
+"letter": "S20010331",
+"text": "We wish to own what is inexpensive today, not what might be so years from now."
+},
+{
+"letter": "S20100423",
+"text": "Stocks and corporate debt are not cheap enough in the face of a future that does not seem to have priced in uncertainty."
+},
+{
+"letter": "S20170728",
+"text": "Other parts of the world are less expensive - not to be confused with inexpensive."
+}
+],
+"n": 28,
+"mentions": 113,
+"bits": "10001110010000000001101001011010100001111111011101101010000000000100",
+"era": [
+[
+5,
+10
+],
+[
+1,
+10
+],
+[
+5,
+10
+],
+[
+5,
+10
+],
+[
+7,
+9
+],
+[
+5,
+19
+]
+]
+},
+{
+"id": "fed",
+"family": "money",
+"label": "The Federal Reserve",
+"say": "The Fed and other central banks are a steady subject, mostly in how their policy shapes prices.",
+"quotes": [
+{
+"letter": "S20090424",
+"text": "The resulting impaired balance sheets render a central bank's efforts to stimulate a flagging economy impotent."
+},
+{
+"letter": "S20140725",
+"text": "The Federal Reserve continues to keep interest rates low and to quantitatively ease albeit with some negligible tapering."
+}
+],
+"n": 28,
+"mentions": 200,
+"bits": "00000000001000011110111000111111111101011001101111000100000000000000",
+"era": [
+[
+0,
+10
+],
+[
+5,
+10
+],
+[
+7,
+10
+],
+[
+8,
+10
+],
+[
+6,
+9
+],
+[
+2,
+19
+]
+]
+},
+{
+"id": "mgmt",
+"family": "biz",
+"label": "Management and capital allocation",
+"say": "He judges how those running a business use its money.",
+"quotes": [
+{
+"letter": "S20080427",
+"text": "That hardly seems fair since the majority of the benefit of the excessive risk taking on behalf of these financial institutions accrued to the management teams."
+}
+],
+"n": 28,
+"mentions": 118,
+"bits": "00101000000010001000111111011011111100001011010000001011000110001000",
+"era": [
+[
+2,
+10
+],
+[
+2,
+10
+],
+[
+8,
+10
+],
+[
+6,
+10
+],
+[
+4,
+9
+],
+[
+6,
+19
+]
+]
+},
+{
+"id": "inflation",
+"family": "money",
+"label": "Inflation",
+"say": "Inflation comes up in nearly every period, from worry to hindsight.",
+"quotes": [
+{
+"letter": "S20120118",
+"text": "Continued monetary easing could (and will) lead to a substantial monetary overhang that could, if the public loses trust in money, lead to an inflationary bubble."
+},
+{
+"letter": "S20120718",
+"text": "Given all of these different risks, questionable accounting, and inappropriate policy measures, many of which are conflicting, we have struggled with whether we will have inflation or deflation."
+}
+],
+"n": 27,
+"mentions": 148,
+"bits": "00101110011000000101111001011001110001000001101100011110000000000010",
+"era": [
+[
+5,
+10
+],
+[
+3,
+10
+],
+[
+6,
+10
+],
+[
+4,
+10
+],
+[
+4,
+9
+],
+[
+5,
+19
+]
+]
+},
+{
+"id": "expensive",
+"family": "value",
+"label": "Markets that cost too much",
+"say": "A large share of the letters explain why he finds prices too high to commit more money.",
+"quotes": [
+{
+"letter": "S20010331",
+"text": "We are thankful that the ridiculous technology company valuations have been left behind; however, valuations today remain relatively expensive when compared to historic norms."
+},
+{
+"letter": "S20120718",
+"text": "We find stocks neither particularly cheap, nor unusually expensive, so we sit in purgatory - waiting."
+},
+{
+"letter": "S20160725",
+"text": "We used to own many of these companies but they became too expensive and we sold them in order to purchase less expensive businesses."
+}
+],
+"n": 26,
+"mentions": 106,
+"bits": "10100010010000000001000010011010011101011101000111011000001101000010",
+"era": [
+[
+4,
+10
+],
+[
+1,
+10
+],
+[
+3,
+10
+],
+[
+6,
+10
+],
+[
+5,
+9
+],
+[
+7,
+19
+]
+]
+},
+{
+"id": "downside",
+"family": "risk",
+"label": "Looking at the downside first",
+"say": "Each idea is tested first by asking what it could lose.",
+"quotes": [
+{
+"letter": "S20080507",
+"text": "Our cash hoard has not grown because of our top down point of view, but due to our inability to find comfort in the upside versus the downside for the individual investments we analyze."
+},
+{
+"letter": "S20160725",
+"text": "It still sets up for an attractive risk/reward, i.e., the upside potential is greater than the downside risk in our view."
+}
+],
+"n": 26,
+"mentions": 91,
+"bits": "11100100001001001101101000000000010111111110011100000010000001010000",
+"era": [
+[
+4,
+10
+],
+[
+5,
+10
+],
+[
+2,
+10
+],
+[
+6,
+10
+],
+[
+6,
+9
+],
+[
+3,
+19
+]
+]
+},
+{
+"id": "energy",
+"family": "biz",
+"label": "Oil and energy",
+"say": "Energy companies are a recurring place where he finds value.",
+"quotes": [
+{
+"letter": "S20070423",
+"text": "The business of energy production is one of declining supply and increasing demand."
+},
+{
+"letter": "S20090424",
+"text": "We continue to find the shares of the various energy companies particularly attractive."
+}
+],
+"n": 26,
+"mentions": 222,
+"bits": "11101011011111110101101000001011011001000000010001001000000000000000",
+"era": [
+[
+7,
+10
+],
+[
+8,
+10
+],
+[
+3,
+10
+],
+[
+5,
+10
+],
+[
+1,
+9
+],
+[
+2,
+19
+]
+]
+},
+{
+"id": "tech",
+"family": "biz",
+"label": "Technology and the internet",
+"say": "From the dot-com years to artificial intelligence, he returns to technology and the prices paid for it.",
+"quotes": [
+{
+"letter": "S20010331",
+"text": "Believe it or not, we would like to see more investor capitulation in technology land."
+}
+],
+"n": 24,
+"mentions": 148,
+"bits": "11100010010001000001000100011011000101000110010001000001010100001110",
+"era": [
+[
+5,
+10
+],
+[
+2,
+10
+],
+[
+3,
+10
+],
+[
+4,
+10
+],
+[
+3,
+9
+],
+[
+7,
+19
+]
+]
+},
+{
+"id": "complacent",
+"family": "wait",
+"label": "Complacency and euphoria",
+"say": "He warns when optimism looks too high and risk is being ignored.",
+"quotes": [
+{
+"letter": "S20180723",
+"text": "Stocks are no bargain anywhere, but complacency seems to be most everywhere - a potentially combustible combination."
+}
+],
+"n": 23,
+"mentions": 77,
+"bits": "00000100001010000101010001010100100101000011101001000010000101010110",
+"era": [
+[
+1,
+10
+],
+[
+4,
+10
+],
+[
+4,
+10
+],
+[
+3,
+10
+],
+[
+4,
+9
+],
+[
+7,
+19
+]
+]
+},
+{
+"id": "benchmark",
+"family": "biz",
+"label": "Benchmarks and indexes",
+"say": "He explains why the fund should not be judged against a single stock index.",
+"quotes": [
+{
+"letter": "S20170115",
+"text": "We don't suggest that passive management is bad and that active management is good."
+},
+{
+"letter": "S20170115",
+"text": "In our view, these investors exchange the higher fees of actively-managed funds for an illusory peace of mind associated with passive investing."
+}
+],
+"n": 21,
+"mentions": 98,
+"bits": "00000000000000001000000000000000001111001011110110110110000101010110",
+"era": [
+[
+0,
+10
+],
+[
+1,
+10
+],
+[
+0,
+10
+],
+[
+4,
+10
+],
+[
+7,
+9
+],
+[
+9,
+19
+]
+]
+},
+{
+"id": "patience",
+"family": "wait",
+"label": "Patience",
+"say": "He is willing to wait, sometimes for years, until prices are right.",
+"quotes": [
+{
+"letter": "S20031023",
+"text": "Now, with few seeds and infertile soil, we patiently await the next opportunity."
+},
+{
+"letter": "S20070423",
+"text": "The virtue of patience is that we will wait and act, rather than react."
+},
+{
+"letter": "S20150625",
+"text": "Since we haven't yet learned to bend time, we must patiently wait for opportunities."
+},
+{
+"letter": "S20090424",
+"text": "We look forward to committing risk capital as we patiently await slow, fat pitches in our strike zone."
+}
+],
+"n": 20,
+"mentions": 67,
+"bits": "00100011110000100000111011000001101101000101100000100000000000000000",
+"era": [
+[
+5,
+10
+],
+[
+1,
+10
+],
+[
+5,
+10
+],
+[
+5,
+10
+],
+[
+3,
+9
+],
+[
+1,
+19
+]
+]
+},
+{
+"id": "unknown",
+"family": "know",
+"label": "Uncertainty",
+"say": "Much of what matters cannot be known in advance.",
+"quotes": [
+{
+"letter": "S20140122",
+"text": "We don't know what the precise earnings growth will be for any company, although our research leaves us with a reasonable range in a base case."
+},
+{
+"letter": "S20150625",
+"text": "We don't know when our projected value might be realized and we wouldn't be surprised if it all doesn't go according to plan."
+},
+{
+"letter": "S20190729",
+"text": "A decade ago we didn't know what the markets, interest rates and the economy would look like today."
+}
+],
+"n": 19,
+"mentions": 78,
+"bits": "01000000000000001001000001011000110101111010000010100001000000100010",
+"era": [
+[
+1,
+10
+],
+[
+2,
+10
+],
+[
+3,
+10
+],
+[
+6,
+10
+],
+[
+3,
+9
+],
+[
+4,
+19
+]
+]
+},
+{
+"id": "leverage",
+"family": "risk",
+"label": "Borrowed money",
+"say": "He distrusts borrowed money in companies, banks and households.",
+"quotes": [
+{
+"letter": "S20020819",
+"text": "That might not seem like much but banks are highly leveraged entities with equity typically supporting assets that are twelve times greater."
+}
+],
+"n": 18,
+"mentions": 100,
+"bits": "00010000001001011111000000010010000101010000101100000000000000011000",
+"era": [
+[
+1,
+10
+],
+[
+7,
+10
+],
+[
+1,
+10
+],
+[
+4,
+10
+],
+[
+3,
+9
+],
+[
+2,
+19
+]
+]
+},
+{
+"id": "surprise",
+"family": "know",
+"label": "Not being surprised",
+"say": "A favorite phrase is that he would not be surprised if something happened. He plans for outcomes instead of betting on one.",
+"quotes": [
+{
+"letter": "S20081014",
+"text": "That we were not surprised by what's transpired might make it easier for us to have this perspective."
+},
+{
+"letter": "S20150625",
+"text": "I don't know how or when it ends but we wouldn't be surprised if there are some tears."
+},
+{
+"letter": "S20150625",
+"text": "But also don't be surprised that the United States prospers over time (but not without the aforementioned volatility)."
+}
+],
+"n": 18,
+"mentions": 81,
+"bits": "00000000010000001111100000000000111100100101101001001001000000000000",
+"era": [
+[
+1,
+10
+],
+[
+4,
+10
+],
+[
+1,
+10
+],
+[
+5,
+10
+],
+[
+4,
+9
+],
+[
+3,
+19
+]
+]
+},
+{
+"id": "europe",
+"family": "world",
+"label": "Europe",
+"say": "Euro-zone debt and the European economy come up in several periods.",
+"quotes": [
+{
+"letter": "S20120718",
+"text": "The European Union isn't much better, having seriously misjudged the depth of its financial crisis."
+}
+],
+"n": 18,
+"mentions": 108,
+"bits": "00000000000000000100000000111010100101111111101110000000000000000000",
+"era": [
+[
+0,
+10
+],
+[
+1,
+10
+],
+[
+3,
+10
+],
+[
+6,
+10
+],
+[
+8,
+9
+],
+[
+0,
+19
+]
+]
+},
+{
+"id": "cycle",
+"family": "biz",
+"label": "Full market cycles",
+"say": "He says results should be judged across a whole up-and-down cycle.",
+"quotes": [
+{
+"letter": "S20150714",
+"text": "Since the Fund began, our focus has been to seek long-term performance over a market cycle rather than short-term results."
+},
+{
+"letter": "S20150126",
+"text": "Nevertheless, we take comfort in knowing our process is strong and that over a full-market cycle, we will prevail as we have in preceding cycles."
+}
+],
+"n": 17,
+"mentions": 98,
+"bits": "00001010000000000000100000000000001111001111011100001110000000000000",
+"era": [
+[
+2,
+10
+],
+[
+0,
+10
+],
+[
+1,
+10
+],
+[
+4,
+10
+],
+[
+7,
+9
+],
+[
+3,
+19
+]
+]
+},
+{
+"id": "quality",
+"family": "value",
+"label": "Good, growing businesses",
+"say": "He looks for sound businesses with strong finances, bought at a low price.",
+"quotes": [
+{
+"letter": "S20010331",
+"text": "We do not look for what is being sold but what good, growing business we may instead purchase at a discount."
+},
+{
+"letter": "S20190201",
+"text": "Shares in a good, growing business purchased at a reasonable price should perform well over time."
+}
+],
+"n": 16,
+"mentions": 55,
+"bits": "11000000000000000000000011000010010100001000010011001010000101000010",
+"era": [
+[
+2,
+10
+],
+[
+0,
+10
+],
+[
+2,
+10
+],
+[
+3,
+10
+],
+[
+3,
+9
+],
+[
+6,
+19
+]
+]
+},
+{
+"id": "mos",
+"family": "value",
+"label": "Margin of safety",
+"say": "The gap between price and worth is the cushion against being wrong.",
+"quotes": [
+{
+"letter": "S20170115",
+"text": "Anxiety creates selling pressure and lower prices, which allows us to invest with a margin of safety."
+},
+{
+"letter": "S20180723",
+"text": "Buying growing businesses with an adequate margin of safety is just as much a value investment as buying, say, a financial firm at a discount to tangible book value or a holding company at a discount to readily ascertainable net asset value."
+},
+{
+"letter": "S20190201",
+"text": "To put more capital to work, we require a larger margin of safety than what the market currently offers."
+}
+],
+"n": 15,
+"mentions": 59,
+"bits": "01000000000000100001000000010011000100011011010010001010000000000000",
+"era": [
+[
+1,
+10
+],
+[
+2,
+10
+],
+[
+1,
+10
+],
+[
+4,
+10
+],
+[
+5,
+9
+],
+[
+2,
+19
+]
+]
+},
+{
+"id": "cash",
+"family": "wait",
+"label": "Holding cash",
+"say": "When he finds little to buy, cash builds up. He treats that as a result of discipline and not as a call on the market.",
+"quotes": [
+{
+"letter": "S20020331",
+"text": "Cash is not a macro decision, but rather a by-product of fewer investments that meet our required hurdles, i.e., good, growing businesses, run by effective, shareholder-friendly management teams, trading at low absolute (not relative) valuations."
+},
+{
+"letter": "S20031023",
+"text": "Holding cash penalizes performance if the stock market does well; conversely, it benefits returns if the stock market declines."
+},
+{
+"letter": "S20041025",
+"text": "We remain with a large cash cushion as we await the inevitable, but not necessarily timely, opportunities."
+},
+{
+"letter": "S20050421",
+"text": "As we have stated previously, we do not hold cash as a market-timing decision."
+}
+],
+"n": 15,
+"mentions": 52,
+"bits": "00000110011000000101101010000000100000101001000000100010000000000000",
+"era": [
+[
+3,
+10
+],
+[
+3,
+10
+],
+[
+3,
+10
+],
+[
+2,
+10
+],
+[
+2,
+9
+],
+[
+2,
+19
+]
+]
+},
+{
+"id": "crisis",
+"family": "world",
+"label": "The financial crisis",
+"say": "The 2007 to 2009 crisis, and the warnings before it.",
+"quotes": [
+{
+"letter": "S20081014",
+"text": "Readers of our past commentaries should not be surprised that a once-in-a-generation financial crisis is upon us."
+}
+],
+"n": 14,
+"mentions": 93,
+"bits": "00000000000000101101110001001001000000010000100000001011000000000000",
+"era": [
+[
+0,
+10
+],
+[
+4,
+10
+],
+[
+4,
+10
+],
+[
+2,
+10
+],
+[
+1,
+9
+],
+[
+3,
+19
+]
+]
+},
+{
+"id": "permloss",
+"family": "risk",
+"label": "Permanent loss of capital",
+"say": "The risk he names most is losing money for good, not prices moving around.",
+"quotes": [
+{
+"letter": "S20150126",
+"text": "Rather than letting the market and its price fluctuations drive us, we steer a process that will hopefully allow equity-like rates of return over time while avoiding permanent impairments of capital."
+},
+{
+"letter": "S20160628",
+"text": "It's our job to structure a portfolio that will do well over time but that seeks to avoid a permanent impairment of capital."
+},
+{
+"letter": "S20130122",
+"text": "Worrywarts by nature, we continue to seek to deliver equity returns while trying to avoid permanent losses of capital."
+}
+],
+"n": 13,
+"mentions": 56,
+"bits": "10000000000001000001100000000010000100001011000011110000000000000000",
+"era": [
+[
+1,
+10
+],
+[
+2,
+10
+],
+[
+1,
+10
+],
+[
+2,
+10
+],
+[
+4,
+9
+],
+[
+3,
+19
+]
+]
+},
+{
+"id": "lessrisk",
+"family": "risk",
+"label": "Stock-like returns with less risk",
+"say": "The fund's stated aim, repeated in many letters, is returns like stocks with less risk than stocks.",
+"quotes": [
+{
+"letter": "S20020331",
+"text": "We endeavor to continue providing equity rates of return with less risk than the stock market."
+},
+{
+"letter": "S20040422",
+"text": "You can trust that we will always operate within our circle of competence as we work to continue to provide attractive investment returns with less risk than the stock market."
+}
+],
+"n": 13,
+"mentions": 49,
+"bits": "01000001000000000000000000000000000000001000010100111111000001000010",
+"era": [
+[
+2,
+10
+],
+[
+0,
+10
+],
+[
+0,
+10
+],
+[
+0,
+10
+],
+[
+3,
+9
+],
+[
+8,
+19
+]
+]
+},
+{
+"id": "buffett",
+"family": "person",
+"label": "Who he cites",
+"say": "The investors he names, and what he borrows from them.",
+"quotes": [
+{
+"letter": "S20020331",
+"text": "Warren Buffett recently lowered the pension earnings assumptions for his portfolio of companies to 6.5%."
+},
+{
+"letter": "S20031023",
+"text": "Warren Buffett is sitting with $24 billion in cash earning just 1%."
+},
+{
+"letter": "S20140725",
+"text": "Patient investors have created more than one great family fortune over time and over diverse industries by disregarding present performance in an effort to create wealth at some point in the future; e.g., Buffett, Crown, Tisch, Koch, Frère and Pritzker, just to name a few."
+}
+],
+"n": 12,
+"mentions": 47,
+"bits": "00000011100000000011000000000010010000001011000000100010000000000000",
+"era": [
+[
+3,
+10
+],
+[
+2,
+10
+],
+[
+0,
+10
+],
+[
+2,
+10
+],
+[
+3,
+9
+],
+[
+2,
+19
+]
+]
+},
+{
+"id": "team",
+"family": "person",
+"label": "Partners and colleagues",
+"say": "The people he works beside.",
+"quotes": [
+{
+"letter": "S20160120",
+"text": "Members of our team have spent a tremendous amount of time since last summer analyzing distressed debt opportunities across the energy complex but we have failed to find a level of comfort to take any significant position."
+},
+{
+"letter": "S20091020",
+"text": "Your portfolio has performed well despite its conservative posture, thanks to our team's strong security selection, particularly in high yield and distressed credits with particular appreciation for the stalwart efforts of our associates Brian Selmo and John Peetz."
+}
+],
+"n": 12,
+"mentions": 38,
+"bits": "00000000000000000100110100001001010011001010000000000010000000000000",
+"era": [
+[
+0,
+10
+],
+[
+1,
+10
+],
+[
+4,
+10
+],
+[
+4,
+10
+],
+[
+2,
+9
+],
+[
+1,
+19
+]
+]
+},
+{
+"id": "hedge",
+"family": "risk",
+"label": "Hedges and short positions",
+"say": "Short positions and hedges are tools to soften losses when markets fall.",
+"quotes": [
+{
+"letter": "S20010331",
+"text": "Selling short allows an investor to sell shares that they do not own with the hopeful expectation that they will be able to replace them with the same number of lower-priced shares at a future date."
+},
+{
+"letter": "S20010930",
+"text": "We have made more liberal use of shorting stocks to help dampen volatility and provide some (only some) downside protection."
+}
+],
+"n": 11,
+"mentions": 54,
+"bits": "11100010001100000101100011000000000000000000000000000000000000000000",
+"era": [
+[
+4,
+10
+],
+[
+4,
+10
+],
+[
+3,
+10
+],
+[
+0,
+10
+],
+[
+0,
+9
+],
+[
+0,
+19
+]
+]
+},
+{
+"id": "contrarian",
+"family": "wait",
+"label": "Going against the crowd",
+"say": "He buys what is out of favor and is wary of what everyone likes.",
+"quotes": [
+{
+"letter": "S20130720",
+"text": "There may be valid reasons that justify why a company is out of favor, but we work to establish that it is either ephemeral or already accounted for in the price."
+},
+{
+"letter": "S20170115",
+"text": "Owning the unloved can be trying at times as these companies may be suffering from general economic weakness, industry malaise or internal missteps."
+},
+{
+"letter": "S20140725",
+"text": "Thanks to a constant philosophy and clear process, we believe we are well-positioned to execute on our Contrarian Value Strategy."
+}
+],
+"n": 11,
+"mentions": 40,
+"bits": "00000001100000000000000100000011010100001010000010001000000000000000",
+"era": [
+[
+2,
+10
+],
+[
+0,
+10
+],
+[
+1,
+10
+],
+[
+4,
+10
+],
+[
+3,
+9
+],
+[
+1,
+19
+]
+]
+},
+{
+"id": "forecast",
+"family": "know",
+"label": "Forecasts",
+"say": "He says he cannot predict, and that those who claim to are often wrong.",
+"quotes": [
+{
+"letter": "S20021024",
+"text": "We can neither predict market bottoms nor, for that matter, individual stock bottoms."
+},
+{
+"letter": "S20130122",
+"text": "We know that we can't determine the outcome, let alone predict the timing."
+},
+{
+"letter": "S20150625",
+"text": "Predicting seven of the last three recessions made me realize that I wasn't very good at it."
+},
+{
+"letter": "S20180122",
+"text": "When we model a company's potential outcomes, we do not try to predict earnings this year or next, let alone this quarter."
+}
+],
+"n": 10,
+"mentions": 41,
+"bits": "00000000000000000000010000000100100100000000001011001101000000000000",
+"era": [
+[
+0,
+10
+],
+[
+0,
+10
+],
+[
+2,
+10
+],
+[
+2,
+10
+],
+[
+2,
+9
+],
+[
+4,
+19
+]
+]
+},
+{
+"id": "buyback",
+"family": "biz",
+"label": "Share buybacks",
+"say": "Whether a company uses its cash well, including to buy back its shares.",
+"quotes": [
+{
+"letter": "S20180122",
+"text": "Mergers and leveraged buyouts have reduced the number of public companies and public companies have been active repurchasers of their own shares."
+}
+],
+"n": 10,
+"mentions": 31,
+"bits": "00001000000010000000000000000000000001001000110000001001000101000000",
+"era": [
+[
+1,
+10
+],
+[
+1,
+10
+],
+[
+0,
+10
+],
+[
+1,
+10
+],
+[
+3,
+9
+],
+[
+4,
+19
+]
+]
+},
+{
+"id": "fcf",
+"family": "value",
+"label": "Free cash flow",
+"say": "He looks at the cash a company really produces after it pays for what it needs.",
+"quotes": [
+{
+"letter": "S20081014",
+"text": "We're looking for the others - the ones with less financial leverage, less exposure to the consumer, better pricing power, strong free cash flow and the ability to use that cash wisely."
+}
+],
+"n": 9,
+"mentions": 30,
+"bits": "00000000000011000000000000010000100100000001010000001000000000001000",
+"era": [
+[
+0,
+10
+],
+[
+2,
+10
+],
+[
+1,
+10
+],
+[
+2,
+10
+],
+[
+2,
+9
+],
+[
+2,
+19
+]
+]
+},
+{
+"id": "stewards",
+"family": "person",
+"label": "Stewardship and trust",
+"say": "He says often that he invests his own money next to clients' and thanks them for trust.",
+"quotes": [
+{
+"letter": "S20031023",
+"text": "We are pleased but not complacent with our role as stewards of your capital."
+},
+{
+"letter": "S20051025",
+"text": "As fate decrees, we will make mistakes despite our best efforts, but we will continue to try to keep them to a minimum as we strive to keep your trust as stewards of your capital."
+},
+{
+"letter": "S20081014",
+"text": "We invest alongside of you and although we'd be disingenuous to say that we weren't concerned about the short term, it does not impact our long-term sense of comfort that we will be able to provide solid rates of return."
+}
+],
+"n": 9,
+"mentions": 40,
+"bits": "01000000001100001000000000000101000010000000000000000100000000000100",
+"era": [
+[
+1,
+10
+],
+[
+3,
+10
+],
+[
+1,
+10
+],
+[
+2,
+10
+],
+[
+0,
+9
+],
+[
+2,
+19
+]
+]
+},
+{
+"id": "china",
+"family": "world",
+"label": "China",
+"say": "China is discussed as a market, a lender and a risk.",
+"quotes": [
+{
+"letter": "S20050421",
+"text": "The prospects for China over the next century appear phenomenal but that speaks little of the odds for investment success."
+},
+{
+"letter": "S20120118",
+"text": "But at the end of the day, China is the world's largest creditor nation, with $3.2 trillion in foreign exchange reserves."
+},
+{
+"letter": "S20120718",
+"text": "China has its share of challenges as well, including their own housing bubble and unsustainable infrastructure spending."
+}
+],
+"n": 8,
+"mentions": 43,
+"bits": "00000000001000000000100001111000000101000000000000000000000000000000",
+"era": [
+[
+0,
+10
+],
+[
+1,
+10
+],
+[
+5,
+10
+],
+[
+2,
+10
+],
+[
+0,
+9
+],
+[
+0,
+19
+]
+]
+},
+{
+"id": "intrinsic",
+"family": "value",
+"label": "What a business is worth",
+"say": "Price is weighed against a view of what the business is really worth, not against what the market will pay next week.",
+"quotes": [
+{
+"letter": "S20070423",
+"text": "We try not to pay more than 65% of a company's intrinsic value, depending on the quality of the business."
+},
+{
+"letter": "S20081014",
+"text": "Ideally, we like to buy when their sellers are under duress, as that is the time that business value exceeds stock value by its greatest magnitude."
+},
+{
+"letter": "S20070423",
+"text": "Presumably, private market value is generally greater than public market value, thereby making the margin of safety possibly even greater."
+}
+],
+"n": 7,
+"mentions": 30,
+"bits": "01100000000000100001000000000000000000000000010000100010000000000000",
+"era": [
+[
+2,
+10
+],
+[
+2,
+10
+],
+[
+0,
+10
+],
+[
+0,
+10
+],
+[
+1,
+9
+],
+[
+2,
+19
+]
+]
+},
+{
+"id": "mistake",
+"family": "person",
+"label": "Owning mistakes",
+"say": "He names his own errors and lessons plainly.",
+"quotes": [
+{
+"letter": "S20020331",
+"text": "However, we, as all investors, are prone to making the occasional investment mistake."
+},
+{
+"letter": "S20121031",
+"text": "We take our mea culpa and move on, hopefully learning from our mistakes."
+},
+{
+"letter": "S20230426",
+"text": "Fortunately, I have avoided major, life-altering investment mistakes for our investors and myself."
+}
+],
+"n": 7,
+"mentions": 34,
+"bits": "00000000000000001000000000010110000001001000000000000010000000000000",
+"era": [
+[
+0,
+10
+],
+[
+1,
+10
+],
+[
+2,
+10
+],
+[
+2,
+10
+],
+[
+1,
+9
+],
+[
+1,
+19
+]
+]
+},
+{
+"id": "origin",
+"family": "person",
+"label": "Since the fund began",
+"say": "How long the approach has run, and how it began.",
+"quotes": [
+{
+"letter": "S20041025",
+"text": "Small-capitalization stocks have been less expensive by most valuation measures when compared to mid- and large-capitalization companies since I began the Crescent Fund more than eleven years ago."
+}
+],
+"n": 7,
+"mentions": 27,
+"bits": "00000000000000000000000000000000000100001000010100100011000000000000",
+"era": [
+[
+0,
+10
+],
+[
+0,
+10
+],
+[
+0,
+10
+],
+[
+1,
+10
+],
+[
+3,
+9
+],
+[
+3,
+19
+]
+]
+},
+{
+"id": "memory",
+"family": "person",
+"label": "Looking back on his own life",
+"say": "Moments from his own past and family.",
+"quotes": [
+{
+"letter": "S20140122",
+"text": "I remember when I was in high school, the local McDonald's was largely staffed with my peers looking for some pocket money."
+},
+{
+"letter": "S20150625",
+"text": "I spent way too much time when I was younger trying to figure out the economy."
+},
+{
+"letter": "S20230426",
+"text": "I like to think I'm a good listener and open to change, though my wife might argue otherwise."
+}
+],
+"n": 5,
+"mentions": 27,
+"bits": "00000000000000000001000000000000100100000010000000000010000000000000",
+"era": [
+[
+0,
+10
+],
+[
+1,
+10
+],
+[
+0,
+10
+],
+[
+2,
+10
+],
+[
+1,
+9
+],
+[
+1,
+19
+]
+]
+},
+{
+"id": "covid",
+"family": "world",
+"label": "The pandemic",
+"say": "The 2020 shock and the recovery after it.",
+"quotes": [
+{
+"letter": "S20200730",
+"text": "We never believed COVID-19 posed existential risk to the global economy, confident that we will eventually reach the other side as we always do."
+}
+],
+"n": 5,
+"mentions": 23,
+"bits": "00000000000000000000000000000000000000000000000011000011000000000010",
+"era": [
+[
+0,
+10
+],
+[
+0,
+10
+],
+[
+0,
+10
+],
+[
+0,
+10
+],
+[
+1,
+9
+],
+[
+4,
+19
+]
+]
+}
+]
+}

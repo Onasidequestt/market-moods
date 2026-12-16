@@ -1,0 +1,213 @@
+{
+ "slug": "romick-commentary",
+ "person": "Steven Romick",
+ "doc": [
+  "document",
+  "documents"
+ ],
+ "cite": "title",
+ "corpus": "~/marketmoods-studies/romick-commentary",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2001–04",
+   2001,
+   2005
+  ],
+  [
+   "2005–08",
+   2005,
+   2009
+  ],
+  [
+   "2009–12",
+   2009,
+   2013
+  ],
+  [
+   "2013–16",
+   2013,
+   2017
+  ],
+  [
+   "2017–20",
+   2017,
+   2021
+  ],
+  [
+   "2021–26",
+   2021,
+   2027
+  ]
+ ],
+ "kicker": "A visual guide to the Crescent Fund letters",
+ "title": "What Steven Romick kept coming back to",
+ "byline": "to FPA Crescent Fund shareholders",
+ "hero": "Steven Romick started the FPA Crescent Fund in 1993 and has written to its shareholders for {span} years. We read {N} documents from {first} to {last} and marked which ideas each one returns to. Of these, 49 are signed by him alone, from 2001 to 2023. The other 19 (28 percent of the documents, 22 percent of the words) are not his alone: 17 letters signed from July 2021 on by \"FPA Crescent Portfolio Managers\", the team of Steven Romick, Mark Landecker and Brian Selmo, plus a 2008 piece signed \"Steven Romick and the Partners at First Pacific Advisors\" and a 2019 piece signed by Romick, Abhijeet Patwardhan and Thomas Atteberry. Everything on the person-level questions, and every quotation about him, comes from the 49 he signed alone. The writing is free to read, and it is better than any summary of it.",
+ "source_url": "https://fpa.com/insights/",
+ "source_btn": "Read the commentaries at FPA",
+ "thesis": "He says he cannot predict what comes next. He writes instead about what he is paying, what could go wrong, and how long he is willing to wait.",
+ "lede": "The letters come back to a few things: what is being paid, what could be lost, and the debt and credit around both.",
+ "tiles": [
+  [
+   "{N}",
+   "Documents read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, roughly two novels"
+  ],
+  [
+   "{n:surprise} of {N}",
+   "Documents that use the word surprise, as in \"we would not be surprised\""
+  ],
+  [
+   "{n:cash} of {N}",
+   "Documents that explain why cash is building up"
+  ],
+  [
+   "{n:expensive} of {N}",
+   "Documents that say what he sees is too expensive"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The documents run from about 300 to about 6,700 words, and the team commentaries since 2023 are often short, so an idea has less room to appear in some of them. Compare periods with that in mind.",
+ "vs": {
+  "title": "What the crowd does, and what he says instead",
+  "explain": "A good part of the writing is a description of what other investors do when prices are high or low, followed by his own different course.",
+  "left": "What the crowd does",
+  "right": "What the letters say",
+  "rows": [
+   [
+    "Reaches for something to buy when nothing is cheap.",
+    "patience:3"
+   ],
+   [
+    "Pays up for whatever is liked.",
+    "contrarian:1"
+   ],
+   [
+    "Predicts the next turn.",
+    "forecast:3"
+   ],
+   [
+    "Holds cash only as a bet on the market.",
+    "cash:3"
+   ]
+  ],
+  "take": "{q:permloss:1}"
+ },
+ "rules": {
+  "title": "Five things he rules out",
+  "items": [
+   [
+    "Predicting the market",
+    "forecast:1"
+   ],
+   [
+    "Cash as a market call",
+    "cash:3"
+   ],
+   [
+    "Paying up when nothing is cheap",
+    "expensive:1"
+   ],
+   [
+    "Permanent loss of capital",
+    "permloss:1"
+   ],
+   [
+    "Complacency",
+    "complacent:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are fund letters, but he writes in the first person at times: who he works with, what he got wrong, and moments from his own past. This section draws only on documents he signed alone.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} documents.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "What a business costs against what it is worth",
+     "What could be lost on the downside",
+     "Debt, credit and interest rates"
+    ]
+   },
+   {
+    "title": "Louder in some periods",
+    "items": [
+     "Energy companies, 2001 to 2008",
+     "Banks, debt and leverage, 2005 to 2008",
+     "The Federal Reserve, 2005 to 2020"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "More on benchmarks and index funds from 2013 on",
+     "More on Europe in the 2013 to 2020 letters",
+     "From one signer to a team of portfolio managers in 2021"
+    ]
+   }
+  ],
+  "take": "In his own words: {q:cash:0}"
+ },
+ "source": {
+  "title": "Read the documents themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and First Pacific Advisors publishes the recent ones free of charge. Older letters are filed with the SEC.",
+  "buttons": [
+   [
+    "Commentaries at FPA",
+    "https://fpa.com/insights/"
+   ],
+   [
+    "Fund filings at the SEC",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000924727&type=N-CSR"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} documents, {first}–{last}, about {wordsk},000 words, all published by the FPA Crescent Fund or First Pacific Advisors. 47 shareholder letters come from the fund's annual and semi-annual reports filed with the SEC (EDGAR, FPA Funds Trust), 2001 to 2024. Eleven are the quarterly commentaries on fpa.com, 2023 to 2026. Eight are speeches and special pieces on fpa.com, 2002 to 2023. Two more are the co-signed pieces described below. The record starts in 2001 because that is as far back as the filings we could read. The fund began in 1993. Reports with no printed signing date are dated at the end of the period they cover."
+  ],
+  [
+   "Who signed what.",
+   "49 documents are signed by Steven Romick alone: 41 letters through January 2021, four speeches (2008, 2011, 2015, 2023) and four special pieces (2002, 2004, 2012, 2016). The other 19 are not his alone. 17 letters are signed \"FPA Crescent Portfolio Managers\" (July 2021 to October 2026). FPA's own pages name the managers as Steven Romick, Mark Landecker and Brian Selmo, but the letters do not list names, so we cannot say who wrote which paragraph. A 2008 piece is signed \"Steven Romick and the Partners at First Pacific Advisors\". A 2019 piece is signed by Steven Romick, Abhijeet Patwardhan and Thomas Atteberry. These 19 count in the idea totals. They are not used for any quotation about him personally. Together they are 28 percent of the documents and 22 percent of the words."
+  ],
+  [
+   "What was left out.",
+   "Pieces by his colleague Robert Rodriguez, Arconic board letters signed by others, webcast transcripts and podcasts with several speakers, fact sheets and tables, performance data, legal notices, footnotes and the Crescent updates that are only charts. Where the same letter appeared in both an SEC filing and on fpa.com, it is counted once."
+  ],
+  [
+   "The texts.",
+   "SEC filings are plain text or HTML as filed. The PDFs on fpa.com were converted to text by machine. No document needed OCR. Tables and chart labels were removed as far as practical, so some digits and fragments may remain."
+  ]
+ ],
+ "affiliation": "Steven Romick or First Pacific Advisors",
+ "owner": "the documents are © First Pacific Advisors, LP, or filed publicly with the SEC",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Steven Romick Kept Coming Back To",
+  "subtitle": "The ideas that recur across 25 years of Crescent Fund letters",
+  "summary": "The manager of the FPA Crescent Fund writes about price against worth, avoiding permanent loss and waiting with cash. 49 of 68 documents are his alone. The rest are signed with his co-managers.",
+  "facts": [
+   "68 documents, 2001 to 2026",
+   "41 ideas",
+   "93 checked quotations"
+  ]
+ }
+}
