@@ -1,0 +1,205 @@
+{
+ "slug": "miller-letters",
+ "person": "Bill Miller",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/miller-letters",
+ "min": 1,
+ "skip": [],
+ "eras": [
+  [
+   "1995–97",
+   1995,
+   1998
+  ],
+  [
+   "1998–99",
+   1998,
+   2000
+  ],
+  [
+   "2000–02",
+   2000,
+   2003
+  ],
+  [
+   "2003–06",
+   2003,
+   2007
+  ],
+  [
+   "2007–10",
+   2007,
+   2011
+  ]
+ ],
+ "kicker": "A visual guide to the fund letters",
+ "title": "What Bill Miller kept coming back to",
+ "byline": "to Legg Mason Value Trust shareholders",
+ "hero": "Bill Miller managed the Legg Mason Value Trust and wrote to its shareholders each quarter. We read the {N} signed portfolio manager comments we could find in the fund's public filings with the SEC, {first} to {last}. Most are his alone. Five also carry a second name, another portfolio manager or an assistant. This page shows which ideas come back, quarter after quarter.",
+ "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000357235&type=N-30&dateb=&owner=include&count=40",
+ "source_btn": "Read the fund's filings on SEC EDGAR",
+ "thesis": "He says he cannot forecast the next move. He writes instead about what a business is worth and what the crowd will pay for it.",
+ "lede": "The comments return to a few things: pay much less than a business is worth, wait, and treat the near-term direction of the market as unknowable.",
+ "tiles": [
+  [
+   "{N}",
+   "Signed comments read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, roughly a long novel"
+  ],
+  [
+   "{n:intrinsic} of {N}",
+   "Comments that talk about intrinsic or business value"
+  ],
+  [
+   "{n:rates} of {N}",
+   "Comments that discuss interest rates or the Fed"
+  ],
+  [
+   "{n:masters} of {N}",
+   "Comments that bring in Buffett, Graham, Keynes or similar"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The comments run about 1,000 to 3,000 words each, and some years have more than others. Several quarters from 2003 to 2005 are missing because the filings carry no comment signed by him. Compare periods with that in mind.",
+ "vs": {
+  "title": "The crowd and the fund, side by side",
+  "explain": "Many comments set what most investors do against what the fund does.",
+  "left": "What most investors do",
+  "right": "What the comments say",
+  "rows": [
+   [
+    "Trades on the next quarter's news.",
+    "shortterm:1"
+   ],
+   [
+    "Turns the portfolio over about once a year.",
+    "turnover:0"
+   ],
+   [
+    "Stays away from technology because it is not a value sector.",
+    "valuegrowth:1"
+   ],
+   [
+    "Follows the cheery consensus.",
+    "consensus:0"
+   ]
+  ],
+  "take": "{q:patience:2}"
+ },
+ "rules": {
+  "title": "Five things he rules out",
+  "items": [
+   [
+    "Forecasting the next move",
+    "uncertainty:1"
+   ],
+   [
+    "Buying without a margin of safety",
+    "margin:0"
+   ],
+   [
+    "Selling because the price fell",
+    "wrong:1"
+   ],
+   [
+    "Trading on short horizons",
+    "shortterm:3"
+   ],
+   [
+    "Buying when the consensus is cheery",
+    "consensus:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are fund reports, but they are also written by someone with favourite thinkers, books and games, and with views he gives in his own name.",
+  "family": "person",
+  "extra": [
+   "wrong"
+  ]
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} comments.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Buy at a discount to what a business is worth",
+     "Be patient and hold for years",
+     "Nobody can forecast the near term"
+    ]
+   },
+   {
+    "title": "Loudest in a crisis",
+    "items": [
+     "The Fed and interest rates",
+     "Credit and the financial crisis",
+     "Fear and panic in prices"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "From 'we' and the fund's holdings to 'I' and long essays",
+     "More on housing and credit after 2006"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:intrinsic:0}"
+ },
+ "source": {
+  "title": "Read the filings themselves",
+  "para": "This page shows the pattern. The comments are where the reasoning lives, and they are public filings on SEC EDGAR.",
+  "buttons": [
+   [
+    "The fund's filings on EDGAR",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000357235&type=N-30&dateb=&owner=include&count=40"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "The {N} portfolio manager comments signed by Bill Miller in the Legg Mason Value Trust's shareholder reports (forms N-30D, N-30B-2, N-CSR and N-CSRS) filed with the SEC, {first}–{last}, about {wordsk},000 words. Each is dated by its printed signing date. Where a quarterly report and an annual or semi-annual report carried the same comment, it is counted once."
+  ],
+  [
+   "What was left out.",
+   "Letters from the fund's president, the comments on other funds, the Total Return Trust comments, tables, performance disclosures, and reports whose comment is unsigned. Writing at Miller Value Partners is not used, because its pages forbid republication."
+  ],
+  [
+   "Who signed.",
+   "Five of the {N} comments carry a second name next to his: another portfolio manager (Nancy Dennin, in 1997, 1998 and 2002) or an assistant portfolio manager (Mary Chris Gay, in 2006 and 2009). The rest are signed by him alone. In the 1995 to 1997 reports the market commentary and the Value Trust section are read as one comment."
+  ],
+  [
+   "The texts.",
+   "Filing text from SEC EDGAR, converted to plain text by machine."
+  ]
+ ],
+ "affiliation": "Bill Miller, Legg Mason or Miller Value Partners",
+ "owner": "the reports are © Legg Mason and are public filings with the SEC",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Bill Miller Kept Coming Back To",
+  "subtitle": "The ideas that recur across 16 years of Value Trust comments",
+  "summary": "A visual guide to the quarterly comments Bill Miller signed for the Legg Mason Value Trust, 1995 to 2010, and the ideas they return to.",
+  "facts": [
+   "47 comments, 1995 to 2010",
+   "34 ideas",
+   "102 checked quotations"
+  ]
+ }
+}

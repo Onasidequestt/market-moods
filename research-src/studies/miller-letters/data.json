@@ -1,0 +1,2247 @@
+{
+"families": [
+{
+"id": "val",
+"label": "Price and value",
+"color": "--c-size"
+},
+{
+"id": "time",
+"label": "Time and patience",
+"color": "--c-old"
+},
+{
+"id": "know",
+"label": "What cannot be known",
+"color": "--c-stk"
+},
+{
+"id": "crowd",
+"label": "The crowd and its mood",
+"color": "--c-right"
+},
+{
+"id": "beat",
+"label": "Results and the benchmark",
+"color": "--c-cut"
+},
+{
+"id": "econ",
+"label": "The economy and the world",
+"color": "--c-world"
+},
+{
+"id": "names",
+"label": "What the fund owned",
+"color": "--c-ride"
+},
+{
+"id": "person",
+"label": "The person in the letters",
+"color": "--c-feel"
+}
+],
+"eras": [
+{
+"label": "1995–97"
+},
+{
+"label": "1998–99"
+},
+{
+"label": "2000–02"
+},
+{
+"label": "2003–06"
+},
+{
+"label": "2007–10"
+}
+],
+"min": 1,
+"letters": [
+{
+"id": "M19950508",
+"year": 1995,
+"title": "Value Trust comments, Q1 1995"
+},
+{
+"id": "M19950726",
+"year": 1995,
+"title": "Value Trust comments, Q2 1995"
+},
+{
+"id": "M19951103",
+"year": 1995,
+"title": "Value Trust comments, Q3 1995"
+},
+{
+"id": "M19960205",
+"year": 1996,
+"title": "Value Trust comments, Q4 1995"
+},
+{
+"id": "M19960508",
+"year": 1996,
+"title": "Value Trust comments, Q1 1996"
+},
+{
+"id": "M19960731",
+"year": 1996,
+"title": "Value Trust comments, Q2 1996"
+},
+{
+"id": "M19961104",
+"year": 1996,
+"title": "Value Trust comments, Q3 1996"
+},
+{
+"id": "M19970131",
+"year": 1997,
+"title": "Value Trust comments, Q4 1996"
+},
+{
+"id": "M19970509",
+"year": 1997,
+"title": "Value Trust comments, Q1 1997"
+},
+{
+"id": "M19970725",
+"year": 1997,
+"title": "Value Trust comments, Q2 1997"
+},
+{
+"id": "M19971110",
+"year": 1997,
+"title": "Value Trust comments, Q3 1997"
+},
+{
+"id": "M19980129",
+"year": 1998,
+"title": "Value Trust comments, Q4 1997"
+},
+{
+"id": "M19980420",
+"year": 1998,
+"title": "Value Trust comments, Q1 1998"
+},
+{
+"id": "M19980728",
+"year": 1998,
+"title": "Value Trust comments, Q2 1998"
+},
+{
+"id": "M19981026",
+"year": 1998,
+"title": "Value Trust comments, Q3 1998"
+},
+{
+"id": "M19990209",
+"year": 1999,
+"title": "Value Trust comments, Q4 1998"
+},
+{
+"id": "M19990514",
+"year": 1999,
+"title": "Value Trust comments, Q1 1999"
+},
+{
+"id": "M19990723",
+"year": 1999,
+"title": "Value Trust comments, Q2 1999"
+},
+{
+"id": "M19991015",
+"year": 1999,
+"title": "Value Trust comments, Q3 1999"
+},
+{
+"id": "M20000118",
+"year": 2000,
+"title": "Value Trust comments, Q4 1999"
+},
+{
+"id": "M20000414",
+"year": 2000,
+"title": "Value Trust comments, Q1 2000"
+},
+{
+"id": "M20000721",
+"year": 2000,
+"title": "Value Trust comments, Q2 2000"
+},
+{
+"id": "M20001016",
+"year": 2000,
+"title": "Value Trust comments, Q3 2000"
+},
+{
+"id": "M20010123",
+"year": 2001,
+"title": "Value Trust comments, Q4 2000"
+},
+{
+"id": "M20010423",
+"year": 2001,
+"title": "Value Trust comments, Q1 2001"
+},
+{
+"id": "M20010718",
+"year": 2001,
+"title": "Value Trust comments, Q2 2001"
+},
+{
+"id": "M20011017",
+"year": 2001,
+"title": "Value Trust comments, Q3 2001"
+},
+{
+"id": "M20020122",
+"year": 2002,
+"title": "Value Trust comments, Q4 2001"
+},
+{
+"id": "M20020422",
+"year": 2002,
+"title": "Value Trust comments, Q1 2002"
+},
+{
+"id": "M20020805",
+"year": 2002,
+"title": "Value Trust comments, Q2 2002"
+},
+{
+"id": "M20021028",
+"year": 2002,
+"title": "Value Trust comments, Q3 2002"
+},
+{
+"id": "M20030120",
+"year": 2003,
+"title": "Value Trust comments, Q4 2002"
+},
+{
+"id": "M20030427",
+"year": 2003,
+"title": "Value Trust comments, Q1 2003"
+},
+{
+"id": "M20030817",
+"year": 2003,
+"title": "Value Trust comments, Q2 2003"
+},
+{
+"id": "M20050429",
+"year": 2005,
+"title": "Value Trust comments, Q1 2005"
+},
+{
+"id": "M20060501",
+"year": 2006,
+"title": "Value Trust comments, Q1 2006"
+},
+{
+"id": "M20060727",
+"year": 2006,
+"title": "Value Trust comments, Q2 2006"
+},
+{
+"id": "M20070120",
+"year": 2007,
+"title": "Value Trust comments, Q4 2006"
+},
+{
+"id": "M20070420",
+"year": 2007,
+"title": "Value Trust comments, Q1 2007"
+},
+{
+"id": "M20070730",
+"year": 2007,
+"title": "Value Trust comments, Q2 2007"
+},
+{
+"id": "M20080210",
+"year": 2008,
+"title": "Value Trust comments, Q4 2007"
+},
+{
+"id": "M20080507",
+"year": 2008,
+"title": "Value Trust comments, Q1 2008"
+},
+{
+"id": "M20080727",
+"year": 2008,
+"title": "Value Trust comments, Q2 2008"
+},
+{
+"id": "M20090120",
+"year": 2009,
+"title": "Value Trust comments, Q4 2008"
+},
+{
+"id": "M20090428",
+"year": 2009,
+"title": "Value Trust comments, Q1 2009"
+},
+{
+"id": "M20091016",
+"year": 2009,
+"title": "Value Trust comments, Q3 2009"
+},
+{
+"id": "M20101110",
+"year": 2010,
+"title": "Value Trust comments, Q3 2010"
+}
+],
+"years": [
+{
+"year": 1995,
+"memos": [
+{
+"id": "M19950508",
+"title": "Value Trust comments, Q1 1995",
+"date": "1995-05-08",
+"words": 1846,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950168-95-000469.txt"
+},
+{
+"id": "M19950726",
+"title": "Value Trust comments, Q2 1995",
+"date": "1995-07-26",
+"words": 1692,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-95-000091.txt"
+},
+{
+"id": "M19951103",
+"title": "Value Trust comments, Q3 1995",
+"date": "1995-11-03",
+"words": 1199,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-95-000152.txt"
+}
+]
+},
+{
+"year": 1996,
+"memos": [
+{
+"id": "M19960205",
+"title": "Value Trust comments, Q4 1995",
+"date": "1996-02-05",
+"words": 1021,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-96-000022.txt"
+},
+{
+"id": "M19960508",
+"title": "Value Trust comments, Q1 1996",
+"date": "1996-05-08",
+"words": 1931,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-96-000144.txt"
+},
+{
+"id": "M19960731",
+"title": "Value Trust comments, Q2 1996",
+"date": "1996-07-31",
+"words": 1835,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-96-000355.txt"
+},
+{
+"id": "M19961104",
+"title": "Value Trust comments, Q3 1996",
+"date": "1996-11-04",
+"words": 1535,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-96-000501.txt"
+}
+]
+},
+{
+"year": 1997,
+"memos": [
+{
+"id": "M19970131",
+"title": "Value Trust comments, Q4 1996",
+"date": "1997-01-31",
+"words": 1058,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-97-000111.txt"
+},
+{
+"id": "M19970509",
+"title": "Value Trust comments, Q1 1997",
+"date": "1997-05-09",
+"words": 2341,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-97-000459.txt"
+},
+{
+"id": "M19970725",
+"title": "Value Trust comments, Q2 1997",
+"date": "1997-07-25",
+"words": 1629,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-97-000765.txt"
+},
+{
+"id": "M19971110",
+"title": "Value Trust comments, Q3 1997",
+"date": "1997-11-10",
+"words": 1686,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-97-001069.txt"
+}
+]
+},
+{
+"year": 1998,
+"memos": [
+{
+"id": "M19980129",
+"title": "Value Trust comments, Q4 1997",
+"date": "1998-01-29",
+"words": 2186,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-98-000161.txt"
+},
+{
+"id": "M19980420",
+"title": "Value Trust comments, Q1 1998",
+"date": "1998-04-20",
+"words": 2476,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-98-000516.txt"
+},
+{
+"id": "M19980728",
+"title": "Value Trust comments, Q2 1998",
+"date": "1998-07-28",
+"words": 1738,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-98-000966.txt"
+},
+{
+"id": "M19981026",
+"title": "Value Trust comments, Q3 1998",
+"date": "1998-10-26",
+"words": 1719,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-98-001227.txt"
+}
+]
+},
+{
+"year": 1999,
+"memos": [
+{
+"id": "M19990209",
+"title": "Value Trust comments, Q4 1998",
+"date": "1999-02-09",
+"words": 2416,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950168-99-000605.txt"
+},
+{
+"id": "M19990514",
+"title": "Value Trust comments, Q1 1999",
+"date": "1999-05-14",
+"words": 2271,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-99-000057.txt"
+},
+{
+"id": "M19990723",
+"title": "Value Trust comments, Q2 1999",
+"date": "1999-07-23",
+"words": 2526,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950168-99-002291.txt"
+},
+{
+"id": "M19991015",
+"title": "Value Trust comments, Q3 1999",
+"date": "1999-10-15",
+"words": 2952,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950168-99-003073.txt"
+}
+]
+},
+{
+"year": 2000,
+"memos": [
+{
+"id": "M20000118",
+"title": "Value Trust comments, Q4 1999",
+"date": "2000-01-18",
+"words": 1107,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-00-000048.txt"
+},
+{
+"id": "M20000414",
+"title": "Value Trust comments, Q1 2000",
+"date": "2000-04-14",
+"words": 1866,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/0000950169-00-000538.txt"
+},
+{
+"id": "M20000721",
+"title": "Value Trust comments, Q2 2000",
+"date": "2000-07-21",
+"words": 1741,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095016900001058/0001.txt"
+},
+{
+"id": "M20001016",
+"title": "Value Trust comments, Q3 2000",
+"date": "2000-10-16",
+"words": 1831,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095010900004253/0001.txt"
+}
+]
+},
+{
+"year": 2001,
+"memos": [
+{
+"id": "M20010123",
+"title": "Value Trust comments, Q4 2000",
+"date": "2001-01-23",
+"words": 1004,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013301000354/w43862n-30b2.txt"
+},
+{
+"id": "M20010423",
+"title": "Value Trust comments, Q1 2001",
+"date": "2001-04-23",
+"words": 1729,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013301500954/w46674n-30d.txt"
+},
+{
+"id": "M20010718",
+"title": "Value Trust comments, Q2 2001",
+"date": "2001-07-18",
+"words": 1335,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013301502039/w51022n-30b2.txt"
+},
+{
+"id": "M20011017",
+"title": "Value Trust comments, Q3 2001",
+"date": "2001-10-17",
+"words": 1450,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013301503126/w53735n-30d.txt"
+}
+]
+},
+{
+"year": 2002,
+"memos": [
+{
+"id": "M20020122",
+"title": "Value Trust comments, Q4 2001",
+"date": "2002-01-22",
+"words": 1914,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013302000427/w56281an-30b2.txt"
+},
+{
+"id": "M20020422",
+"title": "Value Trust comments, Q1 2002",
+"date": "2002-04-22",
+"words": 1055,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013302001960/w59308n-30d.txt"
+},
+{
+"id": "M20020805",
+"title": "Value Trust comments, Q2 2002",
+"date": "2002-08-05",
+"words": 762,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013302003045/w61986nv30bv2.txt"
+},
+{
+"id": "M20021028",
+"title": "Value Trust comments, Q3 2002",
+"date": "2002-10-28",
+"words": 2040,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013302003740/w64269nv30d.txt"
+}
+]
+},
+{
+"year": 2003,
+"memos": [
+{
+"id": "M20030120",
+"title": "Value Trust comments, Q4 2002",
+"date": "2003-01-20",
+"words": 1963,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013303000266/w67385nv30bv2.txt"
+},
+{
+"id": "M20030427",
+"title": "Value Trust comments, Q1 2003",
+"date": "2003-04-27",
+"words": 2588,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013303002051/w84598nv30d.htm"
+},
+{
+"id": "M20030817",
+"title": "Value Trust comments, Q2 2003",
+"date": "2003-08-17",
+"words": 1814,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013303003064/w88220nv30bv2.txt"
+}
+]
+},
+{
+"year": 2004,
+"memos": []
+},
+{
+"year": 2005,
+"memos": [
+{
+"id": "M20050429",
+"title": "Value Trust comments, Q1 2005",
+"date": "2005-04-29",
+"words": 327,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013305002512/w07045nvcsr.htm"
+}
+]
+},
+{
+"year": 2006,
+"memos": [
+{
+"id": "M20060501",
+"title": "Value Trust comments, Q1 2006",
+"date": "2006-05-01",
+"words": 649,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013306002885/w18610nvcsr.htm"
+},
+{
+"id": "M20060727",
+"title": "Value Trust comments, Q2 2006",
+"date": "2006-07-27",
+"words": 1580,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013306003966/w22234bnv30bv2.htm"
+}
+]
+},
+{
+"year": 2007,
+"memos": [
+{
+"id": "M20070120",
+"title": "Value Trust comments, Q4 2006",
+"date": "2007-01-20",
+"words": 2664,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000095013307000813/w27575nv30bv2.htm"
+},
+{
+"id": "M20070420",
+"title": "Value Trust comments, Q1 2007",
+"date": "2007-04-20",
+"words": 441,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000119312507127121/dncsr.htm"
+},
+{
+"id": "M20070730",
+"title": "Value Trust comments, Q2 2007",
+"date": "2007-07-30",
+"words": 1031,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000119312507191888/dn30b2.htm"
+}
+]
+},
+{
+"year": 2008,
+"memos": [
+{
+"id": "M20080210",
+"title": "Value Trust comments, Q4 2007",
+"date": "2008-02-10",
+"words": 2624,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000119312508043532/dn30b2.htm"
+},
+{
+"id": "M20080507",
+"title": "Value Trust comments, Q1 2008",
+"date": "2008-05-07",
+"words": 586,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000119312508129538/dncsr.htm"
+},
+{
+"id": "M20080727",
+"title": "Value Trust comments, Q2 2008",
+"date": "2008-07-27",
+"words": 1260,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000119312508186699/dn30b2.htm"
+}
+]
+},
+{
+"year": 2009,
+"memos": [
+{
+"id": "M20090120",
+"title": "Value Trust comments, Q4 2008",
+"date": "2009-01-20",
+"words": 2114,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000119312509042218/dn30b2.htm"
+},
+{
+"id": "M20090428",
+"title": "Value Trust comments, Q1 2009",
+"date": "2009-04-28",
+"words": 4260,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000119312509125287/dncsr.htm"
+},
+{
+"id": "M20091016",
+"title": "Value Trust comments, Q3 2009",
+"date": "2009-10-16",
+"words": 3250,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000119312509243797/dncsrs.htm"
+}
+]
+},
+{
+"year": 2010,
+"memos": [
+{
+"id": "M20101110",
+"title": "Value Trust comments, Q3 2010",
+"date": "2010-11-10",
+"words": 2804,
+"src": "https://www.sec.gov/Archives/edgar/data/357235/000119312510286647/dncsr.htm"
+}
+]
+}
+],
+"totals": {
+"letters": 47,
+"words": 83846,
+"first": 1995,
+"last": 2010
+},
+"themes": [
+{
+"id": "rates",
+"family": "econ",
+"label": "Interest rates and the Fed",
+"say": "Rates and the Fed's next move run through nearly every letter, usually as a reason for or against stocks.",
+"quotes": [
+{
+"letter": "M19950508",
+"text": "The move in the averages since the November lows was interest rate driven, and bond funds have performed as well as equity funds this year, recouping most of the losses they suffered in 1994."
+},
+{
+"letter": "M19960731",
+"text": "The worse stocks act, the more the Fed will think the economy is cooling off without the need for a rate hike."
+},
+{
+"letter": "M19981026",
+"text": "The genesis of the current crisis was that 25 basis point increase in interest rates, which occurred when inflation was 2.7%."
+},
+{
+"letter": "M20010123",
+"text": "If we are, then short-term interest rates are likely to be considerably lower than the market is expecting in twelve months, and that will be good for equities."
+}
+],
+"n": 41,
+"mentions": 261,
+"bits": "11111111111111111111111111110111001101101101111",
+"era": [
+[
+11,
+11
+],
+[
+8,
+8
+],
+[
+11,
+12
+],
+[
+3,
+6
+],
+[
+8,
+10
+]
+]
+},
+{
+"id": "tech",
+"family": "names",
+"label": "Technology and the Internet",
+"say": "The fund held technology while most value managers did not, and he explains why more than once.",
+"quotes": [
+{
+"letter": "M20000414",
+"text": "Several of our major technology holdings fell during the quarter after posting strong fourth quarter 1999 performance."
+},
+{
+"letter": "M20010423",
+"text": "It is not a secret that technology investment spending is under severe pressure and that the sector suffers from short-term inventory and intermediate-term capacity problems."
+}
+],
+"n": 40,
+"mentions": 246,
+"bits": "01111111111111011111111111111011111111100100111",
+"era": [
+[
+10,
+11
+],
+[
+7,
+8
+],
+[
+11,
+12
+],
+[
+6,
+6
+],
+[
+6,
+10
+]
+]
+},
+{
+"id": "financials",
+"family": "names",
+"label": "Banks and financial stocks",
+"say": "Banks and other financial companies are a large, long-running holding, and the letters often defend them.",
+"quotes": [
+{
+"letter": "M19950508",
+"text": "We felt fortunate to have escaped 1994 in the black, considering our heavy weighting in financials and our position in Mexico."
+},
+{
+"letter": "M20020422",
+"text": "We believe the sell-off in the utility arena is very similar to the bank group sell-off in 1990 when a handful of banks failed."
+},
+{
+"letter": "M20090120",
+"text": "The sell-off in Financials and the market in the past two weeks has interrupted that trend, and the S&P 500 Index has now had its worst start to a new year ever."
+}
+],
+"n": 36,
+"mentions": 209,
+"bits": "11110101111110101111111111001001101101011111111",
+"era": [
+[
+9,
+11
+],
+[
+6,
+8
+],
+[
+8,
+12
+],
+[
+4,
+6
+],
+[
+9,
+10
+]
+]
+},
+{
+"id": "inflation",
+"family": "econ",
+"label": "Inflation and deflation",
+"say": "He reads inflation as the main thing that sets what stocks are worth, and tracks it closely.",
+"quotes": [
+{
+"letter": "M19950726",
+"text": "But with inflation also at about 2.5%, the real yield is zero, which is not demanding by historic standards."
+},
+{
+"letter": "M19960731",
+"text": "Second, the Fed is known to be especially sensitive to wage inflation, since it is difficult to halt once started."
+},
+{
+"letter": "M19970509",
+"text": "We think that after the inflation driven extremes in hard asset returns in the 1970's, and the abnormally high returns in bonds from 1981-1993 and in stocks from 1982-1996, a return to normalcy is in store for investors across a variety of asset classes."
+},
+{
+"letter": "M19990514",
+"text": "The growing effect of the Internet is a powerful disinflationary force."
+}
+],
+"n": 33,
+"mentions": 139,
+"bits": "11111111111110111110111011100011001100011000111",
+"era": [
+[
+11,
+11
+],
+[
+7,
+8
+],
+[
+7,
+12
+],
+[
+3,
+6
+],
+[
+5,
+10
+]
+]
+},
+{
+"id": "recession",
+"family": "econ",
+"label": "Growth and recession",
+"say": "He keeps tabs on whether the economy is growing, slowing or shrinking.",
+"quotes": [
+{
+"letter": "M19950726",
+"text": "GDP is at an all-time high, as are corporate profits, and both usually rise."
+},
+{
+"letter": "M19970509",
+"text": "We believe that calendar 1997 will be characterized by moderate economic growth and subdued inflation."
+},
+{
+"letter": "M19991015",
+"text": "That starting point was fortuitous, since equity valuations were depressed by high inflation and recession."
+}
+],
+"n": 33,
+"mentions": 108,
+"bits": "01110111111111101110001111111010100101001101111",
+"era": [
+[
+9,
+11
+],
+[
+7,
+8
+],
+[
+8,
+12
+],
+[
+2,
+6
+],
+[
+7,
+10
+]
+]
+},
+{
+"id": "world",
+"family": "econ",
+"label": "War, politics and the world abroad",
+"say": "He covers events abroad and at home when they move markets, from the Asian crisis to Iraq.",
+"quotes": [
+{
+"letter": "M19950726",
+"text": "The last bad market, in 1990, was a year of recession, war in the Middle East, and skyrocketing energy prices."
+},
+{
+"letter": "M19980129",
+"text": "The impact of Asia's currency crisis, coupled with 1.7% inflation in the US, have fueled the strong bond market."
+},
+{
+"letter": "M19990723",
+"text": "The Asian economies looked to be stabilizing, and Japan began to take realistic steps to generate growth in an economy that has gone nowhere for a decade."
+},
+{
+"letter": "M20021028",
+"text": "Government spending has moved higher, due to the terrorist threat and to a weak economy."
+}
+],
+"n": 33,
+"mentions": 122,
+"bits": "01111110101110111110111101110011011010001011111",
+"era": [
+[
+8,
+11
+],
+[
+7,
+8
+],
+[
+8,
+12
+],
+[
+4,
+6
+],
+[
+6,
+10
+]
+]
+},
+{
+"id": "fear",
+"family": "crowd",
+"label": "Fear and panic",
+"say": "He returns to moments when fear drove prices, and says what he did then.",
+"quotes": [
+{
+"letter": "M19961104",
+"text": "It may be that this cognitive dissonance accounts for the pessimism that habitually surrounds the stock market, at least among the pundits quoted so often in the press."
+},
+{
+"letter": "M19981026",
+"text": "The market bid the long Treasury to its highest price and lowest yield in history and we decided to do our small part in relieving the financial crisis by letting panicked investors have some of the safety they so desperately sought."
+},
+{
+"letter": "M20020422",
+"text": "Investors who bought banks on the panicked selling were handsomely rewarded."
+}
+],
+"n": 31,
+"mentions": 83,
+"bits": "11011111001100111100001111101111100001011011111",
+"era": [
+[
+8,
+11
+],
+[
+5,
+8
+],
+[
+8,
+12
+],
+[
+2,
+6
+],
+[
+8,
+10
+]
+]
+},
+{
+"id": "quality",
+"family": "val",
+"label": "Cash flow, balance sheets and returns on capital",
+"say": "When he explains a purchase, he often reaches for the same measures of business quality: cash, debt and the return on money invested.",
+"quotes": [
+{
+"letter": "M19950726",
+"text": "With payout ratios well below traditional levels, balance sheets solid, and cash generation strong, dividend growth should average at least 7% for several years."
+},
+{
+"letter": "M19990723",
+"text": "For the past several years, the return on capital of the biggest companies in the S&P 500 has risen, driving up the overall return on capital of the index."
+},
+{
+"letter": "M20030817",
+"text": "As it grows, Amazon has the potential to generate returns on capital that are many times that of Wal-Mart and Home Depot."
+},
+{
+"letter": "M20091016",
+"text": "Safeway expects to generate over $3 per share in free cash flow, representing a yield of nearly 14%."
+}
+],
+"n": 28,
+"mentions": 80,
+"bits": "01111011111011011111000011011000010011010001111",
+"era": [
+[
+9,
+11
+],
+[
+6,
+8
+],
+[
+5,
+12
+],
+[
+2,
+6
+],
+[
+6,
+10
+]
+]
+},
+{
+"id": "valuegrowth",
+"family": "val",
+"label": "What counts as value, and growth versus value",
+"say": "He keeps returning to the line between value and growth, and argues the label should rest on price against worth, not on a low multiple.",
+"quotes": [
+{
+"letter": "M19970509",
+"text": "Value investors attempt to evaluate the intrinsic worth of a company and purchase securities in that company at prices representing a substantial discount to calculated value."
+},
+{
+"letter": "M19970725",
+"text": "Our commitment to technology is more recent and generally accounts for the difference between our performance and that of other value managers, many of whom avoid technology stocks."
+},
+{
+"letter": "M20000721",
+"text": "We believe that in the next few years growth investors will become reacquainted with valuation as high growth names underperform their fundamentals, and that value investors will once again become reacquainted with solid performance in their portfolios."
+}
+],
+"n": 26,
+"mentions": 85,
+"bits": "10111110110111101111110111101000100001000010000",
+"era": [
+[
+8,
+11
+],
+[
+7,
+8
+],
+[
+8,
+12
+],
+[
+1,
+6
+],
+[
+2,
+10
+]
+]
+},
+{
+"id": "cheap",
+"family": "val",
+"label": "Cheap stocks and bargains",
+"say": "He looks for shares that the market has priced low and says so plainly, sometimes with the multiple.",
+"quotes": [
+{
+"letter": "M19950508",
+"text": "SEARS had declined due to the market's current disenchantment with retailers, and we were able to buy it at a single digit multiple, a very reasonable price for a company of this quality."
+},
+{
+"letter": "M19960731",
+"text": "At under 7x earnings, down over 25 points from its high, it looks like a bargain."
+},
+{
+"letter": "M19991015",
+"text": "Companies don't outperform year in and year out for over a decade unless they were mispriced to begin with, that is, undervalued."
+},
+{
+"letter": "M20060501",
+"text": "On March 31, 2005, it traded at 15 times what analysts now estimate it will earn next year - very cheap for a company growing revenues at over 40%."
+}
+],
+"n": 25,
+"mentions": 53,
+"bits": "10111101000101010111010101111100000111000010101",
+"era": [
+[
+6,
+11
+],
+[
+5,
+8
+],
+[
+8,
+12
+],
+[
+2,
+6
+],
+[
+4,
+10
+]
+]
+},
+{
+"id": "benchmark",
+"family": "beat",
+"label": "Measured against the S&P 500",
+"say": "He reports the fund's result against the index and its peers every time, good or bad.",
+"quotes": [
+{
+"letter": "M19950726",
+"text": "A closer look at the composition of this half's results helps in understanding why most investors, even in funds that focus on S&P 500 names, lagged the index."
+},
+{
+"letter": "M19990209",
+"text": "More simply, there is no formula which can specify a portfolio that is likely, over time, to outperform the market."
+},
+{
+"letter": "M20000118",
+"text": "Last year the average return of general equity funds was ahead of the market for the first time in years, although the median return still lagged the market."
+}
+],
+"n": 25,
+"mentions": 60,
+"bits": "01001000011110111101110011001001101111011100000",
+"era": [
+[
+4,
+11
+],
+[
+6,
+8
+],
+[
+6,
+12
+],
+[
+5,
+6
+],
+[
+4,
+10
+]
+]
+},
+{
+"id": "oil",
+"family": "econ",
+"label": "Oil and energy",
+"say": "Oil and commodity prices appear as a force on profits and inflation.",
+"quotes": [
+{
+"letter": "M19950726",
+"text": "The last bad market, in 1990, was a year of recession, war in the Middle East, and skyrocketing energy prices."
+},
+{
+"letter": "M19990723",
+"text": "Similarly, we do not believe that the long-term trend in any of the recently rallying commodities is up, and are avoiding the shares of their producers."
+}
+],
+"n": 25,
+"mentions": 91,
+"bits": "01001110110110001110101010101001001110011110001",
+"era": [
+[
+6,
+11
+],
+[
+5,
+8
+],
+[
+5,
+12
+],
+[
+4,
+6
+],
+[
+5,
+10
+]
+]
+},
+{
+"id": "webnames",
+"family": "names",
+"label": "Amazon, Google and the other web companies",
+"say": "He names the web and computer companies the fund bought and defends their prices.",
+"quotes": [
+{
+"letter": "M19960508",
+"text": "We took advantage of the panic surrounding a feared slowdown in personal computer demand to buy DELL COMPUTER, whose direct sales model allows very high returns on capital relative to its competition."
+},
+{
+"letter": "M20001016",
+"text": "During the quarter we added no new positions, but did add to existing holdings such as Gateway, Albertson's, Kodak, WorldCom, Nextel, and Amazon.com."
+},
+{
+"letter": "M20030817",
+"text": "We may be right or wrong, but those are inputs that are relevant to Amazon's value, not where Wal-Mart or Home Depot happen to trade."
+}
+],
+"n": 25,
+"mentions": 106,
+"bits": "00001001110011011111111000100000111111101100010",
+"era": [
+[
+4,
+11
+],
+[
+6,
+8
+],
+[
+5,
+12
+],
+[
+5,
+6
+],
+[
+5,
+10
+]
+]
+},
+{
+"id": "record",
+"family": "beat",
+"label": "The record and the streak",
+"say": "He points to the fund's long record, and later explains years when it fell short.",
+"quotes": [
+{
+"letter": "M19950508",
+"text": "Over the past four calendar years our results have consistently exceeded those of the S&P 500."
+},
+{
+"letter": "M19971110",
+"text": "This compares to an average annual return of over 20% for the past 5 years, and 18% per year for the last 15 years."
+}
+],
+"n": 23,
+"mentions": 43,
+"bits": "11001000101110001011101011101001001101001000110",
+"era": [
+[
+5,
+11
+],
+[
+4,
+8
+],
+[
+7,
+12
+],
+[
+3,
+6
+],
+[
+4,
+10
+]
+]
+},
+{
+"id": "intrinsic",
+"family": "val",
+"label": "Buy at a discount to intrinsic value",
+"say": "He describes the fund's method in one line: estimate what a business is worth, then pay much less than that.",
+"quotes": [
+{
+"letter": "M19950508",
+"text": "We try to buy companies whose shares trade at large discounts to our assessment of their economic value."
+},
+{
+"letter": "M19980420",
+"text": "Our goal is to outperform our peer group and the major market indices over long periods of time by purchasing securities that we believe are selling at a discount to their intrinsic value."
+}
+],
+"n": 22,
+"mentions": 59,
+"bits": "10000000111111111011101110001000000011000010101",
+"era": [
+[
+4,
+11
+],
+[
+7,
+8
+],
+[
+6,
+12
+],
+[
+1,
+6
+],
+[
+4,
+10
+]
+]
+},
+{
+"id": "shortterm",
+"family": "time",
+"label": "Short-term thinking",
+"say": "He contrasts the fund's long view with a market that trades on the next quarter, and uses loss aversion to explain why.",
+"quotes": [
+{
+"letter": "M19950508",
+"text": "Shorter time horizons, shorter attention spans, greater demand for information, and less patience seem to be an inevitable consequence of our increasing ability to collect, transmit, and access data."
+},
+{
+"letter": "M19980129",
+"text": "As investors, our time horizon is much longer than other mutual fund managers."
+},
+{
+"letter": "M20000721",
+"text": "The combination of long-term evidence and short-term experience has led investors to believe positive near-term fundamentals are highly correlated with positive stock price behavior."
+},
+{
+"letter": "M20011017",
+"text": "Most investors have, in our opinion, a time horizon that is too short to enable them to earn excess returns long-term."
+}
+],
+"n": 22,
+"mentions": 40,
+"bits": "10011001000111010010011010101010100011011001100",
+"era": [
+[
+4,
+11
+],
+[
+5,
+8
+],
+[
+6,
+12
+],
+[
+2,
+6
+],
+[
+5,
+10
+]
+]
+},
+{
+"id": "bubble",
+"family": "crowd",
+"label": "Bubbles and manias",
+"say": "He writes about periods when prices ran ahead of business results, and about how they end.",
+"quotes": [
+{
+"letter": "M19950726",
+"text": "The technology frenzy that has erupted this year is, like many enthusiasms, soundly based."
+},
+{
+"letter": "M20021028",
+"text": "It is depressed because of the Internet and tech bubble of the late '90s, which led to an explosion of mostly wasted investment in capacity and which now has to be absorbed."
+}
+],
+"n": 21,
+"mentions": 39,
+"bits": "01011101000101000010101000110111010001010010101",
+"era": [
+[
+5,
+11
+],
+[
+3,
+8
+],
+[
+6,
+12
+],
+[
+2,
+6
+],
+[
+5,
+10
+]
+]
+},
+{
+"id": "uncertainty",
+"family": "know",
+"label": "Nobody can forecast the next move",
+"say": "He keeps saying the near-term direction of markets and the economy cannot be known, and builds around that.",
+"quotes": [
+{
+"letter": "M19950726",
+"text": "We don't know if this is the beginning of a bear market in tech stocks, but we do believe it is the beginning of more realism in the evaluation of those stocks."
+},
+{
+"letter": "M19971110",
+"text": "The trick is not to predict an unknowable future, but to try to understand the present, and the probabilities of the various paths that may evolve from it."
+},
+{
+"letter": "M19990514",
+"text": "As usual, we are agnostic about the market's near-term direction."
+}
+],
+"n": 20,
+"mentions": 29,
+"bits": "01100101101110011110001100010000010000001001011",
+"era": [
+[
+6,
+11
+],
+[
+6,
+8
+],
+[
+3,
+12
+],
+[
+1,
+6
+],
+[
+4,
+10
+]
+]
+},
+{
+"id": "probability",
+"family": "know",
+"label": "Probabilities, odds and expected value",
+"say": "Where others forecast, he lists the paths the future could take and weighs how likely each one is.",
+"quotes": [
+{
+"letter": "M19990209",
+"text": "This leaves plenty of room for recurrent, exploitable anomalies such as those that may arise due to systemic errors in probability assessment."
+},
+{
+"letter": "M20010423",
+"text": "That is why the market responded so dramatically to the Fed's rate cut: it increased the probabilities of the economy recovering sooner than the market expected."
+}
+],
+"n": 20,
+"mentions": 48,
+"bits": "11100000101011011010000010010011100001001000111",
+"era": [
+[
+5,
+11
+],
+[
+5,
+8
+],
+[
+3,
+12
+],
+[
+2,
+6
+],
+[
+5,
+10
+]
+]
+},
+{
+"id": "consensus",
+"family": "crowd",
+"label": "Going against the consensus",
+"say": "He treats a comfortable consensus as a warning, and an unpopular view as a place to look.",
+"quotes": [
+{
+"letter": "M19950508",
+"text": "Bargain prices do not occur when the consensus is cheery, the news is good, and investors are optimistic."
+},
+{
+"letter": "M19960508",
+"text": "You might think that such a consensus exists in financial assets now, with stocks rising smartly in the first quarter, following a strong 1995."
+},
+{
+"letter": "M20021028",
+"text": "It is the occasional wipe-out like Enron where the apparent risk equates to the real risk that deters people from betting against the crowd, that and the fact that in the very short run the crowd typically has the trend in its favor, reinforcing its beliefs."
+}
+],
+"n": 19,
+"mentions": 30,
+"bits": "10111100000100000000100010111010000011001011110",
+"era": [
+[
+5,
+11
+],
+[
+1,
+8
+],
+[
+6,
+12
+],
+[
+1,
+6
+],
+[
+6,
+10
+]
+]
+},
+{
+"id": "masters",
+"family": "person",
+"label": "Buffett, Munger, Graham and Keynes",
+"say": "He leans on a few investors and thinkers, usually to back a point about price or patience.",
+"quotes": [
+{
+"letter": "M19980728",
+"text": "Warren Buffett has been justly celebrated for his investment genius and has been a consistent proponent of portfolio concentration."
+},
+{
+"letter": "M19981026",
+"text": "We agree with Buffett that significant opportunity exists in capital markets as a result of investors sudden rediscovery of risk."
+},
+{
+"letter": "M19991015",
+"text": "There is no evidence Buffett read the letter, but we read it and didn't buy Cisco."
+}
+],
+"n": 19,
+"mentions": 56,
+"bits": "11101000000011111110000000010101100000000011101",
+"era": [
+[
+4,
+11
+],
+[
+7,
+8
+],
+[
+2,
+12
+],
+[
+2,
+6
+],
+[
+4,
+10
+]
+]
+},
+{
+"id": "scholars",
+"family": "person",
+"label": "The books and scholars he reads",
+"say": "He cites academics, authors and colleagues, and builds many letters around one idea from his reading.",
+"quotes": [
+{
+"letter": "M19950508",
+"text": "The situation is similar to that of the now forgotten Earnshaw Cook, who applied probability theory to baseball strategy in his book PERCENTAGE BASEBALL."
+},
+{
+"letter": "M19971110",
+"text": "Recent work by economist Peter Bernstein shows similar results, although the real rate is lower due to the different methodology employed."
+},
+{
+"letter": "M19991015",
+"text": "The economics of technology and information-based businesses have been explored by economists such as Brian Arthur and Hal Varian."
+},
+{
+"letter": "M20070120",
+"text": "My colleague Michael Mauboussin applied some of Gould's analysis to investing in Chapter 6 of his book More Than You Know."
+}
+],
+"n": 19,
+"mentions": 48,
+"bits": "11010011101011010010000000000010010001001001111",
+"era": [
+[
+7,
+11
+],
+[
+4,
+8
+],
+[
+1,
+12
+],
+[
+1,
+6
+],
+[
+6,
+10
+]
+]
+},
+{
+"id": "myvoice",
+"family": "person",
+"label": "In his own voice",
+"say": "In the later letters, he moves from 'we' to 'I' and says what he personally thinks.",
+"quotes": [
+{
+"letter": "M19981026",
+"text": "I do not claim that all market behavior is a rational response to changes in the real world."
+},
+{
+"letter": "M20030120",
+"text": "Complications in Iraq would likely be amplified in Korea and perhaps elsewhere, and constitute the main impediment to a good year, in my opinion."
+},
+{
+"letter": "M20080210",
+"text": "The past two years are a lot like 1989 and 1990, and I think there is a reasonable probability the next few years will look like what followed those years."
+},
+{
+"letter": "M20090120",
+"text": "But growth will resume, and when it does, equity prices will be much higher, in my opinion."
+}
+],
+"n": 19,
+"mentions": 108,
+"bits": "00000000000000111000011000100111110001011011111",
+"era": [
+[
+0,
+11
+],
+[
+3,
+8
+],
+[
+5,
+12
+],
+[
+3,
+6
+],
+[
+8,
+10
+]
+]
+},
+{
+"id": "concentrate",
+"family": "beat",
+"label": "A concentrated portfolio",
+"say": "He says the fund puts large amounts in few names and accepts the swings that come with that.",
+"quotes": [
+{
+"letter": "M19980728",
+"text": "We have not attempted to be exhaustive in these remarks on selling and on concentration, but to provide some insight into our thinking on these complicated subjects."
+},
+{
+"letter": "M20000118",
+"text": "Only three weeks into the new year both America Online and Gateway, our two largest holdings, are down 15%."
+}
+],
+"n": 17,
+"mentions": 37,
+"bits": "10010000111111011001010000000001000001100000110",
+"era": [
+[
+5,
+11
+],
+[
+5,
+8
+],
+[
+2,
+12
+],
+[
+1,
+6
+],
+[
+4,
+10
+]
+]
+},
+{
+"id": "credit",
+"family": "econ",
+"label": "Credit, housing and the financial crisis",
+"say": "From 2006 on, the letters turn to housing and credit, and what the fund held through the crisis.",
+"quotes": [
+{
+"letter": "M20070420",
+"text": "Other housing-related names were down as well so overall housing detracted approximately 200 basis points from the Fund's performance."
+},
+{
+"letter": "M20080210",
+"text": "Housing stocks peaked in the summer of 2005 and were the first group to start down."
+},
+{
+"letter": "M20090428",
+"text": "Credit spreads remain extremely wide by historic standards, and banks are reluctant to lend to all but their best customers."
+}
+],
+"n": 17,
+"mentions": 114,
+"bits": "00000000000000111000100000000110000110111111111",
+"era": [
+[
+0,
+11
+],
+[
+3,
+8
+],
+[
+3,
+12
+],
+[
+2,
+6
+],
+[
+9,
+10
+]
+]
+},
+{
+"id": "activepassive",
+"family": "beat",
+"label": "Active versus passive",
+"say": "He compares how the average manager behaves with how the fund behaves, and comments on the case for indexing.",
+"quotes": [
+{
+"letter": "M19990209",
+"text": "Index funds do particularly well relative to active managers in large capitalization stocks such as those found in the S&P 500."
+},
+{
+"letter": "M20000414",
+"text": "After years of underperformance, the average fund manager decided to get overweighted in technology and underweighted not- technology."
+}
+],
+"n": 16,
+"mentions": 65,
+"bits": "00000000110110010111110000000001110001001000010",
+"era": [
+[
+2,
+11
+],
+[
+5,
+8
+],
+[
+3,
+12
+],
+[
+3,
+6
+],
+[
+3,
+10
+]
+]
+},
+{
+"id": "patience",
+"family": "time",
+"label": "Patience and long holding periods",
+"say": "He says the fund holds shares for years, and treats waiting as part of the method.",
+"quotes": [
+{
+"letter": "M19971110",
+"text": "Our strategy has been and will remain consistent: we attempt to buy companies whose shares trade at substantial discounts to our assessment of intrinsic value, and to hold those shares long term."
+},
+{
+"letter": "M20000414",
+"text": "We are, though, optimistic about the ability of patient, disciplined investing to produce satisfactory long-term returns."
+},
+{
+"letter": "M20060727",
+"text": "We are very patient and will own a company as long as we are confident of the business value and of management's ability to execute the strategies they have outlined."
+}
+],
+"n": 13,
+"mentions": 15,
+"bits": "11001000001101000000100001000010000010101000100",
+"era": [
+[
+4,
+11
+],
+[
+2,
+8
+],
+[
+3,
+12
+],
+[
+1,
+6
+],
+[
+3,
+10
+]
+]
+},
+{
+"id": "wrong",
+"family": "know",
+"label": "Being wrong, and what to do about it",
+"say": "He writes openly about errors and says how the fund guards against them.",
+"quotes": [
+{
+"letter": "M19951103",
+"text": "We believe it would be a mistake, though, to deviate from, or alter, a long-term investment program because of near-term concerns, even if those concerns prove justified."
+},
+{
+"letter": "M19980728",
+"text": "We will sell securities when we believe we are wrong, whether the share price is above or below our purchase price."
+},
+{
+"letter": "M20070120",
+"text": "The streak ended because all streaks eventually end, and because we made some mistakes, such as not being invested in energy in 2003 when it was cheap, in being too concentrated when concentration added no value, and due to some bad luck."
+}
+],
+"n": 12,
+"mentions": 18,
+"bits": "00110000010001100010000010000000000111000010010",
+"era": [
+[
+3,
+11
+],
+[
+3,
+8
+],
+[
+1,
+12
+],
+[
+2,
+6
+],
+[
+3,
+10
+]
+]
+},
+{
+"id": "turnover",
+"family": "time",
+"label": "Low turnover",
+"say": "He gives the fund's turnover as proof that it behaves differently from the typical manager.",
+"quotes": [
+{
+"letter": "M19980728",
+"text": "The second has its origin in the usual behavior of money managers, whose average portfolio turnover approximates 100% per year."
+},
+{
+"letter": "M19990209",
+"text": "The average mutual fund is short-term oriented, has high turnover, is tax inefficient, and employs a trading oriented investment style."
+},
+{
+"letter": "M20060727",
+"text": "Our turnover rate has been running between 15 and 20 percent a year, implying a holding period longer than 5 years."
+}
+],
+"n": 11,
+"mentions": 17,
+"bits": "10000000100111011000001000000000001010100000000",
+"era": [
+[
+2,
+11
+],
+[
+5,
+8
+],
+[
+1,
+12
+],
+[
+2,
+6
+],
+[
+1,
+10
+]
+]
+},
+{
+"id": "behaviour",
+"family": "crowd",
+"label": "Behavioural finance",
+"say": "He cites research on how people actually decide, and says the fund's edge comes from using it.",
+"quotes": [
+{
+"letter": "M19970509",
+"text": "We have found recent work in behavioral finance and complex adaptive systems to be particularly important in assessing and understanding markets, investor behavior, and competitive strategy."
+},
+{
+"letter": "M20021028",
+"text": "Behavioral extremes, usually emotionally driven, are always a good source of investment opportunities."
+},
+{
+"letter": "M20030427",
+"text": "These tendencies go by names such as the aforementioned overconfidence, anchoring and adjustment, representativeness, frame dependence, and so on."
+}
+],
+"n": 11,
+"mentions": 25,
+"bits": "10000010100010011000001000000010100001000000010",
+"era": [
+[
+3,
+11
+],
+[
+3,
+8
+],
+[
+2,
+12
+],
+[
+1,
+6
+],
+[
+2,
+10
+]
+]
+},
+{
+"id": "complex",
+"family": "know",
+"label": "Markets as complex adaptive systems",
+"say": "He borrows from complexity science to explain why markets surprise and why simple cause and effect fails.",
+"quotes": [
+{
+"letter": "M19950726",
+"text": "Those reactions are part of the new information that generates a continuous recursive feedback loop between market participants and the external environment."
+},
+{
+"letter": "M19970509",
+"text": "We have found recent work in behavioral finance and complex adaptive systems to be particularly important in assessing and understanding markets, investor behavior, and competitive strategy."
+},
+{
+"letter": "M20000414",
+"text": "The problem is known as sensitive dependence on initial conditions, and it afflicts any complex adaptive system such as the stock market."
+},
+{
+"letter": "M20070120",
+"text": "But we had learned from Brian Arthur at the Santa Fe Institute about path dependence and lock in, which meant that while technology changes rapidly, technology market shares often don't, so they were much more predictable than they looked."
+}
+],
+"n": 10,
+"mentions": 16,
+"bits": "01000000100010101000100000000000000011000000011",
+"era": [
+[
+2,
+11
+],
+[
+3,
+8
+],
+[
+1,
+12
+],
+[
+1,
+6
+],
+[
+3,
+10
+]
+]
+},
+{
+"id": "hedge",
+"family": "beat",
+"label": "Hedge funds and leverage",
+"say": "He watches what leveraged money does to prices, and why the fund does not borrow.",
+"quotes": [
+{
+"letter": "M19981026",
+"text": "Long-Term Capital, as you may have read, is a large hedge fund run by an all-star cast that includes two Nobel prize winning economists, a former Vice Chairman of the Fed, and several of the most accomplished traders in the financial community."
+},
+{
+"letter": "M20060501",
+"text": "The recent outperformance of small-caps may be evidence of piling on, or piling in, by hedge funds."
+}
+],
+"n": 9,
+"mentions": 18,
+"bits": "00000000000000100000110001000100000100001000110",
+"era": [
+[
+0,
+11
+],
+[
+1,
+8
+],
+[
+4,
+12
+],
+[
+1,
+6
+],
+[
+3,
+10
+]
+]
+},
+{
+"id": "culture",
+"family": "person",
+"label": "Sport, games and stories",
+"say": "He explains markets through baseball, poker, chess and fiction.",
+"quotes": [
+{
+"letter": "M19970725",
+"text": "It is as though they expected the Yankees to win the pennant this year because Mantle, Maris, Berra, and Ford had great numbers back in the early 1960's."
+},
+{
+"letter": "M20030427",
+"text": "One of my favorite things to do is read about professional gamblers, people who make their living at the poker tables, or the racetrack, or playing pool, or even hustling golf."
+}
+],
+"n": 8,
+"mentions": 22,
+"bits": "10000000010100001000001000000000100000000001001",
+"era": [
+[
+2,
+11
+],
+[
+2,
+8
+],
+[
+1,
+12
+],
+[
+1,
+6
+],
+[
+2,
+10
+]
+]
+},
+{
+"id": "margin",
+"family": "val",
+"label": "Margin of safety",
+"say": "He allows for being wrong about a company by insisting on a gap between his estimate and the price paid.",
+"quotes": [
+{
+"letter": "M19970509",
+"text": "We attempt to minimize the potentially unfavorable consequences of errors in the estimation of business value by building in a margin of safety between our estimates and the price we are willing to pay for a security."
+},
+{
+"letter": "M19980129",
+"text": "There is little margin of safety at today's prices for bad news, which is why stocks are lurching around in response to the marginal items on the tape."
+},
+{
+"letter": "M19980420",
+"text": "We believe our focus on having a margin of safety in the purchase price contributed to the lack of poor performers in the portfolio."
+},
+{
+"letter": "M19990723",
+"text": "There is little margin of safety in current valuations for any negative change from the present trajectory of the world."
+}
+],
+"n": 6,
+"mentions": 12,
+"bits": "00000000100110001100000000000000000001000000000",
+"era": [
+[
+1,
+11
+],
+[
+4,
+8
+],
+[
+0,
+12
+],
+[
+0,
+6
+],
+[
+1,
+10
+]
+]
+}
+]
+}

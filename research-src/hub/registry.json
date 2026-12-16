@@ -428,6 +428,22 @@
         "117 checked quotations"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "id": "miller-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "miller-letters.html",
+      "title": "What Bill Miller Kept Coming Back To",
+      "subtitle": "The ideas that recur across 16 years of Value Trust comments",
+      "summary": "A visual guide to the quarterly comments Bill Miller signed for the Legg Mason Value Trust, 1995 to 2010, and the ideas they return to.",
+      "facts": [
+        "47 comments, 1995 to 2010",
+        "34 ideas",
+        "102 checked quotations"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }
