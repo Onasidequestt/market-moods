@@ -215,6 +215,22 @@
         "147 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "munger-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "munger-letters.html",
+      "title": "What Charlie Munger Kept Coming Back To",
+      "subtitle": "Ideas from 13 Wesco letters and 4 speeches, 1994 to 2010",
+      "summary": "Charlie Munger's Wesco Financial shareholder letters and four public speeches, read for the ideas he returns to: how he thinks, how he says people go wrong, and what he says he cannot predict.",
+      "facts": [
+        "13 letters and 4 speeches, 1994 to 2010",
+        "33 ideas",
+        "Every quotation checked word for word"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }

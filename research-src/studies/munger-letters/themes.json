@@ -1,0 +1,677 @@
+{
+ "families": [
+  {
+   "id": "mind",
+   "label": "How he builds a way of thinking",
+   "color": "--c-ride"
+  },
+  {
+   "id": "mis",
+   "label": "How people misjudge",
+   "color": "--c-right"
+  },
+  {
+   "id": "inv",
+   "label": "Markets and investing",
+   "color": "--c-cut"
+  },
+  {
+   "id": "real",
+   "label": "Numbers, forecasts and economics",
+   "color": "--c-stk"
+  },
+  {
+   "id": "wes",
+   "label": "Habits shown in the Wesco letters",
+   "color": "--c-size"
+  },
+  {
+   "id": "person",
+   "label": "The person behind the words",
+   "color": "--c-feel"
+  }
+ ],
+ "themes": [
+  {
+   "id": "latticework",
+   "family": "mind",
+   "label": "A latticework of models",
+   "rx": "latticework|multidisciplin|mental models?",
+   "say": "He says facts only become usable when they hang on a framework of ideas drawn from many fields, and that one field alone is not enough.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "If the facts don't hang together on a latticework of theory, you don't have them in a usable form."
+    },
+    {
+     "letter": "S19941231",
+     "text": "You've got to hang experience on a latticework of models in your head."
+    },
+    {
+     "letter": "S20031003",
+     "text": "For some odd reason, I had an early and extreme multidisciplinary cast of mind."
+    }
+   ]
+  },
+  {
+   "id": "checklist",
+   "family": "mind",
+   "label": "Use a checklist",
+   "rx": "checklist",
+   "say": "He recommends running through a list of tools or causes one by one rather than hoping the right idea turns up.",
+   "quotes": [
+    {
+     "letter": "S20031003",
+     "text": "You've got to use those tools checklist-style, because you'll miss a lot if you just hope that the right tool is going to pop up unaided whenever you need it."
+    },
+    {
+     "letter": "S20031003",
+     "text": "But if you've got a full list of tools, and go through them in your mind, checklist-style, you will find a lot of answers that you won't find any other way."
+    },
+    {
+     "letter": "S20070513",
+     "text": "Checklist routines avoid a lot of errors."
+    }
+   ]
+  },
+  {
+   "id": "hammer",
+   "family": "mind",
+   "label": "The man with a hammer",
+   "rx": "man.with.a.hammer|man with a hammer",
+   "say": "A person trained in one method tends to see every problem as fitting that method. He treats this as a common source of error, even among bright people.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "Again, to the man with a hammer, every problem looks like a nail."
+    },
+    {
+     "letter": "S19951231",
+     "text": "What gummed up Skinner's reputation is that he developed a case of what I always call man-with-a-hammer syndrome, to the man with a hammer, every problem tends to look pretty much like a nail."
+    }
+   ]
+  },
+  {
+   "id": "backward",
+   "family": "mind",
+   "label": "Think backward as well as forward",
+   "rx": "(forward and backward|backward and forward)",
+   "say": "He suggests flipping a problem around and working it from the end as well as from the start.",
+   "quotes": [
+    {
+     "letter": "S20031003",
+     "text": "Generally I recommend and use in problem solving cut-to-the quick algorithms, and I find you have to use them both forward and backward."
+    },
+    {
+     "letter": "S20031003",
+     "text": "Anyway, I recommend that sort of mental trickery to all of you, flipping one's thinking both backward and forward."
+    }
+   ]
+  },
+  {
+   "id": "higherorder",
+   "family": "mind",
+   "label": "Follow the consequences of the consequences",
+   "rx": "second.order|higher.order|consequences have consequences|second and third order",
+   "say": "He faults economics for stopping at the first effect of a change and not following what that effect sets off in turn.",
+   "quotes": [
+    {
+     "letter": "S20031003",
+     "text": "This defect is quite understandable, because the consequences have consequences, and the consequences of the consequences have consequences, and so on."
+    },
+    {
+     "letter": "S20031003",
+     "text": "He didn't try to determine second order and higher order effects."
+    },
+    {
+     "letter": "S20031003",
+     "text": "It really gums up this nice discipline of theirs, which is so much simpler when you ignore second and third order consequences."
+    }
+   ]
+  },
+  {
+   "id": "circle",
+   "family": "mind",
+   "label": "Stay inside your circle of competence",
+   "rx": "circle of competence",
+   "say": "He says each person has an area they understand and should play inside it, and that the area can be widened slowly through work.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "Every person is going to have a circle of competence."
+    },
+    {
+     "letter": "S19941231",
+     "text": "And you've got to play within your own circle of competence."
+    },
+    {
+     "letter": "S19941231",
+     "text": "And people who could never win a chess tournament or stand in center court in a respectable tennis tournament can rise quite high in life by slowly developing a circle of competence-which results partly from what they were born with and partly from what they slowly develop through work."
+    }
+   ]
+  },
+  {
+   "id": "smartdumb",
+   "family": "mind",
+   "label": "Smart people make dumb mistakes",
+   "rx": "bonkers|terrible blunders|silly mistakes|dumb mistakes|big, dumb|big, fat, dumb",
+   "say": "He returns to the point that intelligence does not protect people from avoidable errors, and that the same few errors recur.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "Terribly smart people make totally bonkers mistakes by failing to pay heed to it."
+    },
+    {
+     "letter": "S19951231",
+     "text": "Smart people make these terrible blunders."
+    },
+    {
+     "letter": "S19941231",
+     "text": "You never get totally over making silly mistakes."
+    }
+   ]
+  },
+  {
+   "id": "physenvy",
+   "family": "mind",
+   "label": "Economics cut off from other fields",
+   "rx": "physics envy|unconnected|synthesi[sz]e",
+   "say": "In his talk to economists he says the subject is weakened by keeping to its own models and by copying the precision of physics.",
+   "quotes": [
+    {
+     "letter": "S20031003",
+     "text": "The big general objection to economics was the one early described by Alfred North Whitehead when he spoke of the fatal unconnectedness of academic disciplines, wherein each professor didn't even know the models of the other disciplines, much less try to synthesize those disciplines with his own."
+    },
+    {
+     "letter": "S20031003",
+     "text": "I want economics to pick up the basic ethos of hard science, the full attribution habit, but not the craving for an unattainable precision that comes from physics envy."
+    },
+    {
+     "letter": "S20031003",
+     "text": "Yet people take four courses in economics, go to business school, have all these IQ points and write all these essays, but they can't synthesize worth a damn."
+    }
+   ]
+  },
+  {
+   "id": "incentives",
+   "family": "mis",
+   "label": "Incentives decide behavior",
+   "rx": "\\bincentives?\\b|reinforcement|agency cost",
+   "say": "He says people's conduct follows what they are paid or rewarded for, and that he has always underestimated how strongly.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "And, as usual in human affairs, what determines the behavior are incentives for the decision maker."
+    },
+    {
+     "letter": "S19941231",
+     "text": "So getting the incentives right is a very, very important lesson."
+    },
+    {
+     "letter": "S19951231",
+     "text": "Well you can say, \"Everybody knows that.\" Well I think I've been in the top 5% of my age cohort all my life in understanding the power of incentives, and all my life I've underestimated it."
+    }
+   ]
+  },
+  {
+   "id": "misjudge",
+   "family": "mis",
+   "label": "A list of causes of human misjudgment",
+   "rx": "misjudg|psychological (tendenc|factor|bias)",
+   "say": "He treats the study of how minds go wrong as basic equipment, and in his Harvard talk he works through a list of standard causes.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "The elementary part of psychology-the psychology of misjudgment, as I call it-is a terribly important thing to learn."
+    },
+    {
+     "letter": "S19941231",
+     "text": "And the other is to evaluate the psychological factors that cause subconscious conclusions-many of which are wrong."
+    }
+   ]
+  },
+  {
+   "id": "denial",
+   "family": "mis",
+   "label": "Denial",
+   "rx": "\\bdenial\\b",
+   "say": "He names denial as a cause of error: people refuse to take in facts that are too painful.",
+   "quotes": [
+    {
+     "letter": "S19951231",
+     "text": "My second factor is simple psychological denial."
+    },
+    {
+     "letter": "S19941231",
+     "text": "But if you want to live the best sort of life, I would urge each of you not to use the psychological denial mode."
+    }
+   ]
+  },
+  {
+   "id": "envy",
+   "family": "mis",
+   "label": "Envy and resentment",
+   "rx": "(?<!physics )\\benvy|jealous|resentment",
+   "say": "He calls envy a strong and underrated driver of behavior and, in the commencement talk, a disastrous way to think.",
+   "quotes": [
+    {
+     "letter": "S19951231",
+     "text": "Well, envy/jealousy made what, two out of the 10 commandments."
+    },
+    {
+     "letter": "S20031003",
+     "text": "Envy wisely got a very strong condemnation in the laws of Moses."
+    },
+    {
+     "letter": "S20070513",
+     "text": "Generally speaking, envy, resentment, revenge, and self-pity are disastrous modes of thought."
+    }
+   ]
+  },
+  {
+   "id": "consistency",
+   "family": "mis",
+   "label": "Clinging to a first conclusion",
+   "rx": "consistency and commitment|cognitive dissonance|disconfirm",
+   "say": "He says people hold on to conclusions they already reached, even when new evidence points the other way.",
+   "quotes": [
+    {
+     "letter": "S19951231",
+     "text": "Wherever you turn, this consistency and commitment tendency is affecting you."
+    },
+    {
+     "letter": "S19951231",
+     "text": "And if Max Planck's crowd had this consistency and commitment tendency that kept their old inclusions intact in spite of disconfirming evidence, you can imagine what the crowd that you and I are part of behaves like."
+    }
+   ]
+  },
+  {
+   "id": "socialproof",
+   "family": "mis",
+   "label": "Following the crowd",
+   "rx": "social proof",
+   "say": "He says people take their cue from what others do, and that market prices are themselves a form of this.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "The psychologists use the term social proof."
+    },
+    {
+     "letter": "S19951231",
+     "text": "Big-shot businessmen get into these waves of social proof."
+    },
+    {
+     "letter": "S19951231",
+     "text": "I mean the prices on the market are the ultimate form of social proof, reflecting what other people think, and so the combination is very powerful."
+    }
+   ]
+  },
+  {
+   "id": "authority",
+   "family": "mis",
+   "label": "Over-trusting authority",
+   "rx": "authority",
+   "say": "He lists excess deference to authority figures as a cause of error and gives examples from experiments and from flying.",
+   "quotes": [
+    {
+     "letter": "S20070513",
+     "text": "We're all subject to control to some extent by authority figures-particularly authority figures that are rewarding us."
+    }
+   ]
+  },
+  {
+   "id": "lolla",
+   "family": "mis",
+   "label": "Several forces at once",
+   "rx": "lollapalooza",
+   "say": "His word for a result produced when four or five tendencies or models act together. He says he has looked for such effects all his life.",
+   "quotes": [
+    {
+     "letter": "S19951231",
+     "text": "When you get these lollapalooza effects you will almost always find four or five of these things working together."
+    },
+    {
+     "letter": "S20031003",
+     "text": "And of course I've been searching for lollapalooza results all my life, so I'm very interested in models that explain their occurrence."
+    }
+   ]
+  },
+  {
+   "id": "efficient",
+   "family": "inv",
+   "label": "Markets are partly efficient",
+   "rx": "efficient market|inefficient|beat the market",
+   "say": "He says it is hard to beat the market by being clever, and also that the market is not fully efficient. He calls the extreme version of the theory \"bonkers\".",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "Well, the efficient market theory is obviously roughly right-meaning that markets are quite efficient and it's quite hard for anybody to beat the market by significant margins as a stock picker by just being intelligent and working in a disciplined way."
+    },
+    {
+     "letter": "S19941231",
+     "text": "So the answer is that it's partly efficient and partly inefficient."
+    },
+    {
+     "letter": "S19941231",
+     "text": "By definition, everybody can't beat the market."
+    }
+   ]
+  },
+  {
+   "id": "pari",
+   "family": "inv",
+   "label": "The racetrack as a model of a market",
+   "rx": "pari.mutuel",
+   "say": "In his USC talk he uses betting at a racetrack to explain how a market sets prices, and how a bet can be good even when the favorite is obvious.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "The model I like-to sort of simplify the notion of what goes on in a market for common stocks-is the pari-mutuel system at the racetrack."
+    },
+    {
+     "letter": "S19941231",
+     "text": "If you stop to think about it, a pari-mutuel system is a market."
+    }
+   ]
+  },
+  {
+   "id": "loadup",
+   "family": "inv",
+   "label": "Few bets, held heavily",
+   "rx": "load up|\\bconcentration\\b|meaningful amount in each",
+   "say": "He says a few well-understood holdings beat a wide spread, and that good chances are rare enough to act on fully.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "And when you get a few, you really load up."
+    },
+    {
+     "letter": "S19941231",
+     "text": "And it makes sense to load up on the very few good insights you have instead of pretending to know everything about everything at all times."
+    },
+    {
+     "letter": "L20090225",
+     "text": "Concentration has worked out very well in the past as evidenced by significant realized investment gains."
+    }
+   ]
+  },
+  {
+   "id": "wait",
+   "family": "inv",
+   "label": "Doing nothing when nothing is cheap",
+   "rx": "sit on the sidelines|found no new|opportunities will never|waiting for a near cinch",
+   "say": "The letters say plainly that Wesco bought no new stocks in some years because it saw none worth buying. The speech says the same about waiting.",
+   "quotes": [
+    {
+     "letter": "L20030306",
+     "text": "Unless, however, we see a very high probability of at least 10% pre-tax returns (which translates to 61/2-7% after corporate tax), we will sit on the sidelines."
+    },
+    {
+     "letter": "L20020305",
+     "text": "The thing that should interest Wesco shareholders most with respect to 2001 is that we found no new common stocks for our insurance companies to buy."
+    },
+    {
+     "letter": "L19980313",
+     "text": "Despite present super-ebullient markets for entire businesses, making it hard for Wesco to find attractive opportunities, we do not believe that such opportunities will never come."
+    }
+   ]
+  },
+  {
+   "id": "scale",
+   "family": "inv",
+   "label": "Why some businesses win",
+   "rx": "advantages? of scale|economies of scale",
+   "say": "In his USC talk he lists the advantages of size that help a business last, such as cost curves, advertising reach and brand recognition.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "Now we're getting closer to investment analysis-because in terms of which businesses succeed and which businesses fail, advantages of scale are ungodly important."
+    },
+    {
+     "letter": "S19941231",
+     "text": "For example, you can get advantages of scale from TV advertising."
+    },
+    {
+     "letter": "S19941231",
+     "text": "And your advantage of scale can be an informational advantage."
+    }
+   ]
+  },
+  {
+   "id": "taxcompound",
+   "family": "inv",
+   "label": "Compounding and the cost of taxes",
+   "rx": "compounds? for|compounded|trying to minimi[sz]e taxes|compound interest",
+   "say": "He shows with arithmetic how paying tax only at the end beats paying every year, and warns against letting tax decide business choices.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "If you're going to buy something which compounds for 30 years at 15% per annum and you pay one 35% tax at the very end, the way that works out is that after taxes, you keep 13.3% per annum."
+    },
+    {
+     "letter": "S19941231",
+     "text": "But in terms of business mistakes that I've seen over a long lifetime, I would say that trying to minimize taxes too much is one of the great standard causes of really dumb mistakes."
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "family": "inv",
+   "label": "Frothy markets and bubbles",
+   "rx": "frothy|ebullient|insanity of valuations|great bubble",
+   "say": "In the letters he describes rising markets as frothy and, after 2000, calls the valuations of the dot-com period insane.",
+   "quotes": [
+    {
+     "letter": "L19980313",
+     "text": "As Wesco's unrealized appreciation has continued to grow in frothy markets for securities, it should be remembered that it is subject to market fluctuation, possibly dramatic on the downside, with no guaranty as to its ultimate full realization."
+    },
+    {
+     "letter": "L20030306",
+     "text": "That dismal fact is testimony to the insanity of valuations reached during The Great Bubble."
+    }
+   ]
+  },
+  {
+   "id": "intrinsic",
+   "family": "inv",
+   "label": "Intrinsic value, not book value",
+   "rx": "intrinsic value",
+   "say": "Each year most of the letters set a rough estimate of what Wesco stock is worth and compare it with the market price.",
+   "quotes": [
+    {
+     "letter": "L19980313",
+     "text": "Others may think differently, but the foregoing approach seems reasonable to the writer as a way of estimating intrinsic value per Wesco share."
+    },
+    {
+     "letter": "L20000303",
+     "text": "This comparison indicates that Wesco stock was then selling about 14% below intrinsic value."
+    },
+    {
+     "letter": "L19980313",
+     "text": "Instead, each dollar of book value at Wesco continues plainly to provide much less intrinsic value than a similar dollar of book value at Berkshire Hathaway."
+    }
+   ]
+  },
+  {
+   "id": "accounting",
+   "family": "real",
+   "label": "Accounting is not the economics",
+   "rx": "microeconomic reality|accounting convention|best honest guesses",
+   "say": "He reports the accounting figures and then says where they differ from what he thinks is real.",
+   "quotes": [
+    {
+     "letter": "L20010305",
+     "text": "If this proposed rule change goes into effect, our reported earnings will more closely reflect microeconomic reality as we appraise it."
+    },
+    {
+     "letter": "L20080227",
+     "text": "Uncertainties inherent in this undertaking make financial statements more mere \"best honest guesses\" than is typically the case with accounts of non-insurance-writing corporations."
+    },
+    {
+     "letter": "L19980313",
+     "text": "This supplementary breakdown of earnings differs somewhat from that used in audited financial statements which follow standard accounting convention."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "real",
+   "label": "Poor at prediction",
+   "rx": "prognosticat|poor predict",
+   "say": "He says outright that he and Wesco have often been wrong about what comes next.",
+   "quotes": [
+    {
+     "letter": "L19980313",
+     "text": "Well, we have often proved poor prognosticators."
+    },
+    {
+     "letter": "L20030306",
+     "text": "Obviously, when we purchased CORT we were poor predictors of near-term industry-wide prospects of the \"rent-to-rent\" sector of the furniture business."
+    },
+    {
+     "letter": "L20090225",
+     "text": "We will not attempt to prognosticate the effects that Wesco will suffer or when the economy will recover, but we are certain that in due course, Wesco will prosper."
+    }
+   ]
+  },
+  {
+   "id": "taxloan",
+   "family": "wes",
+   "label": "A deferred tax bill as a loan",
+   "rx": "interest-free \\\"?loan",
+   "say": "Most letters value the tax Wesco has not yet had to pay on its gains as a loan with no interest, and add it to their estimate of worth.",
+   "quotes": [
+    {
+     "letter": "L19990308",
+     "text": "Of course, so long as Wesco does not liquidate, and does not sell any appreciated assets, it has, in effect, an interest-free \"loan\" from the government equal to its deferred income taxes on the unrealized gains, subtracted in determining its net worth."
+    },
+    {
+     "letter": "L19980313",
+     "text": "However, some day, perhaps soon, major parts of the interest-free \"loan\" must be paid as assets are sold."
+    }
+   ]
+  },
+  {
+   "id": "riskprice",
+   "family": "wes",
+   "label": "Big risks only at the right price",
+   "rx": "appetite for unusually large risks|faint of heart|horrible underwriting losses",
+   "say": "He says Wesco's insurer will take very large risks only when paid enough, and that bad years should be expected along the way.",
+   "quotes": [
+    {
+     "letter": "L20060302",
+     "text": "Although we have an appetite for unusually large risks when prices are satisfactory, thus subjecting Wes-FIC to significant periodic underwriting losses, we try to create some underwriting gain as results are averaged out over many years."
+    },
+    {
+     "letter": "L20000303",
+     "text": "Wesco shareholders should continue to realize that recent marvelous underwriting results are sure to be followed, sometime, by one or more horrible underwriting losses from super-cat or other insurance written by Wes-FIC."
+    },
+    {
+     "letter": "L19980313",
+     "text": "Moreover, Wesco shareholders should continue to realize that super-cat reinsurance is not for the faint of heart."
+    }
+   ]
+  },
+  {
+   "id": "lesser",
+   "family": "wes",
+   "label": "Wesco is not Berkshire",
+   "rx": "not nearly as good|quality disparity|much less intrinsic|not an equally",
+   "say": "Year after year he tells Wesco owners that Wesco is a weaker business than Berkshire Hathaway and should not be priced as if it were the same.",
+   "quotes": [
+    {
+     "letter": "L19980313",
+     "text": "Business and human quality in place at Wesco continues to be not nearly as good, all factors considered, as that in place at Berkshire Hathaway."
+    },
+    {
+     "letter": "L19980313",
+     "text": "Moreover, the quality disparity in book value's intrinsic merits has, in recent years, been widening in favor of Berkshire Hathaway."
+    },
+    {
+     "letter": "L19980313",
+     "text": "Wesco is not an equally-good-but-smaller version of Berkshire Hathaway, better because its small size makes growth easier."
+    }
+   ]
+  },
+  {
+   "id": "deserve",
+   "family": "person",
+   "label": "Deserve what you want",
+   "rx": "deserve|deserved trust",
+   "say": "In his commencement talk he says the safest way to get what you want is to earn it, and that trust is worth more than money.",
+   "quotes": [
+    {
+     "letter": "S20070513",
+     "text": "Well, luckily, I got at a very early age the idea that the safest way to try and get what you want is to try and deserve what you want."
+    },
+    {
+     "letter": "S20070513",
+     "text": "The highest form that civilization can reach is a seamless web of deserved trust."
+    },
+    {
+     "letter": "S20070513",
+     "text": "In your own life, what you want is a seamless web of deserved trust."
+    }
+   ]
+  },
+  {
+   "id": "ownerrors",
+   "family": "person",
+   "label": "Owning his own mistakes",
+   "rx": "I felt like a fool|young and foolish|Lord knows I've|silly mistakes|disappointing profits",
+   "say": "In the speeches he often says where he went wrong, and the later letters say plainly when results are poor.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "It's so elementary though that, when it was all over, I felt like a fool."
+    },
+    {
+     "letter": "S19951231",
+     "text": "When I was young and foolish, I used to laugh at the Harvard Business School."
+    }
+   ]
+  },
+  {
+   "id": "buffett",
+   "family": "person",
+   "label": "Working with Buffett",
+   "rx": "Warren and I|a fellow like Buffett|Buffett,? whom I",
+   "say": "He talks about Warren Buffett as a partner and as someone who reasons in a particular way. The letters mostly reproduce Buffett's own words, which are not counted as his.",
+   "quotes": [
+    {
+     "letter": "S19941231",
+     "text": "One of the advantages of a fellow like Buffett, whom I've worked with all these years, is that he automatically thinks in terms of decision trees and the elementary math of permutations and combinations...."
+    },
+    {
+     "letter": "S19941231",
+     "text": "And Warren and I don't feel like we have any great advantage in the high-tech sector."
+    },
+    {
+     "letter": "S20031003",
+     "text": "Once Warren and I bought a company and the seller had a big study done by an investment banker, it was about this thick."
+    }
+   ]
+  },
+  {
+   "id": "teachers",
+   "family": "person",
+   "label": "Thinkers he borrows from",
+   "rx": "Darwin|Einstein|Planck|Keynes|Skinner|Cialdini|Whitehead|Confucius",
+   "say": "The speeches name scientists and authors he learned from and uses their ideas as examples.",
+   "quotes": [
+    {
+     "letter": "S19951231",
+     "text": "Fairly late in life I stumbled into this book, Influence, by a psychologist named Bob Cialdini, who became a super tenured hotshot on a 2,000 person faculty at a very young age."
+    },
+    {
+     "letter": "S19951231",
+     "text": "Nine, the great example of Charles Darwin is he avoided confirmation bias."
+    },
+    {
+     "letter": "S20031003",
+     "text": "The big general objection to economics was the one early described by Alfred North Whitehead when he spoke of the fatal unconnectedness of academic disciplines, wherein each professor didn't even know the models of the other disciplines, much less try to synthesize those disciplines with his own."
+    }
+   ]
+  }
+ ]
+}

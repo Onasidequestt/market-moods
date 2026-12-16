@@ -1,0 +1,1784 @@
+{
+"families": [
+{
+"id": "mind",
+"label": "How he builds a way of thinking",
+"color": "--c-ride"
+},
+{
+"id": "mis",
+"label": "How people misjudge",
+"color": "--c-right"
+},
+{
+"id": "inv",
+"label": "Markets and investing",
+"color": "--c-cut"
+},
+{
+"id": "real",
+"label": "Numbers, forecasts and economics",
+"color": "--c-stk"
+},
+{
+"id": "wes",
+"label": "Habits shown in the Wesco letters",
+"color": "--c-size"
+},
+{
+"id": "person",
+"label": "The person behind the words",
+"color": "--c-feel"
+}
+],
+"eras": [
+{
+"label": "1994–95"
+},
+{
+"label": "1998–2000"
+},
+{
+"label": "2001–03"
+},
+{
+"label": "2004–06"
+},
+{
+"label": "2007–10"
+}
+],
+"min": 1,
+"letters": [
+{
+"id": "S19941231",
+"year": 1994,
+"title": "A Lesson on Elementary Worldly Wisdom, talk at USC Business School, 1994"
+},
+{
+"id": "S19951231",
+"year": 1995,
+"title": "The Psychology of Human Misjudgment, talk at Harvard, 1995"
+},
+{
+"id": "L19980313",
+"year": 1998,
+"title": "Letter to Wesco shareholders, annual report 1997"
+},
+{
+"id": "L19990308",
+"year": 1999,
+"title": "Letter to Wesco shareholders, annual report 1998"
+},
+{
+"id": "L20000303",
+"year": 2000,
+"title": "Letter to Wesco shareholders, annual report 1999"
+},
+{
+"id": "L20010305",
+"year": 2001,
+"title": "Letter to Wesco shareholders, annual report 2000"
+},
+{
+"id": "L20020305",
+"year": 2002,
+"title": "Letter to Wesco shareholders, annual report 2001"
+},
+{
+"id": "L20030306",
+"year": 2003,
+"title": "Letter to Wesco shareholders, annual report 2002"
+},
+{
+"id": "S20031003",
+"year": 2003,
+"title": "Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs, Herb Kay lecture at UC Santa Barbara, 2003"
+},
+{
+"id": "L20040304",
+"year": 2004,
+"title": "Letter to Wesco shareholders, annual report 2003"
+},
+{
+"id": "L20050309",
+"year": 2005,
+"title": "Letter to Wesco shareholders, annual report 2004"
+},
+{
+"id": "L20060302",
+"year": 2006,
+"title": "Letter to Wesco shareholders, annual report 2005"
+},
+{
+"id": "L20070227",
+"year": 2007,
+"title": "Letter to Wesco shareholders, annual report 2006"
+},
+{
+"id": "S20070513",
+"year": 2007,
+"title": "USC Law School commencement address, 2007"
+},
+{
+"id": "L20080227",
+"year": 2008,
+"title": "Letter to Wesco shareholders, annual report 2007"
+},
+{
+"id": "L20090225",
+"year": 2009,
+"title": "Letter to Wesco shareholders, annual report 2008"
+},
+{
+"id": "L20100226",
+"year": 2010,
+"title": "Letter to Wesco shareholders, annual report 2009"
+}
+],
+"years": [
+{
+"year": 1994,
+"memos": [
+{
+"id": "S19941231",
+"title": "A Lesson on Elementary Worldly Wisdom, talk at USC Business School, 1994",
+"date": "1994-12-31",
+"words": 13389,
+"src": "https://jamesclear.com/great-speeches/a-lesson-on-elementary-worldly-wisdom-by-charlie-munger"
+}
+]
+},
+{
+"year": 1995,
+"memos": [
+{
+"id": "S19951231",
+"title": "The Psychology of Human Misjudgment, talk at Harvard, 1995",
+"date": "1995-12-31",
+"words": 10703,
+"src": "https://jamesclear.com/great-speeches/psychology-of-human-misjudgment-by-charlie-munger"
+}
+]
+},
+{
+"year": 1996,
+"memos": []
+},
+{
+"year": 1997,
+"memos": []
+},
+{
+"year": 1998,
+"memos": [
+{
+"id": "L19980313",
+"title": "Letter to Wesco shareholders, annual report 1997",
+"date": "1998-03-13",
+"words": 4090,
+"src": "https://www.berkshirehathaway.com/wesco/cm1997.pdf"
+}
+]
+},
+{
+"year": 1999,
+"memos": [
+{
+"id": "L19990308",
+"title": "Letter to Wesco shareholders, annual report 1998",
+"date": "1999-03-08",
+"words": 3745,
+"src": "https://www.berkshirehathaway.com/wesco/cm1998.pdf"
+}
+]
+},
+{
+"year": 2000,
+"memos": [
+{
+"id": "L20000303",
+"title": "Letter to Wesco shareholders, annual report 1999",
+"date": "2000-03-03",
+"words": 2876,
+"src": "https://www.berkshirehathaway.com/wesco/cm1999.pdf"
+}
+]
+},
+{
+"year": 2001,
+"memos": [
+{
+"id": "L20010305",
+"title": "Letter to Wesco shareholders, annual report 2000",
+"date": "2001-03-05",
+"words": 2611,
+"src": "https://www.berkshirehathaway.com/wesco/cm2000.pdf"
+}
+]
+},
+{
+"year": 2002,
+"memos": [
+{
+"id": "L20020305",
+"title": "Letter to Wesco shareholders, annual report 2001",
+"date": "2002-03-05",
+"words": 3017,
+"src": "https://www.berkshirehathaway.com/wesco/cm2001.pdf"
+}
+]
+},
+{
+"year": 2003,
+"memos": [
+{
+"id": "L20030306",
+"title": "Letter to Wesco shareholders, annual report 2002",
+"date": "2003-03-06",
+"words": 3528,
+"src": "https://www.berkshirehathaway.com/wesco/cm2002.pdf"
+},
+{
+"id": "S20031003",
+"title": "Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs, Herb Kay lecture at UC Santa Barbara, 2003",
+"date": "2003-10-03",
+"words": 11438,
+"src": "https://www.rbcpa.com/wp-content/uploads/2017/01/Munger_UCSBspeech.pdf"
+}
+]
+},
+{
+"year": 2004,
+"memos": [
+{
+"id": "L20040304",
+"title": "Letter to Wesco shareholders, annual report 2003",
+"date": "2004-03-04",
+"words": 3026,
+"src": "https://www.berkshirehathaway.com/wesco/cm2003.pdf"
+}
+]
+},
+{
+"year": 2005,
+"memos": [
+{
+"id": "L20050309",
+"title": "Letter to Wesco shareholders, annual report 2004",
+"date": "2005-03-09",
+"words": 3493,
+"src": "https://www.berkshirehathaway.com/wesco/cm2004.pdf"
+}
+]
+},
+{
+"year": 2006,
+"memos": [
+{
+"id": "L20060302",
+"title": "Letter to Wesco shareholders, annual report 2005",
+"date": "2006-03-02",
+"words": 3502,
+"src": "https://www.berkshirehathaway.com/wesco/cm2005.pdf"
+}
+]
+},
+{
+"year": 2007,
+"memos": [
+{
+"id": "L20070227",
+"title": "Letter to Wesco shareholders, annual report 2006",
+"date": "2007-02-27",
+"words": 3284,
+"src": "https://www.berkshirehathaway.com/wesco/cm2006.pdf"
+},
+{
+"id": "S20070513",
+"title": "USC Law School commencement address, 2007",
+"date": "2007-05-13",
+"words": 5035,
+"src": "https://jamesclear.com/great-speeches/2007-usc-law-school-commencement-address-by-charlie-munger"
+}
+]
+},
+{
+"year": 2008,
+"memos": [
+{
+"id": "L20080227",
+"title": "Letter to Wesco shareholders, annual report 2007",
+"date": "2008-02-27",
+"words": 3053,
+"src": "https://www.berkshirehathaway.com/wesco/cm2007.pdf"
+}
+]
+},
+{
+"year": 2009,
+"memos": [
+{
+"id": "L20090225",
+"title": "Letter to Wesco shareholders, annual report 2008",
+"date": "2009-02-25",
+"words": 3445,
+"src": "https://www.berkshirehathaway.com/wesco/cm2008.pdf"
+}
+]
+},
+{
+"year": 2010,
+"memos": [
+{
+"id": "L20100226",
+"title": "Letter to Wesco shareholders, annual report 2009",
+"date": "2010-02-26",
+"words": 3148,
+"src": "https://www.berkshirehathaway.com/wesco/cm2009.pdf"
+}
+]
+}
+],
+"totals": {
+"letters": 17,
+"words": 83383,
+"first": 1994,
+"last": 2010
+},
+"themes": [
+{
+"id": "intrinsic",
+"family": "inv",
+"label": "Intrinsic value, not book value",
+"say": "Each year most of the letters set a rough estimate of what Wesco stock is worth and compare it with the market price.",
+"quotes": [
+{
+"letter": "L19980313",
+"text": "Others may think differently, but the foregoing approach seems reasonable to the writer as a way of estimating intrinsic value per Wesco share."
+},
+{
+"letter": "L20000303",
+"text": "This comparison indicates that Wesco stock was then selling about 14% below intrinsic value."
+},
+{
+"letter": "L19980313",
+"text": "Instead, each dollar of book value at Wesco continues plainly to provide much less intrinsic value than a similar dollar of book value at Berkshire Hathaway."
+}
+],
+"n": 13,
+"mentions": 28,
+"bits": "00111111011110111",
+"era": [
+[
+0,
+2
+],
+[
+3,
+3
+],
+[
+3,
+4
+],
+[
+3,
+3
+],
+[
+4,
+5
+]
+]
+},
+{
+"id": "accounting",
+"family": "real",
+"label": "Accounting is not the economics",
+"say": "He reports the accounting figures and then says where they differ from what he thinks is real.",
+"quotes": [
+{
+"letter": "L20010305",
+"text": "If this proposed rule change goes into effect, our reported earnings will more closely reflect microeconomic reality as we appraise it."
+},
+{
+"letter": "L20080227",
+"text": "Uncertainties inherent in this undertaking make financial statements more mere \"best honest guesses\" than is typically the case with accounts of non-insurance-writing corporations."
+},
+{
+"letter": "L19980313",
+"text": "This supplementary breakdown of earnings differs somewhat from that used in audited financial statements which follow standard accounting convention."
+}
+],
+"n": 13,
+"mentions": 30,
+"bits": "00111111011110111",
+"era": [
+[
+0,
+2
+],
+[
+3,
+3
+],
+[
+3,
+4
+],
+[
+3,
+3
+],
+[
+4,
+5
+]
+]
+},
+{
+"id": "lesser",
+"family": "wes",
+"label": "Wesco is not Berkshire",
+"say": "Year after year he tells Wesco owners that Wesco is a weaker business than Berkshire Hathaway and should not be priced as if it were the same.",
+"quotes": [
+{
+"letter": "L19980313",
+"text": "Business and human quality in place at Wesco continues to be not nearly as good, all factors considered, as that in place at Berkshire Hathaway."
+},
+{
+"letter": "L19980313",
+"text": "Moreover, the quality disparity in book value's intrinsic merits has, in recent years, been widening in favor of Berkshire Hathaway."
+},
+{
+"letter": "L19980313",
+"text": "Wesco is not an equally-good-but-smaller version of Berkshire Hathaway, better because its small size makes growth easier."
+}
+],
+"n": 13,
+"mentions": 52,
+"bits": "00111111011110111",
+"era": [
+[
+0,
+2
+],
+[
+3,
+3
+],
+[
+3,
+4
+],
+[
+3,
+3
+],
+[
+4,
+5
+]
+]
+},
+{
+"id": "taxloan",
+"family": "wes",
+"label": "A deferred tax bill as a loan",
+"say": "Most letters value the tax Wesco has not yet had to pay on its gains as a loan with no interest, and add it to their estimate of worth.",
+"quotes": [
+{
+"letter": "L19990308",
+"text": "Of course, so long as Wesco does not liquidate, and does not sell any appreciated assets, it has, in effect, an interest-free \"loan\" from the government equal to its deferred income taxes on the unrealized gains, subtracted in determining its net worth."
+},
+{
+"letter": "L19980313",
+"text": "However, some day, perhaps soon, major parts of the interest-free \"loan\" must be paid as assets are sold."
+}
+],
+"n": 11,
+"mentions": 44,
+"bits": "00111111011110100",
+"era": [
+[
+0,
+2
+],
+[
+3,
+3
+],
+[
+3,
+4
+],
+[
+3,
+3
+],
+[
+2,
+5
+]
+]
+},
+{
+"id": "forecast",
+"family": "real",
+"label": "Poor at prediction",
+"say": "He says outright that he and Wesco have often been wrong about what comes next.",
+"quotes": [
+{
+"letter": "L19980313",
+"text": "Well, we have often proved poor prognosticators."
+},
+{
+"letter": "L20030306",
+"text": "Obviously, when we purchased CORT we were poor predictors of near-term industry-wide prospects of the \"rent-to-rent\" sector of the furniture business."
+},
+{
+"letter": "L20090225",
+"text": "We will not attempt to prognosticate the effects that Wesco will suffer or when the economy will recover, but we are certain that in due course, Wesco will prosper."
+}
+],
+"n": 9,
+"mentions": 10,
+"bits": "00110001011110110",
+"era": [
+[
+0,
+2
+],
+[
+2,
+3
+],
+[
+1,
+4
+],
+[
+3,
+3
+],
+[
+3,
+5
+]
+]
+},
+{
+"id": "wait",
+"family": "inv",
+"label": "Doing nothing when nothing is cheap",
+"say": "The letters say plainly that Wesco bought no new stocks in some years because it saw none worth buying. The speech says the same about waiting.",
+"quotes": [
+{
+"letter": "L20030306",
+"text": "Unless, however, we see a very high probability of at least 10% pre-tax returns (which translates to 61/2-7% after corporate tax), we will sit on the sidelines."
+},
+{
+"letter": "L20020305",
+"text": "The thing that should interest Wesco shareholders most with respect to 2001 is that we found no new common stocks for our insurance companies to buy."
+},
+{
+"letter": "L19980313",
+"text": "Despite present super-ebullient markets for entire businesses, making it hard for Wesco to find attractive opportunities, we do not believe that such opportunities will never come."
+}
+],
+"n": 7,
+"mentions": 10,
+"bits": "10110011011000000",
+"era": [
+[
+1,
+2
+],
+[
+2,
+3
+],
+[
+2,
+4
+],
+[
+2,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "riskprice",
+"family": "wes",
+"label": "Big risks only at the right price",
+"say": "He says Wesco's insurer will take very large risks only when paid enough, and that bad years should be expected along the way.",
+"quotes": [
+{
+"letter": "L20060302",
+"text": "Although we have an appetite for unusually large risks when prices are satisfactory, thus subjecting Wes-FIC to significant periodic underwriting losses, we try to create some underwriting gain as results are averaged out over many years."
+},
+{
+"letter": "L20000303",
+"text": "Wesco shareholders should continue to realize that recent marvelous underwriting results are sure to be followed, sometime, by one or more horrible underwriting losses from super-cat or other insurance written by Wes-FIC."
+},
+{
+"letter": "L19980313",
+"text": "Moreover, Wesco shareholders should continue to realize that super-cat reinsurance is not for the faint of heart."
+}
+],
+"n": 7,
+"mentions": 7,
+"bits": "00111111000100000",
+"era": [
+[
+0,
+2
+],
+[
+3,
+3
+],
+[
+3,
+4
+],
+[
+1,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "bubble",
+"family": "inv",
+"label": "Frothy markets and bubbles",
+"say": "In the letters he describes rising markets as frothy and, after 2000, calls the valuations of the dot-com period insane.",
+"quotes": [
+{
+"letter": "L19980313",
+"text": "As Wesco's unrealized appreciation has continued to grow in frothy markets for securities, it should be remembered that it is subject to market fluctuation, possibly dramatic on the downside, with no guaranty as to its ultimate full realization."
+},
+{
+"letter": "L20030306",
+"text": "That dismal fact is testimony to the insanity of valuations reached during The Great Bubble."
+}
+],
+"n": 6,
+"mentions": 11,
+"bits": "00111001011000000",
+"era": [
+[
+0,
+2
+],
+[
+3,
+3
+],
+[
+1,
+4
+],
+[
+2,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "incentives",
+"family": "mis",
+"label": "Incentives decide behavior",
+"say": "He says people's conduct follows what they are paid or rewarded for, and that he has always underestimated how strongly.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "And, as usual in human affairs, what determines the behavior are incentives for the decision maker."
+},
+{
+"letter": "S19941231",
+"text": "So getting the incentives right is a very, very important lesson."
+},
+{
+"letter": "S19951231",
+"text": "Well you can say, \"Everybody knows that.\" Well I think I've been in the top 5% of my age cohort all my life in understanding the power of incentives, and all my life I've underestimated it."
+}
+],
+"n": 4,
+"mentions": 37,
+"bits": "11000000100001000",
+"era": [
+[
+2,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+1,
+5
+]
+]
+},
+{
+"id": "teachers",
+"family": "person",
+"label": "Thinkers he borrows from",
+"say": "The speeches name scientists and authors he learned from and uses their ideas as examples.",
+"quotes": [
+{
+"letter": "S19951231",
+"text": "Fairly late in life I stumbled into this book, Influence, by a psychologist named Bob Cialdini, who became a super tenured hotshot on a 2,000 person faculty at a very young age."
+},
+{
+"letter": "S19951231",
+"text": "Nine, the great example of Charles Darwin is he avoided confirmation bias."
+},
+{
+"letter": "S20031003",
+"text": "The big general objection to economics was the one early described by Alfred North Whitehead when he spoke of the fatal unconnectedness of academic disciplines, wherein each professor didn't even know the models of the other disciplines, much less try to synthesize those disciplines with his own."
+}
+],
+"n": 4,
+"mentions": 61,
+"bits": "11000000100001000",
+"era": [
+[
+2,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+1,
+5
+]
+]
+},
+{
+"id": "latticework",
+"family": "mind",
+"label": "A latticework of models",
+"say": "He says facts only become usable when they hang on a framework of ideas drawn from many fields, and that one field alone is not enough.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "If the facts don't hang together on a latticework of theory, you don't have them in a usable form."
+},
+{
+"letter": "S19941231",
+"text": "You've got to hang experience on a latticework of models in your head."
+},
+{
+"letter": "S20031003",
+"text": "For some odd reason, I had an early and extreme multidisciplinary cast of mind."
+}
+],
+"n": 3,
+"mentions": 11,
+"bits": "10000000100001000",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+1,
+5
+]
+]
+},
+{
+"id": "hammer",
+"family": "mind",
+"label": "The man with a hammer",
+"say": "A person trained in one method tends to see every problem as fitting that method. He treats this as a common source of error, even among bright people.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "Again, to the man with a hammer, every problem looks like a nail."
+},
+{
+"letter": "S19951231",
+"text": "What gummed up Skinner's reputation is that he developed a case of what I always call man-with-a-hammer syndrome, to the man with a hammer, every problem tends to look pretty much like a nail."
+}
+],
+"n": 3,
+"mentions": 13,
+"bits": "11000000100000000",
+"era": [
+[
+2,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "smartdumb",
+"family": "mind",
+"label": "Smart people make dumb mistakes",
+"say": "He returns to the point that intelligence does not protect people from avoidable errors, and that the same few errors recur.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "Terribly smart people make totally bonkers mistakes by failing to pay heed to it."
+},
+{
+"letter": "S19951231",
+"text": "Smart people make these terrible blunders."
+},
+{
+"letter": "S19941231",
+"text": "You never get totally over making silly mistakes."
+}
+],
+"n": 3,
+"mentions": 10,
+"bits": "11000000100000000",
+"era": [
+[
+2,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "misjudge",
+"family": "mis",
+"label": "A list of causes of human misjudgment",
+"say": "He treats the study of how minds go wrong as basic equipment, and in his Harvard talk he works through a list of standard causes.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "The elementary part of psychology-the psychology of misjudgment, as I call it-is a terribly important thing to learn."
+},
+{
+"letter": "S19941231",
+"text": "And the other is to evaluate the psychological factors that cause subconscious conclusions-many of which are wrong."
+}
+],
+"n": 3,
+"mentions": 25,
+"bits": "11000000100000000",
+"era": [
+[
+2,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "envy",
+"family": "mis",
+"label": "Envy and resentment",
+"say": "He calls envy a strong and underrated driver of behavior and, in the commencement talk, a disastrous way to think.",
+"quotes": [
+{
+"letter": "S19951231",
+"text": "Well, envy/jealousy made what, two out of the 10 commandments."
+},
+{
+"letter": "S20031003",
+"text": "Envy wisely got a very strong condemnation in the laws of Moses."
+},
+{
+"letter": "S20070513",
+"text": "Generally speaking, envy, resentment, revenge, and self-pity are disastrous modes of thought."
+}
+],
+"n": 3,
+"mentions": 14,
+"bits": "01000000100001000",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+1,
+5
+]
+]
+},
+{
+"id": "efficient",
+"family": "inv",
+"label": "Markets are partly efficient",
+"say": "He says it is hard to beat the market by being clever, and also that the market is not fully efficient. He calls the extreme version of the theory \"bonkers\".",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "Well, the efficient market theory is obviously roughly right-meaning that markets are quite efficient and it's quite hard for anybody to beat the market by significant margins as a stock picker by just being intelligent and working in a disciplined way."
+},
+{
+"letter": "S19941231",
+"text": "So the answer is that it's partly efficient and partly inefficient."
+},
+{
+"letter": "S19941231",
+"text": "By definition, everybody can't beat the market."
+}
+],
+"n": 3,
+"mentions": 17,
+"bits": "11000000100000000",
+"era": [
+[
+2,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "loadup",
+"family": "inv",
+"label": "Few bets, held heavily",
+"say": "He says a few well-understood holdings beat a wide spread, and that good chances are rare enough to act on fully.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "And when you get a few, you really load up."
+},
+{
+"letter": "S19941231",
+"text": "And it makes sense to load up on the very few good insights you have instead of pretending to know everything about everything at all times."
+},
+{
+"letter": "L20090225",
+"text": "Concentration has worked out very well in the past as evidenced by significant realized investment gains."
+}
+],
+"n": 3,
+"mentions": 8,
+"bits": "10000000100000010",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+1,
+5
+]
+]
+},
+{
+"id": "ownerrors",
+"family": "person",
+"label": "Owning his own mistakes",
+"say": "In the speeches he often says where he went wrong, and the later letters say plainly when results are poor.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "It's so elementary though that, when it was all over, I felt like a fool."
+},
+{
+"letter": "S19951231",
+"text": "When I was young and foolish, I used to laugh at the Harvard Business School."
+}
+],
+"n": 3,
+"mentions": 5,
+"bits": "11000000000000001",
+"era": [
+[
+2,
+2
+],
+[
+0,
+3
+],
+[
+0,
+4
+],
+[
+0,
+3
+],
+[
+1,
+5
+]
+]
+},
+{
+"id": "checklist",
+"family": "mind",
+"label": "Use a checklist",
+"say": "He recommends running through a list of tools or causes one by one rather than hoping the right idea turns up.",
+"quotes": [
+{
+"letter": "S20031003",
+"text": "You've got to use those tools checklist-style, because you'll miss a lot if you just hope that the right tool is going to pop up unaided whenever you need it."
+},
+{
+"letter": "S20031003",
+"text": "But if you've got a full list of tools, and go through them in your mind, checklist-style, you will find a lot of answers that you won't find any other way."
+},
+{
+"letter": "S20070513",
+"text": "Checklist routines avoid a lot of errors."
+}
+],
+"n": 2,
+"mentions": 7,
+"bits": "00000000100001000",
+"era": [
+[
+0,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+1,
+5
+]
+]
+},
+{
+"id": "denial",
+"family": "mis",
+"label": "Denial",
+"say": "He names denial as a cause of error: people refuse to take in facts that are too painful.",
+"quotes": [
+{
+"letter": "S19951231",
+"text": "My second factor is simple psychological denial."
+},
+{
+"letter": "S19941231",
+"text": "But if you want to live the best sort of life, I would urge each of you not to use the psychological denial mode."
+}
+],
+"n": 2,
+"mentions": 6,
+"bits": "11000000000000000",
+"era": [
+[
+2,
+2
+],
+[
+0,
+3
+],
+[
+0,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "consistency",
+"family": "mis",
+"label": "Clinging to a first conclusion",
+"say": "He says people hold on to conclusions they already reached, even when new evidence points the other way.",
+"quotes": [
+{
+"letter": "S19951231",
+"text": "Wherever you turn, this consistency and commitment tendency is affecting you."
+},
+{
+"letter": "S19951231",
+"text": "And if Max Planck's crowd had this consistency and commitment tendency that kept their old inclusions intact in spite of disconfirming evidence, you can imagine what the crowd that you and I are part of behaves like."
+}
+],
+"n": 2,
+"mentions": 14,
+"bits": "01000000000001000",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+0,
+4
+],
+[
+0,
+3
+],
+[
+1,
+5
+]
+]
+},
+{
+"id": "socialproof",
+"family": "mis",
+"label": "Following the crowd",
+"say": "He says people take their cue from what others do, and that market prices are themselves a form of this.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "The psychologists use the term social proof."
+},
+{
+"letter": "S19951231",
+"text": "Big-shot businessmen get into these waves of social proof."
+},
+{
+"letter": "S19951231",
+"text": "I mean the prices on the market are the ultimate form of social proof, reflecting what other people think, and so the combination is very powerful."
+}
+],
+"n": 2,
+"mentions": 10,
+"bits": "11000000000000000",
+"era": [
+[
+2,
+2
+],
+[
+0,
+3
+],
+[
+0,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "authority",
+"family": "mis",
+"label": "Over-trusting authority",
+"say": "He lists excess deference to authority figures as a cause of error and gives examples from experiments and from flying.",
+"quotes": [
+{
+"letter": "S20070513",
+"text": "We're all subject to control to some extent by authority figures-particularly authority figures that are rewarding us."
+}
+],
+"n": 2,
+"mentions": 8,
+"bits": "01000000000001000",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+0,
+4
+],
+[
+0,
+3
+],
+[
+1,
+5
+]
+]
+},
+{
+"id": "lolla",
+"family": "mis",
+"label": "Several forces at once",
+"say": "His word for a result produced when four or five tendencies or models act together. He says he has looked for such effects all his life.",
+"quotes": [
+{
+"letter": "S19951231",
+"text": "When you get these lollapalooza effects you will almost always find four or five of these things working together."
+},
+{
+"letter": "S20031003",
+"text": "And of course I've been searching for lollapalooza results all my life, so I'm very interested in models that explain their occurrence."
+}
+],
+"n": 2,
+"mentions": 4,
+"bits": "01000000100000000",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "taxcompound",
+"family": "inv",
+"label": "Compounding and the cost of taxes",
+"say": "He shows with arithmetic how paying tax only at the end beats paying every year, and warns against letting tax decide business choices.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "If you're going to buy something which compounds for 30 years at 15% per annum and you pay one 35% tax at the very end, the way that works out is that after taxes, you keep 13.3% per annum."
+},
+{
+"letter": "S19941231",
+"text": "But in terms of business mistakes that I've seen over a long lifetime, I would say that trying to minimize taxes too much is one of the great standard causes of really dumb mistakes."
+}
+],
+"n": 2,
+"mentions": 7,
+"bits": "10000000100000000",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "deserve",
+"family": "person",
+"label": "Deserve what you want",
+"say": "In his commencement talk he says the safest way to get what you want is to earn it, and that trust is worth more than money.",
+"quotes": [
+{
+"letter": "S20070513",
+"text": "Well, luckily, I got at a very early age the idea that the safest way to try and get what you want is to try and deserve what you want."
+},
+{
+"letter": "S20070513",
+"text": "The highest form that civilization can reach is a seamless web of deserved trust."
+},
+{
+"letter": "S20070513",
+"text": "In your own life, what you want is a seamless web of deserved trust."
+}
+],
+"n": 2,
+"mentions": 8,
+"bits": "01000000000001000",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+0,
+4
+],
+[
+0,
+3
+],
+[
+1,
+5
+]
+]
+},
+{
+"id": "buffett",
+"family": "person",
+"label": "Working with Buffett",
+"say": "He talks about Warren Buffett as a partner and as someone who reasons in a particular way. The letters mostly reproduce Buffett's own words, which are not counted as his.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "One of the advantages of a fellow like Buffett, whom I've worked with all these years, is that he automatically thinks in terms of decision trees and the elementary math of permutations and combinations...."
+},
+{
+"letter": "S19941231",
+"text": "And Warren and I don't feel like we have any great advantage in the high-tech sector."
+},
+{
+"letter": "S20031003",
+"text": "Once Warren and I bought a company and the seller had a big study done by an investment banker, it was about this thick."
+}
+],
+"n": 2,
+"mentions": 7,
+"bits": "10000000100000000",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "backward",
+"family": "mind",
+"label": "Think backward as well as forward",
+"say": "He suggests flipping a problem around and working it from the end as well as from the start.",
+"quotes": [
+{
+"letter": "S20031003",
+"text": "Generally I recommend and use in problem solving cut-to-the quick algorithms, and I find you have to use them both forward and backward."
+},
+{
+"letter": "S20031003",
+"text": "Anyway, I recommend that sort of mental trickery to all of you, flipping one's thinking both backward and forward."
+}
+],
+"n": 1,
+"mentions": 2,
+"bits": "00000000100000000",
+"era": [
+[
+0,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "higherorder",
+"family": "mind",
+"label": "Follow the consequences of the consequences",
+"say": "He faults economics for stopping at the first effect of a change and not following what that effect sets off in turn.",
+"quotes": [
+{
+"letter": "S20031003",
+"text": "This defect is quite understandable, because the consequences have consequences, and the consequences of the consequences have consequences, and so on."
+},
+{
+"letter": "S20031003",
+"text": "He didn't try to determine second order and higher order effects."
+},
+{
+"letter": "S20031003",
+"text": "It really gums up this nice discipline of theirs, which is so much simpler when you ignore second and third order consequences."
+}
+],
+"n": 1,
+"mentions": 10,
+"bits": "00000000100000000",
+"era": [
+[
+0,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "circle",
+"family": "mind",
+"label": "Stay inside your circle of competence",
+"say": "He says each person has an area they understand and should play inside it, and that the area can be widened slowly through work.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "Every person is going to have a circle of competence."
+},
+{
+"letter": "S19941231",
+"text": "And you've got to play within your own circle of competence."
+},
+{
+"letter": "S19941231",
+"text": "And people who could never win a chess tournament or stand in center court in a respectable tennis tournament can rise quite high in life by slowly developing a circle of competence-which results partly from what they were born with and partly from what they slowly develop through work."
+}
+],
+"n": 1,
+"mentions": 3,
+"bits": "10000000000000000",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+0,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "physenvy",
+"family": "mind",
+"label": "Economics cut off from other fields",
+"say": "In his talk to economists he says the subject is weakened by keeping to its own models and by copying the precision of physics.",
+"quotes": [
+{
+"letter": "S20031003",
+"text": "The big general objection to economics was the one early described by Alfred North Whitehead when he spoke of the fatal unconnectedness of academic disciplines, wherein each professor didn't even know the models of the other disciplines, much less try to synthesize those disciplines with his own."
+},
+{
+"letter": "S20031003",
+"text": "I want economics to pick up the basic ethos of hard science, the full attribution habit, but not the craving for an unattainable precision that comes from physics envy."
+},
+{
+"letter": "S20031003",
+"text": "Yet people take four courses in economics, go to business school, have all these IQ points and write all these essays, but they can't synthesize worth a damn."
+}
+],
+"n": 1,
+"mentions": 9,
+"bits": "00000000100000000",
+"era": [
+[
+0,
+2
+],
+[
+0,
+3
+],
+[
+1,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "pari",
+"family": "inv",
+"label": "The racetrack as a model of a market",
+"say": "In his USC talk he uses betting at a racetrack to explain how a market sets prices, and how a bet can be good even when the favorite is obvious.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "The model I like-to sort of simplify the notion of what goes on in a market for common stocks-is the pari-mutuel system at the racetrack."
+},
+{
+"letter": "S19941231",
+"text": "If you stop to think about it, a pari-mutuel system is a market."
+}
+],
+"n": 1,
+"mentions": 9,
+"bits": "10000000000000000",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+0,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+},
+{
+"id": "scale",
+"family": "inv",
+"label": "Why some businesses win",
+"say": "In his USC talk he lists the advantages of size that help a business last, such as cost curves, advertising reach and brand recognition.",
+"quotes": [
+{
+"letter": "S19941231",
+"text": "Now we're getting closer to investment analysis-because in terms of which businesses succeed and which businesses fail, advantages of scale are ungodly important."
+},
+{
+"letter": "S19941231",
+"text": "For example, you can get advantages of scale from TV advertising."
+},
+{
+"letter": "S19941231",
+"text": "And your advantage of scale can be an informational advantage."
+}
+],
+"n": 1,
+"mentions": 17,
+"bits": "10000000000000000",
+"era": [
+[
+1,
+2
+],
+[
+0,
+3
+],
+[
+0,
+4
+],
+[
+0,
+3
+],
+[
+0,
+5
+]
+]
+}
+]
+}

@@ -1,0 +1,216 @@
+{
+ "slug": "munger-letters",
+ "person": "Charlie Munger",
+ "doc": [
+  "piece",
+  "pieces"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/munger-letters",
+ "min": 1,
+ "skip": [],
+ "eras": [
+  [
+   "1994–95",
+   1994,
+   1996
+  ],
+  [
+   "1998–2000",
+   1998,
+   2001
+  ],
+  [
+   "2001–03",
+   2001,
+   2004
+  ],
+  [
+   "2004–06",
+   2004,
+   2007
+  ],
+  [
+   "2007–10",
+   2007,
+   2011
+  ]
+ ],
+ "kicker": "A visual guide to the letters and speeches",
+ "title": "What Charlie Munger kept coming back to",
+ "byline": "in Wesco letters and public talks",
+ "hero": "Charlie Munger wrote to Wesco Financial shareholders each year as its chairman, and he gave public talks. We read {N} pieces in all: 13 of his Wesco letters, written for the years 1997 to 2009, and four speeches given between 1994 and 2007. We marked which ideas each one returns to. This is a small set, and the page says below what we could not find. The writing is free to read, and it is better than any summary of it.",
+ "source_url": "https://www.berkshirehathaway.com/wesco/WescoHome.html",
+ "source_btn": "Read the Wesco letters at Berkshire Hathaway",
+ "thesis": "The letters are plain business reports. The speeches are where he explains how he thinks: models from many fields, incentives, and the ways minds go wrong.",
+ "lede": "The two kinds of writing show different sides. The letters keep returning to what the accounts leave out, what Wesco will not pay for, and what he cannot predict. The speeches return to incentives, to a toolbox of ideas from many subjects, and to a list of habits of mind that lead people astray.",
+ "tiles": [
+  [
+   "{N}",
+   "Pieces read: 13 letters and 4 speeches, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, roughly the length of a long book"
+  ],
+  [
+   "{n:accounting} of 13",
+   "Letters that set the accounting figures beside what he thinks is real"
+  ],
+  [
+   "{n:incentives} of 4",
+   "Speeches that stress the power of incentives"
+  ],
+  [
+   "{n:wait} of {N}",
+   "Pieces that talk of waiting, sitting out or finding nothing worth buying"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The set is uneven. The 13 letters run about 3,000 words each and repeat many sentences from year to year. The 4 speeches are longer and each was given once. An idea from a speech can reach at most 4 pieces, so a small count here does not mean the idea was minor to him. The 1994 and 1995 speeches are dated only by year. The Wesco letters before 1998 were not found (see the notes at the end).",
+ "vs": {
+  "title": "The usual habit, and what he says",
+  "explain": "Standard practice is to trust the reported profit, spread money widely, always have a view and follow what others do. He often goes the other way.",
+  "left": "The usual habit",
+  "right": "What he says",
+  "rows": [
+   [
+    "Report only the profit the accounting rules produce.",
+    "accounting:0"
+   ],
+   [
+    "Spread money across many holdings.",
+    "loadup:1"
+   ],
+   [
+    "Always have a forecast.",
+    "forecast:0"
+   ],
+   [
+    "Assume clever people do not make dumb mistakes.",
+    "smartdumb:0"
+   ],
+   [
+    "Buy something every year.",
+    "wait:0"
+   ]
+  ],
+  "take": "{q:wait:0}"
+ },
+ "rules": {
+  "title": "Five things the pieces push back on",
+  "items": [
+   [
+    "Buying when nothing is cheap",
+    "wait:0"
+   ],
+   [
+    "Taking big risks at a low price",
+    "riskprice:0"
+   ],
+   [
+    "Treating an accounting number as the economics",
+    "accounting:0"
+   ],
+   [
+    "Staying inside one field of study",
+    "latticework:1"
+   ],
+   [
+    "Thinking only forward",
+    "backward:1"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person behind the words",
+  "explain": "Here he says more about himself than the letters allow: what he learned from, how he thinks about trust, and where he says he went wrong.",
+  "family": "person",
+  "extra": [
+   "smartdumb"
+  ]
+ },
+ "adds": {
+  "title": "What the pieces add up to",
+  "explain": "Sorted by how each idea behaves across the {N} pieces. Speech ideas can reach at most 4 pieces.",
+  "cols": [
+   {
+    "title": "Across the letters",
+    "items": [
+     "Reported accounting against what he thinks is real",
+     "A yearly note that Wesco is not as good as Berkshire",
+     "A deferred tax bill treated as a loan with no interest",
+     "Estimates of intrinsic value set against the share price"
+    ]
+   },
+   {
+    "title": "In the speeches",
+    "items": [
+     "Incentives as the main driver of behavior",
+     "A list of ways people misjudge, from envy to following the crowd",
+     "A latticework of models from many fields, used checklist-style",
+     "Doubt about economics when it ignores other subjects"
+    ]
+   },
+   {
+    "title": "In both",
+    "items": [
+     "Patience when nothing is cheap",
+     "A few big bets rather than many small ones",
+     "Plain admission of mistakes and of what cannot be predicted"
+    ]
+   }
+  ],
+  "take": "His own short version, from a speech: {q:latticework:1}"
+ },
+ "source": {
+  "title": "Read the pieces themselves",
+  "para": "This page shows the pattern. The Wesco letters are where his reasoning on Wesco's accounts lives, and Berkshire Hathaway hosts every one free of charge. The speech transcripts we read are on the pages listed in the notes below.",
+  "buttons": [
+   [
+    "All Wesco letters, 1998 to 2010",
+    "https://www.berkshirehathaway.com/wesco/WescoHome.html"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} pieces, about {wordsk},000 words. Thirteen are the chairman's letters to Wesco Financial shareholders that Berkshire Hathaway lists on its Wesco page, written for the annual reports covering 1997 to 2009 and dated by the signing date at the end. Four are speeches: A Lesson on Elementary Worldly Wisdom at the USC Business School (1994), The Psychology of Human Misjudgment at Harvard (1995), Academic Economics at the University of California, Santa Barbara (3 October 2003) and the USC Law School commencement address (13 May 2007)."
+  ],
+  [
+   "Where the speeches came from.",
+   "We found no transcript of these four on a university or firm page. The USC and Harvard talks were read on the speech archive at jamesclear.com. The Santa Barbara lecture was read from the PDF at rbcpa.com, a transcript made by Whitney Tilson of T2 Partners and lightly edited by Munger afterwards. These are third-party copies, and we cannot confirm them against the recordings. The 1994 and 1995 talks are dated 31 December of their year because we have only the year. The Santa Barbara questions and answers were left out, and only his prepared talk was kept. Audience reactions and bracketed notes were removed."
+  ],
+  [
+   "What could not be found.",
+   "Wesco's letters before the 1997 report. Wesco's annual reports on EDGAR for 1994 to 1997 are the 10-K filings only, and none carries a chairman's letter, so nothing was added from there. The letters of the 1980s and early 1990s were not found anywhere openly posted. Other speeches we looked for, among them Stanford Law (1996), the foundation financial officers talks (1998, 2000), Practical Thought About Practical Thought, the University of Michigan (2017), Caltech (2020) and Daily Journal meetings, were skipped. We found only summaries, text without speaker labels so that his words could not be separated from the questions, transcripts by volunteers of uncertain completeness, or copies of the book Poor Charlie's Almanack, which we did not use."
+  ],
+  [
+   "What was left out.",
+   "His books, third-party quotation pages, and the financial statements and tables around each letter. Lines in the letters where he quotes Warren Buffett stayed in the files, so a few counts include them, and none is used as a quotation."
+  ],
+  [
+   "How to read the counts.",
+   "Each count is a keyword screen: a piece counts for an idea when its words appear at least once. Many sentences in the letters repeat nearly word for word each year, so the letter counts show what he kept restating as much as what he thought most. Quotations are checked against the texts word for word."
+  ]
+ ],
+ "affiliation": "Charlie Munger, Wesco Financial or Berkshire Hathaway",
+ "owner": "the Wesco letters are © Wesco Financial Corporation, and the speeches belong to their authors and hosts",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Charlie Munger Kept Coming Back To",
+  "subtitle": "Ideas from 13 Wesco letters and 4 speeches, 1994 to 2010",
+  "summary": "Charlie Munger's Wesco Financial shareholder letters and four public speeches, read for the ideas he returns to: how he thinks, how he says people go wrong, and what he says he cannot predict.",
+  "facts": [
+   "13 letters and 4 speeches, 1994 to 2010",
+   "33 ideas",
+   "Every quotation checked word for word"
+  ]
+ }
+}
