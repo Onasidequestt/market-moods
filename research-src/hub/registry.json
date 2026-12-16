@@ -302,6 +302,22 @@
       "updated": "2026-12-15"
     },
     {
+      "id": "agree-and-differ",
+      "section": "across",
+      "kind": "Side by side",
+      "status": "live",
+      "href": "agree-and-differ.html",
+      "title": "Where They Agree, and Where They Don't",
+      "subtitle": "Their own words, one question at a time",
+      "summary": "What 27 well-known investors wrote on nine questions, from forecasting the market to holding cash, set side by side in their own exact words. They were not answering each other, and nothing here says who is right.",
+      "facts": [
+        "9 questions",
+        "27 people",
+        "72 checked quotations"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "sleep-letters",
       "section": "letters",
       "kind": "Visual guide",

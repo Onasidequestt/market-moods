@@ -1,0 +1,51 @@
+{
+ "title": "Where They Agree, and Where They Don't",
+ "slug": "agree-and-differ",
+ "intro": "Well-known investors, one question at a time. On some questions many of them say the same thing. On others they split. This page sets their own exact words side by side.",
+ "caveat": "They were not answering each other. They wrote in different years, about different markets, and in different jobs: some run a fund, some run a company, some teach. A sentence shows what that person wrote in that piece, not a full account of their view. We do not say who is right.",
+ "topics": [
+  {"id": "forecast", "kind": "agree", "title": "Can anyone call the market?", "fact": "A theme about forecasts turns up in more than half of our studies. In their own words, these writers say they cannot predict markets and do not try.",
+   "sides": [{"label": "No, and we do not try", "items": [
+    "graham-writings|forecast|But I think you must agree", "buffett-themes|forecast|I am not in the business", "munger-letters|forecast|Well, we have often proved", "bogle-speeches|forecast|But you know as well as I", "marks-themes|forecast|Thus predictions are often", "miller-letters|uncertainty|The trick is not to predict", "akre-letters|forecast|We don't try to predict", "hawkins-letters|noforecast|We cannot accurately call", "romick-commentary|forecast|We can neither predict", "rochon-letters|predict|Trying to foresee", "nygren-commentary|forecast|At Oakmark, we don't have", "smith-letters|forecast|Obviously, I do not know", "baron-letters|predict|We do not try to predict wars"]}]},
+  {"id": "risk", "kind": "agree", "title": "What is risk?", "fact": "Several of them reject the idea that risk means a price that moves around. They define it as losing money for good.",
+   "sides": [{"label": "Risk is losing money, not a moving price", "items": [
+    "graham-writings|efficient|What bothers me is that", "marks-themes|loss|", "akre-letters|risk|When we speak of risk, we are not", "nygren-commentary|riskprice|To us, risk means", "romick-commentary|permloss|It's our job to structure"]}]},
+  {"id": "mistakes", "kind": "agree", "title": "Owning mistakes", "fact": "Many of these writers name their own errors in print, often with the name of the company and what it cost.",
+   "sides": [{"label": "They say so in writing", "items": [
+    "buffett-themes|mistakes|My first mistake, of course", "watsa-letters|mistake|Since we began in September 1985", "sleep-letters|mistakes|Investment mistakes are inevitable", "rochon-letters|mistakes|My mistake, of golden", "nygren-commentary|mistakes|Our big mistake was", "ackman-letters|mistake|We deeply regret this mistake", "akre-letters|mistakes|In some cases, we believe", "hussman-comments|mistakes|So we have been wrong", "damodaran-blog|dontknow|Bill was right, I was wrong", "pabrai-talks|mistake|The biggest mistakes I have made"]}]},
+  {"id": "holdings", "kind": "differ", "title": "A few holdings, or many?", "fact": "Some put most of their money in a handful of businesses and say so. Others spread it widely, and say that is the point.",
+   "sides": [{"label": "A few", "items": [
+    "buffett-themes|concentrate|We diversify substantially less", "druckenmiller-talks|concentrate|Well, I think diversification", "hawkins-letters|concentrate|Taking positions that are 5%", "akre-letters|conc|As in years past", "ackman-letters|concentrated|Our strategy of investment concentration", "pabrai-talks|concentrate|Ten stocks, or eight"]},
+    {"label": "Many", "items": [
+    "graham-writings|diversify|To give yourself the best odds", "gayner-letters|diversify|Diversification is a necessary condition", "dalio-essays|diversify|It is for these reasons", "gross-outlooks|leverage|Beware of leverage and non-diversification"]}]},
+  {"id": "index", "kind": "differ", "title": "Index funds", "fact": "An index fund buys every share in a market index and charges little. Some of these writers recommend it for most people. Others, who pick stocks for a living, make the case for doing that.",
+   "sides": [{"label": "For most people, an index fund", "items": [
+    "bogle-speeches|active|Conceptually, there's no reason", "pabrai-talks|index|I am saying that you can take", "damodaran-blog|passive|In short, if you don't like markets"]},
+    {"label": "The case for picking stocks", "items": [
+    "nygren-commentary|active|In fact, we concluded", "romick-commentary|benchmark|In our view, these investors exchange"]},
+    {"label": "It depends on the investor, or the market", "items": [
+    "hussman-comments|passive|As I've often emphasized", "miller-letters|activepassive|Index funds do particularly well"]}]},
+  {"id": "buybacks", "kind": "differ", "title": "Share buybacks", "fact": "A buyback is a company using its cash to buy its own shares. Some of these writers welcome it. Others are wary, or say it depends on the price paid.",
+   "sides": [{"label": "Welcome", "items": [
+    "hawkins-letters|buyback|As long as our corporate partners", "nygren-commentary|buyback|We generally prefer share repurchase"]},
+    {"label": "Wary", "items": [
+    "leonard-letters|buyback|My sense from the research", "smith-letters|buybacks|On the whole we are not impressed"]},
+    {"label": "Only at the right price", "items": [
+    "mauboussin-papers|buyback|Ideally, companies would pay attention", "leonard-letters|buyback|Buybacks of over-valued stock"]}]},
+  {"id": "cash", "kind": "differ", "title": "Holding cash", "fact": "When they find little worth buying, some let cash build up and wait. Others say to stay invested and not try to time the market. Several of the cash holders also say their cash is not a market call.",
+   "sides": [{"label": "Hold cash until prices are right", "items": [
+    "munger-letters|wait|Unless, however, we see", "hawkins-letters|cash|Cash levels are the residual", "sleep-letters|cash|Whilst we are conscious", "romick-commentary|cash|We remain with a large cash cushion", "akre-letters|cash|In other words, we treat cash", "hussman-comments|defense|Again, given current valuation"]},
+    {"label": "Stay invested", "items": [
+    "bogle-speeches|staycourse|For the long-term investor", "nygren-commentary|forecast|That's what makes market timing", "baron-letters|longterm|However, there has not been"]}]},
+  {"id": "debt", "kind": "differ", "title": "Borrowed money", "fact": "Most of them warn against debt. A few describe using it on purpose, as a tool.",
+   "sides": [{"label": "Stay away from it", "items": [
+    "buffett-themes|debt|History tells us that leverage", "marks-themes|leverage|Leverage magnifies outcomes", "sleep-letters|nolever|It is worth noting also", "pabrai-talks|leverage|The most important thing when", "baron-letters|leverage|Make sure your balance sheet"]},
+    {"label": "A tool, used with care", "items": [
+    "ackman-letters|leverage|This low-cost, long-term leverage", "asness-perspectives|leverage|In addition, many of AQR's"]}]},
+  {"id": "efficient", "kind": "differ", "title": "Are market prices right?", "fact": "The efficient market idea says prices already reflect what is known, so beating the market is hard. These writers land in different places on it.",
+   "sides": [{"label": "Mostly, which is why it is hard to beat", "items": [
+    "munger-letters|efficient|So the answer is that it's partly", "marks-themes|efficient|It's not easy to get", "mauboussin-papers|efficient|The crowd is often wise", "asness-perspectives|efficient|I have written elsewhere"]},
+    {"label": "Not when it matters", "items": [
+    "grantham-letters|efficient|In complete contrast, late 1999"]}]}
+ ]
+}
