@@ -1,0 +1,213 @@
+{
+ "slug": "asness-perspectives",
+ "person": "Cliff Asness",
+ "doc": [
+  "essay",
+  "essays"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/asness-perspectives",
+ "min": 1,
+ "skip": [
+  "C20250321",
+  "C20250508"
+ ],
+ "eras": [
+  [
+   "2014–15",
+   2014,
+   2016
+  ],
+  [
+   "2016–17",
+   2016,
+   2018
+  ],
+  [
+   "2018–19",
+   2018,
+   2020
+  ],
+  [
+   "2020–21",
+   2020,
+   2022
+  ],
+  [
+   "2022–23",
+   2022,
+   2024
+  ],
+  [
+   "2024–26",
+   2024,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the essays",
+ "title": "What Cliff Asness kept coming back to",
+ "byline": "on the AQR website",
+ "hero": "Cliff Asness has written \"Cliff's Perspectives\" for the AQR website since September 2014. We read {N} of his essays, {first} to {last}, and marked which ideas each one returns to. One of them is co-signed with Antti Ilmanen and Daniel Villalon. This page shows the pattern. The essays are free to read, and they are better than any summary of them.",
+ "source_url": "https://www.aqr.com/Insights/Perspectives",
+ "source_btn": "Read the essays at AQR",
+ "thesis": "He argues for a few simple strategies, such as value and momentum, and spends most of his words on the evidence, the critics and the bad years.",
+ "lede": "The essays come back to the same few things: what the evidence really shows, why good strategies have long bad stretches, what you pay for what you get, and a good deal of humour along the way.",
+ "tiles": [
+  [
+   "{N}",
+   "Essays read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all"
+  ],
+  [
+   "{n:value} of {N}",
+   "Essays that discuss value investing"
+  ],
+  [
+   "{n:humble} of {N}",
+   "Essays where he admits he could be wrong"
+  ],
+  [
+   "{n:academics} of {N}",
+   "Essays that name Fama, Shiller, Buffett or another thinker"
+  ]
+ ],
+ "years": {
+  "title": "He wrote most in 2017",
+  "explain": "Essays per year. Pick a year to see what he wrote, with links to each essay on AQR's site.",
+  "take": "2017 has the most essays, and the later years have fewer, longer ones."
+ },
+ "grid_note": "The essays run from a few hundred to more than ten thousand words, so an idea has more room to appear in some than in others. Compare periods with that in mind.",
+ "vs": {
+  "title": "He answers the usual objection",
+  "explain": "Much of what he writes is a reply to something people often say about investing, followed by his answer.",
+  "left": "What people say",
+  "right": "What the essays say",
+  "rows": [
+   [
+    "Every strategy gets too crowded.",
+    "crowd:0"
+   ],
+   [
+    "It is all data mining.",
+    "critics:2"
+   ],
+   [
+    "Private assets are calmer, so they are safer.",
+    "privates:0"
+   ],
+   [
+    "Time the factors when they look cheap.",
+    "timing:1"
+   ]
+  ],
+  "take": "{q:humble:2}"
+ },
+ "rules": {
+  "title": "Five things he warns against",
+  "items": [
+   [
+    "Paying alpha fees for beta",
+    "beta:1"
+   ],
+   [
+    "Smoothed returns as safety",
+    "privates:0"
+   ],
+   [
+    "Trusting a backtest as is",
+    "datamine:0"
+   ],
+   [
+    "Holding more than you can stick with",
+    "pain:0"
+   ],
+   [
+    "Treating anything as free",
+    "freelunch:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the essays",
+  "explain": "These are investment essays, but a good part of each one is about people and about him: the scholars he cites, his colleagues, his critics, his sports teams and what he got wrong.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the essays add up to",
+  "explain": "Sorted by how each idea behaves across the {N} essays.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Value and momentum, as a system",
+     "Show the evidence and answer the critics",
+     "Diversification matters most",
+     "Admit mistakes, usually with a joke"
+    ]
+   },
+   {
+    "title": "Louder in some years",
+    "items": [
+     "Risk parity and hedge fund fees, 2014 to 2018",
+     "Factor timing, in 2016 and 2017",
+     "Value spreads and the value drawdown, 2020 to 2023"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Fewer essays, but longer ones",
+     "From factors to private assets and hedge fund fees",
+     "ESG and shorting appear in 2017 and again from 2021 to 2023"
+    ]
+   }
+  ],
+  "take": "In his words: {q:diversify:0}"
+ },
+ "source": {
+  "title": "Read the essays themselves",
+  "para": "This page shows the pattern. The essays are where the reasoning lives, and AQR publishes each one free of charge.",
+  "buttons": [
+   [
+    "All essays, {first} to today",
+    "https://www.aqr.com/Insights/Perspectives"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} essays by Cliff Asness on AQR's \"Cliff's Perspectives\" page, {first}–{last}, about {wordsk},000 words. Each is dated with its published date. One is co-signed: \"A Positive Stock-Bond Correlation Is a Terrible Reason to Add More Equity Risk to Your Portfolio\", with Antti Ilmanen and Daniel Villalon. Four early essays show no byline on the page but are written in his first-person voice; they are counted."
+  ],
+  [
+   "What was left out.",
+   "Two 2025 pieces, \"Rebuffed\" and \"Buffer Madness\", which he introduces but which Daniel Villalon wrote. Pieces under 150 words, which are short notes that mostly link elsewhere; four short chart-only updates on global value spreads; one 2014 piece, \"Risk Parity: Why We Lever\", whose byline is blank and whose authorship is unclear; charts, tables, footnote markers and the legal notices. Academic journal papers, white papers and pieces by other AQR authors were not read. One January 2025 essay, \"2035: An Allocator Looks Back Over the Last 10 Years\", is satire written in the voice of an imagined investor; it is counted but not quoted."
+  ],
+  [
+   "The texts.",
+   "AQR's own web pages, converted to plain text by machine. No document needed OCR."
+  ]
+ ],
+ "affiliation": "Cliff Asness or AQR Capital Management",
+ "owner": "the essays are © AQR Capital Management, LLC",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Cliff Asness Kept Coming Back To",
+  "subtitle": "The ideas that recur across 12 years of Cliff's Perspectives",
+  "summary": "A fund manager who writes essays on the AQR website about value, momentum, risk parity and hedge fund fees. He answers critics by name, and admits his own mistakes, often with a joke.",
+  "facts": [
+   "91 essays, 2014 to 2026",
+   "34 ideas",
+   "91 checked quotations"
+  ]
+ }
+}

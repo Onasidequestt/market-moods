@@ -1,0 +1,711 @@
+{
+ "families": [
+  {
+   "id": "edge",
+   "label": "Where returns come from",
+   "color": "--c-size"
+  },
+  {
+   "id": "know",
+   "label": "Evidence and skepticism",
+   "color": "--c-stk"
+  },
+  {
+   "id": "cut",
+   "label": "Risk, leverage and what you pay",
+   "color": "--c-cut"
+  },
+  {
+   "id": "ride",
+   "label": "Time, stocks and staying power",
+   "color": "--c-ride"
+  },
+  {
+   "id": "right",
+   "label": "Products and promises",
+   "color": "--c-right"
+  },
+  {
+   "id": "old",
+   "label": "Prices, bubbles and bonds",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the essays",
+   "color": "--c-feel"
+  }
+ ],
+ "themes": [
+  {
+   "id": "value",
+   "family": "edge",
+   "label": "Value investing",
+   "rx": "\\bvalue (investing|strategy|strategies|factor|spread|spreads|stocks?|portfolio|premium|timing)\\b|cheap stocks|expensive stocks",
+   "say": "He defends buying cheap stocks against expensive ones as a long-run strategy, and spends much space on its bad stretches.",
+   "quotes": [
+    {
+     "letter": "C20150831",
+     "text": "However, we stress again that the value strategy is, in our view, the most economically important factor both to those who think of this as factor investing and those who've labeled it smart beta."
+    },
+    {
+     "letter": "C20200508",
+     "text": "Even if we never allowed trading in the largest 5% of stocks, something that eliminates the stocks today most often discussed as a problem for the value strategy, today's valuation spread would still compare exceptionally favorably to history."
+    },
+    {
+     "letter": "C20170716",
+     "text": "I also agree with much of his firm's recent work arguing that value investing is far from dead."
+    }
+   ]
+  },
+  {
+   "id": "valspread",
+   "family": "edge",
+   "label": "How wide the value spread is",
+   "rx": "value spreads?|spreads? (is|are|was|were) (wide|at)|valuation spreads?",
+   "say": "He measures how cheap the cheap stocks are against the expensive ones, and reads a wide gap as a reason to expect value to pay.",
+   "quotes": [
+    {
+     "letter": "C20200508",
+     "text": "Even if we never allowed trading in the largest 5% of stocks, something that eliminates the stocks today most often discussed as a problem for the value strategy, today's valuation spread would still compare exceptionally favorably to history."
+    },
+    {
+     "letter": "C20220527",
+     "text": "The within-industry value spread (far closer to what we actually trade) is currently 95th percentile versus its own history and still 90% of the way up from median to its tech bubble peak (the prior peak before the crazy COVID driven 2020-2021 peak)."
+    },
+    {
+     "letter": "C20170315",
+     "text": "If we see valuations (e.g., factor value spreads) that are epically different than the past, then it's time to have a new conversation (again, note we are not seeing that today)."
+    }
+   ]
+  },
+  {
+   "id": "momentum",
+   "family": "edge",
+   "label": "Momentum",
+   "rx": "\\bmomentum\\b",
+   "say": "He treats momentum, buying what has been rising, as a real and separate source of return that pairs well with value.",
+   "quotes": [
+    {
+     "letter": "C20141217",
+     "text": "As we've argued many times, properly defined timely value and momentum are best thought of as a system."
+    },
+    {
+     "letter": "C20160205",
+     "text": "I had hoped he'd read this and agreed that momentum and value should be studied together as a system."
+    },
+    {
+     "letter": "C20150602",
+     "text": "Back then and more recently we found strong empirical evidence for these concepts - particularly value and momentum - in other contexts, geographies and asset classes, providing strong support for the basic factors' efficacy."
+    }
+   ]
+  },
+  {
+   "id": "factors",
+   "family": "edge",
+   "label": "Factors and styles",
+   "rx": "\\bfactor (investing|premia|returns?|portfolios?)|style premia|smart beta",
+   "say": "He explains the common sources of return, such as value, momentum and quality, and argues they are broad and lasting.",
+   "quotes": [
+    {
+     "letter": "C20170807",
+     "text": "The most famous version here is often called \"smart beta\" though we've argued before that is mainly a relabeling of something that's been around a great while."
+    },
+    {
+     "letter": "C20210324",
+     "text": "Well, you might have noticed that my counter-arguments to critics of factor investing are piecemeal."
+    },
+    {
+     "letter": "C20230112",
+     "text": "If so, we think they'd be wrong about both (in particular, some intentionally discouraging studies of the transactions costs of factor investing are easily rebutted)."
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "family": "edge",
+   "label": "Factor timing is hard",
+   "rx": "factor timing|timing (value|factors?|the factors?)|time (value|factors?)\\b|market timing",
+   "say": "He is wary of trying to time when a strategy will work. He allows a small, humble amount of it.",
+   "quotes": [
+    {
+     "letter": "C20151111",
+     "text": "But, consistent with the intuition of many, we still find that market timing of one or two asset classes is very hard."
+    },
+    {
+     "letter": "C20160415",
+     "text": "Finally, if you do decide to time factors, not something that I rule out entirely, and if timing is a \"sin\", then you should \"sin\" only a little."
+    },
+    {
+     "letter": "C20190813",
+     "text": "But, yet again, we caution against market timing based on just valuation."
+    },
+    {
+     "letter": "C20250605",
+     "text": "Aside from the common argument which I refute, there are some legitimate methods of attacking market timing."
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "family": "edge",
+   "label": "The size effect",
+   "rx": "size effect|small[- ]cap|small[- ]firm|small stocks?|\\bmicro[- ]?caps?\\b",
+   "say": "He questions whether small stocks have a lasting edge once quality and costs are considered.",
+   "quotes": [
+    {
+     "letter": "C20180620",
+     "text": "In this case, we've frankly never been big believers in the stand-alone size effect."
+    },
+    {
+     "letter": "C20150123",
+     "text": "Thus, our findings present a clear challenge for future research that doesn't seek to document the size effect, but explain it."
+    },
+    {
+     "letter": "C20200918",
+     "text": "And we, consistently across both papers, find that small firms indeed look much more impressive than large ones if you also adjust for their lower quality (not generally what people have called the small firm effect!)."
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "family": "edge",
+   "label": "Quality",
+   "rx": "\\bquality\\b|\\bprofitab",
+   "say": "He argues that good, profitable firms are worth owning, and that quality does not replace value.",
+   "quotes": [
+    {
+     "letter": "C20180620",
+     "text": "As many of you know we do find a very strong size effect conditional on holding a stock's quality constant."
+    },
+    {
+     "letter": "C20190702",
+     "text": "In fact, we consider it rather impressive that the things he talks about, not just looking for cheap companies but cheap, consistently profitable, safe companies, seem to be verified by the quantitative analysis."
+    },
+    {
+     "letter": "C20170412",
+     "text": "That is, we use many separate measures for each of the three themes of value, momentum, and quality."
+    }
+   ]
+  },
+  {
+   "id": "datamine",
+   "family": "know",
+   "label": "Data mining and replication",
+   "rx": "data[- ]min(e|ing|ed)|replication|p-hack|multiple testing|out[- ]of[- ]sample|backtest",
+   "say": "He asks whether a result would survive a fair test, and defends the evidence behind the main factors.",
+   "quotes": [
+    {
+     "letter": "C20210324",
+     "text": "Simply put we do not assume you should do as well as a backtest, and this new paper formalizes and tests this notion."
+    },
+    {
+     "letter": "C20250605",
+     "text": "In this case I can say, with the unnecessary benefit of 25+ years of out-of-sample evidence, that they were very wrong!"
+    }
+   ]
+  },
+  {
+   "id": "efficient",
+   "family": "know",
+   "label": "Efficient markets, and how efficient",
+   "rx": "efficient market|market efficiency|\\binefficien|\\befficient(ly)?\\b",
+   "say": "He holds that markets are mostly efficient and sometimes not, and wants a clear view of how much each.",
+   "quotes": [
+    {
+     "letter": "C20150106",
+     "text": "I have written elsewhere that truth probably lies somewhere in between those who assert markets are wildly inefficient and those who assert they are nearly perfectly efficient."
+    },
+    {
+     "letter": "C20161012",
+     "text": "Indeed, if active keeps losing after fees no matter how inefficient the market becomes, Bill's logic seems to imply that the active management industry eventually should disappear."
+    }
+   ]
+  },
+  {
+   "id": "crowd",
+   "family": "know",
+   "label": "Crowded trades and the quant scare",
+   "rx": "crowd|\\bquant(s)? (crisis|crash|quake|meltdown)|deleverag|\\bunwind|\\bcapacity\\b|everyone (knows|does|is)",
+   "say": "He asks whether a strategy everyone knows about can still work, and answers that it can if there is a reason.",
+   "quotes": [
+    {
+     "letter": "C20160415",
+     "text": "Of course I agree the possibility exists that any factor could, in principle, become too crowded one day."
+    },
+    {
+     "letter": "C20170807",
+     "text": "So, I won't spend much time here reviewing the actual crisis other than to note that it was a true liquidity crisis, a trading \"unwind.\" It was not some fundamental change."
+    },
+    {
+     "letter": "C20210304",
+     "text": "And everyone knows the value strategy has been quite bad for the last 10+ years with the 2018-2020 period essentially a crash."
+    }
+   ]
+  },
+  {
+   "id": "skeptic",
+   "family": "know",
+   "label": "Skepticism about stories",
+   "rx": "\\bnonsense|\\bsilly|absurd|ridiculous|poppycock|hogwash|\\bmyth",
+   "say": "He distrusts neat stories and says so with force.",
+   "quotes": [
+    {
+     "letter": "C20170116",
+     "text": "Going further, I think that some other recent attacks on indexing are downright silly (I've defended indexing myself from some of these attacks including the idea that we now have too much in indexing)."
+    },
+    {
+     "letter": "C20191219",
+     "text": "I recall many presentations back then that explicitly claimed this silly lack of correlation."
+    },
+    {
+     "letter": "C20180207",
+     "text": "You may have also noticed the legion of commentators among the media, politicians, and famous investors, blaming this turbulence on \"risk parity,\" \"trend-following strategies,\" or my favorite, just \"the machines.\" Poppycock."
+    }
+   ]
+  },
+  {
+   "id": "riskparity",
+   "family": "cut",
+   "label": "Risk parity",
+   "rx": "risk parity|risk[- ]parity|parity",
+   "say": "He defends spreading risk, not dollars, across assets, and answers critics of the method.",
+   "quotes": [
+    {
+     "letter": "C20150601",
+     "text": "I think we sometimes forget this Finance 101 idea when thinking about risk parity, often implicitly arguing about whether an investor should be all 60/40 or all risk parity."
+    },
+    {
+     "letter": "C20180207",
+     "text": "You may have also noticed the legion of commentators among the media, politicians, and famous investors, blaming this turbulence on \"risk parity,\" \"trend-following strategies,\" or my favorite, just \"the machines.\" Poppycock."
+    }
+   ]
+  },
+  {
+   "id": "leverage",
+   "family": "cut",
+   "label": "Leverage",
+   "rx": "\\bleverag|\\blever\\b|\\blevered\\b|\\bborrow",
+   "say": "He argues that modest leverage is a tool for diversification and not a gamble, and that it must be used with care.",
+   "quotes": [
+    {
+     "letter": "C20170807",
+     "text": "But the factor investing world, at least in terms of the fraction of assets using leverage and, we'd guess more importantly, the actual amount of leverage employed where it's used at all, is more conservative than in 2007."
+    },
+    {
+     "letter": "C20190225",
+     "text": "In addition, many of AQR's normal liquid alternatives make some use of leverage to hit their return targets (gearing up what we think is an attractive, but too conservative unlevered return)."
+    },
+    {
+     "letter": "C20240904",
+     "text": "Let's relax the no leverage constraint (here I am using the 25% vol alts but it doesn't really matter, as when you can lever or de-lever, the asset-level vols don't matter since you can create any vol you want)."
+    }
+   ]
+  },
+  {
+   "id": "diversify",
+   "family": "cut",
+   "label": "Diversification and uncorrelated assets",
+   "rx": "diversif|uncorrelated|low[- ]correlation",
+   "say": "He returns to the point that combining assets that do not move together is the main free benefit in investing.",
+   "quotes": [
+    {
+     "letter": "C20150831",
+     "text": "While we, and other providers, always strive to be as good as we can, it's often surprising how small a risk-adjusted expected return that a truly uncorrelated investment needs in order to have an important impact on a portfolio."
+    },
+    {
+     "letter": "C20180531",
+     "text": "If you want to make an argument that very long-term portfolios should be run at a beta of 1.0, or more accurately at much higher volatility, and thus diversification isn't so helpful, please do so (note I've already written my retort)."
+    }
+   ]
+  },
+  {
+   "id": "freelunch",
+   "family": "cut",
+   "label": "No free lunch",
+   "rx": "free lunch|no such thing as|there is no free|nothing is free",
+   "say": "He says every gain has a cost somewhere, and is wary of anything that claims to be free.",
+   "quotes": [
+    {
+     "letter": "C20170518",
+     "text": "We just won't oversell negative screening as a free lunch and we will be clear about how virtue actually creates change in the world (by moving costs-of-capital)."
+    },
+    {
+     "letter": "C20150831",
+     "text": "It is a stochastic free lunch (that's a free lunch you get to eat on average but not all the time)."
+    }
+   ]
+  },
+  {
+   "id": "hedge",
+   "family": "cut",
+   "label": "Hedge funds and fees",
+   "rx": "hedge funds?|hedgies?",
+   "say": "He defends the hedge fund idea, argues about fees, and asks what a hedge fund is meant to deliver.",
+   "quotes": [
+    {
+     "letter": "C20230112",
+     "text": "When we wrote the original (and still champion) \"Do Hedge Funds Hedge?\" and found sobering results for broad hedge fund indices, we never said the task was impossible, just that the industry as a whole wasn't fulfilling it."
+    },
+    {
+     "letter": "C20180531",
+     "text": "That is, we must compare hedge funds to the right beta (not 1.0) and, perhaps, adjust for other well-known factor exposures."
+    }
+   ]
+  },
+  {
+   "id": "beta",
+   "family": "cut",
+   "label": "Beta and what you really own",
+   "rx": "\\bbeta\\b|index fund|passive",
+   "say": "He splits returns into what comes from the market and what is skill, and asks what each costs.",
+   "quotes": [
+    {
+     "letter": "C20140916",
+     "text": "While they are more long the market than we think they should be, they still typically fall far short of a beta of 1.0 and shouldn't be expected to keep up with a rapidly rising market."
+    },
+    {
+     "letter": "C20250328",
+     "text": "I think I perhaps too often gave the impression that \"beta is bad\" when the actual point has always been \"paying alpha fees for beta is bad,\" which is very different."
+    },
+    {
+     "letter": "C20180531",
+     "text": "If you want to make an argument that very long-term portfolios should be run at a beta of 1.0, or more accurately at much higher volatility, and thus diversification isn't so helpful, please do so (note I've already written my retort)."
+    }
+   ]
+  },
+  {
+   "id": "equity",
+   "family": "ride",
+   "label": "Stocks and the equity premium",
+   "rx": "equity (risk )?premium|equity risk|100% equit|all[- ]equity|stock market valuation",
+   "say": "He weighs how much stocks should earn, how much risk that carries, and whether to hold only stocks.",
+   "quotes": [
+    {
+     "letter": "C20170807",
+     "text": "I can also tell you that, while lower than in the past, the stock market still offers a positive long-term expected return."
+    },
+    {
+     "letter": "C20200508",
+     "text": "For example, the stock market goes up on average, but predicting \"when\" doesn't appear to be our collective strong suit."
+    }
+   ]
+  },
+  {
+   "id": "longrun",
+   "family": "ride",
+   "label": "The long run",
+   "rx": "long run|long[- ]run|long horizon|multi-?decade",
+   "say": "He asks investors to judge strategies over decades, and warns that the long run is not always kind to one country or style.",
+   "quotes": [
+    {
+     "letter": "C20210304",
+     "text": "All considered, the usual examination of long-run average returns is not all it's cracked up to be."
+    },
+    {
+     "letter": "C20230112",
+     "text": "So, put simply, great long-term investments like the market portfolio (Stocks for the Long Run!) have a nontrivial chance of losing for a score of years."
+    },
+    {
+     "letter": "C20180215",
+     "text": "The long-run return edge of vol-targeted strategies is not merely something we observe in data with no explanation; there is also a potential logic behind it."
+    }
+   ]
+  },
+  {
+   "id": "pain",
+   "family": "ride",
+   "label": "Staying with a strategy that hurts",
+   "rx": "painful|\\bpain\\b|bad (year|stretch|decade|period)|drawdown|tough (year|period)",
+   "say": "He admits that good strategies have long bad spells, and says holding on is the hard part.",
+   "quotes": [
+    {
+     "letter": "C20150601",
+     "text": "We think you normally should allocate the amount you are very confident you can stick with through the inevitable bad times (we admit that coming up with this figure involves some art and some science, and we encourage conservatism)."
+    },
+    {
+     "letter": "C20200219",
+     "text": "I have been a pooh-pooher (if that's not a word, it should be) of some who compare this current value pain to the tech bubble."
+    },
+    {
+     "letter": "C20210115",
+     "text": "Indeed, value is an important element of our investment philosophy, one that suffered the most in the recent times, but also the one we believe has highly favorable medium-term odds going forward, as I explain in this post."
+    }
+   ]
+  },
+  {
+   "id": "trend",
+   "family": "ride",
+   "label": "Trend following",
+   "rx": "trend[- ]follow|time[- ]series momentum|\\bcta\\b|managed futures|\\btrend\\b",
+   "say": "He treats trend following as a useful diversifier that pays in the worst markets.",
+   "quotes": [
+    {
+     "letter": "C20200225",
+     "text": "We call it \"trend following at a value time horizon.\" Both trend following and contrarian/value strategies can (and we believe do) work long term."
+    },
+    {
+     "letter": "C20180207",
+     "text": "You may have also noticed the legion of commentators among the media, politicians, and famous investors, blaming this turbulence on \"risk parity,\" \"trend-following strategies,\" or my favorite, just \"the machines.\" Poppycock."
+    }
+   ]
+  },
+  {
+   "id": "privates",
+   "family": "right",
+   "label": "Private assets and smoothed returns",
+   "rx": "\\bprivates?\\b|private (equity|markets?|credit|assets?)|illiquid|smooth|volatility launder|appraisal|mark[- ]to",
+   "say": "He doubts that private assets are less risky, and says smoothed prices hide risk and do not remove it.",
+   "quotes": [
+    {
+     "letter": "C20191219",
+     "text": "For too long we have suffered from smoothed volatility inequality with only the well-off able to fool themselves into thinking their investments aren't volatile."
+    },
+    {
+     "letter": "C20240904",
+     "text": "I'm not going to include illiquid investments that are highly correlated to traditional investments (even if they don't provide the marks to show it) and are not really alternatives at all except in the ostrich-accounting sense."
+    }
+   ]
+  },
+  {
+   "id": "vol",
+   "family": "right",
+   "label": "Volatility",
+   "rx": "\\bvolatil|\\bvix\\b",
+   "say": "He asks for risk to be measured and compared, and warns against reading calm prices as safety.",
+   "quotes": [
+    {
+     "letter": "C20191219",
+     "text": "For too long we have suffered from smoothed volatility inequality with only the well-off able to fool themselves into thinking their investments aren't volatile."
+    },
+    {
+     "letter": "C20240904",
+     "text": "Indeed, at AQR we often offer less-volatile options as in truth many cannot stand the heat and will redeem from the kitchen at the worst time when invested at higher vol."
+    }
+   ]
+  },
+  {
+   "id": "esg",
+   "family": "right",
+   "label": "ESG and shorting",
+   "rx": "\\besg\\b|sustainab|climate|\\bgreener|shorting|short side|short(ing)? (the )?bad",
+   "say": "He asks whether avoiding bad companies helps the world or returns, and defends the short side as part of the work.",
+   "quotes": [
+    {
+     "letter": "C20220223",
+     "text": "Investment policy itself isn't going to solve this global problem, but it can help, and the methods we embrace should be a \"big tent.\" In particular, short-selling companies who are the biggest climate offenders should be one of our tent posts."
+    },
+    {
+     "letter": "C20170518",
+     "text": "In particular, and my focus here, accepting a lower expected return is not just an unfortunate ancillary consequence to ESG investing, it's precisely the point (though its necessity may indeed be unfortunate)."
+    },
+    {
+     "letter": "C20210907",
+     "text": "In this piece I aim to examine one issue that generates tremendous confusion: the use of shorting in an ESG context."
+    }
+   ]
+  },
+  {
+   "id": "liquid",
+   "family": "right",
+   "label": "Liquid alternatives and funds",
+   "rx": "liquid alt|mutual fund|\\betfs?\\b|retail|buffer|options?[- ]based|covered call|structured",
+   "say": "He compares fund packaging and options products with what they really cost the investor.",
+   "quotes": [
+    {
+     "letter": "C20230112",
+     "text": "I won't defend the entire category of \"liquid alts\" as it's a hodgepodge of many different things, some of which I believe in, and some of which I don't."
+    },
+    {
+     "letter": "C20240212",
+     "text": "I've couched everything so far in terms of bonds and stocks, but most of it also applies to liquid alternatives (alts)."
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "family": "old",
+   "label": "Bubbles and the tech boom",
+   "rx": "\\bbubble|tech (boom|bust|stocks?)|dot[- ]?com|fangs?|\\bgrowth stocks?|bitcoin|crypto|meme",
+   "say": "He compares today's prices with the late 1990s and asks whether anything is extreme enough to act on.",
+   "quotes": [
+    {
+     "letter": "C20150106",
+     "text": "That is, there is a bubble in saying \"bubble.\" In other words, I think bubbles do occur, just rarely."
+    },
+    {
+     "letter": "C20200219",
+     "text": "I have been a pooh-pooher (if that's not a word, it should be) of some who compare this current value pain to the tech bubble."
+    },
+    {
+     "letter": "C20220811",
+     "text": "If we're in a bubble, then many must be assuming their growth portfolio is more like the unicorn example above than what real life has ever delivered."
+    },
+    {
+     "letter": "C20240904",
+     "text": "Our first 19 months we were down in the mid to high 30s (it's very bad to start a strategy that is largely based on rational investing minutes before the dot com bubble really takes off)."
+    }
+   ]
+  },
+  {
+   "id": "bonds",
+   "family": "old",
+   "label": "Bonds and interest rates",
+   "rx": "\\bbonds?\\b|yield curve|interest rates?",
+   "say": "He looks at what bonds pay, how much they can fall, and how rates move other prices.",
+   "quotes": [
+    {
+     "letter": "C20170807",
+     "text": "But, ultimately, if we believe these factors are real and priced reasonably (particularly in a world where many investments, like traditional stock and bond markets, are quite expensive), we should invest in them."
+    }
+   ]
+  },
+  {
+   "id": "humor",
+   "family": "person",
+   "label": "Jokes and pop culture",
+   "rx": "\\bmovie|\\bfilm\\b|\\bsong|lyric|simpsons|seinfeld|monty python|princess bride|star wars|\\bTV\\b|sitcom|\\bjoke|snark|\\bbeer\\b",
+   "say": "He draws jokes from films, songs and television, and does not hide that he is having fun.",
+   "quotes": [
+    {
+     "letter": "C20200219",
+     "text": "We've seen this movie before a few times and we know how, but definitely not when, it ends."
+    },
+    {
+     "letter": "C20160429",
+     "text": "That means the team generates more revenue from cutting beer prices than by spending the same amount of money on players; Cubs fans prefer inebriated losing to sober winning."
+    },
+    {
+     "letter": "C20170116",
+     "text": "Finally, when he laments the multiple layers of fees he should save some of his snark for the government/regulatory system that requires many of the things he's complaining about."
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "family": "person",
+   "label": "Baseball and sports",
+   "rx": "\\bbaseball|\\bcubs\\b|\\byankees|\\bmets\\b|\\brangers\\b|hockey|\\bplayoff|world series|\\bnba\\b|\\bnfl\\b|\\bnhl\\b|hall of fame|\\bsports?\\b|\\bsabermetric",
+   "say": "He uses baseball, hockey and other sports to make a point about luck and skill.",
+   "quotes": [
+    {
+     "letter": "C20240520",
+     "text": "Oh, and if you think I wrote this because my team, The New York Rangers, won the President's Trophy this year, and are about to start round 3 of the playoffs, you would be correct."
+    },
+    {
+     "letter": "C20160429",
+     "text": "But, still, I think the numbers are so strikingly different it's hard to argue with the basic conclusion (and many of the above arguments apply to both sports with neither clearly standing out)."
+    },
+    {
+     "letter": "C20200508",
+     "text": "It's also technically possible the NBA restarts tomorrow and the NY Knicks take the championship."
+    }
+   ]
+  },
+  {
+   "id": "academics",
+   "family": "person",
+   "label": "Academics he cites",
+   "rx": "\\bfama\\b|\\bfrench\\b|shiller|cochrane|\\bthaler|\\bsamuelson|\\bmarkowitz|\\bsharpe\\b|\\bgrinold|\\bbogle|\\bbuffett",
+   "say": "He names the scholars and investors he learned from or argues with, most of all Eugene Fama.",
+   "quotes": [
+    {
+     "letter": "C20160205",
+     "text": "But the important point is not what I believe, it's what Professor Fama believes or implies here."
+    },
+    {
+     "letter": "C20170116",
+     "text": "Furthermore, even this ambivalence puts me at some odds with Jack Bogle in particular, something I'm uncomfortable with."
+    }
+   ]
+  },
+  {
+   "id": "critics",
+   "family": "person",
+   "label": "Answering critics by name",
+   "rx": "response to|\\bcritic|\\bcolumn\\b|\\bop-?ed|\\bblog post|\\bfinancial times\\b|\\bwsj\\b|wall street journal|\\barticle by|miles johnson|\\bpaper by",
+   "say": "He writes replies to named critics, columnists and papers, and says exactly what he disagrees with.",
+   "quotes": [
+    {
+     "letter": "C20150106",
+     "text": "Frankly, if critics are not urging that we work on better delivering true shareholder value, then I'm not really sure what their solutions are, so I'm a little scared!"
+    },
+    {
+     "letter": "C20170716",
+     "text": "But I would not simply repeat the broadside over and over because I liked the story, ignoring a critic of Rob's stature (I mean this last part honestly and without sarcasm)."
+    },
+    {
+     "letter": "C20210324",
+     "text": "I've handled the \"it's all data mining or arbitraged away\" critics just fine without my sagacious colleagues, no?"
+    }
+   ]
+  },
+  {
+   "id": "humble",
+   "family": "person",
+   "label": "Admitting he could be wrong",
+   "rx": "I (was|am) wrong|I (could|might) be wrong|\\bI don'?t know\\b|we (were|are) wrong|my mistake|our mistake|mea culpa|humble|humility|\\bsorry\\b|\\bI regret|\\bI admit",
+   "say": "He admits mistakes and limits, often in the same sentence as a joke.",
+   "quotes": [
+    {
+     "letter": "C20140910",
+     "text": "All the standard disclaimers that come with published research - don't try this at home, I might be wrong, I hope examining the past helps but it isn't close to a guarantee, etc."
+    },
+    {
+     "letter": "C20170716",
+     "text": "If I wrote something, and Rob went to great pains to demonstrate I was wrong, I'd either publicly admit it (we all make mistakes) or counter with where I think he, in turn, went astray."
+    },
+    {
+     "letter": "C20240904",
+     "text": "But I was wrong in every other way that mattered - particularly making this our sole offering."
+    },
+    {
+     "letter": "C20200508",
+     "text": "Even value enthusiasts rarely argue that value stocks are currently better companies, but rather - I think - most value investors would say they are often worse companies selling at even lower prices than their worseness justifies (sorry about \"worseness\")."
+    }
+   ]
+  },
+  {
+   "id": "colleagues",
+   "family": "person",
+   "label": "Colleagues and partners",
+   "rx": "\\bmy (colleagues?|partners?|co-?authors?|friends?|team)\\b|\\bour (colleagues?|team)\\b|antti|\\bilmanen|\\bfrazzini|\\bmoskowitz|\\bpedersen|\\bisrael\\b|\\bmendelson|\\bvillalon|\\bhurst|\\bohlson",
+   "say": "He gives credit to named colleagues and co-authors for most of the research he describes.",
+   "quotes": [
+    {
+     "letter": "C20180620",
+     "text": "Recently, my colleagues have written two papers questioning things we thought we knew."
+    },
+    {
+     "letter": "C20190702",
+     "text": "When I am discussing my colleagues' superb paper Buffett's Alpha, as I often am, I start by reassuring my listeners that our authors don't really think Buffett is a closet quant."
+    },
+    {
+     "letter": "C20200508",
+     "text": "My colleagues' paper goes into great detail on these issues and, again, I really hope you read it."
+    }
+   ]
+  },
+  {
+   "id": "vensin",
+   "family": "person",
+   "label": "Venial sins and a little cheating",
+   "rx": "venial|\\bsin\\b|\\bsins\\b|guilty|\\bconfess|\\bheresy|\\bsinful",
+   "say": "He treats any departure from his own rules as a small sin, and says so openly.",
+   "quotes": [
+    {
+     "letter": "C20160415",
+     "text": "Finally, if you do decide to time factors, not something that I rule out entirely, and if timing is a \"sin\", then you should \"sin\" only a little."
+    },
+    {
+     "letter": "C20151111",
+     "text": "Thus, our advice is to \"sin a little\" (perhaps very little) but not to be completely chaste."
+    },
+    {
+     "letter": "C20250328",
+     "text": "Charging alpha fees for the passive equity risk premium is still a cardinal investing sin (and sadly a popular one - figuring out how to pull off that trick seems to backstop a lot of the asset management business)."
+    }
+   ]
+  }
+ ]
+}

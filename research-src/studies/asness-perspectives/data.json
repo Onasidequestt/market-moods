@@ -1,0 +1,2851 @@
+{
+"families": [
+{
+"id": "edge",
+"label": "Where returns come from",
+"color": "--c-size"
+},
+{
+"id": "know",
+"label": "Evidence and skepticism",
+"color": "--c-stk"
+},
+{
+"id": "cut",
+"label": "Risk, leverage and what you pay",
+"color": "--c-cut"
+},
+{
+"id": "ride",
+"label": "Time, stocks and staying power",
+"color": "--c-ride"
+},
+{
+"id": "right",
+"label": "Products and promises",
+"color": "--c-right"
+},
+{
+"id": "old",
+"label": "Prices, bubbles and bonds",
+"color": "--c-old"
+},
+{
+"id": "person",
+"label": "The person in the essays",
+"color": "--c-feel"
+}
+],
+"eras": [
+{
+"label": "2014–15"
+},
+{
+"label": "2016–17"
+},
+{
+"label": "2018–19"
+},
+{
+"label": "2020–21"
+},
+{
+"label": "2022–23"
+},
+{
+"label": "2024–26"
+}
+],
+"min": 1,
+"letters": [
+{
+"id": "C20140910",
+"year": 2014,
+"title": "Cliff's Perspective"
+},
+{
+"id": "C20140916",
+"year": 2014,
+"title": "Hotel California: You Can Never Leave, Until You Are Asked To"
+},
+{
+"id": "C20141024",
+"year": 2014,
+"title": "Hedge Funds: The (Somewhat Tepid) Defense"
+},
+{
+"id": "C20141203",
+"year": 2014,
+"title": "Introducing the AQR Data Library"
+},
+{
+"id": "C20141210",
+"year": 2014,
+"title": "Efficient Frontier “Theory” for the Long Run"
+},
+{
+"id": "C20141217",
+"year": 2014,
+"title": "Our Model Goes to Six and Saves Value From Redundancy Along the Way"
+},
+{
+"id": "C20150106",
+"year": 2015,
+"title": "Shareholder Value Is Undervalued"
+},
+{
+"id": "C20150123",
+"year": 2015,
+"title": "The Small-Firm Effect Is Real, and It's Spectacular"
+},
+{
+"id": "C20150213",
+"year": 2015,
+"title": "Yes, Lever, but With Care"
+},
+{
+"id": "C20150410",
+"year": 2015,
+"title": "Active Share: Different Does Not Equal Better"
+},
+{
+"id": "C20150505a",
+"year": 2015,
+"title": "An Annual Article About Nothing"
+},
+{
+"id": "C20150505b",
+"year": 2015,
+"title": "Efficient Inefficiency: The Oxymoron That Explains the Investing World"
+},
+{
+"id": "C20150601",
+"year": 2015,
+"title": "Risk Parity Is Even Better Than We Thought"
+},
+{
+"id": "C20150602",
+"year": 2015,
+"title": "It’s Not Data Mining — Not Even Close"
+},
+{
+"id": "C20150831",
+"year": 2015,
+"title": "How Can a Strategy Everyone Knows About Still Work?"
+},
+{
+"id": "C20150901",
+"year": 2015,
+"title": "I Can't Define Short-Term Silliness but, Like Justice Stewart, I Know It When I See It"
+},
+{
+"id": "C20150921",
+"year": 2015,
+"title": "Risk Parity: The Dog That Did Not Bite"
+},
+{
+"id": "C20151027",
+"year": 2015,
+"title": "Don't Go for the Exacta"
+},
+{
+"id": "C20151111",
+"year": 2015,
+"title": "Sin a Little"
+},
+{
+"id": "C20151203a",
+"year": 2015,
+"title": "Putting Parity Performance Into Perspective"
+},
+{
+"id": "C20151203b",
+"year": 2015,
+"title": "Quibble Fight!"
+},
+{
+"id": "C20160111",
+"year": 2016,
+"title": "SNAFU: Situation Normal, All-FANGed Up"
+},
+{
+"id": "C20160205",
+"year": 2016,
+"title": "Fama on Momentum"
+},
+{
+"id": "C20160415",
+"year": 2016,
+"title": "Resisting the Siren Song of Factor Timing"
+},
+{
+"id": "C20160429",
+"year": 2016,
+"title": "Holy Cow the Rangers are Worse than the Cubs!"
+},
+{
+"id": "C20160516a",
+"year": 2016,
+"title": "Hedging on Hedge Funds (postscript on correlations, beta, and “alpha”)"
+},
+{
+"id": "C20160516b",
+"year": 2016,
+"title": "Response to Miles Johnson"
+},
+{
+"id": "C20160622",
+"year": 2016,
+"title": "My Factor Philippic"
+},
+{
+"id": "C20161012",
+"year": 2016,
+"title": "Turning Over Accepted Wisdom with Turnover"
+},
+{
+"id": "C20161021",
+"year": 2016,
+"title": "Hedge Funds Search for Their Real Killers"
+},
+{
+"id": "C20161110",
+"year": 2016,
+"title": "Factor Investing Explicitly Tries to Look Lousy on Active Share"
+},
+{
+"id": "C20170104",
+"year": 2017,
+"title": "2016 Was Not a Particularly Volatile Year"
+},
+{
+"id": "C20170110",
+"year": 2017,
+"title": "2016 Beyond Equities: Still Boring"
+},
+{
+"id": "C20170116",
+"year": 2017,
+"title": "Caveat Investor?"
+},
+{
+"id": "C20170212",
+"year": 2017,
+"title": "Betting Against Correlation"
+},
+{
+"id": "C20170213",
+"year": 2017,
+"title": "Killed This but Forgot to Stuff Garlic in its Mouth"
+},
+{
+"id": "C20170315",
+"year": 2017,
+"title": "Factor Timing is Hard"
+},
+{
+"id": "C20170412",
+"year": 2017,
+"title": "Lies, Damned Lies, and Data Mining"
+},
+{
+"id": "C20170518",
+"year": 2017,
+"title": "Virtue is its Own Reward Or One Mans Ceiling is Another Mans Floor"
+},
+{
+"id": "C20170614",
+"year": 2017,
+"title": "Still (Not) Crazy After All These Years¹"
+},
+{
+"id": "C20170716",
+"year": 2017,
+"title": "A Fanatic is One Who Can't Change his Mind and Won't Change the Subject"
+},
+{
+"id": "C20170730",
+"year": 2017,
+"title": "Please Stop Talking About the VIX So Much"
+},
+{
+"id": "C20170807",
+"year": 2017,
+"title": "The August of Our Discontent: Once More Unto the Breach?"
+},
+{
+"id": "C20170915",
+"year": 2017,
+"title": "Little Things Mean a Lot"
+},
+{
+"id": "C20171026",
+"year": 2017,
+"title": "Add More Fama to Your Portfolio"
+},
+{
+"id": "C20171204",
+"year": 2017,
+"title": "Going Deep on Contrarian Factor Timing"
+},
+{
+"id": "C20171205",
+"year": 2017,
+"title": "You Can Have Your Momentum Factor and Eat it Too"
+},
+{
+"id": "C20171207",
+"year": 2017,
+"title": "Repurchases are the Devil’s Work! (not…)"
+},
+{
+"id": "C20171208",
+"year": 2017,
+"title": "Fixed Income Fantasies"
+},
+{
+"id": "C20180207",
+"year": 2018,
+"title": "Risk Parity Derangement Syndrome"
+},
+{
+"id": "C20180208",
+"year": 2018,
+"title": "High-Frequency Derangement Syndrome"
+},
+{
+"id": "C20180215",
+"year": 2018,
+"title": "Wild but Not Crazy"
+},
+{
+"id": "C20180531",
+"year": 2018,
+"title": "The Hedgie in Winter"
+},
+{
+"id": "C20180620",
+"year": 2018,
+"title": "It Ain't What You Don't Know That Gets You Into Trouble"
+},
+{
+"id": "C20180628",
+"year": 2018,
+"title": "AQR Insight Award 2018"
+},
+{
+"id": "C20181219",
+"year": 2018,
+"title": "Once More, Without Feeling"
+},
+{
+"id": "C20190225",
+"year": 2019,
+"title": "Introducing the New AQR S.M.O.O.T.H. Fund"
+},
+{
+"id": "C20190620",
+"year": 2019,
+"title": "Serenity Now"
+},
+{
+"id": "C20190702",
+"year": 2019,
+"title": "Quant Cassandra"
+},
+{
+"id": "C20190813",
+"year": 2019,
+"title": "Bonds Are Frickin' Expensive"
+},
+{
+"id": "C20191107",
+"year": 2019,
+"title": "It’s Time for a Venial Value-Timing Sin"
+},
+{
+"id": "C20191219",
+"year": 2019,
+"title": "The Illiquidity Discount?"
+},
+{
+"id": "C20200219",
+"year": 2020,
+"title": "Never Has a Venial Sin Been Punished This Quickly and Violently!"
+},
+{
+"id": "C20200225",
+"year": 2020,
+"title": "Sic Transit Gloria Mundi"
+},
+{
+"id": "C20200227",
+"year": 2020,
+"title": "The Valuesburg Address"
+},
+{
+"id": "C20200508",
+"year": 2020,
+"title": "Is (Systematic) Value Investing Dead?"
+},
+{
+"id": "C20200918",
+"year": 2020,
+"title": "There Is No Size Effect: Daily Edition"
+},
+{
+"id": "C20210115",
+"year": 2021,
+"title": "Now There's Nothing Certain But Death"
+},
+{
+"id": "C20210304",
+"year": 2021,
+"title": "The Long Run Is Lying to You"
+},
+{
+"id": "C20210324",
+"year": 2021,
+"title": "The Replication Crisis That Wasn’t"
+},
+{
+"id": "C20210830",
+"year": 2021,
+"title": "Are Value Stocks Cheap for a Fundamental Reason?"
+},
+{
+"id": "C20210907",
+"year": 2021,
+"title": "Shorting Your Way to a Greener Tomorrow"
+},
+{
+"id": "C20220204",
+"year": 2022,
+"title": "That’s It, That’s the Update"
+},
+{
+"id": "C20220223",
+"year": 2022,
+"title": "Shorting Counts"
+},
+{
+"id": "C20220404",
+"year": 2022,
+"title": "Everything and More"
+},
+{
+"id": "C20220527",
+"year": 2022,
+"title": "Value Investing Is Not All About Tech"
+},
+{
+"id": "C20220811",
+"year": 2022,
+"title": "Is Value Just an Interest Rate Bet?"
+},
+{
+"id": "C20230112",
+"year": 2023,
+"title": "Uncorrelated Assets: An Important Dimension of an Optimal Portfolio"
+},
+{
+"id": "C20230206",
+"year": 2023,
+"title": "Holding Our Breadth"
+},
+{
+"id": "C20231009",
+"year": 2023,
+"title": "Opining for the 10th Time"
+},
+{
+"id": "C20240212",
+"year": 2024,
+"title": "Why Not 100% Equities"
+},
+{
+"id": "C20240401",
+"year": 2024,
+"title": "Cognitive Dissonance"
+},
+{
+"id": "C20240520",
+"year": 2024,
+"title": "The President’s Trophy Curse"
+},
+{
+"id": "C20240904",
+"year": 2024,
+"title": "In Praise of High-Volatility Alternatives"
+},
+{
+"id": "C20250102",
+"year": 2025,
+"title": "2035: An Allocator Looks Back Over the Last 10 Years"
+},
+{
+"id": "C20250328",
+"year": 2025,
+"title": "Should Hedge Funds Hedge?: Why Some Alts Should Have a Beta of 1.0"
+},
+{
+"id": "C20250428",
+"year": 2025,
+"title": "Antti Is (Still) Trying to Understand Return Expectations"
+},
+{
+"id": "C20250605",
+"year": 2025,
+"title": "(So) What If You Miss the Market’s N Best Days?"
+},
+{
+"id": "C20250811",
+"year": 2025,
+"title": "There Ain’t No Such Thing as a Free Lunch"
+},
+{
+"id": "C20260325",
+"year": 2026,
+"title": "I Did Not Predict What Is Going on in Privates"
+},
+{
+"id": "C20260408",
+"year": 2026,
+"title": "A Positive Stock-Bond Correlation Is a Terrible Reason to Add More Equity Risk to Your Portfolio"
+}
+],
+"years": [
+{
+"year": 2014,
+"memos": [
+{
+"id": "C20140910",
+"title": "Cliff's Perspective",
+"date": "2014-09-10",
+"words": 539,
+"src": "https://www.aqr.com/Insights/Perspectives/cliffs-perspective"
+},
+{
+"id": "C20140916",
+"title": "Hotel California: You Can Never Leave, Until You Are Asked To",
+"date": "2014-09-16",
+"words": 837,
+"src": "https://www.aqr.com/Insights/Perspectives/hotel-california-you-can-never-leave-until-you-are-asked-to"
+},
+{
+"id": "C20141024",
+"title": "Hedge Funds: The (Somewhat Tepid) Defense",
+"date": "2014-10-24",
+"words": 4053,
+"src": "https://www.aqr.com/Insights/Perspectives/hedge-funds-the-somewhat-tepid-defense"
+},
+{
+"id": "C20141203",
+"title": "Introducing the AQR Data Library",
+"date": "2014-12-03",
+"words": 219,
+"src": "https://www.aqr.com/Insights/Perspectives/introducing-the-aqr-data-library"
+},
+{
+"id": "C20141210",
+"title": "Efficient Frontier “Theory” for the Long Run",
+"date": "2014-12-10",
+"words": 2344,
+"src": "https://www.aqr.com/Insights/Perspectives/efficient-frontier-theory-for-the-long-run"
+},
+{
+"id": "C20141217",
+"title": "Our Model Goes to Six and Saves Value From Redundancy Along the Way",
+"date": "2014-12-17",
+"words": 3347,
+"src": "https://www.aqr.com/Insights/Perspectives/our-model-goes-to-six-and-saves-value-from-redundancy-along-the-way"
+}
+]
+},
+{
+"year": 2015,
+"memos": [
+{
+"id": "C20150106",
+"title": "Shareholder Value Is Undervalued",
+"date": "2015-01-06",
+"words": 3428,
+"src": "https://www.aqr.com/Insights/Perspectives/shareholder-value-is-undervalued"
+},
+{
+"id": "C20150123",
+"title": "The Small-Firm Effect Is Real, and It's Spectacular",
+"date": "2015-01-23",
+"words": 880,
+"src": "https://www.aqr.com/Insights/Perspectives/the-small-firm-effect-is-real-and-its-spectacular"
+},
+{
+"id": "C20150213",
+"title": "Yes, Lever, but With Care",
+"date": "2015-02-13",
+"words": 229,
+"src": "https://www.aqr.com/Insights/Perspectives/yes-lever-but-with-care"
+},
+{
+"id": "C20150410",
+"title": "Active Share: Different Does Not Equal Better",
+"date": "2015-04-10",
+"words": 421,
+"src": "https://www.aqr.com/Insights/Perspectives/active-share-different-does-not-equal-better"
+},
+{
+"id": "C20150505a",
+"title": "An Annual Article About Nothing",
+"date": "2015-05-05",
+"words": 1325,
+"src": "https://www.aqr.com/Insights/Perspectives/an-annual-article-about-nothing"
+},
+{
+"id": "C20150505b",
+"title": "Efficient Inefficiency: The Oxymoron That Explains the Investing World",
+"date": "2015-05-05",
+"words": 669,
+"src": "https://www.aqr.com/Insights/Perspectives/efficient-inefficiency-the-oxymoron-that-explains-the-investing-world"
+},
+{
+"id": "C20150601",
+"title": "Risk Parity Is Even Better Than We Thought",
+"date": "2015-06-01",
+"words": 5333,
+"src": "https://www.aqr.com/Insights/Perspectives/risk-parity-is-even-better-than-we-thought"
+},
+{
+"id": "C20150602",
+"title": "It’s Not Data Mining — Not Even Close",
+"date": "2015-06-02",
+"words": 1466,
+"src": "https://www.aqr.com/Insights/Perspectives/it-is-not-data-mining-not-even-close"
+},
+{
+"id": "C20150831",
+"title": "How Can a Strategy Everyone Knows About Still Work?",
+"date": "2015-08-31",
+"words": 6715,
+"src": "https://www.aqr.com/Insights/Perspectives/how-can-a-strategy-still-work-if-everyone-knows-about-it"
+},
+{
+"id": "C20150901",
+"title": "I Can't Define Short-Term Silliness but, Like Justice Stewart, I Know It When I See It",
+"date": "2015-09-01",
+"words": 184,
+"src": "https://www.aqr.com/Insights/Perspectives/i-cant-define-short-term-silliness"
+},
+{
+"id": "C20150921",
+"title": "Risk Parity: The Dog That Did Not Bite",
+"date": "2015-09-21",
+"words": 157,
+"src": "https://www.aqr.com/Insights/Perspectives/risk-parity-the-dog-that-did-not-bite"
+},
+{
+"id": "C20151027",
+"title": "Don't Go for the Exacta",
+"date": "2015-10-27",
+"words": 676,
+"src": "https://www.aqr.com/Insights/Perspectives/do-not-go-for-the-exacta"
+},
+{
+"id": "C20151111",
+"title": "Sin a Little",
+"date": "2015-11-11",
+"words": 179,
+"src": "https://www.aqr.com/Insights/Perspectives/sin-a-little"
+},
+{
+"id": "C20151203a",
+"title": "Putting Parity Performance Into Perspective",
+"date": "2015-12-03",
+"words": 2447,
+"src": "https://www.aqr.com/Insights/Perspectives/putting-parity-performance-into-perspective"
+},
+{
+"id": "C20151203b",
+"title": "Quibble Fight!",
+"date": "2015-12-03",
+"words": 1032,
+"src": "https://www.aqr.com/Insights/Perspectives/quibble-fight"
+}
+]
+},
+{
+"year": 2016,
+"memos": [
+{
+"id": "C20160111",
+"title": "SNAFU: Situation Normal, All-FANGed Up",
+"date": "2016-01-11",
+"words": 1047,
+"src": "https://www.aqr.com/Insights/Perspectives/snafu-situation-normal-all-fanged-up"
+},
+{
+"id": "C20160205",
+"title": "Fama on Momentum",
+"date": "2016-02-05",
+"words": 2573,
+"src": "https://www.aqr.com/Insights/Perspectives/fama-on-momentum"
+},
+{
+"id": "C20160415",
+"title": "Resisting the Siren Song of Factor Timing",
+"date": "2016-04-15",
+"words": 359,
+"src": "https://www.aqr.com/Insights/Perspectives/resisting-the-siren-song-of-factor-timing"
+},
+{
+"id": "C20160429",
+"title": "Holy Cow the Rangers are Worse than the Cubs!",
+"date": "2016-04-29",
+"words": 1428,
+"src": "https://www.aqr.com/Insights/Perspectives/holy-cow-the-rangers-are-worse-than-the-cubs"
+},
+{
+"id": "C20160516a",
+"title": "Hedging on Hedge Funds (postscript on correlations, beta, and “alpha”)",
+"date": "2016-05-16",
+"words": 598,
+"src": "https://www.aqr.com/Insights/Perspectives/hedging-on-hedge-funds-postscript-on-correlations-beta-and-alpha"
+},
+{
+"id": "C20160516b",
+"title": "Response to Miles Johnson",
+"date": "2016-05-16",
+"words": 606,
+"src": "https://www.aqr.com/Insights/Perspectives/news-flash-on-reading-comprehension-for-miles-johnson"
+},
+{
+"id": "C20160622",
+"title": "My Factor Philippic",
+"date": "2016-06-22",
+"words": 320,
+"src": "https://www.aqr.com/Insights/Perspectives/my-factor-philippic"
+},
+{
+"id": "C20161012",
+"title": "Turning Over Accepted Wisdom with Turnover",
+"date": "2016-10-12",
+"words": 1037,
+"src": "https://www.aqr.com/Insights/Perspectives/turning-over-accepted-wisdom-with-turnover"
+},
+{
+"id": "C20161021",
+"title": "Hedge Funds Search for Their Real Killers",
+"date": "2016-10-21",
+"words": 696,
+"src": "https://www.aqr.com/Insights/Perspectives/hedge-funds-search-for-their-real-killers"
+},
+{
+"id": "C20161110",
+"title": "Factor Investing Explicitly Tries to Look Lousy on Active Share",
+"date": "2016-11-10",
+"words": 2592,
+"src": "https://www.aqr.com/Insights/Perspectives/factor-investing-explicitly-tries-to-look-lousy-on-active-share"
+}
+]
+},
+{
+"year": 2017,
+"memos": [
+{
+"id": "C20170104",
+"title": "2016 Was Not a Particularly Volatile Year",
+"date": "2017-01-04",
+"words": 1382,
+"src": "https://www.aqr.com/Insights/Perspectives/2016-was-not-a-volatile-year"
+},
+{
+"id": "C20170110",
+"title": "2016 Beyond Equities: Still Boring",
+"date": "2017-01-10",
+"words": 1311,
+"src": "https://www.aqr.com/Insights/Perspectives/2016-beyond-equities-still-boring"
+},
+{
+"id": "C20170116",
+"title": "Caveat Investor?",
+"date": "2017-01-16",
+"words": 4507,
+"src": "https://www.aqr.com/Insights/Perspectives/caveat-investor"
+},
+{
+"id": "C20170212",
+"title": "Betting Against Correlation",
+"date": "2017-02-12",
+"words": 1360,
+"src": "https://www.aqr.com/Insights/Perspectives/betting-against-correlation"
+},
+{
+"id": "C20170213",
+"title": "Killed This but Forgot to Stuff Garlic in its Mouth",
+"date": "2017-02-13",
+"words": 256,
+"src": "https://www.aqr.com/Insights/Perspectives/killed-this-but-forgot-to-stuff-garlic-in-its-mouth"
+},
+{
+"id": "C20170315",
+"title": "Factor Timing is Hard",
+"date": "2017-03-15",
+"words": 2710,
+"src": "https://www.aqr.com/Insights/Perspectives/factor-timing-is-hard"
+},
+{
+"id": "C20170412",
+"title": "Lies, Damned Lies, and Data Mining",
+"date": "2017-04-12",
+"words": 3327,
+"src": "https://www.aqr.com/Insights/Perspectives/lies-damned-lies-and-data-mining"
+},
+{
+"id": "C20170518",
+"title": "Virtue is its Own Reward Or One Mans Ceiling is Another Mans Floor",
+"date": "2017-05-18",
+"words": 2998,
+"src": "https://www.aqr.com/Insights/Perspectives/virtue-is-its-own-reward-or-one-mans-ceiling-is-another-mans-floor"
+},
+{
+"id": "C20170614",
+"title": "Still (Not) Crazy After All These Years¹",
+"date": "2017-06-14",
+"words": 1713,
+"src": "https://www.aqr.com/Insights/Perspectives/still-not-crazy-after-all-these-years"
+},
+{
+"id": "C20170716",
+"title": "A Fanatic is One Who Can't Change his Mind and Won't Change the Subject",
+"date": "2017-07-16",
+"words": 1332,
+"src": "https://www.aqr.com/Insights/Perspectives/a-fanatic-is-one-who-cant-change-his-mind-and-wont-change-the-subject"
+},
+{
+"id": "C20170730",
+"title": "Please Stop Talking About the VIX So Much",
+"date": "2017-07-30",
+"words": 858,
+"src": "https://www.aqr.com/Insights/Perspectives/please-stop-talking-about-the-vix-so-much"
+},
+{
+"id": "C20170807",
+"title": "The August of Our Discontent: Once More Unto the Breach?",
+"date": "2017-08-07",
+"words": 4850,
+"src": "https://www.aqr.com/Insights/Perspectives/the-august-of-our-discontent-once-more-unto-the-breach"
+},
+{
+"id": "C20170915",
+"title": "Little Things Mean a Lot",
+"date": "2017-09-15",
+"words": 1983,
+"src": "https://www.aqr.com/Insights/Perspectives/little-things-mean-a-lot"
+},
+{
+"id": "C20171026",
+"title": "Add More Fama to Your Portfolio",
+"date": "2017-10-26",
+"words": 426,
+"src": "https://www.aqr.com/Insights/Perspectives/add-more-fama-to-your-portfolio"
+},
+{
+"id": "C20171204",
+"title": "Going Deep on Contrarian Factor Timing",
+"date": "2017-12-04",
+"words": 418,
+"src": "https://www.aqr.com/Insights/Perspectives/going-deep-on-contrarian-factor-timing"
+},
+{
+"id": "C20171205",
+"title": "You Can Have Your Momentum Factor and Eat it Too",
+"date": "2017-12-05",
+"words": 494,
+"src": "https://www.aqr.com/Insights/Perspectives/you-can-have-your-momentum-factor-and-eat-it-too"
+},
+{
+"id": "C20171207",
+"title": "Repurchases are the Devil’s Work! (not…)",
+"date": "2017-12-07",
+"words": 235,
+"src": "https://www.aqr.com/Insights/Perspectives/repurchases-are-the-devils-work"
+},
+{
+"id": "C20171208",
+"title": "Fixed Income Fantasies",
+"date": "2017-12-08",
+"words": 595,
+"src": "https://www.aqr.com/Insights/Perspectives/fixed-income-fantasies"
+}
+]
+},
+{
+"year": 2018,
+"memos": [
+{
+"id": "C20180207",
+"title": "Risk Parity Derangement Syndrome",
+"date": "2018-02-07",
+"words": 332,
+"src": "https://www.aqr.com/Insights/Perspectives/risk-parity-derangement-syndrome"
+},
+{
+"id": "C20180208",
+"title": "High-Frequency Derangement Syndrome",
+"date": "2018-02-08",
+"words": 323,
+"src": "https://www.aqr.com/Insights/Perspectives/high-frequency-derangement-syndrome"
+},
+{
+"id": "C20180215",
+"title": "Wild but Not Crazy",
+"date": "2018-02-15",
+"words": 2568,
+"src": "https://www.aqr.com/Insights/Perspectives/wild-but-not-crazy"
+},
+{
+"id": "C20180531",
+"title": "The Hedgie in Winter",
+"date": "2018-05-31",
+"words": 5233,
+"src": "https://www.aqr.com/Insights/Perspectives/the-hedgie-in-winter"
+},
+{
+"id": "C20180620",
+"title": "It Ain't What You Don't Know That Gets You Into Trouble",
+"date": "2018-06-20",
+"words": 1123,
+"src": "https://www.aqr.com/Insights/Perspectives/it-aint-what-you-dont-know-that-gets-you-into-trouble"
+},
+{
+"id": "C20180628",
+"title": "AQR Insight Award 2018",
+"date": "2018-06-28",
+"words": 632,
+"src": "https://www.aqr.com/Insights/Perspectives/aqr-insight-award-2018"
+},
+{
+"id": "C20181219",
+"title": "Once More, Without Feeling",
+"date": "2018-12-19",
+"words": 1072,
+"src": "https://www.aqr.com/Insights/Perspectives/once-more-without-feeling"
+}
+]
+},
+{
+"year": 2019,
+"memos": [
+{
+"id": "C20190225",
+"title": "Introducing the New AQR S.M.O.O.T.H. Fund",
+"date": "2019-02-25",
+"words": 756,
+"src": "https://www.aqr.com/Insights/Perspectives/introducing-the-new-aqr-smooth-fund"
+},
+{
+"id": "C20190620",
+"title": "Serenity Now",
+"date": "2019-06-20",
+"words": 572,
+"src": "https://www.aqr.com/Insights/Perspectives/serenity-now"
+},
+{
+"id": "C20190702",
+"title": "Quant Cassandra",
+"date": "2019-07-02",
+"words": 1814,
+"src": "https://www.aqr.com/Insights/Perspectives/quant-cassandra"
+},
+{
+"id": "C20190813",
+"title": "Bonds Are Frickin' Expensive",
+"date": "2019-08-13",
+"words": 2087,
+"src": "https://www.aqr.com/Insights/Perspectives/bonds-are-frickin-expensive"
+},
+{
+"id": "C20191107",
+"title": "It’s Time for a Venial Value-Timing Sin",
+"date": "2019-11-07",
+"words": 348,
+"src": "https://www.aqr.com/Insights/Perspectives/its-time-for-a-venial-value-timing-sin"
+},
+{
+"id": "C20191219",
+"title": "The Illiquidity Discount?",
+"date": "2019-12-19",
+"words": 3001,
+"src": "https://www.aqr.com/Insights/Perspectives/the-illiquidity-discount"
+}
+]
+},
+{
+"year": 2020,
+"memos": [
+{
+"id": "C20200219",
+"title": "Never Has a Venial Sin Been Punished This Quickly and Violently!",
+"date": "2020-02-19",
+"words": 1250,
+"src": "https://www.aqr.com/Insights/Perspectives/never-has-a-venial-sin-been-punished-this-quickly-and-violently"
+},
+{
+"id": "C20200225",
+"title": "Sic Transit Gloria Mundi",
+"date": "2020-02-25",
+"words": 1724,
+"src": "https://www.aqr.com/Insights/Perspectives/sic-transit-gloria-mundi"
+},
+{
+"id": "C20200227",
+"title": "The Valuesburg Address",
+"date": "2020-02-27",
+"words": 328,
+"src": "https://www.aqr.com/Insights/Perspectives/the-valuesburg-address"
+},
+{
+"id": "C20200508",
+"title": "Is (Systematic) Value Investing Dead?",
+"date": "2020-05-08",
+"words": 11292,
+"src": "https://www.aqr.com/Insights/Perspectives/is-systematic-value-investing-dead"
+},
+{
+"id": "C20200918",
+"title": "There Is No Size Effect: Daily Edition",
+"date": "2020-09-18",
+"words": 4165,
+"src": "https://www.aqr.com/Insights/Perspectives/there-is-no-size-effect-daily-edition"
+}
+]
+},
+{
+"year": 2021,
+"memos": [
+{
+"id": "C20210115",
+"title": "Now There's Nothing Certain But Death",
+"date": "2021-01-15",
+"words": 1551,
+"src": "https://www.aqr.com/Insights/Perspectives/now-theres-nothing-certain-but-death"
+},
+{
+"id": "C20210304",
+"title": "The Long Run Is Lying to You",
+"date": "2021-03-04",
+"words": 314,
+"src": "https://www.aqr.com/Insights/Perspectives/the-long-run-is-lying-to-you"
+},
+{
+"id": "C20210324",
+"title": "The Replication Crisis That Wasn’t",
+"date": "2021-03-24",
+"words": 3298,
+"src": "https://www.aqr.com/Insights/Perspectives/the-replication-crisis-that-wasnt"
+},
+{
+"id": "C20210830",
+"title": "Are Value Stocks Cheap for a Fundamental Reason?",
+"date": "2021-08-30",
+"words": 336,
+"src": "https://www.aqr.com/Insights/Perspectives/are-value-stocks-cheap-for-a-fundamental-reason"
+},
+{
+"id": "C20210907",
+"title": "Shorting Your Way to a Greener Tomorrow",
+"date": "2021-09-07",
+"words": 1464,
+"src": "https://www.aqr.com/Insights/Perspectives/shorting-your-way-to-a-greener-tomorrow"
+}
+]
+},
+{
+"year": 2022,
+"memos": [
+{
+"id": "C20220204",
+"title": "That’s It, That’s the Update",
+"date": "2022-02-04",
+"words": 502,
+"src": "https://www.aqr.com/Insights/Perspectives/thats-it-that-the-update"
+},
+{
+"id": "C20220223",
+"title": "Shorting Counts",
+"date": "2022-02-23",
+"words": 1739,
+"src": "https://www.aqr.com/Insights/Perspectives/shorting-counts"
+},
+{
+"id": "C20220404",
+"title": "Everything and More",
+"date": "2022-04-04",
+"words": 495,
+"src": "https://www.aqr.com/Insights/Perspectives/everything-and-more"
+},
+{
+"id": "C20220527",
+"title": "Value Investing Is Not All About Tech",
+"date": "2022-05-27",
+"words": 2488,
+"src": "https://www.aqr.com/Insights/Perspectives/value-investing-is-not-all-about-tech"
+},
+{
+"id": "C20220811",
+"title": "Is Value Just an Interest Rate Bet?",
+"date": "2022-08-11",
+"words": 3380,
+"src": "https://www.aqr.com/Insights/Perspectives/is-value-just-an-interest-rate-bet"
+}
+]
+},
+{
+"year": 2023,
+"memos": [
+{
+"id": "C20230112",
+"title": "Uncorrelated Assets: An Important Dimension of an Optimal Portfolio",
+"date": "2023-01-12",
+"words": 4557,
+"src": "https://www.aqr.com/Insights/Perspectives/uncorrelated-assets-an-important-dimension-of-an-optimal-portfolio-1_12"
+},
+{
+"id": "C20230206",
+"title": "Holding Our Breadth",
+"date": "2023-02-06",
+"words": 624,
+"src": "https://www.aqr.com/Insights/Perspectives/holding-our-breadth"
+},
+{
+"id": "C20231009",
+"title": "Opining for the 10th Time",
+"date": "2023-10-09",
+"words": 183,
+"src": "https://www.aqr.com/Insights/Perspectives/opining-for-the-10th-time"
+}
+]
+},
+{
+"year": 2024,
+"memos": [
+{
+"id": "C20240212",
+"title": "Why Not 100% Equities",
+"date": "2024-02-12",
+"words": 2385,
+"src": "https://www.aqr.com/Insights/Perspectives/why-not-100-equities"
+},
+{
+"id": "C20240401",
+"title": "Cognitive Dissonance",
+"date": "2024-04-01",
+"words": 1062,
+"src": "https://www.aqr.com/Insights/Perspectives/cognitive-dissonance"
+},
+{
+"id": "C20240520",
+"title": "The President’s Trophy Curse",
+"date": "2024-05-20",
+"words": 658,
+"src": "https://www.aqr.com/Insights/Perspectives/the-presidents-trophy-curse"
+},
+{
+"id": "C20240904",
+"title": "In Praise of High-Volatility Alternatives",
+"date": "2024-09-04",
+"words": 4728,
+"src": "https://www.aqr.com/Insights/Perspectives/in-praise-of-high-volatility-alternatives"
+}
+]
+},
+{
+"year": 2025,
+"memos": [
+{
+"id": "C20250102",
+"title": "2035: An Allocator Looks Back Over the Last 10 Years",
+"date": "2025-01-02",
+"words": 4245,
+"src": "https://www.aqr.com/Insights/Perspectives/2035-an-allocator-looks-back-over-the-last-10-years"
+},
+{
+"id": "C20250328",
+"title": "Should Hedge Funds Hedge?: Why Some Alts Should Have a Beta of 1.0",
+"date": "2025-03-28",
+"words": 2416,
+"src": "https://www.aqr.com/Insights/Perspectives/should-hedge-funds-hedge-why-some-alts-should-have-a-beta-of-1-0"
+},
+{
+"id": "C20250428",
+"title": "Antti Is (Still) Trying to Understand Return Expectations",
+"date": "2025-04-28",
+"words": 864,
+"src": "https://www.aqr.com/Insights/Perspectives/antti-is-still-trying-to-understand-return-expectations"
+},
+{
+"id": "C20250605",
+"title": "(So) What If You Miss the Market’s N Best Days?",
+"date": "2025-06-05",
+"words": 5461,
+"src": "https://www.aqr.com/Insights/Perspectives/so-what-if-you-miss-the-markets-n-best-days"
+},
+{
+"id": "C20250811",
+"title": "There Ain’t No Such Thing as a Free Lunch",
+"date": "2025-08-11",
+"words": 487,
+"src": "https://www.aqr.com/Insights/Perspectives/there-aint-no-such-thing-as-a-free-lunch"
+}
+]
+},
+{
+"year": 2026,
+"memos": [
+{
+"id": "C20260325",
+"title": "I Did Not Predict What Is Going on in Privates",
+"date": "2026-03-25",
+"words": 1543,
+"src": "https://www.aqr.com/Insights/Perspectives/i-did-not-predict-what-is-going-on-in-privates"
+},
+{
+"id": "C20260408",
+"title": "A Positive Stock-Bond Correlation Is a Terrible Reason to Add More Equity Risk to Your Portfolio",
+"date": "2026-04-08",
+"words": 3247,
+"src": "https://www.aqr.com/Insights/Perspectives/a-positive-stock-bond-correlation-is-a-terrible-reason-to-add-more-equity-risk-to-your-portfolio"
+}
+]
+}
+],
+"totals": {
+"letters": 91,
+"words": 165138,
+"first": 2014,
+"last": 2026
+},
+"themes": [
+{
+"id": "diversify",
+"family": "cut",
+"label": "Diversification and uncorrelated assets",
+"say": "He returns to the point that combining assets that do not move together is the main free benefit in investing.",
+"quotes": [
+{
+"letter": "C20150831",
+"text": "While we, and other providers, always strive to be as good as we can, it's often surprising how small a risk-adjusted expected return that a truly uncorrelated investment needs in order to have an important impact on a portfolio."
+},
+{
+"letter": "C20180531",
+"text": "If you want to make an argument that very long-term portfolios should be run at a beta of 1.0, or more accurately at much higher volatility, and thus diversification isn't so helpful, please do so (note I've already written my retort)."
+}
+],
+"n": 41,
+"mentions": 216,
+"bits": "0110111010001010000100110101001001101010001100001000100010010101110000000101111011011101011",
+"era": [
+[
+9,
+21
+],
+[
+12,
+28
+],
+[
+4,
+13
+],
+[
+3,
+10
+],
+[
+5,
+8
+],
+[
+8,
+11
+]
+]
+},
+{
+"id": "vol",
+"family": "right",
+"label": "Volatility",
+"say": "He asks for risk to be measured and compared, and warns against reading calm prices as safety.",
+"quotes": [
+{
+"letter": "C20191219",
+"text": "For too long we have suffered from smoothed volatility inequality with only the well-off able to fool themselves into thinking their investments aren't volatile."
+},
+{
+"letter": "C20240904",
+"text": "Indeed, at AQR we often offer less-volatile options as in truth many cannot stand the heat and will redeem from the kitchen at the worst time when invested at higher vol."
+}
+],
+"n": 40,
+"mentions": 392,
+"bits": "0010111000001010100001000000001111100001011100001101100110110101011000000001111010011100111",
+"era": [
+[
+7,
+21
+],
+[
+11,
+28
+],
+[
+8,
+13
+],
+[
+3,
+10
+],
+[
+4,
+8
+],
+[
+7,
+11
+]
+]
+},
+{
+"id": "colleagues",
+"family": "person",
+"label": "Colleagues and partners",
+"say": "He gives credit to named colleagues and co-authors for most of the research he describes.",
+"quotes": [
+{
+"letter": "C20180620",
+"text": "Recently, my colleagues have written two papers questioning things we thought we knew."
+},
+{
+"letter": "C20190702",
+"text": "When I am discussing my colleagues' superb paper Buffett's Alpha, as I often am, I start by reassuring my listeners that our authors don't really think Buffett is a closet quant."
+},
+{
+"letter": "C20200508",
+"text": "My colleagues' paper goes into great detail on these issues and, again, I really hope you read it."
+}
+],
+"n": 40,
+"mentions": 125,
+"bits": "1000010000010100001110101000101011100101000110101100010000100111010101010110101010100111001",
+"era": [
+[
+7,
+21
+],
+[
+13,
+28
+],
+[
+4,
+13
+],
+[
+6,
+10
+],
+[
+4,
+8
+],
+[
+6,
+11
+]
+]
+},
+{
+"id": "beta",
+"family": "cut",
+"label": "Beta and what you really own",
+"say": "He splits returns into what comes from the market and what is skill, and asks what each costs.",
+"quotes": [
+{
+"letter": "C20140916",
+"text": "While they are more long the market than we think they should be, they still typically fall far short of a beta of 1.0 and shouldn't be expected to keep up with a rapidly rising market."
+},
+{
+"letter": "C20250328",
+"text": "I think I perhaps too often gave the impression that \"beta is bad\" when the actual point has always been \"paying alpha fees for beta is bad,\" which is very different."
+},
+{
+"letter": "C20180531",
+"text": "If you want to make an argument that very long-term portfolios should be run at a beta of 1.0, or more accurately at much higher volatility, and thus diversification isn't so helpful, please do so (note I've already written my retort)."
+}
+],
+"n": 37,
+"mentions": 280,
+"bits": "0110010001001010000000000101111001101000101100001001110000000001011110101001010010011101101",
+"era": [
+[
+6,
+21
+],
+[
+12,
+28
+],
+[
+3,
+13
+],
+[
+6,
+10
+],
+[
+3,
+8
+],
+[
+7,
+11
+]
+]
+},
+{
+"id": "academics",
+"family": "person",
+"label": "Academics he cites",
+"say": "He names the scholars and investors he learned from or argues with, most of all Eugene Fama.",
+"quotes": [
+{
+"letter": "C20160205",
+"text": "But the important point is not what I believe, it's what Professor Fama believes or implies here."
+},
+{
+"letter": "C20170116",
+"text": "Furthermore, even this ambivalence puts me at some odds with Jack Bogle in particular, something I'm uncomfortable with."
+}
+],
+"n": 36,
+"mentions": 367,
+"bits": "0000010000111110000110100000101001000110001111001000110000100111111001000000110100011100010",
+"era": [
+[
+8,
+21
+],
+[
+11,
+28
+],
+[
+4,
+13
+],
+[
+6,
+10
+],
+[
+3,
+8
+],
+[
+4,
+11
+]
+]
+},
+{
+"id": "value",
+"family": "edge",
+"label": "Value investing",
+"say": "He defends buying cheap stocks against expensive ones as a long-run strategy, and spends much space on its bad stretches.",
+"quotes": [
+{
+"letter": "C20150831",
+"text": "However, we stress again that the value strategy is, in our view, the most economically important factor both to those who think of this as factor investing and those who've labeled it smart beta."
+},
+{
+"letter": "C20200508",
+"text": "Even if we never allowed trading in the largest 5% of stocks, something that eliminates the stocks today most often discussed as a problem for the value strategy, today's valuation spread would still compare exceptionally favorably to history."
+},
+{
+"letter": "C20170716",
+"text": "I also agree with much of his firm's recent work arguing that value investing is far from dead."
+}
+],
+"n": 34,
+"mentions": 336,
+"bits": "0100010000000110000110110001010000001100101001000000000000101111111111101001110011001000000",
+"era": [
+[
+6,
+21
+],
+[
+9,
+28
+],
+[
+3,
+13
+],
+[
+9,
+10
+],
+[
+4,
+8
+],
+[
+3,
+11
+]
+]
+},
+{
+"id": "bonds",
+"family": "old",
+"label": "Bonds and interest rates",
+"say": "He looks at what bonds pay, how much they can fall, and how rates move other prices.",
+"quotes": [
+{
+"letter": "C20170807",
+"text": "But, ultimately, if we believe these factors are real and priced reasonably (particularly in a world where many investments, like traditional stock and bond markets, are quite expensive), we should invest in them."
+}
+],
+"n": 34,
+"mentions": 342,
+"bits": "0010100000001010010100000000000010100100001001011001101110010001010100000001111010011111011",
+"era": [
+[
+6,
+21
+],
+[
+7,
+28
+],
+[
+6,
+13
+],
+[
+3,
+10
+],
+[
+4,
+8
+],
+[
+8,
+11
+]
+]
+},
+{
+"id": "critics",
+"family": "person",
+"label": "Answering critics by name",
+"say": "He writes replies to named critics, columnists and papers, and says exactly what he disagrees with.",
+"quotes": [
+{
+"letter": "C20150106",
+"text": "Frankly, if critics are not urging that we work on better delivering true shareholder value, then I'm not really sure what their solutions are, so I'm a little scared!"
+},
+{
+"letter": "C20170716",
+"text": "But I would not simply repeat the broadside over and over because I liked the story, ignoring a critic of Rob's stature (I mean this last part honestly and without sarcasm)."
+},
+{
+"letter": "C20210324",
+"text": "I've handled the \"it's all data mining or arbitraged away\" critics just fine without my sagacious colleagues, no?"
+}
+],
+"n": 33,
+"mentions": 110,
+"bits": "0110001100101110000110100110011001011101100000000010100000000010011001000100010100000101001",
+"era": [
+[
+10,
+21
+],
+[
+11,
+28
+],
+[
+2,
+13
+],
+[
+4,
+10
+],
+[
+3,
+8
+],
+[
+3,
+11
+]
+]
+},
+{
+"id": "bubble",
+"family": "old",
+"label": "Bubbles and the tech boom",
+"say": "He compares today's prices with the late 1990s and asks whether anything is extreme enough to act on.",
+"quotes": [
+{
+"letter": "C20150106",
+"text": "That is, there is a bubble in saying \"bubble.\" In other words, I think bubbles do occur, just rarely."
+},
+{
+"letter": "C20200219",
+"text": "I have been a pooh-pooher (if that's not a word, it should be) of some who compare this current value pain to the tech bubble."
+},
+{
+"letter": "C20220811",
+"text": "If we're in a bubble, then many must be assuming their growth portfolio is more like the unicorn example above than what real life has ever delivered."
+},
+{
+"letter": "C20240904",
+"text": "Our first 19 months we were down in the mid to high 30s (it's very bad to start a strategy that is largely based on rational investing minutes before the dot com bubble really takes off)."
+}
+],
+"n": 30,
+"mentions": 156,
+"bits": "0010101000001010010101000000010001001101101000001000000000100011010000001001101101011100001",
+"era": [
+[
+7,
+21
+],
+[
+9,
+28
+],
+[
+1,
+13
+],
+[
+3,
+10
+],
+[
+5,
+8
+],
+[
+5,
+11
+]
+]
+},
+{
+"id": "humble",
+"family": "person",
+"label": "Admitting he could be wrong",
+"say": "He admits mistakes and limits, often in the same sentence as a joke.",
+"quotes": [
+{
+"letter": "C20140910",
+"text": "All the standard disclaimers that come with published research - don't try this at home, I might be wrong, I hope examining the past helps but it isn't close to a guarantee, etc."
+},
+{
+"letter": "C20170716",
+"text": "If I wrote something, and Rob went to great pains to demonstrate I was wrong, I'd either publicly admit it (we all make mistakes) or counter with where I think he, in turn, went astray."
+},
+{
+"letter": "C20240904",
+"text": "But I was wrong in every other way that mattered - particularly making this our sole offering."
+},
+{
+"letter": "C20200508",
+"text": "Even value enthusiasts rarely argue that value stocks are currently better companies, but rather - I think - most value investors would say they are often worse companies selling at even lower prices than their worseness justifies (sorry about \"worseness\")."
+}
+],
+"n": 30,
+"mentions": 42,
+"bits": "1110001000000110000111001010101101000100101000000101000000100000010001000000110011010100001",
+"era": [
+[
+8,
+21
+],
+[
+10,
+28
+],
+[
+3,
+13
+],
+[
+2,
+10
+],
+[
+2,
+8
+],
+[
+5,
+11
+]
+]
+},
+{
+"id": "momentum",
+"family": "edge",
+"label": "Momentum",
+"say": "He treats momentum, buying what has been rising, as a real and separate source of return that pairs well with value.",
+"quotes": [
+{
+"letter": "C20141217",
+"text": "As we've argued many times, properly defined timely value and momentum are best thought of as a system."
+},
+{
+"letter": "C20160205",
+"text": "I had hoped he'd read this and agreed that momentum and value should be studied together as a system."
+},
+{
+"letter": "C20150602",
+"text": "Back then and more recently we found strong empirical evidence for these concepts - particularly value and momentum - in other contexts, geographies and asset classes, providing strong support for the basic factors' efficacy."
+}
+],
+"n": 27,
+"mentions": 179,
+"bits": "0100010100000110001010100000001000001100101100101000110001000000011001000001011000001010000",
+"era": [
+[
+7,
+21
+],
+[
+9,
+28
+],
+[
+3,
+13
+],
+[
+3,
+10
+],
+[
+3,
+8
+],
+[
+2,
+11
+]
+]
+},
+{
+"id": "pain",
+"family": "ride",
+"label": "Staying with a strategy that hurts",
+"say": "He admits that good strategies have long bad spells, and says holding on is the hard part.",
+"quotes": [
+{
+"letter": "C20150601",
+"text": "We think you normally should allocate the amount you are very confident you can stick with through the inevitable bad times (we admit that coming up with this figure involves some art and some science, and we encourage conservatism)."
+},
+{
+"letter": "C20200219",
+"text": "I have been a pooh-pooher (if that's not a word, it should be) of some who compare this current value pain to the tech bubble."
+},
+{
+"letter": "C20210115",
+"text": "Indeed, value is an important element of our investment philosophy, one that suffered the most in the recent times, but also the one we believe has highly favorable medium-term odds going forward, as I explain in this post."
+}
+],
+"n": 27,
+"mentions": 90,
+"bits": "0010000000001011000100000000000000001010001000000001000110101111111000000000010011011100101",
+"era": [
+[
+5,
+21
+],
+[
+3,
+28
+],
+[
+6,
+13
+],
+[
+5,
+10
+],
+[
+1,
+8
+],
+[
+7,
+11
+]
+]
+},
+{
+"id": "datamine",
+"family": "know",
+"label": "Data mining and replication",
+"say": "He asks whether a result would survive a fair test, and defends the evidence behind the main factors.",
+"quotes": [
+{
+"letter": "C20210324",
+"text": "Simply put we do not assume you should do as well as a backtest, and this new paper formalizes and tests this notion."
+},
+{
+"letter": "C20250605",
+"text": "In this case I can say, with the unnecessary benefit of 25+ years of out-of-sample evidence, that they were very wrong!"
+}
+],
+"n": 26,
+"mentions": 226,
+"bits": "0000110000001110000110100000000000001101101100000000001001100001011011000011000010000001000",
+"era": [
+[
+7,
+21
+],
+[
+7,
+28
+],
+[
+3,
+13
+],
+[
+5,
+10
+],
+[
+2,
+8
+],
+[
+2,
+11
+]
+]
+},
+{
+"id": "quality",
+"family": "edge",
+"label": "Quality",
+"say": "He argues that good, profitable firms are worth owning, and that quality does not replace value.",
+"quotes": [
+{
+"letter": "C20180620",
+"text": "As many of you know we do find a very strong size effect conditional on holding a stock's quality constant."
+},
+{
+"letter": "C20190702",
+"text": "In fact, we consider it rather impressive that the things he talks about, not just looking for cheap companies but cheap, consistently profitable, safe companies, seem to be verified by the quantitative analysis."
+},
+{
+"letter": "C20170412",
+"text": "That is, we use many separate measures for each of the three themes of value, momentum, and quality."
+}
+],
+"n": 25,
+"mentions": 112,
+"bits": "0000010100010010000010000000011001100100110100001000110001100000011001000100010000001000001",
+"era": [
+[
+5,
+21
+],
+[
+9,
+28
+],
+[
+4,
+13
+],
+[
+3,
+10
+],
+[
+2,
+8
+],
+[
+2,
+11
+]
+]
+},
+{
+"id": "efficient",
+"family": "know",
+"label": "Efficient markets, and how efficient",
+"say": "He holds that markets are mostly efficient and sometimes not, and wants a clear view of how much each.",
+"quotes": [
+{
+"letter": "C20150106",
+"text": "I have written elsewhere that truth probably lies somewhere in between those who assert markets are wildly inefficient and those who assert they are nearly perfectly efficient."
+},
+{
+"letter": "C20161012",
+"text": "Indeed, if active keeps losing after fees no matter how inefficient the market becomes, Bill's logic seems to imply that the active management industry eventually should disappear."
+}
+],
+"n": 25,
+"mentions": 95,
+"bits": "0100101000010010000000100000101000001000001010101000000000000100000101010110010001011101000",
+"era": [
+[
+5,
+21
+],
+[
+8,
+28
+],
+[
+1,
+13
+],
+[
+3,
+10
+],
+[
+3,
+8
+],
+[
+5,
+11
+]
+]
+},
+{
+"id": "leverage",
+"family": "cut",
+"label": "Leverage",
+"say": "He argues that modest leverage is a tool for diversification and not a gamble, and that it must be used with care.",
+"quotes": [
+{
+"letter": "C20170807",
+"text": "But the factor investing world, at least in terms of the fraction of assets using leverage and, we'd guess more importantly, the actual amount of leverage employed where it's used at all, is more conservative than in 2007."
+},
+{
+"letter": "C20190225",
+"text": "In addition, many of AQR's normal liquid alternatives make some use of leverage to hit their return targets (gearing up what we think is an attractive, but too conservative unlevered return)."
+},
+{
+"letter": "C20240904",
+"text": "Let's relax the no leverage constraint (here I am using the 25% vol alts but it doesn't really matter, as when you can lever or de-lever, the asset-level vols don't matter since you can create any vol you want)."
+}
+],
+"n": 25,
+"mentions": 173,
+"bits": "0010100011011010000100000000000000100000001000010001101010100100010000000000010011011100010",
+"era": [
+[
+8,
+21
+],
+[
+3,
+28
+],
+[
+6,
+13
+],
+[
+1,
+10
+],
+[
+1,
+8
+],
+[
+6,
+11
+]
+]
+},
+{
+"id": "skeptic",
+"family": "know",
+"label": "Skepticism about stories",
+"say": "He distrusts neat stories and says so with force.",
+"quotes": [
+{
+"letter": "C20170116",
+"text": "Going further, I think that some other recent attacks on indexing are downright silly (I've defended indexing myself from some of these attacks including the idea that we now have too much in indexing)."
+},
+{
+"letter": "C20191219",
+"text": "I recall many presentations back then that explicitly claimed this silly lack of correlation."
+},
+{
+"letter": "C20180207",
+"text": "You may have also noticed the legion of commentators among the media, politicians, and famous investors, blaming this turbulence on \"risk parity,\" \"trend-following strategies,\" or my favorite, just \"the machines.\" Poppycock."
+}
+],
+"n": 22,
+"mentions": 57,
+"bits": "0010111000100000000100100000000001001000000100000100100001000100000101000100000010001001011",
+"era": [
+[
+6,
+21
+],
+[
+4,
+28
+],
+[
+4,
+13
+],
+[
+2,
+10
+],
+[
+1,
+8
+],
+[
+5,
+11
+]
+]
+},
+{
+"id": "liquid",
+"family": "right",
+"label": "Liquid alternatives and funds",
+"say": "He compares fund packaging and options products with what they really cost the investor.",
+"quotes": [
+{
+"letter": "C20230112",
+"text": "I won't defend the entire category of \"liquid alts\" as it's a hodgepodge of many different things, some of which I believe in, and some of which I don't."
+},
+{
+"letter": "C20240212",
+"text": "I've couched everything so far in terms of bonds and stocks, but most of it also applies to liquid alternatives (alts)."
+}
+],
+"n": 22,
+"mentions": 106,
+"bits": "0000001000001000000000000000011000100001001000000001100010010001000100000000010010011101111",
+"era": [
+[
+2,
+21
+],
+[
+5,
+28
+],
+[
+4,
+13
+],
+[
+2,
+10
+],
+[
+1,
+8
+],
+[
+8,
+11
+]
+]
+},
+{
+"id": "hedge",
+"family": "cut",
+"label": "Hedge funds and fees",
+"say": "He defends the hedge fund idea, argues about fees, and asks what a hedge fund is meant to deliver.",
+"quotes": [
+{
+"letter": "C20230112",
+"text": "When we wrote the original (and still champion) \"Do Hedge Funds Hedge?\" and found sobering results for broad hedge fund indices, we never said the task was impossible, just that the industry as a whole wasn't fulfilling it."
+},
+{
+"letter": "C20180531",
+"text": "That is, we must compare hedge funds to the right beta (not 1.0) and, perhaps, adjust for other well-known factor exposures."
+}
+],
+"n": 20,
+"mentions": 281,
+"bits": "0110000000100000000000000110010101000000001100000000100010100100000100000100010000001100001",
+"era": [
+[
+3,
+21
+],
+[
+7,
+28
+],
+[
+4,
+13
+],
+[
+1,
+10
+],
+[
+2,
+8
+],
+[
+3,
+11
+]
+]
+},
+{
+"id": "equity",
+"family": "ride",
+"label": "Stocks and the equity premium",
+"say": "He weighs how much stocks should earn, how much risk that carries, and whether to hold only stocks.",
+"quotes": [
+{
+"letter": "C20170807",
+"text": "I can also tell you that, while lower than in the past, the stock market still offers a positive long-term expected return."
+},
+{
+"letter": "C20200508",
+"text": "For example, the stock market goes up on average, but predicting \"when\" doesn't appear to be our collective strong suit."
+}
+],
+"n": 19,
+"mentions": 39,
+"bits": "0000000000000000000000100000000000001000001100001000110000000101001000001001000011011100101",
+"era": [
+[
+0,
+21
+],
+[
+5,
+28
+],
+[
+3,
+13
+],
+[
+2,
+10
+],
+[
+2,
+8
+],
+[
+7,
+11
+]
+]
+},
+{
+"id": "crowd",
+"family": "know",
+"label": "Crowded trades and the quant scare",
+"say": "He asks whether a strategy everyone knows about can still work, and answers that it can if there is a reason.",
+"quotes": [
+{
+"letter": "C20160415",
+"text": "Of course I agree the possibility exists that any factor could, in principle, become too crowded one day."
+},
+{
+"letter": "C20170807",
+"text": "So, I won't spend much time here reviewing the actual crisis other than to note that it was a true liquidity crisis, a trading \"unwind.\" It was not some fundamental change."
+},
+{
+"letter": "C20210304",
+"text": "And everyone knows the value strategy has been quite bad for the last 10+ years with the 2018-2020 period essentially a crash."
+}
+],
+"n": 18,
+"mentions": 44,
+"bits": "0000000000100110000010010000000001101000001000000001000000100010000011000000010000011001000",
+"era": [
+[
+4,
+21
+],
+[
+5,
+28
+],
+[
+2,
+13
+],
+[
+3,
+10
+],
+[
+1,
+8
+],
+[
+3,
+11
+]
+]
+},
+{
+"id": "humor",
+"family": "person",
+"label": "Jokes and pop culture",
+"say": "He draws jokes from films, songs and television, and does not hide that he is having fun.",
+"quotes": [
+{
+"letter": "C20200219",
+"text": "We've seen this movie before a few times and we know how, but definitely not when, it ends."
+},
+{
+"letter": "C20160429",
+"text": "That means the team generates more revenue from cutting beer prices than by spending the same amount of money on players; Cubs fans prefer inebriated losing to sober winning."
+},
+{
+"letter": "C20170116",
+"text": "Finally, when he laments the multiple layers of fees he should save some of his snark for the government/regulatory system that requires many of the things he's complaining about."
+}
+],
+"n": 18,
+"mentions": 20,
+"bits": "0000001000100010000000011000000101010000000000000100000101000010010001000000100100000001001",
+"era": [
+[
+3,
+21
+],
+[
+5,
+28
+],
+[
+3,
+13
+],
+[
+3,
+10
+],
+[
+2,
+8
+],
+[
+2,
+11
+]
+]
+},
+{
+"id": "privates",
+"family": "right",
+"label": "Private assets and smoothed returns",
+"say": "He doubts that private assets are less risky, and says smoothed prices hide risk and do not remove it.",
+"quotes": [
+{
+"letter": "C20191219",
+"text": "For too long we have suffered from smoothed volatility inequality with only the well-off able to fool themselves into thinking their investments aren't volatile."
+},
+{
+"letter": "C20240904",
+"text": "I'm not going to include illiquid investments that are highly correlated to traditional investments (even if they don't provide the marks to show it) and are not really alternatives at all except in the ostrich-accounting sense."
+}
+],
+"n": 17,
+"mentions": 154,
+"bits": "0000001000000000000000000000001000000000001000010000000010010100001100000000000011011101011",
+"era": [
+[
+1,
+21
+],
+[
+3,
+28
+],
+[
+3,
+13
+],
+[
+2,
+10
+],
+[
+0,
+8
+],
+[
+8,
+11
+]
+]
+},
+{
+"id": "factors",
+"family": "edge",
+"label": "Factors and styles",
+"say": "He explains the common sources of return, such as value, momentum and quality, and argues they are broad and lasting.",
+"quotes": [
+{
+"letter": "C20170807",
+"text": "The most famous version here is often called \"smart beta\" though we've argued before that is mainly a relabeling of something that's been around a great while."
+},
+{
+"letter": "C20210324",
+"text": "Well, you might have noticed that my counter-arguments to critics of factor investing are piecemeal."
+},
+{
+"letter": "C20230112",
+"text": "If so, we think they'd be wrong about both (in particular, some intentionally discouraging studies of the transactions costs of factor investing are easily rebutted)."
+}
+],
+"n": 16,
+"mentions": 92,
+"bits": "0000000000000110000000000001001000001100101100100000001000000000010101000000011000000000000",
+"era": [
+[
+2,
+21
+],
+[
+8,
+28
+],
+[
+1,
+13
+],
+[
+3,
+10
+],
+[
+2,
+8
+],
+[
+0,
+11
+]
+]
+},
+{
+"id": "size",
+"family": "edge",
+"label": "The size effect",
+"say": "He questions whether small stocks have a lasting edge once quality and costs are considered.",
+"quotes": [
+{
+"letter": "C20180620",
+"text": "In this case, we've frankly never been big believers in the stand-alone size effect."
+},
+{
+"letter": "C20150123",
+"text": "Thus, our findings present a clear challenge for future research that doesn't seek to document the size effect, but explain it."
+},
+{
+"letter": "C20200918",
+"text": "And we, consistently across both papers, find that small firms indeed look much more impressive than large ones if you also adjust for their lower quality (not generally what people have called the small firm effect!)."
+}
+],
+"n": 16,
+"mentions": 143,
+"bits": "0000110100000100010010100000000000000100000100000000110000000110011000000000010000000000000",
+"era": [
+[
+6,
+21
+],
+[
+3,
+28
+],
+[
+3,
+13
+],
+[
+3,
+10
+],
+[
+1,
+8
+],
+[
+0,
+11
+]
+]
+},
+{
+"id": "trend",
+"family": "ride",
+"label": "Trend following",
+"say": "He treats trend following as a useful diversifier that pays in the worst markets.",
+"quotes": [
+{
+"letter": "C20200225",
+"text": "We call it \"trend following at a value time horizon.\" Both trend following and contrarian/value strategies can (and we believe do) work long term."
+},
+{
+"letter": "C20180207",
+"text": "You may have also noticed the legion of commentators among the media, politicians, and famous investors, blaming this turbulence on \"risk parity,\" \"trend-following strategies,\" or my favorite, just \"the machines.\" Poppycock."
+}
+],
+"n": 16,
+"mentions": 62,
+"bits": "0110000000010000001000000000000000000000001000000101000001000011010000000000110000001000101",
+"era": [
+[
+4,
+21
+],
+[
+1,
+28
+],
+[
+3,
+13
+],
+[
+3,
+10
+],
+[
+2,
+8
+],
+[
+3,
+11
+]
+]
+},
+{
+"id": "esg",
+"family": "right",
+"label": "ESG and shorting",
+"say": "He asks whether avoiding bad companies helps the world or returns, and defends the short side as part of the work.",
+"quotes": [
+{
+"letter": "C20220223",
+"text": "Investment policy itself isn't going to solve this global problem, but it can help, and the methods we embrace should be a \"big tent.\" In particular, short-selling companies who are the biggest climate offenders should be one of our tent posts."
+},
+{
+"letter": "C20170518",
+"text": "In particular, and my focus here, accepting a lower expected return is not just an unfortunate ancillary consequence to ESG investing, it's precisely the point (though its necessity may indeed be unfortunate)."
+},
+{
+"letter": "C20210907",
+"text": "In this piece I aim to examine one issue that generates tremendous confusion: the use of shorting in an ESG context."
+}
+],
+"n": 15,
+"mentions": 120,
+"bits": "0000010000000010000000000000000000000110001000000000100000000000010100010111010001010000000",
+"era": [
+[
+2,
+21
+],
+[
+3,
+28
+],
+[
+1,
+13
+],
+[
+3,
+10
+],
+[
+4,
+8
+],
+[
+2,
+11
+]
+]
+},
+{
+"id": "timing",
+"family": "edge",
+"label": "Factor timing is hard",
+"say": "He is wary of trying to time when a strategy will work. He allows a small, humble amount of it.",
+"quotes": [
+{
+"letter": "C20151111",
+"text": "But, consistent with the intuition of many, we still find that market timing of one or two asset classes is very hard."
+},
+{
+"letter": "C20160415",
+"text": "Finally, if you do decide to time factors, not something that I rule out entirely, and if timing is a \"sin\", then you should \"sin\" only a little."
+},
+{
+"letter": "C20190813",
+"text": "But, yet again, we caution against market timing based on just valuation."
+},
+{
+"letter": "C20250605",
+"text": "Aside from the common argument which I refute, there are some legitimate methods of attacking market timing."
+}
+],
+"n": 14,
+"mentions": 114,
+"bits": "0000000000000000001000011001000000001100100001000000100000011010000000000000001000000001000",
+"era": [
+[
+1,
+21
+],
+[
+7,
+28
+],
+[
+3,
+13
+],
+[
+1,
+10
+],
+[
+1,
+8
+],
+[
+1,
+11
+]
+]
+},
+{
+"id": "longrun",
+"family": "ride",
+"label": "The long run",
+"say": "He asks investors to judge strategies over decades, and warns that the long run is not always kind to one country or style.",
+"quotes": [
+{
+"letter": "C20210304",
+"text": "All considered, the usual examination of long-run average returns is not all it's cracked up to be."
+},
+{
+"letter": "C20230112",
+"text": "So, put simply, great long-term investments like the market portfolio (Stocks for the Long Run!) have a nontrivial chance of losing for a score of years."
+},
+{
+"letter": "C20180215",
+"text": "The long-run return edge of vol-targeted strategies is not merely something we observe in data with no explanation; there is also a potential logic behind it."
+}
+],
+"n": 14,
+"mentions": 19,
+"bits": "0000100000000010000000000000000000001001101000000001000000000100000010000000010001010010010",
+"era": [
+[
+2,
+21
+],
+[
+4,
+28
+],
+[
+2,
+13
+],
+[
+1,
+10
+],
+[
+1,
+8
+],
+[
+4,
+11
+]
+]
+},
+{
+"id": "valspread",
+"family": "edge",
+"label": "How wide the value spread is",
+"say": "He measures how cheap the cheap stocks are against the expensive ones, and reads a wide gap as a reason to expect value to pay.",
+"quotes": [
+{
+"letter": "C20200508",
+"text": "Even if we never allowed trading in the largest 5% of stocks, something that eliminates the stocks today most often discussed as a problem for the value strategy, today's valuation spread would still compare exceptionally favorably to history."
+},
+{
+"letter": "C20220527",
+"text": "The within-industry value spread (far closer to what we actually trade) is currently 95th percentile versus its own history and still 90% of the way up from median to its tech bubble peak (the prior peak before the crazy COVID driven 2020-2021 peak)."
+},
+{
+"letter": "C20170315",
+"text": "If we see valuations (e.g., factor value spreads) that are epically different than the past, then it's time to have a new conversation (again, note we are not seeing that today)."
+}
+],
+"n": 13,
+"mentions": 109,
+"bits": "0000000000000010000000000000000000001000000001000000000000000010010001101001110001001000000",
+"era": [
+[
+1,
+21
+],
+[
+2,
+28
+],
+[
+0,
+13
+],
+[
+4,
+10
+],
+[
+4,
+8
+],
+[
+2,
+11
+]
+]
+},
+{
+"id": "riskparity",
+"family": "cut",
+"label": "Risk parity",
+"say": "He defends spreading risk, not dollars, across assets, and answers critics of the method.",
+"quotes": [
+{
+"letter": "C20150601",
+"text": "I think we sometimes forget this Finance 101 idea when thinking about risk parity, often implicitly arguing about whether an investor should be all 60/40 or all risk parity."
+},
+{
+"letter": "C20180207",
+"text": "You may have also noticed the legion of commentators among the media, politicians, and famous investors, blaming this turbulence on \"risk parity,\" \"trend-following strategies,\" or my favorite, just \"the machines.\" Poppycock."
+}
+],
+"n": 13,
+"mentions": 206,
+"bits": "0010000010001000100100000000010000000000000000000100000001000000000000000000000010111100000",
+"era": [
+[
+5,
+21
+],
+[
+1,
+28
+],
+[
+2,
+13
+],
+[
+0,
+10
+],
+[
+0,
+8
+],
+[
+5,
+11
+]
+]
+},
+{
+"id": "vensin",
+"family": "person",
+"label": "Venial sins and a little cheating",
+"say": "He treats any departure from his own rules as a small sin, and says so openly.",
+"quotes": [
+{
+"letter": "C20160415",
+"text": "Finally, if you do decide to time factors, not something that I rule out entirely, and if timing is a \"sin\", then you should \"sin\" only a little."
+},
+{
+"letter": "C20151111",
+"text": "Thus, our advice is to \"sin a little\" (perhaps very little) but not to be completely chaste."
+},
+{
+"letter": "C20250328",
+"text": "Charging alpha fees for the passive equity risk premium is still a cardinal investing sin (and sadly a popular one - figuring out how to pull off that trick seems to backstop a lot of the asset management business)."
+}
+],
+"n": 12,
+"mentions": 54,
+"bits": "0000000000000100001000010000000000001010000001000000100010011010000000000000000000000100000",
+"era": [
+[
+2,
+21
+],
+[
+4,
+28
+],
+[
+4,
+13
+],
+[
+1,
+10
+],
+[
+0,
+8
+],
+[
+1,
+11
+]
+]
+},
+{
+"id": "sports",
+"family": "person",
+"label": "Baseball and sports",
+"say": "He uses baseball, hockey and other sports to make a point about luck and skill.",
+"quotes": [
+{
+"letter": "C20240520",
+"text": "Oh, and if you think I wrote this because my team, The New York Rangers, won the President's Trophy this year, and are about to start round 3 of the playoffs, you would be correct."
+},
+{
+"letter": "C20160429",
+"text": "But, still, I think the numbers are so strikingly different it's hard to argue with the basic conclusion (and many of the above arguments apply to both sports with neither clearly standing out)."
+},
+{
+"letter": "C20200508",
+"text": "It's also technically possible the NBA restarts tomorrow and the NY Knicks take the championship."
+}
+],
+"n": 9,
+"mentions": 67,
+"bits": "0000011000000000010000001000000100000001000000000000000000000000010001000000000000100000000",
+"era": [
+[
+3,
+21
+],
+[
+3,
+28
+],
+[
+0,
+13
+],
+[
+2,
+10
+],
+[
+0,
+8
+],
+[
+1,
+11
+]
+]
+},
+{
+"id": "freelunch",
+"family": "cut",
+"label": "No free lunch",
+"say": "He says every gain has a cost somewhere, and is wary of anything that claims to be free.",
+"quotes": [
+{
+"letter": "C20170518",
+"text": "We just won't oversell negative screening as a free lunch and we will be clear about how virtue actually creates change in the world (by moving costs-of-capital)."
+},
+{
+"letter": "C20150831",
+"text": "It is a stochastic free lunch (that's a free lunch you get to eat on average but not all the time)."
+}
+],
+"n": 4,
+"mentions": 6,
+"bits": "0000000000001010000000000000000000000010000000000000000000000100000000000000000000000000000",
+"era": [
+[
+2,
+21
+],
+[
+1,
+28
+],
+[
+1,
+13
+],
+[
+0,
+10
+],
+[
+0,
+8
+],
+[
+0,
+11
+]
+]
+}
+]
+}

@@ -332,6 +332,22 @@
         "99 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "asness-perspectives",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "asness-perspectives.html",
+      "title": "What Cliff Asness Kept Coming Back To",
+      "subtitle": "The ideas that recur across 12 years of Cliff's Perspectives",
+      "summary": "A fund manager who writes essays on the AQR website about value, momentum, risk parity and hedge fund fees. He answers critics by name, and admits his own mistakes, often with a joke.",
+      "facts": [
+        "91 essays, 2014 to 2026",
+        "34 ideas",
+        "91 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }
