@@ -199,6 +199,22 @@
         "106 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "gross-outlooks",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "gross-outlooks.html",
+      "title": "What Bill Gross Kept Coming Back To",
+      "subtitle": "The ideas that recur across 61 of his Investment Outlooks, 2011 to 2026",
+      "summary": "A word count across the Investment Outlooks of Bill Gross that could be read in full, from PIMCO in 2011 to his own site in 2026: credit, central banks, the 10-year Treasury, and the stocks he owns. Every quotation is checked against the text.",
+      "facts": [
+        "61 Outlooks, 2011 to 2026",
+        "40 ideas",
+        "147 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }

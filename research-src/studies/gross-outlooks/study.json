@@ -1,0 +1,230 @@
+{
+ "slug": "gross-outlooks",
+ "person": "Bill Gross",
+ "doc": [
+  "Outlook",
+  "Outlooks"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/gross-outlooks",
+ "min": 1,
+ "skip": [],
+ "eras": [
+  [
+   "2011–14",
+   2011,
+   2015
+  ],
+  [
+   "2016",
+   2016,
+   2017
+  ],
+  [
+   "2017",
+   2017,
+   2018
+  ],
+  [
+   "2018–19",
+   2018,
+   2020
+  ],
+  [
+   "2020–21",
+   2020,
+   2022
+  ],
+  [
+   "2022",
+   2022,
+   2023
+  ],
+  [
+   "2023–24",
+   2023,
+   2025
+  ],
+  [
+   "2025–26",
+   2025,
+   2027
+  ]
+ ],
+ "kicker": "A visual guide to the Investment Outlooks",
+ "title": "What Bill Gross kept coming back to",
+ "byline": "to readers of his Investment Outlook",
+ "hero": "Bill Gross's Investment Outlooks run from PIMCO through Janus to his own website, which lists them back to 1978. We read the {N} that could be reached in full, from {first} to {last}, and marked which ideas each one returns to. This page shows the pattern. The Outlooks are free to read, and they are better than any summary of them.",
+ "source_url": "https://williamhgross.com/investment-outlook-archive/",
+ "source_btn": "Read the Outlooks on his website",
+ "thesis": "He believes the economy runs on credit, and that years of very low interest rates have bent it out of shape. Then he turns to what an ordinary investor should hold.",
+ "lede": "Across these Outlooks he comes back to the same few things: too much debt, central banks that hold rates low, the 10-year Treasury as his gauge, and a plain-spoken wariness about what to own.",
+ "tiles": [
+  [
+   "{N}",
+   "Outlooks read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, roughly a novel"
+  ],
+  [
+   "{n:inflation} of {N}",
+   "Outlooks that discuss inflation and real rates"
+  ],
+  [
+   "{n:longtreas} of {N}",
+   "Outlooks that cite the 10-year or long Treasuries"
+  ],
+  [
+   "{n:sport} of {N}",
+   "Outlooks that bring in sport or games"
+  ]
+ ],
+ "years": {
+  "title": "Busiest in the years he wrote most often",
+  "explain": "Outlooks per year in this set. Pick a year to see what he wrote, with a link to each Outlook.",
+  "take": "The tall bars are 2022, 2016, 2014 and 2017. The gap in 2015 and the thin years from 2018 to 2021 reflect what could be read in full, not necessarily what he wrote."
+ },
+ "grid_note": "Counts are for the Outlooks read in full. Some are short, so an idea has less room to appear in each. Compare periods with that in mind.",
+ "vs": {
+  "title": "Low rates hurt the people they were meant to help",
+  "explain": "A thread from 2011 through 2017: policy meant to lift growth ends up taking from savers, pensions and banks.",
+  "left": "The policy's aim",
+  "right": "What he argues",
+  "rows": [
+   [
+    "Cut rates to zero and below to lift growth.",
+    "negrates:1"
+   ],
+   [
+    "Buy bonds with central bank money to ease credit.",
+    "qe:0"
+   ],
+   [
+    "Lower yields leave savers no worse off.",
+    "savers:0"
+   ],
+   [
+    "Steer by the old forecasting models.",
+    "recession:0"
+   ]
+  ],
+  "take": "{q:capitalism:1}"
+ },
+ "rules": {
+  "title": "Five things he warns against",
+  "items": [
+   [
+    "Long bonds at low yields",
+    "longtreas:3"
+   ],
+   [
+    "Leverage as a fix",
+    "leverage:2"
+   ],
+   [
+    "Paying up for growth",
+    "pe:1"
+   ],
+   [
+    "Chasing manias",
+    "bubble:2"
+   ],
+   [
+    "Trusting bond funds to deliver",
+    "totalreturn:2"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the Outlooks",
+  "explain": "These are investment letters, but a good part of each one is about him: his family, his time in the Navy, the games he plays and the jokes he tells at his own expense.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the Outlooks add up to",
+  "explain": "Sorted by how each idea behaves across the {N} Outlooks.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "The 10-year Treasury and the Fed as his gauges",
+     "Slow growth and what might lift it",
+     "Politics as a backdrop, often with a joke"
+    ]
+   },
+   {
+    "title": "Loudest from 2011 to 2017",
+    "items": [
+     "Credit creation and the \"credit supernova\"",
+     "Zero and negative interest rates",
+     "Central bank bond buying",
+     "Capitalism bent out of shape"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "From PIMCO and the credit system to what he personally owns",
+     "Covid in 2020 to 2024",
+     "Government deficits, loudest in 2023 and 2024",
+     "Value stocks and pipeline partnerships from 2020",
+     "More on his own age and family"
+    ]
+   }
+  ],
+  "take": "His own short version: {q:totalreturn:2}"
+ },
+ "source": {
+  "title": "Read the Outlooks themselves",
+  "para": "This page shows the pattern. The Outlooks are where the reasoning lives, and he publishes them free of charge.",
+  "buttons": [
+   [
+    "All Outlooks on his website",
+    "https://williamhgross.com/investment-outlook-archive/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "The {N} Investment Outlooks that could be read in full: 15 from March 2011 to September 2014 (PIMCO), and 46 from February 2016 to May 2026 (Janus, Janus Henderson and his own site). About {wordsk},000 words."
+  ],
+  [
+   "Where they came from.",
+   "The 2011 to 2014 texts are archive.org copies of the Outlook pages that PIMCO once published on pimco.com. The 2016 and 2017 Outlooks were published by Janus (Janus Henderson from 2017) and are posted as PDF files on williamhgross.com. The later ones are on the same site, as web pages or PDF files. His site also lists Outlooks back to 1978, but for 2014 and earlier it posts only the first page of each."
+  ],
+  [
+   "What was left out.",
+   "Outlooks before March 2011: archive.org held no copy of those PIMCO pages at the addresses we could try, and his site has only first-page extracts, so they were not used. Also left out: January and May 2011, \"Credit Supernova! (REDUX)\" (June 2024, a reprint of a 2013 Outlook), newspaper pieces linked from his archive page, a press release, and the PIMCO and Janus disclaimers. Two of the included pieces, December 2022 and May 2026, are adapted from Financial Times columns that his site lists among the Outlooks. Gaps remain: nothing from 2015, and 2018 to 2021 are thin."
+  ],
+  [
+   "The texts.",
+   "The PIMCO pages and his web posts were read as text. PDFs were converted by machine. Twelve Outlooks, from August 2022 to October 2025, were scanned images and were read by optical character recognition; quotations come from clean passages only. Dates are the month and year, with the day where one is printed, and the 15th otherwise."
+  ],
+  [
+   "How counts work.",
+   "A word screen: an Outlook counts for an idea when words for it appear at least once. It is a rough guide to emphasis. It does not measure what he means."
+  ]
+ ],
+ "affiliation": "Bill Gross, Janus Henderson or PIMCO",
+ "owner": "the Outlooks are © Bill Gross or their original publishers",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Bill Gross Kept Coming Back To",
+  "subtitle": "The ideas that recur across 61 of his Investment Outlooks, 2011 to 2026",
+  "summary": "A word count across the Investment Outlooks of Bill Gross that could be read in full, from PIMCO in 2011 to his own site in 2026: credit, central banks, the 10-year Treasury, and the stocks he owns. Every quotation is checked against the text.",
+  "facts": [
+   "61 Outlooks, 2011 to 2026",
+   "40 ideas",
+   "147 checked quotations"
+  ]
+ }
+}

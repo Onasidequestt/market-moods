@@ -1,0 +1,994 @@
+{
+ "families": [
+  {
+   "id": "rates",
+   "label": "Bonds and interest rates",
+   "color": "--c-ride"
+  },
+  {
+   "id": "credit",
+   "label": "Debt and credit",
+   "color": "--c-right"
+  },
+  {
+   "id": "stocks",
+   "label": "Stocks and what to own",
+   "color": "--c-cut"
+  },
+  {
+   "id": "caution",
+   "label": "Caution and what can't be known",
+   "color": "--c-stk"
+  },
+  {
+   "id": "economy",
+   "label": "Growth and the economy",
+   "color": "--c-size"
+  },
+  {
+   "id": "past",
+   "label": "His own history",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the Outlooks",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "bearbond",
+   "family": "rates",
+   "label": "Bear and bull markets",
+   "rx": "bear markets?|bull markets?|bond (bear|bull)",
+   "say": "He keeps asking whether the long rise in bond prices is over, and what the next stretch will look like.",
+   "quotes": [
+    {
+     "letter": "G20170415",
+     "text": "It may also, although not necessarily, lead to higher real interest rates and a future bond bear market."
+    },
+    {
+     "letter": "G20180116",
+     "text": "But the diminution of QE check writing and a 5% nominal GDP should be enough to produce higher 10 year Treasury yields, near 0% total returns, and the legitimate characterization of the beginning of a mild bear market."
+    },
+    {
+     "letter": "G20211013",
+     "text": "Like I've recently observed, markets have likely seen their secular, long term lows in interest rates but expectations for a 30-year bear market to match the previous 30-year bull market are way overdone."
+    },
+    {
+     "letter": "G20220711",
+     "text": "We now have bear markets in most financial assets and a strong possibility of recession - duration and magnitude uncertain."
+    }
+   ]
+  },
+  {
+   "id": "longtreas",
+   "family": "rates",
+   "label": "The 10-year and long Treasuries",
+   "rx": "\\b(10|30|ten|thirty)[- ]years?( (Treasur|bond|yield|note))|long[- ]term Treasur|long[- ]dated|long bonds?",
+   "say": "The 10-year Treasury yield is his everyday gauge. He often says that long bonds risk more than they pay.",
+   "quotes": [
+    {
+     "letter": "G20160315",
+     "text": "A 30 year Treasury at 2.5% can wipe out your annual income in one day with a 10 basis point increase."
+    },
+    {
+     "letter": "G20191010",
+     "text": "I estimate conservatively that stock prices in 2019 alone have risen by 15% or so, solely because real 10-year Treasury rates have declined by 80 basis points in the past nine months."
+    },
+    {
+     "letter": "G20211013",
+     "text": "The 10-year Treasury now at 1.60% is likely headed to 2% over the next 12 months which is bearish and likely to provide a negative sign in front of 2022 total returns for bond holders, but that is no disaster."
+    },
+    {
+     "letter": "G20221220",
+     "text": "Unless deflation is around the corner (not!), I'd avoid 10- and 30-year Treasuries."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "rates",
+   "label": "Inflation and real rates",
+   "rx": "\\breal (interest )?(rates?|yields?)|\\bTIPS\\b|inflation[- ]protected|inflation expectations|inflationary",
+   "say": "What a bond or a stock is worth, he says, depends on inflation and on the interest rate left after it.",
+   "quotes": [
+    {
+     "letter": "G20200715",
+     "text": "A value investor (are there any left?) would know that over time a stock's price is significantly influenced by real rates - not so much by nominal rates, which incorporate an outlook for inflation and (these days) deflation."
+    },
+    {
+     "letter": "G20220526",
+     "text": "The focus should be on interest rates/inflation and the Fed's somewhat Volckerian intention to contain it."
+    },
+    {
+     "letter": "G20220824",
+     "text": "0% 10 year TIPS will not produce a recession strong or long enough to bring inflation back to 2%."
+    },
+    {
+     "letter": "G20221220",
+     "text": "Much depends on the economy, inflation, and the Fed's perception of how high and for how long their fed funds target will be."
+    }
+   ]
+  },
+  {
+   "id": "negrates",
+   "family": "rates",
+   "label": "Zero and negative rates",
+   "rx": "negative (interest )?rates|\\bzero (bound|rates?|interest)|\\bnear[- ]zero\\b|lower bound|ZIRP|NIRP|negative[- ]yielding",
+   "say": "From 2011 to 2017 he returns again and again to rates at or below zero, and argues that they hurt more than they help.",
+   "quotes": [
+    {
+     "letter": "G20160315",
+     "text": "The negative interest rates dominating 40% of the Euroland bond market and now migrating to Japan like a Zika like contagion, are an enigma to almost all global investors."
+    },
+    {
+     "letter": "G20160415",
+     "text": "Seemingly logical, but as I've pointed out in recent years - not working very well because zero and negative interest rates break down capitalistic business models related to banking, insurance, pension funds, and ultimately small savers."
+    },
+    {
+     "letter": "G20160815",
+     "text": "The secular fertilization of credit creation may cease to work its wonders at the zero bound, if such conditions persist."
+    },
+    {
+     "letter": "G20161215",
+     "text": "Promote capitalism - even though government controlled, near zero percent interest rates distort markets and ultimately corrupt capitalism as we once understood it."
+    },
+    {
+     "letter": "G20130215",
+     "text": "For readers demanding a more model-driven, historical example of the negative impact of zero based interest rates, they have only to witness the modern day example of Japan."
+    }
+   ]
+  },
+  {
+   "id": "totalreturn",
+   "family": "rates",
+   "label": "Total return and bond funds",
+   "rx": "total returns?|bond funds?\\b|\\bbond ETFs?\\b|index fund",
+   "say": "He compares what a bond fund really earned with what its sellers promise.",
+   "quotes": [
+    {
+     "letter": "G20231004",
+     "text": "I'd pass on stocks and bonds in terms of future total returns."
+    },
+    {
+     "letter": "G20240502",
+     "text": "Vanguard's Total Bond Market Index Fund has provided a negative 1% total return over the last 5 years - includes income plus percentage price change."
+    },
+    {
+     "letter": "G20240502",
+     "text": "Total Return is dead. Don't let them sell you a bond fund."
+    },
+    {
+     "letter": "G20211013",
+     "text": "The 10-year Treasury now at 1.60% is likely headed to 2% over the next 12 months which is bearish and likely to provide a negative sign in front of 2022 total returns for bond holders, but that is no disaster."
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "family": "rates",
+   "label": "Cash and short-term safety",
+   "rx": "T-bills?|Treasury bills?|short[- ]term (Treasur|bonds|rates|yields)|money market|0-5 year|\\bcash (is|has|in|and|or|at)\\b|\\bin cash\\b|\\bcash under",
+   "say": "When long yields look too low, he looks at the short end and at cash.",
+   "quotes": [
+    {
+     "letter": "G20160615",
+     "text": "Any investment longer or less creditworthy than a 90-day Treasury Bill sells volatility whether a portfolio manager realizes it or not."
+    },
+    {
+     "letter": "G20210830",
+     "text": "Cash has been trash for a long time but there are now new contenders for the investment garbage can."
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "family": "credit",
+   "label": "Too much debt",
+   "rx": "\\bdebt (levels?|burden|to GDP|ceiling)|national debt|total debt|debt[- ]to[- ]GDP|too much debt|excessive debt|dangerous levels of debt|debt piled",
+   "say": "Debt that grows faster than the economy is a worry he returns to in every period.",
+   "quotes": [
+    {
+     "letter": "G20160215",
+     "text": "No country over time can issue debt at 6-7% real interest rates with negative growth."
+    },
+    {
+     "letter": "G20160315",
+     "text": "Private sector savers are growing leery of debt piled upon debt and government regulators have begun to build fences against further rampant creation."
+    },
+    {
+     "letter": "G20171215",
+     "text": "This model, however, is leverage dependent and - 1) debt levels, 2) the availability, and 3) cost of that leverage are critical variables upon which its success depends."
+    },
+    {
+     "letter": "G20221220",
+     "text": "Second, however, I think it important to recognize the dangerous levels of debt recently acknowledged by the Bank for International Settlements."
+    },
+    {
+     "letter": "G20130115",
+     "text": "Investors and ordinary citizens might wonder then, why the fuss over the fiscal cliff and the increasing amount of debt/GDP that current deficits portend?"
+    }
+   ]
+  },
+  {
+   "id": "leverage",
+   "family": "credit",
+   "label": "Leverage",
+   "rx": "\\bleverag(e|ed|ing)\\b",
+   "say": "Borrowing to boost returns works until the cost of the loan rises. He treats it as the main danger in a long cycle.",
+   "quotes": [
+    {
+     "letter": "G20160615",
+     "text": "Those historic returns have been a function of leverage and the capture of \"carry\", producing attractive income and capital gains."
+    },
+    {
+     "letter": "G20170715",
+     "text": "Most destructive leverage - as witnessed with the pre-Lehman subprime mortgages - occurs at the short end of the yield curve as the cost of monthly interest payments increase significantly to debt holders."
+    },
+    {
+     "letter": "G20220824",
+     "text": "Beware of leverage and non-diversification."
+    },
+    {
+     "letter": "G20240112",
+     "text": "So an investor must partially adapt to the times as I think I did at Pimco, all the while being leery of the increasing danger of leverage and its cost, as well as the effects of global warming and geopolitical tensions."
+    },
+    {
+     "letter": "G20130715",
+     "text": "Investors worldwide piled on the leverage - not just in high yield or equity space - but in Treasuries as well."
+    }
+   ]
+  },
+  {
+   "id": "creditsys",
+   "family": "credit",
+   "label": "Credit creation drives the economy",
+   "rx": "credit creation|credit growth|fractional reserve|shadow bank|Minsky|credit (system|bubble|cycle|expansion)",
+   "say": "His core model: banks lend, lending creates growth, and the whole system needs more and more credit to keep going. He sets it out in his 2013 Outlook \"Credit Supernova\".",
+   "quotes": [
+    {
+     "letter": "G20160715",
+     "text": "If banks don't lend, either because of risk to them or an unwillingness of corporations and individuals to borrow money, then credit growth doesn't increase."
+    },
+    {
+     "letter": "G20170315",
+     "text": "Capitalism, with its adopted fractional reserve banking system, depends on credit expansion and the printing of additional reserves by central banks, which in turn are re-lent by private banks to create pizza stores, cell phones and a myriad of other products and business enterprises."
+    },
+    {
+     "letter": "G20171215",
+     "text": "It took Hyman Minsky to change how economists view the world by introducing the concept of financial stability that leads to leverage and ultimate instability."
+    },
+    {
+     "letter": "G20220118",
+     "text": "Mathematically GDP growth is a function of the rate of credit creation times the turnover of that credit."
+    },
+    {
+     "letter": "G20130215",
+     "text": "There may be a natural evolution to our fractionally reserved credit system which characterizes modern global finance."
+    },
+    {
+     "letter": "G20140215",
+     "text": "Credit creation or credit destruction is really the fundamental force that changes P/Es, risk premiums, natural interest rates, etc."
+    }
+   ]
+  },
+  {
+   "id": "deficits",
+   "family": "credit",
+   "label": "Government deficits",
+   "rx": "\\bdeficits?\\b",
+   "say": "He ties the size of the deficit to the level of yields, in 2016 and again in the 2020s.",
+   "quotes": [
+    {
+     "letter": "G20160215",
+     "text": "This maneuver effectively costs the government 2% of GDP per year, leading to the current 9% fiscal deficit."
+    },
+    {
+     "letter": "G20160715",
+     "text": "But investors should not hope unrealistically for deficit spending any time soon."
+    },
+    {
+     "letter": "G20200909",
+     "text": "To continue to pump the economy in future years would require not just a 4 trillion dollar deficit but a 5 or 6 trillion dollar one."
+    },
+    {
+     "letter": "G20220526",
+     "text": "Reducing the $10 trillion global stimulus via lower future deficits will help, as will a return to positive interest rates worldwide."
+    },
+    {
+     "letter": "G20230721",
+     "text": "This positive correlation of higher deficits and tighter monetary policy with a lag have produced an increase in the Treasury 10 year of 325 basis points from its 2021 bottom."
+    }
+   ]
+  },
+  {
+   "id": "qe",
+   "family": "rates",
+   "label": "Central bank bond buying",
+   "rx": "\\bQE\\b|quantitative easing|central bank balance sheets?",
+   "say": "From 2011 on he follows the central banks' bond buying and doubts it can go on working.",
+   "quotes": [
+    {
+     "letter": "G20160315",
+     "text": "But now with quantitative easing and negative interest rates, the concept of nurturing credit seems to have morphed into something destructive as opposed to growth enhancing."
+    },
+    {
+     "letter": "G20160415",
+     "text": "Central bank polices consisting of QE's and negative/artificially low interest rates must successfully reflate global economies or else."
+    },
+    {
+     "letter": "G20170215",
+     "text": "A $12 trillion global central bank balance sheet is PERMANENT - and growing at over $1 trillion a year, thanks to the ECB and the BOJ."
+    },
+    {
+     "letter": "G20210830",
+     "text": "With quantitative easing about to reverse, it's more than obvious that the $120 billion-a-month Federal Reserve deluge will probably end sometime in mid-2022 given inflation at greater than 2% and economic growth prospects remaining optimistic."
+    },
+    {
+     "letter": "G20130715",
+     "text": "If all markets were being artificially supported as PIMCO claimed and the Fed confirmed, then someday , someday that support via quantitative easing would have to be withdrawn."
+    }
+   ]
+  },
+  {
+   "id": "fedchairs",
+   "family": "rates",
+   "label": "Fed chairs and central bankers by name",
+   "rx": "Yellen|Powell|Bernanke|Draghi|Greenspan",
+   "say": "He argues with the people who set rates, and names them.",
+   "quotes": [
+    {
+     "letter": "G20170415",
+     "text": "Fed Chair Janet Yellen, speaking on April 10th, said that no one really knows the answer, which was her way of saying that the past five years' experience has been three standard deviations outside of the Fed's model."
+    },
+    {
+     "letter": "G20180316",
+     "text": "The Fed, under Jerome Powell, hopefully has learned that lesson, and should proceed cautiously, as must his counterparts around the globe."
+    },
+    {
+     "letter": "G20221006",
+     "text": "It's a correlated but slightly different question than asking when Chair Powell will call off his inflation dogs under the assumption that inflation down the road will return to 2% or so."
+    }
+   ]
+  },
+  {
+   "id": "carry",
+   "family": "credit",
+   "label": "\"Carry\"",
+   "rx": "\\bcarry\\b",
+   "say": "Carry is the extra yield for holding a riskier or longer bond. In 2013 and 2016 he says it has been squeezed too thin.",
+   "quotes": [
+    {
+     "letter": "G20160615",
+     "text": "\"Carry\" in almost all forms is compressed and offers more risk than potential return."
+    },
+    {
+     "letter": "G20160615",
+     "text": "Anyway, my basic thrust in this Outlook will be to observe that all forms of \"carry\" in financial markets are compressed, resulting in artificially high asset prices and a distortion of future risk relative to potential return that an investor must confront."
+    },
+    {
+     "letter": "G20130615",
+     "text": "And just as profits are critical to the longevity of our capitalistic real economy so too is return or \"carry\" critical to our financial markets."
+    }
+   ]
+  },
+  {
+   "id": "valuegrowth",
+   "family": "stocks",
+   "label": "Value over growth",
+   "rx": "\\bvalue (stocks|versus|vs\\.?|and growth)|\\bgrowth stocks|\\bgrowth (versus|vs)|Fab[ -]5|FAANG|value investing|\\bvalue\\b.{0,20}\\bgrowth\\b|overpaying for growth",
+   "say": "From 2020 on he says to own cheap, income-paying stocks and not the favourites of the day.",
+   "quotes": [
+    {
+     "letter": "G20200715",
+     "text": "Value stocks, versus growth stocks, should be an investor's preference in the near-term future."
+    },
+    {
+     "letter": "G20200715",
+     "text": "Happiness is a healthy body, sinking a few 10- foot putts, and investing in value, versus the \"Fab 5\"."
+    },
+    {
+     "letter": "G20220107",
+     "text": "The thrill is gone however with high P/E or no P/E stocks that are most sensitive to interest rate increases in future years."
+    },
+    {
+     "letter": "G20240730",
+     "text": "It's basically the same as buying healthy stocks with low P/Es, versus overpaying for growth with multiples 2 and 3 times greater."
+    }
+   ]
+  },
+  {
+   "id": "pe",
+   "family": "stocks",
+   "label": "Price-to-earnings ratios",
+   "rx": "\\bP/?Es?\\b|price[- ]to[- ]earnings|earnings multiple|\\bvaluations?\\b|overvalued",
+   "say": "He judges a stock by what it costs for each dollar of earnings, and ties that price to the interest rate.",
+   "quotes": [
+    {
+     "letter": "G20210105",
+     "text": "I thought IBM was a bargain six months ago with its 10 P/E and 5% plus yield."
+    },
+    {
+     "letter": "G20220824",
+     "text": "4-5% future inflation does not justify 2.8% 10 year Treasury yields, nor 40+ P/E ratios for many growth stocks with as-yet nonexistent earnings."
+    },
+    {
+     "letter": "G20241024",
+     "text": "PE's at 12 versus 20, yields at 8% versus 4."
+    },
+    {
+     "letter": "G20260121",
+     "text": "Yet almost as important, the question of \"valuation\" has joined other negatives."
+    }
+   ]
+  },
+  {
+   "id": "dividends",
+   "family": "stocks",
+   "label": "Dividends and high yields",
+   "rx": "\\bdividends?\\b|\\bdividend yield|yielding|\\d(\\.\\d)?% yield",
+   "say": "In the 2020s he names the stocks he owns, and what they pay.",
+   "quotes": [
+    {
+     "letter": "G20200715",
+     "text": "I like EPD, MO, IBM and ABBV, to name a few."
+    },
+    {
+     "letter": "G20211013",
+     "text": "My portfolio is also well stocked with natural gas pipeline partnerships that are listed on the NYSE and offer deferred tax payments on dividends that yield 7-10% at current market prices."
+    },
+    {
+     "letter": "G20260528",
+     "text": "I'm buying low/medium P/E stocks with dividends 4% and higher: CPB The Campbell's Company 9.5% P/E, 7.5% dividend yield."
+    }
+   ]
+  },
+  {
+   "id": "mlp",
+   "family": "stocks",
+   "label": "Pipeline partnerships",
+   "rx": "\\bMLPs?\\b|pipelines?\\b|Energy Transfer|\\bEPD\\b|energy stocks",
+   "say": "A favourite holding since 2021: energy pipeline partnerships with high payouts and a tax edge.",
+   "quotes": [
+    {
+     "letter": "G20231004",
+     "text": "Pipeline MLPs are still a favorite of mine due to their favorable partnerships tax benefits but pricewise are a little toppy due to oil prices that seem vulnerable to the downside."
+    },
+    {
+     "letter": "G20240730",
+     "text": "My value stocks include Verizon, Energy Transfer (ET) and selected regional banks (TFC, KEY, CFG)."
+    },
+    {
+     "letter": "G20241024",
+     "text": "One structural key is the fact that MLPs are masquerading as stocks on the NYSE but have tax advantages as partnerships given to them by Congress in the mid-1980s."
+    }
+   ]
+  },
+  {
+   "id": "productivity",
+   "family": "stocks",
+   "label": "Productivity, robots and AI",
+   "rx": "\\bproductivity|artificial intelligence|\\bAI\\b|\\bAl\\b(?! Gore)|Nvidia|\\brobots?\\b|\\bautomation",
+   "say": "Slow productivity is a reason for low growth in his 2016 and 2017 pieces. Later, he asks whether AI can change that.",
+   "quotes": [
+    {
+     "letter": "G20160515",
+     "text": "If more and more workers are going to be displaced by robots, then they will need money to live on, will they not?"
+    },
+    {
+     "letter": "G20170415",
+     "text": "Well, growth is productivity dependent, and the experts are in a tizzy trying to explain why productivity in the last five years has averaged only .5% versus a prior pre-Lehman \"old normal\" of 2%+."
+    },
+    {
+     "letter": "G20170115",
+     "text": "Demographic negatives associated with an aging population, high debt/GDP now more at risk due to rising interest rates, technology displacement of human labor, and finally the deceleration/retreat of globalization pose negative ongoing threats to productivity and therefore GDP growth."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "caution",
+   "label": "Forecasts and their limits",
+   "rx": "\\bforecasts?\\b|\\bpredict|\\bcrystal ball|nobody knows|no one (really )?knows|\\bcan't know|I don't know",
+   "say": "He gives forecasts, then flags how little they can be trusted.",
+   "quotes": [
+    {
+     "letter": "G20160615",
+     "text": "Add a historical 3% \"equity premium\" to GMO's hypothesis on bonds if you dare, and you get to a range of 4.5% to 5.9% over the next 10 years, and believe me, those forecasts require a foghorn warning given current market and economic distortions."
+    },
+    {
+     "letter": "G20170115",
+     "text": "And this is my only forecast for the 10-year in 2017."
+    },
+    {
+     "letter": "G20241009",
+     "text": "Turkey versus Gross forecast augurs for low but positive investment returns over balance of 2024."
+    },
+    {
+     "letter": "G20170715",
+     "text": "I don't know - but at least my analysis shows me that the current curve has flattened by nearly 300 basis points since the peak of Fed easing in 2011/2012."
+    }
+   ]
+  },
+  {
+   "id": "careful",
+   "family": "caution",
+   "label": "Be careful",
+   "rx": "\\bbe careful|\\bcareful\\b|\\bcautious\\b|\\bcaution\\b|\\bbeware\\b|\\bbe wary|\\bwary\\b|watch out",
+   "say": "The sign-off of many pieces is a warning, in a few plain words.",
+   "quotes": [
+    {
+     "letter": "G20161215",
+     "text": "Be careful - stay out of jail."
+    },
+    {
+     "letter": "G20170715",
+     "text": "Central bankers and indeed investors should view additional tightening and \"normalizing\" of short term rates with caution."
+    },
+    {
+     "letter": "G20211013",
+     "text": "They are of course sensitive to oil prices so be careful but their prospects at $70-80 oil are good and 7-10% will likely be a pretty decent return if interest rates rise even a little toward 2%."
+    },
+    {
+     "letter": "G20251001",
+     "text": "Be cautious at these tech levels."
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "family": "caution",
+   "label": "Manias and crises",
+   "rx": "\\bbubbles?\\b|\\bmanias?\\b|\\bcrash(es)?\\b|\\bcrisis\\b|\\bLehman\\b|financial crisis",
+   "say": "He looks for the next break in the credit system, and reminds readers of the last one.",
+   "quotes": [
+    {
+     "letter": "G20160215",
+     "text": "The housing bubble and the Fed's neglect of it was recognized early on by PIMCO's Paul McCulley, an economist/investor who should belong in someone's Hall of Fame."
+    },
+    {
+     "letter": "G20171215",
+     "text": "Should a crisis arise because of policy mistakes, geopolitical crises, or other currently unforeseen risks, the ability to protect principal will be impaired relative to history."
+    },
+    {
+     "letter": "G20210129",
+     "text": "Because the stock price had doubled over the past 24 hours, to some Robinhood traders that seemed reasonable but to me it resembled a mania of epic proportions."
+    },
+    {
+     "letter": "G20230421",
+     "text": "Some in recent months have hit the front pages when they weren't so conservative - like Silicon Valley Bank which in turn produced a moderate financial crisis cratering the market prices of regional banks deemed susceptible to withdrawals of deposits."
+    }
+   ]
+  },
+  {
+   "id": "recession",
+   "family": "caution",
+   "label": "Recession and deflation",
+   "rx": "\\brecession|\\bdeflation|\\bstagflation",
+   "say": "He questions the models used to call recessions, and watches for signs of a slowdown or falling prices.",
+   "quotes": [
+    {
+     "letter": "G20170715",
+     "text": "Similarly, private economists adhere to historical models, which attempt to \"prove\" that recessions are the result of negative yield curves, as seen in Chart 1."
+    },
+    {
+     "letter": "G20220711",
+     "text": "We now have bear markets in most financial assets and a strong possibility of recession - duration and magnitude uncertain."
+    },
+    {
+     "letter": "G20221220",
+     "text": "Unless deflation is around the corner (not!), I'd avoid 10- and 30-year Treasuries."
+    }
+   ]
+  },
+  {
+   "id": "slowgrowth",
+   "family": "economy",
+   "label": "Slow growth and the \"new normal\"",
+   "rx": "secular stagnation|new normal|economic growth|growth rate|nominal GDP|real GDP",
+   "say": "Low growth is the problem under most of the others. He asks what would raise it, and whether policy can.",
+   "quotes": [
+    {
+     "letter": "G20160215",
+     "text": "\"How's it workin' for ya?\" - would be a curt, logical summary of the impotency of low interest rates to generate acceptable economic growth worldwide."
+    },
+    {
+     "letter": "G20170115",
+     "text": "President-elect Trump tweets and markets listen for now, but ultimately their value is dependent on a jump step move from the 2% real GDP growth rate of the past 10 years to a 3%-plus annual advance."
+    },
+    {
+     "letter": "G20170615",
+     "text": "\"New Normal\" high debt, aging demographics, and deglobalization along with technological displacement of labor are the primary culprits."
+    },
+    {
+     "letter": "G20221006",
+     "text": "Short rates fixed appropriately by central banks have historically produced nominal GDP growth of 5% or so in the U.S."
+    }
+   ]
+  },
+  {
+   "id": "demog",
+   "family": "economy",
+   "label": "Aging and generations",
+   "rx": "demograph|\\baging\\b|millennials?|\\bgenerations?\\b|baby boom|\\bBoomer",
+   "say": "An older population consumes less, he says. He also writes about how the young and old differ.",
+   "quotes": [
+    {
+     "letter": "G20160515",
+     "text": "The challenge for me as a Boomer, I said, was to understand this, yet not sacrifice my generation's heritage that had made these evolving differences possible."
+    },
+    {
+     "letter": "G20161215",
+     "text": "If you are a policymaker or politician, plan to eventually retire from the Fed/Congress/ Executive Wing and claim it'll be up to the Millennials now."
+    },
+    {
+     "letter": "G20170415",
+     "text": "Longer term secular demographic factors such as an aging population also play a significant part since older consumers consume less of almost everything except health care."
+    }
+   ]
+  },
+  {
+   "id": "capitalism",
+   "family": "economy",
+   "label": "Capitalism and its distortions",
+   "rx": "capitalism|inequality|\\bthe rich\\b|wealth gap",
+   "say": "He worries that very low rates and central bank money have bent capitalism out of shape.",
+   "quotes": [
+    {
+     "letter": "G20160315",
+     "text": "One of them is finance-based capitalism and our assumption that the risk/ reward historically inherent in it will be sufficient to drive economic growth forward."
+    },
+    {
+     "letter": "G20161215",
+     "text": "Promote capitalism - even though government controlled, near zero percent interest rates distort markets and ultimately corrupt capitalism as we once understood it."
+    },
+    {
+     "letter": "G20170715",
+     "text": "The adherence of Yellen, Bernanke, Draghi, and Kuroda, among others, to standard historical models such as the Taylor Rule and the Phillips curve has distorted capitalism as we once knew it, with unknown consequences lurking in the shadows of future years."
+    }
+   ]
+  },
+  {
+   "id": "savers",
+   "family": "economy",
+   "label": "Savers, pensions and insurers",
+   "rx": "pension|retirement|\\bsavers?\\b|insurance compan",
+   "say": "Low yields, he says, take money from people who save and from the firms that pay their benefits.",
+   "quotes": [
+    {
+     "letter": "G20160815",
+     "text": "Banks, insurance companies, pension funds and Mom and Pop on Main Street are stripped of their ability to pay for future debts and retirement benefits."
+    },
+    {
+     "letter": "G20170215",
+     "text": "In addition, individual savers, pension funds, and insurance companies are now robbed of the ability to earn rates of return necessary to maintain long-term solvency."
+    },
+    {
+     "letter": "G20170315",
+     "text": "On the other hand, if rates are too low (and credit as a % of GDP declines), then the system breaks down, as savers, pension funds and insurance companies become unable to earn a rate of return high enough to match and service their liabilities."
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "family": "world",
+   "label": "Politicians and policy",
+   "rx": "Trump|Obama|Biden|\\belection|Congress|\\bpolitic|\\btariffs?\\b|Ukraine|Russia",
+   "say": "Presidents and elections come in as a footnote to the economy, and often with a joke.",
+   "quotes": [
+    {
+     "letter": "G20160515",
+     "text": "We listen to Trump and Bernie, then Cruz and Hillary as if one of them might be the mythical Wizard of Oz, guiding us down that yellow brick road to reinvigorate growth."
+    },
+    {
+     "letter": "G20170315",
+     "text": "Don't be allured by the Trump mirage of 3-4% growth and the magical benefits of tax cuts and deregulation."
+    },
+    {
+     "letter": "G20200715",
+     "text": "I guess I should blame it on Trump, for whom everything is great or the best, but it's so cloying."
+    }
+   ]
+  },
+  {
+   "id": "abroad",
+   "family": "world",
+   "label": "Japan, Europe and China",
+   "rx": "\\bChina\\b|\\bJapan(ese)?\\b|\\bBOJ\\b|\\bECB\\b|Euroland|emerging markets?",
+   "say": "Every 2016 Outlook mentions Europe, Japan or China, and they recur in later years.",
+   "quotes": [
+    {
+     "letter": "G20160515",
+     "text": "Brazil and Venezuela approaching depression's edge; leftist and right-wing government elections in Euroland; Spain without a government; Brexit; China's ever-changing five year plan; Japan's obsessional quest for 2% inflation."
+    },
+    {
+     "letter": "G20160815",
+     "text": "3) Can $180 billion of monthly quantitative easing by the ECB, BOJ, and the BOE keep on going?"
+    },
+    {
+     "letter": "G20220526",
+     "text": "Global COVID, Russian aggression, China, and supply side disruptions have accelerated the damages."
+    }
+   ]
+  },
+  {
+   "id": "covid",
+   "family": "world",
+   "label": "Covid",
+   "rx": "Covid|pandemic|vaccine|coronavirus",
+   "say": "Covid sets the scene for his 2020 and 2021 pieces, and comes up through 2024.",
+   "quotes": [
+    {
+     "letter": "G20200909",
+     "text": "There is little money to be made almost anywhere in the world - Covid 19 vaccine or no."
+    },
+    {
+     "letter": "G20210105",
+     "text": "After six weeks in court during Covid and a lawyer's tab of several hundred thousand dollars, my confusion runneth over."
+    },
+    {
+     "letter": "G20200715",
+     "text": "I'm COVID-19 free and just shot an 83 yesterday at my golf course."
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "family": "world",
+   "label": "Climate",
+   "rx": "climate|global warming|environmental|\\bsolar\\b",
+   "say": "Global warming is a short aside in most pieces. He names it as a risk that markets do not price.",
+   "quotes": [
+    {
+     "letter": "G20160315",
+     "text": "In the nearer term, there is global warming/climate change, and other such down to Earth problems as paying the bills and getting kids into the right colleges."
+    },
+    {
+     "letter": "G20210830",
+     "text": "And then there's the now recent Afghanistan fallout, and the incessant push of global warming that few investors seem to care about unless there's a new solar IPO to run up on the first day."
+    },
+    {
+     "letter": "G20220421",
+     "text": "The global warming fire that is; or the environmental crisis that is; or the doomsday scenario for mankind, that is."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "Wife, mother and children",
+   "rx": "\\bmy (wife|kids|children|grandchildren|grandson|granddaughter|son|daughter|mother|father|dad|mom|family)\\b|\\bAmy\\b|grandchild",
+   "say": "Family turns up as a joke or a scene: his mother, his kids and grandchildren, his wife Amy.",
+   "quotes": [
+    {
+     "letter": "G20160815",
+     "text": "My mother asked me at age 14 if I knew where little kittens came from and when I answered \"the pet store\", I never got an additional query or piece of information on the subject."
+    },
+    {
+     "letter": "G20200909",
+     "text": "If my mother were still alive it would send her to her grave, but then she's there already and oblivious to the fact that her 31-year-old grandson has lots of tattoos."
+    },
+    {
+     "letter": "G20220107",
+     "text": "The usual result is not pretty but my wife Amy says I have beautiful feet so I keep on picking 'em as well as fingernails of course."
+    },
+    {
+     "letter": "G20220311",
+     "text": "But finally at my 55th, at 72 years old, with a young and beautiful girlfriend Amy (now wife) clinging to my side, I had the courage to smile, and say hello beginning at 6:30."
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "family": "person",
+   "label": "Golf, football and games",
+   "rx": "\\bgolf|\\bputts?\\b|49ers|football|baseball|tennis|ping[- ]pong|yoga|Lombardi|Monopoly",
+   "say": "Sport and games give him his openings and his metaphors.",
+   "quotes": [
+    {
+     "letter": "G20160715",
+     "text": "If only Fed Governors and Presidents understood a little bit more about Monopoly, and a tad less about outdated historical models such as the Taylor Rule and the Phillips Curve, then our economy and its future prospects might be a little better off."
+    },
+    {
+     "letter": "G20200715",
+     "text": "I'm COVID-19 free and just shot an 83 yesterday at my golf course."
+    },
+    {
+     "letter": "G20220824",
+     "text": "Winning isn't everything, nor is it \"the only thing\" as Vince Lombardi once said."
+    },
+    {
+     "letter": "G20230721",
+     "text": "Take a look at a golf tournament where the pros are walking between greens and the next tee."
+    }
+   ]
+  },
+  {
+   "id": "navy",
+   "family": "person",
+   "label": "Navy and Vietnam",
+   "rx": "\\bNavy\\b|Naval|Vietnam|\\bMarines?\\b|Mekong|drill sergeant",
+   "say": "He served in the Navy in Vietnam and refers to it now and then.",
+   "quotes": [
+    {
+     "letter": "G20161215",
+     "text": "Having spent two years in Vietnam, ferrying Navy SEALs up the Mekong Delta, I witnessed a lot of bravery."
+    },
+    {
+     "letter": "G20221006",
+     "text": "\"Carry on!!\" was the gruff but oh so welcomed command screamed at me by Marine drill Sergeant Jo Quinn Cruz in October of 1967."
+    },
+    {
+     "letter": "G20200909",
+     "text": "She swore that when I went into the Navy that if I came back with \"Mom\" plastered on either arm, that she'd disown me, but I wasn't into it - my mom or the tattoo."
+    }
+   ]
+  },
+  {
+   "id": "humour",
+   "family": "person",
+   "label": "Jokes at his own expense",
+   "rx": "yours truly|\\bshrink|Gilligan|restraining order|beautiful feet",
+   "say": "He makes himself the butt of the joke: a noise-ordinance trial, a shrink.",
+   "quotes": [
+    {
+     "letter": "G20210105",
+     "text": "To add to my woes, the infamous Gilligan's Island trial ended the day before Christmas Eve with a resounding order for me not to play music louder than 60 decibels, whereas pre-trial, Laguna Beach noise ordinances decreed residents couldn't play outdoor music louder than...60 decibels."
+    },
+    {
+     "letter": "G20211013",
+     "text": "Having received a restraining order nine months ago in the famous Gilligan's Island trial, I and my wife Amy had just been sentenced to five days in jail (with time off for community service) for playing 15 minutes of music at 9 pm in our backyard pool."
+    }
+   ]
+  },
+  {
+   "id": "humility",
+   "family": "person",
+   "label": "Luck and admitting what he doesn't know",
+   "rx": "\\blousy\\b|I don't know|\\bI'?m not sure|\\blucky\\b|I was wrong|my mistake|odd duck",
+   "say": "He calls himself lucky, and says plainly when he is unsure.",
+   "quotes": [
+    {
+     "letter": "G20170715",
+     "text": "I don't know - but at least my analysis shows me that the current curve has flattened by nearly 300 basis points since the peak of Fed easing in 2011/2012."
+    },
+    {
+     "letter": "G20220421",
+     "text": "I'm thinking too about donating money to Greta Thunberg you know - got to give back to the younger generation and all since I've been so lucky."
+    },
+    {
+     "letter": "G20220824",
+     "text": "Two years later an ego-bruising tour of Naval duty in Vietnam; I was a lousy officer."
+    },
+    {
+     "letter": "G20230421",
+     "text": "(9) ME - One lucky dude, who tried to pay some of it forward at PIMCO."
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "family": "person",
+   "label": "Age and mortality",
+   "rx": "\\bI'?m (7\\d|8\\d)|\\bat (7\\d|8\\d)\\b|\\bmy age\\b|\\bdying|\\bgrave\\b|\\bkick the bucket|\\bmortal",
+   "say": "He gives his age as 71 in 2016 and 77 in 2022.",
+   "quotes": [
+    {
+     "letter": "G20160215",
+     "text": "While at 71 it is hard to remember details from a half century past, as recently as 2007, I was the subject of a few revealing comments from a now retired Governor during a Fed meeting chaired by Ben Bernanke."
+    },
+    {
+     "letter": "G20180316",
+     "text": "Having participated in one of those wars, I suppose I should look inward and question my own behavior when I was the age of 22, or even now at 73."
+    },
+    {
+     "letter": "G20220311",
+     "text": "At 77 years old and one year away from my 60th and certainly one of my last get togethers, the tontined survivors at the rented lodge will be an accomplished lot - they are still around!"
+    },
+    {
+     "letter": "G20220421",
+     "text": "And when I kick the bucket, they'll take 40% of the remainder, making the effective tax rate at 76%."
+    }
+   ]
+  },
+  {
+   "id": "cites",
+   "family": "person",
+   "label": "Economists and writers he cites",
+   "rx": "Buffett|Munger|Keynes|Schumpeter|Shakespeare|Dylan|Einstein|Friedman|Livermore|Dalio|Twain|McCulley|Minsky",
+   "say": "Keynes, Friedman, Minsky, Twain, and his old PIMCO colleague Paul McCulley.",
+   "quotes": [
+    {
+     "letter": "G20160215",
+     "text": "McCulley introduced me and PIMCO to Hyman Minsky and his personal characterization of the upcoming \"Minsky Moment\", a phenomena that relied significantly on common sense as opposed to statistical modeling which the Fed used then and continues to."
+    },
+    {
+     "letter": "G20170215",
+     "text": "And while happiness may run in a circular motion, it seems history may too - or at least it may rhyme, as Mark Twain once said."
+    },
+    {
+     "letter": "G20160215",
+     "text": "Bob Dylan once wrote that \"I got nothin' Ma - to live up to.\" He did of course - strange little guy with the raspy voice."
+    },
+    {
+     "letter": "G20240730",
+     "text": "While Milton Friedman was correct by asserting that inflation is always and everywhere a monetary phenomenon, his problem in the ensuing years was defining money."
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "family": "person",
+   "label": "Songs, films and books as hooks",
+   "rx": "\\bsongs?\\b|\\bmovies?\\b|lyrics|\\bnovel|\\bpoem|\\bfilm\\b|Broadway|Barbie|\\bTV\\b|Kaepernick",
+   "say": "Many pieces start with a song, a film or a news story and then turn to markets.",
+   "quotes": [
+    {
+     "letter": "G20161215",
+     "text": "I've got nothing against national anthems, and I wouldn't kneel even if I was Colin Kaepernick."
+    },
+    {
+     "letter": "G20170215",
+     "text": "Donovan might not rank up there with Kant and Spinoza, but his little song packs a powerful message."
+    },
+    {
+     "letter": "G20230421",
+     "text": "We had \"Wall Street\" the movie, but \"Wall Street\" the play seems to have had nearly a perpetual run on Broadway."
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "family": "past",
+   "label": "History as a guide",
+   "rx": "\\bhistorically\\b|historical (models?|norms?|average|record|relationship|volatility|returns)|throughout history|in history|rhyme",
+   "say": "He reaches for past patterns, and warns when old models no longer fit.",
+   "quotes": [
+    {
+     "letter": "G20160615",
+     "text": "That is how it should be: stocks displaying higher historical volatility but more return."
+    },
+    {
+     "letter": "G20170715",
+     "text": "But the reliance on historical models in an era of extraordinary monetary policy should suggest caution."
+    },
+    {
+     "letter": "G20220107",
+     "text": "Historically, 10-year Treasuries have traded at 2% above annualized CPI, but now?"
+    }
+   ]
+  },
+  {
+   "id": "pimco",
+   "family": "past",
+   "label": "PIMCO and his own record",
+   "rx": "\\bPIMCO\\b|\\bPimco\\b|Bond King|\\bmy (own )?(record|track record|book|career)|\\bI innovated",
+   "say": "He refers back to his years at PIMCO and to his own earlier calls.",
+   "quotes": [
+    {
+     "letter": "G20160215",
+     "text": "Following much laughter, the Governor asked that the remarks be stricken from the minutes, which prompted another Governor to say \"and replaced by what?\" More laughter, but PIMCO and a few others it turns out had the last hoo-hah."
+    },
+    {
+     "letter": "G20220711",
+     "text": "Back in 2013 I wrote a rather prescient Investment Outlook entitled \"Credit Supernova\"."
+    },
+    {
+     "letter": "G20220824",
+     "text": "My first bond trade took place several years before PIMCO was even born and involved investing $10,000 (margined) in 30 year Treasury bonds."
+    },
+    {
+     "letter": "G20241024",
+     "text": "I'm not a tax expert but sometimes a good observer in discovering structural alpha-positive investments like this that I did at PIMCO."
+    }
+   ]
+  }
+ ]
+}
