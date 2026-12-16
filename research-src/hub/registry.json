@@ -135,6 +135,22 @@
         "140 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "ackman-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "ackman-letters.html",
+      "title": "What Bill Ackman Kept Coming Back To",
+      "subtitle": "The ideas that recur across the letters to Pershing Square Holdings shareholders",
+      "summary": "A count of the ideas that return across 21 letters to shareholders, from 2014 to 2026, with checked quotations from each.",
+      "facts": [
+        "21 letters, 2014 to 2026",
+        "40 ideas",
+        "124 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }

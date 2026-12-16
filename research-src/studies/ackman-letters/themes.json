@@ -1,0 +1,902 @@
+{
+ "families": [
+  {
+   "id": "quality",
+   "label": "What makes a business worth owning",
+   "color": "--c-ride"
+  },
+  {
+   "id": "price",
+   "label": "Price, value and returns",
+   "color": "--c-right"
+  },
+  {
+   "id": "engage",
+   "label": "Working with the companies",
+   "color": "--c-cut"
+  },
+  {
+   "id": "protect",
+   "label": "Protecting the downside",
+   "color": "--c-stk"
+  },
+  {
+   "id": "fund",
+   "label": "The fund and its shares",
+   "color": "--c-size"
+  },
+  {
+   "id": "time",
+   "label": "Time and patience",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the letters",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "qualitybiz",
+   "family": "quality",
+   "label": "Own great businesses",
+   "rx": "high[- ]quality (business|compan)|great (business|compan)|best (businesses|companies)|world[- ]class (business|compan)|exceptional (business|compan)|highest[- ]quality",
+   "say": "He wants to own the best companies in the world and says so across the whole run. Quality comes before price.",
+   "quotes": [
+    {
+     "letter": "A20141231",
+     "text": "Find a great business where there is an opportunity for management, operational, and/or governance improvements."
+    },
+    {
+     "letter": "A20211231",
+     "text": "It is one of the highest quality businesses we own and it trades at one of the largest discounts to intrinsic value in our portfolio."
+    },
+    {
+     "letter": "Q20261102",
+     "text": "Many of the great businesses we have long admired are trading at attractive prices."
+    },
+    {
+     "letter": "A20251231",
+     "text": "Because of our permanent capital structure, the increasingly volatile market dynamics will likely continue to offer us occasionally extraordinary opportunities to buy the highest quality durable growth companies in the world at bargain prices."
+    }
+   ]
+  },
+  {
+   "id": "simple",
+   "family": "quality",
+   "label": "Simple and predictable",
+   "rx": "predictab|\\bsimple\\b",
+   "say": "The same short description of the ideal holding returns: easy to understand, steady, and throwing off cash.",
+   "quotes": [
+    {
+     "letter": "A20181231",
+     "text": "Our portfolio today represents the results of our strategy of investing in simple, predictable, free-cash-flow-generative businesses which are protected by large competitive moats."
+    },
+    {
+     "letter": "I20180630",
+     "text": "Our portfolio is comprised of long-term investments in large capitalization, simple, predictable, free-cash-flow-generative, high-quality, dominant companies with catalysts for shareholder value creation."
+    },
+    {
+     "letter": "I20260630",
+     "text": "They are simple, predictable, and free cash flow-generative, with strong competitive positions, minimal financial leverage and capital markets dependency, and are run by excellent management teams."
+    }
+   ]
+  },
+  {
+   "id": "moat",
+   "family": "quality",
+   "label": "Moats and competitive advantage",
+   "rx": "barriers? to entry|\\bmoat|dominant (market|position|franchise|player|brand|business)|durable (competitive|franchise|business|brand)|pricing power|competitive advantage",
+   "say": "He looks for businesses that rivals cannot easily copy, and uses the same words about his own firm's edge.",
+   "quotes": [
+    {
+     "letter": "A20181231",
+     "text": "Our portfolio today represents the results of our strategy of investing in simple, predictable, free-cash-flow-generative businesses which are protected by large competitive moats."
+    },
+    {
+     "letter": "A20221231",
+     "text": "AI is likely to disrupt many businesses, including ones that until now seemed to have impenetrable moats."
+    },
+    {
+     "letter": "I20190630",
+     "text": "In sum, our ability to effectuate successful corporate change is a huge competitive advantage over more passive investors."
+    },
+    {
+     "letter": "A20241231",
+     "text": "The ability to be largely indifferent to the mark-to-market movements of companies in our portfolio when they are not reflective of underlying business issues is an important competitive advantage of Pershing Square."
+    }
+   ]
+  },
+  {
+   "id": "fcf",
+   "family": "quality",
+   "label": "Free cash flow",
+   "rx": "free[- ]cash[- ]flow",
+   "say": "Cash left over after the business pays for itself is the number he reaches for when he explains why a company is worth owning.",
+   "quotes": [
+    {
+     "letter": "A20211231",
+     "text": "We believe that all of our portfolio companies will generate long-term durable growth due to their dominant market positions, substantial free cash flow generation, high returns on capital, pricing power, and strong balance sheets."
+    },
+    {
+     "letter": "Q20181115",
+     "text": "Hilton's intrinsic value has continued to increase since the sale of our investment due to increased free cash flow and share repurchases which have led to a substantial reduction in shares outstanding over the last year."
+    },
+    {
+     "letter": "Q20261102",
+     "text": "We find the company's framework for the returns on this investment compelling, particularly as management has indicated that its payback period on AWS capital continues to shorten, and we believe the resulting growth in free cash flow is underappreciated."
+    }
+   ]
+  },
+  {
+   "id": "mgmt",
+   "family": "quality",
+   "label": "Excellent management",
+   "rx": "(excellent|exceptional|outstanding|talented|world[- ]class|best|great|strong) (management|CEO|managers?|leadership|operator)",
+   "say": "A good business needs a good operator. The letters name chief executives and say why they are the right ones.",
+   "quotes": [
+    {
+     "letter": "I20210630",
+     "text": "UMG has a world-class management team led by Sir Lucian Grainge who has spent his entire career in the business."
+    },
+    {
+     "letter": "A20181231",
+     "text": "In two recent cases, we identified undervalued situations which already had excellent management and good governance with nothing for us to do other than applaud."
+    },
+    {
+     "letter": "I20250630",
+     "text": "Despite HHH's high quality assets, excellent management and optimized form, its stock has failed to trade at a price which reflects its intrinsic value and highly attractive future prospects."
+    }
+   ]
+  },
+  {
+   "id": "capalloc",
+   "family": "quality",
+   "label": "Capital allocation",
+   "rx": "capital allocation|allocat(e|es|ed|ing) (its |their |our )?capital",
+   "say": "What a company does with its spare cash, and what Pershing Square does with its own, is treated as a core skill.",
+   "quotes": [
+    {
+     "letter": "A20141231",
+     "text": "We do not believe it is necessary for us to have a board seat in these commitments if we are confident that the existing board already has appropriate shareholder representation, and a management team with exceptional operating and capital allocation discipline."
+    },
+    {
+     "letter": "A20231231",
+     "text": "Our strategy of investment concentration is an important competitive advantage as we allocate capital only to our best ideas."
+    },
+    {
+     "letter": "A20251231",
+     "text": "The Three have a long-term track record of allocating capital intelligently and have been explicit in stating that their capex investments are in response to massive increases in demand and/or internal use cases that offer high rates of return."
+    }
+   ]
+  },
+  {
+   "id": "intrinsic",
+   "family": "price",
+   "label": "Intrinsic value",
+   "rx": "intrinsic value",
+   "say": "He measures progress against what a business is worth, not what its shares cost this month, and says the gap will close.",
+   "quotes": [
+    {
+     "letter": "I20190630",
+     "text": "Our ability to purchase large influential stakes in portfolio companies at substantial discounts to intrinsic value is an important competitive advantage of our approach when compared to private equity."
+    },
+    {
+     "letter": "A20211231",
+     "text": "Our strong preference is for PSH's shares to trade at or around intrinsic value for which we believe our NAV per share is a conservative estimate."
+    },
+    {
+     "letter": "I20200630",
+     "text": "For nearly all of our portfolio companies, we do not believe that the coronavirus has permanently impaired their intrinsic values."
+    },
+    {
+     "letter": "A20181231",
+     "text": "Our long-term goal is to maximize the long-term compound annual rate of growth in PSH's intrinsic value per share, which we estimate conservatively to be our net asset value or book value per share."
+    }
+   ]
+  },
+  {
+   "id": "undervalued",
+   "family": "price",
+   "label": "Buy when the price is wrong",
+   "rx": "undervalued|bargain|attractive(ly)? (valuation|price|valued)|trad(es|ing|ed) at a (low|significant|substantial|meaningful) (discount|valuation)|margin of safety|cheap",
+   "say": "Falling prices are described as a chance to buy, and the letters say when new positions were added after a drop.",
+   "quotes": [
+    {
+     "letter": "A20171231",
+     "text": "I and the other members of the PSCM management team believe that PSH and our current portfolio are substantially undervalued."
+    },
+    {
+     "letter": "Q20181115",
+     "text": "We re-established a new substantially larger investment in Hilton during the recent market selloff as a significant decline in the company's share price provided us with an opportunity to once again own Hilton at an attractive price."
+    },
+    {
+     "letter": "A20211231",
+     "text": "We implement this strategy so we are well positioned to acquire more of our existing holdings and/or potential new investments which may become available at attractive prices during periods of market disruption."
+    },
+    {
+     "letter": "Q20261102",
+     "text": "Many of the great businesses we have long admired are trading at attractive prices."
+    }
+   ]
+  },
+  {
+   "id": "compound",
+   "family": "price",
+   "label": "Compounding",
+   "rx": "compound annual|compounding|compound(ed|s)? (return|at|growth|rate|over)",
+   "say": "Growth that builds on itself is the goal he states, in terms of value per share over many years.",
+   "quotes": [
+    {
+     "letter": "A20181231",
+     "text": "Our long-term goal is to maximize the long-term compound annual rate of growth in PSH's intrinsic value per share, which we estimate conservatively to be our net asset value or book value per share."
+    },
+    {
+     "letter": "I20250630",
+     "text": "Our goal for HHH is for it to increase its intrinsic value per share at a high compound rate over the long term."
+    },
+    {
+     "letter": "I20220630",
+     "text": "While a liquidation would eliminate the discount, offset somewhat by frictional costs, it would also eliminate the long-term opportunity for PSH to generate high levels of compound annual returns."
+    }
+   ]
+  },
+  {
+   "id": "upside",
+   "family": "price",
+   "label": "Big gain, small loss",
+   "rx": "asymmetr|upside|risk[- ]reward|attractive risk|return(s)? relative to risk",
+   "say": "He prefers bets where the possible gain is many times the possible loss, and calls them asymmetric.",
+   "quotes": [
+    {
+     "letter": "A20231231",
+     "text": "We seek to mitigate extrinsic risks by investing in hedges and other asymmetric instruments that offer large payoffs if negative events occur."
+    },
+    {
+     "letter": "A20241231",
+     "text": "First, we must have a variant view about the near or intermediate term future, and second, we must be able to purchase an instrument which offers a sufficiently asymmetric payoff if our assessment of the future turns out to be correct."
+    },
+    {
+     "letter": "A20201231",
+     "text": "Like our credit hedge, our interest rate swaption position is highly asymmetric; it has a potential payoff that is many multiples of our capital at risk."
+    }
+   ]
+  },
+  {
+   "id": "benchmark",
+   "family": "price",
+   "label": "Measured against the market",
+   "rx": "outperform|underperform|beat the (S&P|market|index)|index fund|zero[- ]fee",
+   "say": "Results are set beside the S&P 500 and other funds, in good years and in bad ones.",
+   "quotes": [
+    {
+     "letter": "I20210630",
+     "text": "Rather, we believe that over the long-term, PSH will continue to outperform our benchmark."
+    },
+    {
+     "letter": "A20171231",
+     "text": "Our recent underperformance has been further impacted by the widening of the discount to NAV at which PSH shares trade."
+    },
+    {
+     "letter": "I20230630",
+     "text": "The combined effect of these initiatives has contributed to an extremely strong period of outperformance compared to the market and other investment funds, even when compared to our longer-term record."
+    }
+   ]
+  },
+  {
+   "id": "board",
+   "family": "engage",
+   "label": "A seat at the table",
+   "rx": "board (seat|representation)|joined the board|on the board|appoint(ed)? (to )?the board|board of directors",
+   "say": "He describes joining boards, or at least having influence in the board room, as part of how he works.",
+   "quotes": [
+    {
+     "letter": "I20180630",
+     "text": "Often, we are the catalyst for value recognition, using our influential position as a large, or the largest, shareholder often with representation on the board of directors to effectuate necessary changes."
+    },
+    {
+     "letter": "I20220630",
+     "text": "We are known to be an active and engaged investor and often have board representation and/or considerable influence in the board room as a large and thoughtful owner."
+    },
+    {
+     "letter": "I20190630",
+     "text": "In the more active and visible examples, like Chipotle, we seek and obtain board representation, assist the board in recruiting new leadership, and provide ongoing oversight."
+    },
+    {
+     "letter": "A20181231",
+     "text": "Even so, we are always one of the largest shareholders of our investees, and we are an influential owner whether or not we have board seats, regardless of what percentage of the company we own."
+    }
+   ]
+  },
+  {
+   "id": "engage",
+   "family": "engage",
+   "label": "An influential owner",
+   "rx": "engag(e|ed|ement|ing) with|activis|worked with (management|the company|the board)|constructive (dialogue|relationship|engagement)|influential (owner|position|shareholder)",
+   "say": "He calls himself an engaged, influential shareholder and sets that against passive funds.",
+   "quotes": [
+    {
+     "letter": "A20221231",
+     "text": "Over time, we have built important, longstanding relationships with their management teams and boards, which have enabled us to be an influential shareholder."
+    },
+    {
+     "letter": "A20201231",
+     "text": "This aspect of our strategy has given us the best of both worlds, that is, the ability to own great businesses as an important and influential shareholder, and the occasional opportunity to purchase them at bargain prices in the stock market."
+    },
+    {
+     "letter": "Q20141125",
+     "text": "While our activist approach to investments has generated large returns on capital, historically we have deployed, on average, only about two-thirds of our capital in this strategy."
+    }
+   ]
+  },
+  {
+   "id": "change",
+   "family": "engage",
+   "label": "Fix, restructure, transform",
+   "rx": "operational (improvement|change)|turnaround|transform|restructur|governance (change|improvement)|strategic (change|review)",
+   "say": "Many holdings are described as being changed from the inside: a new plan, new leaders, a new structure.",
+   "quotes": [
+    {
+     "letter": "A20141231",
+     "text": "At the inception of our GGP investment, our original strategy was a financial restructuring of the company in bankruptcy."
+    },
+    {
+     "letter": "I20250630",
+     "text": "Our approach to HHH's transformation is similar to that of other companies we have owned that have underperformed their potential."
+    },
+    {
+     "letter": "Q20261102",
+     "text": "We made substantial progress during the quarter toward our goal of transforming HHH into a high-returning, diversified holding company."
+    }
+   ]
+  },
+  {
+   "id": "hedge",
+   "family": "protect",
+   "label": "Hedging",
+   "rx": "hedg(e|es|ed|ing)(?! funds?)",
+   "say": "The letters keep returning to protection bought in advance, and explain how and why it is priced the way it is.",
+   "quotes": [
+    {
+     "letter": "I20230630",
+     "text": "We therefore attempt to hedge these risks when it makes economic sense to do so."
+    },
+    {
+     "letter": "A20231231",
+     "text": "Our hedging program has enabled to us to be comfortable remaining fully invested even during periods of market turmoil."
+    },
+    {
+     "letter": "A20241231",
+     "text": "An overall substantial increase in volatility over the past year has made our approach to hedging more challenging as volatility is an important component of the pricing of most asymmetric instruments."
+    }
+   ]
+  },
+  {
+   "id": "cds",
+   "family": "protect",
+   "label": "Insurance against a crash",
+   "rx": "credit default|\\bCDS\\b|swaption|put option|tail[- ]risk|hedges? (paid|generated|that pay)",
+   "say": "Credit default swaps and interest rate options are named as the tools, bought cheaply to pay off in a disruption.",
+   "quotes": [
+    {
+     "letter": "A20211231",
+     "text": "We structure these hedges using instruments, typically options or the purchase of credit default swaps, that offer asymmetric payoffs and consume only a modest amount of our capital if the potential market disruption does not occur."
+    },
+    {
+     "letter": "A20201231",
+     "text": "As of this writing, in addition to investment grade credit hedges, PSH owns very large notional hedges in the form of interest rate swaptions that we purchased beginning in December through early February."
+    }
+   ]
+  },
+  {
+   "id": "leverage",
+   "family": "protect",
+   "label": "Debt and leverage",
+   "rx": "leverag|margin loan|borrow|fixed[- ]rate (debt|bond)|long[- ]term (debt|financing)|bonds? (due|maturing)",
+   "say": "He writes about borrowing both ways: the long-term bonds the fund holds, and the debt his portfolio companies carry.",
+   "quotes": [
+    {
+     "letter": "A20231231",
+     "text": "This low-cost, long-term leverage (3.1% weighted average cost of capital, eight-year weighted-average term bonds) replaces higher-cost equity capital and enhances our long-term investment returns, without adding meaningful risk to the portfolio."
+    },
+    {
+     "letter": "A20171231",
+     "text": "PSH's negative performance was accentuated by PSH's leverage (it has $1 billion of bonds outstanding), and its stock price performance was further impacted by the widening of the NAV discount."
+    },
+    {
+     "letter": "Q20181115",
+     "text": "Performance Solutions is a high-quality business with a strong competitive position in secularly growing end markets which will operate with significantly less financial leverage than Platform has today."
+    }
+   ]
+  },
+  {
+   "id": "permloss",
+   "family": "protect",
+   "label": "Permanent loss of capital",
+   "rx": "permanent (loss|impairment|decline)|loss of (capital|investor capital)|lose (money|capital)|downside (protection|risk)",
+   "say": "The risk he names is losing money for good, not a price that dips and comes back.",
+   "quotes": [
+    {
+     "letter": "I20210630",
+     "text": "We size investments based on our estimate of the probability of our suffering a permanent loss of capital compared to the opportunity for potential gain."
+    },
+    {
+     "letter": "Q20141125",
+     "text": "Our long-term goal is to compound our capital at a high rate of return while minimizing the risk of permanent loss of capital."
+    },
+    {
+     "letter": "A20231231",
+     "text": "Our principal goal in initiating and maintaining hedges is to reduce the overall risk of a permanent loss of capital, and to create liquidity at times when liquidity is most valuable."
+    }
+   ]
+  },
+  {
+   "id": "concentrated",
+   "family": "protect",
+   "label": "A concentrated portfolio",
+   "rx": "concentrat(ed|ion)|best ideas|handful of",
+   "say": "A small number of large positions is presented as a strength, not a risk to be diversified away.",
+   "quotes": [
+    {
+     "letter": "A20181231",
+     "text": "By contrast, PSH is a long-term investor in a concentrated portfolio of high quality businesses over which we have substantial influence and often board representation."
+    },
+    {
+     "letter": "A20231231",
+     "text": "Our strategy of investment concentration is an important competitive advantage as we allocate capital only to our best ideas."
+    },
+    {
+     "letter": "Q20141125",
+     "text": "The nature of our investment strategy as an active and concentrated investor principally in North American companies creates a high degree of transparency about PSH."
+    }
+   ]
+  },
+  {
+   "id": "permanent",
+   "family": "fund",
+   "label": "Permanent capital",
+   "rx": "permanent capital|permanence|stable capital|capital base|closed[- ]end",
+   "say": "A central point about the fund: its money cannot be pulled out on a bad day, so he can hold through them.",
+   "quotes": [
+    {
+     "letter": "A20141231",
+     "text": "We believe that one of the biggest threats to the strategy has been the open-ended nature of our capital base."
+    },
+    {
+     "letter": "A20211231",
+     "text": "Withdrawals of capital from our private funds and our large investment in PSH stock transformed our capital base to one that is substantially more permanent and more closely aligned with our investors."
+    },
+    {
+     "letter": "I20220630",
+     "text": "Pershing Square Holdings' closed-end fund structure and large insider ownership provide us with the ability to be a truly long-term investor in a world where the vast majority of fund managers are constrained to a shorter-term approach."
+    },
+    {
+     "letter": "Q20261102",
+     "text": "PSH is well positioned to manage through such a volatile environment with its permanent capital structure, its modest-leverage investment strategy, and a team highly focused on driving shareholder value."
+    }
+   ]
+  },
+  {
+   "id": "buyback",
+   "family": "fund",
+   "label": "Buying back shares",
+   "rx": "repurchas|buyback|buy back|bought back",
+   "say": "Companies he owns shrink their share count, and the fund buys its own shares when they are cheap.",
+   "quotes": [
+    {
+     "letter": "I20190630",
+     "text": "The current discount to NAV provides an opportunity for us to enhance returns through the repurchase of our stock at a substantial discount."
+    },
+    {
+     "letter": "I20230630",
+     "text": "PSH has an ongoing buyback program which takes advantage of the large discount at which our shares trade."
+    },
+    {
+     "letter": "A20221231",
+     "text": "About half of our companies (or five of seven if we exclude Fannie and Freddie which are unable to repurchase shares) repurchased their own shares during the year thereby increasing our ownership without any additional investment from PSH."
+    }
+   ]
+  },
+  {
+   "id": "navdisc",
+   "family": "fund",
+   "label": "The discount to NAV",
+   "rx": "discount to (NAV|net asset|intrinsic)|premium to NAV|trad(es|ing|ed) at a discount",
+   "say": "The fund's shares often sell for less than the assets behind them. The letters explain it and say what is being done.",
+   "quotes": [
+    {
+     "letter": "A20171231",
+     "text": "Our recent underperformance has been further impacted by the widening of the discount to NAV at which PSH shares trade."
+    },
+    {
+     "letter": "A20211231",
+     "text": "With continued strong performance, we expect that PSH's discount to NAV will narrow, and its NAV and market value returns will converge."
+    },
+    {
+     "letter": "A20231231",
+     "text": "We recently announced a number of important steps that we believe will help to close the discount to NAV, which I discuss later in this letter."
+    },
+    {
+     "letter": "I20200630",
+     "text": "This may cause the discount to NAV at which our shares trade to narrow, but we caution that, based on our experience with other likely catalysts, discount closure is not assured."
+    }
+   ]
+  },
+  {
+   "id": "fees",
+   "family": "fund",
+   "label": "Fees",
+   "rx": "management fee|performance fee|incentive fee|high[- ]water|fee (rebate|waiver|structure)|rebate",
+   "say": "Management and incentive fees are explained, defended, and sometimes rebated.",
+   "quotes": [
+    {
+     "letter": "I20220630",
+     "text": "While PSH charges higher fees than most other closed-end funds largely due to our incentive fees, our NAV outperformance record is net of all fees and expenses."
+    },
+    {
+     "letter": "A20241231",
+     "text": "Our long-term goal is to eliminate PSH's incentive fees as we grow PSCM's fee-paying AUM from new funds and other investment vehicles."
+    },
+    {
+     "letter": "I20190630",
+     "text": "To address a question raised recently by a few shareholders, the issuance of debt does not increase the management or incentive fees paid to the investment manager as the fees to the manager are determined based on NAV, not the total assets of PSH."
+    }
+   ]
+  },
+  {
+   "id": "listing",
+   "family": "fund",
+   "label": "Where the shares are listed",
+   "rx": "\\blisting|\\bNYSE\\b|New York Stock Exchange|Pershing Square,? Inc|relist|U\\.?S\\. (listing|investors)",
+   "say": "The fund trades in London and Amsterdam, and the letters weigh what that does to who can own it.",
+   "quotes": [
+    {
+     "letter": "A20181231",
+     "text": "Because PSH is listed offshore, we are limited in how we may engage with U.S. investors."
+    },
+    {
+     "letter": "A20201231",
+     "text": "As a result, the Board and we have taken a number of steps to address the discount including obtaining a premium listing on the London Stock Exchange, repurchasing 21% of our shares outstanding, and initiating a quarterly dividend."
+    },
+    {
+     "letter": "A20181231",
+     "text": "We are listed on the London Stock Exchange and Euronext Amsterdam, provide a high-degree of transparency into our holdings, and report to our investors in public filings with weekly NAV updates, quarterly reports, and investor conference calls."
+    }
+   ]
+  },
+  {
+   "id": "insider",
+   "family": "fund",
+   "label": "Skin in the game",
+   "rx": "(insider|management|employee|our own|our team's|PSCM) (ownership|investment|capital)|own(s|ed)? approximately [0-9]+%|skin in the game|alongside (you|shareholders|our investors)|invest(ed|ing)? our own",
+   "say": "He points out that he and his colleagues have their own money in the fund.",
+   "quotes": [
+    {
+     "letter": "I20220630",
+     "text": "Pershing Square Holdings' closed-end fund structure and large insider ownership provide us with the ability to be a truly long-term investor in a world where the vast majority of fund managers are constrained to a shorter-term approach."
+    },
+    {
+     "letter": "A20211231",
+     "text": "With our increasing scale, large insider investment, and stable capital base, we believe that we will continue to identify other negotiated transactions where these unique attributes give us important competitive advantages."
+    },
+    {
+     "letter": "I20210630",
+     "text": "By comparison, PSTH's sponsor, which is wholly owned by the Pershing Square Funds, owns no founder stock, is not entitled to receive compensation of any kind, and has a lot of skin in the game."
+    }
+   ]
+  },
+  {
+   "id": "longterm",
+   "family": "time",
+   "label": "The long term",
+   "rx": "long[- ]term (investor|shareholder|capital|thinking|owner|holder|compounder|oriented|approach|focus|nature|view|orientation)|for the long term|over the long term|longer[- ]term",
+   "say": "He describes himself as a long-term investor in almost every letter, and sets that against the funds that trade often.",
+   "quotes": [
+    {
+     "letter": "A20231231",
+     "text": "In that we are a long-term investor which attempts to identify businesses we can own for a decade or more, you should generally expect limited changes in our equity portfolio composition."
+    },
+    {
+     "letter": "I20220630",
+     "text": "This pattern of reducing equity market exposure as stock markets decline occurs in every market disruption, but it is precisely the opposite of what long-term investors should do."
+    },
+    {
+     "letter": "I20200630",
+     "text": "As a result, we believe our current holdings remain attractively valued, offering substantial additional profit potential over the long term."
+    }
+   ]
+  },
+  {
+   "id": "holding",
+   "family": "time",
+   "label": "Hold, and rarely trade",
+   "rx": "holding period|hold (these|our|this|such|the) |few (good )?reasons to sell|patien|buy[- ]and[- ]hold|for a decade|trade around",
+   "say": "Letters say the fund holds for years and treats frequent trading as a warning sign.",
+   "quotes": [
+    {
+     "letter": "A20221231",
+     "text": "Constant turnover of the portfolio of a so-called long-term investment manager is generally an indication of poor investment decisions that had to be reconsidered."
+    },
+    {
+     "letter": "I20190630",
+     "text": "While our investment holding periods tend to be very long term by most investors' standards, we sell our investments when they approach our estimates of intrinsic value."
+    },
+    {
+     "letter": "I20250630",
+     "text": "I mention the above trading activity because it is unusual for Pershing Square as we tend to be a buy and hold investor."
+    }
+   ]
+  },
+  {
+   "id": "dayone",
+   "family": "time",
+   "label": "The record since 2004",
+   "rx": "Day One Investors?|(strong|long-term|superior|20-year|record) track record|since the inception of Pershing Square|since our inception",
+   "say": "He measures the fund against its own history since it began, and against what a first investor would hold now.",
+   "quotes": [
+    {
+     "letter": "A20211231",
+     "text": "Since our inception, asymmetric hedging strategies have been important contributors to performance."
+    },
+    {
+     "letter": "A20181231",
+     "text": "First, we refocused our investment strategy on the core principles that have driven our profitability since the inception of Pershing Square."
+    },
+    {
+     "letter": "A20241231",
+     "text": "As an active rather than passive investor with a long-term track record in effectuating value-creating changes at the companies we own, we can help our portfolio companies achieve the market recognition they deserve."
+    }
+   ]
+  },
+  {
+   "id": "mistake",
+   "family": "person",
+   "label": "Mistakes and lessons",
+   "rx": "\\bmistakes?\\b|\\berrors?\\b|lessons?\\b|learn(ed|ing)? from|regret|disappointing|painful|humbl|\\badmit(ting)?\\b",
+   "say": "He puts losses in writing and says what was learned from them.",
+   "quotes": [
+    {
+     "letter": "A20161231",
+     "text": "We deeply regret this mistake, which has cost all of us a tremendous amount, and which has damaged the record of success of our firm."
+    },
+    {
+     "letter": "A20231231",
+     "text": "Experience is making mistakes and learning from them."
+    },
+    {
+     "letter": "A20201231",
+     "text": "We have still made mistakes (you know them well) when in certain cases, we failed to fully consider certain ESG shortcomings in a company's approach to business."
+    }
+   ]
+  },
+  {
+   "id": "valeant",
+   "family": "person",
+   "label": "Valeant",
+   "rx": "Valeant",
+   "say": "The investment that went wrong is named, explained, and then reported on as it was wound down.",
+   "quotes": [
+    {
+     "letter": "A20171231",
+     "text": "First, legacy issues impacted performance including the cost of the Allergan settlement, losses on the exit from Valeant and from our short position in Herbalife."
+    },
+    {
+     "letter": "A20211231",
+     "text": "We sold Valeant and closed out our Herbalife short despite our belief that substantial profits would likely have been realized from their then trading prices."
+    },
+    {
+     "letter": "A20161231",
+     "text": "We have enormous respect for the other very talented members of the Valeant organization who have stayed at the company through this challenging time."
+    }
+   ]
+  },
+  {
+   "id": "oldlosses",
+   "family": "person",
+   "label": "Herbalife, J.C. Penney, Allergan",
+   "rx": "Herbalife|J\\.? ?C\\.? Penney|Allergan",
+   "say": "Earlier fights are named when they come up again, whether they paid or not.",
+   "quotes": [
+    {
+     "letter": "A20171231",
+     "text": "First, legacy issues impacted performance including the cost of the Allergan settlement, losses on the exit from Valeant and from our short position in Herbalife."
+    },
+    {
+     "letter": "A20141231",
+     "text": "Our involvement with HHC led us to other deep engagements at J.C. Penney, Justice Holdings/Burger King (now Restaurant Brands International), Canadian Pacific, Air Products, Platform Specialty Products, and Zoetis."
+    },
+    {
+     "letter": "A20211231",
+     "text": "We sold Valeant and closed out our Herbalife short despite our belief that substantial profits would likely have been realized from their then trading prices."
+    }
+   ]
+  },
+  {
+   "id": "team",
+   "family": "person",
+   "label": "The team and its culture",
+   "rx": "(our|the|a) (team|colleagues|investment team)|culture|talent|recruit|promot(ed|ion)|joined (Pershing Square|our team|the firm)",
+   "say": "Hiring, retention and the people at Pershing Square get regular space, as does recruiting leaders at the companies he owns.",
+   "quotes": [
+    {
+     "letter": "A20141231",
+     "text": "We are proud of our friendly, open, hard-working and family-oriented culture that has contributed greatly to our success, and that we have worked hard to preserve as the organization has grown."
+    },
+    {
+     "letter": "I20220630",
+     "text": "With the benefit of effectively no turnover in the team over the last five or so years, our investment team is the most highly functioning it has ever been."
+    },
+    {
+     "letter": "A20231231",
+     "text": "Permanent capital also allows us to make long-term commitments to management teams which have enabled us to recruit some of the most outstanding CEOs in the world to our portfolio companies."
+    }
+   ]
+  },
+  {
+   "id": "values",
+   "family": "person",
+   "label": "Capitalism and doing good",
+   "rx": "\\bESG\\b|capitalis|inequalit|philanthrop|left behind|stewardship|charit|communit",
+   "say": "In a few letters he steps back to write about inequality, philanthropy and what business is for.",
+   "quotes": [
+    {
+     "letter": "A20201231",
+     "text": "Earlier in my career, I thought business was about making money, and philanthropy was about doing good."
+    },
+    {
+     "letter": "I20200630",
+     "text": "If we are to avoid continued political risk and disharmony which create serious risks to the sustainability of the capitalist system, we need to find a way for those left behind to participate to a greater extent in capitalism, broadly defined."
+    },
+    {
+     "letter": "I20200630",
+     "text": "Said differently, we have a corporate inequality phenomenon in addition to an income inequality problem."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "world",
+   "label": "Interest rates and inflation",
+   "rx": "inflation|interest rates?|federal reserve|\\bthe Fed\\b|rate (hike|increase|cut)",
+   "say": "Rate moves are tracked for what they do to hedges, to housing and to portfolio companies.",
+   "quotes": [
+    {
+     "letter": "A20231231",
+     "text": "Despite a challenging geopolitical backdrop with two major wars underway and a large and sustained increase in interest rates, our portfolio companies continued to generate strong growth in revenues, profits, and shareholder value."
+    },
+    {
+     "letter": "I20250630",
+     "text": "Inflation appears to have moderated, setting up the prospects for Fed easing in September and the Fall."
+    },
+    {
+     "letter": "Q20181115",
+     "text": "We believe this underperformance is due to investor concern regarding a potential housing slowdown as higher interest rates and increasing labor and material costs make homes less affordable."
+    }
+   ]
+  },
+  {
+   "id": "pandemic",
+   "family": "world",
+   "label": "The pandemic",
+   "rx": "pandemic|covid|coronavirus|lockdown|shutdown",
+   "say": "One shock gets its own treatment in the 2020 letters.",
+   "quotes": [
+    {
+     "letter": "I20200630",
+     "text": "For nearly all of our portfolio companies, we do not believe that the coronavirus has permanently impaired their intrinsic values."
+    },
+    {
+     "letter": "A20201231",
+     "text": "During the pandemic, Lowe's invested more than $1 billion in employee support, community donations, and enhanced store safety."
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "family": "world",
+   "label": "Politics, wars and tariffs",
+   "rx": "\\btariffs?\\b|trade war|geopolit|ukraine|russia|\\belections?\\b|\\bcongress|white house|trump|biden|executive authority",
+   "say": "Elections, the White House, tariffs and wars appear as facts about the environment the portfolio has to get through.",
+   "quotes": [
+    {
+     "letter": "I20220630",
+     "text": "It has been an extraordinary year filled with uncertainty, the tragic war in Ukraine, enormous capital markets volatility, and political divisiveness."
+    },
+    {
+     "letter": "I20250630",
+     "text": "Our new investment in Amazon, and additions to some of the positions we had trimmed earlier in the year (Alphabet and Hilton) at materially more attractive valuations when prices dropped after the initial tariff announcement, fall into the latter category."
+    },
+    {
+     "letter": "A20241231",
+     "text": "We endeavor to invest in companies: (1) whose business models are largely insulated from macro and geopolitical factors, (2) which do not need to continually raise equity capital to implement their business strategies, and (3) have strong balance sheets."
+    }
+   ]
+  },
+  {
+   "id": "crash",
+   "family": "world",
+   "label": "Market turmoil as opportunity",
+   "rx": "recession|downturn|financial crisis|sell[- ]off|bear market|market (decline|drop|crash|turmoil)|volatil",
+   "say": "Selloffs and volatile markets are treated as the moment the structure is built for.",
+   "quotes": [
+    {
+     "letter": "A20231231",
+     "text": "Our hedging program has enabled to us to be comfortable remaining fully invested even during periods of market turmoil."
+    },
+    {
+     "letter": "Q20181115",
+     "text": "PSH's NAV declined during October due to the general stock market decline, but has rebounded due to strong earnings reports from all of our portfolio companies that have reported."
+    },
+    {
+     "letter": "I20230630",
+     "text": "Year to date, we have accomplished these objectives, and our portfolio companies are continuing to demonstrate strong and resilient performance in a volatile macroeconomic and geopolitical environment."
+    }
+   ]
+  },
+  {
+   "id": "fannie",
+   "family": "world",
+   "label": "Fannie Mae and Freddie Mac",
+   "rx": "Fannie|Freddie|housing finance|conservatorship|\\bGSE",
+   "say": "A long-held investment in the two mortgage finance companies is tracked from letter to letter.",
+   "quotes": [
+    {
+     "letter": "Q20141125",
+     "text": "The adverse court ruling resulted in a large decline in Fannie and Freddie's respective share prices, which we used as an opportunity to purchase additional shares in both companies."
+    },
+    {
+     "letter": "Q20181115",
+     "text": "There are no material third quarter updates for Fannie and Freddie regarding housing finance reform or the underlying businesses, which continue to perform well."
+    },
+    {
+     "letter": "I20250630",
+     "text": "The Administration is now focusing its economic policy initiatives on removing Fannie and Freddie from conservatorship (decade-plus holdings of ours) and deregulation, which will be an important driver of the economy."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "family": "world",
+   "label": "Artificial intelligence",
+   "rx": "generative AI|artificial intelligence|\\bAI\\b|machine learning|chatbot|disruptive|e-commerce|robots",
+   "say": "Later letters ask what AI does to the businesses he owns and to the market around them.",
+   "quotes": [
+    {
+     "letter": "A20221231",
+     "text": "The recent launch of highly powerful Artificial Intelligence (AI) systems also creates considerable uncertainty about the future."
+    },
+    {
+     "letter": "A20241231",
+     "text": "While perhaps this has always been the case, now seems like an extraordinary time to be alive with the confluence of massive technological change - robots, rockets, AI, and more - coupled with a high degree of geopolitical uncertainty."
+    },
+    {
+     "letter": "I20250630",
+     "text": "All of the above are occurring at a time when AI is starting to generate productivity gains while driving massive new investment."
+    }
+   ]
+  },
+  {
+   "id": "buffett",
+   "family": "person",
+   "label": "Berkshire Hathaway as a model",
+   "rx": "Warren Buffett|Berkshire|Munger|Charlie Munger",
+   "say": "Berkshire is the model he returns to when he describes the fund's holding company plans.",
+   "quotes": [
+    {
+     "letter": "A20251231",
+     "text": "Our long-term objective is to transform HHH into a modern-day Berkshire Hathaway: a diversified holding company built upon a foundation of high-quality, durable growth companies that can compound their intrinsic values at high rates over the long term."
+    },
+    {
+     "letter": "I20250630",
+     "text": "A careful analysis of Berkshire Hathaway's history (I strongly recommend The Complete Financial History of Berkshire Hathaway by Adam Mead) reveals how important Berkshire's insurance operations have been to the creation of Berkshire's long-term shareholder value."
+    }
+   ]
+  }
+ ]
+}

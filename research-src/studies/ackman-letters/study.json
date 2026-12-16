@@ -1,0 +1,88 @@
+{
+  "slug": "ackman-letters",
+  "person": "Bill Ackman",
+  "doc": ["letter", "letters"],
+  "cite": "title",
+  "corpus": "~/marketmoods-studies/ackman-letters",
+  "min": 2,
+  "eras": [["2014–16", 2014, 2017], ["2017–18", 2017, 2019], ["2019–20", 2019, 2021], ["2021–22", 2021, 2023], ["2023–24", 2023, 2025], ["2025–26", 2025, 2030]],
+  "kicker": "A visual guide to the letters",
+  "title": "What Bill Ackman kept coming back to",
+  "byline": "to shareholders of Pershing Square Holdings",
+  "hero": "Bill Ackman has written to the shareholders of Pershing Square Holdings since the fund listed in 2014. We read {N} of those letters, {first} to {last}, and marked which ideas each one returns to. This page shows the pattern. The letters are free to read, and they are better than any summary of them.",
+  "source_url": "https://pershingsquareholdings.com/materials/",
+  "source_btn": "Read the letters at Pershing Square Holdings",
+  "thesis": "He keeps saying the same thing: own a few great businesses, hold them for years, and protect the fund so it never has to sell at the wrong time.",
+  "lede": "The letters come back to owning high-quality companies, to what those companies are worth, and to how the fund is built. In the later letters hedges, the gap between the share price and the asset value, and buybacks take up more room.",
+  "tiles": [
+    ["{N}", "Letters read, {first} to {last}"],
+    ["{wordsk}k", "Words, roughly a novel"],
+    ["{n:navdisc} of {N}", "Letters that discuss the gap between the fund's share price and its asset value"],
+    ["{n:buyback} of {N}", "Letters that discuss share buybacks"],
+    ["{n:hedge} of {N}", "Letters that discuss hedging"]
+  ],
+  "years": null,
+  "grid_note": "The letters are of different kinds: ten annual letters, eight half-year letters and three quarterly letters. Some years have several and some none. Compare periods with that in mind.",
+  "vs": {
+    "title": "He argues against the usual reflexes",
+    "explain": "Much of what he writes is a description of what investors tend to do when prices move, followed by what the fund does instead.",
+    "left": "What many investors do",
+    "right": "What the letters say",
+    "rows": [
+      ["Sell when stocks fall.", "longterm:1"],
+      ["Trade in and out of positions.", "holding:0"],
+      ["Treat a falling price as a reason to run.", "undervalued:1"],
+      ["Hope nothing goes wrong.", "hedge:1"]
+    ],
+    "take": "{q:permanent:2}"
+  },
+  "rules": {
+    "title": "Five things he argues against",
+    "items": [
+      ["Constant trading", "holding:0"],
+      ["Money that can leave", "permanent:0"],
+      ["Losing capital for good", "permloss:1"],
+      ["Hiding mistakes", "mistake:0"],
+      ["Spreading thin", "concentrated:1"]
+    ]
+  },
+  "people": {
+    "title": "The person in the letters",
+    "explain": "These are fund letters, but a few threads are about him and the firm: the investments that went wrong, the team, what he says he learned, and the company he holds up as a model.",
+    "family": "person",
+    "extra": []
+  },
+  "adds": {
+    "title": "What the letters add up to",
+    "explain": "Sorted by how each idea behaves across the {N} letters.",
+    "cols": [
+      {"title": "Constant", "items": ["Owning high-quality businesses for the long term", "Describing himself as a long-term holder", "Comparing results with the market and with other funds"]},
+      {"title": "Louder in later letters", "items": ["Hedging, mostly 2019 to 2024", "The gap between the share price and the asset value, mostly 2019 to 2024", "Politics, interest rates and market swings", "AI, in the newest letters"]},
+      {"title": "What changed", "items": ["Early letters talk more about board seats and the investments that went wrong", "Later letters spend more time on the economy and the market around the fund", "Berkshire Hathaway appears as a model for the holding company plan, mostly in 2025"]}
+    ],
+    "take": "His own short version: {q:simple:0}"
+  },
+  "source": {
+    "title": "Read the letters themselves",
+    "para": "This page shows the pattern. The letters are where the reasoning lives, and Pershing Square Holdings publishes them free of charge.",
+    "buttons": [["Letters and reports, {first} to today", "https://pershingsquareholdings.com/materials/"], ["All research", "./"]]
+  },
+  "method": [
+    ["What was read.", "{N} letters to shareholders of Pershing Square Holdings, Ltd., {first}–{last}, about {wordsk},000 words: ten annual-report letters (2014, 2016 to 2018 and 2020 to 2025), eight half-year letters (2018 to 2023, 2025 and 2026) and three quarterly letters (November 2014, November 2018 and November 2026). All were published by the company as PDF files."],
+    ["What is missing.", "The 2015 and 2019 annual letters, the 2024 half-year letter and most quarterly letters from 2014 to 2020 are not included: the 2015 annual report carries only a one-page note that is not signed, the 2019 file could not be retrieved, and the others were not found among the company's public files. The page shows the letters that were reached, not all that exist."],
+    ["What was left out.", "Only the text before his signature is used. Portfolio-company updates written after the signature, financial statements, risk and legal text, and the long excerpts from earlier private fund letters that were reprinted after the 2014 letter are not counted. The quarterly letters carry their portfolio updates before the signature, so those are kept. Tables and footnotes were dropped where practical."],
+    ["Dates.", "Annual letters are dated 31 December of the year they cover and half-year letters 30 June. Quarterly letters carry the date printed on them."],
+    ["The texts.", "The company's own published files, converted to plain text by machine. The 2016 annual letter has a damaged text layer, so it was read by optical character recognition."],
+    ["The counts.", "A keyword screen: a letter counts for an idea when its words appear at least twice. Counts are approximate."]
+  ],
+  "affiliation": "Bill Ackman, Pershing Square Capital Management or Pershing Square Holdings",
+  "owner": "the letters are published by Pershing Square Holdings, Ltd.",
+  "hub": {
+    "section": "letters",
+    "kind": "Visual guide",
+    "title": "What Bill Ackman Kept Coming Back To",
+    "subtitle": "The ideas that recur across the letters to Pershing Square Holdings shareholders",
+    "summary": "A count of the ideas that return across 21 letters to shareholders, from 2014 to 2026, with checked quotations from each.",
+    "facts": ["21 letters, 2014 to 2026", "40 ideas", "124 checked quotations"]
+  }
+}
