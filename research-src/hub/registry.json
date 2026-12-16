@@ -492,6 +492,22 @@
         "119 checked quotations"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "id": "damodaran-blog",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "damodaran-blog.html",
+      "title": "What Aswath Damodaran Kept Coming Back To",
+      "subtitle": "The ideas that recur across 18 years of his valuation blog",
+      "summary": "A finance professor writes in public about value, risk and stories. This guide counts the ideas that return across a sample of his posts.",
+      "facts": [
+        "133 posts sampled, 2008 to 2026",
+        "40 ideas",
+        "121 checked quotations"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }

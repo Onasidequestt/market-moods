@@ -1,0 +1,885 @@
+{
+ "families": [
+  {
+   "id": "value",
+   "label": "Value, price and cash flow",
+   "color": "--c-size"
+  },
+  {
+   "id": "risk",
+   "label": "Risk and what it costs",
+   "color": "--c-cut"
+  },
+  {
+   "id": "crowd",
+   "label": "The crowd and its stories",
+   "color": "--c-right"
+  },
+  {
+   "id": "know",
+   "label": "What can't be known",
+   "color": "--c-stk"
+  },
+  {
+   "id": "firm",
+   "label": "Companies and their numbers",
+   "color": "--c-old"
+  },
+  {
+   "id": "world",
+   "label": "Money and the world outside",
+   "color": "--c-world"
+  },
+  {
+   "id": "person",
+   "label": "The person on the blog",
+   "color": "--c-feel"
+  }
+ ],
+ "themes": [
+  {
+   "id": "storynum",
+   "family": "value",
+   "label": "Stories drive the numbers",
+   "rx": "\\bstor(y|ies)\\b|\\bnarratives?\\b",
+   "say": "Every value he builds starts with a story about the business and ends as a set of numbers. He asks that the two agree.",
+   "quotes": [
+    {
+     "letter": "D20180426",
+     "text": "In all my years looking at companies, I have never seen a CEO stay so true to a narrative and act as consistently as Amazon has, and it is, in my view, the biggest reason for its market success."
+    },
+    {
+     "letter": "D20190909",
+     "text": "That said, I don't believe in writing hit pieces on companies and I will bend over backwards to give WeWork the benefit of the doubt, as I wrestle not only with its basic business model but also with converting that model into a story and numbers."
+    },
+    {
+     "letter": "D20230623",
+     "text": "On the specific questions of how AI will affect investing, in general, and active investing, in specific, I believe that if it is used as a tool, it can enrich valuation and investing, and I look forward to being able to develop valuation narratives and numbers, with its aid."
+    }
+   ]
+  },
+  {
+   "id": "intrinsic",
+   "family": "value",
+   "label": "Intrinsic value",
+   "rx": "\\bintrinsic value",
+   "say": "He holds that a business has a value that rests on its cash flows and risk, and that this value is separate from its price.",
+   "quotes": [
+    {
+     "letter": "D20151111",
+     "text": "I have argued in prior posts that big shifts in intrinsic value don't come from earnings surprises or market panics, but from big changes in narrative."
+    },
+    {
+     "letter": "D20210722",
+     "text": "I believe that this is a distraction, because that market size should already by incorporated into the intrinsic value, through growth and margin expectations."
+    },
+    {
+     "letter": "D20221025",
+     "text": "As someone who believes that intrinsic value comes from expected cash flows, I find that development welcome, but I do find myself doing double takes when I see concoctions of free cash flow that violate first financial principles."
+    },
+    {
+     "letter": "D20160503",
+     "text": "To use MOS, you need an estimate of value and I am not aware of any intrinsic value model that does not require a risk adjustment to get to value."
+    }
+   ]
+  },
+  {
+   "id": "pricegame",
+   "family": "value",
+   "label": "Pricing is not valuing",
+   "rx": "pricing game|price (and|versus|vs\\.?) value|value (and|versus|vs\\.?) price|pricing (versus|vs\\.?|and) valu|\\btrad(er|ers|ing)\\b|supply and demand|\\bpricing\\b.{0,30}\\bvalu",
+   "say": "Valuing asks what a business is worth. Pricing asks what others will pay. He keeps the two apart and says they follow different rules.",
+   "quotes": [
+    {
+     "letter": "D20161002",
+     "text": "Repeating a statement that I have made before, you don't have to be right to make money, you just have to be less wrong than everyone else and the chances of you doing that are greater in the VC pricing game."
+    },
+    {
+     "letter": "D20240905",
+     "text": "Investing is about valuing an asset, buying it at a price less than value and hoping that the gap will close, whereas trading is almost entirely a pricing game, buying at a low price and selling at a higher one, taking advantage of momentum or mood shifts."
+    },
+    {
+     "letter": "D20161002",
+     "text": "Unlike public market investors, where the pricing game can be played in minutes or even fractions of a minute on liquid stocks, private market pricing requires patience and more of it, the younger a company is."
+    },
+    {
+     "letter": "D20170628",
+     "text": "Drawing on an earlier post that I had on how venture capitalists play the pricing game, venture capitalists price users, rather than value them."
+    }
+   ]
+  },
+  {
+   "id": "dcf",
+   "family": "value",
+   "label": "Discounted cash flow",
+   "rx": "discounted cash flow|\\bDCF\\b|present value|dividend discount|free cash flows? to",
+   "say": "The core method he teaches: forecast cash flows, discount them for risk and add them up.",
+   "quotes": [
+    {
+     "letter": "D20160523",
+     "text": "If most of your value in a DCF comes from the terminal value, there is something wrong with your DCF."
+    },
+    {
+     "letter": "D20170628",
+     "text": "I have long argued that DCF models are much more flexible than most people give them credit for, and that they can be modified to reflect other frameworks."
+    },
+    {
+     "letter": "D20180126",
+     "text": "In a discounted cash flow valuation, we are implicitly assuming that the business that we are valuing is a going concern that will either survive for a long time or is on its path to a specified and clearly determined liquidation point."
+    }
+   ]
+  },
+  {
+   "id": "reinvest",
+   "family": "value",
+   "label": "Reinvestment and returns on capital",
+   "rx": "reinvest(ment)?\\b.{0,40}\\b(rate|growth|return)|return on (invested )?capital|\\bROIC\\b|excess returns?",
+   "say": "Growth only adds value if it is paid for with capital that earns more than it costs.",
+   "quotes": [
+    {
+     "letter": "D20130924",
+     "text": "While it is difficult to isolate the return on capital on just these new investments, it is quite clear that it has been less than the cost of capital."
+    }
+   ]
+  },
+  {
+   "id": "cheap",
+   "family": "value",
+   "label": "Cheap is not the same as undervalued",
+   "rx": "low (PE|P/E|price[- ]to)|\\bcheap stocks?\\b|cheap (relative|compared)|\\bscreens?\\b.{0,30}(cheap|PE|value)|value investing",
+   "say": "He doubts that a low multiple, taken alone, tells you a stock is a bargain.",
+   "quotes": [
+    {
+     "letter": "D20160831",
+     "text": "This unstated belief that things revert back to the way they used to be is both deeply set, and at the heart of much of value investing, especially of the contrarian stripe."
+    },
+    {
+     "letter": "D20160503",
+     "text": "This will require you to abandon another nostrum of value investing, which is that once you buy a great company, you should hold it forever, but that is not just unwise but is inconsistent with true value investing."
+    },
+    {
+     "letter": "D20200513",
+     "text": "If you are a value investor, your reaction to this categorization is that this is no way to describe value and that true value investing incorporates many other dimensions including management quality, sustainable moats and low leverage."
+    }
+   ]
+  },
+  {
+   "id": "erp",
+   "family": "risk",
+   "label": "The equity risk premium",
+   "rx": "equity risk premium|\\bERP\\b|implied premium",
+   "say": "What investors demand to hold stocks over safe bonds. He measures it from today's prices each month and publishes the number.",
+   "quotes": [
+    {
+     "letter": "D20130328",
+     "text": "It is determined on the one hand by perceptions of the macro risk that surround investors, with greater risks going with a higher ERP, and on the other hand by the collective risk aversion of investors, with more risk aversion translating into a larger ERP."
+    },
+    {
+     "letter": "D20120323",
+     "text": "Since all of these factors can change over time, you should expect the equity risk premium to vary across time as well."
+    },
+    {
+     "letter": "D20180806",
+     "text": "This is equity risk, and if there are variations in default risk across countries, it stands to reason that equity risk should also vary across countries, leading investors and business owners to demand different equity risk premiums in different parts of the world."
+    }
+   ]
+  },
+  {
+   "id": "coc",
+   "family": "risk",
+   "label": "Cost of capital and discount rates",
+   "rx": "\\bcost of (capital|equity)\\b|\\bdiscount rates?\\b|\\bhurdle rates?\\b",
+   "say": "The rate used to discount cash flows. He treats it as a measure of risk, to be built from market data and not chosen to give a wanted answer.",
+   "quotes": [
+    {
+     "letter": "D20180126",
+     "text": "While it is the subject of substantial abuse, the capital asset pricing model continues to be the default model that most practitioners use in estimating cost of equity."
+    },
+    {
+     "letter": "D20180921",
+     "text": "You may be puzzled that my cost of capital is lower for Amazon than for Apple, but that reflects the fact that much of the uncertainty that I face with Amazon is company-specific and should be buffered by other stocks in my portfolio."
+    },
+    {
+     "letter": "D20160503",
+     "text": "In intrinsic valuation, conservative values will usually mean haircutting cash flows below expectations, using high discount rates and not counting in growth that is uncertain."
+    },
+    {
+     "letter": "D20210722",
+     "text": "Raising or lowering the cost of capital has an effect on value, but changing my assumptions about risk premiums, betas or debt ratios has a much smaller effect that changing assumptions that alter cash flows."
+    }
+   ]
+  },
+  {
+   "id": "riskfree",
+   "family": "risk",
+   "label": "The risk-free rate",
+   "rx": "\\brisk[- ]?free\\b|treasury (bond|rate)",
+   "say": "The government bond rate is the base of every discount rate he uses, and he is careful about when it can be called risk free.",
+   "quotes": [
+    {
+     "letter": "D20110930",
+     "text": "The risk free rate is a reflection of what people expect in the overall economy for the foreseeable future."
+    },
+    {
+     "letter": "D20170120",
+     "text": "The second is that implicit in the use of the government bond rate as the risk free rate is the assumption that governments never default in the local currency."
+    },
+    {
+     "letter": "D20150403",
+     "text": "To keep your valuation in balance, though, your other inputs have to be consistent with that risk free rate."
+    },
+    {
+     "letter": "D20230815",
+     "text": "It follows, therefore, that the notion of a global risk-free rate, touted by some, is fantasy, and using the lowest government bond rate, ignoring currencies, as an estimate of this rate, is nonsensical."
+    }
+   ]
+  },
+  {
+   "id": "country",
+   "family": "risk",
+   "label": "Country risk",
+   "rx": "country risk|emerging markets?|sovereign (default|rating|risk)",
+   "say": "Companies in riskier countries carry more risk, and he adds a premium for it.",
+   "quotes": [
+    {
+     "letter": "D20170713",
+     "text": "To incorporate and adjust for country risk into investing and valuation, I try to estimate the equity risk premiums for country, with riskier countries having higher equity risk premiums."
+    },
+    {
+     "letter": "D20170713",
+     "text": "In fact, default risk may pale in comparison to risks you face because of the institutional structure, or lack of it, in a country."
+    },
+    {
+     "letter": "D20180806",
+     "text": "The problem with country risk scores is that there is not only no standardization across services, but it is also difficult to convert these scores into numbers that can be used in financial analysis, either as cash flow or discount rate adjusters."
+    },
+    {
+     "letter": "D20210722",
+     "text": "In investing and valuation, there is the presumption that rules and even the first principles of investing change as you go from one market to another, and this is particularly true when comparisons are made between developed and emerging markets."
+    }
+   ]
+  },
+  {
+   "id": "distress",
+   "family": "risk",
+   "label": "Debt and distress",
+   "rx": "\\bdistress|\\bbankrupt|default risk|\\bleverage[d]?\\b|\\bdebt (ratio|load)",
+   "say": "Debt raises the odds of failure. A valuation has to allow for a company that does not survive.",
+   "quotes": [
+    {
+     "letter": "D20190205",
+     "text": "The two big elements driving whether a company should borrow money are the tax code, and how heavily it is tilted towards debt, on the good side and the increased exposure to default and distress, that it also creates, on the bad side."
+    },
+    {
+     "letter": "D20090502",
+     "text": "Layering complexity on stupid ideas - that leverage always increases value, that securitization can make you a more valuable company - do not make them any less stupid."
+    },
+    {
+     "letter": "D20091014",
+     "text": "Before we pile on ratings agencies and blame them for our bond losses, we have to recognize that they were not the only ones to under estimate default risk."
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "family": "crowd",
+   "label": "Bubbles",
+   "rx": "\\bbubble",
+   "say": "He uses the word often, and often to say what a bubble does and does not look like.",
+   "quotes": [
+    {
+     "letter": "D20140616",
+     "text": "On a personal note, I have never found a metric or metrics that allow me to have the combination of conviction that a bubble exists, that the correction will be large enough and/or that the correction will happen within a reasonable time frame, to be a market timer."
+    },
+    {
+     "letter": "D20140616",
+     "text": "The second is that even the most misguided bubblers will be right at some point in time, just as a broken clock is right twice every day."
+    },
+    {
+     "letter": "D20150610",
+     "text": "However, I will leave that discussion to those who know more about these young companies than I do, and are more confident in their capacity to detect bubbles than I am."
+    }
+   ]
+  },
+  {
+   "id": "momentum",
+   "family": "crowd",
+   "label": "Momentum",
+   "rx": "\\bmomentum",
+   "say": "Prices that have risen tend to keep rising for a time. He treats that as a fact about markets and not as a reason to trust the price.",
+   "quotes": [
+    {
+     "letter": "D20160831",
+     "text": "In investments, it is an even stronger force explaining why funds and investors that fly high come back to earth and why strategies that deliver above-average returns are unable to sustain that momentum."
+    },
+    {
+     "letter": "D20230623",
+     "text": "My only pushback would be against those who argue that momentum can carry a stock forward forever, since it is the gift that both gives and takes away."
+    },
+    {
+     "letter": "D20121227",
+     "text": "So, ignore the buy, the sell and the hold recommendations from analysts, since they are agents of momentum rather than oracles of change."
+    }
+   ]
+  },
+  {
+   "id": "herd",
+   "family": "crowd",
+   "label": "Herds and investor behavior",
+   "rx": "\\bherd|\\bcrowds?\\b|\\bpanic|\\bfickle|psycholog|behavioral|\\birrational|fear of missing|\\bFOMO",
+   "say": "Investors copy each other, and it shows in prices.",
+   "quotes": [
+    {
+     "letter": "D20220108",
+     "text": "Along the way, we have all also bought into the notion of crowd wisdom, where aggregating the choices of tens of thousands of choice-makers, no matter how naive, yields a consensus that beats expert opinion."
+    },
+    {
+     "letter": "D20260324",
+     "text": "In an age where we have turned over our choices on what movies to watch to Rotten Tomatoes, and which restaurant to eat at to Yelp!, it is worth remembering that markets were the original fount for crowd wisdom."
+    },
+    {
+     "letter": "D20110921",
+     "text": "By focusing on sensible reasons for breaking up firms, we do miss the most important factor that explains corporate actions: herd behavior."
+    }
+   ]
+  },
+  {
+   "id": "fad",
+   "family": "crowd",
+   "label": "The next big thing",
+   "rx": "\\bbig market|\\bnext big thing|disrupt(ion|ive|ors?)\\b|cannabis|\\bmeme\\b|\\bhype",
+   "say": "Each cycle has a new story, from the internet to cannabis to artificial intelligence. He asks what the story is worth.",
+   "quotes": [
+    {
+     "letter": "D20210901",
+     "text": "First, I have had multiple posts on the big market delusion, where I argue that investors often over estimate the likelihood and payoffs of success in big markets, because they fail to factor in new entrants, and changing technology fully."
+    },
+    {
+     "letter": "D20191229",
+     "text": "The big market delusion almost never stays confined to private markets and sooner or later, the companies in the space list on public markets and are often priced in these markets, at least initially, like they were in private markets."
+    },
+    {
+     "letter": "D20141107",
+     "text": "In an earlier post, I highlighted some of these words of mass distraction, including disruption, synergy and strategic considerations, and argued that the repeated usage of these words by a manager, analyst or investor is a signal that the numbers don't work."
+    }
+   ]
+  },
+  {
+   "id": "crypto",
+   "family": "crowd",
+   "label": "Bitcoin and crypto",
+   "rx": "bitcoin|crypto|\\bgold\\b",
+   "say": "He treats assets with no cash flows as bets on what others will pay, and says so.",
+   "quotes": [
+    {
+     "letter": "D20250718",
+     "text": "The bottom line is that discussions of whether Bitcoin is cheap or expensive are often pointless and sometimes frustrating, since it depends almost entirely on your perspective on how the demand for Bitcoin will shift over time."
+    },
+    {
+     "letter": "D20250617",
+     "text": "As for cryptos, the jury is still out, since bitcoin, the highest profile component, has behaved more like risky equity, rising and falling with the market, than a traditional collectible."
+    },
+    {
+     "letter": "D20210524",
+     "text": "It is for that reason that there are some who consider Bitcoin to be Millennial Gold, but the jury is still out on whether it will serve that role well."
+    }
+   ]
+  },
+  {
+   "id": "ipo",
+   "family": "crowd",
+   "label": "IPOs and young companies",
+   "rx": "\\bIPOs?\\b|initial public offering|\\bUber\\b|\\bTwitter\\b|\\bGroupon\\b|\\bFacebook\\b|\\bAirbnb\\b|\\bTesla\\b",
+   "say": "He values well-known young companies in public, and shows the numbers a price would need.",
+   "quotes": [
+    {
+     "letter": "D20151012",
+     "text": "Notwithstanding the dressing down that I got from some in the technology/VC space for my first valuation of Uber, or perhaps because of it, there is no company that I have enjoyed valuing and talking about more during the last year, than Uber."
+    },
+    {
+     "letter": "D20190909",
+     "text": "If you are a founder/CEO of a company, the lesson to be learned from this IPO is that no matter how disruptive you may perceive your company to be, in a business, there are lessons to be learned from looking at how that business has been run in the past."
+    },
+    {
+     "letter": "D20221115",
+     "text": "Facebook's investment plans for the Metaverse represent a big bet, but it is not an unprecedented one, which raises the question of why investors have been less willing to cut it slack than they have for its large tech competitors."
+    }
+   ]
+  },
+  {
+   "id": "uncertain",
+   "family": "know",
+   "label": "Uncertainty is part of the work",
+   "rx": "\\buncertaint",
+   "say": "He says valuation always rests on uncertain inputs and the answer is to state them, not to hide them.",
+   "quotes": [
+    {
+     "letter": "D20180921",
+     "text": "When valuing companies, uncertainty is a given, a feature and not a bug, and traditional valuation models often give it short shrift."
+    },
+    {
+     "letter": "D20170705",
+     "text": "Estimation uncertainty can be reduced by obtaining better and more complete information but estimation uncertainty will remain resistant, no matter how much time you put in and what data analysis that you do."
+    },
+    {
+     "letter": "D20160523",
+     "text": "Simulations offer you an opportunity to look uncertainty in the face, make your best judgments and examine the outcomes."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "know",
+   "label": "Forecasts are weak",
+   "rx": "\\bforecasts?\\b|\\bforecasting\\b|\\bpredict",
+   "say": "Forecasts, his own included, are often wrong. He asks readers to be open about what they assume.",
+   "quotes": [
+    {
+     "letter": "D20160831",
+     "text": "But before you over react, first recognize that this prediction comes with a standard error and range and second, please read on."
+    },
+    {
+     "letter": "D20140609",
+     "text": "The second is that these multiples are only as good as your revenue forecasts, making this a joint test of the multiple and your forecasting ability."
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "family": "know",
+   "label": "Market timing",
+   "rx": "market timing|\\btiming the market|\\bmarket timers?\\b|\\btime the market",
+   "say": "He is sceptical that anyone times the market well, and points to the evidence.",
+   "quotes": [
+    {
+     "letter": "D20140616",
+     "text": "You may have a better metric than I do and if it yields more conclusive results than mine, you should be a market timer."
+    },
+    {
+     "letter": "D20160831",
+     "text": "Put simply, the lower your threshold, the more alternatives you have to investing in stocks, the shorter your holding period and the fewer your constraints, the more active you are as a market timer."
+    },
+    {
+     "letter": "D20161214",
+     "text": "You can perhaps use this as evidence that mutual fund managers are good at market timing, but only if they can generate excess returns over long periods."
+    }
+   ]
+  },
+  {
+   "id": "scenario",
+   "family": "know",
+   "label": "Scenarios and probabilities",
+   "rx": "\\bscenarios?\\b|\\bprobabilit|\\bsimulation|decision trees?",
+   "say": "Rather than one answer he often builds several cases and weights them.",
+   "quotes": [
+    {
+     "letter": "D20160523",
+     "text": "There are two aspects of the valuation process that make it particularly well suited to Monte Carlo simulations."
+    },
+    {
+     "letter": "D20220421",
+     "text": "To the critique that revenue growth could surprise and that margins could be higher, my answer is of course, and to incorporate the uncertainty in my inputs, I fell back on one of my favored devices for dealing with uncertainty, a Monte Carlo simulation."
+    },
+    {
+     "letter": "D20210722",
+     "text": "I will use one of my favorite tools, a Monte Carlo simulation, and quantify the uncertainty I foresee in three of my most critical assumptions."
+    },
+    {
+     "letter": "D20130328",
+     "text": "There are at least four scenarios that I see for the future direction of interest rates, with differing implications for stocks."
+    }
+   ]
+  },
+  {
+   "id": "bias",
+   "family": "know",
+   "label": "Bias",
+   "rx": "\\bbiases\\b|\\bbias\\b|conflicts? of interest|\\bagenda\\b",
+   "say": "Everyone who values something has a view, and he says that the view shows up in the numbers.",
+   "quotes": [
+    {
+     "letter": "D20120301",
+     "text": "As you read the rest of this assessment, you should recognize that my substantial positive bias towards Apple does affect my analysis."
+    },
+    {
+     "letter": "D20210109",
+     "text": "In closing, I also want to dispense with the notion that data is objective and that numbers-focused people have no bias."
+    },
+    {
+     "letter": "D20151111",
+     "text": "The Valeant story reinforces many of my existing biases against companies that grow primarily through acquisitions."
+    },
+    {
+     "letter": "D20200805",
+     "text": "I think that understanding value can be useful even if you consider yourself more of a trader, but that may be my biases speaking."
+    }
+   ]
+  },
+  {
+   "id": "experts",
+   "family": "know",
+   "label": "Experts and gurus",
+   "rx": "\\bgurus?\\b|\\bpundits?\\b|\\bexperts?\\b|sell[- ]side|\\banalysts?\\b",
+   "say": "He is wary of experts, analysts and media voices that sound sure.",
+   "quotes": [
+    {
+     "letter": "D20140616",
+     "text": "Every market has a bubble machine, though it is less active in some periods than others, and that machine creates an ecosystem of metrics and experts, as well as warnings about bubbles about to burst, corrections to come and actions to take to protect yourself against the consequences."
+    },
+    {
+     "letter": "D20220108",
+     "text": "It is the basis for why I take all arguments that are based upon average PE ratios with a grain of salt, since the average that an analyst uses will reflect the biases they bring to their sales pitches."
+    },
+    {
+     "letter": "D20200513",
+     "text": "In fact, I think that the financial markets have done far better than politicians, pandemic specialists and market gurus during the last weeks, in the face of uncertainty."
+    }
+   ]
+  },
+  {
+   "id": "passive",
+   "family": "firm",
+   "label": "Index funds and active managers",
+   "rx": "index funds?|passive|active (manag|invest|fund)|mutual funds?|hedge funds?",
+   "say": "The evidence on whether managers beat the market, and what fees do to the answer.",
+   "quotes": [
+    {
+     "letter": "D20161214",
+     "text": "In short, if you don't like markets and don't enjoy the process of investing, my advice is that you put your money in index funds and spend your time on things that you truly enjoy doing!"
+    },
+    {
+     "letter": "D20200513",
+     "text": "I don't believe that artificial intelligence and big data will rescue active investing, since any investment strategies built purely around numbers and mechanics will be quickly replicated and imitated."
+    },
+    {
+     "letter": "D20160831",
+     "text": "For instance, there is an argument to be made that the surge in index funds has altered how stocks are priced today, as opposed to two or three decades ago."
+    }
+   ]
+  },
+  {
+   "id": "payout",
+   "family": "firm",
+   "label": "Dividends and buybacks",
+   "rx": "\\bbuybacks?\\b|\\bdividends?\\b|cash (return|payout)|\\bpayout",
+   "say": "How companies return cash, and what that says about the business.",
+   "quotes": [
+    {
+     "letter": "D20190208",
+     "text": "I agree that wage stagnation and an unwillingness to invest into the industrial base are significant problems for US companies, but I think that buybacks are more a symptom of global economic changes, than a cause."
+    },
+    {
+     "letter": "D20140922",
+     "text": "Thus, if you initiate or increase dividends, you are expected to continue to pay those dividends over time or face a market backlash."
+    },
+    {
+     "letter": "D20130924",
+     "text": "Thus, a declining company that invests badly to grow at a low rate is viewed as better than a declining company that shrinks, while paying out large dividends."
+    }
+   ]
+  },
+  {
+   "id": "governance",
+   "family": "firm",
+   "label": "Governance and who controls the company",
+   "rx": "corporate governance|\\bgovernance\\b|voting rights|\\bactivis|\\bboard of directors|\\bfounders?\\b",
+   "say": "Who has power inside the firm decides how it uses cash.",
+   "quotes": [
+    {
+     "letter": "D20150429",
+     "text": "The second is corporate governance, with all of the inputs that determine whether it is strong or weak; companies with weak or compliant boards of directors and little accountability to shareholders will be more likely to over pay their CEOs."
+    },
+    {
+     "letter": "D20211210",
+     "text": "To the extent that the founder is the lead manager, and the narrative-setter, any concerns you have about the founder's capacity to convert that story into business success will translate into lower value."
+    },
+    {
+     "letter": "D20170628",
+     "text": "If that SOTP valuation is much higher than the value that the market attaches to the company, you may very well find an activist investor targeting the company for a break up."
+    }
+   ]
+  },
+  {
+   "id": "private",
+   "family": "firm",
+   "label": "Private markets",
+   "rx": "\\bprivate (equity|companies|company|market|firm)|venture capital|\\bVCs?\\b",
+   "say": "Prices set in private deals follow different rules from those set on public exchanges.",
+   "quotes": [
+    {
+     "letter": "D20150610",
+     "text": "As an outsider with an interest in valuation, I find venture capital deals to be jaw-droppingly complex and not always intuitive, and I am not sure whether this is by design, or by accident."
+    },
+    {
+     "letter": "D20161002",
+     "text": "I think that the very factors that make it so difficult to price and profit of a VC investment are what allow VCs collectively to earn excess returns and the very best VCs to set themselves apart from the rest."
+    },
+    {
+     "letter": "D20191018",
+     "text": "It is natural that if you rub shoulders with venture capitalists and founders all day that you relate more to them than to public market investors."
+    }
+   ]
+  },
+  {
+   "id": "accounting",
+   "family": "firm",
+   "label": "Accounting and what it hides",
+   "rx": "accounting (rules|standards|numbers|earnings|statements|data)|\\bGAAP\\b|\\bR&D\\b|intangible|balance sheet|capitaliz",
+   "say": "Reported numbers lag the economics. He adjusts them, for example by treating research spending as an investment.",
+   "quotes": [
+    {
+     "letter": "D20081001",
+     "text": "I think accountants should steer away from estimating the fair value of assets that are long term assets; let's dispense with this move towards balance sheets reflecting the values of brand name, customer lists and other such assets."
+    },
+    {
+     "letter": "D20190208",
+     "text": "In conjunction, a shift from an Industrial Age economy to the economies of today has meant that our biggest businesses are less capital intensive and more dependent on investments in intangible assets, a trend that accounting has not been able to keep up with."
+    },
+    {
+     "letter": "D20150429",
+     "text": "Even though the accounting rules have changed, analysts and companies seem intent of reversing the effect of the rules, adding back stock-based compensation to earnings, a senseless practice that I have taken issue with before."
+    }
+   ]
+  },
+  {
+   "id": "lifecycle",
+   "family": "firm",
+   "label": "The corporate life cycle",
+   "rx": "life ?cycle|\\byoung compan|\\bmature (compan|firm)|declining (compan|firm)|\\bagin",
+   "say": "Companies are born, grow, mature and decline. The right valuation tool depends on where the firm sits.",
+   "quotes": [
+    {
+     "letter": "D20240909",
+     "text": "While consultants, bankers and even some investors push companies to reinvent themselves, and find growth again, the truth is that for most companies, the best pathway, when facing aging, is to accept decline, shrink and even shut down."
+    },
+    {
+     "letter": "D20231006",
+     "text": "Generally, as a company moves across the life cycle, revenue growth eases, margins level off and there is less reinvestment."
+    },
+    {
+     "letter": "D20191018",
+     "text": "No matter how carefully you do your homework, some of the investments that you make in young companies will blow up, and if your portfolio succeeds, it will be because a few big winners carried it."
+    }
+   ]
+  },
+  {
+   "id": "margins",
+   "family": "firm",
+   "label": "Margins and business models",
+   "rx": "operating margins?|target margin|business model|\\bscal(e|ing)\\b|unit economics",
+   "say": "The cost side of the story: how profitable a business can become at scale.",
+   "quotes": [
+    {
+     "letter": "D20230911",
+     "text": "It is undeniable that streaming, by removing many of the intermediaries in the old music business model, has shrunk the business."
+    },
+    {
+     "letter": "D20221025",
+     "text": "As their business models take form, and they turn the corner on profitability, you should continue to see negative cash flows because of the need to reinvest to grow; in general, you should expect to see positive cash flows lag positive earnings."
+    },
+    {
+     "letter": "D20111102",
+     "text": "To estimate what their margins will be, if they succeed with their business model, we have to estimate what these two expenses will look like for a mature Groupon."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "world",
+   "label": "Interest rates",
+   "rx": "\\binterest rates?\\b",
+   "say": "What happens to values when rates move.",
+   "quotes": [
+    {
+     "letter": "D20180126",
+     "text": "In the last decade, these investments, not surprisingly, have generated extraordinarily low returns, but it is true, no matter what interest rate environment you are in, that cash will earn lower returns than operating investments."
+    },
+    {
+     "letter": "D20210109",
+     "text": "I am not an interest rate prognosticator, but since today's low rate environment seems to have made everyone a forecaster of interest rates, I do compute an intrinsic version of the US treasury rate and compare it to current levels in this dataset."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "world",
+   "label": "Inflation",
+   "rx": "\\binflation",
+   "say": "Inflation as a force on cash flows and discount rates.",
+   "quotes": [
+    {
+     "letter": "D20210524",
+     "text": "For those who are under the age of forty and have grown up in the United States or Europe, inflation is an abstraction, a number that governments report on and experts talk about, but not something that is central to their investing or regular lives."
+    },
+    {
+     "letter": "D20210524",
+     "text": "Thus, if expected inflation is 5%, a rational bond buyer will demand a much higher interest rate than when expected inflation is 3%."
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "family": "world",
+   "label": "The Federal Reserve and central banks",
+   "rx": "\\bthe Fed\\b|\\bFederal Reserve\\b|central banks?",
+   "say": "What central banks can and cannot do to asset prices.",
+   "quotes": [
+    {
+     "letter": "D20130328",
+     "text": "While the answer to some is that it is the Fed's doing, I, for one, don't attribute that much power to Ben Bernanke."
+    },
+    {
+     "letter": "D20150403",
+     "text": "Investors, whipsawed by market and economic forces that are uncontrollable, feel comfort in attributing the power to set interest rates to central banks."
+    },
+    {
+     "letter": "D20160311",
+     "text": "Either way, I feel less comfortable with the notion that central bankers know what they are doing and that we should trust them with our economic fates."
+    }
+   ]
+  },
+  {
+   "id": "covid",
+   "family": "world",
+   "label": "The pandemic",
+   "rx": "\\bpandemic|covid|\\blockdowns?\\b",
+   "say": "What he made of valuation under a sudden shock.",
+   "quotes": [
+    {
+     "letter": "D20200513",
+     "text": "If I had followed old-time value investing rules and had bought stocks with low PE ratios and high dividends in pre-COVID times, I would have lost far more than if I bought high PE stocks or stocks that trade at high multiples of book value, paying little or no dividends."
+    },
+    {
+     "letter": "D20211109",
+     "text": "While conventional automobile companies shuttered and scaled down manufacturing, Tesla continued to make and sell cars through the pandemic, and it is inarguable that it has come out of this crisis, far stronger than it was going into it."
+    },
+    {
+     "letter": "D20230919",
+     "text": "In a turn of fortune that I am sure that even Instacart did not see coming, the COVID shutdown changed the shopping dynamics."
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "family": "world",
+   "label": "Politics and policy",
+   "rx": "\\bpolitic|\\btrump\\b|\\bbiden\\b|\\bobama\\b|\\btariffs?\\b|\\bregulators?\\b|\\blegislat|\\bcongress\\b",
+   "say": "How political events enter values, and what he does not claim to know about them.",
+   "quotes": [
+    {
+     "letter": "D20191229",
+     "text": "In fact, in the aftermath of every bursting bubble, you hear talk of how more disclosure and regulations will prevent the next bubble."
+    }
+   ]
+  },
+  {
+   "id": "tax",
+   "family": "world",
+   "label": "Taxes",
+   "rx": "\\btax rates?\\b|\\bcorporate tax|tax (code|law|reform|cut)|\\btax(es)? (on|and)",
+   "say": "Tax rates and rules and what they do to cash flow.",
+   "quotes": [
+    {
+     "letter": "D20171006",
+     "text": "It is no secret that I think that the current US tax code is a mess, creating perverse incentives to under invest in the US and over borrow, and from that perspective, I welcome change."
+    },
+    {
+     "letter": "D20140901",
+     "text": "The first is that corporations get more wiggle room that individuals do when it comes to taxes, both in terms of tax deductions/deferral and how foreign income is taxed, allowing them to lower the effective tax rate that they pay."
+    }
+   ]
+  },
+  {
+   "id": "teaching",
+   "family": "person",
+   "label": "Teaching",
+   "rx": "\\bstudents?\\b|\\bmy class|\\bI teach\\b|\\bNYU\\b|\\bStern\\b|\\bsyllabus|\\bwebcast|online class",
+   "say": "He teaches at NYU Stern, and the class is never far from the posts.",
+   "quotes": [
+    {
+     "letter": "D20200805",
+     "text": "With each class that I teach, I have multiple versions that you can access, and you are welcome to pick the one that best fits the time you have available to spend on the class, and what you hope to get out of it."
+    },
+    {
+     "letter": "D20221221",
+     "text": "Each year, ahead of teaching my classes at NYU's Stern School of Business in the spring, I invite readers to accompany me on my journey, and this year is no different."
+    },
+    {
+     "letter": "D20261204",
+     "text": "One of those is an invitation that I have extended at the start of every school year, for the last few decades, to anyone interested, to sit in on the classes that I teach."
+    }
+   ]
+  },
+  {
+   "id": "dontknow",
+   "family": "person",
+   "label": "Doubt and his own errors",
+   "rx": "I (do not|don't) know|I could be wrong|I may be wrong|\\bI was wrong|\\bmy mistakes?|humble pie|transparently wrong|\\bmy biases|\\bmy bias\\b|humility|work[- ]in[- ]progress|\\bI (underestimated|overestimated)",
+   "say": "He says plainly when he is unsure or got it wrong.",
+   "quotes": [
+    {
+     "letter": "D20170621",
+     "text": "Bill was right, I was wrong, and I did underestimate Uber's growth potential, both in terms of geography and in attracting new users into the car service business."
+    },
+    {
+     "letter": "D20151012",
+     "text": "Given how eventful this last year has been, I think it is time for me to revisit my estimates, eat some humble pie and redo my valuation."
+    },
+    {
+     "letter": "D20200805",
+     "text": "As I have said repeatedly, and in many contexts, I would rather be transparently wrong than opaquely right, and I hope that if you take one or more of my classes, you will not only learn from my mistakes but also develop your own processes for answering the big questions in finance."
+    },
+    {
+     "letter": "D20221221",
+     "text": "I know that I will make mistakes, but as long as I keep an open door and correct my mistakes, I think that students will cut me some slack."
+    },
+    {
+     "letter": "D20200805",
+     "text": "There is almost nothing I teach in my classes that is timeless or profound, and I have learned that there is so much more that I do not know about the topics that I teach, than I do."
+    },
+    {
+     "letter": "D20261103",
+     "text": "To the question that some posed about whether I was concerned that I could be wrong, of course I am, but as I will argue in the next section, I cannot let that concern paralyze me."
+    }
+   ]
+  },
+  {
+   "id": "buffett",
+   "family": "person",
+   "label": "Buffett, Munger and Graham",
+   "rx": "\\bbuffett|\\bmunger|\\bgraham\\b|\\bberkshire",
+   "say": "The investors he quotes, agrees with and argues against.",
+   "quotes": [
+    {
+     "letter": "D20211210",
+     "text": "Many of the books about Buffett read more like hagiographies than true biographies, given how star struck the writers of these books are about the man, but by treating him as a deity, they do him a disservice."
+    },
+    {
+     "letter": "D20161214",
+     "text": "As your final defense of active investing, you may roll out a few legendary names, with Warren Buffett, Peter Lynch and the latest superstar manager in the news leading the list, but recognize that this is more an admission of the weakness of your argument than of its strength."
+    }
+   ]
+  },
+  {
+   "id": "openness",
+   "family": "person",
+   "label": "Free data and tools",
+   "rx": "\\bspreadsheets?\\b|\\bdatasets?\\b|\\bdownload|\\bmy (website|webpage|web page|blog)\\b|\\bmy data\\b",
+   "say": "He publishes his spreadsheets and data so that readers can check the work.",
+   "quotes": [
+    {
+     "letter": "D20110728",
+     "text": "You may disagree with the base assumptions and you can change them for yourself in the spreadsheet that I used."
+    },
+    {
+     "letter": "D20210129",
+     "text": "At those prices, I don't see how you get value for your money, but that may reflect a failure of my imagination, and I encourage you to download my spreadsheet and make your own judgments."
+    },
+    {
+     "letter": "D20220108",
+     "text": "That is why almost every variable that you will see me reporting on my website represents a computation or estimate of mine, albeit with raw data from a provider, rather than a regurgitation of data from a service."
+    }
+   ]
+  }
+ ]
+}

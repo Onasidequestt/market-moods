@@ -1,0 +1,208 @@
+{
+ "slug": "damodaran-blog",
+ "person": "Aswath Damodaran",
+ "doc": [
+  "post",
+  "posts"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/damodaran-blog",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2008–10",
+   2008,
+   2011
+  ],
+  [
+   "2011–13",
+   2011,
+   2014
+  ],
+  [
+   "2014–16",
+   2014,
+   2017
+  ],
+  [
+   "2017–19",
+   2017,
+   2020
+  ],
+  [
+   "2020–22",
+   2020,
+   2023
+  ],
+  [
+   "2023–26",
+   2023,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the blog",
+ "title": "What Aswath Damodaran kept coming back to",
+ "byline": "on his blog, Musings on Markets",
+ "hero": "Aswath Damodaran is a finance professor at NYU's Stern School of Business. He has written the blog Musings on Markets alone since 2008. There are about 690 posts, so we read a sample: the {N} longest posts from a spread across every year, {first} to {last}. This page shows the pattern in that sample. The posts are free to read, and they are better than any summary of them.",
+ "source_url": "https://aswathdamodaran.blogspot.com/",
+ "source_btn": "Read the blog",
+ "thesis": "He seldom says what the market will do. He asks what a business is worth, how risky it is, and what a price would have to assume.",
+ "lede": "The posts come back to the same few things: a value is a story turned into numbers, the discount rate is a measure of risk, uncertainty is part of the job, and price and value are different questions.",
+ "tiles": [
+  [
+   "{N}",
+   "Posts read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, in a sample of about 690 posts"
+  ],
+  [
+   "{n:storynum} of {N}",
+   "Posts that dwell on stories or narratives behind the numbers"
+  ],
+  [
+   "{n:erp} of {N}",
+   "Posts that discuss the equity risk premium"
+  ],
+  [
+   "{n:fad} of {N}",
+   "Posts on the next big market, disruption or hype"
+  ]
+ ],
+ "years": {
+  "title": "Seven posts a year, drawn from every year",
+  "explain": "This is a sample, not the whole blog: up to seven of the longest posts from each year. Pick a year to see which posts were read, with links to each one on his blog.",
+  "take": "The counts per year are the same by design, so the bars say nothing about how much he wrote."
+ },
+ "grid_note": "The posts run from about 600 to about 12,000 words, and the sample takes the longer ones. Compare periods with that in mind.",
+ "vs": {
+  "title": "Pricing and valuing are two different games",
+  "explain": "Much of what he writes separates what the market does from what he does.",
+  "left": "What the market does",
+  "right": "What the posts say",
+  "rows": [
+   [
+    "Prices what others will pay.",
+    "pricegame:3"
+   ],
+   [
+    "Follows the story of the day.",
+    "fad:1"
+   ],
+   [
+    "Takes a forecast as a fact.",
+    "forecast:0"
+   ],
+   [
+    "Assumes things go back to how they were.",
+    "cheap:0"
+   ]
+  ],
+  "take": "{q:pricegame:1}"
+ },
+ "rules": {
+  "title": "Five things he warns against",
+  "items": [
+   [
+    "Mixing up price and value",
+    "pricegame:1"
+   ],
+   [
+    "Trusting the big market story",
+    "fad:1"
+   ],
+   [
+    "Timing the market",
+    "bubble:0"
+   ],
+   [
+    "Hiding uncertainty",
+    "uncertain:0"
+   ],
+   [
+    "Holding a great company forever",
+    "cheap:1"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person on the blog",
+  "explain": "These are valuation posts, but he is also a teacher who says what he does not know: his classes, his errors, his doubts and the investors he argues with.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the posts add up to",
+  "explain": "Sorted by how each idea behaves across the {N} posts.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Price and value are different questions",
+     "The discount rate as a measure of risk",
+     "Doubt about experts and forecasts"
+    ]
+   },
+   {
+    "title": "Louder in later years",
+    "items": [
+     "The next big market, disruption and hype",
+     "Bitcoin and gold",
+     "Margins, accounting and intangible assets",
+     "The pandemic, in 2020 to 2022 only"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Dividends and buybacks: in 12 of 21 posts in 2011 to 2013, in 3 of 28 in 2023 to 2026"
+    ]
+   }
+  ],
+  "take": "In his words: {q:uncertain:0}"
+ },
+ "source": {
+  "title": "Read the posts themselves",
+  "para": "This page shows the pattern in a sample. The posts are where the reasoning lives, and he publishes them free of charge, usually with the spreadsheets behind them.",
+  "buttons": [
+   [
+    "The blog, {first} to today",
+    "https://aswathdamodaran.blogspot.com/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "A sample of {N} posts from Musings on Markets, {first}–{last}, about {wordsk},000 words. The blog has about 690 posts in its public feed. We took up to seven of the longest posts in each year, so the sample leans to longer posts and covers every year evenly. It is a sample, not the whole blog, and the counts describe the sample only. Each post is dated by its publication date."
+  ],
+  [
+   "What was left out.",
+   "Tables, image captions, lists of download links and spreadsheet links, and short posts. Quoted passages from other writers were not counted as his where they were set apart."
+  ],
+  [
+   "The texts.",
+   "The blog's own public feed, converted to plain text by machine. Every post is signed by him alone; none is co-signed. Where a post is built around a quotation from someone else, we quote only his own sentences."
+  ]
+ ],
+ "affiliation": "Aswath Damodaran or NYU Stern",
+ "owner": "the posts are © Aswath Damodaran.",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Aswath Damodaran Kept Coming Back To",
+  "subtitle": "The ideas that recur across 18 years of his valuation blog",
+  "summary": "A finance professor writes in public about value, risk and stories. This guide counts the ideas that return across a sample of his posts.",
+  "facts": [
+   "133 posts sampled, 2008 to 2026",
+   "40 ideas",
+   "121 checked quotations"
+  ]
+ }
+}
