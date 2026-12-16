@@ -1,0 +1,805 @@
+{
+ "families": [
+  {
+   "id": "owner",
+   "label": "What an owner would do",
+   "color": "--c-ride"
+  },
+  {
+   "id": "board",
+   "label": "Boards and management",
+   "color": "--c-right"
+  },
+  {
+   "id": "look",
+   "label": "How he invests",
+   "color": "--c-cut"
+  },
+  {
+   "id": "credit",
+   "label": "Credit and structure",
+   "color": "--c-stk"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  },
+  {
+   "id": "sector",
+   "label": "Where he looks",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the letters",
+   "color": "--c-feel"
+  }
+ ],
+ "themes": [
+  {
+   "id": "value",
+   "family": "owner",
+   "label": "Value for shareholders",
+   "rx": "shareholder value|value for (all |our |the )?shareholders|maxim(i[sz]e|um) (the )?value|value creation|create value",
+   "say": "The test he applies to a company is what it is worth to the people who own it, and whether the people running it act on that.",
+   "quotes": [
+    {
+     "letter": "B20201007",
+     "text": "We do, however, believe it is an important aspect of our free enterprise system for management and boards of directors to listen to investors' perceptions of a company's long-term prospects and opportunities to enhance shareholder value."
+    },
+    {
+     "letter": "E20020227",
+     "text": "We believe that the reason for the discount is that shareholders lack confidence that management has set forth a clear path to value creation."
+    }
+   ]
+  },
+  {
+   "id": "undervalued",
+   "family": "owner",
+   "label": "A price below worth",
+   "rx": "undervalued|trades? at a (substantial |significant |steep )?discount|intrinsic value|sum[- ]of[- ]the[- ]parts|discount to (its|our|peers|the)|valuation discount",
+   "say": "Many letters argue that a share price sits well below what the business is worth, and show the arithmetic.",
+   "quotes": [
+    {
+     "letter": "E20020227",
+     "text": "Rather, we believe that Penn Virginia is asset rich and trades significantly below its intrinsic value."
+    },
+    {
+     "letter": "E20020227",
+     "text": "The next step is to deploy the company's free cash flow in a way that immediately reduces the value gap between the company's share price and its intrinsic value."
+    },
+    {
+     "letter": "L20221018",
+     "text": "At the current price, Disney is trading for little more than the stand-alone value of its Parks business and a mere 15x '24 \"street\" consensus."
+    },
+    {
+     "letter": "L20220506",
+     "text": "At current prices, the Company trades at under 12x 2022 consensus earnings compared to the utility index average of 21x and below its closest California peer, Edison International, at 15x."
+    }
+   ]
+  },
+  {
+   "id": "capalloc",
+   "family": "owner",
+   "label": "Where the money goes",
+   "rx": "capital allocation|allocat(e|ing) capital|return(ing)? (excess )?capital|prudent reinvestment",
+   "say": "He asks what a company does with the cash it earns: reinvest, pay down debt, buy back shares or make acquisitions.",
+   "quotes": [
+    {
+     "letter": "E20150805",
+     "text": "We are well-positioned to help select a new CEO, drive strategy, and provide a thoughtful perspective on capital allocation."
+    },
+    {
+     "letter": "L20200806",
+     "text": "Management's stewardship remains excellent, with a focus on cost control, prudent reinvestment, and capital allocation."
+    },
+    {
+     "letter": "B20230222",
+     "text": "We have identified numerous issues pertaining to the Board of Directors' (the \"Board\") oversight of executive compensation, succession planning, capital allocation, investor communication, and strategy for enduring value creation."
+    }
+   ]
+  },
+  {
+   "id": "buyback",
+   "family": "owner",
+   "label": "Share buybacks",
+   "rx": "\\bbuy ?backs?|repurchas",
+   "say": "Buying back shares is a tool he asks companies to use when the price is low, and a plan he checks for discipline.",
+   "quotes": [
+    {
+     "letter": "B20220815",
+     "text": "We urge the Company to preserve this policy and use free cash flow to pay down debt, repurchase shares, or organically reinvest in the business."
+    },
+    {
+     "letter": "B20230222",
+     "text": "The Company and its shareholders would have been better served if the Board had been more disciplined in its approach to repurchasing shares and instead allocated some of that \"wasted\" capital to needed business reinvestments."
+    },
+    {
+     "letter": "E20020227",
+     "text": "Use the cash flow freed up by steps 1, 2 and possibly 3 above to repurchase the Company undervalued stock in the open market."
+    },
+    {
+     "letter": "L20230208",
+     "text": "We are looking for companies making significant share repurchases, planning to unlock value via a spin-off, or improving a muddied narrative after being born out of bankruptcy."
+    }
+   ]
+  },
+  {
+   "id": "costs",
+   "family": "owner",
+   "label": "Costs and margins",
+   "rx": "margin (expansion|improvement)|cost (cutting|reductions?|savings|control)|operating (efficiency|leverage)|reduce (its |their )?costs|cut(ting)? costs|bloated",
+   "say": "A company with high costs and thin margins is, to him, an opening: the profit is there if someone goes after it.",
+   "quotes": [
+    {
+     "letter": "B20220815",
+     "text": "We urge the Company to embark on a cost cutting program that addresses both margins and the disposal of excess underperforming assets."
+    },
+    {
+     "letter": "E20040920",
+     "text": "Following an exhaustive due diligence study, we analyzed Salton's bloated cost structure and concluded that the Company could achieve its goal of $40 million in cost savings offered in the Release."
+    }
+   ]
+  },
+  {
+   "id": "breakup",
+   "family": "owner",
+   "label": "Splits and spin-offs",
+   "rx": "spin[- ]?offs?|break[- ]?up|divest|split[- ]?up|separation of|full separation",
+   "say": "He often argues that two businesses are worth more apart than together, and says how the split should be done.",
+   "quotes": [
+    {
+     "letter": "B20201229",
+     "text": "Considering these and other challenges, we suggest the Board retain a reputable investment advisor to evaluate strategic alternatives, including whether Intel should remain an integrated device manufacturer and the potential divestment of certain failed acquisitions."
+    },
+    {
+     "letter": "L20200806",
+     "text": "We believe that this transaction is an important step towards full separation of Jackson and Pru Asia."
+    },
+    {
+     "letter": "L20210506",
+     "text": "We purchased Dell bonds based on the view that it was an improving credit unfairly suffering from uncertainty surrounding the possible separation of the VMware business."
+    }
+   ]
+  },
+  {
+   "id": "sale",
+   "family": "owner",
+   "label": "Selling the company",
+   "rx": "strategic alternatives|sale of the company|explore a sale|sell the company|retain an investment bank|exploring a sale|investment banker",
+   "say": "In several letters the proposal is that the company be put up for sale, with an investment bank hired to run the process.",
+   "quotes": [
+    {
+     "letter": "E20021017",
+     "text": "Accordingly, we encourage the Company to retain an investment banker to explore options to maximize shareholder value, including the possible sale of the Company."
+    },
+    {
+     "letter": "E20070202",
+     "text": "Accordingly, we urge the Board to halt the search for a new Chief Executive Officer and immediately retain an investment bank to offer the Company for sale."
+    },
+    {
+     "letter": "E20070222",
+     "text": "Accordingly, we believe that the Board of Directors should immediately retain an investment bank and undergo a process to sell the Company in its entirety, and forego the recently announced plan to partner Fampridine SR only in Europe."
+    }
+   ]
+  },
+  {
+   "id": "boardnew",
+   "family": "board",
+   "label": "Who sits on the board",
+   "rx": "independent directors?|new directors?|board (refresh|seats?|nominees?)|refresh(ing)? (of )?the board|reconstitut|shareholder representative",
+   "say": "He wants directors who own shares, know the business and answer to shareholders, and he names the skills he thinks a board lacks.",
+   "quotes": [
+    {
+     "letter": "E20110908",
+     "text": "As the Company sets out to recruit a new CEO and evaluate strategic alternatives, we are adamant that reconstituting the Board is crucial to provide any serious CEO candidate or strategic counterparty with a stable and responsive governance structure."
+    },
+    {
+     "letter": "B20230222",
+     "text": "We believe it is imperative that a shareholder representative is added to provide necessary oversight and have been clear with the Company that failure to do so would leave us no alternative but to pursue a proxy contest."
+    },
+    {
+     "letter": "B20230222",
+     "text": "We believe that our slate will bring a breadth of talent to support long-term growth and sustained share price appreciation at Bath & Body Works."
+    }
+   ]
+  },
+  {
+   "id": "proxy",
+   "family": "board",
+   "label": "The vote as a last step",
+   "rx": "proxy (fight|contest|solicitation)|annual meeting|nominat|special meeting|\\bslate\\b",
+   "say": "When talks fail, the letters say a vote of shareholders is the next step, and say so in plain terms.",
+   "quotes": [
+    {
+     "letter": "E20021017",
+     "text": "Accordingly, we are currently studying the feasibility of waging a proxy contest to replace the Board with members who are more in tune with their shareholders desire to maximize value."
+    },
+    {
+     "letter": "B20230222",
+     "text": "We believe it is imperative that a shareholder representative is added to provide necessary oversight and have been clear with the Company that failure to do so would leave us no alternative but to pursue a proxy contest."
+    }
+   ]
+  },
+  {
+   "id": "governance",
+   "family": "board",
+   "label": "Governance and oversight",
+   "rx": "corporate governance|entrench|accountab|conflicts? of interest|poison pill|staggered|oversight|best practices",
+   "say": "He treats how a board is run as part of the investment case, and lists what he sees as gaps.",
+   "quotes": [
+    {
+     "letter": "B20230222",
+     "text": "It seems as if this Board is operating in triage mode rather than via best corporate governance practices."
+    },
+    {
+     "letter": "B20230222",
+     "text": "We believe it is imperative that a shareholder representative is added to provide necessary oversight and have been clear with the Company that failure to do so would leave us no alternative but to pursue a proxy contest."
+    }
+   ]
+  },
+  {
+   "id": "newmgmt",
+   "family": "board",
+   "label": "Changing the management",
+   "rx": "replace (the |Mr\\. \\w+ as )?(CEO|Chief Executive)|new (CEO|Chief Executive)|CEO (search|succession)|new management|succession planning",
+   "say": "Some letters say the company needs new leadership, and describe what the board should look for.",
+   "quotes": [
+    {
+     "letter": "E20070411",
+     "text": "What PDLI needs is financial discipline and new management."
+    },
+    {
+     "letter": "E20110908",
+     "text": "While we are focused on the future for Yahoo under new management, it is instructive to understand how this Board's many mistakes have created the current conditions at an asset and talent rich company."
+    },
+    {
+     "letter": "B20230222",
+     "text": "This Board's stumbles have resulted in more than a year of stagnation, which BBWI's new Chief Executive Officer must now contend with."
+    }
+   ]
+  },
+  {
+   "id": "pay",
+   "family": "board",
+   "label": "Pay and incentives",
+   "rx": "executive compensation|incentive|pay (package|structure)|windfall|stock options?|pay[- ]for[- ]performance|compensation (committee|decisions|package)",
+   "say": "Pay is one of the checks he uses on whether a board's interests match those of shareholders.",
+   "quotes": [
+    {
+     "letter": "B20230222",
+     "text": "We have identified numerous issues pertaining to the Board of Directors' (the \"Board\") oversight of executive compensation, succession planning, capital allocation, investor communication, and strategy for enduring value creation."
+    }
+   ]
+  },
+  {
+   "id": "dialogue",
+   "family": "board",
+   "label": "Asking to talk",
+   "rx": "look forward to (speaking|meeting|hearing|working|discussing|continuing)|constructive|dialogue|would welcome|collaboration",
+   "say": "Even the sharpest letters tend to end with an offer to meet and work together.",
+   "quotes": [
+    {
+     "letter": "B20201007",
+     "text": "We look forward to continuing a constructive dialogue."
+    },
+    {
+     "letter": "B20201229",
+     "text": "We look forward to discussing this with you soon."
+    },
+    {
+     "letter": "E20020627",
+     "text": "We look forward to working with the Company to build value for all shareholders."
+    },
+    {
+     "letter": "B20230222",
+     "text": "Given the many tasks confronting the Company, we had hoped that there would be a willingness to engage in constructive, transparent collaboration."
+    }
+   ]
+  },
+  {
+   "id": "catalyst",
+   "family": "look",
+   "label": "Catalysts",
+   "rx": "catalyst",
+   "say": "He looks for an event that can close the gap between price and value: a sale, a split, a buyback, a legal ruling.",
+   "quotes": [
+    {
+     "letter": "L20210210",
+     "text": "We are finding opportunities to merge an understanding of the broader secular trends driving the market with our ability to identify or spark catalysts."
+    },
+    {
+     "letter": "L20220216",
+     "text": "We are focused currently on catalyst-driven opportunities including: 1) M&A that is revealing hidden value in previously overlooked stocks; 2) value-oriented, \"old\" tech stocks like Intel that deserve a second look; and 3) opportunities in merger arbitrage."
+    },
+    {
+     "letter": "L20230208",
+     "text": "Notwithstanding the recent rally in risk assets, which we view as a technical phenomenon, the current environment seems favorable for an investment approach that focuses on companies trading at attractive valuations with catalysts to realize full value."
+    }
+   ]
+  },
+  {
+   "id": "eventdriven",
+   "family": "look",
+   "label": "Event-driven investing",
+   "rx": "event[- ]driven|merger arbitrage|risk arbitrage|special situations|\\bM&A\\b",
+   "say": "The firm describes its roots as event-driven, and the letters keep returning to deals, restructurings and corporate actions.",
+   "quotes": [
+    {
+     "letter": "L20200416",
+     "text": "This is not the first time we have found ourselves a bit offsides when markets suddenly implode but we have always moved quickly to find the path out, typically through credit and other event driven strategies, a blueprint we are seeing emerge again."
+    },
+    {
+     "letter": "L20201015",
+     "text": "During the quarter, we augmented our event-driven approach with a greater focus on quality businesses with robust end markets, sustainable growth, technological edge, impenetrable market positions, strong cultures, and opportunities to reinvest capital at high rates of return."
+    }
+   ]
+  },
+  {
+   "id": "conviction",
+   "family": "look",
+   "label": "Conviction in a position",
+   "rx": "conviction|concentrated|largest positions?|top positions?",
+   "say": "He says which positions are large and why he holds them, including when they fall.",
+   "quotes": [
+    {
+     "letter": "L20200416",
+     "text": "We are pleased with how we have shifted the portfolio and we have high conviction in our activist and other equity positions over the long run."
+    },
+    {
+     "letter": "L20210806",
+     "text": "We retain high conviction in each of these companies, and believe they still offer excellent \"value\" despite near-term earnings that exceed the S&P average multiple of ~ 18x."
+    },
+    {
+     "letter": "L20240213",
+     "text": "Having deep fundamental conviction has afforded us patience to see these investments through, even when markets or factors cause temporary underperformance."
+    }
+   ]
+  },
+  {
+   "id": "patience",
+   "family": "look",
+   "label": "Patience",
+   "rx": "\\bpatien(t|ce)\\b|long[- ]term (holder|investor|view|thesis|value)|for the long term",
+   "say": "Patience comes up when a position is out of favour, and when a company trades short-term profit for a bigger business later.",
+   "quotes": [
+    {
+     "letter": "L20230731",
+     "text": "We continue to be patient and are not chasing credits facing secular challenges or business models that may not be viable in a period of economic weakness."
+    },
+    {
+     "letter": "L20240213",
+     "text": "Having deep fundamental conviction has afforded us patience to see these investments through, even when markets or factors cause temporary underperformance."
+    },
+    {
+     "letter": "B20201007",
+     "text": "Investors have learned that while these strategic shifts may depress near-term earnings, their patience will be rewarded with businesses many multiples the size of what they once were."
+    }
+   ]
+  },
+  {
+   "id": "hedges",
+   "family": "look",
+   "label": "Hedges and exposure",
+   "rx": "\\bshort (book|positions?|exposure|side)|\\bour shorts\\b|hedg(e|es|ed|ing)\\b|net (equity|long)|gross exposure|beta-adjusted",
+   "say": "The letters report how much of the portfolio is long, how much is short and what is hedged, and say when that changed.",
+   "quotes": [
+    {
+     "letter": "L20200416",
+     "text": "With this positioning as our baseline, we reduced equity exposures by ~15% shortly after the sell-off began, primarily by adding hedges, to re-allocate capital to fresh credit situations we saw as asymmetric from a risk/reward perspective."
+    },
+    {
+     "letter": "L20210210",
+     "text": "The first is that we have always felt more comfortable with higher net and lower gross exposure."
+    },
+    {
+     "letter": "L20220817",
+     "text": "Considering this environment, we de-levered the Ultra funds, and reduced net and gross exposure while increasing our single name shorts and hedges."
+    }
+   ]
+  },
+  {
+   "id": "flex",
+   "family": "look",
+   "label": "Staying flexible",
+   "rx": "liquidity|flexibility|dry powder|preserv(e|ing) capital|downside|deploy fresh capital",
+   "say": "He values being able to act when others are forced to sell, and says how the portfolio was set up for that.",
+   "quotes": [
+    {
+     "letter": "L20200416",
+     "text": "These modest losses point to the benefit of not using credit lines and margin to acquire structured credit, which both mitigated our downside and enabled us to act decisively when forced selling occurred."
+    },
+    {
+     "letter": "L20200416",
+     "text": "Being positioned with flexibility, liquidity, and a broad toolkit should once again serve us well in a tumultuous period."
+    },
+    {
+     "letter": "L20241016",
+     "text": "At this point, our gross exposures are low, we have modest nets, are well positioned in our current portfolio, and can deploy fresh capital as opportunities arise."
+    }
+   ]
+  },
+  {
+   "id": "corpcredit",
+   "family": "credit",
+   "label": "Corporate bonds and loans",
+   "rx": "corporate credit|high[- ]yield|credit spreads?|investment[- ]grade|\\bbonds?\\b",
+   "say": "From 2020 on, much of each letter covers corporate debt: where spreads are, what he bought and what he avoided.",
+   "quotes": [
+    {
+     "letter": "L20200416",
+     "text": "We invested $2.2 billion in structured and corporate credit securities in mid-March, essentially doubling exposure."
+    },
+    {
+     "letter": "L20200416",
+     "text": "A short window - roughly a week - opened to buy high grade corporate credit at the widest spreads since the GFC in 2009."
+    },
+    {
+     "letter": "L20200416",
+     "text": "We took corporate credit exposures from 9% to 20%, primarily in investment grade securities, which have outperformed high yield securities coming off the bottom."
+    }
+   ]
+  },
+  {
+   "id": "structured",
+   "family": "credit",
+   "label": "Structured credit and CLOs",
+   "rx": "structured credit|\\bCLOs?\\b|\\bABS\\b|\\bRMBS\\b|securiti[sz]ation|mortgage",
+   "say": "A large and growing share of the letters is about packaged loans: mortgages, consumer loans and CLOs.",
+   "quotes": [
+    {
+     "letter": "L20200416",
+     "text": "Our structured credit portfolio defended relatively well, falling less than 5% during the month amidst a violent sell off in March that drove some RMBS prices to 2010 levels."
+    },
+    {
+     "letter": "L20230731",
+     "text": "Across the credit markets, corporate credit is approximately 30% of the outstanding market, private credit is now 15% and structured credit is 55%."
+    },
+    {
+     "letter": "L20200416",
+     "text": "We focused our efforts in March on opportunities in RMBS and consumer ABS because, unlike in previous market cycles, the US consumer entered this crisis with far less leveraged household balance sheets and more equity in their homes."
+    }
+   ]
+  },
+  {
+   "id": "privcredit",
+   "family": "credit",
+   "label": "Private credit",
+   "rx": "private credit|direct lending",
+   "say": "Private credit enters the letters as a place to put money, and later as a part of the market he watches for risk.",
+   "quotes": [
+    {
+     "letter": "L20210806",
+     "text": "From March through June, we made several strategic purchases of residential mortgage and private credit student loan portfolios that we began securitizing in April."
+    },
+    {
+     "letter": "L20231114",
+     "text": "While overall corporate leverage is high, we believe that if the average is disaggregated, the high leverage levels are buried in private credit and public credit leverage remains modest by historical standards."
+    }
+   ]
+  },
+  {
+   "id": "leverage",
+   "family": "credit",
+   "label": "Debt and balance sheets",
+   "rx": "\\bleverage\\b|net debt|balance sheet|refinanc|over-?lever",
+   "say": "How much a company owes, and whether it can refinance, is a test he applies to companies and to markets.",
+   "quotes": [
+    {
+     "letter": "E20040920",
+     "text": "Accordingly, we believe the Company has ample options to refinance its 10.75% bond maturity due December 15, 2005."
+    },
+    {
+     "letter": "E20180907",
+     "text": "Years of poorly conceived and executed acquisitions have over-levered the balance sheet, providing a limited range of options to remedy the problems Campbell confronts today."
+    }
+   ]
+  },
+  {
+   "id": "restructure",
+   "family": "credit",
+   "label": "Restructurings",
+   "rx": "restructur|bankruptcy|distressed|chapter 11|exit financing",
+   "say": "He has bought the debt of companies in or near bankruptcy and then helped shape how they came out.",
+   "quotes": [
+    {
+     "letter": "L20200806",
+     "text": "We believed PG&E's core business remained in a strong position reflecting a classic \"good business/bad capital structure\" restructuring and made it the firm's largest distressed position."
+    },
+    {
+     "letter": "L20210506",
+     "text": "Our bondholder group is helping the company to complete an innovative restructuring solution which will help satisfy its Opioid-related liabilities and shift its focus to the rest of its portfolio of non-pain drugs."
+    }
+   ]
+  },
+  {
+   "id": "private",
+   "family": "credit",
+   "label": "Private companies and venture",
+   "rx": "private (equity|investments?|companies)|venture|\\bIPO\\b|Third Point Ventures",
+   "say": "The letters follow a smaller book of private technology holdings and the exits from it.",
+   "quotes": [
+    {
+     "letter": "L20201015",
+     "text": "TPV-Tech1 has made 34 tech investments since 2000, with 11 exited via profitable M&A/IPO and 12 still active in the current portfolio."
+    },
+    {
+     "letter": "L20200416",
+     "text": "Having had several favorable monetization events that reduced our private company exposure to below 10% of total assets, we were optimistic about several sales or other liquidity exits in 2020-2021."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "world",
+   "label": "Inflation",
+   "rx": "inflation",
+   "say": "Inflation is a risk he names in the investor letters from 2021 on, and tracks through prices and wages.",
+   "quotes": [
+    {
+     "letter": "L20210210",
+     "text": "Against this favorable backdrop, inflation remains a chief concern."
+    },
+    {
+     "letter": "L20210806",
+     "text": "The move appears counterintuitive given robust growth; however, as we lap the largest shut down months of 2020, we believe growth and inflation figures may be at or near peaks."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "world",
+   "label": "Interest rates and the Fed",
+   "rx": "interest rates?|Federal Reserve|\\bFed\\b|rate (cuts?|hikes?)",
+   "say": "Rates matter because they set the price of every asset, and the letters track what the central bank is expected to do.",
+   "quotes": [
+    {
+     "letter": "L20210210",
+     "text": "Consensus is strong that it will remain subdued given the high slack in the labor market but, if this is incorrect, the Fed will hike rates more quickly, shocking markets and challenging the recovery."
+    },
+    {
+     "letter": "L20210806",
+     "text": "At its June meeting, the Fed tried to assuage market concerns that it will let policy remain too loose for too long, but we expect anxiety about inflation and interest rates will persist."
+    }
+   ]
+  },
+  {
+   "id": "recession",
+   "family": "world",
+   "label": "Recession and slowdown",
+   "rx": "recession|soft landing|hard landing|slowdown",
+   "say": "Each downturn gets a letter section on what the portfolio did and what he expects next.",
+   "quotes": [
+    {
+     "letter": "L20200416",
+     "text": "The world is in a recession and growth has plummeted."
+    },
+    {
+     "letter": "L20201015",
+     "text": "During Q3, the economy continued to recover from the shock recession caused by global lockdowns."
+    }
+   ]
+  },
+  {
+   "id": "pandemic",
+   "family": "world",
+   "label": "The pandemic",
+   "rx": "pandemic|COVID",
+   "say": "The letters from 2020 on keep returning to the pandemic: the losses, the shutdown and the recovery.",
+   "quotes": [
+    {
+     "letter": "L20200416",
+     "text": "The COVID-19 pandemic is the worst global crisis we have faced, and the destructive impact is staggering both in terms of the loss of lives and livelihoods."
+    },
+    {
+     "letter": "L20200416",
+     "text": "We did not ascribe adequate probability to a full-blown global pandemic in our scenario analysis around COVID-19 nor to its blunt but necessary cure: a total economic shutdown in much of the world."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "family": "world",
+   "label": "China",
+   "rx": "China|Chinese|Alibaba|Hong Kong",
+   "say": "China appears mainly through the e-commerce companies he owned and the way their shares traded.",
+   "quotes": [
+    {
+     "letter": "L20200806",
+     "text": "Finally, we continue to be excited about the latent potential in some of Alibaba's businesses beyond the core e-commerce marketplaces - particularly the cloud computing business, Aliyun."
+    },
+    {
+     "letter": "L20200806",
+     "text": "Alibaba shares will benefit further should they become accessible to mainland Chinese investors through inclusion in the Southbound Connect."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "family": "world",
+   "label": "Artificial intelligence",
+   "rx": "\\bAI\\b|artificial intelligence|machine learning|generative",
+   "say": "AI shows up first as a technology behind companies he invests in, and from 2023 as a theme for the whole portfolio.",
+   "quotes": [
+    {
+     "letter": "L20201015",
+     "text": "We expect to deploy our considerable experience investing in software businesses enabled by artificial intelligence and machine learning, as well as supporting technology infrastructure."
+    },
+    {
+     "letter": "L20230731",
+     "text": "About 45% of that net long exposure is composed of direct and indirect AI beneficiaries trading at reasonable valuations."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "family": "sector",
+   "label": "Technology",
+   "rx": "software|cloud|cybersecurity|semiconductor|\\bDTC\\b",
+   "say": "Software, chips and the internet are where several of the longest letters spend their time.",
+   "quotes": [
+    {
+     "letter": "B20201229",
+     "text": "This lag in advanced semiconductor manufacturing is a vulnerability that must be corrected."
+    },
+    {
+     "letter": "B20201007",
+     "text": "As shown in the software industry, we also expect this subscription revenue stream will be capitalized at much higher multiples than a transactional one."
+    }
+   ]
+  },
+  {
+   "id": "consumer",
+   "family": "sector",
+   "label": "Consumer brands and retail",
+   "rx": "\\b(consumer|retail|brand|apparel)\\b",
+   "say": "Consumer companies come up as both investments and engagements, often with a view on the brand and the store.",
+   "quotes": [
+    {
+     "letter": "B20201007",
+     "text": "Importantly, all product offerings should lead with the company's marquee Disney product and brand."
+    }
+   ]
+  },
+  {
+   "id": "utility",
+   "family": "sector",
+   "label": "Utilities and energy",
+   "rx": "\\b(utility|utilities|PG&E|Pacific Gas|natural gas|oil and gas|\\bE&P\\b|energy transition)",
+   "say": "Utilities and energy companies are a long line in his history, from oil and gas names in 2002 to a California utility in 2020.",
+   "quotes": [
+    {
+     "letter": "L20200806",
+     "text": "During the quarter, we also initiated an equity position in Pacific Gas & Electric through a PIPE transaction."
+    },
+    {
+     "letter": "L20200806",
+     "text": "The largest component of this is the new Wildfire Fund, which provides all investor-owned utilities in California an insurance policy to address future catastrophic wildfire claims in a timely fashion."
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "family": "sector",
+   "label": "Health and drugs",
+   "rx": "\\b(drug|biotech|pharma|FDA|clinical trial|therapeutic|health ?care)s?\\b",
+   "say": "Drug developers and health companies appear from the 2005 to 2007 letters through to a biotech holding in 2022.",
+   "quotes": [
+    {
+     "letter": "L20211027",
+     "text": "This provides better tools and care to patients and gives United better visibility on patient health, which leads to better cost control via early intervention."
+    },
+    {
+     "letter": "L20221018",
+     "text": "First, Ventyx presented human data for their Tyk2 inhibitor, which demonstrated a superior potential drug profile versus Bristol Myer's drug (deucravacitinib)."
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "family": "sector",
+   "label": "Media and streaming",
+   "rx": "Disney|streaming|\\bDTC\\b|Yahoo",
+   "say": "Disney is the one company that runs through the letters, the board letters and the portfolio sections alike.",
+   "quotes": [
+    {
+     "letter": "L20200806",
+     "text": "Disney's dominant position in the global media landscape sets up the company to take a meaningful chunk of the growing DTC streaming market, shown by the early success of Disney+."
+    },
+    {
+     "letter": "B20220815",
+     "text": "We were particularly pleased to see the strength in DTC subscriber growth, the key driver of Disney's long-term transformation towards less volatile, ultimately higher margin cashflows with a greater return on invested capital."
+    },
+    {
+     "letter": "B20201007",
+     "text": "Before launching Disney+, management demonstrated laudable vision by rolling out a multi-billion-dollar investment plan that exchanged near-term earnings for long-term value creation, and the market rewarded the company for doing so."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "person",
+   "label": "Owning up to errors",
+   "rx": "\\b(mistake|mistakes|wrong|should have|lesson|humbling|regret|regrettably|misjudg)",
+   "say": "When the portfolio loses money, the letters say what went wrong and what he got wrong.",
+   "quotes": [
+    {
+     "letter": "L20200416",
+     "text": "Put simply, we got aerospace wrong and were not hedged adequately to protect against coronavirus-driven losses."
+    },
+    {
+     "letter": "L20221018",
+     "text": "These were both primarily errors in hedging, which we do not expect to repeat."
+    },
+    {
+     "letter": "L20211027",
+     "text": "A lesson from our prior engagements is that it is often most impactful to invest in companies where the opportunity for positive change is the greatest."
+    }
+   ]
+  },
+  {
+   "id": "voice",
+   "family": "person",
+   "label": "In the first person",
+   "rx": "\\bI (believe|think|recall|remember|am sure|have realized|hope)\\b",
+   "say": "Most of each letter says \"we\". Now and then he steps out and says \"I\".",
+   "quotes": [
+    {
+     "letter": "L20200806",
+     "text": "I believe the Second Quarter was one of many important inflection points over the past 25 years."
+    },
+    {
+     "letter": "L20250430",
+     "text": "I believe that Third Point's edge comes from our collaborative culture and ability to toggle between equities and credit depending on the market environment."
+    },
+    {
+     "letter": "B20201007",
+     "text": "While we all share a certain sadness and nostalgia for this eventuality, I am sure that people felt similar emotions about horse-drawn carriages when the automobile was first introduced."
+    }
+   ]
+  },
+  {
+   "id": "team",
+   "family": "person",
+   "label": "The team",
+   "rx": "our team|collaborat|culture|welcome him|welcome her|joined (Third Point|the (investment|data|consumer))",
+   "say": "From 2020 on, the investor letters report who joined the team, and later ones credit how the team works together.",
+   "quotes": [
+    {
+     "letter": "L20210506",
+     "text": "We are excited to welcome him to the team."
+    },
+    {
+     "letter": "L20250430",
+     "text": "I believe that Third Point's edge comes from our collaborative culture and ability to toggle between equities and credit depending on the market environment."
+    },
+    {
+     "letter": "L20231114",
+     "text": "Our equity team's consistent collaboration with our structured credit, corporate credit, and private credit groups provides us real time insights into the broad suite of solutions available to corporates to manage their balance sheets to create or preserve equity value."
+    }
+   ]
+  },
+  {
+   "id": "causes",
+   "family": "person",
+   "label": "Education and justice",
+   "rx": "educational opportunity|criminal justice|inequalit|inequit|healthcare systems",
+   "say": "In 2020 he writes about causes the firm supports, outside the portfolio.",
+   "quotes": [
+    {
+     "letter": "L20200416",
+     "text": "Let us hope that the result is an increase in compassion and a greater implementation of public-private partnerships to ameliorate inequality in our education, criminal justice, and healthcare systems."
+    },
+    {
+     "letter": "L20200806",
+     "text": "As we have for many years, we will fight for educational opportunity, work diligently to repair our broken criminal justice system, and encourage our employees to find ways to make meaningful differences in their communities."
+    },
+    {
+     "letter": "L20200806",
+     "text": "Events of this year have laid bare many inequities in our society."
+    }
+   ]
+  }
+ ]
+}

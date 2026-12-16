@@ -444,6 +444,22 @@
         "102 checked quotations"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "id": "loeb-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "loeb-letters.html",
+      "title": "What Daniel S. Loeb Kept Coming Back To",
+      "subtitle": "The ideas that recur across 61 letters, from 2000 to 2025",
+      "summary": "A hedge fund founder who writes to company boards and to his own investors. The letters ask what a company is worth, who is running it, and what would close the gap.",
+      "facts": [
+        "61 letters, 2000 to 2025",
+        "40 ideas",
+        "101 checked quotations"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }

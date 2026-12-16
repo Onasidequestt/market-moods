@@ -1,0 +1,214 @@
+{
+ "slug": "loeb-letters",
+ "person": "Daniel S. Loeb",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/loeb-letters",
+ "min": 1,
+ "skip": [],
+ "eras": [
+  [
+   "2000–04",
+   2000,
+   2005
+  ],
+  [
+   "2005–07",
+   2005,
+   2008
+  ],
+  [
+   "2011–18",
+   2011,
+   2019
+  ],
+  [
+   "2020–21",
+   2020,
+   2022
+  ],
+  [
+   "2022–23",
+   2022,
+   2024
+  ],
+  [
+   "2024–25",
+   2024,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the letters",
+ "title": "What Daniel S. Loeb kept coming back to",
+ "byline": "to Third Point investors and to company boards",
+ "hero": "Daniel S. Loeb founded Third Point in 1995. We read {N} of his letters, {first} to {last}: 22 quarterly letters to the firm's investors and 4 letters to company boards that Third Point itself published, plus 35 letters to boards that were filed with the SEC as exhibits to ownership filings. He signed every one except the first investor letter of 2020, which is signed \"Third Point LLC\". None is co-signed. This page shows the pattern. The letters are free to read, and they are better than any summary of them.",
+ "source_url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001040273&type=SC+13D",
+ "source_btn": "See Third Point's SEC filings",
+ "thesis": "He looks for companies whose share price is below what they are worth, then says in writing what the company should do about it.",
+ "lede": "Two kinds of letter, one set of questions: what is it worth, who is running it, and what would change the price. The board letters ask those questions of one company. The investor letters ask them of a whole portfolio.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all"
+  ],
+  [
+   "{n:value} of {N}",
+   "Letters that talk about value for shareholders"
+  ],
+  [
+   "{n:boardnew} of {N}",
+   "Letters that discuss who should sit on a board"
+  ],
+  [
+   "{n:structured} of {N}",
+   "Letters that cover structured credit, CLOs or mortgages"
+  ]
+ ],
+ "years": {
+  "title": "Two bursts of writing",
+  "explain": "Letters per year. Pick a year to see what he wrote, with a link to each letter.",
+  "take": "The board letters cluster in 2002 to 2007. The investor letters run from 2020."
+ },
+ "grid_note": "The board letters run from about 250 to about 4,500 words and the investor letters from about 1,200 to about 3,600, and the two kinds are not spread evenly across the years. Compare periods with that in mind.",
+ "vs": {
+  "title": "The company and the owner",
+  "explain": "Much of what he writes is a description of a company's habit, followed by what he asks for instead.",
+  "left": "What the company is doing",
+  "right": "What the letters say",
+  "rows": [
+   [
+    "Trades far below what the business is worth.",
+    "undervalued:0"
+   ],
+   [
+    "Holds two businesses together.",
+    "breakup:0"
+   ],
+   [
+    "Has a board that owners cannot easily reach.",
+    "governance:0"
+   ],
+   [
+    "Has cash and no clear plan for it.",
+    "buyback:0"
+   ]
+  ],
+  "take": "{q:value:0}"
+ },
+ "rules": {
+  "title": "Five things he asks for",
+  "items": [
+   [
+    "Cut costs",
+    "costs:0"
+   ],
+   [
+    "Return cash to owners",
+    "buyback:0"
+   ],
+   [
+    "Separate the businesses",
+    "breakup:0"
+   ],
+   [
+    "Change who sits on the board",
+    "boardnew:0"
+   ],
+   [
+    "Put the company up for sale",
+    "sale:1"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are investment letters and letters to boards, but a few lines are about him and the firm: errors he owns up to, the team, and causes outside the portfolio.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} letters.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "What a company is worth against its price",
+     "Who sits on the board and how it is run",
+     "Asking to meet and talk",
+     "Debt and balance sheets"
+    ]
+   },
+   {
+    "title": "Louder in some years",
+    "items": [
+     "Structured credit and CLOs in the 2020s letters",
+     "The pandemic, mostly in 2020 and 2021",
+     "AI as a portfolio theme from 2023",
+     "Hedges and exposure in the quarterly letters"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "From letters to one company's board, to quarterly letters to investors",
+     "From one position at a time to a portfolio that spans equities and credit"
+    ]
+   }
+  ],
+  "take": "In his words: {q:catalyst:0}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives. The quarterly letters were published on the website of Third Point Investors Limited, and the board letters were filed with the SEC.",
+  "buttons": [
+   [
+    "Third Point's filings at the SEC",
+    "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001040273&type=SC+13D"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} letters, {first}–{last}, about {wordsk},000 words. 22 are quarterly investor letters (April 2020 to July 2025), taken from the website of Third Point Investors Limited, the London-listed fund managed by Third Point. 4 are letters to the boards of Disney (two), Intel and Bath & Body Works that Third Point published on that site. 35 are letters to company boards attached to Third Point's SEC ownership filings between 2000 and 2018, read on SEC EDGAR."
+  ],
+  [
+   "Who signed them.",
+   "All letters are signed by Daniel S. Loeb except the First Quarter 2020 investor letter, signed \"Third Point LLC\". None is co-signed. The portfolio write-ups inside the quarterly letters appear under his signature; we cannot tell which sentences he drafted himself."
+  ],
+  [
+   "What was left out.",
+   "Press announcements about the letters, return tables, performance footnotes, legal notices, attached slides and analysis, and filings where the letter text was not attached. Only letters of at least 250 words were kept from the SEC filings. The letters before 2020 are only those that happened to be filed with the SEC, so 2008 to 2010, 2014 and 2016 to 2017 have none and the early record is partial. Earlier investor letters are not published openly."
+  ],
+  [
+   "The texts.",
+   "Third Point's own PDF files and the SEC's text files, converted to plain text by machine. No document needed OCR. The letter dates are the dates printed on the letters. One letter to a gas company is printed 25 April 2004 but was filed in April 2005, so it is dated 2005."
+  ]
+ ],
+ "affiliation": "Daniel S. Loeb or Third Point LLC",
+ "owner": "the letters are © Third Point LLC",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Daniel S. Loeb Kept Coming Back To",
+  "subtitle": "The ideas that recur across 61 letters, from 2000 to 2025",
+  "summary": "A hedge fund founder who writes to company boards and to his own investors. The letters ask what a company is worth, who is running it, and what would close the gap.",
+  "facts": [
+   "61 letters, 2000 to 2025",
+   "40 ideas",
+   "101 checked quotations"
+  ]
+ }
+}

@@ -1,0 +1,2810 @@
+{
+"families": [
+{
+"id": "owner",
+"label": "What an owner would do",
+"color": "--c-ride"
+},
+{
+"id": "board",
+"label": "Boards and management",
+"color": "--c-right"
+},
+{
+"id": "look",
+"label": "How he invests",
+"color": "--c-cut"
+},
+{
+"id": "credit",
+"label": "Credit and structure",
+"color": "--c-stk"
+},
+{
+"id": "world",
+"label": "The world outside",
+"color": "--c-world"
+},
+{
+"id": "sector",
+"label": "Where he looks",
+"color": "--c-old"
+},
+{
+"id": "person",
+"label": "The person in the letters",
+"color": "--c-feel"
+}
+],
+"eras": [
+{
+"label": "2000–04"
+},
+{
+"label": "2005–07"
+},
+{
+"label": "2011–18"
+},
+{
+"label": "2020–21"
+},
+{
+"label": "2022–23"
+},
+{
+"label": "2024–25"
+}
+],
+"min": 1,
+"letters": [
+{
+"id": "E20000908",
+"year": 2000,
+"title": "Letter to Agribrands International"
+},
+{
+"id": "E20020227",
+"year": 2002,
+"title": "Letter to Penn Virginia"
+},
+{
+"id": "E20020627",
+"year": 2002,
+"title": "Letter to Penn Virginia"
+},
+{
+"id": "E20021017",
+"year": 2002,
+"title": "Letter to Penn Virginia"
+},
+{
+"id": "E20021211",
+"year": 2002,
+"title": "Letter to Penn Virginia"
+},
+{
+"id": "E20030311",
+"year": 2003,
+"title": "Letter to Penn Virginia"
+},
+{
+"id": "E20040113",
+"year": 2004,
+"title": "Letter to Magellan Health Services"
+},
+{
+"id": "E20040527",
+"year": 2004,
+"title": "Letter to InterCept"
+},
+{
+"id": "E20040624",
+"year": 2004,
+"title": "Letter to InterCept"
+},
+{
+"id": "E20040920",
+"year": 2004,
+"title": "Letter to Salton"
+},
+{
+"id": "E20050214",
+"year": 2005,
+"title": "Letter to Star Gas Partners LP"
+},
+{
+"id": "E20050214b",
+"year": 2005,
+"title": "Letter to Salton"
+},
+{
+"id": "E20050425",
+"year": 2005,
+"title": "Letter to Western Gas Resources"
+},
+{
+"id": "E20050427",
+"year": 2005,
+"title": "Letter to Salton"
+},
+{
+"id": "E20050815",
+"year": 2005,
+"title": "Letter to Western Gas Resources"
+},
+{
+"id": "E20050930",
+"year": 2005,
+"title": "Letter to Ligand Pharmaceuticals"
+},
+{
+"id": "E20060421",
+"year": 2006,
+"title": "Letter to AEP Industries"
+},
+{
+"id": "E20061016",
+"year": 2006,
+"title": "Letter to Nabi Biopharmaceuticals"
+},
+{
+"id": "E20061201",
+"year": 2006,
+"title": "Letter to Pogo Producing"
+},
+{
+"id": "E20070202",
+"year": 2007,
+"title": "Letter to Flow International"
+},
+{
+"id": "E20070216",
+"year": 2007,
+"title": "Letter to Pogo Producing"
+},
+{
+"id": "E20070222",
+"year": 2007,
+"title": "Letter to Acorda Therapeutics"
+},
+{
+"id": "E20070305",
+"year": 2007,
+"title": "Letter to PDL BioPharma"
+},
+{
+"id": "E20070404",
+"year": 2007,
+"title": "Letter to Flow International"
+},
+{
+"id": "E20070411",
+"year": 2007,
+"title": "Letter to PDL BioPharma"
+},
+{
+"id": "E20070417",
+"year": 2007,
+"title": "Letter to PDL BioPharma"
+},
+{
+"id": "E20070423",
+"year": 2007,
+"title": "Letter to Flow International"
+},
+{
+"id": "E20070522",
+"year": 2007,
+"title": "Letter to PDL BioPharma"
+},
+{
+"id": "E20070531",
+"year": 2007,
+"title": "Letter to PDL BioPharma"
+},
+{
+"id": "E20070716",
+"year": 2007,
+"title": "Letter to PDL BioPharma"
+},
+{
+"id": "E20110908",
+"year": 2011,
+"title": "Letter to Yahoo"
+},
+{
+"id": "E20120314",
+"year": 2012,
+"title": "Letter to Yahoo"
+},
+{
+"id": "E20131002",
+"year": 2013,
+"title": "Letter to Sotheby's"
+},
+{
+"id": "E20150805",
+"year": 2015,
+"title": "Letter to Baxter International"
+},
+{
+"id": "E20180907",
+"year": 2018,
+"title": "Letter to Campbell Soup"
+},
+{
+"id": "L20200416",
+"year": 2020,
+"title": "First Quarter 2020 Investor Letter"
+},
+{
+"id": "L20200806",
+"year": 2020,
+"title": "Second Quarter 2020 Investor Letter"
+},
+{
+"id": "B20201007",
+"year": 2020,
+"title": "Letter to The Walt Disney Company"
+},
+{
+"id": "L20201015",
+"year": 2020,
+"title": "Third Quarter 2020 Investor Letter"
+},
+{
+"id": "B20201229",
+"year": 2020,
+"title": "Letter to Intel Corp"
+},
+{
+"id": "L20210210",
+"year": 2021,
+"title": "Fourth Quarter 2020 Investor Letter"
+},
+{
+"id": "L20210506",
+"year": 2021,
+"title": "First Quarter 2021 Investor Letter"
+},
+{
+"id": "L20210806",
+"year": 2021,
+"title": "Second Quarter 2021 Investor Letter"
+},
+{
+"id": "L20211027",
+"year": 2021,
+"title": "Third Quarter 2021 Investor Letter"
+},
+{
+"id": "L20220216",
+"year": 2022,
+"title": "Fourth Quarter 2021 Investor Letter"
+},
+{
+"id": "L20220506",
+"year": 2022,
+"title": "First Quarter 2022 Investor Letter"
+},
+{
+"id": "B20220815",
+"year": 2022,
+"title": "Letter to The Walt Disney Company"
+},
+{
+"id": "L20220817",
+"year": 2022,
+"title": "Second Quarter 2022 Investor Letter"
+},
+{
+"id": "L20221018",
+"year": 2022,
+"title": "Third Quarter 2022 Investor Letter"
+},
+{
+"id": "L20230208",
+"year": 2023,
+"title": "Fourth Quarter 2022 Investor Letter"
+},
+{
+"id": "B20230222",
+"year": 2023,
+"title": "Letter to the board of Bath & Body Works, Inc."
+},
+{
+"id": "L20230517",
+"year": 2023,
+"title": "First Quarter 2023 Investor Letter"
+},
+{
+"id": "L20230731",
+"year": 2023,
+"title": "Second Quarter 2023 Investor Letter"
+},
+{
+"id": "L20231114",
+"year": 2023,
+"title": "Third Quarter 2023 Investor Letter"
+},
+{
+"id": "L20240213",
+"year": 2024,
+"title": "Fourth Quarter 2023 Investor Letter"
+},
+{
+"id": "L20240430",
+"year": 2024,
+"title": "First Quarter 2024 Investor Letter"
+},
+{
+"id": "L20240823",
+"year": 2024,
+"title": "Second Quarter 2024 Investor Letter"
+},
+{
+"id": "L20241016",
+"year": 2024,
+"title": "Third Quarter 2024 Investor Letter"
+},
+{
+"id": "L20250204",
+"year": 2025,
+"title": "Fourth Quarter 2024 Investor Letter"
+},
+{
+"id": "L20250430",
+"year": 2025,
+"title": "First Quarter 2025 Investor Letter"
+},
+{
+"id": "L20250730",
+"year": 2025,
+"title": "Second Quarter 2025 Investor Letter"
+}
+],
+"years": [
+{
+"year": 2000,
+"memos": [
+{
+"id": "E20000908",
+"title": "Letter to Agribrands International",
+"date": "2000-09-08",
+"words": 1352,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914000000393/0000899140-00-000393.txt"
+}
+]
+},
+{
+"year": 2001,
+"memos": []
+},
+{
+"year": 2002,
+"memos": [
+{
+"id": "E20020227",
+"title": "Letter to Penn Virginia",
+"date": "2002-02-27",
+"words": 1731,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914002000174/0000899140-02-000174.txt"
+},
+{
+"id": "E20020627",
+"title": "Letter to Penn Virginia",
+"date": "2002-06-27",
+"words": 1117,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914002000447/0000899140-02-000447.txt"
+},
+{
+"id": "E20021017",
+"title": "Letter to Penn Virginia",
+"date": "2002-10-17",
+"words": 973,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914002000778/0000899140-02-000778.txt"
+},
+{
+"id": "E20021211",
+"title": "Letter to Penn Virginia",
+"date": "2002-12-11",
+"words": 1648,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914002000974/0000899140-02-000974.txt"
+}
+]
+},
+{
+"year": 2003,
+"memos": [
+{
+"id": "E20030311",
+"title": "Letter to Penn Virginia",
+"date": "2003-03-11",
+"words": 3182,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914003000256/0000899140-03-000256.txt"
+}
+]
+},
+{
+"year": 2004,
+"memos": [
+{
+"id": "E20040113",
+"title": "Letter to Magellan Health Services",
+"date": "2004-01-13",
+"words": 277,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914004000030/0000899140-04-000030.txt"
+},
+{
+"id": "E20040527",
+"title": "Letter to InterCept",
+"date": "2004-05-27",
+"words": 4544,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914004000756/0000899140-04-000756.txt"
+},
+{
+"id": "E20040624",
+"title": "Letter to InterCept",
+"date": "2004-06-24",
+"words": 326,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914004000886/0000899140-04-000886.txt"
+},
+{
+"id": "E20040920",
+"title": "Letter to Salton",
+"date": "2004-09-20",
+"words": 713,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914004001211/0000899140-04-001211.txt"
+}
+]
+},
+{
+"year": 2005,
+"memos": [
+{
+"id": "E20050214",
+"title": "Letter to Star Gas Partners LP",
+"date": "2005-02-14",
+"words": 2002,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914005000128/0000899140-05-000128.txt"
+},
+{
+"id": "E20050214b",
+"title": "Letter to Salton",
+"date": "2005-02-14",
+"words": 1065,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914005000130/0000899140-05-000130.txt"
+},
+{
+"id": "E20050425",
+"title": "Letter to Western Gas Resources",
+"date": "2005-04-25",
+"words": 1004,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914005000405/0000899140-05-000405.txt"
+},
+{
+"id": "E20050427",
+"title": "Letter to Salton",
+"date": "2005-04-27",
+"words": 449,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914005000411/0000899140-05-000411.txt"
+},
+{
+"id": "E20050815",
+"title": "Letter to Western Gas Resources",
+"date": "2005-08-15",
+"words": 515,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914005000798/0000899140-05-000798.txt"
+},
+{
+"id": "E20050930",
+"title": "Letter to Ligand Pharmaceuticals",
+"date": "2005-09-30",
+"words": 552,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914005000895/0000899140-05-000895.txt"
+}
+]
+},
+{
+"year": 2006,
+"memos": [
+{
+"id": "E20060421",
+"title": "Letter to AEP Industries",
+"date": "2006-04-21",
+"words": 452,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914006000583/0000899140-06-000583.txt"
+},
+{
+"id": "E20061016",
+"title": "Letter to Nabi Biopharmaceuticals",
+"date": "2006-10-16",
+"words": 665,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914006001391/0000899140-06-001391.txt"
+},
+{
+"id": "E20061201",
+"title": "Letter to Pogo Producing",
+"date": "2006-12-01",
+"words": 725,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914006001686/0000899140-06-001686.txt"
+}
+]
+},
+{
+"year": 2007,
+"memos": [
+{
+"id": "E20070202",
+"title": "Letter to Flow International",
+"date": "2007-02-02",
+"words": 256,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914007000121/0000899140-07-000121.txt"
+},
+{
+"id": "E20070216",
+"title": "Letter to Pogo Producing",
+"date": "2007-02-16",
+"words": 383,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914007000384/0000899140-07-000384.txt"
+},
+{
+"id": "E20070222",
+"title": "Letter to Acorda Therapeutics",
+"date": "2007-02-22",
+"words": 362,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914007000438/0000899140-07-000438.txt"
+},
+{
+"id": "E20070305",
+"title": "Letter to PDL BioPharma",
+"date": "2007-03-05",
+"words": 1277,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914007000527/0000899140-07-000527.txt"
+},
+{
+"id": "E20070404",
+"title": "Letter to Flow International",
+"date": "2007-04-04",
+"words": 826,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914007000784/0000899140-07-000784.txt"
+},
+{
+"id": "E20070411",
+"title": "Letter to PDL BioPharma",
+"date": "2007-04-11",
+"words": 2676,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000119312507078826/0001193125-07-078826.txt"
+},
+{
+"id": "E20070417",
+"title": "Letter to PDL BioPharma",
+"date": "2007-04-17",
+"words": 1544,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914007000825/0000899140-07-000825.txt"
+},
+{
+"id": "E20070423",
+"title": "Letter to Flow International",
+"date": "2007-04-23",
+"words": 391,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914007000847/0000899140-07-000847.txt"
+},
+{
+"id": "E20070522",
+"title": "Letter to PDL BioPharma",
+"date": "2007-05-22",
+"words": 1994,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914007001037/0000899140-07-001037.txt"
+},
+{
+"id": "E20070531",
+"title": "Letter to PDL BioPharma",
+"date": "2007-05-31",
+"words": 642,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914007001100/0000899140-07-001100.txt"
+},
+{
+"id": "E20070716",
+"title": "Letter to PDL BioPharma",
+"date": "2007-07-16",
+"words": 3206,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914007001301/0000899140-07-001301.txt"
+}
+]
+},
+{
+"year": 2008,
+"memos": []
+},
+{
+"year": 2009,
+"memos": []
+},
+{
+"year": 2010,
+"memos": []
+},
+{
+"year": 2011,
+"memos": [
+{
+"id": "E20110908",
+"title": "Letter to Yahoo",
+"date": "2011-09-08",
+"words": 1593,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914011000474/0000899140-11-000474.txt"
+}
+]
+},
+{
+"year": 2012,
+"memos": [
+{
+"id": "E20120314",
+"title": "Letter to Yahoo",
+"date": "2012-03-14",
+"words": 698,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000089914012000197/0000899140-12-000197.txt"
+}
+]
+},
+{
+"year": 2013,
+"memos": [
+{
+"id": "E20131002",
+"title": "Letter to Sotheby's",
+"date": "2013-10-02",
+"words": 1650,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000119312513388165/0001193125-13-388165.txt"
+}
+]
+},
+{
+"year": 2014,
+"memos": []
+},
+{
+"year": 2015,
+"memos": [
+{
+"id": "E20150805",
+"title": "Letter to Baxter International",
+"date": "2015-08-05",
+"words": 381,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000119312515278325/0001193125-15-278325.txt"
+}
+]
+},
+{
+"year": 2016,
+"memos": []
+},
+{
+"year": 2017,
+"memos": []
+},
+{
+"year": 2018,
+"memos": [
+{
+"id": "E20180907",
+"title": "Letter to Campbell Soup",
+"date": "2018-09-07",
+"words": 938,
+"src": "https://www.sec.gov/Archives/edgar/data/1040273/000119312518269301/0001193125-18-269301.txt"
+}
+]
+},
+{
+"year": 2019,
+"memos": []
+},
+{
+"year": 2020,
+"memos": [
+{
+"id": "L20200416",
+"title": "First Quarter 2020 Investor Letter",
+"date": "2020-04-16",
+"words": 4115,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/9e9eb6dbad/third-point-q1-2020-investor-letter-tpoi-1.pdf"
+},
+{
+"id": "L20200806",
+"title": "Second Quarter 2020 Investor Letter",
+"date": "2020-08-06",
+"words": 3745,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/4b1573696f/third-point-q2-2020-investor-letter-tpoi.pdf"
+},
+{
+"id": "B20201007",
+"title": "Letter to The Walt Disney Company",
+"date": "2020-10-07",
+"words": 1575,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/be59df6502/third-point-letter-to-disney-october-2020-tpou.pdf"
+},
+{
+"id": "L20201015",
+"title": "Third Quarter 2020 Investor Letter",
+"date": "2020-10-15",
+"words": 3269,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/d9fcfd4dd1/third-point-q3-2020-investor-letter-tpoi.pdf"
+},
+{
+"id": "B20201229",
+"title": "Letter to Intel Corp",
+"date": "2020-12-29",
+"words": 955,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/8a9b8ea40d/third-point-letter-to-intel-december-2020-tpou.pdf"
+}
+]
+},
+{
+"year": 2021,
+"memos": [
+{
+"id": "L20210210",
+"title": "Fourth Quarter 2020 Investor Letter",
+"date": "2021-02-10",
+"words": 3003,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/660b39934a/third-point-q4-2020-investor-letter-tpoi.pdf"
+},
+{
+"id": "L20210506",
+"title": "First Quarter 2021 Investor Letter",
+"date": "2021-05-06",
+"words": 2943,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/532e88d45d/third-point-q1-2021-investor-letter-tpil.pdf"
+},
+{
+"id": "L20210806",
+"title": "Second Quarter 2021 Investor Letter",
+"date": "2021-08-06",
+"words": 3045,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/575242c2b5/third-point-q2-2021-investor-letter-tpil.pdf"
+},
+{
+"id": "L20211027",
+"title": "Third Quarter 2021 Investor Letter",
+"date": "2021-10-27",
+"words": 2726,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/33cbc7ad16/third-point-q3-2021-investor-letter-tpil.pdf"
+}
+]
+},
+{
+"year": 2022,
+"memos": [
+{
+"id": "L20220216",
+"title": "Fourth Quarter 2021 Investor Letter",
+"date": "2022-02-16",
+"words": 2123,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/99d27b9a38/third-point-q4-2021-investor-letter-tpil.pdf"
+},
+{
+"id": "L20220506",
+"title": "First Quarter 2022 Investor Letter",
+"date": "2022-05-06",
+"words": 2568,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/8ea19ec4d9/third-point-q1-2022-investor-letter-tpil.pdf"
+},
+{
+"id": "B20220815",
+"title": "Letter to The Walt Disney Company",
+"date": "2022-08-15",
+"words": 985,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/2f8c72a37f/third-point-letter-to-disney-august-15-2022-tpou.pdf"
+},
+{
+"id": "L20220817",
+"title": "Second Quarter 2022 Investor Letter",
+"date": "2022-08-17",
+"words": 1964,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/af4405b946/third-point-q2-2022-investor-letter-tpil.pdf"
+},
+{
+"id": "L20221018",
+"title": "Third Quarter 2022 Investor Letter",
+"date": "2022-10-18",
+"words": 3367,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/3fb7be66ae/third-point-q3-2022-investor-letter-tpil.pdf"
+}
+]
+},
+{
+"year": 2023,
+"memos": [
+{
+"id": "L20230208",
+"title": "Fourth Quarter 2022 Investor Letter",
+"date": "2023-02-08",
+"words": 2484,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/c179ba3ef3/third-point-q4-2022-investor-letter-tpil.pdf"
+},
+{
+"id": "B20230222",
+"title": "Letter to the board of Bath & Body Works, Inc.",
+"date": "2023-02-22",
+"words": 1499,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/a97a84299f/letter-to-bbwi-february-22.pdf"
+},
+{
+"id": "L20230517",
+"title": "First Quarter 2023 Investor Letter",
+"date": "2023-05-17",
+"words": 2309,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/a4928be28f/third-point-q1-2023-investor-letter-tpil.pdf"
+},
+{
+"id": "L20230731",
+"title": "Second Quarter 2023 Investor Letter",
+"date": "2023-07-31",
+"words": 3382,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/44aad2e051/third-point-q2-2023-investor-letter-tpil.pdf"
+},
+{
+"id": "L20231114",
+"title": "Third Quarter 2023 Investor Letter",
+"date": "2023-11-14",
+"words": 1153,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/abc7dbdc05/third-point-q3-2023-investor-letter-tpil.pdf"
+}
+]
+},
+{
+"year": 2024,
+"memos": [
+{
+"id": "L20240213",
+"title": "Fourth Quarter 2023 Investor Letter",
+"date": "2024-02-13",
+"words": 2325,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/4c01ad22d8/fourth-quarter-2023-investor-letter-tpil.pdf"
+},
+{
+"id": "L20240430",
+"title": "First Quarter 2024 Investor Letter",
+"date": "2024-04-30",
+"words": 3080,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/785ef96e1a/third-point-q1-2024-investor-letter_tpil.pdf"
+},
+{
+"id": "L20240823",
+"title": "Second Quarter 2024 Investor Letter",
+"date": "2024-08-23",
+"words": 3562,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/dfadb3684e/third-point-q2-2024-investor-letter_tpil.pdf"
+},
+{
+"id": "L20241016",
+"title": "Third Quarter 2024 Investor Letter",
+"date": "2024-10-16",
+"words": 3045,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/d92bc7bb1e/third-point-q3-2024-investor-letter_tpil.pdf"
+}
+]
+},
+{
+"year": 2025,
+"memos": [
+{
+"id": "L20250204",
+"title": "Fourth Quarter 2024 Investor Letter",
+"date": "2025-02-04",
+"words": 3600,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/bc70b1b6dc/third-point-q4-2024-investor-letter_tpil.pdf"
+},
+{
+"id": "L20250430",
+"title": "First Quarter 2025 Investor Letter",
+"date": "2025-04-30",
+"words": 2401,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/bd64805fc1/third-point-q1-2025-investor-letter_tpil.pdf"
+},
+{
+"id": "L20250730",
+"title": "Second Quarter 2025 Investor Letter",
+"date": "2025-07-30",
+"words": 2827,
+"src": "https://assets.thirdpointlimited.com/f/166217/x/aa404bcfeb/third-point-q2-2025-investor-letter_tpil.pdf"
+}
+]
+}
+],
+"totals": {
+"letters": 61,
+"words": 110159,
+"first": 2000,
+"last": 2025
+},
+"themes": [
+{
+"id": "value",
+"family": "owner",
+"label": "Value for shareholders",
+"say": "The test he applies to a company is what it is worth to the people who own it, and whether the people running it act on that.",
+"quotes": [
+{
+"letter": "B20201007",
+"text": "We do, however, believe it is an important aspect of our free enterprise system for management and boards of directors to listen to investors' perceptions of a company's long-term prospects and opportunities to enhance shareholder value."
+},
+{
+"letter": "E20020227",
+"text": "We believe that the reason for the discount is that shareholders lack confidence that management has set forth a clear path to value creation."
+}
+],
+"n": 35,
+"mentions": 72,
+"bits": "1111110101101011000000101010110011110100101101110110100111010",
+"era": [
+[
+8,
+10
+],
+[
+9,
+20
+],
+[
+3,
+5
+],
+[
+5,
+9
+],
+[
+6,
+10
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "dialogue",
+"family": "board",
+"label": "Asking to talk",
+"say": "Even the sharpest letters tend to end with an offer to meet and work together.",
+"quotes": [
+{
+"letter": "B20201007",
+"text": "We look forward to continuing a constructive dialogue."
+},
+{
+"letter": "B20201229",
+"text": "We look forward to discussing this with you soon."
+},
+{
+"letter": "E20020627",
+"text": "We look forward to working with the Company to build value for all shareholders."
+},
+{
+"letter": "B20230222",
+"text": "Given the many tasks confronting the Company, we had hoped that there would be a willingness to engage in constructive, transparent collaboration."
+}
+],
+"n": 33,
+"mentions": 73,
+"bits": "0011000100001001000000101101001111011111111101101111111000110",
+"era": [
+[
+3,
+10
+],
+[
+6,
+20
+],
+[
+4,
+5
+],
+[
+9,
+9
+],
+[
+8,
+10
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "consumer",
+"family": "sector",
+"label": "Consumer brands and retail",
+"say": "Consumer companies come up as both investments and engagements, often with a view on the brand and the store.",
+"quotes": [
+{
+"letter": "B20201007",
+"text": "Importantly, all product offerings should lead with the company's marquee Disney product and brand."
+}
+],
+"n": 32,
+"mentions": 163,
+"bits": "0000100000101100000000000000001010111110111111111111111111111",
+"era": [
+[
+1,
+10
+],
+[
+3,
+20
+],
+[
+3,
+5
+],
+[
+8,
+9
+],
+[
+10,
+10
+],
+[
+7,
+7
+]
+]
+},
+{
+"id": "leverage",
+"family": "credit",
+"label": "Debt and balance sheets",
+"say": "How much a company owes, and whether it can refinance, is a test he applies to companies and to markets.",
+"quotes": [
+{
+"letter": "E20040920",
+"text": "Accordingly, we believe the Company has ample options to refinance its 10.75% bond maturity due December 15, 2005."
+},
+{
+"letter": "E20180907",
+"text": "Years of poorly conceived and executed acquisitions have over-levered the balance sheet, providing a limited range of options to remedy the problems Campbell confronts today."
+}
+],
+"n": 31,
+"mentions": 89,
+"bits": "0000001001101100100000000000000000111011111111111101111111111",
+"era": [
+[
+2,
+10
+],
+[
+4,
+20
+],
+[
+1,
+5
+],
+[
+8,
+9
+],
+[
+9,
+10
+],
+[
+7,
+7
+]
+]
+},
+{
+"id": "restructure",
+"family": "credit",
+"label": "Restructurings",
+"say": "He has bought the debt of companies in or near bankruptcy and then helped shape how they came out.",
+"quotes": [
+{
+"letter": "L20200806",
+"text": "We believed PG&E's core business remained in a strong position reflecting a classic \"good business/bad capital structure\" restructuring and made it the firm's largest distressed position."
+},
+{
+"letter": "L20210506",
+"text": "Our bondholder group is helping the company to complete an innovative restructuring solution which will help satisfy its Opioid-related liabilities and shift its focus to the rest of its portfolio of non-pain drugs."
+}
+],
+"n": 29,
+"mentions": 84,
+"bits": "1000011101110100010000010100000110011010111001001100011011111",
+"era": [
+[
+5,
+10
+],
+[
+6,
+20
+],
+[
+2,
+5
+],
+[
+6,
+9
+],
+[
+4,
+10
+],
+[
+6,
+7
+]
+]
+},
+{
+"id": "private",
+"family": "credit",
+"label": "Private companies and venture",
+"say": "The letters follow a smaller book of private technology holdings and the exits from it.",
+"quotes": [
+{
+"letter": "L20201015",
+"text": "TPV-Tech1 has made 34 tech investments since 2000, with 11 exited via profitable M&A/IPO and 12 still active in the current portfolio."
+},
+{
+"letter": "L20200416",
+"text": "Having had several favorable monetization events that reduced our private company exposure to below 10% of total assets, we were optimistic about several sales or other liquidity exits in 2020-2021."
+}
+],
+"n": 27,
+"mentions": 109,
+"bits": "0101010100000000100000000001100000111010111111011100101111110",
+"era": [
+[
+4,
+10
+],
+[
+3,
+20
+],
+[
+1,
+5
+],
+[
+7,
+9
+],
+[
+6,
+10
+],
+[
+6,
+7
+]
+]
+},
+{
+"id": "utility",
+"family": "sector",
+"label": "Utilities and energy",
+"say": "Utilities and energy companies are a long line in his history, from oil and gas names in 2002 to a California utility in 2020.",
+"quotes": [
+{
+"letter": "L20200806",
+"text": "During the quarter, we also initiated an equity position in Pacific Gas & Electric through a PIPE transaction."
+},
+{
+"letter": "L20200806",
+"text": "The largest component of this is the new Wildfire Fund, which provides all investor-owned utilities in California an insurance policy to address future catastrophic wildfire claims in a timely fashion."
+}
+],
+"n": 25,
+"mentions": 129,
+"bits": "0111110000000010000000000000000000011010111111001100111111101",
+"era": [
+[
+5,
+10
+],
+[
+1,
+20
+],
+[
+0,
+5
+],
+[
+7,
+9
+],
+[
+6,
+10
+],
+[
+6,
+7
+]
+]
+},
+{
+"id": "flex",
+"family": "look",
+"label": "Staying flexible",
+"say": "He values being able to act when others are forced to sell, and says how the portfolio was set up for that.",
+"quotes": [
+{
+"letter": "L20200416",
+"text": "These modest losses point to the benefit of not using credit lines and margin to acquire structured credit, which both mitigated our downside and enabled us to act decisively when forced selling occurred."
+},
+{
+"letter": "L20200416",
+"text": "Being positioned with flexibility, liquidity, and a broad toolkit should once again serve us well in a tumultuous period."
+},
+{
+"letter": "L20241016",
+"text": "At this point, our gross exposures are low, we have modest nets, are well positioned in our current portfolio, and can deploy fresh capital as opportunities arise."
+}
+],
+"n": 24,
+"mentions": 54,
+"bits": "0000010001000000100000000000000000011011111011111001111011111",
+"era": [
+[
+2,
+10
+],
+[
+1,
+20
+],
+[
+0,
+5
+],
+[
+7,
+9
+],
+[
+8,
+10
+],
+[
+6,
+7
+]
+]
+},
+{
+"id": "corpcredit",
+"family": "credit",
+"label": "Corporate bonds and loans",
+"say": "From 2020 on, much of each letter covers corporate debt: where spreads are, what he bought and what he avoided.",
+"quotes": [
+{
+"letter": "L20200416",
+"text": "We invested $2.2 billion in structured and corporate credit securities in mid-March, essentially doubling exposure."
+},
+{
+"letter": "L20200416",
+"text": "A short window - roughly a week - opened to buy high grade corporate credit at the widest spreads since the GFC in 2009."
+},
+{
+"letter": "L20200416",
+"text": "We took corporate credit exposures from 9% to 20%, primarily in investment grade securities, which have outperformed high yield securities coming off the bottom."
+}
+],
+"n": 24,
+"mentions": 208,
+"bits": "0000001101110000000000000000000000011010111010011101111011111",
+"era": [
+[
+3,
+10
+],
+[
+2,
+20
+],
+[
+0,
+5
+],
+[
+6,
+9
+],
+[
+7,
+10
+],
+[
+6,
+7
+]
+]
+},
+{
+"id": "sale",
+"family": "owner",
+"label": "Selling the company",
+"say": "In several letters the proposal is that the company be put up for sale, with an investment bank hired to run the process.",
+"quotes": [
+{
+"letter": "E20021017",
+"text": "Accordingly, we encourage the Company to retain an investment banker to explore options to maximize shareholder value, including the possible sale of the Company."
+},
+{
+"letter": "E20070202",
+"text": "Accordingly, we urge the Board to halt the search for a new Chief Executive Officer and immediately retain an investment bank to offer the Company for sale."
+},
+{
+"letter": "E20070222",
+"text": "Accordingly, we believe that the Board of Directors should immediately retain an investment bank and undergo a process to sell the Company in its entirety, and forego the recently announced plan to partner Fampridine SR only in Europe."
+}
+],
+"n": 23,
+"mentions": 42,
+"bits": "1111000110001000101111111101111000100011000000000000000000000",
+"era": [
+[
+6,
+10
+],
+[
+13,
+20
+],
+[
+2,
+5
+],
+[
+2,
+9
+],
+[
+0,
+10
+],
+[
+0,
+7
+]
+]
+},
+{
+"id": "governance",
+"family": "board",
+"label": "Governance and oversight",
+"say": "He treats how a board is run as part of the investment case, and lists what he sees as gaps.",
+"quotes": [
+{
+"letter": "B20230222",
+"text": "It seems as if this Board is operating in triage mode rather than via best corporate governance practices."
+},
+{
+"letter": "B20230222",
+"text": "We believe it is imperative that a shareholder representative is added to provide necessary oversight and have been clear with the Company that failure to do so would leave us no alternative but to pursue a proxy contest."
+}
+],
+"n": 23,
+"mentions": 65,
+"bits": "0011110100110001010000111001001111111000000100000010100000000",
+"era": [
+[
+5,
+10
+],
+[
+8,
+20
+],
+[
+5,
+5
+],
+[
+3,
+9
+],
+[
+2,
+10
+],
+[
+0,
+7
+]
+]
+},
+{
+"id": "rates",
+"family": "world",
+"label": "Interest rates and the Fed",
+"say": "Rates matter because they set the price of every asset, and the letters track what the central bank is expected to do.",
+"quotes": [
+{
+"letter": "L20210210",
+"text": "Consensus is strong that it will remain subdued given the high slack in the labor market but, if this is incorrect, the Fed will hike rates more quickly, shocking markets and challenging the recovery."
+},
+{
+"letter": "L20210806",
+"text": "At its June meeting, the Fed tried to assuage market concerns that it will let policy remain too loose for too long, but we expect anxiety about inflation and interest rates will persist."
+}
+],
+"n": 23,
+"mentions": 83,
+"bits": "0000000001000000000000000000000000011010111111011101111111111",
+"era": [
+[
+1,
+10
+],
+[
+0,
+20
+],
+[
+0,
+5
+],
+[
+7,
+9
+],
+[
+8,
+10
+],
+[
+7,
+7
+]
+]
+},
+{
+"id": "hedges",
+"family": "look",
+"label": "Hedges and exposure",
+"say": "The letters report how much of the portfolio is long, how much is short and what is hedged, and say when that changed.",
+"quotes": [
+{
+"letter": "L20200416",
+"text": "With this positioning as our baseline, we reduced equity exposures by ~15% shortly after the sell-off began, primarily by adding hedges, to re-allocate capital to fresh credit situations we saw as asymmetric from a risk/reward perspective."
+},
+{
+"letter": "L20210210",
+"text": "The first is that we have always felt more comfortable with higher net and lower gross exposure."
+},
+{
+"letter": "L20220817",
+"text": "Considering this environment, we de-levered the Ultra funds, and reduced net and gross exposure while increasing our single name shorts and hedges."
+}
+],
+"n": 22,
+"mentions": 72,
+"bits": "0000000010000010000000000000000000011010111011011101111011111",
+"era": [
+[
+1,
+10
+],
+[
+1,
+20
+],
+[
+0,
+5
+],
+[
+6,
+9
+],
+[
+8,
+10
+],
+[
+6,
+7
+]
+]
+},
+{
+"id": "undervalued",
+"family": "owner",
+"label": "A price below worth",
+"say": "Many letters argue that a share price sits well below what the business is worth, and show the arithmetic.",
+"quotes": [
+{
+"letter": "E20020227",
+"text": "Rather, we believe that Penn Virginia is asset rich and trades significantly below its intrinsic value."
+},
+{
+"letter": "E20020227",
+"text": "The next step is to deploy the company's free cash flow in a way that immediately reduces the value gap between the company's share price and its intrinsic value."
+},
+{
+"letter": "L20221018",
+"text": "At the current price, Disney is trading for little more than the stand-alone value of its Parks business and a mere 15x '24 \"street\" consensus."
+},
+{
+"letter": "L20220506",
+"text": "At current prices, the Company trades at under 12x 2022 consensus earnings compared to the utility index average of 21x and below its closest California peer, Edison International, at 15x."
+}
+],
+"n": 21,
+"mentions": 43,
+"bits": "0111010001001010000000101000001000011010100111001100100100000",
+"era": [
+[
+5,
+10
+],
+[
+4,
+20
+],
+[
+1,
+5
+],
+[
+5,
+9
+],
+[
+5,
+10
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "proxy",
+"family": "board",
+"label": "The vote as a last step",
+"say": "When talks fail, the letters say a vote of shareholders is the next step, and say so in plain terms.",
+"quotes": [
+{
+"letter": "E20021017",
+"text": "Accordingly, we are currently studying the feasibility of waging a proxy contest to replace the Board with members who are more in tune with their shareholders desire to maximize value."
+},
+{
+"letter": "B20230222",
+"text": "We believe it is imperative that a shareholder representative is added to provide necessary oversight and have been clear with the Company that failure to do so would leave us no alternative but to pursue a proxy contest."
+}
+],
+"n": 21,
+"mentions": 57,
+"bits": "0011110110001001011010110000101101100001000000000011000000000",
+"era": [
+[
+6,
+10
+],
+[
+8,
+20
+],
+[
+4,
+5
+],
+[
+1,
+9
+],
+[
+2,
+10
+],
+[
+0,
+7
+]
+]
+},
+{
+"id": "structured",
+"family": "credit",
+"label": "Structured credit and CLOs",
+"say": "A large and growing share of the letters is about packaged loans: mortgages, consumer loans and CLOs.",
+"quotes": [
+{
+"letter": "L20200416",
+"text": "Our structured credit portfolio defended relatively well, falling less than 5% during the month amidst a violent sell off in March that drove some RMBS prices to 2010 levels."
+},
+{
+"letter": "L20230731",
+"text": "Across the credit markets, corporate credit is approximately 30% of the outstanding market, private credit is now 15% and structured credit is 55%."
+},
+{
+"letter": "L20200416",
+"text": "We focused our efforts in March on opportunities in RMBS and consumer ABS because, unlike in previous market cycles, the US consumer entered this crisis with far less leveraged household balance sheets and more equity in their homes."
+}
+],
+"n": 21,
+"mentions": 292,
+"bits": "0001000000000000000000000000000000011010111110011101111011111",
+"era": [
+[
+1,
+10
+],
+[
+0,
+20
+],
+[
+0,
+5
+],
+[
+7,
+9
+],
+[
+7,
+10
+],
+[
+6,
+7
+]
+]
+},
+{
+"id": "tech",
+"family": "sector",
+"label": "Technology",
+"say": "Software, chips and the internet are where several of the longest letters spend their time.",
+"quotes": [
+{
+"letter": "B20201229",
+"text": "This lag in advanced semiconductor manufacturing is a vulnerability that must be corrected."
+},
+{
+"letter": "B20201007",
+"text": "As shown in the software industry, we also expect this subscription revenue stream will be capitalized at much higher multiples than a transactional one."
+}
+],
+"n": 21,
+"mentions": 125,
+"bits": "0000000000000000000000000000000000011111111111111001100111011",
+"era": [
+[
+0,
+10
+],
+[
+0,
+20
+],
+[
+0,
+5
+],
+[
+9,
+9
+],
+[
+7,
+10
+],
+[
+5,
+7
+]
+]
+},
+{
+"id": "team",
+"family": "person",
+"label": "The team",
+"say": "From 2020 on, the investor letters report who joined the team, and later ones credit how the team works together.",
+"quotes": [
+{
+"letter": "L20210506",
+"text": "We are excited to welcome him to the team."
+},
+{
+"letter": "L20250430",
+"text": "I believe that Third Point's edge comes from our collaborative culture and ability to toggle between equities and credit depending on the market environment."
+},
+{
+"letter": "L20231114",
+"text": "Our equity team's consistent collaboration with our structured credit, corporate credit, and private credit groups provides us real time insights into the broad suite of solutions available to corporates to manage their balance sheets to create or preserve equity value."
+}
+],
+"n": 21,
+"mentions": 47,
+"bits": "0000000000010000000000000000001010111010011101001111011001111",
+"era": [
+[
+0,
+10
+],
+[
+1,
+20
+],
+[
+3,
+5
+],
+[
+6,
+9
+],
+[
+6,
+10
+],
+[
+5,
+7
+]
+]
+},
+{
+"id": "boardnew",
+"family": "board",
+"label": "Who sits on the board",
+"say": "He wants directors who own shares, know the business and answer to shareholders, and he names the skills he thinks a board lacks.",
+"quotes": [
+{
+"letter": "E20110908",
+"text": "As the Company sets out to recruit a new CEO and evaluate strategic alternatives, we are adamant that reconstituting the Board is crucial to provide any serious CEO candidate or strategic counterparty with a stable and responsive governance structure."
+},
+{
+"letter": "B20230222",
+"text": "We believe it is imperative that a shareholder representative is added to provide necessary oversight and have been clear with the Company that failure to do so would leave us no alternative but to pursue a proxy contest."
+},
+{
+"letter": "B20230222",
+"text": "We believe that our slate will bring a breadth of talent to support long-term growth and sustained share price appreciation at Bath & Body Works."
+}
+],
+"n": 20,
+"mentions": 33,
+"bits": "0000000101000000001010011101101111100010000000100110000100010",
+"era": [
+[
+2,
+10
+],
+[
+7,
+20
+],
+[
+5,
+5
+],
+[
+1,
+9
+],
+[
+3,
+10
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "breakup",
+"family": "owner",
+"label": "Splits and spin-offs",
+"say": "He often argues that two businesses are worth more apart than together, and says how the split should be done.",
+"quotes": [
+{
+"letter": "B20201229",
+"text": "Considering these and other challenges, we suggest the Board retain a reputable investment advisor to evaluate strategic alternatives, including whether Intel should remain an integrated device manufacturer and the potential divestment of certain failed acquisitions."
+},
+{
+"letter": "L20200806",
+"text": "We believe that this transaction is an important step towards full separation of Jackson and Pru Asia."
+},
+{
+"letter": "L20210506",
+"text": "We purchased Dell bonds based on the view that it was an improving credit unfairly suffering from uncertainty surrounding the possible separation of the VMware business."
+}
+],
+"n": 19,
+"mentions": 32,
+"bits": "1100000100001000000000000000000001011011011101101101100000100",
+"era": [
+[
+3,
+10
+],
+[
+1,
+20
+],
+[
+1,
+5
+],
+[
+7,
+9
+],
+[
+6,
+10
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "eventdriven",
+"family": "look",
+"label": "Event-driven investing",
+"say": "The firm describes its roots as event-driven, and the letters keep returning to deals, restructurings and corporate actions.",
+"quotes": [
+{
+"letter": "L20200416",
+"text": "This is not the first time we have found ourselves a bit offsides when markets suddenly implode but we have always moved quickly to find the path out, typically through credit and other event driven strategies, a blueprint we are seeing emerge again."
+},
+{
+"letter": "L20201015",
+"text": "During the quarter, we augmented our event-driven approach with a greater focus on quality businesses with robust end markets, sustainable growth, technological edge, impenetrable market positions, strong cultures, and opportunities to reinvest capital at high rates of return."
+}
+],
+"n": 19,
+"mentions": 64,
+"bits": "0000000000000000000000000000000000111010111110001101101011111",
+"era": [
+[
+0,
+10
+],
+[
+0,
+20
+],
+[
+1,
+5
+],
+[
+7,
+9
+],
+[
+5,
+10
+],
+[
+6,
+7
+]
+]
+},
+{
+"id": "health",
+"family": "sector",
+"label": "Health and drugs",
+"say": "Drug developers and health companies appear from the 2005 to 2007 letters through to a biotech holding in 2022.",
+"quotes": [
+{
+"letter": "L20211027",
+"text": "This provides better tools and care to patients and gives United better visibility on patient health, which leads to better cost control via early intervention."
+},
+{
+"letter": "L20221018",
+"text": "First, Ventyx presented human data for their Tyk2 inhibitor, which demonstrated a superior potential drug profile versus Bristol Myer's drug (deucravacitinib)."
+}
+],
+"n": 19,
+"mentions": 68,
+"bits": "0000000100000000000001101100110000010010010111001001111010000",
+"era": [
+[
+1,
+10
+],
+[
+6,
+20
+],
+[
+0,
+5
+],
+[
+4,
+9
+],
+[
+6,
+10
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "buyback",
+"family": "owner",
+"label": "Share buybacks",
+"say": "Buying back shares is a tool he asks companies to use when the price is low, and a plan he checks for discipline.",
+"quotes": [
+{
+"letter": "B20220815",
+"text": "We urge the Company to preserve this policy and use free cash flow to pay down debt, repurchase shares, or organically reinvest in the business."
+},
+{
+"letter": "B20230222",
+"text": "The Company and its shareholders would have been better served if the Board had been more disciplined in its approach to repurchasing shares and instead allocated some of that \"wasted\" capital to needed business reinvestments."
+},
+{
+"letter": "E20020227",
+"text": "Use the cash flow freed up by steps 1, 2 and possibly 3 above to repurchase the Company undervalued stock in the open market."
+},
+{
+"letter": "L20230208",
+"text": "We are looking for companies making significant share repurchases, planning to unlock value via a spin-off, or improving a muddied narrative after being born out of bankruptcy."
+}
+],
+"n": 18,
+"mentions": 48,
+"bits": "1111010000101010100000000000001000010000000011100110000010001",
+"era": [
+[
+5,
+10
+],
+[
+4,
+20
+],
+[
+1,
+5
+],
+[
+1,
+9
+],
+[
+5,
+10
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "pandemic",
+"family": "world",
+"label": "The pandemic",
+"say": "The letters from 2020 on keep returning to the pandemic: the losses, the shutdown and the recovery.",
+"quotes": [
+{
+"letter": "L20200416",
+"text": "The COVID-19 pandemic is the worst global crisis we have faced, and the destructive impact is staggering both in terms of the loss of lives and livelihoods."
+},
+{
+"letter": "L20200416",
+"text": "We did not ascribe adequate probability to a full-blown global pandemic in our scenario analysis around COVID-19 nor to its blunt but necessary cure: a total economic shutdown in much of the world."
+}
+],
+"n": 18,
+"mentions": 94,
+"bits": "0000000000000000000000000000000000011010111110111101101101010",
+"era": [
+[
+0,
+10
+],
+[
+0,
+20
+],
+[
+0,
+5
+],
+[
+7,
+9
+],
+[
+7,
+10
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "capalloc",
+"family": "owner",
+"label": "Where the money goes",
+"say": "He asks what a company does with the cash it earns: reinvest, pay down debt, buy back shares or make acquisitions.",
+"quotes": [
+{
+"letter": "E20150805",
+"text": "We are well-positioned to help select a new CEO, drive strategy, and provide a thoughtful perspective on capital allocation."
+},
+{
+"letter": "L20200806",
+"text": "Management's stewardship remains excellent, with a focus on cost control, prudent reinvestment, and capital allocation."
+},
+{
+"letter": "B20230222",
+"text": "We have identified numerous issues pertaining to the Board of Directors' (the \"Board\") oversight of executive compensation, succession planning, capital allocation, investor communication, and strategy for enduring value creation."
+}
+],
+"n": 17,
+"mentions": 31,
+"bits": "0000000000000000001010000000000011111000100100100110100111010",
+"era": [
+[
+0,
+10
+],
+[
+2,
+20
+],
+[
+3,
+5
+],
+[
+4,
+9
+],
+[
+4,
+10
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "mistakes",
+"family": "person",
+"label": "Owning up to errors",
+"say": "When the portfolio loses money, the letters say what went wrong and what he got wrong.",
+"quotes": [
+{
+"letter": "L20200416",
+"text": "Put simply, we got aerospace wrong and were not hedged adequately to protect against coronavirus-driven losses."
+},
+{
+"letter": "L20221018",
+"text": "These were both primarily errors in hedging, which we do not expect to repeat."
+},
+{
+"letter": "L20211027",
+"text": "A lesson from our prior engagements is that it is often most impactful to invest in companies where the opportunity for positive change is the greatest."
+}
+],
+"n": 17,
+"mentions": 23,
+"bits": "1000000100110000000001111101011010010000000100000010000000100",
+"era": [
+[
+2,
+10
+],
+[
+9,
+20
+],
+[
+2,
+5
+],
+[
+2,
+9
+],
+[
+1,
+10
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "inflation",
+"family": "world",
+"label": "Inflation",
+"say": "Inflation is a risk he names in the investor letters from 2021 on, and tracks through prices and wages.",
+"quotes": [
+{
+"letter": "L20210210",
+"text": "Against this favorable backdrop, inflation remains a chief concern."
+},
+{
+"letter": "L20210806",
+"text": "The move appears counterintuitive given robust growth; however, as we lap the largest shut down months of 2020, we believe growth and inflation figures may be at or near peaks."
+}
+],
+"n": 16,
+"mentions": 38,
+"bits": "0000000000000000000000000000000000000000111011011101101111011",
+"era": [
+[
+0,
+10
+],
+[
+0,
+20
+],
+[
+0,
+5
+],
+[
+3,
+9
+],
+[
+7,
+10
+],
+[
+6,
+7
+]
+]
+},
+{
+"id": "recession",
+"family": "world",
+"label": "Recession and slowdown",
+"say": "Each downturn gets a letter section on what the portfolio did and what he expects next.",
+"quotes": [
+{
+"letter": "L20200416",
+"text": "The world is in a recession and growth has plummeted."
+},
+{
+"letter": "L20201015",
+"text": "During Q3, the economy continued to recover from the shock recession caused by global lockdowns."
+}
+],
+"n": 16,
+"mentions": 42,
+"bits": "0000010000000000000000000000000000011010100010011100100111111",
+"era": [
+[
+1,
+10
+],
+[
+0,
+20
+],
+[
+0,
+5
+],
+[
+4,
+9
+],
+[
+5,
+10
+],
+[
+6,
+7
+]
+]
+},
+{
+"id": "conviction",
+"family": "look",
+"label": "Conviction in a position",
+"say": "He says which positions are large and why he holds them, including when they fall.",
+"quotes": [
+{
+"letter": "L20200416",
+"text": "We are pleased with how we have shifted the portfolio and we have high conviction in our activist and other equity positions over the long run."
+},
+{
+"letter": "L20210806",
+"text": "We retain high conviction in each of these companies, and believe they still offer excellent \"value\" despite near-term earnings that exceed the S&P average multiple of ~ 18x."
+},
+{
+"letter": "L20240213",
+"text": "Having deep fundamental conviction has afforded us patience to see these investments through, even when markets or factors cause temporary underperformance."
+}
+],
+"n": 15,
+"mentions": 23,
+"bits": "0010010000000000100000000001000000010000111111000101011000000",
+"era": [
+[
+2,
+10
+],
+[
+2,
+20
+],
+[
+0,
+5
+],
+[
+5,
+9
+],
+[
+5,
+10
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "china",
+"family": "world",
+"label": "China",
+"say": "China appears mainly through the e-commerce companies he owned and the way their shares traded.",
+"quotes": [
+{
+"letter": "L20200806",
+"text": "Finally, we continue to be excited about the latent potential in some of Alibaba's businesses beyond the core e-commerce marketplaces - particularly the cloud computing business, Aliyun."
+},
+{
+"letter": "L20200806",
+"text": "Alibaba shares will benefit further should they become accessible to mainland Chinese investors through inclusion in the Southbound Connect."
+}
+],
+"n": 15,
+"mentions": 53,
+"bits": "0000000000000100000000000000001010001010110110000100100101101",
+"era": [
+[
+0,
+10
+],
+[
+1,
+20
+],
+[
+2,
+5
+],
+[
+5,
+9
+],
+[
+3,
+10
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "media",
+"family": "sector",
+"label": "Media and streaming",
+"say": "Disney is the one company that runs through the letters, the board letters and the portfolio sections alike.",
+"quotes": [
+{
+"letter": "L20200806",
+"text": "Disney's dominant position in the global media landscape sets up the company to take a meaningful chunk of the growing DTC streaming market, shown by the early success of Disney+."
+},
+{
+"letter": "B20220815",
+"text": "We were particularly pleased to see the strength in DTC subscriber growth, the key driver of Disney's long-term transformation towards less volatile, ultimately higher margin cashflows with a greater return on invested capital."
+},
+{
+"letter": "B20201007",
+"text": "Before launching Disney+, management demonstrated laudable vision by rolling out a multi-billion-dollar investment plan that exchanged near-term earnings for long-term value creation, and the market rewarded the company for doing so."
+}
+],
+"n": 15,
+"mentions": 214,
+"bits": "0000000000000000000000000000001101001100101011111001000001100",
+"era": [
+[
+0,
+10
+],
+[
+0,
+20
+],
+[
+3,
+5
+],
+[
+4,
+9
+],
+[
+6,
+10
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "costs",
+"family": "owner",
+"label": "Costs and margins",
+"say": "A company with high costs and thin margins is, to him, an opening: the profit is there if someone goes after it.",
+"quotes": [
+{
+"letter": "B20220815",
+"text": "We urge the Company to embark on a cost cutting program that addresses both margins and the disposal of excess underperforming assets."
+},
+{
+"letter": "E20040920",
+"text": "Following an exhaustive due diligence study, we analyzed Salton's bloated cost structure and concluded that the Company could achieve its goal of $40 million in cost savings offered in the Release."
+}
+],
+"n": 14,
+"mentions": 17,
+"bits": "0100001001000000010000000000000010001000010100100101000011010",
+"era": [
+[
+3,
+10
+],
+[
+1,
+20
+],
+[
+1,
+5
+],
+[
+3,
+9
+],
+[
+3,
+10
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "newmgmt",
+"family": "board",
+"label": "Changing the management",
+"say": "Some letters say the company needs new leadership, and describe what the board should look for.",
+"quotes": [
+{
+"letter": "E20070411",
+"text": "What PDLI needs is financial discipline and new management."
+},
+{
+"letter": "E20110908",
+"text": "While we are focused on the future for Yahoo under new management, it is instructive to understand how this Board's many mistakes have created the current conditions at an asset and talent rich company."
+},
+{
+"letter": "B20230222",
+"text": "This Board's stumbles have resulted in more than a year of stagnation, which BBWI's new Chief Executive Officer must now contend with."
+}
+],
+"n": 14,
+"mentions": 28,
+"bits": "0000001000000000000100001000001011100000100111000110000100000",
+"era": [
+[
+1,
+10
+],
+[
+2,
+20
+],
+[
+4,
+5
+],
+[
+2,
+9
+],
+[
+4,
+10
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "patience",
+"family": "look",
+"label": "Patience",
+"say": "Patience comes up when a position is out of favour, and when a company trades short-term profit for a bigger business later.",
+"quotes": [
+{
+"letter": "L20230731",
+"text": "We continue to be patient and are not chasing credits facing secular challenges or business models that may not be viable in a period of economic weakness."
+},
+{
+"letter": "L20240213",
+"text": "Having deep fundamental conviction has afforded us patience to see these investments through, even when markets or factors cause temporary underperformance."
+},
+{
+"letter": "B20201007",
+"text": "Investors have learned that while these strategic shifts may depress near-term earnings, their patience will be rewarded with businesses many multiples the size of what they once were."
+}
+],
+"n": 14,
+"mentions": 16,
+"bits": "1000000000000000000000010100000000111100101100100000101100000",
+"era": [
+[
+1,
+10
+],
+[
+2,
+20
+],
+[
+1,
+5
+],
+[
+6,
+9
+],
+[
+2,
+10
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "ai",
+"family": "world",
+"label": "Artificial intelligence",
+"say": "AI shows up first as a technology behind companies he invests in, and from 2023 as a theme for the whole portfolio.",
+"quotes": [
+{
+"letter": "L20201015",
+"text": "We expect to deploy our considerable experience investing in software businesses enabled by artificial intelligence and machine learning, as well as supporting technology infrastructure."
+},
+{
+"letter": "L20230731",
+"text": "About 45% of that net long exposure is composed of direct and indirect AI beneficiaries trading at reasonable valuations."
+}
+],
+"n": 13,
+"mentions": 114,
+"bits": "0000000000000000000000000000000000001011101110000001100111001",
+"era": [
+[
+0,
+10
+],
+[
+0,
+20
+],
+[
+0,
+5
+],
+[
+6,
+9
+],
+[
+3,
+10
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "privcredit",
+"family": "credit",
+"label": "Private credit",
+"say": "Private credit enters the letters as a place to put money, and later as a part of the market he watches for risk.",
+"quotes": [
+{
+"letter": "L20210806",
+"text": "From March through June, we made several strategic purchases of residential mortgage and private credit student loan portfolios that we began securitizing in April."
+},
+{
+"letter": "L20231114",
+"text": "While overall corporate leverage is high, we believe that if the average is disaggregated, the high leverage levels are buried in private credit and public credit leverage remains modest by historical standards."
+}
+],
+"n": 12,
+"mentions": 40,
+"bits": "0000000000000000000000000000000000000000101000000001111111111",
+"era": [
+[
+0,
+10
+],
+[
+0,
+20
+],
+[
+0,
+5
+],
+[
+2,
+9
+],
+[
+3,
+10
+],
+[
+7,
+7
+]
+]
+},
+{
+"id": "pay",
+"family": "board",
+"label": "Pay and incentives",
+"say": "Pay is one of the checks he uses on whether a board's interests match those of shareholders.",
+"quotes": [
+{
+"letter": "B20230222",
+"text": "We have identified numerous issues pertaining to the Board of Directors' (the \"Board\") oversight of executive compensation, succession planning, capital allocation, investor communication, and strategy for enduring value creation."
+}
+],
+"n": 8,
+"mentions": 17,
+"bits": "0101000100010000000000000000000010000001000000000010000000010",
+"era": [
+[
+3,
+10
+],
+[
+1,
+20
+],
+[
+1,
+5
+],
+[
+1,
+9
+],
+[
+1,
+10
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "catalyst",
+"family": "look",
+"label": "Catalysts",
+"say": "He looks for an event that can close the gap between price and value: a sale, a split, a buyback, a legal ruling.",
+"quotes": [
+{
+"letter": "L20210210",
+"text": "We are finding opportunities to merge an understanding of the broader secular trends driving the market with our ability to identify or spark catalysts."
+},
+{
+"letter": "L20220216",
+"text": "We are focused currently on catalyst-driven opportunities including: 1) M&A that is revealing hidden value in previously overlooked stocks; 2) value-oriented, \"old\" tech stocks like Intel that deserve a second look; and 3) opportunities in merger arbitrage."
+},
+{
+"letter": "L20230208",
+"text": "Notwithstanding the recent rally in risk assets, which we view as a technical phenomenon, the current environment seems favorable for an investment approach that focuses on companies trading at attractive valuations with catalysts to realize full value."
+}
+],
+"n": 8,
+"mentions": 18,
+"bits": "0000000000000000000000000000000000000000100010000100110100110",
+"era": [
+[
+0,
+10
+],
+[
+0,
+20
+],
+[
+0,
+5
+],
+[
+1,
+9
+],
+[
+4,
+10
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "voice",
+"family": "person",
+"label": "In the first person",
+"say": "Most of each letter says \"we\". Now and then he steps out and says \"I\".",
+"quotes": [
+{
+"letter": "L20200806",
+"text": "I believe the Second Quarter was one of many important inflection points over the past 25 years."
+},
+{
+"letter": "L20250430",
+"text": "I believe that Third Point's edge comes from our collaborative culture and ability to toggle between equities and credit depending on the market environment."
+},
+{
+"letter": "B20201007",
+"text": "While we all share a certain sadness and nostalgia for this eventuality, I am sure that people felt similar emotions about horse-drawn carriages when the automobile was first introduced."
+}
+],
+"n": 7,
+"mentions": 9,
+"bits": "0101000000000010000000100000000000001100000000000000000000010",
+"era": [
+[
+2,
+10
+],
+[
+2,
+20
+],
+[
+0,
+5
+],
+[
+2,
+9
+],
+[
+0,
+10
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "causes",
+"family": "person",
+"label": "Education and justice",
+"say": "In 2020 he writes about causes the firm supports, outside the portfolio.",
+"quotes": [
+{
+"letter": "L20200416",
+"text": "Let us hope that the result is an increase in compassion and a greater implementation of public-private partnerships to ameliorate inequality in our education, criminal justice, and healthcare systems."
+},
+{
+"letter": "L20200806",
+"text": "As we have for many years, we will fight for educational opportunity, work diligently to repair our broken criminal justice system, and encourage our employees to find ways to make meaningful differences in their communities."
+},
+{
+"letter": "L20200806",
+"text": "Events of this year have laid bare many inequities in our society."
+}
+],
+"n": 2,
+"mentions": 6,
+"bits": "0000000000000000000000000000000000011000000000000000000000000",
+"era": [
+[
+0,
+10
+],
+[
+0,
+20
+],
+[
+0,
+5
+],
+[
+2,
+9
+],
+[
+0,
+10
+],
+[
+0,
+7
+]
+]
+}
+]
+}
