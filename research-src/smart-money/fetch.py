@@ -101,7 +101,7 @@ def holdings(fund, period, flist):
         if rows: return rows, opts
     return None
 
-FUND_RX = re.compile(r"\bETF\b|\bETN\b|ISHARES|SPDR|VANGUARD|INVESCO QQQ|PROSHARES|DIREXION|SELECT SECTOR|WISDOMTREE|VANECK|GLOBAL X\b|GRAYSCALE|BITCOIN|ETHEREUM|INDEX F[UN]*D|\bGOLD (TR|TRUST|SHARES)|SCHWAB STRATEGIC|EXCHANGE TRADED|POWERSHARES|KRANESHARES|ARK ETF|J ?P ?MORGAN EXCHANGE|FIRST TR(UST)? EXCH", re.I)
+FUND_RX = re.compile(r"\bETF\b|\bETN\b|ISHARES|SPDR|VANGUARD|INVESCO QQQ|PROSHARES|DIREXION|SELECT SECTOR|WISDOMTREE|VANECK|GLOBAL X\b|GRAYSCALE|BITCOIN|ETHEREUM|INDEX F[UN]*D|\bGOLD (TR|TRUST|SHARES)|SCHWAB STRATEGIC|EXCHANGE TRADED|POWERSHARES|KRANESHARES|ARK ETF|J ?P ?MORGAN EXCHANGE|FIRST TR(UST)? EXCH|\\b(OIL|GAS|COMMODITY|INDEX) FUND", re.I)
 
 def tidy(n):
     n = re.sub(r"\s+", " ", n.replace(",", " ").replace(".", " ").replace("  ", " ")).strip().upper().replace(" COM ", ".COM ")
@@ -111,7 +111,7 @@ def tidy(n):
     small = {"AND", "OF", "THE", "FOR", "DE"}
     keep = {"AI", "IBM", "KKR", "UPS", "CVS", "AMD", "HCA", "TSMC", "NV", "AT&T", "GE", "HP", "GM", "RH", "SLM", "CRH", "TKO", "PG&E", "EQT", "NRG", "MSCI", "S&P", "CME", "ASML", "SAP", "BP", "UBS", "HDFC", "ICICI", "AON", "CBRE", "GXO", "IREN", "YETI", "EOG", "KLA", "NXP", "MGM", "PDD", "JD", "US", "USA", "II", "III", "LLC"}
     ab = {"FINL": "FINANCIAL", "INDS": "INDUSTRIES", "MTRS": "MOTORS", "PMTS": "PAYMENTS", "SOUTHN": "SOUTHERN", "MATLS": "MATERIALS", "INTL": "INTERNATIONAL", "TECHN": "TECHNOLOGIES", "MANUFAC": "MANUFACTURING",
-          "PPTYS": "PROPERTIES", "PRODS": "PRODUCTS", "SYS": "SYSTEMS", "COS": "COMPANIES", "AIRLS": "AIRLINES", "MKTS": "MARKETS", "ASSOC": "ASSOCIATES", "PHARMACEUTICAL": "PHARMACEUTICAL", "HLDNGS": "", "HOLDI": "", "PL": "", "A/S": "", "SPA": "", "WATERBURY": ""}
+          "PPTYS": "PROPERTIES", "PRODS": "PRODUCTS", "SYS": "SYSTEMS", "COS": "COMPANIES", "AIRLS": "AIRLINES", "MKTS": "MARKETS", "ASSOC": "ASSOCIATES", "PHARMACEUTICAL": "PHARMACEUTICAL", "HLDNGS": "", "HOLDI": "", "COR": "", "PL": "", "A/S": "", "SPA": "", "WATERBURY": ""}
     n = " ".join(ab.get(x, x) for x in n.split(" "))
     fix = {"ST": "St.", "JPMORGAN": "JPMorgan", "EXXONMOBIL": "ExxonMobil", "PAYPAL": "PayPal", "APPLOVIN": "AppLovin", "COREWEAVE": "CoreWeave", "DOORDASH": "DoorDash", "MCDONALDS": "McDonald's", "LOWES": "Lowe's",
            "MOODYS": "Moody's", "DICKS": "Dick's", "GENEDX": "GeneDx", "SENTINELONE": "SentinelOne", "EQUIPMENTSHARE": "EquipmentShare", "TRANSDIGM": "TransDigm", "BLACKROCK": "BlackRock", "UNITEDHEALTH": "UnitedHealth",
@@ -187,6 +187,59 @@ def figi(cusips, known):
             known[c] = (eq[0].get("ticker") or "").replace("/", ".") if eq else ""
     return known
 
+# ---------- all institutions (SEC bulk 13F data set) and shares outstanding ----------
+def build_inst():
+    """{file, period, shares: {issuer: [shares held by all 13F filers, filers, 1 if depositary receipts]}}; rebuilt only when the SEC posts a newer file."""
+    ip = os.path.join(HERE, "inst.json"); old = json.load(open(ip)) if os.path.exists(ip) else {}
+    page = sec("https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets", cache=False).decode("utf8", "replace")
+    href = re.search(r'href="([^"]*form13f[^"]*\.zip)"', page).group(1); name = href.rsplit("/", 1)[-1]
+    if old.get("file") == name: return old
+    log("institutions: reading", name)
+    z = zipfile.ZipFile(io.BytesIO(sec("https://www.sec.gov" + href, cache=False)))
+    rd = lambda n: csv.DictReader(io.TextIOWrapper(z.open(n), "utf8", errors="replace"), delimiter="\t", quoting=csv.QUOTE_NONE)
+    csv.field_size_limit(10 ** 9)
+    sub = {r["ACCESSION_NUMBER"]: r for r in rd("SUBMISSION.tsv") if r["SUBMISSIONTYPE"] in ("13F-HR", "13F-HR/A")}
+    period = Counter(r["PERIODOFREPORT"] for r in sub.values() if r["SUBMISSIONTYPE"] == "13F-HR").most_common(1)[0][0]
+    kind = {r["ACCESSION_NUMBER"]: (r.get("AMENDMENTTYPE") or "").upper() for r in rd("COVERPAGE.tsv")}
+    when = lambda a: (time.strptime(sub[a]["FILING_DATE"], "%d-%b-%Y"), a)
+    by = defaultdict(list)
+    for a, r in sub.items():
+        if r["PERIODOFREPORT"] == period: by[r["CIK"]].append(a)
+    use = set()
+    for accs in by.values():   # a restatement replaces what came before it; a new-holdings amendment adds to it
+        keep = []
+        for a in sorted(accs, key=when):
+            if sub[a]["SUBMISSIONTYPE"] == "13F-HR" or not kind.get(a, "").startswith("NEW"): keep = [a]
+            else: keep.append(a)
+        use.update(keep)
+    sh = Counter(); who = defaultdict(set); adr = Counter()
+    for r in rd("INFOTABLE.tsv"):
+        a = r["ACCESSION_NUMBER"]
+        if a not in use or r["PUTCALL"] or r["SSHPRNAMTTYPE"].upper() != "SH": continue
+        try: n = float(r["SSHPRNAMT"] or 0)
+        except ValueError: continue
+        k = r["CUSIP"].upper().zfill(9)[:6]; sh[k] += n; who[k].add(sub[a]["CIK"])
+        adr[k] += 1 if re.search(r"\bADR|\bADS|SPON|DEPOSIT", r["TITLEOFCLASS"] + " " + r["NAMEOFISSUER"], re.I) else -1
+    t = time.strptime(period, "%d-%b-%Y")
+    out = {"file": name, "period": time.strftime("%Y-%m-%d", t), "filers": len(by),
+           "shares": {k: [round(sh[k]), len(who[k]), 1 if adr[k] > 0 else 0] for k in sorted(sh) if len(who[k]) >= 10}}
+    json.dump(out, open(ip, "w"), separators=(",", ":")); return out
+
+def shares_out(cik, period, known):
+    """Latest share count a company reported near the quarter end, or None. Looked up once a month."""
+    key = str(cik); now = time.strftime("%Y-%m", time.gmtime())
+    if known.get(key, {}).get("asked") == now and known[key].get("period") == period: return known[key].get("n")
+    best = None; lo = time.strftime("%Y-%m-%d", time.gmtime(time.mktime(time.strptime(period, "%Y-%m-%d")) - 120 * 86400))
+    for tax, tag in (("dei", "EntityCommonStockSharesOutstanding"), ("us-gaap", "CommonStockSharesOutstanding")):
+        try: d = json.loads(sec(f"https://data.sec.gov/api/xbrl/companyconcept/CIK{cik:010d}/{tax}/{tag}.json", cache=False))["units"]["shares"]
+        except Exception: continue
+        d = [x for x in d if x["end"] >= lo]
+        if d:
+            end = max(x["end"] for x in d); vals = {x["val"] for x in d if x["end"] == end}
+            if len(vals) == 1 and (best is None or end > best[0]): best = (end, vals.pop())
+    known[key] = {"asked": now, "period": period, "n": best[1] if best else None, "end": best[0] if best else None}
+    return known[key]["n"]
+
 def quarter_ends(n):
     y, m = time.gmtime().tm_year, time.gmtime().tm_mon; q = (m - 1) // 3   # quarters fully ended
     out = []
@@ -236,6 +289,7 @@ def build_13f(nq, old):
             names.setdefault(k, Counter())[nm] += put
             if k not in cus: cus[k] = Counter({cu: 1})
     bet_keys = sorted([k for k in bet if len(bet[k]) >= 3], key=lambda k: (-len(bet[k]), -betv[k], k))[:12]
+    vs_keys = sorted([k for k in bet if len(bet[k]) >= 4], key=lambda k: (-len(bet[k]), -betv[k], k))[:60]
     board_keys = C["order"][:40]
     score = lambda k: len(mv[k]["new"]) + len(mv[k]["add"]) - len(mv[k]["cut"]) - len(mv[k]["exit"])
     acted = [k for k in mv if len(mv[k]["new"]) + len(mv[k]["add"]) + len(mv[k]["cut"]) + len(mv[k]["exit"]) >= 4]
@@ -247,7 +301,7 @@ def build_13f(nq, old):
     sells = sorted([k for k in acted if k not in gone], key=lambda k: (score(k), -len(mv[k]["exit"]), k))[:12]
     tp = os.path.join(HERE, "tickers.json"); known = json.load(open(tp)) if os.path.exists(tp) else {}
     tops = [k for st, _ in cur.values() for k in sorted(st, key=lambda k: -st[k]["v"])[:3]] + [crowd(ports[p])["order"][0] for p in periods]
-    want = {k: cus[k].most_common(1)[0][0] for k in set(board_keys + buys + sells + gone + tops + bet_keys) if k in cus}
+    want = {k: cus[k].most_common(1)[0][0] for k in set(board_keys + buys + sells + gone + tops + bet_keys + vs_keys) if k in cus}
     figi(sorted(want.values()), known); json.dump(known, open(tp, "w"), indent=0, sort_keys=True)
     tick = lambda k: known.get(want.get(k, ""), "")
     try: sec_names = {v["ticker"]: v["title"] for v in json.loads(sec("https://www.sec.gov/files/company_tickers.json")).values()}
@@ -258,6 +312,20 @@ def build_13f(nq, old):
         if t in over: return over[t]
         return tidy(sec_names.get(t.replace(".", "-")) or names[k].most_common(1)[0][0])
     def stock(k): return {"id": k, "name": label(k), "ticker": tick(k)}
+    # share of each company held outside the institutions that file with the SEC: mostly individuals, plus insiders and small firms
+    outside = {}; inst = {}
+    try:
+        inst = build_inst(); ciks = {v["ticker"]: v["cik_str"] for v in json.loads(sec("https://www.sec.gov/files/company_tickers.json")).values()}
+        sp = os.path.join(HERE, "shares.json"); known_sh = json.load(open(sp)) if os.path.exists(sp) else {}
+        for k in dict.fromkeys(vs_keys + bet_keys + board_keys[:15]):
+            row = inst["shares"].get(k); c = ciks.get(tick(k).replace(".", "-"))
+            if not row or row[2] or not c: continue
+            n = shares_out(c, inst["period"], known_sh)
+            if n and 0.05 < row[0] / n <= 1.0: outside[k] = {"outside": round(100 * (1 - row[0] / n), 1), "filers": row[1]}
+        json.dump(known_sh, open(sp, "w"), indent=0, sort_keys=True)
+    except Exception as e: log("institutions failed:", repr(e))
+    held = set(json.load(open(os.path.join(HERE, "controlled.json"))))   # one family or founder group is known to hold a very large stake: the remainder is not individuals
+    vs = sorted([k for k in vs_keys if k in outside and tick(k) not in held], key=lambda k: (-outside[k]["outside"], k))[:10]
     board = [dict(stock(k), top=C["top"][k], prevTop=P["top"].get(k, 0), holders=C["hold"][k], avgWeight=round(100 * C["wsum"][k] / C["top"][k], 1),
                   value=round(C["val"][k]), who=sorted(C["who"][k])) for k in board_keys]
     def mrow(k):
@@ -279,7 +347,9 @@ def build_13f(nq, old):
             "slots": C["slots"], "popSlots": sum(C["top"][k] for k in C["order"][:POP]), "share": round(100 * C["share"], 1),
             "prevShare": round(100 * P["share"], 1), "distinctTop": len(C["top"]), "board": board, "bought": [mrow(k) for k in buys if score(k) > 0],
             "sold": [mrow(k) for k in sells if score(k) < 0],
-            "against": [dict(stock(k), bettors=len(bet[k]), who=sorted(bet[k]), value=round(betv[k]), holders=C["hold"].get(k, 0), top=C["top"].get(k, 0)) for k in bet_keys], "optionFilers": sum(1 for o, _ in optmap.values() if o), "gone": sorted(label(k) for k in gone), "funds": flist_out, "missing": [f["name"] for f in funds if f["name"] not in cur]}, sorted(hist.values(), key=lambda h: h["period"])
+            "against": [dict(stock(k), bettors=len(bet[k]), who=sorted(bet[k]), value=round(betv[k]), holders=C["hold"].get(k, 0), top=C["top"].get(k, 0), **outside.get(k, {})) for k in bet_keys],
+            "versus": [dict(stock(k), bettors=len(bet[k]), who=sorted(bet[k]), value=round(betv[k]), holders=C["hold"].get(k, 0), **outside[k]) for k in vs],
+            "versusPool": len(vs_keys), "versusKnown": sum(k in outside for k in vs_keys), "instPeriod": inst.get("period"), "instFilers": inst.get("filers"), "optionFilers": sum(1 for o, _ in optmap.values() if o), "gone": sorted(label(k) for k in gone), "funds": flist_out, "missing": [f["name"] for f in funds if f["name"] not in cur]}, sorted(hist.values(), key=lambda h: h["period"])
 
 # ---------- Fed Z.1 ----------
 Z1 = {"all": "LM893064105.Q", "households": "LM153064105.Q", "closely": "LM883164125.Q", "mutual": "LM653064100.Q", "etf": "LM563064100.Q", "closedEnd": "LM553064103.Q",

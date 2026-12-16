@@ -147,9 +147,28 @@
       openRow(li, btn, function (m) {
         m.appendChild(h("p", null, h("b", { text: "Hold put options covering more than their shares (" + s.bettors + "): " }), list(s.who) + "."));
         m.appendChild(h("p", null, "Their put options cover " + usd(s.value) + " of the stock. " + (s.holders ? s.holders + " of the " + f.managers + " funds own shares of it" + (s.top ? ", and " + s.top + " have it in their top ten." : ".") : "No fund on the list owns shares of it.")));
+        if (s.outside != null) m.appendChild(h("p", { text: "About " + Math.round(s.outside) + "% of the company’s shares are held outside the institutions that report to the SEC." }));
       });
       li.appendChild(btn); ul.appendChild(li);
     });
+    var V = f.versus || [], vl = $("versus");
+    if (!V.length) { $("versus-card").hidden = true; }
+    else {
+      vl.textContent = "";
+      V.forEach(function (s, i) {
+        var li = h("li"), btn = h("button", { type: "button", cls: "sm-row" });
+        btn.appendChild(h("span", { cls: "rk", text: String(i + 1) })); btn.appendChild(nameCell(s));
+        btn.appendChild(h("span", { cls: "sm-bar" }, h("i", { style: "background:var(--c-small);width:" + (s.outside * 0.6).toFixed(1) + "%" }), h("b", { text: Math.round(s.outside) + "%" }), h("small", { text: s.bettors + " funds against" })));
+        btn.appendChild(h("span", { cls: "chev", "aria-hidden": "true", text: "›" }));
+        btn.setAttribute("aria-label", s.name + ": about " + Math.round(s.outside) + "% held outside institutions, " + s.bettors + " funds betting against. Show which ones.");
+        openRow(li, btn, function (m) {
+          m.appendChild(h("p", null, h("b", { text: "Betting against it (" + s.bettors + "): " }), list(s.who) + "."));
+          m.appendChild(h("p", { text: s.filers.toLocaleString("en-US") + " institutions report holding the other " + Math.round(100 - s.outside) + "%. " + (s.holders ? s.holders + " of our " + f.managers + " funds own shares." : "None of our funds own shares.") }));
+        });
+        li.appendChild(btn); vl.appendChild(li);
+      });
+      $("versus-cap").textContent = "Of the " + f.versusPool + " stocks that at least four funds bet against, these are the ones held least by institutions. Bar length is the share of the company held outside the " + (f.instFilers || 0).toLocaleString("en-US") + " institutions that reported holdings for " + day(f.instPeriod) + ": mostly individuals, plus company insiders and firms too small to report. The grey number is how many funds bet against it. An estimate was possible for " + f.versusKnown + " of the " + f.versusPool + ".";
+    }
     $("against-cap").textContent = "Bar length is the number of funds, out of " + f.managers + ", whose put options on the stock on " + day(f.period) + " covered more of it than the shares and call options they held. Bets covering less than $1 million of stock are ignored. The grey number is how many funds own the shares. Select a row to see which funds.";
   }
 

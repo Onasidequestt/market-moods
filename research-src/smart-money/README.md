@@ -11,3 +11,7 @@
 ## Bets against (put options)
 
 `f13.against` lists stocks where at least three managers hold put options covering more of the issuer's stock than their shares and call options on it together, each bet covering at least $1 million (`BET`) of stock. Funds and index products are left out. It is the nearest public stand-in for short positions, which are not reported by name.
+
+## Held outside institutions
+
+`build_inst()` reads the SEC's bulk Form 13F data set (all filers, about 110 MB, only when a newer file is posted) and keeps total shares per issuer in `inst.json`. `shares_out()` takes each company's latest reported share count from the SEC company-concept API (`shares.json`, refreshed monthly). `outside` = 100 - institutions' shares / shares outstanding. Left out: depositary receipts, companies whose share count is missing or split across classes, and tickers in `controlled.json` (a family or founder group holds a very large stake, kept by hand). `f13.versus` ranks the stocks at least four managers bet against by `outside`.
