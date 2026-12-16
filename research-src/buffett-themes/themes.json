@@ -1,0 +1,926 @@
+{
+ "families": [
+  {
+   "id": "invest",
+   "label": "How he invests",
+   "color": "--c-ride"
+  },
+  {
+   "id": "mind",
+   "label": "The crowd and the mind",
+   "color": "--c-right"
+  },
+  {
+   "id": "risk",
+   "label": "Staying in the game",
+   "color": "--c-cut"
+  },
+  {
+   "id": "business",
+   "label": "How Berkshire is run",
+   "color": "--c-size"
+  },
+  {
+   "id": "candor",
+   "label": "Reporting to owners",
+   "color": "--c-stk"
+  },
+  {
+   "id": "person",
+   "label": "The person in the letters",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-old"
+  }
+ ],
+ "themes": [
+  {
+   "id": "longterm",
+   "family": "invest",
+   "label": "Think in decades",
+   "rx": "long[- ]term|long[- ]run|forever|patien|permanent(ly)? (holding|hold|owner)|(five|ten|twenty|thirty|fifty) years from now|over time|decades",
+   "say": "Results are judged over years, holdings are meant to be kept, and doing nothing is often the right move.",
+   "quotes": [
+    {
+     "letter": "B1996",
+     "text": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes."
+    },
+    {
+     "letter": "B1989",
+     "text": "Time is the friend of the wonderful business, the enemy of the mediocre."
+    },
+    {
+     "letter": "B1996",
+     "text": "Inactivity strikes us as intelligent behavior."
+    },
+    {
+     "letter": "P1957-1",
+     "text": "This policy, while requiring patience, should maximize long term profits."
+    },
+    {
+     "letter": "B2011",
+     "text": "The test is how we do over time."
+    }
+   ]
+  },
+  {
+   "id": "value",
+   "family": "invest",
+   "label": "Price is not value",
+   "rx": "intrinsic(ally)? (business )?valu|undervalu|overvalu|bargain|worth (considerably |far |much )?(more|less) than|discount (from|to) (intrinsic|private|business)|price(s)? .{0,40}(business|intrinsic) value",
+   "say": "What a business is worth and what the market quotes for it are separate numbers. The work is estimating the first and waiting for the second.",
+   "quotes": [
+    {
+     "letter": "B2008",
+     "text": "Long ago, Ben Graham taught me that \"Price is what you pay; value is what you get.\""
+    },
+    {
+     "letter": "P1962-3",
+     "text": "This is the cornerstone of our investment philosophy: \"Never count on making a good sale."
+    },
+    {
+     "letter": "B1988",
+     "text": "Charlie and I are bothered as much by significant overvaluation as significant undervaluation."
+    },
+    {
+     "letter": "B2005",
+     "text": "calculations of intrinsic value, though all-important, are necessarily imprecise and often seriously wrong."
+    },
+    {
+     "letter": "B2012",
+     "text": "it was far better to buy a wonderful business at a fair price than to buy a fair business at a wonderful price."
+    }
+   ]
+  },
+  {
+   "id": "owner",
+   "family": "invest",
+   "label": "A stock is a piece of a business",
+   "rx": "part(s)? of (a |an )?(\\w+ )?business|business[- ]owner|piece(s)? of (a |an )?(\\w+ )?business|portion(s)? of (a |an )?(\\w+ )?business|as (an )?owner|like (an )?owner|owner[- ](related|oriented|conscious)|business analyst|part[- ]owner|partial owner",
+   "say": "He writes as an owner of businesses, whether Berkshire holds all of a company or a small part of it through the stock market.",
+   "quotes": [
+    {
+     "letter": "B1988",
+     "text": "when we own portions of outstanding businesses with outstanding managements, our favorite holding period is forever."
+    },
+    {
+     "letter": "B1977",
+     "text": "bargains in business ownership, which simply are not available directly through corporate acquisition, can be obtained indirectly through stock ownership."
+    },
+    {
+     "letter": "B2021",
+     "text": "Nor have Charlie and I lost our overwhelming preference for business ownership."
+    }
+   ]
+  },
+  {
+   "id": "compound",
+   "family": "invest",
+   "label": "Let it compound",
+   "rx": "compound",
+   "say": "From the partnership's compounding tables to Berkshire's retained earnings, the engine is the same: earn a decent rate and leave it alone for a very long time.",
+   "quotes": [
+    {
+     "letter": "B2021",
+     "text": "Coupling reinvestment of earnings with the power of compounding worked its magic, and shareholders prospered."
+    },
+    {
+     "letter": "P1963-1",
+     "text": "Investment decisions should be made on the basis of the most probable compounding of after-tax net worth with minimum risk."
+    },
+    {
+     "letter": "P1964-2",
+     "text": "Through it all, our compounding tables have not been dented by attack."
+    },
+    {
+     "letter": "B2019",
+     "text": "combining savings with compound interest works wonders."
+    }
+   ]
+  },
+  {
+   "id": "concentrate",
+   "family": "invest",
+   "label": "A few big ideas, not many small ones",
+   "rx": "diversif|concentrat|eggs in|few (outstanding|large|major) (commitments|holdings|investments|positions|businesses)|big (bets|commitments|swing)|fat pitch|swing",
+   "say": "He diversifies far less than convention advises and says so, on the argument that really good ideas are rare.",
+   "quotes": [
+    {
+     "letter": "P1965-3",
+     "text": "We diversify substantially less than most investment operations."
+    },
+    {
+     "letter": "P1965-3",
+     "text": "I should have concentrated slightly more than I have in the past."
+    },
+    {
+     "letter": "B1993",
+     "text": "The strategy we've adopted precludes our following standard diversification dogma."
+    },
+    {
+     "letter": "P1963-3",
+     "text": "Aside from this all our eggs are in the BPL basket and they will continue to be."
+    }
+   ]
+  },
+  {
+   "id": "circle",
+   "family": "invest",
+   "label": "Stay inside what you understand",
+   "rx": "circle of competence|we (can|don.t|do not|cannot|can.t) understand|businesses? (we|that we|I) (can )?understand|too[- ]hard|within (our|my) competence|beyond (our|my) (competence|capabilit)|understandable|don.t understand|do not understand|(I|we) (don.t|do not|can.t|cannot) (evaluate|understand)|understand (the|their|its) (business|economics)|business(es)? (I|we) understand",
+   "say": "He passes on what he cannot evaluate and does not mind who else profits from it.",
+   "quotes": [
+    {
+     "letter": "P1969-5",
+     "text": "Passing an opportunity which I don't understand - even if someone else is perceptive enough to analyze it and get paid well for doing it - doesn't bother me."
+    },
+    {
+     "letter": "B1996",
+     "text": "You only have to be able to evaluate companies within your circle of competence."
+    },
+    {
+     "letter": "B1999",
+     "text": "Instead, we just stick with what we understand."
+    },
+    {
+     "letter": "B2013",
+     "text": "It's vital, however, that we recognize the perimeter of our \"circle of competence\" and stay well inside of it."
+    }
+   ]
+  },
+  {
+   "id": "crowd",
+   "family": "mind",
+   "label": "Fear, greed and the crowd",
+   "rx": "Mr\\. Market|fearful|greedy|\\bgreed\\b|\\bfear(s)?\\b|euphori|panic|speculat|mania|bubble|\\bherd|lemming|\\bcrowd|manic|hysteri|stampede|contagio|epidemic",
+   "say": "Markets swing between too much hope and too much fear. He treats the swings as something to use, never as information about value.",
+   "quotes": [
+    {
+     "letter": "B1986",
+     "text": "we simply attempt to be fearful when others are greedy and to be greedy only when others are fearful."
+    },
+    {
+     "letter": "B1994",
+     "text": "Fear is the foe of the faddist, but the friend of the fundamentalist."
+    },
+    {
+     "letter": "B2000",
+     "text": "Nothing sedates rationality like large doses of effortless money."
+    },
+    {
+     "letter": "B2008",
+     "text": "When investing, pessimism is your friend, euphoria the enemy."
+    },
+    {
+     "letter": "P1967-2",
+     "text": "In my opinion what is resulting is speculation on an increasing scale."
+    },
+    {
+     "letter": "B1983",
+     "text": "Manic-depressive personalities produce manic-depressive valuations."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "mind",
+   "label": "Nobody can call the market",
+   "rx": "forecast|predict(ion|ing|ions)? |crystal ball|no idea (what|how|when|where)|have no (idea|notion|opinion)|not in the business of predicting|market tim|guess(ing)? (what|where|how|when)|soothsay|prophe",
+   "say": "He declines to predict markets or the economy in nearly every decade, and builds so that he does not need to.",
+   "quotes": [
+    {
+     "letter": "P1962-3",
+     "text": "I am not in the business of predicting general stock market or business fluctuations."
+    },
+    {
+     "letter": "B1978",
+     "text": "We make no attempt to predict how security markets will behave"
+    },
+    {
+     "letter": "B1992",
+     "text": "the only value of stock forecasters is to make fortune tellers look good."
+    },
+    {
+     "letter": "B2001",
+     "text": "Predicting rain doesn't count; building arks does."
+    },
+    {
+     "letter": "B2023",
+     "text": "We did not predict the time of an economic paralysis but we were always prepared for one."
+    }
+   ]
+  },
+  {
+   "id": "costs",
+   "family": "mind",
+   "label": "Costs, fees and Wall Street",
+   "rx": "\\bfees?\\b|commission|frictional|hyperactiv|turnover|investment banker|consultant|helper|index fund|low[- ]cost|Wall Street|croupier|broker",
+   "say": "Trading, advice and fees come out of owners' returns. The more activity, the less is left.",
+   "quotes": [
+    {
+     "letter": "B1983",
+     "text": "A hyperactive stock market is the pickpocket of enterprise."
+    },
+    {
+     "letter": "B2019",
+     "text": "Don't ask the barber whether you need a haircut."
+    },
+    {
+     "letter": "B1983",
+     "text": "what is good for the croupier is not good for the customer."
+    },
+    {
+     "letter": "B2016",
+     "text": "My regular recommendation has been a low-cost S&P 500 index fund."
+    },
+    {
+     "letter": "B2005",
+     "text": "owners must earn less than their businesses earn because of \"frictional\" costs."
+    }
+   ]
+  },
+  {
+   "id": "independent",
+   "family": "mind",
+   "label": "Think for yourself",
+   "rx": "institutional imperative|conventional (wisdom|thinking|approach|investment)|independen|think for (our|your|him|them)sel|consensus|popular (opinion|at the time)|unpopular|out of favor|unconventional|follow the crowd|fashion",
+   "say": "Agreement from others proves nothing. He distrusts convention in investing and in corporate behavior alike.",
+   "quotes": [
+    {
+     "letter": "P1964-2",
+     "text": "A public opinion poll is no substitute for thought."
+    },
+    {
+     "letter": "B1989",
+     "text": "rationality frequently wilts when the institutional imperative comes into play."
+    },
+    {
+     "letter": "P1964-2",
+     "text": "Neither a conventional nor an unconventional approach, per se, is conservative."
+    },
+    {
+     "letter": "B1990",
+     "text": "It's optimism that is the enemy of the rational buyer."
+    }
+   ]
+  },
+  {
+   "id": "safety",
+   "family": "risk",
+   "label": "First, don't lose",
+   "rx": "margin of safety|permanent (capital )?loss|loss of capital|conservati|financial strength|sleep well|never risk|risk of (permanent|loss)|safety",
+   "say": "Avoiding permanent loss ranks above reaching for return, from the partnership's ground rules to the most recent letters.",
+   "quotes": [
+    {
+     "letter": "B2023",
+     "text": "One investment rule at Berkshire has not and will not change: Never risk permanent loss of capital."
+    },
+    {
+     "letter": "P1966-3",
+     "text": "I am not willing to incur risk of substantial permanent capital loss in seeking to better long term performance."
+    },
+    {
+     "letter": "B1992",
+     "text": "we insist on a margin of safety in our purchase price."
+    },
+    {
+     "letter": "B2010",
+     "text": "any series of positive numbers, however impressive the numbers may be, evaporates when multiplied by a single zero."
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "family": "risk",
+   "label": "Distrust of borrowed money",
+   "rx": "leverag|borrowed money|\\bdebt\\b|highly[- ]levered|kindness of strangers|margin call|junk bond",
+   "say": "Leverage is the one thing that can turn a good record into nothing, so Berkshire uses very little of it.",
+   "quotes": [
+    {
+     "letter": "B2010",
+     "text": "History tells us that leverage all too often produces zeroes, even when it is employed by very smart people."
+    },
+    {
+     "letter": "B1983",
+     "text": "We will reject interesting opportunities rather than over-leverage our balance sheet."
+    },
+    {
+     "letter": "B2003",
+     "text": "We particularly want you to understand the limited circumstances under which we will use debt, since typically we shun it."
+    },
+    {
+     "letter": "B2010",
+     "text": "Borrowers then learn that credit is like oxygen."
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "family": "risk",
+   "label": "Always hold plenty of cash",
+   "rx": "cash equivalents|liquidit|Treasury bills|ample cash|cash (on hand|position|reserve)|\\$\\d+ billion (of|in) cash|financial (fortress|Gibraltar)|Gibraltar",
+   "say": "Cash earns little and is kept anyway, so that Berkshire never depends on anyone else in a crisis and can act when others cannot.",
+   "quotes": [
+    {
+     "letter": "B2008",
+     "text": "We never want to count on the kindness of strangers in order to meet tomorrow's obligations."
+    },
+    {
+     "letter": "B2011",
+     "text": "At Berkshire the need for ample liquidity occupies center stage and will never be slighted, however inadequate rates may be."
+    },
+    {
+     "letter": "B2010",
+     "text": "Having loads of liquidity, though, lets us sleep well."
+    },
+    {
+     "letter": "B2009",
+     "text": "Too-big-to-fail is not a fallback position at Berkshire."
+    }
+   ]
+  },
+  {
+   "id": "derivs",
+   "family": "risk",
+   "label": "Warnings about excess",
+   "rx": "derivativ|weapons of mass|time bomb|swimming naked|tide goes out|musical chairs|new era|this time is different|casino|gambl|lottery ticket|chain letter|Ponzi",
+   "say": "Derivatives, easy money and late-stage speculation draw his sharpest language.",
+   "quotes": [
+    {
+     "letter": "B2002",
+     "text": "derivatives are financial weapons of mass destruction, carrying dangers that, while now latent, are potentially lethal."
+    },
+    {
+     "letter": "B2001",
+     "text": "you only find out who is swimming naked when the tide goes out."
+    },
+    {
+     "letter": "B2000",
+     "text": "normally sensible people drift into behavior akin to that of Cinderella at the ball."
+    }
+   ]
+  },
+  {
+   "id": "moat",
+   "family": "business",
+   "label": "Wonderful businesses with a moat",
+   "rx": "\\bmoat|franchise|pricing power|competitive (advantage|strength|position)|durable|economic castle|wonderful business|outstanding business|great business|wonderful compan|high return(s)? on (equity|capital|invested)",
+   "say": "Business quality beats management brilliance. He looks for economics that competitors cannot easily take away.",
+   "quotes": [
+    {
+     "letter": "B1995",
+     "text": "In business, I look for economic castles protected by unbreachable \"moats.\""
+    },
+    {
+     "letter": "B1989",
+     "text": "when a management with a reputation for brilliance tackles a business with a reputation for bad economics, it is the reputation of the business that remains intact."
+    },
+    {
+     "letter": "B1989",
+     "text": "Good jockeys will do well on good horses, but not on broken-down nags."
+    },
+    {
+     "letter": "B1991",
+     "text": "We saw that the business had untapped pricing power."
+    }
+   ]
+  },
+  {
+   "id": "managers",
+   "family": "business",
+   "label": "Able managers, left alone",
+   "rx": "able and honest|trustworth|manager(s)? (who|we|that) |outstanding manager|talented|superb (manager|job)|extraordinary (manager|job)|All[- ]Star|hall of fame|first[- ]class (manager|management|people)|managerial (talent|ability|skill|star)|like, trust and admire|like and admire|able (manager|management)|high[- ]grade (manager|people|management)",
+   "say": "He buys businesses with their managers in place, praises them by name and stays out of their way.",
+   "quotes": [
+    {
+     "letter": "B1989",
+     "text": "We only want to link up with people whom we like, admire, and trust."
+    },
+    {
+     "letter": "B2010",
+     "text": "A \"hire well, manage little\" code suits both them and me."
+    },
+    {
+     "letter": "B1978",
+     "text": "It is a real pleasure to work with managers who enjoy coming to work each morning and, once there, instinctively and unerringly think like owners."
+    },
+    {
+     "letter": "B1994",
+     "text": "That's my formula at Berkshire, also."
+    }
+   ]
+  },
+  {
+   "id": "alloc",
+   "family": "business",
+   "label": "Capital allocation is the job",
+   "rx": "capital allocation|allocat(e|ing|ion|or|ed) (of )?capital|allocation of capital|retain(ed|ing)? earnings|reinvest|deploy(ed|ing|ment)? (of )?(capital|cash|funds)|use of (retained )?(earnings|capital)|repurchas|buy[- ]?back",
+   "say": "Where each retained dollar goes is the chief executive's main work: reinvest, acquire, buy back stock below value, or hand it back.",
+   "quotes": [
+    {
+     "letter": "B1984",
+     "text": "Yet, allocation of capital is crucial to business and investment management."
+    },
+    {
+     "letter": "B1984",
+     "text": "creating over one dollar of market value for every dollar retained."
+    },
+    {
+     "letter": "B1999",
+     "text": "We will not repurchase shares unless we believe Berkshire stock is selling well below intrinsic value, conservatively calculated."
+    },
+    {
+     "letter": "B2017",
+     "text": "Charlie and I will focus on investments and capital allocation."
+    }
+   ]
+  },
+  {
+   "id": "acquire",
+   "family": "business",
+   "label": "Buying whole businesses to keep",
+   "rx": "acquisition|acquire[ds]? |elephant|purchase of (the |a )?(business|company)|negotiated (purchase|transaction)",
+   "say": "Berkshire wants to be the permanent home for good companies, bought at sensible prices and never resold.",
+   "quotes": [
+    {
+     "letter": "B2014",
+     "text": "We don't participate in auctions."
+    },
+    {
+     "letter": "B2010",
+     "text": "Our elephant gun has been reloaded, and my trigger finger is itchy."
+    },
+    {
+     "letter": "B1985",
+     "text": "For the right business - and the right people - we can provide a good home."
+    },
+    {
+     "letter": "B1992",
+     "text": "I kissed and they croaked."
+    }
+   ]
+  },
+  {
+   "id": "float",
+   "family": "business",
+   "label": "Insurance and its float",
+   "rx": "\\bfloat\\b|underwriting (profit|loss|discipline)|combined ratio|super[- ]cat",
+   "say": "Insurance premiums held before claims are paid fund much of what Berkshire owns, provided the underwriting itself is disciplined.",
+   "quotes": [
+    {
+     "letter": "B1994",
+     "text": "Float is money we hold but don't own."
+    },
+    {
+     "letter": "B2024",
+     "text": "We must never write inadequately-priced policies in order to stay in the game."
+    },
+    {
+     "letter": "B2008",
+     "text": "But, overall, I expect us to average an underwriting profit."
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "family": "business",
+   "label": "A culture with no bureaucracy",
+   "rx": "culture|decentraliz|autonom|bureaucra|headquarters|home office|corporate (staff|overhead|office)|delegat|hands[- ]off|world headquarters",
+   "say": "Decisions are pushed out to the businesses; headquarters stays tiny.",
+   "quotes": [
+    {
+     "letter": "B2015",
+     "text": "At Berkshire, we, too, crave efficiency and detest bureaucracy."
+    },
+    {
+     "letter": "B2014",
+     "text": "we trust our managers to run their operations with a keen sense of stewardship."
+    },
+    {
+     "letter": "B2005",
+     "text": "The special Berkshire culture is deeply ingrained throughout our subsidiaries"
+    }
+   ]
+  },
+  {
+   "id": "size",
+   "family": "business",
+   "label": "Size is an anchor",
+   "rx": "anchor|our (present |large |ever-growing |increased )?size|large(r)? sums|huge sums|(big|large) numbers|law of large|fatter wallet|geometric progression|size (is|will|has|now|acts)",
+   "say": "He warns again and again that more money means lower returns ahead.",
+   "quotes": [
+    {
+     "letter": "B1994",
+     "text": "A fat wallet, however, is the enemy of superior investment results."
+    },
+    {
+     "letter": "B2016",
+     "text": "huge sums invariably act as an anchor on investment performance"
+    },
+    {
+     "letter": "B2006",
+     "text": "Size seems to make many organizations slow-thinking, resistant to change and smug."
+    }
+   ]
+  },
+  {
+   "id": "scorecard",
+   "family": "candor",
+   "label": "Set the yardstick first",
+   "rx": "yardstick|\\bDow\\b|S&P|book value|benchmark|measuring stick|standard of (measurement|performance|comparison)|relative (performance|results)|scorecard",
+   "say": "He names the measure he should be judged by before the results are in, and reports against it every year.",
+   "quotes": [
+    {
+     "letter": "P1961-2",
+     "text": "I believe in establishing yardsticks prior to the act; retrospectively, almost anything can be made to look good in relation to something or other."
+    },
+    {
+     "letter": "P1962-3",
+     "text": "While I much prefer a five-year test, I feel three years is an absolute minimum for judging performance."
+    },
+    {
+     "letter": "B1982",
+     "text": "Yardsticks seldom are discarded while yielding favorable readings."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "candor",
+   "label": "Owning up to mistakes",
+   "rx": "mistake|\\berror(s)?\\b|I was wrong|blunder|\\bdumb|goof|my fault|I erred|I made a|misjudg|miscalculat|screwed up|flop|thumb[- ]sucking",
+   "say": "He reports his errors in the first person, often under their own heading, and says more will follow.",
+   "quotes": [
+    {
+     "letter": "B2021",
+     "text": "I make many mistakes."
+    },
+    {
+     "letter": "B1989",
+     "text": "My first mistake, of course, was in buying control of Berkshire."
+    },
+    {
+     "letter": "B2014",
+     "text": "The most gruesome was Dexter Shoe."
+    },
+    {
+     "letter": "B1983",
+     "text": "This bias caused me to make many important business mistakes of omission, although relatively few of commission."
+    },
+    {
+     "letter": "B2024",
+     "text": "The cardinal sin is delaying the correction of mistakes or what Charlie Munger called \"thumb-sucking.\""
+    },
+    {
+     "letter": "B1989",
+     "text": "I call this the \"cigar butt\" approach to investing."
+    }
+   ]
+  },
+  {
+   "id": "accounting",
+   "family": "candor",
+   "label": "Look through the accounting",
+   "rx": "GAAP|EBITDA|look[- ]through|owner earnings|accounting (convention|rule|principle|treatment|charade|shenanigan|abuse|fiction|nonsense)|purchase[- ]accounting|goodwill amortization|economic (reality|earnings|goodwill|substance)|restructuring charge|pro[- ]forma|stock option(s)? .{0,60}expens",
+   "say": "Reported earnings are a starting point. He explains where the accounting flatters or hides what is really happening.",
+   "quotes": [
+    {
+     "letter": "B1982",
+     "text": "accounting numbers are the beginning, not the end, of business valuation."
+    },
+    {
+     "letter": "B2002",
+     "text": "Managers that always promise to \"make the numbers\" will at some point be tempted to make up the numbers."
+    },
+    {
+     "letter": "B2013",
+     "text": "When Wall Streeters tout EBITDA as a valuation guide, button your wallet."
+    },
+    {
+     "letter": "B1992",
+     "text": "If options aren't a form of compensation, what are they?"
+    }
+   ]
+  },
+  {
+   "id": "candor",
+   "family": "candor",
+   "label": "Tell owners what you would want to know",
+   "rx": "candid|candor|positions were reversed|our positions|roles were reversed|straight(forward)? (talk|reporting)|we (will|try to|want to) (tell|report|give) you|level with|facts that we would wish",
+   "say": "The stated test for every letter: what would he want to be told if the roles were swapped?",
+   "quotes": [
+    {
+     "letter": "B1983",
+     "text": "Our guideline is to tell you the business facts that we would want to know if our positions were reversed."
+    },
+    {
+     "letter": "B1983",
+     "text": "the CEO who misleads others in public may eventually mislead himself in private."
+    },
+    {
+     "letter": "P1962-3",
+     "text": "I cannot promise results to partners."
+    }
+   ]
+  },
+  {
+   "id": "partners",
+   "family": "person",
+   "label": "Shareholders are partners",
+   "rx": "partner|owner[- ]partner|co[- ]venturer|fellow (owner|shareholder|stockholder|investor)",
+   "say": "He addressed limited partners for thirteen years and never stopped using the word. His own money sits beside theirs.",
+   "quotes": [
+    {
+     "letter": "B2020",
+     "text": "We can and do, however, pledge to treat you as partners."
+    },
+    {
+     "letter": "B2002",
+     "text": "CEOs must embrace stewardship as a way of life and treat their owners as partners, not patsies."
+    },
+    {
+     "letter": "B1983",
+     "text": "We eat our own cooking."
+    },
+    {
+     "letter": "P1962-3",
+     "text": "My wife, children and I will have virtually our entire net worth invested in the partnership."
+    }
+   ]
+  },
+  {
+   "id": "munger",
+   "family": "person",
+   "label": "Charlie Munger",
+   "rx": "Charlie|Munger",
+   "say": "From 1980 on, almost nothing is \"I\" for long before it becomes \"Charlie and I\".",
+   "quotes": [
+    {
+     "letter": "B2014",
+     "text": "Consequently, Berkshire has been built to Charlie's blueprint."
+    },
+    {
+     "letter": "B1985",
+     "text": "Charlie Munger, has always emphasized the study of mistakes rather than successes, both in business and other aspects of life."
+    },
+    {
+     "letter": "B1986",
+     "text": "Charlie Munger, our Vice Chairman, and I really have only two jobs."
+    }
+   ]
+  },
+  {
+   "id": "reputation",
+   "family": "person",
+   "label": "Reputation and character",
+   "rx": "reputation|front page|ethic|\\bhonest|honor(able)?\\b|do the right thing|trustworth|integrity|character",
+   "say": "Integrity is asked of managers, partners and himself, and ranked above profit.",
+   "quotes": [
+    {
+     "letter": "B2010",
+     "text": "We can afford to lose money – even a lot of money. But we can't afford to lose reputation – even a shred of reputation."
+    },
+    {
+     "letter": "B1986",
+     "text": "We intend to continue our practice of working only with people whom we like and admire."
+    }
+   ]
+  },
+  {
+   "id": "joy",
+   "family": "person",
+   "label": "Loving the work",
+   "rx": "tap[- ]danc|love (what|my job|running|the work|it)|\\bfun\\b|enjoy|have a ball|lucky to|can.t wait|never (want|plan) to retire|work with people (we|I) like|like, trust and admire|like and admire",
+   "say": "He writes as someone having a very good time, and wants managers who feel the same.",
+   "quotes": [
+    {
+     "letter": "B2007",
+     "text": "Every day is exciting to us; no wonder we tap-dance to work."
+    },
+    {
+     "letter": "B2010",
+     "text": "Many of our CEOs are independently wealthy and work only because they love what they do."
+    }
+   ]
+  },
+  {
+   "id": "luck",
+   "family": "person",
+   "label": "Luck and gratitude",
+   "rx": "\\blucky\\b|\\bluck\\b|fortunate|ovarian lottery|good fortune|grateful|thank(s| you|ful)",
+   "say": "He credits where and when he was born, his teachers and his partners, and says thank you often.",
+   "quotes": [
+    {
+     "letter": "B2024",
+     "text": "I was lucky enough to get an education at three fine universities."
+    },
+    {
+     "letter": "B2010",
+     "text": "That was my lucky moment."
+    },
+    {
+     "letter": "B2024",
+     "text": "So thank you, Uncle Sam."
+    }
+   ]
+  },
+  {
+   "id": "giving",
+   "family": "person",
+   "label": "Giving it away",
+   "rx": "philanthrop|charit|foundation|giving pledge|contributions program|shareholder[- ]designated|donat|to society|give back|ovarian lottery|gift(s)? (of|to) ",
+   "say": "Shareholder-chosen charity in the early Berkshire years; later, plain statements that the fortune goes back to society.",
+   "quotes": [
+    {
+     "letter": "B2006",
+     "text": "In my will I've stipulated that the proceeds from all Berkshire shares I still own at death are to be used for philanthropic purposes"
+    },
+    {
+     "letter": "B2001",
+     "text": "Shareholders name the charity; Berkshire writes the check."
+    },
+    {
+     "letter": "B1993",
+     "text": "We know we work in a market-based economy that rewards our efforts far more bountifully than it does the efforts of others whose output is of equal or greater benefit to society."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "Family",
+   "rx": "my (late )?(wife|sister|sisters|father|dad|mother|children|kids|family|grandfather|grandchildren|aunt|daughter|son|brother-in-law|cousin)|Susie|Susan|\\bDoris\\b|\\bBertie\\b|Aunt (Alice|Katie)|Uncle Fred|Howard Buffett|Astrid",
+   "say": "His wife, father, aunts and sisters appear as partners, first customers and the readers he pictures when he writes.",
+   "quotes": [
+    {
+     "letter": "B2023",
+     "text": "In visualizing the owners that Berkshire seeks, I am lucky to have the perfect mental model, my sister, Bertie."
+    },
+    {
+     "letter": "B1995",
+     "text": "My first sales call - on my Aunt Alice, who always supported me 100% - was successful."
+    },
+    {
+     "letter": "P1961-2",
+     "text": "My father is sharing office space with us"
+    },
+    {
+     "letter": "B2008",
+     "text": "My family and I have enjoyed my present home for 50 years, with more to come."
+    }
+   ]
+  },
+  {
+   "id": "succession",
+   "family": "person",
+   "label": "Age and what comes after",
+   "rx": "successor|succession|my death|after (I.m|I am|my) (gone|death)|when I die|I die|my (age|will|estate)|at (8|9)\\d\\b|next CEO|Greg Abel|my replacement|if I (were to )?die|hit by a truck|longevity|actuarial",
+   "say": "Starting in the 1990s he writes openly about his own death, his estate and who will run Berkshire next.",
+   "quotes": [
+    {
+     "letter": "B2024",
+     "text": "At 94, it won't be long before Greg Abel replaces me as CEO and will be writing the annual letters."
+    },
+    {
+     "letter": "B2005",
+     "text": "these operations won't miss a beat when I die."
+    },
+    {
+     "letter": "B2006",
+     "text": "At 76, I feel terrific and, according to all measurable indicators, am in excellent health."
+    },
+    {
+     "letter": "B2015",
+     "text": "Charlie is 92, and I am 85."
+    }
+   ]
+  },
+  {
+   "id": "humor",
+   "family": "person",
+   "label": "Jokes and plain speech",
+   "rx": "\\bjoke|punch line|as (Mae West|Yogi|Woody Allen|Groucho|Mark Twain|Casey Stengel|Samuel Goldwyn|Pogo)|Mae West|Yogi|Woody Allen|Groucho|Mark Twain|Stengel|Goldwyn|Noah|wag |quip|country song|sainted",
+   "say": "Mae West, Yogi Berra, country songs and jokes at his own expense carry a good share of the teaching.",
+   "quotes": [
+    {
+     "letter": "B1989",
+     "text": "My behavior has matched that admitted by Mae West: \"I was Snow White, but I drifted.\""
+    },
+    {
+     "letter": "B1997",
+     "text": "\"How can I miss you if you won't go away?\""
+    },
+    {
+     "letter": "B2016",
+     "text": "What is easy with millions, struggles with billions (sob!)."
+    },
+    {
+     "letter": "P1963-3",
+     "text": "Now to the pulse-quickening portion of our essay."
+    }
+   ]
+  },
+  {
+   "id": "america",
+   "family": "world",
+   "label": "Faith in America",
+   "rx": "America.s|American (economy|business|system|tailwind|miracle|dream|dynamism|standard)|our country|standard of living|bet against America|tailwind|this country|the nation.s|United States (has|will|is)|born in (America|the United States)",
+   "say": "Rare before 1980 and in every letter since 2000: the country's economy is the tailwind behind everything else.",
+   "quotes": [
+    {
+     "letter": "B2020",
+     "text": "Our unwavering conclusion: Never bet against America."
+    },
+    {
+     "letter": "B2015",
+     "text": "The babies being born in America today are the luckiest crop in history."
+    },
+    {
+     "letter": "B2016",
+     "text": "One word sums up our country's achievements: miraculous."
+    },
+    {
+     "letter": "B2013",
+     "text": "America's best days lie ahead."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "world",
+   "label": "Inflation",
+   "rx": "inflation",
+   "say": "The dominant worry of the 1970s and early 1980s letters, and much quieter afterwards.",
+   "quotes": [
+    {
+     "letter": "B1981",
+     "text": "For inflation acts as a gigantic corporate tapeworm."
+    },
+    {
+     "letter": "B1980",
+     "text": "High rates of inflation create a tax on capital that makes much corporate investment unwise"
+    }
+   ]
+  },
+  {
+   "id": "taxes",
+   "family": "world",
+   "label": "Taxes",
+   "rx": "deferred tax|capital gains tax|income tax(es)?|tax (bill|payment|rate|cost)|taxes (paid|we pay|on)|federal (income )?tax",
+   "say": "Paid in full and said so, with deferred taxes on long-held gains treated as a real advantage of patience.",
+   "quotes": [
+    {
+     "letter": "B1989",
+     "text": "In economic terms, the liability resembles an interest-free loan from the U.S."
+    },
+    {
+     "letter": "P1964-1",
+     "text": "If this means paying taxes I'm glad the rates on long-term capital gains are as low as they are."
+    }
+   ]
+  }
+ ]
+}
