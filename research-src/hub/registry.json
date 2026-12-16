@@ -183,6 +183,22 @@
         "120 checked quotations"
       ],
       "updated": "2026-12-15"
+    },
+    {
+      "id": "grantham-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "grantham-letters.html",
+      "title": "What Jeremy Grantham Kept Coming Back To",
+      "subtitle": "The ideas that recur across 25 years of letters and essays",
+      "summary": "Twenty-five years of Jeremy Grantham's signed letters and essays, counted for the ideas he returns to: bubbles, reversion to trend, career risk and the limits of the planet.",
+      "facts": [
+        "35 pieces, 2000 to 2025",
+        "37 ideas",
+        "106 checked quotations"
+      ],
+      "updated": "2026-12-15"
     }
   ]
 }

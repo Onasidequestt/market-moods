@@ -1,0 +1,803 @@
+{
+ "families": [
+  {
+   "id": "bub",
+   "label": "Bubbles and how they end",
+   "color": "--c-ride"
+  },
+  {
+   "id": "val",
+   "label": "Price, value and reversion",
+   "color": "--c-right"
+  },
+  {
+   "id": "risk",
+   "label": "Risk, careers and the herd",
+   "color": "--c-cut"
+  },
+  {
+   "id": "know",
+   "label": "What can't be known",
+   "color": "--c-stk"
+  },
+  {
+   "id": "planet",
+   "label": "Resources, climate and the planet",
+   "color": "--c-size"
+  },
+  {
+   "id": "soc",
+   "label": "Economy and society",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the letters",
+   "color": "--c-feel"
+  },
+  {
+   "id": "opp",
+   "label": "Where he looked for value",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "bubbles",
+   "family": "bub",
+   "label": "Bubbles",
+   "rx": "\\bbubbles?\\b",
+   "say": "Bubbles are the subject at the heart of the letters. He studies how they build, how far prices run past fair value, and how they end.",
+   "quotes": [
+    {
+     "letter": "J20070430",
+     "text": "The bursting of the bubble will be across all countries and all assets, with the probable exception of high grade bonds."
+    },
+    {
+     "letter": "J20180103",
+     "text": "But, for judging the extent that bubbles will overrun fair value and for timing the break, value, sadly, is largely irrelevant."
+    },
+    {
+     "letter": "J20220120",
+     "text": "I doubt speculators in the current bubble will listen to me now; but giving this advice is my job and possibly the right thing to do."
+    },
+    {
+     "letter": "J20230124",
+     "text": "The great psychological bubbles are very different from ordinary bull markets and produce very different results for everything (see Appendix 2)."
+    }
+   ]
+  },
+  {
+   "id": "superbubble",
+   "family": "bub",
+   "label": "Superbubbles",
+   "rx": "super-?bubble",
+   "say": "His name for the biggest bubbles, where prices run 2.5 to 3 standard deviations or more above trend, and which he says have always fallen back to trend.",
+   "quotes": [
+    {
+     "letter": "J20220120",
+     "text": "All five of these superbubbles corrected all the way back to trend with much greater and longer pain than average."
+    },
+    {
+     "letter": "J20220120",
+     "text": "For bubbles, especially superbubbles where we are now, are often the most exhilarating financial experiences of a lifetime."
+    },
+    {
+     "letter": "J20220831",
+     "text": "My strong suggestion is to treat the superbubbles - 2.5 to 3 sigma events - as special, collectively unique occasions."
+    }
+   ]
+  },
+  {
+   "id": "meltup",
+   "family": "bub",
+   "label": "Melt-ups and the last leg",
+   "rx": "melt-?up|blow-?off|last dance|final act|end of the (bubble|party)|Wild Rumpus",
+   "say": "Late in a bubble, prices often rise fastest. He writes about that last stretch and about the risk of leaving too early.",
+   "quotes": [
+    {
+     "letter": "J20180103",
+     "text": "On the other hand, as a historian of the great equity bubbles, I also recognize that we are currently showing signs of entering the blow-off or melt-up phase of this very long bull market."
+    },
+    {
+     "letter": "J20210105",
+     "text": "And here we are again, waiting for the last dance and, eventually, for the music to stop."
+    },
+    {
+     "letter": "J20220831",
+     "text": "My papers, \"Waiting for the Last Dance\" and \"Let The Wild Rumpus Begin,\" made a simple point: in the U.S., the three near perfect markets with crazy investor behavior and 2.5+ sigma overvaluation have always been followed by big market declines of 50%."
+    }
+   ]
+  },
+  {
+   "id": "history",
+   "family": "bub",
+   "label": "Past bubbles as evidence",
+   "rx": "\\b(1929|1989|South Sea|tulip)\\b|Japan'?s? (bubble|1989|bust)",
+   "say": "He lines up today's market against 1929, Japan in 1989 and other manias, and uses them as the record to judge by.",
+   "quotes": [
+    {
+     "letter": "J20070430",
+     "text": "We haven't agreed yet on a catalyst for 1929, 1987, or 2000, or even the South Sea bubble for that matter."
+    },
+    {
+     "letter": "J20170629",
+     "text": "I suggest letting the evidence of bubble-type euphoria speak for itself, so when the local lunch places are touting stocks and not Red Sox replays, as they did in 1999 and no doubt would have done by radio in 1929, I'll let you know."
+    },
+    {
+     "letter": "J20210105",
+     "text": "Japan in 1989, the 2000 Tech bubble, the 2008 housing and mortgage crisis, and now the current bubble - these are the four most significant and gripping investment events of my life."
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "family": "bub",
+   "label": "The Fed and central bankers",
+   "rx": "Greenspan|Bernanke|Fed put|Federal Reserve",
+   "say": "He argues that central bankers feed bubbles, and he is sharply critical of Alan Greenspan in particular.",
+   "quotes": [
+    {
+     "letter": "J20000430",
+     "text": "Alan Greenspan, who previously championed the expansion of the stock market bubble by keeping money loose and by taking no actions adverse to the market, like increasing margin requirements, has been much more proactive recently in trying to deflate the bubble."
+    },
+    {
+     "letter": "J20150630",
+     "text": "And what of the current Fed regime - the Greenspan-Bernanke-Yellen Regime - that promotes higher asset prices and lower borrowing costs, which facilitate stock buybacks amongst other speculative forces?"
+    },
+    {
+     "letter": "J20180103",
+     "text": "It seems likely that such a policy as the Greenspan Put might culminate periodically in investment bubbles of the type it did indeed generate in the 2000 TMT bubble and the 2006 housing bubble."
+    },
+    {
+     "letter": "J20021031",
+     "text": "Greenspan's egregious denial of any responsibility for the bubble - sometimes blatantly contradictory of his earlier statements - brought forth another wave of analysis."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "family": "bub",
+   "label": "Tech, the internet and AI",
+   "rx": "artificial intelligence|\\bAI\\b|dot-?com|\\bNasdaq",
+   "say": "The internet and Nasdaq bubble of 2000 is his main example of a technology mania. AI gets only brief mentions in the later letters.",
+   "quotes": [
+    {
+     "letter": "J20070430",
+     "text": "But the heart of the last bubble, the NASDAQ and internet stocks, still declined by almost 80% and 90%, respectively."
+    },
+    {
+     "letter": "J20210105",
+     "text": "In the end, moral hazard did not stop the Tech bubble decline, with the NASDAQ falling 82%."
+    }
+   ]
+  },
+  {
+   "id": "meanrev",
+   "family": "val",
+   "label": "Prices come back to trend",
+   "rx": "mean[- ]revert|revert(s|ing|ed)? to (the |its )?(long|mean|trend|old)|reversion to (the )?mean|regression to the mean|revert toward",
+   "say": "Over time, prices and profit margins move back toward their long-run averages. He treats this as the most dependable force in markets.",
+   "quotes": [
+    {
+     "letter": "J20020331",
+     "text": "The key point of the last 2 years is that we really do live in a mean reverting world, and seldom has this been better demonstrated than in the first quarter."
+    },
+    {
+     "letter": "J20041031",
+     "text": "First, above average profit margins are a negative for future forecasts, not a positive, since profit margins are dependably mean reverting and, historically, very high margins, as we have now, are followed by below average stock markets as margins move back down."
+    },
+    {
+     "letter": "J20150630",
+     "text": "I used to say that profitability was the most dependably mean-reverting series in finance, and it used to be."
+    }
+   ]
+  },
+  {
+   "id": "overpriced",
+   "family": "val",
+   "label": "Overpriced assets",
+   "rx": "overpriced|overvalued|high-?priced",
+   "say": "He says plainly when something costs too much, and he says it about whole markets, not only single stocks.",
+   "quotes": [
+    {
+     "letter": "J20000430",
+     "text": "Shiller provides a compelling case to reach the conclusion that the market is both extremely inefficient and significantly overvalued."
+    },
+    {
+     "letter": "J20040131",
+     "text": "The outlook for 2004 is not bad, but the market is very overpriced and all predictors look bad for next year and the year after."
+    },
+    {
+     "letter": "J20041031",
+     "text": "With the rallies in the third quarter in global fixed income, emerging equity and debt, and US REITs, there has never been a more broadly overpriced mix of assets."
+    },
+    {
+     "letter": "J20160930",
+     "text": "In every sense, that is, except one: Traditional measures of value score this market as extremely overpriced by historical standards."
+    }
+   ]
+  },
+  {
+   "id": "fairvalue",
+   "family": "val",
+   "label": "Fair value",
+   "rx": "fair value|fairly valued|trend value",
+   "say": "He puts a number on what the market is worth and compares it with the price. The gap is the signal.",
+   "quotes": [
+    {
+     "letter": "J20000430",
+     "text": "Most importantly, value stocks in each of these instances actually overshot fair value, providing an even greater relative return."
+    },
+    {
+     "letter": "J20021031",
+     "text": "Our estimate of fair value is 670 on the S&P 500 and 1050 on Nasdaq."
+    },
+    {
+     "letter": "J20041031",
+     "text": "On our current 7-year forecast every equity and fixed income asset class shows as overpriced except for emerging equity, which is just about fair value."
+    }
+   ]
+  },
+  {
+   "id": "margins",
+   "family": "val",
+   "label": "Profit margins",
+   "rx": "profit margins?",
+   "say": "Margins that sit far above their average tend to fall back. He does not accept that high margins are permanent.",
+   "quotes": [
+    {
+     "letter": "J20020331",
+     "text": "Profit margins, however, have always been a tougher question."
+    },
+    {
+     "letter": "J20160930",
+     "text": "And now for another difficult and contentious point: Over roughly the last 20 years there has been a historically unprecedented rise in corporate profit margins."
+    }
+   ]
+  },
+  {
+   "id": "shiller",
+   "family": "val",
+   "label": "Shiller and long-run P/E",
+   "rx": "Shiller|\\bP/E\\b|cyclically adjusted",
+   "say": "He leans on Robert Shiller's work and on long-run price-to-earnings ratios to judge whether a market is dear.",
+   "quotes": [
+    {
+     "letter": "J20000430",
+     "text": "Shiller provides a compelling case to reach the conclusion that the market is both extremely inefficient and significantly overvalued."
+    },
+    {
+     "letter": "J20040430",
+     "text": "We could, of course, be in a new paradigm of permanently higher average p/e's."
+    },
+    {
+     "letter": "J20210105",
+     "text": "Today the P/E ratio of the market is in the top few percent of the historical range and the economy is in the worst few percent."
+    }
+   ]
+  },
+  {
+   "id": "sevenyear",
+   "family": "val",
+   "label": "The seven-year view",
+   "rx": "seven-year|7-year|asset class forecasts?",
+   "say": "He thinks in seven-year periods, the time he says it takes for prices to move back toward fair value.",
+   "quotes": [
+    {
+     "letter": "J20020331",
+     "text": "In this approach we ask only what each asset class is likely to return on a 7-year time frame and what its real risk is."
+    },
+    {
+     "letter": "J20031031",
+     "text": "In the longer run, boring old value is extremely predictive and at 24x trailing earnings, the 7-year forecast is below -1% a year real return for the S&P 500, to be followed after our assumed 7-year decline by a normal 5.7% a year return."
+    }
+   ]
+  },
+  {
+   "id": "housing",
+   "family": "val",
+   "label": "Housing and mortgages",
+   "rx": "housing|real estate|mortgage|subprime",
+   "say": "Property and mortgage credit come up as the place where earlier bubbles were fed.",
+   "quotes": [
+    {
+     "letter": "J20020331",
+     "text": "It allowed for re-leveraging mortgages, to take out extra money, which also boosted consumption."
+    },
+    {
+     "letter": "J20040430",
+     "text": "Increasing house prices also directly offset the negative stock wealth effect; in fact, for most middle class families, net wealth gained from increased housing prices outweighed decreasing stock prices."
+    },
+    {
+     "letter": "J20070430",
+     "text": "It wreaks havoc with housing and commercial real estate by lowering the possible leverage and therefore lowering prices."
+    }
+   ]
+  },
+  {
+   "id": "careerrisk",
+   "family": "risk",
+   "label": "Career risk",
+   "rx": "career risk|career and business risk|keep(ing)? your job|lose your job|job security",
+   "say": "He argues that most professional investors act to protect their jobs first. That keeps them close to the pack.",
+   "quotes": [
+    {
+     "letter": "J20120418",
+     "text": "Career risk and the resulting herding it creates are likely to always dominate investing."
+    },
+    {
+     "letter": "J20120418",
+     "text": "In other words, it measures career risk: the risk of embarrassing your boss and losing your job."
+    },
+    {
+     "letter": "J20171231",
+     "text": "You go to cash too soon and your business or career melts away, you stay too long and you are seen as useless."
+    }
+   ]
+  },
+  {
+   "id": "patience",
+   "family": "risk",
+   "label": "Patience",
+   "rx": "patien|fat pitch|hang in|stay the course|wait it out|waiting for",
+   "say": "Waiting is part of the job. He writes about the time it takes for being right to pay off and about the patience clients need.",
+   "quotes": [
+    {
+     "letter": "J20120418",
+     "text": "It is the classic failing of value managers (and poker players for that matter) to get impatient and bet too hard too soon."
+    },
+    {
+     "letter": "J20100720",
+     "text": "This is all that patient investors need."
+    }
+   ]
+  },
+  {
+   "id": "leverage",
+   "family": "risk",
+   "label": "Leverage and debt",
+   "rx": "\\bleverag",
+   "say": "Borrowing lifts returns in good years and makes the bad years worse. He returns to it when describing how bubbles and busts are funded.",
+   "quotes": [
+    {
+     "letter": "J20020331",
+     "text": "Much of the growth of the late '90s came from increasing private and corporate leverage that could not be sustained."
+    },
+    {
+     "letter": "J20040430",
+     "text": "More highly leveraged markets should be cheaper, for only cheapness increases the returns to stock holders in the long term."
+    },
+    {
+     "letter": "J20041031",
+     "text": "Be particularly careful of US small low quality issues whose increased leverage may turn out to be very dangerous."
+    }
+   ]
+  },
+  {
+   "id": "timing",
+   "family": "risk",
+   "label": "Timing and being early",
+   "rx": "\\btiming\\b|too early|too soon",
+   "say": "He accepts that he is often early. Being early is the cost of trading on value rather than on the mood of the day.",
+   "quotes": [
+    {
+     "letter": "J20000430",
+     "text": "The timing remains uncertain, but there is no doubt about the ultimate outcome."
+    },
+    {
+     "letter": "J20090310",
+     "text": "Sensible value-based investors will always sell too early in bubbles and buy too early in busts."
+    },
+    {
+     "letter": "J20120418",
+     "text": "We had tried to imagine what the typical investor - both individual and institutional - would consider to be at least faintly normal so that they would hang in when we would inevitably be too early in our market moves."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "know",
+   "label": "Forecasts",
+   "rx": "forecast|predict|crystal ball",
+   "say": "Forecasts appear in most letters, often as his own and often as a warning about the weak record of other people's.",
+   "quotes": [
+    {
+     "letter": "J20000430",
+     "text": "It is impossible, in our view, to predict whether we are at the beginning of a long-term recovery to value, but at least we see how air has rapidly deflated from the Internet bubble."
+    },
+    {
+     "letter": "J20041031",
+     "text": "Our inflation estimate in March 2000, for the record from the footnotes, was 2.2% per year and the actual was 2.3%."
+    },
+    {
+     "letter": "J20090310",
+     "text": "Unfortunately it also compares to a +15% forecast at the 1974 low, and because of that our guess is that there is still a 50/50 chance of crossing 600 on the S&P 500."
+    }
+   ]
+  },
+  {
+   "id": "uncertain",
+   "family": "know",
+   "label": "What no one can know",
+   "rx": "nobody knows|no one knows|cannot know|can't know|unknowable|uncertain",
+   "say": "He is plain about the limits of what can be known, especially about timing and about long-run climate and resource risks.",
+   "quotes": [
+    {
+     "letter": "J20070430",
+     "text": "Given all the uncertainties and the fact that conditions do not weaken linearly but in uneven and unpredictable steps, is it any surprise that we always miss market tops?"
+    },
+    {
+     "letter": "J20130426",
+     "text": "The scary part of the climate issue is that by its nature there can be no precision on extent or timing and, consequently (as I have mentioned before), scientists, in their desire to avoid being seen to exaggerate, end up systematically underestimating the case."
+    }
+   ]
+  },
+  {
+   "id": "behavior",
+   "family": "know",
+   "label": "Human behaviour",
+   "rx": "human nature|behavio(u)?ral|psycholog|animal spirits|euphor",
+   "say": "Markets are moved by emotion as much as by facts. He keeps coming back to euphoria, fear and the way people respond to both.",
+   "quotes": [
+    {
+     "letter": "J20000430",
+     "text": "Technology stocks completely dominated all other sectors of the market, with euphoria spreading to smaller, more speculative issues and reaching levels probably never seen before."
+    },
+    {
+     "letter": "J20020331",
+     "text": "The great bull market and its demise was never primarily about the economy but about 'animal spirits', a chain of pleasant surprises, and the ensuing spectacular overpricing."
+    },
+    {
+     "letter": "J20070430",
+     "text": "A critical part of a bubble is the reinforcement you get for your very optimistic view from those around you."
+    }
+   ]
+  },
+  {
+   "id": "efficient",
+   "family": "know",
+   "label": "Against efficient markets",
+   "rx": "efficient market|market efficiency|\\brational",
+   "say": "He rejects the idea that markets price things rationally and says the evidence of bubbles shows otherwise.",
+   "quotes": [
+    {
+     "letter": "J20000430",
+     "text": "Only the leading few now begin to approach him after the efficient market nonsense of the 1970s and 1980s still taught at MIT."
+    },
+    {
+     "letter": "J20170531",
+     "text": "This is not a trivial difference to investors, and 20 years is long enough to test the apocryphal but suitable Keynesian quote that the market can stay irrational longer than the investor can stay solvent."
+    },
+    {
+     "letter": "J20180103",
+     "text": "In complete contrast, late 1999 and early 2000 had very many signs of bubbly, completely irrational behavior, just as mid, or even early 1929 had."
+    }
+   ]
+  },
+  {
+   "id": "climate",
+   "family": "planet",
+   "label": "Climate change",
+   "rx": "climate change|global warming|greenhouse",
+   "say": "From 2010 on, climate change takes up more space. He treats it as a financial and human risk, not only a scientific one.",
+   "quotes": [
+    {
+     "letter": "J20100720",
+     "text": "But global warming is a classic tragedy of the commons - seeking your own individual advantage, for once, does not lead to the common good, and the problem desperately needs government leadership and regulation."
+    },
+    {
+     "letter": "J20110425",
+     "text": "This excessive optimism has also been stuck up my nose several times on climate change, where so many otherwise sensible people would much prefer an optimistic sound bite from Fox News than to listen to bad news, even when clearly realistic."
+    },
+    {
+     "letter": "J20130426",
+     "text": "Whether we can move fast enough on these fronts and at the same time reduce the output of greenhouse gases to avoid going off the cliff is simply not knowable for certain, but every minute saved and improvement made, betters our odds."
+    }
+   ]
+  },
+  {
+   "id": "resources",
+   "family": "planet",
+   "label": "Resources and commodities",
+   "rx": "peak oil|finite|commodit|resource",
+   "say": "He argues that the long fall in resource prices is over and that a finite planet cannot support endless growth.",
+   "quotes": [
+    {
+     "letter": "J20150630",
+     "text": "All in all I am still very confident, unfortunately, that the old regime of irregularly falling commodity prices is gone forever."
+    },
+    {
+     "letter": "J20150930",
+     "text": "And the entire economic and political system appears eager to encourage optimism on resources for it is completely wedded to the virtues of quantitative growth forever."
+    },
+    {
+     "letter": "J20220406",
+     "text": "Decarbonizing our economy will be spectacularly resource intensive, and all key commodities required are finite in supply."
+    }
+   ]
+  },
+  {
+   "id": "food",
+   "family": "planet",
+   "label": "Food, soil and fertiliser",
+   "rx": "fertili[sz]er|phosphate|potash|topsoil|\\bsoil|food prices|water shortage",
+   "say": "Soil, water and fertiliser are the base of the food supply. He treats limits there as a hard constraint.",
+   "quotes": [
+    {
+     "letter": "J20150630",
+     "text": "Flooding particularly increases soil erosion, which still continues at 1% a year, close to 100 times natural replacement rates."
+    },
+    {
+     "letter": "J20220406",
+     "text": "This coming growing season will definitely be affected by shortages and higher prices of fertilizers, particularly in Africa, which is least able to afford it and is by far the most dependent on fertilizer supplies from Russia in particular."
+    }
+   ]
+  },
+  {
+   "id": "toxic",
+   "family": "planet",
+   "label": "Toxic chemicals",
+   "rx": "toxic|endocrine|pesticide|plastic",
+   "say": "In his later letters, chemicals in the environment and their effect on health and fertility become a main subject.",
+   "quotes": [
+    {
+     "letter": "J20180808",
+     "text": "I think toxicity and the chemicals causing it will turn out to be a hotter button than climate change."
+    },
+    {
+     "letter": "J20200206",
+     "text": "A toxic stew of chemicals in the air, water, and soil is simply making our environment hostile to insect life."
+    },
+    {
+     "letter": "J20250306",
+     "text": "Extensively researched and detailed books have been written on the social, cultural, and economic causes and consequences of the baby bust without a single mention of the direct impact of toxicity!"
+    }
+   ]
+  },
+  {
+   "id": "population",
+   "family": "planet",
+   "label": "Population and ageing",
+   "rx": "population|baby bust|birth rate|fertility",
+   "say": "He writes about ageing societies, falling birth rates and the strain on pensions and health systems.",
+   "quotes": [
+    {
+     "letter": "J20050131",
+     "text": "In this way, pain from the bubble will have been pushed very deep into the future where, given the population profile, funding retirements will be even more difficult than today."
+    },
+    {
+     "letter": "J20170531",
+     "text": "One of the most plausible reasons, for example, is the aging of the populations of the developed world and China, which produces more desperate 50-year- olds saving for retirement and fewer 30-year-olds spending everything they earn or can borrow."
+    },
+    {
+     "letter": "J20200206",
+     "text": "It is a strange choice that we in America should put a lower priority on our sperm count and our fertility than on corporate profits, but it appears to be the one we are making!"
+    }
+   ]
+  },
+  {
+   "id": "compound",
+   "family": "planet",
+   "label": "The limits of compound growth",
+   "rx": "compound growth|exponential|eternal growth|infinite growth",
+   "say": "Growth that compounds forever is impossible on a finite planet. He uses the maths of compounding to make the point.",
+   "quotes": [
+    {
+     "letter": "J20150930",
+     "text": "When dealing with realistic limits to growth it is also obvious how reluctant everyone is to accept the natural mathematical limits: There simply cannot be compound growth in a finite world."
+    },
+    {
+     "letter": "J20220406",
+     "text": "Although we live on a finite planet, we have been attempting for the last 250 years to do the impossible: to generate perpetual compound growth."
+    }
+   ]
+  },
+  {
+   "id": "renewables",
+   "family": "planet",
+   "label": "Renewable energy",
+   "rx": "solar|wind power|renewable|electric vehicle",
+   "say": "Renewable energy is his main hope. He writes about falling costs and about the need to move faster.",
+   "quotes": [
+    {
+     "letter": "J20150630",
+     "text": "Now, the economy is going to need to use as much oil as it can safely use during the transition to renewables."
+    },
+    {
+     "letter": "J20220406",
+     "text": "The electric vehicle (EV) industry, for example, is likely to consume 15 times the current annual global lithium supply by 2050!"
+    },
+    {
+     "letter": "J20130426",
+     "text": "At those lower capital costs typical wind power projects would have a lower \"levelized cost\" than a typical coal-fired plant and be far ahead in 10 years."
+    }
+   ]
+  },
+  {
+   "id": "inequality",
+   "family": "soc",
+   "label": "Inequality and the middle class",
+   "rx": "inequality|working class|middle class",
+   "say": "He links slow wage growth and unequal gains to politics and to the strain on the economy.",
+   "quotes": [
+    {
+     "letter": "J20151231",
+     "text": "On some, like income inequality, health, and social cohesion, we are at or close to the bottom of the list."
+    },
+    {
+     "letter": "J20160930",
+     "text": "Much as I would like some of these factors, such as income inequality, to change rapidly, it seems wishful thinking."
+    },
+    {
+     "letter": "J20170531",
+     "text": "Income inequality that may be helping to keep growth and rates lower will, unfortunately, in my opinion, also take decades to move materially unless we have a very unexpected near revolution in politics."
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "family": "soc",
+   "label": "China",
+   "rx": "\\bChina\\b",
+   "say": "China appears as a growth story, a source of demand for resources and a possible source of financial trouble.",
+   "quotes": [
+    {
+     "letter": "J20040430",
+     "text": "In the red corner, we have a high probability of good earnings, very high margins, great productivity, good GNP, a strong China and India, and reasonable global economic strength."
+    },
+    {
+     "letter": "J20220406",
+     "text": "Meanwhile, the population of the developing world is still growing rapidly, and these countries will want to emulate China."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "soc",
+   "label": "Inflation and deflation",
+   "rx": "inflation|deflation",
+   "say": "Prices and their direction come up as a risk to portfolios and as a puzzle for central banks.",
+   "quotes": [
+    {
+     "letter": "J20021031",
+     "text": "Nothing threatens economic stability more than the deflating of a major stock market bubble, particularly this time when there was a chance of global deflations even before the bubble broke."
+    },
+    {
+     "letter": "J20050131",
+     "text": "We do not particularly fear inflation and have no special insight into it, but an acceleration in inflation is clearly one of the many risks we face in the next 2 years, and rapid global growth with increasing demands for commodities led by China and India could well be a cause."
+    },
+    {
+     "letter": "J20220831",
+     "text": "The whole world is now fixated on the growth-reducing implications of inflation, rates, and wartime issues such as the energy squeeze."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "Family and friends",
+   "rx": "my sister|my wife|my father|my mother|my family|my son|my daughter|grandchild",
+   "say": "He brings in his own family. His sister's pension account is the best known case, and grandchildren stand for the long view.",
+   "quotes": [
+    {
+     "letter": "J20171231",
+     "text": "Whereas my sister, who knows nothing about investing, would wait it out happily enough in ignorance - a perfect example of what a difference is made by absolute freedom from career risk."
+    },
+    {
+     "letter": "J20110425",
+     "text": "Any improvement at all in lifestyle for our grandchildren will take much more thoughtful behavior from political leaders and more restraint from everyone."
+    },
+    {
+     "letter": "J20250306",
+     "text": "Try to imagine a society where one grandchild bears that kind of burden."
+    }
+   ]
+  },
+  {
+   "id": "heroes",
+   "family": "person",
+   "label": "Who he cites",
+   "rx": "Keynes|Shiller|Ben Graham|Galbraith|Minsky|Kindleberger|Buffett|Bogle|Munger",
+   "say": "Keynes is the name he returns to most. Shiller, Galbraith and Ben Graham follow.",
+   "quotes": [
+    {
+     "letter": "J20000430",
+     "text": "It is hard for serious people to believe that price can be so independent of underlying reality, but it was not hard for John Maynard Keynes."
+    },
+    {
+     "letter": "J20000430",
+     "text": "Keynes is as critical of professional investors as he is of amateurs."
+    },
+    {
+     "letter": "J20050131",
+     "text": "But is it really a surprise that the market's \"animal spirits\" - Keynes's term for willingness to take risk - were not thoroughly broken this time as they were following the bubbles in 1929, 1965, and Japan?"
+    }
+   ]
+  },
+  {
+   "id": "experience",
+   "family": "person",
+   "label": "His own experience",
+   "rx": "in my (career|life|lifetime|experience|50|40|45|60)|my (career|lifetime)|50[- ]year|years in (the )?(business|investing)|I have (been|seen)|I've (been|seen)|I remember|I recall",
+   "say": "He speaks as someone who has seen several bubbles first-hand and says so.",
+   "quotes": [
+    {
+     "letter": "J20220120",
+     "text": "The experience also makes it easy for me to sympathize with the view that bearish advice in bubbles always comes from old fogeys who \"just don't get it,\" because I received that old fogey advice back then and just didn't listen."
+    },
+    {
+     "letter": "J20230124",
+     "text": "The complexities have multiplied, and the range of outcomes is much greater, perhaps even unprecedented in my experience."
+    },
+    {
+     "letter": "J20210105",
+     "text": "Japan in 1989, the 2000 Tech bubble, the 2008 housing and mortgage crisis, and now the current bubble - these are the four most significant and gripping investment events of my life."
+    }
+   ]
+  },
+  {
+   "id": "luck",
+   "family": "person",
+   "label": "Luck and humour",
+   "rx": "\\bluck|lucky|joke|humou?r|ironic",
+   "say": "A dry tone runs through the letters, along with plenty of talk of luck, chance and the odds.",
+   "quotes": [
+    {
+     "letter": "J20210105",
+     "text": "That's far more luck than I could hope for even over a 50-year career."
+    },
+    {
+     "letter": "J20230124",
+     "text": "For the market to be able to muddle through the closing stages of this bubble's bursting without severe damage will require some luck for investors and some wisdom from policymakers."
+    },
+    {
+     "letter": "J20220120",
+     "text": "I believe this is far from being a run of bad luck, rather this is a direct outcome of the post-Volcker regime of dovish Fed bosses."
+    }
+   ]
+  },
+  {
+   "id": "quality",
+   "family": "opp",
+   "label": "Quality stocks",
+   "rx": "quality (stocks|companies|strategy)|high-quality|low-quality",
+   "say": "High-quality companies are the part of the market he found cheap when most things were not.",
+   "quotes": [
+    {
+     "letter": "J20040430",
+     "text": "Remarkably however, quality stocks have slightly outperformed the market over at least the last 40 years."
+    },
+    {
+     "letter": "J20040430",
+     "text": "I believe this is due to the willingness of the market to overpay for the sex appeal and rapid volatile growth of lower quality companies."
+    },
+    {
+     "letter": "J20050131",
+     "text": "Fortunately both quality stocks and large cap stocks following 2 very poor years are substantially cheaper than the market in the US and moderately cheaper in EAFE, and both are likely to outperform in bear markets."
+    }
+   ]
+  },
+  {
+   "id": "emerging",
+   "family": "opp",
+   "label": "Emerging markets",
+   "rx": "emerging (markets|equit)",
+   "say": "Emerging markets are where he looked when the US and developed markets looked expensive.",
+   "quotes": [
+    {
+     "letter": "J20000430",
+     "text": "It is not too late to rebalance portfolios in favor of value stocks, small stocks, REITs, bonds, emerging equities, and, where portfolio liquidity constraints allow, timber."
+    },
+    {
+     "letter": "J20020331",
+     "text": "In contrast, emerging equity and small cap value international remain good bets, and REITs and fixed income are still about fairly priced in a world where blue chips are still very expensive."
+    },
+    {
+     "letter": "J20041031",
+     "text": "On our current 7-year forecast every equity and fixed income asset class shows as overpriced except for emerging equity, which is just about fair value."
+    }
+   ]
+  }
+ ]
+}

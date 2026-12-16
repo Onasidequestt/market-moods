@@ -1,0 +1,208 @@
+{
+ "slug": "grantham-letters",
+ "person": "Jeremy Grantham",
+ "doc": [
+  "piece",
+  "pieces"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/grantham-letters",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2000–04",
+   2000,
+   2005
+  ],
+  [
+   "2005–09",
+   2005,
+   2010
+  ],
+  [
+   "2010–14",
+   2010,
+   2015
+  ],
+  [
+   "2015–19",
+   2015,
+   2020
+  ],
+  [
+   "2020–26",
+   2020,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the letters and essays",
+ "title": "What Jeremy Grantham kept coming back to",
+ "byline": "to GMO clients and readers",
+ "hero": "Jeremy Grantham has written to GMO's clients for decades. We read {N} of his signed letters and essays from {first} to {last}, taken from GMO's open pages or from archive.org copies of GMO's own files, and marked which ideas each one returns to. This page shows the pattern. The writing is free to read, and it is better than any summary of it.",
+ "source_url": "https://www.gmo.com/americas/research-library/",
+ "source_btn": "Read the research library at GMO",
+ "thesis": "He says prices always come back to value, but that nobody can say when. He writes about bubbles, and later about the limits of the planet.",
+ "lede": "The letters come back to a few things: bubbles are made by crowds and by career fear, prices move back toward long-run trend, and the world's resources and environment set limits that markets ignore.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters and essays read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words, roughly two novels"
+  ],
+  [
+   "{n:bubbles} of {N}",
+   "Pieces that discuss bubbles"
+  ],
+  [
+   "{n:careerrisk} of {N}",
+   "Pieces that bring up career risk"
+  ],
+  [
+   "{n:climate} of {N}",
+   "Pieces that discuss climate change"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The pieces are not evenly spread: there are three from 2005 to 2009, and for 2015 to 2017 only his part of a shared quarterly letter is counted. Compare periods with that in mind.",
+ "vs": {
+  "title": "What the crowd does, and what he says instead",
+  "explain": "Much of his advice describes how investors behave when the mood is strong and then argues for the opposite.",
+  "left": "What the crowd does",
+  "right": "What he writes",
+  "rows": [
+   [
+    "Buys what is rising and calls the market fairly priced.",
+    "overpriced:1"
+   ],
+   [
+    "Follows the pack because it protects a career.",
+    "careerrisk:0"
+   ],
+   [
+    "Assumes high profit margins are permanent.",
+    "meanrev:1"
+   ],
+   [
+    "Trusts that central bankers will soften every fall.",
+    "fed:2"
+   ]
+  ],
+  "take": "{q:meanrev:0}"
+ },
+ "rules": {
+  "title": "Five things he argues against",
+  "items": [
+   [
+    "Believing prices stay high forever",
+    "meanrev:0"
+   ],
+   [
+    "Betting on the exact date of a break",
+    "timing:0"
+   ],
+   [
+    "Following the crowd to save your job",
+    "careerrisk:0"
+   ],
+   [
+    "Endless compound growth",
+    "compound:0"
+   ],
+   [
+    "Trusting a market to be rational",
+    "efficient:1"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are investment letters, but he often steps into them: his sister, his grandchildren, the thinkers he admires and the long career he draws on.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} pieces.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Bubbles, and the part played by crowds and career risk",
+     "Value: fair value, overpriced assets and the seven-year view",
+     "Doubt that the timing of a break can be known"
+    ]
+   },
+   {
+    "title": "Louder later",
+    "items": [
+     "Climate change and the cost of resources",
+     "Toxic chemicals and falling fertility",
+     "Inequality and the limits of compound growth"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "From fund-performance letters to essays on the planet",
+     "From the 2000 internet bubble to the 2020s superbubble",
+     "Less on GMO's own positions, more on the world"
+    ]
+   }
+  ],
+  "take": "In his own words: {q:bubbles:1}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and GMO publishes many of them free of charge.",
+  "buttons": [
+   [
+    "GMO research library",
+    "https://www.gmo.com/americas/research-library/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "{N} pieces signed by Jeremy Grantham alone, {first}–{last}, about {wordsk},000 words. They are quarterly letters, viewpoints and essays."
+  ],
+  [
+   "Where they came from.",
+   "Twenty-three pieces are PDFs that GMO posts openly on gmo.com. Twelve are letters from 2002 to 2005 and 2015 to 2016 that were read from archive.org copies of GMO's own files, which GMO once posted openly. Nothing behind a registration or login was used."
+  ],
+  [
+   "What was left out.",
+   "The parts of shared quarterly letters written by Ben Inker or others, pieces with named co-authors, interviews, podcasts and speeches, and all legal disclosures, tables and chart labels. No signed pieces were found for 2001, 2006, 2008, 2014 or 2019, so those years are missing."
+  ],
+  [
+   "Dates.",
+   "Each piece is dated by the day printed on it. Where only a month or quarter is printed, the last day of that month or quarter is used. The 2000 review is dated April 2000 from its file name."
+  ],
+  [
+   "The texts.",
+   "Converted from PDF to plain text by machine. Some early letters have column breaks and stray words from the scan, so quotations are taken only from clean passages."
+  ]
+ ],
+ "affiliation": "Jeremy Grantham or GMO",
+ "owner": "the letters are © GMO LLC",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Jeremy Grantham Kept Coming Back To",
+  "subtitle": "The ideas that recur across 25 years of letters and essays",
+  "summary": "Twenty-five years of Jeremy Grantham's signed letters and essays, counted for the ideas he returns to: bubbles, reversion to trend, career risk and the limits of the planet.",
+  "facts": [
+   "35 pieces, 2000 to 2025",
+   "37 ideas",
+   "106 checked quotations"
+  ]
+ }
+}
