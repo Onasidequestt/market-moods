@@ -476,6 +476,22 @@
         "106 checked quotations"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "id": "mauboussin-papers",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "mauboussin-papers.html",
+      "title": "What Michael Mauboussin Kept Coming Back To",
+      "subtitle": "The ideas that recur across 67 research papers, 2004 to 2026",
+      "summary": "A research head at Morgan Stanley Investment Management who writes with Dan Callahan. His papers return to price versus value, how long an advantage lasts, base rates, and the limits of forecasting.",
+      "facts": [
+        "67 papers, 2004 to 2026",
+        "40 ideas",
+        "119 checked quotations"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }

@@ -1,0 +1,882 @@
+{
+ "families": [
+  {
+   "id": "value",
+   "label": "Price, value and expectations",
+   "color": "--c-ride"
+  },
+  {
+   "id": "moat",
+   "label": "Competitive advantage",
+   "color": "--c-right"
+  },
+  {
+   "id": "capital",
+   "label": "Capital allocation",
+   "color": "--c-cut"
+  },
+  {
+   "id": "base",
+   "label": "Probability and evidence",
+   "color": "--c-stk"
+  },
+  {
+   "id": "mkt",
+   "label": "Markets and the crowd",
+   "color": "--c-size"
+  },
+  {
+   "id": "intang",
+   "label": "Intangibles and investing for growth",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "Who and what he leans on",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The wider world",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "pricevalue",
+   "family": "value",
+   "label": "Price versus value",
+   "rx": "(gap|difference) between (the )?(price|stock price) and (the )?(intrinsic )?value|price and value|price differs from value|price below (its )?value|gaps? between price|intrinsic value",
+   "say": "Price is what you pay. Value is what the cash flows are worth. The papers return again and again to the gap between the two.",
+   "quotes": [
+    {
+     "letter": "M20240724",
+     "text": "The distinction between price and value is crucial."
+    },
+    {
+     "letter": "M20250219",
+     "text": "The margin of safety reflects the size of the gap between price and value and allows for incorrect analysis and bad luck."
+    },
+    {
+     "letter": "M20251105",
+     "text": "Great capital allocators always have a sense of the difference between price and value in all of their businesses."
+    },
+    {
+     "letter": "M20260618",
+     "text": "The goal of fundamental investing is to buy an asset at a price that is lower than a reasonable estimate of value."
+    }
+   ]
+  },
+  {
+   "id": "expect",
+   "family": "value",
+   "label": "What the price already expects",
+   "rx": "market-implied|implied expectations|market expectations|expectations (are|embedded|investing)|expectations for|expectations about|priced into",
+   "say": "A stock price is read as a set of expectations about future results. The task is to work out what is expected and judge whether it is too low, too high or about right.",
+   "quotes": [
+    {
+     "letter": "M20240604",
+     "text": "Stock prices tend to reflect expectations about future value creation."
+    },
+    {
+     "letter": "M20260121",
+     "text": "The key question is, \"What expectations for future financial results are implied by the current price?\""
+    },
+    {
+     "letter": "M20260414",
+     "text": "The next step is to do financial and strategic analysis to assess whether those expectations are too low (buy the stock), too high (sell the stock), or about right (move on to the next potential opportunity)."
+    }
+   ]
+  },
+  {
+   "id": "dcf",
+   "family": "value",
+   "label": "Value is the present value of cash flows",
+   "rx": "discounted cash flow|\\bDCFs?\\b|present value of (the )?(future |expected )?cash flows?|free cash flow",
+   "say": "Whatever the asset, value comes back to the cash it will produce, discounted to today.",
+   "quotes": [
+    {
+     "letter": "M20240724",
+     "text": "Value, for assets that generate cash, is the present value of future cash flows."
+    },
+    {
+     "letter": "M20251105",
+     "text": "The value of a business is the present value of future free cash flow (FCF), defined as net operating profit after taxes (NOPAT) minus investment in future growth."
+    }
+   ]
+  },
+  {
+   "id": "costcap",
+   "family": "value",
+   "label": "The opportunity cost of capital",
+   "rx": "cost of capital|opportunity cost",
+   "say": "A company creates value only when it earns more than its capital could earn elsewhere.",
+   "quotes": [
+    {
+     "letter": "M20241015",
+     "text": "Having a positive ROIC is not enough because capital has an opportunity cost, the value of the next best alternative for spending that capital."
+    },
+    {
+     "letter": "M20251105",
+     "text": "Management's goal should be to create value by making investments that earn a return in excess of the opportunity cost of capital."
+    },
+    {
+     "letter": "M20240604",
+     "text": "Opportunity cost is a key concept in capital allocation."
+    }
+   ]
+  },
+  {
+   "id": "multiples",
+   "family": "value",
+   "label": "What a valuation multiple means",
+   "rx": "valuation multiples?|\\bP/E\\b|price-earnings|EV/EBITDA",
+   "say": "A multiple is shorthand. The papers take it apart to show which growth, profit and return assumptions sit behind it.",
+   "quotes": [
+    {
+     "letter": "M20260414",
+     "text": "We can say that companies trading at a commodity multiple reflect no value creation (or a deteriorating core business) and that high valuations generally align with high expectations."
+    },
+    {
+     "letter": "M20241205",
+     "text": "The differences in sales growth, profitability, and ROIC largely explain why energy companies have lower valuation multiples than technology companies do."
+    },
+    {
+     "letter": "M20050114",
+     "text": "Price-earnings (P/E) multiples are by far the most popular valuation metric on Wall Street."
+    }
+   ]
+  },
+  {
+   "id": "roic",
+   "family": "value",
+   "label": "Return on invested capital",
+   "rx": "\\bROICs?\\b|return on invested capital",
+   "say": "ROIC, set against the cost of capital, is the measuring stick he uses for how well a business turns money into more money.",
+   "quotes": [
+    {
+     "letter": "M20241015",
+     "text": "ROIC is the appropriate measure of profitability."
+    },
+    {
+     "letter": "M20241015",
+     "text": "The spread between ROIC and WACC is a good proxy for value creation, and the stock market tends to reflect this metric."
+    },
+    {
+     "letter": "M20241205",
+     "text": "Enterprise value to invested capital should be above 100 percent when the ROIC is above WACC, and below 100 percent when ROIC is below WACC."
+    }
+   ]
+  },
+  {
+   "id": "moat",
+   "family": "moat",
+   "label": "The moat",
+   "rx": "\\bmoats?\\b",
+   "say": "Strategy is judged by whether a company can keep earning high returns. Measuring that is the point of the moat report.",
+   "quotes": [
+    {
+     "letter": "M20241015",
+     "text": "This report seeks to provide a systematic framework for measuring a company's moat."
+    },
+    {
+     "letter": "M20241015",
+     "text": "The point of measuring the moat is to develop a grounded point of view on the magnitude and sustainability of a company's ROIC."
+    }
+   ]
+  },
+  {
+   "id": "cap",
+   "family": "moat",
+   "label": "How long an advantage lasts",
+   "rx": "competitive advantage period|fade rate|persistence|sustainab\\w+ (value creation|returns?|advantage|ROIC)|durab\\w+ (advantage|returns)",
+   "say": "How big an advantage is matters less than how long it lasts. One paper is built around that single question.",
+   "quotes": [
+    {
+     "letter": "M20260414",
+     "text": "This report is about how to measure the aspect of \"how long\" through the concept of market-implied competitive advantage period (CAP)."
+    },
+    {
+     "letter": "M20260414",
+     "text": "Knowing where a company is in its life cycle is essential to a thoughtful approach to valuation."
+    },
+    {
+     "letter": "M20260414",
+     "text": "An assessment of the market-implied competitive advantage period provides a foundation upon which you can build scenario analysis."
+    }
+   ]
+  },
+  {
+   "id": "reversion",
+   "family": "moat",
+   "label": "Results drift back toward the average",
+   "rx": "mean reversion|reversion to the mean|regression (toward|to) the mean|revert(s|ed|ing)? to the mean|\\bfad(e|es|ed|ing)\\b",
+   "say": "Unusually high or low results tend to move back toward the average, and faster where luck plays a big part.",
+   "quotes": [
+    {
+     "letter": "M20241015",
+     "text": "Regression toward the mean says that outcomes that are far from the average are followed by outcomes with an expected value closer to the average."
+    },
+    {
+     "letter": "M20241015",
+     "text": "When luck plays a large role in determining outcomes in the short term, regression toward the mean tends to be rapid."
+    },
+    {
+     "letter": "M20260414",
+     "text": "The one-year correlations overstate the fade rate."
+    },
+    {
+     "letter": "M20071214",
+     "text": "Reversion to the mean is a powerful force."
+    },
+    {
+     "letter": "M20071214",
+     "text": "Even if skill persists in subsequent periods, luck evens out across the participants, pushing results closer to average."
+    }
+   ]
+  },
+  {
+   "id": "share",
+   "family": "moat",
+   "label": "Market share and market power",
+   "rx": "market share|market power",
+   "say": "Stable market share is read as a sign that an industry lets its companies keep earning good returns.",
+   "quotes": [
+    {
+     "letter": "M20241015",
+     "text": "The simple premise of this analysis is that market share stability is favorable for sustainable value creation and instability makes it harder for any individual company to consistently create value."
+    }
+   ]
+  },
+  {
+   "id": "scale",
+   "family": "moat",
+   "label": "Scale, switching costs and network effects",
+   "rx": "increasing returns|network effects?|economies of scale|scale economies|switching costs?",
+   "say": "The sources of an advantage are catalogued: scale, switching costs and networks that grow more valuable as more people join.",
+   "quotes": [
+    {
+     "letter": "M20241015",
+     "text": "A network effect exists when the value of a good or service grows as more members use that good or service."
+    },
+    {
+     "letter": "M20241015",
+     "text": "Economies of scale reflect the relationship between a company's sales and fixed costs, which are costs that do not change with output."
+    }
+   ]
+  },
+  {
+   "id": "disrupt",
+   "family": "moat",
+   "label": "Disruption and new entrants",
+   "rx": "disrupt(ion|ive|ed|ors?)\\b|creative destruction|new entrants?",
+   "say": "Strong positions get challenged. The papers ask how threatening a newcomer or a new technology really is.",
+   "quotes": [
+    {
+     "letter": "M20241015",
+     "text": "New businesses can disrupt companies that have strong competitive positions."
+    },
+    {
+     "letter": "M20241015",
+     "text": "What may be disruptive to one business may be sustaining to another."
+    },
+    {
+     "letter": "M20241015",
+     "text": "The concept of a disruptive innovation is relative."
+    }
+   ]
+  },
+  {
+   "id": "buyback",
+   "family": "capital",
+   "label": "Buybacks and issuing stock",
+   "rx": "buybacks?|repurchas(e|es|ed|ing)|equity issuance",
+   "say": "Buying back stock is good when the price is below value and poor when it is above. The same test applies to issuing stock.",
+   "quotes": [
+    {
+     "letter": "M20240724",
+     "text": "Companies that are successful at capital allocation over time buy low and sell high."
+    },
+    {
+     "letter": "M20240724",
+     "text": "The simple goal of capital allocation is to buy low and sell high."
+    },
+    {
+     "letter": "M20240724",
+     "text": "Ideally, companies would pay attention to Warren Buffett and buy back shares only when their price is below their value."
+    }
+   ]
+  },
+  {
+   "id": "sbc",
+   "family": "capital",
+   "label": "Stock-based pay",
+   "rx": "stock-based compensation|\\bSBC\\b",
+   "say": "Paying staff in stock is a cost to shareholders, and the papers question whether it ties pay to results.",
+   "quotes": [
+    {
+     "letter": "M20240724",
+     "text": "Stock-based compensation has been the second largest source of equity issuance in the last quarter century."
+    },
+    {
+     "letter": "M20240724",
+     "text": "In theory, SBC should provide an incentive for employees to work effectively, be a mechanism to retain workers, and balance the interests of employees and shareholders."
+    },
+    {
+     "letter": "M20240724",
+     "text": "Further, for many companies SBC has evolved into a mechanism to pay employees a certain amount, disconnecting their outcomes from those of shareholders, and it appears heavily influenced by the institutional imperative to follow the actions of peers and competitors."
+    }
+   ]
+  },
+  {
+   "id": "dividend",
+   "family": "capital",
+   "label": "Dividends versus buybacks",
+   "rx": "dividends?",
+   "say": "Dividends and buybacks are two ways to hand cash back, and the papers compare them side by side.",
+   "quotes": [
+    {
+     "letter": "M20250805",
+     "text": "Under a strict set of assumptions, dividends and buybacks are equivalent."
+    },
+    {
+     "letter": "M20250805",
+     "text": "All shareholders receive cash with a dividend but only shareholders who sell get cash with a buyback."
+    }
+   ]
+  },
+  {
+   "id": "acq",
+   "family": "capital",
+   "label": "Acquisitions",
+   "rx": "acquisitions?|\\bM&A\\b|mergers?",
+   "say": "A deal is judged by the premium paid against the value it adds, and by whether stock or cash pays for it.",
+   "quotes": [
+    {
+     "letter": "M20251105",
+     "text": "Companies generally attempt to do deals that strengthen their strategic position."
+    },
+    {
+     "letter": "M20251105",
+     "text": "In fact, most deals have a sensible strategic rationale."
+    },
+    {
+     "letter": "M20240724",
+     "text": "In the 25 years ended in 2023, companies funded a majority of M&A deals with cash."
+    }
+   ]
+  },
+  {
+   "id": "cash",
+   "family": "capital",
+   "label": "Cash on the balance sheet",
+   "rx": "cash holdings|holding cash|cash balances?|excess cash",
+   "say": "Holding cash has a price, and it can also have a value. One paper is given over to why companies keep it.",
+   "quotes": [
+    {
+     "letter": "M20250805",
+     "text": "In either case, cash holdings are an issue of capital allocation and capital structure worthy of attention."
+    },
+    {
+     "letter": "M20250805",
+     "text": "The most prominent is the precautionary motive, which says that firms carry cash as a precaution against the inability to access capital as well as for immunization against shocks."
+    },
+    {
+     "letter": "M20250805",
+     "text": "Companies also retain cash because it provides option value."
+    }
+   ]
+  },
+  {
+   "id": "baserate",
+   "family": "base",
+   "label": "Base rates and reference classes",
+   "rx": "base rates?|reference class|inside view|outside view",
+   "say": "Before judging a case on its details, look at how similar cases have turned out.",
+   "quotes": [
+    {
+     "letter": "M20250219",
+     "text": "A base rate reflects the probabilities and payoffs for a specific reference class."
+    },
+    {
+     "letter": "M20250219",
+     "text": "Rather than considering each problem as unique, the base rate considers the results of a relevant reference class."
+    },
+    {
+     "letter": "M20250219",
+     "text": "The main challenge in applying base rates effectively is identifying an appropriate reference class."
+    }
+   ]
+  },
+  {
+   "id": "bayes",
+   "family": "base",
+   "label": "Updating beliefs",
+   "rx": "\\bBayes|Bayesian|prior probabilit",
+   "say": "Start from an initial belief and revise it as new evidence arrives, in proportion to how strong the evidence is.",
+   "quotes": [
+    {
+     "letter": "M20260210",
+     "text": "One sensible approach is to mimic the math of Bayes' Theorem by starting with an initial belief and updating that belief as new results appear."
+    },
+    {
+     "letter": "M20250219",
+     "text": "The formal way to do this is with Bayes' Theorem, which tells you the probability that a prior belief is true conditional on some event happening."
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "family": "base",
+   "label": "Probabilities and payoffs",
+   "rx": "expected value|payoffs?",
+   "say": "A good decision weighs how likely each outcome is and how much it pays, then insists on a margin of safety.",
+   "quotes": [
+    {
+     "letter": "M20250219",
+     "text": "Best practices in setting payoffs and probabilities include using base rates, applying sensitivity analysis and simulation, and, above all, always insisting on a margin of safety."
+    },
+    {
+     "letter": "M20250219",
+     "text": "Additional complexity does have a cost but we would argue that the insight gleaned from considering, say, five scenarios is a worthwhile trade-off."
+    }
+   ]
+  },
+  {
+   "id": "drawdown",
+   "family": "base",
+   "label": "Drawdowns are normal",
+   "rx": "drawdowns?",
+   "say": "Even the best investments fall a long way at times. The question is whether an investor can sit through it.",
+   "quotes": [
+    {
+     "letter": "M20250521",
+     "text": "Long-term investors need to be aware of the pattern of drawdowns and be prepared to face them when they inevitably occur."
+    },
+    {
+     "letter": "M20250521",
+     "text": "One of the hardest aspects of being a long-term investor is that even the best investments, or investment portfolios, suffer large drawdowns."
+    },
+    {
+     "letter": "M20250219",
+     "text": "Volatility drag and drawdowns are reasons it is psychologically difficult to deal with probabilistic systems."
+    }
+   ]
+  },
+  {
+   "id": "confidence",
+   "family": "base",
+   "label": "Confidence is not probability",
+   "rx": "overconfiden|confidence (interval|level|in)|calibrat|confident",
+   "say": "How likely something is and how sure you are of that estimate are different questions, and the papers keep them apart.",
+   "quotes": [
+    {
+     "letter": "M20250219",
+     "text": "Confidence in probabilities can be important when making investment decisions."
+    },
+    {
+     "letter": "M20250219",
+     "text": "Using probabilities instead of words is essential for clarity of communication and as a basis for feedback and learning."
+    },
+    {
+     "letter": "M20250219",
+     "text": "Consistent with the results in exhibit 6, the confidence in the forecasts exceeded the correctness."
+    }
+   ]
+  },
+  {
+   "id": "luck",
+   "family": "base",
+   "label": "Luck and skill",
+   "rx": "\\bluck\\b|\\bskill\\b",
+   "say": "Good results are partly luck. The papers try to separate what skill explains from what chance explains.",
+   "quotes": [
+    {
+     "letter": "M20241015",
+     "text": "They found that a significant percentage of companies that achieve good long-term results do so because of luck."
+    },
+    {
+     "letter": "M20241015",
+     "text": "These advantages are commonly the result of skill and luck and can precede a winner-take-most outcome and a rise in concentration."
+    },
+    {
+     "letter": "M20071214",
+     "text": "The basic idea is outstanding performance combines strong skill and good luck."
+    },
+    {
+     "letter": "M20060809",
+     "text": "Especially over short time horizons, luck may trump skill."
+    }
+   ]
+  },
+  {
+   "id": "forecast",
+   "family": "base",
+   "label": "The limits of forecasts",
+   "rx": "forecast(s|ing|ers?)?\\b",
+   "say": "Forecasts are usually poor, especially in hard-to-predict areas. The papers lean on ranges and scenarios.",
+   "quotes": [
+    {
+     "letter": "M20250219",
+     "text": "This is why the accuracy of forecasts in these domains tends to be poor."
+    },
+    {
+     "letter": "M20250219",
+     "text": "As a result, analyst earnings forecasts can be very inaccurate, especially in the case of declining sales."
+    },
+    {
+     "letter": "M20240604",
+     "text": "Returns for index funds are not the result of macroeconomic forecasts, factor analyses, or overweighting sectors, industries, or positions."
+    }
+   ]
+  },
+  {
+   "id": "uncertain",
+   "family": "base",
+   "label": "Uncertainty and unknown unknowns",
+   "rx": "Knightian|unknown unknowns|black swans?|uncertainty",
+   "say": "Some outcomes cannot be given a probability at all. The papers separate risk that can be measured from uncertainty that cannot.",
+   "quotes": [
+    {
+     "letter": "M20250219",
+     "text": "Most of what investors deal with is Knightian uncertainty, although it is best to think of the ability to set probabilities and payoffs along a continuum from the obvious to the impossible."
+    },
+    {
+     "letter": "M20250219",
+     "text": "With uncertainty, both the outcomes and the range of possible outcomes are unknown."
+    },
+    {
+     "letter": "M20250219",
+     "text": "Many outcomes that investors call black swans are really what he calls gray swans, or known unknowns."
+    }
+   ]
+  },
+  {
+   "id": "efficient",
+   "family": "mkt",
+   "label": "Market efficiency",
+   "rx": "market efficien|efficient market|market (in)?efficienc|markets? (is|are) (often |highly )?efficient|inefficienc",
+   "say": "Markets are often efficient, and the papers ask when and why they are not.",
+   "quotes": [
+    {
+     "letter": "M20260121",
+     "text": "The crowd is often wise, which means that the market is often efficient."
+    },
+    {
+     "letter": "M20260121",
+     "text": "In fact, their ability to find and close these gaps is one of the ways to explain why markets are efficient."
+    },
+    {
+     "letter": "M20260805",
+     "text": "The literature generally finds that these markets are highly, but not perfectly, efficient."
+    },
+    {
+     "letter": "M20050330",
+     "text": "Conversely, perfectly efficient markets afford no opportunity for excess returns."
+    },
+    {
+     "letter": "M20050330",
+     "text": "Markets that are always inefficient are a mug's game, because an investor has no assurance that the difference between price and value will vanish."
+    }
+   ]
+  },
+  {
+   "id": "otherside",
+   "family": "mkt",
+   "label": "Who is on the other side of the trade",
+   "rx": "other side of (the|a) (trade|transaction)|who is on the other side|counterpart(y|ies)",
+   "say": "Before acting on an idea of mispricing, ask who is selling to you and why they would.",
+   "quotes": [
+    {
+     "letter": "M20260121",
+     "text": "The question you should ask every time that you anticipate excess returns when buying or selling is \"who is on the other side?\""
+    },
+    {
+     "letter": "M20260121",
+     "text": "The objective is to have more analytical skill than your counterparty when you buy or sell a stock."
+    },
+    {
+     "letter": "M20260121",
+     "text": "The source of excess return from a given factor is relevant for answering the question of who is on the other side of a trade."
+    }
+   ]
+  },
+  {
+   "id": "crowds",
+   "family": "mkt",
+   "label": "The wisdom and madness of crowds",
+   "rx": "wisdom of crowds?|madness of crowds|diversity (breakdowns?|breaks|of opinion|of views)|crowds?\\b",
+   "say": "A crowd is accurate when its members hold varied views and act independently, and it goes wrong when they all lean the same way. His older papers call that a diversity breakdown.",
+   "quotes": [
+    {
+     "letter": "M20260121",
+     "text": "The wisdom of crowds depends on investors with heterogeneous views, a mechanism to aggregate information, and incentives to be right."
+    },
+    {
+     "letter": "M20260121",
+     "text": "When diversity breaks down, the wisdom of crowds transitions to the madness of crowds."
+    },
+    {
+     "letter": "M20250219",
+     "text": "Investors with diverse approaches interacting with one another generally produce accurate asset prices, as the wisdom of crowds predicts."
+    },
+    {
+     "letter": "M20050330",
+     "text": "Diversity breakdowns often lead to significant asset price changes."
+    },
+    {
+     "letter": "M20060815",
+     "text": "You need agent diversity, an aggregation mechanism, and some sort of incentives."
+    }
+   ]
+  },
+  {
+   "id": "concentration",
+   "family": "mkt",
+   "label": "Concentration in the market",
+   "rx": "concentration",
+   "say": "A handful of very large stocks now carry much of the market. The papers set that against how much value those companies create.",
+   "quotes": [
+    {
+     "letter": "M20240604",
+     "text": "Stock market concentration measures how much of the overall market capitalization is in a small number of stocks."
+    },
+    {
+     "letter": "M20240604",
+     "text": "But perhaps we should ask whether concentration was too low before."
+    },
+    {
+     "letter": "M20240604",
+     "text": "The expectations priced into the market may be wrong, but it would be hard to argue that the market capitalizations of the largest companies are without some fundamental support."
+    }
+   ]
+  },
+  {
+   "id": "active",
+   "family": "mkt",
+   "label": "Active managers and excess returns",
+   "rx": "active (management|managers?|investors?|funds?)|\\balpha\\b|excess returns?",
+   "say": "Beating the market is hard. The papers look at when it has been easier and what it takes.",
+   "quotes": [
+    {
+     "letter": "M20240604",
+     "text": "But active managers were challenged, with an average of 40 percent beating the market annually in the 1980s, 36 percent in the 1990s, and just 34 percent in the 2010s."
+    },
+    {
+     "letter": "M20240604",
+     "text": "When small caps outperform large caps, active managers outperform at a higher rate."
+    }
+   ]
+  },
+  {
+   "id": "horizon",
+   "family": "mkt",
+   "label": "The long-term investor",
+   "rx": "long-term investors?|time horizon|long term",
+   "say": "Long-term investors can do things short-term investors cannot, and they have to live through the declines to do it.",
+   "quotes": [
+    {
+     "letter": "M20241015",
+     "text": "One essential aspect of that analysis for long-term investors is an assessment of a company's prospects for sustainable value creation."
+    },
+    {
+     "letter": "M20250219",
+     "text": "The implication is that valuation depends in part on time horizon, as short-term investors will demand a higher risk premium to overcome their loss aversion than will long-term investors."
+    },
+    {
+     "letter": "M20240724",
+     "text": "Ideally, investors want to find companies that trigger wealth transfers that benefit long-term ongoing holders."
+    }
+   ]
+  },
+  {
+   "id": "intangible",
+   "family": "intang",
+   "label": "Intangible investment",
+   "rx": "intangible",
+   "say": "More of what companies spend now builds things that do not appear on the balance sheet. The papers adjust the figures to count it.",
+   "quotes": [
+    {
+     "letter": "M20241205",
+     "text": "In 1975, corporate tangible investment was roughly double that of intangible investment in the U.S."
+    },
+    {
+     "letter": "M20250805",
+     "text": "But that has been more than offset by a sharp increase in intangible investments."
+    },
+    {
+     "letter": "M20241015",
+     "text": "This modification recognizes the rise of intangible investments that companies expense on the income statement."
+    },
+    {
+     "letter": "M20251105",
+     "text": "The main challenge is determining how much of SG&A is a discretionary intangible investment and how much is a maintenance expense necessary to sustain current operations."
+    }
+   ]
+  },
+  {
+   "id": "options",
+   "family": "intang",
+   "label": "Growth as an option",
+   "rx": "real options?|optionality|\\boption value|growth opportunities",
+   "say": "Part of a company's value is its right, but not its duty, to invest later. That is treated like an option.",
+   "quotes": [
+    {
+     "letter": "M20260414",
+     "text": "A real option gives management the right, but not the obligation, to make non-financial, or real, investments in the business."
+    },
+    {
+     "letter": "M20250805",
+     "text": "The concept here is that companies hold cash because of its option value."
+    },
+    {
+     "letter": "M20260414",
+     "text": "Finally, you can often think of companies in the introduction stage as a bundle of real options."
+    }
+   ]
+  },
+  {
+   "id": "invest",
+   "family": "intang",
+   "label": "Capex, R&D and reinvestment",
+   "rx": "capital expenditures?|\\bcapex\\b|research and development|\\bR&D\\b|reinvest",
+   "say": "Capital allocation includes what a company spends inside the business: on plant, on research and on selling.",
+   "quotes": [
+    {
+     "letter": "M20240724",
+     "text": "Most capital allocation decisions relate to a firm's operations and require determining the prospects for satisfactory returns on investments such as M&A, capital expenditures, and intangible investments."
+    },
+    {
+     "letter": "M20251105",
+     "text": "Internal investments in the business include capital expenditures, working capital, investment R&D, and investment SG&A ex-R&D (which is an intangible investment)."
+    }
+   ]
+  },
+  {
+   "id": "buffett",
+   "family": "person",
+   "label": "Buffett and Munger",
+   "rx": "Buffett|Munger",
+   "say": "Berkshire Hathaway's two leaders are cited more than any other investors.",
+   "quotes": [
+    {
+     "letter": "M20240724",
+     "text": "Warren Buffett has said he is chary of issuing equity."
+    },
+    {
+     "letter": "M20250521",
+     "text": "Reacting to such a drawdown with equanimity, as Charlie Munger suggests we do, is no easy task."
+    },
+    {
+     "letter": "M20250521",
+     "text": "The partnership that Munger managed produced a compound annual growth rate of 19.8 percent from 1962 to 1975, but it suffered a 53.4 percent drawdown in the 2 years ended in 1974."
+    }
+   ]
+  },
+  {
+   "id": "grahams",
+   "family": "person",
+   "label": "Graham and earlier investors",
+   "rx": "Benjamin Graham|\\bGraham\\b|Keynes|Baruch",
+   "say": "He cites the older generation, Graham above all, for the margin of safety and for how crowds behave.",
+   "quotes": [
+    {
+     "letter": "M20250219",
+     "text": "Graham allowed that even investments with an attractive margin of safety only improve the chances of a profit but do not eliminate the possibility of a loss."
+    },
+    {
+     "letter": "M20250219",
+     "text": "For this reason, Graham suggested that portfolio diversification is the \"companion\" to the principle of margin of safety, reckoning that the more investments that have attractive gaps between value and price the more likely that the overall portfolio will fare well."
+    }
+   ]
+  },
+  {
+   "id": "scholars",
+   "family": "person",
+   "label": "The researchers he draws on",
+   "rx": "Tetlock|Kahneman|Taleb|Thorp|Meehl|Galton|Damodaran|Christensen|Porter|Helmer|Surowiecki|Shleifer|Treynor|Scott Page",
+   "say": "The papers lean heavily on academics and strategists, and name them: Tetlock on forecasting, Taleb on rare events, Porter and Christensen on strategy.",
+   "quotes": [
+    {
+     "letter": "M20250219",
+     "text": "Nassim Taleb believes in the bleed strategy and argues that extreme outcomes are underpriced."
+    },
+    {
+     "letter": "M20250219",
+     "text": "Thorp also successfully applied the Kelly criterion to the stock market."
+    },
+    {
+     "letter": "M20241015",
+     "text": "Porter argues that underlying change is quite limited after an industry goes through its emerging stage."
+    },
+    {
+     "letter": "M20070116",
+     "text": "Tetlock's research provides scholarly evidence of diversity's power."
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "family": "person",
+   "label": "Sports and games as teachers",
+   "rx": "\\bsports?\\b|baseball|football|basketball|poker|gambl|betting",
+   "say": "He often explains a market point with a game: baseball, basketball, poker or a bet.",
+   "quotes": [
+    {
+     "letter": "M20250219",
+     "text": "Ruth is considered one of the greatest baseball players of all time and yet was the career leader in strikeouts, a measure of offensive failure, when he retired."
+    },
+    {
+     "letter": "M20241015",
+     "text": "For instance, coaches in the National Basketball Association have a larger impact on outcomes than do managers in Major League Baseball."
+    },
+    {
+     "letter": "M20240604",
+     "text": "Just as a sports team might scout a competitor before a big game, an active manager can examine the S&P 500 to assess its strategy."
+    },
+    {
+     "letter": "M20040805",
+     "text": "Sports capture everyday issues like discipline and disorder, planning and improvisation, cooperation and competition, skill and luck."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "family": "world",
+   "label": "Artificial intelligence",
+   "rx": "artificial intelligence|\\bGen ?AI\\b|generative AI|machine learning|ChatGPT|large language model",
+   "say": "From 2024 on, AI is the main new subject: what it does to companies and to how investors work.",
+   "quotes": [
+    {
+     "letter": "M20260210",
+     "text": "The introduction of GenAI has spawned a series of opportunities and challenges for investors."
+    },
+    {
+     "letter": "M20260210",
+     "text": "Finally, GenAI will change how investors analyze opportunities."
+    },
+    {
+     "letter": "M20260121",
+     "text": "The narrative shifted from Google being behind OpenAI to being one of the best positioned companies with the infrastructure, distribution, and financial resources to deploy AI at scale."
+    }
+   ]
+  },
+  {
+   "id": "shocks",
+   "family": "world",
+   "label": "Shocks and the economic backdrop",
+   "rx": "COVID|pandemic|global financial crisis|dot-com",
+   "say": "Outside events show up as data points: the dot-com bust, the global financial crisis and the pandemic.",
+   "quotes": [
+    {
+     "letter": "M20250521",
+     "text": "Spikes of high frequency happen during the dot-com bust (2003), the global financial crisis (2009), and the market shock from COVID (2020)."
+    },
+    {
+     "letter": "M20241015",
+     "text": "The industry was still recovering from the large negative shock caused by the COVID-19 pandemic."
+    }
+   ]
+  }
+ ]
+}

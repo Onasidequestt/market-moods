@@ -1,0 +1,214 @@
+{
+ "slug": "mauboussin-papers",
+ "person": "Michael Mauboussin",
+ "doc": [
+  "paper",
+  "papers"
+ ],
+ "cite": "title_year",
+ "corpus": "~/marketmoods-studies/mauboussin-papers",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2004–05",
+   2004,
+   2006
+  ],
+  [
+   "2006–07",
+   2006,
+   2008
+  ],
+  [
+   "2020–21",
+   2020,
+   2022
+  ],
+  [
+   "2022–23",
+   2022,
+   2024
+  ],
+  [
+   "2024",
+   2024,
+   2025
+  ],
+  [
+   "2025",
+   2025,
+   2026
+  ],
+  [
+   "2026",
+   2026,
+   2027
+  ]
+ ],
+ "kicker": "A visual guide to the papers",
+ "title": "What Michael Mauboussin kept coming back to",
+ "byline": "at Legg Mason Capital Management and Counterpoint Global",
+ "hero": "Michael Mauboussin has written investment research for more than twenty years. We read {N} of his papers. Twenty are his own, written at Legg Mason Capital Management from {first} to 2007. The other 47, from 2020 to {last}, were written at Counterpoint Global, part of Morgan Stanley Investment Management, and each names Dan Callahan, CFA, as a co-author. So about 70 percent of what we read is co-signed, and what this page counts there is their joint writing. We marked which ideas each paper returns to. This page shows the pattern. The papers are free to read, and they are better than any summary of them.",
+ "source_url": "https://www.morganstanley.com/im/en-us/financial-advisor/insights/series/consilient-observer.html",
+ "source_btn": "Read the papers at Morgan Stanley",
+ "thesis": "The papers start from one rule: pay less than something is worth. Most of the rest is about how to judge worth, and how little anyone can know in advance.",
+ "lede": "They come back to the same few things: value is the cash a business will produce, the price already holds expectations, results drift back toward the average, and the right answer to most questions is a range of outcomes with odds attached.",
+ "tiles": [
+  [
+   "{N}",
+   "Papers read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all, roughly five novels"
+  ],
+  [
+   "20 of {N}",
+   "Papers he wrote alone, all at Legg Mason, 2004 to 2007"
+  ],
+  [
+   "47 of {N}",
+   "Papers co-written with Dan Callahan, 2020 to 2026"
+  ],
+  [
+   "{n:baserate} of {N}",
+   "Papers that use base rates or reference classes"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The papers run from about 1,700 to about 25,000 words, so an idea has more room to appear in the long ones. There are no papers between 2008 and 2019 (see How this was made), so those years are a gap, not a quiet period.",
+ "vs": {
+  "title": "Case by case, or against the record",
+  "explain": "Much of the writing describes a common habit and then the alternative the authors prefer.",
+  "left": "A common habit",
+  "right": "What the papers say",
+  "rows": [
+   [
+    "Treat each case as one of a kind.",
+    "baserate:1"
+   ],
+   [
+    "Trust a single forecast.",
+    "forecast:0"
+   ],
+   [
+    "Buy back stock whatever the price.",
+    "buyback:0"
+   ],
+   [
+    "Assume the crowd is always right, or always wrong.",
+    "crowds:1"
+   ]
+  ],
+  "take": "{q:payoff:0}"
+ },
+ "rules": {
+  "title": "Five things the papers caution against",
+  "items": [
+   [
+    "Treating each case as unique",
+    "baserate:1"
+   ],
+   [
+    "Relying on one forecast",
+    "forecast:0"
+   ],
+   [
+    "Mixing up confidence and probability",
+    "confidence:0"
+   ],
+   [
+    "Ignoring the margin of safety",
+    "payoff:0"
+   ],
+   [
+    "Buying at any price",
+    "buyback:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The names in the papers",
+  "explain": "These are research papers on investing, but they lean on people: the investors they cite, the academics they draw on, and the games they borrow from.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the papers add up to",
+  "explain": "Sorted by how each idea behaves across the {N} papers.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Returns above the cost of capital are what create value",
+     "Discounted cash flow as the way to value anything",
+     "Forecasts are weak, so use ranges and odds"
+    ]
+   },
+   {
+    "title": "Louder in some years",
+    "items": [
+     "Market efficiency, diversity breakdowns and crowds in the 2004 to 2007 papers",
+     "Intangible investment from 2020 on",
+     "What the price already expects, in 7 of 12 papers in 2020 and 2021"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "The early papers lean on psychology, complexity and sports; the later ones on measuring ROIC, cost of capital and moats",
+     "Base rates are absent from the 2004 and 2005 papers and appear in 4 of 7 in 2026",
+     "Artificial intelligence enters from 2024"
+    ]
+   }
+  ],
+  "take": "{q:pricevalue:3}"
+ },
+ "source": {
+  "title": "Read the papers themselves",
+  "para": "This page shows the pattern. The papers are where the reasoning lives, and Morgan Stanley Investment Management publishes each one free of charge.",
+  "buttons": [
+   [
+    "All Consilient Observer papers",
+    "https://www.morganstanley.com/im/en-us/financial-advisor/insights/series/consilient-observer.html"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "The {N} papers described below, dated by the date printed on each, {first}–{last}, about {wordsk},000 words. Twenty are from Legg Mason Capital Management, 2004 to 2007, read from copies the Internet Archive made of the firm's own pages (lmcm.com and leggmason.com). Forty-seven are Counterpoint Global papers, 2020 to 2026, read from the PDF files on morganstanley.com that his own site lists."
+  ],
+  [
+   "Who wrote them.",
+   "The 20 Legg Mason papers carry only his name. All 47 Counterpoint Global papers name two authors, Michael J. Mauboussin and Dan Callahan, CFA, and the text does not say which of them wrote which passage, so nothing here is credited to one of them alone. In all, 47 of {N} papers (70 percent) are co-signed."
+  ],
+  [
+   "What was left out.",
+   "His Credit Suisse papers (about 2013 to 2017) and BlueMountain papers, because the only copies his site lists are on a third-party site, and the Credit Suisse research pages in the Internet Archive give no way to tell which documents are his. The same goes for the 2008 to 2019 period overall, so this page has no papers from those years. Some Legg Mason papers listed in the archive could not be retrieved. Three Legg Mason papers from 2010 and 2011 are left out because they name no author. His books, book excerpts, talks and articles in other publications are left out. In each paper the endnotes, references, chart and table text and legal disclosures are removed."
+  ],
+  [
+   "The texts.",
+   "PDF files converted to plain text by machine. No document needed OCR. Quotations come from the body text only. Where the same paper appeared under two file names, it is counted once."
+  ]
+ ],
+ "affiliation": "Michael Mauboussin, Dan Callahan or Morgan Stanley Investment Management",
+ "owner": "the papers are © Morgan Stanley and Legg Mason.",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Michael Mauboussin Kept Coming Back To",
+  "subtitle": "The ideas that recur across 67 research papers, 2004 to 2026",
+  "summary": "A research head at Morgan Stanley Investment Management who writes with Dan Callahan. His papers return to price versus value, how long an advantage lasts, base rates, and the limits of forecasting.",
+  "facts": [
+   "67 papers, 2004 to 2026",
+   "40 ideas",
+   "119 checked quotations"
+  ]
+ }
+}

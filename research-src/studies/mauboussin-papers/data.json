@@ -1,0 +1,3103 @@
+{
+"families": [
+{
+"id": "value",
+"label": "Price, value and expectations",
+"color": "--c-ride"
+},
+{
+"id": "moat",
+"label": "Competitive advantage",
+"color": "--c-right"
+},
+{
+"id": "capital",
+"label": "Capital allocation",
+"color": "--c-cut"
+},
+{
+"id": "base",
+"label": "Probability and evidence",
+"color": "--c-stk"
+},
+{
+"id": "mkt",
+"label": "Markets and the crowd",
+"color": "--c-size"
+},
+{
+"id": "intang",
+"label": "Intangibles and investing for growth",
+"color": "--c-old"
+},
+{
+"id": "person",
+"label": "Who and what he leans on",
+"color": "--c-feel"
+},
+{
+"id": "world",
+"label": "The wider world",
+"color": "--c-world"
+}
+],
+"eras": [
+{
+"label": "2004–05"
+},
+{
+"label": "2006–07"
+},
+{
+"label": "2020–21"
+},
+{
+"label": "2022–23"
+},
+{
+"label": "2024"
+},
+{
+"label": "2025"
+},
+{
+"label": "2026"
+}
+],
+"min": 2,
+"letters": [
+{
+"id": "M20040805",
+"year": 2004,
+"title": "The Life of Game"
+},
+{
+"id": "M20041011",
+"year": 2004,
+"title": "Exploring Network Economics"
+},
+{
+"id": "M20041209",
+"year": 2004,
+"title": "The Economics of Customer Businesses"
+},
+{
+"id": "M20050114",
+"year": 2005,
+"title": "M&M on Valuation"
+},
+{
+"id": "M20050308",
+"year": 2005,
+"title": "Contrarian Investing"
+},
+{
+"id": "M20050330",
+"year": 2005,
+"title": "Capital Ideas Revisited"
+},
+{
+"id": "M20050520",
+"year": 2005,
+"title": "Capital Ideas Revisited—Part 2"
+},
+{
+"id": "M20050809",
+"year": 2005,
+"title": "Aver and Aversion"
+},
+{
+"id": "M20051028",
+"year": 2005,
+"title": "Are You an Expert?"
+},
+{
+"id": "M20060110",
+"year": 2006,
+"title": "Clear Thinking about Share Repurchase"
+},
+{
+"id": "M20060201",
+"year": 2006,
+"title": "Size Matters"
+},
+{
+"id": "M20060316",
+"year": 2006,
+"title": "Common Errors in DCF Models"
+},
+{
+"id": "M20060518",
+"year": 2006,
+"title": "Long-Term Investing in a Short-Term World"
+},
+{
+"id": "M20060809",
+"year": 2006,
+"title": "How Do You Compare?"
+},
+{
+"id": "M20060815",
+"year": 2006,
+"title": "Interdisciplinary Perspectives on Risk"
+},
+{
+"id": "M20070116",
+"year": 2007,
+"title": "The Importance of Diverse Thinking"
+},
+{
+"id": "M20070320",
+"year": 2007,
+"title": "Explaining the Wisdom of Crowds"
+},
+{
+"id": "M20070523",
+"year": 2007,
+"title": "Turtles in Omaha"
+},
+{
+"id": "M20070723",
+"year": 2007,
+"title": "What You See and What You Get"
+},
+{
+"id": "M20071214",
+"year": 2007,
+"title": "Death, Taxes, and Reversion to the Mean"
+},
+{
+"id": "M20200319",
+"year": 2020,
+"title": "BIN There, Done That: How to Reduce the Sources of Forecasting Error"
+},
+{
+"id": "M20200414",
+"year": 2020,
+"title": "Dispersion and Alpha Conversion How Dispersion Creates the Opportunity to Express Skill"
+},
+{
+"id": "M20200520",
+"year": 2020,
+"title": "Myth Busting, Popular Delusions, and the Variant Perception"
+},
+{
+"id": "M20200609",
+"year": 2020,
+"title": "The Math of Value and Growth: Growth, Return on Capital, and the Discount Rate"
+},
+{
+"id": "M20200915",
+"year": 2020,
+"title": "One Job: Expectations and the Role of Intangible Investments"
+},
+{
+"id": "M20201221",
+"year": 2020,
+"title": "WACC and Vol: Valuation for Companies with Real Options"
+},
+{
+"id": "M20210414",
+"year": 2021,
+"title": "Market-Expected Return on Investment: Bridging Accounting and Valuation"
+},
+{
+"id": "M20210519",
+"year": 2021,
+"title": "The Economics of Customer Businesses Calculating Customer-Based Corporate Valuation"
+},
+{
+"id": "M20210623",
+"year": 2021,
+"title": "The Impact of Intangibles on Base Rates"
+},
+{
+"id": "M20210803",
+"year": 2021,
+"title": "Everything Is a DCF Model: A Mantra for Valuing Cash-Generating Assets"
+},
+{
+"id": "M20210908",
+"year": 2021,
+"title": "Turn and Face the Strange: Overcoming Barriers to Change in Sports and Investing"
+},
+{
+"id": "M20211006",
+"year": 2021,
+"title": "Categorizing for Clarity: Cash Flow Statement Adjustments to Improve Insight"
+},
+{
+"id": "M20220127",
+"year": 2022,
+"title": "Underestimating the Red Queen: Measuring Growth and Maintenance Investments"
+},
+{
+"id": "M20220316",
+"year": 2022,
+"title": "Feedback: Information as a Basis for Improvement"
+},
+{
+"id": "M20220412",
+"year": 2022,
+"title": "Intangibles and Earnings: Improving the Usefulness of Financial Statements"
+},
+{
+"id": "M20220510",
+"year": 2022,
+"title": "Wealth Transfers: Redistribution of Value via Capital Allocation"
+},
+{
+"id": "M20220615",
+"year": 2022,
+"title": "New Business Boom and Bust: How Capitalism Experiments"
+},
+{
+"id": "M20220720",
+"year": 2022,
+"title": "Good Losses, Bad Losses: All Losses Are Not Created Equal"
+},
+{
+"id": "M20220915",
+"year": 2022,
+"title": "Market Share: Understanding Competitive Advantage Through Market Power"
+},
+{
+"id": "M20221006",
+"year": 2022,
+"title": "Return on Invested Capital: How to Calculate ROIC and Handle Common Issues"
+},
+{
+"id": "M20221109",
+"year": 2022,
+"title": "ROIC and Intangible Assets: A Look at How Adjustments for Intangibles Affect ROIC"
+},
+{
+"id": "M20230215",
+"year": 2023,
+"title": "Cost of Capital: A Practical Guide to Measuring Opportunity Cost"
+},
+{
+"id": "M20230322",
+"year": 2023,
+"title": "Confidence: Methods to Assess Confidence Under Uncertainty"
+},
+{
+"id": "M20230418",
+"year": 2023,
+"title": "Stock-Based Compensation: Unpacking the Issues"
+},
+{
+"id": "M20230606",
+"year": 2023,
+"title": "ROIC and the Investment Process: ROICs, How They Change, and Shareholder Returns"
+},
+{
+"id": "M20230725",
+"year": 2023,
+"title": "Birth, Death, and Wealth Creation: Why Investors Need to Understand Corporate Demographics"
+},
+{
+"id": "M20230926",
+"year": 2023,
+"title": "Trading Stages in the Company Life Cycle"
+},
+{
+"id": "M20231024",
+"year": 2023,
+"title": "Total Shareholder Return: Linking The Drivers of Total Returns to Fundamentals"
+},
+{
+"id": "M20231213",
+"year": 2023,
+"title": "Pattern Recognition: Opportunities and Limits"
+},
+{
+"id": "M20240130",
+"year": 2024,
+"title": "Increasing Returns: Identifying Forms of Increasing Returns and What Drives Them"
+},
+{
+"id": "M20240228",
+"year": 2024,
+"title": "Cost of Capital and Capital Allocation: Investment in the Era of \"Easy Money\""
+},
+{
+"id": "M20240423",
+"year": 2024,
+"title": "Valuation Multiples: What They Miss, Why They Differ, and the Link to Fundamentals"
+},
+{
+"id": "M20240604",
+"year": 2024,
+"title": "Stock Market Concentration: How Much Is Too Much?"
+},
+{
+"id": "M20240724",
+"year": 2024,
+"title": "Which One Is It?: Equity Issuance and Retirement"
+},
+{
+"id": "M20241015",
+"year": 2024,
+"title": "Measuring the Moat: Assessing the Magnitude and Sustainability of Value Creation"
+},
+{
+"id": "M20241205",
+"year": 2024,
+"title": "Charts From the Vault: Pictures to Ponder"
+},
+{
+"id": "M20250219",
+"year": 2025,
+"title": "Probabilities and Payoffs: The Practicalities and Psychology of Expected Value"
+},
+{
+"id": "M20250521",
+"year": 2025,
+"title": "Drawdowns and Recoveries: Base Rates for Bottoms and Bounces"
+},
+{
+"id": "M20250805",
+"year": 2025,
+"title": "Cash Holdings: Data, Theory, and Alternatives"
+},
+{
+"id": "M20251105",
+"year": 2025,
+"title": "Capital Allocation: Results, Analysis, and Assessment (Updated)"
+},
+{
+"id": "M20260121",
+"year": 2026,
+"title": "Who Is On the Other Side? A Framework for Understanding Market (In)Efficiency"
+},
+{
+"id": "M20260210",
+"year": 2026,
+"title": "Bayes and Base Rates: How History Can Guide Our Assessment of the Future"
+},
+{
+"id": "M20260414",
+"year": 2026,
+"title": "Competitive Advantage Period: The Neglected Value Driver"
+},
+{
+"id": "M20260513",
+"year": 2026,
+"title": "Bayes and Base Rates 2.0: How History Can Guide Our Assessment of the Future"
+},
+{
+"id": "M20260618",
+"year": 2026,
+"title": "Opportunities and Expectations: The Present Value of Growth Opportunities in Valuation"
+},
+{
+"id": "M20260805",
+"year": 2026,
+"title": "The Wisdom of Crowds in Markets: Crowd Behavior in Prediction, Betting, and Stock Markets"
+},
+{
+"id": "M20260901",
+"year": 2026,
+"title": "Public to Private Equity in the United States: A Long-Term Look"
+}
+],
+"years": [
+{
+"year": 2004,
+"memos": [
+{
+"id": "M20040805",
+"title": "The Life of Game",
+"date": "2004-08-05",
+"words": 3466,
+"src": "https://web.archive.org/web/20050308155950/http://www.leggmason.com:80/funds/knowledge/mauboussin/TheLifeofGame08041.pdf"
+},
+{
+"id": "M20041011",
+"title": "Exploring Network Economics",
+"date": "2004-10-11",
+"words": 5061,
+"src": "https://web.archive.org/web/20110302041523/http://lmcm.com:80/pdf/ExploringNetworkEconomicsRevised.pdf"
+},
+{
+"id": "M20041209",
+"title": "The Economics of Customer Businesses",
+"date": "2004-12-09",
+"words": 5288,
+"src": "https://web.archive.org/web/20050305234600/http://www.leggmason.com:80/funds/knowledge/mauboussin/The_Economics_of_Customer_Businesses_12_09.pdf"
+}
+]
+},
+{
+"year": 2005,
+"memos": [
+{
+"id": "M20050114",
+"title": "M&M on Valuation",
+"date": "2005-01-14",
+"words": 3386,
+"src": "https://web.archive.org/web/20051025220058/http://www.leggmason.com:80/funds/knowledge/mauboussin/MMonValuation_LMWWversion.pdf"
+},
+{
+"id": "M20050308",
+"title": "Contrarian Investing",
+"date": "2005-03-08",
+"words": 2415,
+"src": "https://web.archive.org/web/20061018083005/http://www.lmcm.com/pdf/CInvesting.pdf"
+},
+{
+"id": "M20050330",
+"title": "Capital Ideas Revisited",
+"date": "2005-03-30",
+"words": 7078,
+"src": "https://web.archive.org/web/20061018083057/http://www.lmcm.com/pdf/CIR.pdf"
+},
+{
+"id": "M20050520",
+"title": "Capital Ideas Revisited—Part 2",
+"date": "2005-05-20",
+"words": 3933,
+"src": "https://web.archive.org/web/20061018083030/http://www.lmcm.com/pdf/CIR2.pdf"
+},
+{
+"id": "M20050809",
+"title": "Aver and Aversion",
+"date": "2005-08-09",
+"words": 1915,
+"src": "https://web.archive.org/web/20061018082929/http://www.lmcm.com/pdf/AverandAversion1.pdf"
+},
+{
+"id": "M20051028",
+"title": "Are You an Expert?",
+"date": "2005-10-28",
+"words": 3560,
+"src": "https://web.archive.org/web/20061018082902/http://www.lmcm.com/pdf/AreYouanExpert1.pdf"
+}
+]
+},
+{
+"year": 2006,
+"memos": [
+{
+"id": "M20060110",
+"title": "Clear Thinking about Share Repurchase",
+"date": "2006-01-10",
+"words": 6995,
+"src": "https://web.archive.org/web/20061018082943/http://www.lmcm.com/pdf/ClearThinkingAboutShareRepurchase.pdf"
+},
+{
+"id": "M20060201",
+"title": "Size Matters",
+"date": "2006-02-01",
+"words": 4508,
+"src": "https://web.archive.org/web/20060304102314/http://www.leggmason.com:80/funds/knowledge/mauboussin/Mauboussin_on_Strategy_020106.pdf"
+},
+{
+"id": "M20060316",
+"title": "Common Errors in DCF Models",
+"date": "2006-03-16",
+"words": 4032,
+"src": "https://web.archive.org/web/20061018082912/http://www.lmcm.com/pdf/CommonErrors.pdf"
+},
+{
+"id": "M20060518",
+"title": "Long-Term Investing in a Short-Term World",
+"date": "2006-05-18",
+"words": 4282,
+"src": "https://web.archive.org/web/20060626014224/http://www.leggmason.com:80/funds/knowledge/mauboussin/Long-Term_Investing_Short-Term_World.pdf"
+},
+{
+"id": "M20060809",
+"title": "How Do You Compare?",
+"date": "2006-08-09",
+"words": 4993,
+"src": "https://web.archive.org/web/20060821015137/http://www.leggmason.com:80/funds/knowledge/mauboussin/Mauboussin_on_Strategy_080906.pdf"
+},
+{
+"id": "M20060815",
+"title": "Interdisciplinary Perspectives on Risk",
+"date": "2006-08-15",
+"words": 2025,
+"src": "https://web.archive.org/web/20061015142630/http://www.leggmason.com/funds/knowledge/mauboussin/Mauboussin_on_Strategy_081506.pdf"
+}
+]
+},
+{
+"year": 2007,
+"memos": [
+{
+"id": "M20070116",
+"title": "The Importance of Diverse Thinking",
+"date": "2007-01-16",
+"words": 3885,
+"src": "https://web.archive.org/web/20070306232216/http://www.leggmason.com:80/funds/knowledge/mauboussin/DiverseThinking.pdf"
+},
+{
+"id": "M20070320",
+"title": "Explaining the Wisdom of Crowds",
+"date": "2007-03-20",
+"words": 4386,
+"src": "https://web.archive.org/web/20100326172649/http://www.lmcm.com:80/pdf/Explaining_the_Wisdom_of_Crowds.pdf"
+},
+{
+"id": "M20070523",
+"title": "Turtles in Omaha",
+"date": "2007-05-23",
+"words": 3059,
+"src": "https://web.archive.org/web/20071021120858/http://www.leggmason.com/funds/knowledge/mauboussin/TurtlesOmaha.pdf"
+},
+{
+"id": "M20070723",
+"title": "What You See and What You Get",
+"date": "2007-07-23",
+"words": 6391,
+"src": "https://web.archive.org/web/20071021122025/http://www.leggmason.com/funds/knowledge/mauboussin/WhatYouSee.pdf"
+},
+{
+"id": "M20071214",
+"title": "Death, Taxes, and Reversion to the Mean",
+"date": "2007-12-14",
+"words": 4426,
+"src": "https://web.archive.org/web/20101128214458/http://www.lmcm.com/pdf/DeathTaxesandReversionToTheMean.pdf"
+}
+]
+},
+{
+"year": 2008,
+"memos": []
+},
+{
+"year": 2009,
+"memos": []
+},
+{
+"year": 2010,
+"memos": []
+},
+{
+"year": 2011,
+"memos": []
+},
+{
+"year": 2012,
+"memos": []
+},
+{
+"year": 2013,
+"memos": []
+},
+{
+"year": 2014,
+"memos": []
+},
+{
+"year": 2015,
+"memos": []
+},
+{
+"year": 2016,
+"memos": []
+},
+{
+"year": 2017,
+"memos": []
+},
+{
+"year": 2018,
+"memos": []
+},
+{
+"year": 2019,
+"memos": []
+},
+{
+"year": 2020,
+"memos": [
+{
+"id": "M20200319",
+"title": "BIN There, Done That: How to Reduce the Sources of Forecasting Error",
+"date": "2020-03-19",
+"words": 5443,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_bintheredonethat_us.pdf"
+},
+{
+"id": "M20200414",
+"title": "Dispersion and Alpha Conversion How Dispersion Creates the Opportunity to Express Skill",
+"date": "2020-04-14",
+"words": 3631,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/dispersion-and-alpha-conversion.pdf"
+},
+{
+"id": "M20200520",
+"title": "Myth Busting, Popular Delusions, and the Variant Perception",
+"date": "2020-05-20",
+"words": 2891,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_mythbustingpopulardelusions_en.pdf"
+},
+{
+"id": "M20200609",
+"title": "The Math of Value and Growth: Growth, Return on Capital, and the Discount Rate",
+"date": "2020-06-09",
+"words": 3122,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_themathofvalueandgrowth.pdf"
+},
+{
+"id": "M20200915",
+"title": "One Job: Expectations and the Role of Intangible Investments",
+"date": "2020-09-15",
+"words": 7132,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_onejob.pdf"
+},
+{
+"id": "M20201221",
+"title": "WACC and Vol: Valuation for Companies with Real Options",
+"date": "2020-12-21",
+"words": 2572,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/articles_waccandvol.pdf"
+}
+]
+},
+{
+"year": 2021,
+"memos": [
+{
+"id": "M20210414",
+"title": "Market-Expected Return on Investment: Bridging Accounting and Valuation",
+"date": "2021-04-14",
+"words": 5061,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_marketexpectedreturnoninvestment_en.pdf"
+},
+{
+"id": "M20210519",
+"title": "The Economics of Customer Businesses Calculating Customer-Based Corporate Valuation",
+"date": "2021-05-19",
+"words": 9937,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_theeconomicsofcustomerbusinessesV2_us.pdf"
+},
+{
+"id": "M20210623",
+"title": "The Impact of Intangibles on Base Rates",
+"date": "2021-06-23",
+"words": 2439,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_theimpactofintangiblesonbaserates.pdf"
+},
+{
+"id": "M20210803",
+"title": "Everything Is a DCF Model: A Mantra for Valuing Cash-Generating Assets",
+"date": "2021-08-03",
+"words": 4045,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_everythingisadcfmodel_us.pdf"
+},
+{
+"id": "M20210908",
+"title": "Turn and Face the Strange: Overcoming Barriers to Change in Sports and Investing",
+"date": "2021-09-08",
+"words": 8866,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_turnandfacethestrange_us.pdf"
+},
+{
+"id": "M20211006",
+"title": "Categorizing for Clarity: Cash Flow Statement Adjustments to Improve Insight",
+"date": "2021-10-06",
+"words": 3972,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_categorizingforclarity.pdf"
+}
+]
+},
+{
+"year": 2022,
+"memos": [
+{
+"id": "M20220127",
+"title": "Underestimating the Red Queen: Measuring Growth and Maintenance Investments",
+"date": "2022-01-27",
+"words": 5571,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_underestimatingtheredqueen.pdf"
+},
+{
+"id": "M20220316",
+"title": "Feedback: Information as a Basis for Improvement",
+"date": "2022-03-16",
+"words": 6765,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_feedback.pdf"
+},
+{
+"id": "M20220412",
+"title": "Intangibles and Earnings: Improving the Usefulness of Financial Statements",
+"date": "2022-04-12",
+"words": 3212,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_intangiblesandearnings_us.pdf"
+},
+{
+"id": "M20220510",
+"title": "Wealth Transfers: Redistribution of Value via Capital Allocation",
+"date": "2022-05-10",
+"words": 1655,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_wealthtransfers_us.pdf"
+},
+{
+"id": "M20220615",
+"title": "New Business Boom and Bust: How Capitalism Experiments",
+"date": "2022-06-15",
+"words": 2352,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_newbuinessboomandbust_us.pdf"
+},
+{
+"id": "M20220720",
+"title": "Good Losses, Bad Losses: All Losses Are Not Created Equal",
+"date": "2022-07-20",
+"words": 1835,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_goodlossesbadlosses.pdf"
+},
+{
+"id": "M20220915",
+"title": "Market Share: Understanding Competitive Advantage Through Market Power",
+"date": "2022-09-15",
+"words": 11713,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_marketshare.pdf"
+},
+{
+"id": "M20221006",
+"title": "Return on Invested Capital: How to Calculate ROIC and Handle Common Issues",
+"date": "2022-10-06",
+"words": 12769,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_returnoninvestedcapital.pdf"
+},
+{
+"id": "M20221109",
+"title": "ROIC and Intangible Assets: A Look at How Adjustments for Intangibles Affect ROIC",
+"date": "2022-11-09",
+"words": 2391,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_roicandintangibleassets_us.pdf"
+}
+]
+},
+{
+"year": 2023,
+"memos": [
+{
+"id": "M20230215",
+"title": "Cost of Capital: A Practical Guide to Measuring Opportunity Cost",
+"date": "2023-02-15",
+"words": 13821,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_costofcapital.pdf"
+},
+{
+"id": "M20230322",
+"title": "Confidence: Methods to Assess Confidence Under Uncertainty",
+"date": "2023-03-22",
+"words": 3015,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_confidence.pdf"
+},
+{
+"id": "M20230418",
+"title": "Stock-Based Compensation: Unpacking the Issues",
+"date": "2023-04-18",
+"words": 8341,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_stockbasedcompensation.pdf"
+},
+{
+"id": "M20230606",
+"title": "ROIC and the Investment Process: ROICs, How They Change, and Shareholder Returns",
+"date": "2023-06-06",
+"words": 5254,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_roicandtheinvestmentprocess.pdf"
+},
+{
+"id": "M20230725",
+"title": "Birth, Death, and Wealth Creation: Why Investors Need to Understand Corporate Demographics",
+"date": "2023-07-25",
+"words": 6776,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_birthdeathandwealthcreation.pdf"
+},
+{
+"id": "M20230926",
+"title": "Trading Stages in the Company Life Cycle",
+"date": "2023-09-26",
+"words": 5247,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_tradingstagesinthecompanylifecycle.pdf"
+},
+{
+"id": "M20231024",
+"title": "Total Shareholder Return: Linking The Drivers of Total Returns to Fundamentals",
+"date": "2023-10-24",
+"words": 7865,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_totalshareholderreturns.pdf"
+},
+{
+"id": "M20231213",
+"title": "Pattern Recognition: Opportunities and Limits",
+"date": "2023-12-13",
+"words": 4838,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_patternrecognition.pdf"
+}
+]
+},
+{
+"year": 2024,
+"memos": [
+{
+"id": "M20240130",
+"title": "Increasing Returns: Identifying Forms of Increasing Returns and What Drives Them",
+"date": "2024-01-30",
+"words": 6207,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_increasingreturns.pdf"
+},
+{
+"id": "M20240228",
+"title": "Cost of Capital and Capital Allocation: Investment in the Era of \"Easy Money\"",
+"date": "2024-02-28",
+"words": 4701,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_costofcapitalandcapitalallocation.pdf"
+},
+{
+"id": "M20240423",
+"title": "Valuation Multiples: What They Miss, Why They Differ, and the Link to Fundamentals",
+"date": "2024-04-23",
+"words": 5214,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_valuationmultiples.pdf"
+},
+{
+"id": "M20240604",
+"title": "Stock Market Concentration: How Much Is Too Much?",
+"date": "2024-06-04",
+"words": 4021,
+"src": "https://www.morganstanley.com/im/publication/insights/articles/article_stockmarketconcentration.pdf"
+},
+{
+"id": "M20240724",
+"title": "Which One Is It?: Equity Issuance and Retirement",
+"date": "2024-07-24",
+"words": 4969,
+"src": "https://www.morganstanley.com/im/publication/insights/articles/article_whichoneisitequityissuanceretirement.pdf"
+},
+{
+"id": "M20241015",
+"title": "Measuring the Moat: Assessing the Magnitude and Sustainability of Value Creation",
+"date": "2024-10-15",
+"words": 25367,
+"src": "https://www.morganstanley.com/im/publication/insights/articles/article_measuringthemoat.pdf"
+},
+{
+"id": "M20241205",
+"title": "Charts From the Vault: Pictures to Ponder",
+"date": "2024-12-05",
+"words": 4778,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_chartsfromthevaultpicturestoponder.pdf"
+}
+]
+},
+{
+"year": 2025,
+"memos": [
+{
+"id": "M20250219",
+"title": "Probabilities and Payoffs: The Practicalities and Psychology of Expected Value",
+"date": "2025-02-19",
+"words": 12475,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_probabilitiesandpayoffs.pdf"
+},
+{
+"id": "M20250521",
+"title": "Drawdowns and Recoveries: Base Rates for Bottoms and Bounces",
+"date": "2025-05-21",
+"words": 5795,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_drawdownsandrecoveries_ltr.pdf"
+},
+{
+"id": "M20250805",
+"title": "Cash Holdings: Data, Theory, and Alternatives",
+"date": "2025-08-05",
+"words": 6668,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_consilient-observer-cash-holdings_ltr.pdf"
+},
+{
+"id": "M20251105",
+"title": "Capital Allocation: Results, Analysis, and Assessment (Updated)",
+"date": "2025-11-05",
+"words": 19066,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_capitalallocation.pdf"
+}
+]
+},
+{
+"year": 2026,
+"memos": [
+{
+"id": "M20260121",
+"title": "Who Is On the Other Side? A Framework for Understanding Market (In)Efficiency",
+"date": "2026-01-21",
+"words": 23142,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_whoisontheotherside.pdf"
+},
+{
+"id": "M20260210",
+"title": "Bayes and Base Rates: How History Can Guide Our Assessment of the Future",
+"date": "2026-02-10",
+"words": 2725,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_bayesandbaserates_ltr.pdf"
+},
+{
+"id": "M20260414",
+"title": "Competitive Advantage Period: The Neglected Value Driver",
+"date": "2026-04-14",
+"words": 15497,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_theneglectedvaluedriver_ltr.pdf"
+},
+{
+"id": "M20260513",
+"title": "Bayes and Base Rates 2.0: How History Can Guide Our Assessment of the Future",
+"date": "2026-05-13",
+"words": 1937,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_bayesandbaserates2_ltr.pdf"
+},
+{
+"id": "M20260618",
+"title": "Opportunities and Expectations: The Present Value of Growth Opportunities in Valuation",
+"date": "2026-06-18",
+"words": 1984,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_opportunitiesandexpectations_ltr.pdf"
+},
+{
+"id": "M20260805",
+"title": "The Wisdom of Crowds in Markets: Crowd Behavior in Prediction, Betting, and Stock Markets",
+"date": "2026-08-05",
+"words": 14648,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/article_thewisdomofcrowds_ltr.pdf"
+},
+{
+"id": "M20260901",
+"title": "Public to Private Equity in the United States: A Long-Term Look",
+"date": "2026-09-01",
+"words": 20425,
+"src": "https://www.morganstanley.com/content/dam/im/assets/publication/thought-leadership/consilient-observer/articles_publictoprivateequityintheusalongtermlook_us.pdf"
+}
+]
+}
+],
+"totals": {
+"letters": 67,
+"words": 427234,
+"first": 2004,
+"last": 2026
+},
+"themes": [
+{
+"id": "costcap",
+"family": "value",
+"label": "The opportunity cost of capital",
+"say": "A company creates value only when it earns more than its capital could earn elsewhere.",
+"quotes": [
+{
+"letter": "M20241015",
+"text": "Having a positive ROIC is not enough because capital has an opportunity cost, the value of the next best alternative for spending that capital."
+},
+{
+"letter": "M20251105",
+"text": "Management's goal should be to create value by making investments that earn a return in excess of the opportunity cost of capital."
+},
+{
+"letter": "M20240604",
+"text": "Opportunity cost is a key concept in capital allocation."
+}
+],
+"n": 35,
+"mentions": 426,
+"bits": "0111000001010000001100011111010001010011110110110111101101111010100",
+"era": [
+[
+3,
+9
+],
+[
+4,
+11
+],
+[
+6,
+12
+],
+[
+10,
+17
+],
+[
+6,
+7
+],
+[
+3,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "invest",
+"family": "intang",
+"label": "Capex, R&D and reinvestment",
+"say": "Capital allocation includes what a company spends inside the business: on plant, on research and on selling.",
+"quotes": [
+{
+"letter": "M20240724",
+"text": "Most capital allocation decisions relate to a firm's operations and require determining the prospects for satisfactory returns on investments such as M&A, capital expenditures, and intangible investments."
+},
+{
+"letter": "M20251105",
+"text": "Internal investments in the business include capital expenditures, working capital, investment R&D, and investment SG&A ex-R&D (which is an intangible investment)."
+}
+],
+"n": 35,
+"mentions": 491,
+"bits": "0100000001101000001000101011000111100111110111110111011110110110001",
+"era": [
+[
+1,
+9
+],
+[
+4,
+11
+],
+[
+5,
+12
+],
+[
+13,
+17
+],
+[
+6,
+7
+],
+[
+3,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "acq",
+"family": "capital",
+"label": "Acquisitions",
+"say": "A deal is judged by the premium paid against the value it adds, and by whether stock or cash pays for it.",
+"quotes": [
+{
+"letter": "M20251105",
+"text": "Companies generally attempt to do deals that strengthen their strategic position."
+},
+{
+"letter": "M20251105",
+"text": "In fact, most deals have a sensible strategic rationale."
+},
+{
+"letter": "M20240724",
+"text": "In the 25 years ended in 2023, companies funded a majority of M&A deals with cash."
+}
+],
+"n": 33,
+"mentions": 378,
+"bits": "0011010001010100101000011001100110110011010001011011011100111011001",
+"era": [
+[
+3,
+9
+],
+[
+5,
+11
+],
+[
+5,
+12
+],
+[
+9,
+17
+],
+[
+5,
+7
+],
+[
+2,
+4
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "dcf",
+"family": "value",
+"label": "Value is the present value of cash flows",
+"say": "Whatever the asset, value comes back to the cash it will produce, discounted to today.",
+"quotes": [
+{
+"letter": "M20240724",
+"text": "Value, for assets that generate cash, is the present value of future cash flows."
+},
+{
+"letter": "M20251105",
+"text": "The value of a business is the present value of future free cash flow (FCF), defined as net operating profit after taxes (NOPAT) minus investment in future growth."
+}
+],
+"n": 32,
+"mentions": 380,
+"bits": "0011000001010000001100011111010100100101110111110011011000110010011",
+"era": [
+[
+2,
+9
+],
+[
+4,
+11
+],
+[
+7,
+12
+],
+[
+10,
+17
+],
+[
+4,
+7
+],
+[
+2,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "active",
+"family": "mkt",
+"label": "Active managers and excess returns",
+"say": "Beating the market is hard. The papers look at when it has been easier and what it takes.",
+"quotes": [
+{
+"letter": "M20240604",
+"text": "But active managers were challenged, with an average of 40 percent beating the market annually in the 1980s, 36 percent in the 1990s, and just 34 percent in the 2010s."
+},
+{
+"letter": "M20240604",
+"text": "When small caps outperform large caps, active managers outperform at a higher rate."
+}
+],
+"n": 30,
+"mentions": 289,
+"bits": "0101011001001001010111101010001001000000010011100001100111011010011",
+"era": [
+[
+4,
+9
+],
+[
+5,
+11
+],
+[
+6,
+12
+],
+[
+5,
+17
+],
+[
+3,
+7
+],
+[
+3,
+4
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "intangible",
+"family": "intang",
+"label": "Intangible investment",
+"say": "More of what companies spend now builds things that do not appear on the balance sheet. The papers adjust the figures to count it.",
+"quotes": [
+{
+"letter": "M20241205",
+"text": "In 1975, corporate tangible investment was roughly double that of intangible investment in the U.S."
+},
+{
+"letter": "M20250805",
+"text": "But that has been more than offset by a sharp increase in intangible investments."
+},
+{
+"letter": "M20241015",
+"text": "This modification recognizes the rise of intangible investments that companies expense on the income statement."
+},
+{
+"letter": "M20251105",
+"text": "The main challenge is determining how much of SG&A is a discretionary intangible investment and how much is a maintenance expense necessary to sustain current operations."
+}
+],
+"n": 30,
+"mentions": 695,
+"bits": "0000000000000000001000111011110111110111110010100111001100110011001",
+"era": [
+[
+0,
+9
+],
+[
+1,
+11
+],
+[
+8,
+12
+],
+[
+11,
+17
+],
+[
+5,
+7
+],
+[
+2,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "scholars",
+"family": "person",
+"label": "The researchers he draws on",
+"say": "The papers lean heavily on academics and strategists, and name them: Tetlock on forecasting, Taleb on rare events, Porter and Christensen on strategy.",
+"quotes": [
+{
+"letter": "M20250219",
+"text": "Nassim Taleb believes in the bleed strategy and argues that extreme outcomes are underpriced."
+},
+{
+"letter": "M20250219",
+"text": "Thorp also successfully applied the Kelly criterion to the stock market."
+},
+{
+"letter": "M20241015",
+"text": "Porter argues that underlying change is quite limited after an industry goes through its emerging stage."
+},
+{
+"letter": "M20070116",
+"text": "Tetlock's research provides scholarly evidence of diversity's power."
+}
+],
+"n": 30,
+"mentions": 244,
+"bits": "1010111010100001110110110000010001000011011000111001001010001110010",
+"era": [
+[
+6,
+9
+],
+[
+5,
+11
+],
+[
+4,
+12
+],
+[
+8,
+17
+],
+[
+2,
+7
+],
+[
+1,
+4
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "forecast",
+"family": "base",
+"label": "The limits of forecasts",
+"say": "Forecasts are usually poor, especially in hard-to-predict areas. The papers lean on ranges and scenarios.",
+"quotes": [
+{
+"letter": "M20250219",
+"text": "This is why the accuracy of forecasts in these domains tends to be poor."
+},
+{
+"letter": "M20250219",
+"text": "As a result, analyst earnings forecasts can be very inaccurate, especially in the case of declining sales."
+},
+{
+"letter": "M20240604",
+"text": "Returns for index funds are not the result of macroeconomic forecasts, factor analyses, or overweighting sectors, industries, or positions."
+}
+],
+"n": 25,
+"mentions": 333,
+"bits": "0001001010010001000110001001110001000000011001001010100010011111010",
+"era": [
+[
+3,
+9
+],
+[
+3,
+11
+],
+[
+5,
+12
+],
+[
+5,
+17
+],
+[
+2,
+7
+],
+[
+2,
+4
+],
+[
+5,
+7
+]
+]
+},
+{
+"id": "roic",
+"family": "value",
+"label": "Return on invested capital",
+"say": "ROIC, set against the cost of capital, is the measuring stick he uses for how well a business turns money into more money.",
+"quotes": [
+{
+"letter": "M20241015",
+"text": "ROIC is the appropriate measure of profitability."
+},
+{
+"letter": "M20241015",
+"text": "The spread between ROIC and WACC is a good proxy for value creation, and the stock market tends to reflect this metric."
+},
+{
+"letter": "M20241205",
+"text": "Enterprise value to invested capital should be above 100 percent when the ROIC is above WACC, and below 100 percent when ROIC is below WACC."
+}
+],
+"n": 23,
+"mentions": 823,
+"bits": "0001000000000000000100001011000001000011110011110111101100011010000",
+"era": [
+[
+1,
+9
+],
+[
+1,
+11
+],
+[
+3,
+12
+],
+[
+9,
+17
+],
+[
+6,
+7
+],
+[
+1,
+4
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "payoff",
+"family": "base",
+"label": "Probabilities and payoffs",
+"say": "A good decision weighs how likely each outcome is and how much it pays, then insists on a margin of safety.",
+"quotes": [
+{
+"letter": "M20250219",
+"text": "Best practices in setting payoffs and probabilities include using base rates, applying sensitivity analysis and simulation, and, above all, always insisting on a margin of safety."
+},
+{
+"letter": "M20250219",
+"text": "Additional complexity does have a cost but we would argue that the insight gleaned from considering, say, five scenarios is a worthwhile trade-off."
+}
+],
+"n": 23,
+"mentions": 257,
+"bits": "0001000101100100100001001100001000000001011000011000001110011010011",
+"era": [
+[
+2,
+9
+],
+[
+4,
+11
+],
+[
+4,
+12
+],
+[
+5,
+17
+],
+[
+2,
+7
+],
+[
+2,
+4
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "expect",
+"family": "value",
+"label": "What the price already expects",
+"say": "A stock price is read as a set of expectations about future results. The task is to work out what is expected and judge whether it is too low, too high or about right.",
+"quotes": [
+{
+"letter": "M20240604",
+"text": "Stock prices tend to reflect expectations about future value creation."
+},
+{
+"letter": "M20260121",
+"text": "The key question is, \"What expectations for future financial results are implied by the current price?\""
+},
+{
+"letter": "M20260414",
+"text": "The next step is to do financial and strategic analysis to assess whether those expectations are too low (buy the stock), too high (sell the stock), or about right (move on to the next potential opportunity)."
+}
+],
+"n": 20,
+"mentions": 108,
+"bits": "0001000000000000000010011111010000000001010010010000101000011010111",
+"era": [
+[
+1,
+9
+],
+[
+0,
+11
+],
+[
+7,
+12
+],
+[
+4,
+17
+],
+[
+2,
+7
+],
+[
+1,
+4
+],
+[
+5,
+7
+]
+]
+},
+{
+"id": "horizon",
+"family": "mkt",
+"label": "The long-term investor",
+"say": "Long-term investors can do things short-term investors cannot, and they have to live through the declines to do it.",
+"quotes": [
+{
+"letter": "M20241015",
+"text": "One essential aspect of that analysis for long-term investors is an assessment of a company's prospects for sustainable value creation."
+},
+{
+"letter": "M20250219",
+"text": "The implication is that valuation depends in part on time horizon, as short-term investors will demand a higher risk premium to overcome their loss aversion than will long-term investors."
+},
+{
+"letter": "M20240724",
+"text": "Ideally, investors want to find companies that trigger wealth transfers that benefit long-term ongoing holders."
+}
+],
+"n": 20,
+"mentions": 137,
+"bits": "1000011000111000000000100000001000000000010001000001001111011010011",
+"era": [
+[
+3,
+9
+],
+[
+3,
+11
+],
+[
+2,
+12
+],
+[
+2,
+17
+],
+[
+3,
+7
+],
+[
+3,
+4
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "sports",
+"family": "person",
+"label": "Sports and games as teachers",
+"say": "He often explains a market point with a game: baseball, basketball, poker or a bet.",
+"quotes": [
+{
+"letter": "M20250219",
+"text": "Ruth is considered one of the greatest baseball players of all time and yet was the career leader in strikeouts, a measure of offensive failure, when he retired."
+},
+{
+"letter": "M20241015",
+"text": "For instance, coaches in the National Basketball Association have a larger impact on outcomes than do managers in Major League Baseball."
+},
+{
+"letter": "M20240604",
+"text": "Just as a sports team might scout a competitor before a big game, an active manager can examine the S&P 500 to assess its strategy."
+},
+{
+"letter": "M20040805",
+"text": "Sports capture everyday issues like discipline and disorder, planning and improvisation, cooperation and competition, skill and luck."
+}
+],
+"n": 20,
+"mentions": 397,
+"bits": "1110000010101100001100100000001001000010001000001000101010001000010",
+"era": [
+[
+4,
+9
+],
+[
+5,
+11
+],
+[
+2,
+12
+],
+[
+4,
+17
+],
+[
+2,
+7
+],
+[
+1,
+4
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "baserate",
+"family": "base",
+"label": "Base rates and reference classes",
+"say": "Before judging a case on its details, look at how similar cases have turned out.",
+"quotes": [
+{
+"letter": "M20250219",
+"text": "A base rate reflects the probabilities and payoffs for a specific reference class."
+},
+{
+"letter": "M20250219",
+"text": "Rather than considering each problem as unique, the base rate considers the results of a relevant reference class."
+},
+{
+"letter": "M20250219",
+"text": "The main challenge in applying base rates effectively is identifying an appropriate reference class."
+}
+],
+"n": 18,
+"mentions": 207,
+"bits": "0000000000000000000110000000110001000001001100011000001011011111000",
+"era": [
+[
+0,
+9
+],
+[
+1,
+11
+],
+[
+3,
+12
+],
+[
+6,
+17
+],
+[
+1,
+7
+],
+[
+3,
+4
+],
+[
+4,
+7
+]
+]
+},
+{
+"id": "shocks",
+"family": "world",
+"label": "Shocks and the economic backdrop",
+"say": "Outside events show up as data points: the dot-com bust, the global financial crisis and the pandemic.",
+"quotes": [
+{
+"letter": "M20250521",
+"text": "Spikes of high frequency happen during the dot-com bust (2003), the global financial crisis (2009), and the market shock from COVID (2020)."
+},
+{
+"letter": "M20241015",
+"text": "The industry was still recovering from the large negative shock caused by the COVID-19 pandemic."
+}
+],
+"n": 18,
+"mentions": 97,
+"bits": "0000000000000000000000000100001000001010011010000010011111111000101",
+"era": [
+[
+0,
+9
+],
+[
+0,
+11
+],
+[
+2,
+12
+],
+[
+5,
+17
+],
+[
+4,
+7
+],
+[
+4,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "buyback",
+"family": "capital",
+"label": "Buybacks and issuing stock",
+"say": "Buying back stock is good when the price is below value and poor when it is above. The same test applies to issuing stock.",
+"quotes": [
+{
+"letter": "M20240724",
+"text": "Companies that are successful at capital allocation over time buy low and sell high."
+},
+{
+"letter": "M20240724",
+"text": "The simple goal of capital allocation is to buy low and sell high."
+},
+{
+"letter": "M20240724",
+"text": "Ideally, companies would pay attention to Warren Buffett and buy back shares only when their price is below their value."
+}
+],
+"n": 17,
+"mentions": 445,
+"bits": "0000000001010000001000100010000000010001010100010010010000111010001",
+"era": [
+[
+0,
+9
+],
+[
+3,
+11
+],
+[
+2,
+12
+],
+[
+5,
+17
+],
+[
+2,
+7
+],
+[
+2,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "luck",
+"family": "base",
+"label": "Luck and skill",
+"say": "Good results are partly luck. The papers try to separate what skill explains from what chance explains.",
+"quotes": [
+{
+"letter": "M20241015",
+"text": "They found that a significant percentage of companies that achieve good long-term results do so because of luck."
+},
+{
+"letter": "M20241015",
+"text": "These advantages are commonly the result of skill and luck and can precede a winner-take-most outcome and a rise in concentration."
+},
+{
+"letter": "M20071214",
+"text": "The basic idea is outstanding performance combines strong skill and good luck."
+},
+{
+"letter": "M20060809",
+"text": "Especially over short time horizons, luck may trump skill."
+}
+],
+"n": 17,
+"mentions": 160,
+"bits": "1100000010000100000111100000001001000000000000001000001010011010001",
+"era": [
+[
+3,
+9
+],
+[
+2,
+11
+],
+[
+4,
+12
+],
+[
+2,
+17
+],
+[
+1,
+7
+],
+[
+2,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "sbc",
+"family": "capital",
+"label": "Stock-based pay",
+"say": "Paying staff in stock is a cost to shareholders, and the papers question whether it ties pay to results.",
+"quotes": [
+{
+"letter": "M20240724",
+"text": "Stock-based compensation has been the second largest source of equity issuance in the last quarter century."
+},
+{
+"letter": "M20240724",
+"text": "In theory, SBC should provide an incentive for employees to work effectively, be a mechanism to retain workers, and balance the interests of employees and shareholders."
+},
+{
+"letter": "M20240724",
+"text": "Further, for many companies SBC has evolved into a mechanism to pay employees a certain amount, disconnecting their outcomes from those of shareholders, and it appears heavily influenced by the institutional imperative to follow the actions of peers and competitors."
+}
+],
+"n": 16,
+"mentions": 352,
+"bits": "0000000000000000001000001001000100000001000100110011011000110110000",
+"era": [
+[
+0,
+9
+],
+[
+1,
+11
+],
+[
+3,
+12
+],
+[
+4,
+17
+],
+[
+4,
+7
+],
+[
+2,
+4
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "dividend",
+"family": "capital",
+"label": "Dividends versus buybacks",
+"say": "Dividends and buybacks are two ways to hand cash back, and the papers compare them side by side.",
+"quotes": [
+{
+"letter": "M20250805",
+"text": "Under a strict set of assumptions, dividends and buybacks are equivalent."
+},
+{
+"letter": "M20250805",
+"text": "All shareholders receive cash with a dividend but only shareholders who sell get cash with a buyback."
+}
+],
+"n": 16,
+"mentions": 352,
+"bits": "0001001001000000001000101010000000000000010001010000010000110010011",
+"era": [
+[
+2,
+9
+],
+[
+2,
+11
+],
+[
+3,
+12
+],
+[
+3,
+17
+],
+[
+1,
+7
+],
+[
+2,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "multiples",
+"family": "value",
+"label": "What a valuation multiple means",
+"say": "A multiple is shorthand. The papers take it apart to show which growth, profit and return assumptions sit behind it.",
+"quotes": [
+{
+"letter": "M20260414",
+"text": "We can say that companies trading at a commodity multiple reflect no value creation (or a deteriorating core business) and that high valuations generally align with high expectations."
+},
+{
+"letter": "M20241205",
+"text": "The differences in sales growth, profitability, and ROIC largely explain why energy companies have lower valuation multiples than technology companies do."
+},
+{
+"letter": "M20050114",
+"text": "Price-earnings (P/E) multiples are by far the most popular valuation metric on Wall Street."
+}
+],
+"n": 15,
+"mentions": 291,
+"bits": "0001000001000000000000011000000100100000010100010011100000000010101",
+"era": [
+[
+1,
+9
+],
+[
+1,
+11
+],
+[
+3,
+12
+],
+[
+4,
+17
+],
+[
+3,
+7
+],
+[
+0,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "efficient",
+"family": "mkt",
+"label": "Market efficiency",
+"say": "Markets are often efficient, and the papers ask when and why they are not.",
+"quotes": [
+{
+"letter": "M20260121",
+"text": "The crowd is often wise, which means that the market is often efficient."
+},
+{
+"letter": "M20260121",
+"text": "In fact, their ability to find and close these gaps is one of the ways to explain why markets are efficient."
+},
+{
+"letter": "M20260805",
+"text": "The literature generally finds that these markets are highly, but not perfectly, efficient."
+},
+{
+"letter": "M20050330",
+"text": "Conversely, perfectly efficient markets afford no opportunity for excess returns."
+},
+{
+"letter": "M20050330",
+"text": "Markets that are always inefficient are a mug's game, because an investor has no assurance that the difference between price and value will vanish."
+}
+],
+"n": 15,
+"mentions": 216,
+"bits": "1000111011001001100010000000001001000000000000000000000010001000010",
+"era": [
+[
+5,
+9
+],
+[
+4,
+11
+],
+[
+2,
+12
+],
+[
+1,
+17
+],
+[
+0,
+7
+],
+[
+1,
+4
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "buffett",
+"family": "person",
+"label": "Buffett and Munger",
+"say": "Berkshire Hathaway's two leaders are cited more than any other investors.",
+"quotes": [
+{
+"letter": "M20240724",
+"text": "Warren Buffett has said he is chary of issuing equity."
+},
+{
+"letter": "M20250521",
+"text": "Reacting to such a drawdown with equanimity, as Charlie Munger suggests we do, is no easy task."
+},
+{
+"letter": "M20250521",
+"text": "The partnership that Munger managed produced a compound annual growth rate of 19.8 percent from 1962 to 1975, but it suffered a 53.4 percent drawdown in the 2 years ended in 1974."
+}
+],
+"n": 15,
+"mentions": 78,
+"bits": "0000000010100001010001010000001000000000000000000000011111110010000",
+"era": [
+[
+1,
+9
+],
+[
+3,
+11
+],
+[
+3,
+12
+],
+[
+0,
+17
+],
+[
+3,
+7
+],
+[
+4,
+4
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "pricevalue",
+"family": "value",
+"label": "Price versus value",
+"say": "Price is what you pay. Value is what the cash flows are worth. The papers return again and again to the gap between the two.",
+"quotes": [
+{
+"letter": "M20240724",
+"text": "The distinction between price and value is crucial."
+},
+{
+"letter": "M20250219",
+"text": "The margin of safety reflects the size of the gap between price and value and allows for incorrect analysis and bad luck."
+},
+{
+"letter": "M20251105",
+"text": "Great capital allocators always have a sense of the difference between price and value in all of their businesses."
+},
+{
+"letter": "M20260618",
+"text": "The goal of fundamental investing is to buy an asset at a price that is lower than a reasonable estimate of value."
+}
+],
+"n": 14,
+"mentions": 94,
+"bits": "0000010001000000000001000000010000010000000100000010010011011000110",
+"era": [
+[
+1,
+9
+],
+[
+1,
+11
+],
+[
+2,
+12
+],
+[
+2,
+17
+],
+[
+2,
+7
+],
+[
+3,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "cash",
+"family": "capital",
+"label": "Cash on the balance sheet",
+"say": "Holding cash has a price, and it can also have a value. One paper is given over to why companies keep it.",
+"quotes": [
+{
+"letter": "M20250805",
+"text": "In either case, cash holdings are an issue of capital allocation and capital structure worthy of attention."
+},
+{
+"letter": "M20250805",
+"text": "The most prominent is the precautionary motive, which says that firms carry cash as a precaution against the inability to access capital as well as for immunization against shocks."
+},
+{
+"letter": "M20250805",
+"text": "Companies also retain cash because it provides option value."
+}
+],
+"n": 14,
+"mentions": 149,
+"bits": "0000000001000000000100001000000000000001010100110011010000110000001",
+"era": [
+[
+0,
+9
+],
+[
+2,
+11
+],
+[
+1,
+12
+],
+[
+5,
+17
+],
+[
+3,
+7
+],
+[
+2,
+4
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "reversion",
+"family": "moat",
+"label": "Results drift back toward the average",
+"say": "Unusually high or low results tend to move back toward the average, and faster where luck plays a big part.",
+"quotes": [
+{
+"letter": "M20241015",
+"text": "Regression toward the mean says that outcomes that are far from the average are followed by outcomes with an expected value closer to the average."
+},
+{
+"letter": "M20241015",
+"text": "When luck plays a large role in determining outcomes in the short term, regression toward the mean tends to be rapid."
+},
+{
+"letter": "M20260414",
+"text": "The one-year correlations overstate the fade rate."
+},
+{
+"letter": "M20071214",
+"text": "Reversion to the mean is a powerful force."
+},
+{
+"letter": "M20071214",
+"text": "Even if skill persists in subsequent periods, luck evens out across the participants, pushing results closer to average."
+}
+],
+"n": 13,
+"mentions": 97,
+"bits": "0001000000010000000100000000001000000011000010011000001000001010001",
+"era": [
+[
+1,
+9
+],
+[
+2,
+11
+],
+[
+1,
+12
+],
+[
+5,
+17
+],
+[
+1,
+7
+],
+[
+0,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "confidence",
+"family": "base",
+"label": "Confidence is not probability",
+"say": "How likely something is and how sure you are of that estimate are different questions, and the papers keep them apart.",
+"quotes": [
+{
+"letter": "M20250219",
+"text": "Confidence in probabilities can be important when making investment decisions."
+},
+{
+"letter": "M20250219",
+"text": "Using probabilities instead of words is essential for clarity of communication and as a basis for feedback and learning."
+},
+{
+"letter": "M20250219",
+"text": "Consistent with the results in exhibit 6, the confidence in the forecasts exceeded the correctness."
+}
+],
+"n": 13,
+"mentions": 104,
+"bits": "0000010000000000000110000001000001000000011000001010000010011000010",
+"era": [
+[
+1,
+9
+],
+[
+1,
+11
+],
+[
+2,
+12
+],
+[
+4,
+17
+],
+[
+1,
+7
+],
+[
+2,
+4
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "scale",
+"family": "moat",
+"label": "Scale, switching costs and network effects",
+"say": "The sources of an advantage are catalogued: scale, switching costs and networks that grow more valuable as more people join.",
+"quotes": [
+{
+"letter": "M20241015",
+"text": "A network effect exists when the value of a good or service grows as more members use that good or service."
+},
+{
+"letter": "M20241015",
+"text": "Economies of scale reflect the relationship between a company's sales and fixed costs, which are costs that do not change with output."
+}
+],
+"n": 12,
+"mentions": 269,
+"bits": "0110000000000001000000001001100000000011000000100100001000000010000",
+"era": [
+[
+2,
+9
+],
+[
+1,
+11
+],
+[
+3,
+12
+],
+[
+3,
+17
+],
+[
+2,
+7
+],
+[
+0,
+4
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "options",
+"family": "intang",
+"label": "Growth as an option",
+"say": "Part of a company's value is its right, but not its duty, to invest later. That is treated like an option.",
+"quotes": [
+{
+"letter": "M20260414",
+"text": "A real option gives management the right, but not the obligation, to make non-financial, or real, investments in the business."
+},
+{
+"letter": "M20250805",
+"text": "The concept here is that companies hold cash because of its option value."
+},
+{
+"letter": "M20260414",
+"text": "Finally, you can often think of companies in the introduction stage as a bundle of real options."
+}
+],
+"n": 11,
+"mentions": 74,
+"bits": "0000000000000000000000001110010000000000010000110000000000110010100",
+"era": [
+[
+0,
+9
+],
+[
+0,
+11
+],
+[
+4,
+12
+],
+[
+3,
+17
+],
+[
+0,
+7
+],
+[
+2,
+4
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "crowds",
+"family": "mkt",
+"label": "The wisdom and madness of crowds",
+"say": "A crowd is accurate when its members hold varied views and act independently, and it goes wrong when they all lean the same way. His older papers call that a diversity breakdown.",
+"quotes": [
+{
+"letter": "M20260121",
+"text": "The wisdom of crowds depends on investors with heterogeneous views, a mechanism to aggregate information, and incentives to be right."
+},
+{
+"letter": "M20260121",
+"text": "When diversity breaks down, the wisdom of crowds transitions to the madness of crowds."
+},
+{
+"letter": "M20250219",
+"text": "Investors with diverse approaches interacting with one another generally produce accurate asset prices, as the wisdom of crowds predicts."
+},
+{
+"letter": "M20050330",
+"text": "Diversity breakdowns often lead to significant asset price changes."
+},
+{
+"letter": "M20060815",
+"text": "You need agent diversity, an aggregation mechanism, and some sort of incentives."
+}
+],
+"n": 10,
+"mentions": 202,
+"bits": "0000111000000011100010000000000000000000000000000000000010001000010",
+"era": [
+[
+3,
+9
+],
+[
+3,
+11
+],
+[
+1,
+12
+],
+[
+0,
+17
+],
+[
+0,
+7
+],
+[
+1,
+4
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "grahams",
+"family": "person",
+"label": "Graham and earlier investors",
+"say": "He cites the older generation, Graham above all, for the margin of safety and for how crowds behave.",
+"quotes": [
+{
+"letter": "M20250219",
+"text": "Graham allowed that even investments with an attractive margin of safety only improve the chances of a profit but do not eliminate the possibility of a loss."
+},
+{
+"letter": "M20250219",
+"text": "For this reason, Graham suggested that portfolio diversification is the \"companion\" to the principle of margin of safety, reckoning that the more investments that have attractive gaps between value and price the more likely that the overall portfolio will fare well."
+}
+],
+"n": 10,
+"mentions": 48,
+"bits": "0000101000000000000000001000001000000000000000001010000010001010010",
+"era": [
+[
+2,
+9
+],
+[
+0,
+11
+],
+[
+2,
+12
+],
+[
+1,
+17
+],
+[
+1,
+7
+],
+[
+1,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "ai",
+"family": "world",
+"label": "Artificial intelligence",
+"say": "From 2024 on, AI is the main new subject: what it does to companies and to how investors work.",
+"quotes": [
+{
+"letter": "M20260210",
+"text": "The introduction of GenAI has spawned a series of opportunities and challenges for investors."
+},
+{
+"letter": "M20260210",
+"text": "Finally, GenAI will change how investors analyze opportunities."
+},
+{
+"letter": "M20260121",
+"text": "The narrative shifted from Google being behind OpenAI to being one of the best positioned companies with the infrastructure, distribution, and financial resources to deploy AI at scale."
+}
+],
+"n": 9,
+"mentions": 65,
+"bits": "0000000010000000000000000000000000000000000000000000101100001101011",
+"era": [
+[
+1,
+9
+],
+[
+0,
+11
+],
+[
+0,
+12
+],
+[
+0,
+17
+],
+[
+3,
+7
+],
+[
+0,
+4
+],
+[
+5,
+7
+]
+]
+},
+{
+"id": "uncertain",
+"family": "base",
+"label": "Uncertainty and unknown unknowns",
+"say": "Some outcomes cannot be given a probability at all. The papers separate risk that can be measured from uncertainty that cannot.",
+"quotes": [
+{
+"letter": "M20250219",
+"text": "Most of what investors deal with is Knightian uncertainty, although it is best to think of the ability to set probabilities and payoffs along a continuum from the obvious to the impossible."
+},
+{
+"letter": "M20250219",
+"text": "With uncertainty, both the outcomes and the range of possible outcomes are unknown."
+},
+{
+"letter": "M20250219",
+"text": "Many outcomes that investors call black swans are really what he calls gray swans, or known unknowns."
+}
+],
+"n": 8,
+"mentions": 90,
+"bits": "0000000000000010010000000100001001000000001000000000000010001000000",
+"era": [
+[
+0,
+9
+],
+[
+2,
+11
+],
+[
+2,
+12
+],
+[
+2,
+17
+],
+[
+0,
+7
+],
+[
+1,
+4
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "share",
+"family": "moat",
+"label": "Market share and market power",
+"say": "Stable market share is read as a sign that an industry lets its companies keep earning good returns.",
+"quotes": [
+{
+"letter": "M20241015",
+"text": "The simple premise of this analysis is that market share stability is favorable for sustainable value creation and instability makes it harder for any individual company to consistently create value."
+}
+],
+"n": 7,
+"mentions": 199,
+"bits": "0100000000000001000000000000000000001010000000000100001000001000000",
+"era": [
+[
+1,
+9
+],
+[
+1,
+11
+],
+[
+0,
+12
+],
+[
+2,
+17
+],
+[
+2,
+7
+],
+[
+0,
+4
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "disrupt",
+"family": "moat",
+"label": "Disruption and new entrants",
+"say": "Strong positions get challenged. The papers ask how threatening a newcomer or a new technology really is.",
+"quotes": [
+{
+"letter": "M20241015",
+"text": "New businesses can disrupt companies that have strong competitive positions."
+},
+{
+"letter": "M20241015",
+"text": "What may be disruptive to one business may be sustaining to another."
+},
+{
+"letter": "M20241015",
+"text": "The concept of a disruptive innovation is relative."
+}
+],
+"n": 7,
+"mentions": 86,
+"bits": "0011000000000000000000000000000000001010000000000000001000000011000",
+"era": [
+[
+2,
+9
+],
+[
+0,
+11
+],
+[
+0,
+12
+],
+[
+2,
+17
+],
+[
+1,
+7
+],
+[
+0,
+4
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "concentration",
+"family": "mkt",
+"label": "Concentration in the market",
+"say": "A handful of very large stocks now carry much of the market. The papers set that against how much value those companies create.",
+"quotes": [
+{
+"letter": "M20240604",
+"text": "Stock market concentration measures how much of the overall market capitalization is in a small number of stocks."
+},
+{
+"letter": "M20240604",
+"text": "But perhaps we should ask whether concentration was too low before."
+},
+{
+"letter": "M20240604",
+"text": "The expectations priced into the market may be wrong, but it would be hard to argue that the market capitalizations of the largest companies are without some fundamental support."
+}
+],
+"n": 7,
+"mentions": 144,
+"bits": "0000000000000000000000000000000000000010000001000000101100001000001",
+"era": [
+[
+0,
+9
+],
+[
+0,
+11
+],
+[
+0,
+12
+],
+[
+2,
+17
+],
+[
+3,
+7
+],
+[
+0,
+4
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "cap",
+"family": "moat",
+"label": "How long an advantage lasts",
+"say": "How big an advantage is matters less than how long it lasts. One paper is built around that single question.",
+"quotes": [
+{
+"letter": "M20260414",
+"text": "This report is about how to measure the aspect of \"how long\" through the concept of market-implied competitive advantage period (CAP)."
+},
+{
+"letter": "M20260414",
+"text": "Knowing where a company is in its life cycle is essential to a thoughtful approach to valuation."
+},
+{
+"letter": "M20260414",
+"text": "An assessment of the market-implied competitive advantage period provides a foundation upon which you can build scenario analysis."
+}
+],
+"n": 6,
+"mentions": 135,
+"bits": "0000000000000000000100000000000000000000000010010000001000000010001",
+"era": [
+[
+0,
+9
+],
+[
+1,
+11
+],
+[
+0,
+12
+],
+[
+2,
+17
+],
+[
+1,
+7
+],
+[
+0,
+4
+],
+[
+2,
+7
+]
+]
+},
+{
+"id": "bayes",
+"family": "base",
+"label": "Updating beliefs",
+"say": "Start from an initial belief and revise it as new evidence arrives, in proportion to how strong the evidence is.",
+"quotes": [
+{
+"letter": "M20260210",
+"text": "One sensible approach is to mimic the math of Bayes' Theorem by starting with an initial belief and updating that belief as new results appear."
+},
+{
+"letter": "M20250219",
+"text": "The formal way to do this is with Bayes' Theorem, which tells you the probability that a prior belief is true conditional on some event happening."
+}
+],
+"n": 5,
+"mentions": 24,
+"bits": "0000000000000000000000000000000000000000001000000000000010001101000",
+"era": [
+[
+0,
+9
+],
+[
+0,
+11
+],
+[
+0,
+12
+],
+[
+1,
+17
+],
+[
+0,
+7
+],
+[
+1,
+4
+],
+[
+3,
+7
+]
+]
+},
+{
+"id": "drawdown",
+"family": "base",
+"label": "Drawdowns are normal",
+"say": "Even the best investments fall a long way at times. The question is whether an investor can sit through it.",
+"quotes": [
+{
+"letter": "M20250521",
+"text": "Long-term investors need to be aware of the pattern of drawdowns and be prepared to face them when they inevitably occur."
+},
+{
+"letter": "M20250521",
+"text": "One of the hardest aspects of being a long-term investor is that even the best investments, or investment portfolios, suffer large drawdowns."
+},
+{
+"letter": "M20250219",
+"text": "Volatility drag and drawdowns are reasons it is psychologically difficult to deal with probabilistic systems."
+}
+],
+"n": 5,
+"mentions": 127,
+"bits": "0000000000100000000000000000000000000000000001000000000011001000000",
+"era": [
+[
+0,
+9
+],
+[
+1,
+11
+],
+[
+0,
+12
+],
+[
+1,
+17
+],
+[
+0,
+7
+],
+[
+2,
+4
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "moat",
+"family": "moat",
+"label": "The moat",
+"say": "Strategy is judged by whether a company can keep earning high returns. Measuring that is the point of the moat report.",
+"quotes": [
+{
+"letter": "M20241015",
+"text": "This report seeks to provide a systematic framework for measuring a company's moat."
+},
+{
+"letter": "M20241015",
+"text": "The point of measuring the moat is to develop a grounded point of view on the magnitude and sustainability of a company's ROIC."
+}
+],
+"n": 4,
+"mentions": 43,
+"bits": "0000000000001000000000000000000000000010000000000000001000000010000",
+"era": [
+[
+0,
+9
+],
+[
+1,
+11
+],
+[
+0,
+12
+],
+[
+1,
+17
+],
+[
+1,
+7
+],
+[
+0,
+4
+],
+[
+1,
+7
+]
+]
+},
+{
+"id": "otherside",
+"family": "mkt",
+"label": "Who is on the other side of the trade",
+"say": "Before acting on an idea of mispricing, ask who is selling to you and why they would.",
+"quotes": [
+{
+"letter": "M20260121",
+"text": "The question you should ask every time that you anticipate excess returns when buying or selling is \"who is on the other side?\""
+},
+{
+"letter": "M20260121",
+"text": "The objective is to have more analytical skill than your counterparty when you buy or sell a stock."
+},
+{
+"letter": "M20260121",
+"text": "The source of excess return from a given factor is relevant for answering the question of who is on the other side of a trade."
+}
+],
+"n": 2,
+"mentions": 17,
+"bits": "0000000000000000000000000000000000000000000000000000000000001000010",
+"era": [
+[
+0,
+9
+],
+[
+0,
+11
+],
+[
+0,
+12
+],
+[
+0,
+17
+],
+[
+0,
+7
+],
+[
+0,
+4
+],
+[
+2,
+7
+]
+]
+}
+]
+}
