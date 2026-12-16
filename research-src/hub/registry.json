@@ -25,6 +25,22 @@
   ],
   "items": [
     {
+      "id": "smart-money",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "smart-money.html",
+      "title": "Where the Smart Money Agrees",
+      "subtitle": "How crowded the big hedge funds are, and how big",
+      "summary": "How alike the largest stock positions of 80-odd hedge funds are, which stocks they bought and sold together last quarter, who really owns the market, and how hedge funds and small traders are leaning in futures this week.",
+      "facts": [
+        "SEC, Federal Reserve and CFTC data",
+        "Refreshes weekly",
+        "Charts you can open up"
+      ],
+      "updated": "2026-12-15"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",
