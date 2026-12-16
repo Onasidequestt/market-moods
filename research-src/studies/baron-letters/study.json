@@ -1,0 +1,201 @@
+{
+ "slug": "baron-letters",
+ "person": "Ron Baron",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "year",
+ "corpus": "~/marketmoods-studies/baron-letters",
+ "min": 1,
+ "skip": [],
+ "eras": [
+  [
+   "2010–12",
+   2010,
+   2013
+  ],
+  [
+   "2020–21",
+   2020,
+   2022
+  ],
+  [
+   "2022–23",
+   2022,
+   2024
+  ],
+  [
+   "2024–26",
+   2024,
+   2027
+  ]
+ ],
+ "kicker": "A visual guide to the letters",
+ "title": "What Ron Baron kept coming back to",
+ "byline": "to Baron Funds shareholders",
+ "hero": "Ron Baron opens each quarterly report of the Baron Funds with a \"Letter from Ron\". We read the {N} that we could reach, {first} to {last}, and marked which ideas each one returns to. This page shows the pattern. The letters are free to read, and they are better than any summary of them. Each one is signed by him alone. Letters from his colleagues in the same reports were left out.",
+ "source_url": "https://www.baroncapitalgroup.com/insights",
+ "source_btn": "Read the letters at Baron Capital",
+ "thesis": "He says nobody can predict markets, so he writes instead about people, businesses and how long he holds them.",
+ "lede": "The letters come back to the same few things: invest in exceptional people, own businesses with a lasting edge for a long time, and do not try to forecast the market.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all"
+  ],
+  [
+   "{n:people} of {N}",
+   "Letters that talk about investing in people"
+  ],
+  [
+   "{n:family} of {N}",
+   "Letters that bring in his wife, sons or parents"
+  ],
+  [
+   "{n:tesla} of {N}",
+   "Letters that discuss Tesla or Elon Musk"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The letters run from about 1,200 to 5,800 words and come in two groups: 2010 to 2012, and 2020 to 2026. Nothing from 2013 to 2019 is included, so compare periods with that in mind.",
+ "vs": {
+  "title": "What the crowd does, and what the letters say",
+  "explain": "Much of what he writes is a description of how markets are watched, followed by what he does instead.",
+  "left": "What the crowd does",
+  "right": "What the letters say",
+  "rows": [
+   [
+    "Tries to guess where markets go next.",
+    "predict:1"
+   ],
+   [
+    "Gets nervous in a crash.",
+    "downturn:0"
+   ],
+   [
+    "Picks businesses by their price alone.",
+    "price:0"
+   ],
+   [
+    "Bets against what it doubts.",
+    "shorts:0"
+   ]
+  ],
+  "take": "{q:predict:0}"
+ },
+ "rules": {
+  "title": "Five things the letters put first",
+  "items": [
+   [
+    "Not predicting markets",
+    "predict:1"
+   ],
+   [
+    "Investing in people",
+    "people:0"
+   ],
+   [
+    "A lasting edge",
+    "advantage:0"
+   ],
+   [
+    "Strong balance sheets",
+    "leverage:2"
+   ],
+   [
+    "The long term",
+    "longterm:0"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are letters to fund shareholders, but a good part of each is about him: his family, the people he met, the investors he admires, his early years and the things he got wrong.",
+  "family": "person",
+  "extra": [
+   "mistake"
+  ]
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} letters.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "Invest in people and judge their character",
+     "Own businesses with a lasting edge for the long term",
+     "Nobody can predict markets",
+     "Stories about family, friends and colleagues"
+    ]
+   },
+   {
+    "title": "Louder in some years",
+    "items": [
+     "The pandemic in 2020 and 2021",
+     "Inflation and interest rates"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Tesla and SpaceX grow from a mention to a theme",
+     "Artificial intelligence appears more often in the 2024 to 2026 letters",
+     "The early letters talk more about the 2008 crisis and government debt"
+    ]
+   }
+  ],
+  "take": "In his words: {q:people:0}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and Baron Capital publishes them free of charge.",
+  "buttons": [
+   [
+    "Baron Capital insights",
+    "https://www.baroncapitalgroup.com/insights"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "The {N} \"Letter from Ron\" sections that we could download from Baron Funds' own site and from archive.org copies of baronfunds.com, {first}–{last}, about {wordsk},000 words. About half are standalone letter PDFs and the rest are the opening pages of full quarterly reports. Each is dated by the end of the quarter it covers. Every one of them is signed by Ronald Baron alone."
+  ],
+  [
+   "Gaps.",
+   "Nothing from 2013 to 2019 is included. Those archive.org files were missing, were not complete PDFs, or began mid-letter, and the 2013 and 2016 reports cut off before the sign-off. Only part of 2020 to 2026 is covered. Left out: the quarter ended September 2025 (image-only PDF), June 2026 and September 2026 (text ran into footnotes), the September 2012 speech edition, the September 2023 letter (no sign-off, mostly a rabbi's sermon), and the March 2014 report (first page missing). Quarters 2021 Q2, 2022 Q4, 2023 Q1 and 2023 Q3 could not be fetched, and the December 2025 letter was not extracted. This is not a full count of every letter he has written."
+  ],
+  [
+   "What was left out.",
+   "Performance tables, holdings lists, legal notices, and the separate letters from Linda Martinson and other colleagues in the same reports. The reports also carry many signs and pictures that were not read."
+  ],
+  [
+   "The texts.",
+   "Baron's own PDF files, converted to plain text by machine. No document needed OCR. Some pages run text boxes into each other, so a few sentences carry stray words. Quotations were taken from clean text only. Each letter opens with a quotation or caption, and some of the pull-quotes of other people sit in the text. Quotations here are Ron's own sentences."
+  ]
+ ],
+ "affiliation": "Ron Baron or Baron Capital",
+ "owner": "the letters are © Baron Capital, Inc.",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What Ron Baron Kept Coming Back To",
+  "subtitle": "The ideas that recur across his quarterly letters to fund shareholders",
+  "summary": "A growth investor who has run Baron Capital since 1982. He writes about people, long holding periods, and his own stories, and says he cannot predict markets.",
+  "facts": [
+   "24 letters, 2010 to 2026",
+   "31 ideas",
+   "68 checked quotations"
+  ]
+ }
+}

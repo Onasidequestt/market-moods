@@ -572,6 +572,22 @@
         "93 checked quotations"
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "id": "baron-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "baron-letters.html",
+      "title": "What Ron Baron Kept Coming Back To",
+      "subtitle": "The ideas that recur across his quarterly letters to fund shareholders",
+      "summary": "A growth investor who has run Baron Capital since 1982. He writes about people, long holding periods, and his own stories, and says he cannot predict markets.",
+      "facts": [
+        "24 letters, 2010 to 2026",
+        "31 ideas",
+        "68 checked quotations"
+      ],
+      "updated": "2026-12-16"
     }
   ]
 }

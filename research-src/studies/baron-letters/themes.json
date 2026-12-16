@@ -1,0 +1,597 @@
+{
+ "families": [
+  {
+   "id": "time",
+   "label": "Time, patience and the unknowable",
+   "color": "--c-ride"
+  },
+  {
+   "id": "pick",
+   "label": "Choosing the business",
+   "color": "--c-right"
+  },
+  {
+   "id": "people",
+   "label": "People first",
+   "color": "--c-cut"
+  },
+  {
+   "id": "method",
+   "label": "How he looks into a company",
+   "color": "--c-stk"
+  },
+  {
+   "id": "risk",
+   "label": "Risk, debt and mistakes",
+   "color": "--c-size"
+  },
+  {
+   "id": "macro",
+   "label": "The world around the stocks",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the letters",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "Companies he keeps returning to",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "longterm",
+   "family": "pick",
+   "label": "Long-term thinking",
+   "rx": "for the long term|remain invested|long[- ]term investor|hold .{0,25}(forever|for decades|for many years)|for decades|long[- ]term oriented",
+   "say": "He frames nearly every decision as a long-term one and measures results over many years rather than quarters.",
+   "quotes": [
+    {
+     "letter": "L20200630",
+     "text": "However, there has not been a single instance during my career when it hasn't been a good time to invest and remain invested for the long term."
+    }
+   ]
+  },
+  {
+   "id": "downturn",
+   "family": "time",
+   "label": "Downturns as chances",
+   "rx": "bear market|\\bcrash|\\bpanic|downturn|financial crisis|recession|sell-?off|market (decline|correction)",
+   "say": "Crashes, panics and recessions appear often. He treats them as events to get through and as a time when prices become attractive.",
+   "quotes": [
+    {
+     "letter": "L20101231",
+     "text": "I never doubted that we would survive and that there would be incredible investment opportunities as a result of the crash."
+    },
+    {
+     "letter": "L20220930",
+     "text": "Of course, due to our optimistic mindset, we have always believed that any recessions or declines in the value of our growth business holdings would not be long lasting."
+    }
+   ]
+  },
+  {
+   "id": "predict",
+   "family": "method",
+   "label": "Nobody can predict",
+   "rx": "\\bpredict|\\bforecast|unpredictable|nobody knows|no one knows|cannot know",
+   "say": "He says he has never known anyone to predict markets or the economy reliably, and the firm does not try.",
+   "quotes": [
+    {
+     "letter": "L20220630",
+     "text": "I believe this to be the case, because in my 52-year Wall Street career, I have never known anyone to accurately and consistently predict markets..."
+    },
+    {
+     "letter": "L20231231",
+     "text": "We do not try to predict wars...interest rates...commodity prices...elections...stock market trends...or any other macro events that we believe cannot be predicted."
+    },
+    {
+     "letter": "L20200630",
+     "text": "This is because it is just as unlikely that anyone can consistently predict which asset classes will outperform as it is that they can predict whether markets will advance or decline."
+    }
+   ]
+  },
+  {
+   "id": "advantage",
+   "family": "pick",
+   "label": "Competitive advantage",
+   "rx": "unfair advantages?|pricing power|barriers? to entry|\\bmoat|structural advantages?|competitive advantages? (is|was|are|were|substantial|that)|competitively advantaged",
+   "say": "He looks for businesses with something rivals cannot easily copy, and he names it when he writes about a company.",
+   "quotes": [
+    {
+     "letter": "L20120630",
+     "text": "Competitive advantage provides businesses with unusual \"pricing power\" and enables them to grow faster and remain unusually profitable."
+    },
+    {
+     "letter": "L20201231",
+     "text": "We focus on its competitive advantages and the entrepreneurial personalities, talent and leadership of its executives."
+    }
+   ]
+  },
+  {
+   "id": "grow",
+   "family": "pick",
+   "label": "Growth and the runway ahead",
+   "rx": "fast[- ]growing|rapidly growing|growth prospects|growth runway|sustainably grow|decades of growth|growth opportunit",
+   "say": "He wants businesses that can grow fast for a long time, and he says so about both new holdings and old ones.",
+   "quotes": [
+    {
+     "letter": "L20231231",
+     "text": "We try to double our money every 5 to 6 years by owning businesses that sustainably grow double digits per year, not the nominal high single-digit growth rate of our economy...6% to 7% per year including inflation."
+    },
+    {
+     "letter": "L20200331",
+     "text": "We continue to invest for the long term as we always have in competitively advantaged growth companies managed by individuals in whom we trust and in whom we have great faith as leaders and in their integrity."
+    }
+   ]
+  },
+  {
+   "id": "founder",
+   "family": "pick",
+   "label": "Founders and entrepreneurs",
+   "rx": "\\bfounders?\\b|\\bentrepreneur",
+   "say": "Founders and entrepreneurs are the people he most often writes about, often after he met them or watched them for years.",
+   "quotes": [
+    {
+     "letter": "L20200930",
+     "text": "We, instead, spend our time trying to find terrific, entrepreneurial management teams, many led by founders, who operate competitively advantaged, fast growing businesses in which we invest for the long term."
+    }
+   ]
+  },
+  {
+   "id": "disrupt",
+   "family": "pick",
+   "label": "Reinvention and disruption",
+   "rx": "\\bdisrupt|\\binnovat|reinvent|reimagin|revolution",
+   "say": "He is drawn to companies that change how something is done, from mRNA vaccines to electric cars to rockets.",
+   "quotes": [
+    {
+     "letter": "L20201231",
+     "text": "I think BioNTech's management team is super and its messenger RNA modality protected by hundreds of patents is innovative and disruptive."
+    },
+    {
+     "letter": "L20231231",
+     "text": "Chuck Schwab's brokerage business revolutionized mutual fund distribution."
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "family": "pick",
+   "label": "What you pay",
+   "rx": "\\bvaluations?\\b|undervalued|attractively priced|overpay|\\bexpensive\\b|\\bcheap\\b",
+   "say": "He argues that a high price today can be fair for a fast-growing business, and that cheap stocks are often cheap for a reason.",
+   "quotes": [
+    {
+     "letter": "L20210331",
+     "text": "The reason fast-growing, attractive businesses are expensive in the short term may be because those businesses are not yet mature...or because their profits are depressed by costs they incur to grow bigger and faster."
+    },
+    {
+     "letter": "L20101231",
+     "text": "These analyses, valuations and comparisons are how we decide whether our fast growing, publicly-owned businesses are attractively priced...not by guessing whether stock markets will rise or fall in the near term."
+    }
+   ]
+  },
+  {
+   "id": "people",
+   "family": "people",
+   "label": "Invest in people",
+   "rx": "invest in people|invest in .{0,20}people|talented (individual|people|manag)|exceptional (people|managers|management|leaders|entrepreneurs|individuals)|extraordinar(y|ily) (talent|gifted|smart|capable)",
+   "say": "He says the firm invests in people, and he describes both the leaders of companies and the staff at his own firm in those terms.",
+   "quotes": [
+    {
+     "letter": "L20200630",
+     "text": "Our Firm is dependent upon hiring, training, and retaining extraordinarily gifted and talented individuals."
+    },
+    {
+     "letter": "L20211231",
+     "text": "Third, we believe our focus on investing in exceptional people for the long term has provided Baron with competitive advantage compared to benchmarks and other investors."
+    },
+    {
+     "letter": "L20231231",
+     "text": "We invest in mission-driven, extraordinarily talented individuals whom we believe to be awesome leaders."
+    }
+   ]
+  },
+  {
+   "id": "character",
+   "family": "people",
+   "label": "Character and ethics",
+   "rx": "\\bcharacter\\b|integrity|\\bhonest|\\bethic|generous|philanthrop|do what'?s right",
+   "say": "He puts a person's character beside the numbers and explains why he trusted or doubted the people he met.",
+   "quotes": [
+    {
+     "letter": "L20200630",
+     "text": "It is also about having an ability to evaluate individuals' character, businesses' competitive advantages, and having enough foundational knowledge to ask the right questions to assess whether your judgment is correct."
+    },
+    {
+     "letter": "L20211231",
+     "text": "I believe Chuck's character was one of the most important reasons for his great commercial success."
+    },
+    {
+     "letter": "L20240630",
+     "text": "So, assessing character of individuals and, of course, their innate intelligence and life stories...as well as judging growth prospects and competitive advantages of businesses are the basis for our investment decisions."
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "family": "people",
+   "label": "Culture and trust",
+   "rx": "\\bculture\\b|judgement and ethics|\\bloyal|\\bteamwork",
+   "say": "He writes about the habits of a company's staff, the trust it places in them and the way they treat customers.",
+   "quotes": [
+    {
+     "letter": "L20240331",
+     "text": "It seemed to us that it's all about SpaceX question everything and first principles culture that Elon has instilled."
+    },
+    {
+     "letter": "L20240630",
+     "text": "Since it would not be possible to write a rule for every possible circumstance, we need to trust their judgement and ethics..."
+    }
+   ]
+  },
+  {
+   "id": "teach",
+   "family": "people",
+   "label": "Teaching and learning",
+   "rx": "\\bmentor|learned from|Your curiosity|\\bI learned\\b",
+   "say": "He credits people who taught or mentored him and passes on advice to younger people.",
+   "quotes": [
+    {
+     "letter": "L20120630",
+     "text": "When I began my career, I obviously learned from Jay that investing really is all about people!"
+    }
+   ]
+  },
+  {
+   "id": "firstp",
+   "family": "method",
+   "label": "First principles",
+   "rx": "first[- ]principles",
+   "say": "He returns to the idea of taking a problem apart and starting again from basic facts, and credits Elon Musk's companies with it.",
+   "quotes": [
+    {
+     "letter": "L20220331",
+     "text": "Elon clearly believes in First Principles (i.e., tearing everything down and starting again from scratch with no preconceptions)."
+    }
+   ]
+  },
+  {
+   "id": "question",
+   "family": "method",
+   "label": "Question everything",
+   "rx": "question everything|\\bskeptic|curiosity|questioning|first principles",
+   "say": "He asks why things are done the way they are and describes curiosity and doubt as habits of a good investor.",
+   "quotes": [
+    {
+     "letter": "L20210930",
+     "text": "Your curiosity and questioning about how things work makes you a better investor and less likely to make mistakes."
+    },
+    {
+     "letter": "L20200630",
+     "text": "I presume that is because it sounds smarter to be skeptical than optimistic."
+    }
+   ]
+  },
+  {
+   "id": "meet",
+   "family": "method",
+   "label": "Talking to the people running the business",
+   "rx": "\\bI (spoke|met|visited|called) |spent (hours|\\d+ hours)|\\bfor hours\\b|meet(s|ing|ings)? with (the )?(management|CEO|founder)",
+   "say": "He describes calls, visits, factory tours and meetings with the people who run the companies he owns.",
+   "quotes": [
+    {
+     "letter": "L20220331",
+     "text": "While we were touring the factory, I asked why we should believe that others with seemingly substantial capital resources and cash flow couldn't innovate to make an even better car...or truck...than Tesla?"
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "family": "method",
+   "label": "Research and analysts",
+   "rx": "\\bour research|\\bresearch (team|process|meetings?|projects?|efforts)|doing research|firsthand research|\\bdiligence|\\bour analysts|analysts (study|spend|visit|attempt)",
+   "say": "He points to his analysts and long hours of research as the core of the firm's work, rather than guessing at markets.",
+   "quotes": [
+    {
+     "letter": "L20120630",
+     "text": "Investors, as a result, are spending their time trying to assess likely outcomes of what is unpredictable so they can avoid losing money rather than doing research on businesses so they can make money!"
+    },
+    {
+     "letter": "L20101231",
+     "text": "During the past five years we have continued to hire about eight individuals every single year...not only more analysts and portfolio managers, but more client service people, risk managers, lawyers, accountants and IT people."
+    }
+   ]
+  },
+  {
+   "id": "mistake",
+   "family": "risk",
+   "label": "Mistakes and misses",
+   "rx": "\\bmistakes?\\b|\\bI missed|sold and missed|missed (huge|investing)|if you are wrong|life changing lesson",
+   "say": "He admits to sales that came too early and companies he missed, and says what he took from them.",
+   "quotes": [
+    {
+     "letter": "L20260331",
+     "text": "But, after doubling or tripling our money in just a few years, I had already sold and missed investing in Home Depot at its formation."
+    },
+    {
+     "letter": "L20260331",
+     "text": "I learned an important life changing lesson from my investment in the Handy Dan home improvement business owned by Daylin."
+    }
+   ]
+  },
+  {
+   "id": "leverage",
+   "family": "risk",
+   "label": "Debt and strong balance sheets",
+   "rx": "\\bleverag|undercapitalized|\\bbalance sheets?\\b|\\bdebt\\b",
+   "say": "He writes about borrowing and balance sheets, first as a cause of the 2008 crisis and later as a rule for his own firm.",
+   "quotes": [
+    {
+     "letter": "L20101231",
+     "text": "This is since many allowed their businesses to become undercapitalized relative to their obligations, i.e., they were not judicious regarding their use of leverage."
+    },
+    {
+     "letter": "L20210331",
+     "text": "Further, Baron is a family business with an unusually strong balance sheet that we expect to help our business last for many generations."
+    },
+    {
+     "letter": "L20220930",
+     "text": "Make sure your balance sheet is as close to impregnable as possible."
+    }
+   ]
+  },
+  {
+   "id": "shorts",
+   "family": "risk",
+   "label": "Short sellers and doubters",
+   "rx": "short sellers?|selling short|short(ed|ing)? (the )?(stock|Tesla)|doubters|\\bskeptic",
+   "say": "He writes about doubters and short sellers, usually of companies that later did well.",
+   "quotes": [
+    {
+     "letter": "L20200930",
+     "text": "I next thanked the audience for selling short almost all my stocks today, especially Tesla, Inc., which has made it easier for me to invest in those businesses at lower prices!"
+    },
+    {
+     "letter": "L20201231",
+     "text": "Also, among the Tesla skeptics were nearly all automotive investment analysts, whose expertise on engine manufacturing would become obsolete if EVs became prevalent..."
+    }
+   ]
+  },
+  {
+   "id": "inflation",
+   "family": "macro",
+   "label": "Inflation",
+   "rx": "\\binflation",
+   "say": "He keeps coming back to inflation as a steady fact of his lifetime, and ties it to how long-held businesses gain value.",
+   "quotes": [
+    {
+     "letter": "L20120630",
+     "text": "We think inflation during coming decades is unlikely to be less than in recent and long past decades."
+    },
+    {
+     "letter": "L20211231",
+     "text": "Inflation historically accounts for about two-thirds the annual growth of our economy."
+    },
+    {
+     "letter": "L20240930",
+     "text": "Persistent inflation has been present in America during my entire lifetime...not just since COVID-19..."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "macro",
+   "label": "Interest rates",
+   "rx": "interest rates?|the Fed\\b|Federal Reserve",
+   "say": "He writes about interest rates and how they affect what stocks are worth.",
+   "quotes": [
+    {
+     "letter": "L20101231",
+     "text": "Low current interest rates make fixed income investments expensive, in our opinion, while stocks seem cheap based on their earnings, balance sheets and growth prospects."
+    },
+    {
+     "letter": "L20200630",
+     "text": "That also means you should soon expect the rate of inflation to exceed interest rates."
+    },
+    {
+     "letter": "L20220630",
+     "text": "Although inflation made the replacement value of businesses underlying stocks more valuable in nominal dollars, share prices made little progress when interest rates were increasing."
+    }
+   ]
+  },
+  {
+   "id": "pandemic",
+   "family": "macro",
+   "label": "The pandemic",
+   "rx": "COVID|pandemic|coronavirus",
+   "say": "He wrote about the pandemic in 2020 and 2021, and about how his firm worked through it.",
+   "quotes": [
+    {
+     "letter": "L20200630",
+     "text": "We believe the COVID-19 pandemic has accelerated that change by years."
+    },
+    {
+     "letter": "L20200930",
+     "text": "Our offices are now closed, and we have all been working seamlessly from our homes since March 12th...an amazing achievement, I believe."
+    }
+   ]
+  },
+  {
+   "id": "america",
+   "family": "macro",
+   "label": "America and the economy",
+   "rx": "\\bAmerica(n|'s)?\\b|\\bGDP\\b|free enterprise|capitalism",
+   "say": "He writes about the United States as a place that rewards builders, and about its long record of growth.",
+   "quotes": [
+    {
+     "letter": "L20220630",
+     "text": "We believe that America's economy and stock market and our business will do at least as well during the next 40 years as they have during the last 40."
+    },
+    {
+     "letter": "L20200630",
+     "text": "Despite wars, 9/11, business and political disruptions, financial panics, protests, civil unrest, and pandemics, 52 years later America's GDP is $21.5 trillion."
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "family": "macro",
+   "label": "Artificial intelligence and automation",
+   "rx": "\\bAI\\b|artificial intelligence|machine learning|\\brobots?\\b|autonomous",
+   "say": "Artificial intelligence and automation turn up more often in the later letters, as tools and as a theme for companies.",
+   "quotes": [
+    {
+     "letter": "L20200930",
+     "text": "There is opportunity everywhere...to reimagine food distribution, education, health care, infrastructure, communications, travel, logistics, financial services, capital markets, the environment, and our workplace with technology, machine learning, big data, robots, and artificial intelligence."
+    },
+    {
+     "letter": "L20260331",
+     "text": "Baron's analysts attempt to understand the impact of AI to reduce businesses' costs..."
+    },
+    {
+     "letter": "L20260331",
+     "text": "Baron AI has been built from decades of firsthand research and tens of thousands of executive interviews."
+    }
+   ]
+  },
+  {
+   "id": "buffett",
+   "family": "person",
+   "label": "Buffett and Munger",
+   "rx": "\\bBuffett|\\bMunger|\\bCharlie\\b",
+   "say": "Warren Buffett and Charlie Munger are the investors he names most, usually to explain why he agrees with them.",
+   "quotes": [
+    {
+     "letter": "L20201231",
+     "text": "It did not take us long to come to the same conclusion as Buffett."
+    },
+    {
+     "letter": "L20101231",
+     "text": "We agree with Warren Buffett's premise that stock markets, commodity prices and interest rates, among other things, are unpredictable...except by Tarot card readers, of course."
+    }
+   ]
+  },
+  {
+   "id": "family",
+   "family": "person",
+   "label": "Family",
+   "rx": "\\bJudy\\b|\\bmy (sons?|grandsons?|grandchildren|mother|mom|father|parents|brother)\\b",
+   "say": "His wife, sons, grandsons and parents appear throughout the letters.",
+   "quotes": [
+    {
+     "letter": "L20201231",
+     "text": "The last was a book my wife, Judy, insisted I read."
+    },
+    {
+     "letter": "L20101231",
+     "text": "We took my parents to dinner two weeks ago in Florida to celebrate those birthdays."
+    },
+    {
+     "letter": "L20200930",
+     "text": "Our employees and their families, including me and my family, are the largest shareholders in Baron mutual funds."
+    }
+   ]
+  },
+  {
+   "id": "humor",
+   "family": "person",
+   "label": "Jokes and exclamation",
+   "rx": "!!!|\\bjoke|\\blaugh|\\bfunny|I guarantee",
+   "say": "He uses jokes, exclamation marks and asides, and some letters read like personal notes to shareholders.",
+   "quotes": [
+    {
+     "letter": "L20250630",
+     "text": "Further, since my wife says that I think everything is a joke, I definitely got more laughs during my interview than other speakers."
+    },
+    {
+     "letter": "L20240630",
+     "text": "In that role, I granted patents on golf ball covers...and heat resistant coatings shielding nose cones that carry astronauts returning to Earth!!!!"
+    }
+   ]
+  },
+  {
+   "id": "optimism",
+   "family": "person",
+   "label": "Optimism",
+   "rx": "\\boptimis|\\bbullish|\\bexcited|\\bthrilled|incredible opportunit",
+   "say": "He calls himself optimistic about the country, the economy and his firm's funds, in good years and in bad ones.",
+   "quotes": [
+    {
+     "letter": "L20200331",
+     "text": "We remain optimistic about the prospects for Baron mutual funds and remain the largest investors in those funds."
+    },
+    {
+     "letter": "L20200930",
+     "text": "We are optimistic that New York and America's other great cities will recover and be better than ever...and that our investors will benefit from this recovery."
+    },
+    {
+     "letter": "L20220930",
+     "text": "Being optimistic despite unrelenting negative short-term news cycles for nearly the entire 40-year period from our founding is also part of the answer."
+    }
+   ]
+  },
+  {
+   "id": "origin",
+   "family": "person",
+   "label": "His own start",
+   "rx": "\\bI began my career|\\bI started|in 1982|\\bI was (born|raised)|\\bwhen I was\\b|Baron Capital was founded",
+   "say": "He tells stories from his own start, including his first investments as a teenager and his early career.",
+   "quotes": [
+    {
+     "letter": "L20200930",
+     "text": "When I was 15 years old, my best friend, Jack, and I got permission from our parents to spend a Saturday by ourselves in New York City."
+    },
+    {
+     "letter": "L20210331",
+     "text": "But, from premising our investments on book value...to making my first investments at 10 times price/earnings ratios when I was 14 years old..."
+    }
+   ]
+  },
+  {
+   "id": "tesla",
+   "family": "world",
+   "label": "Tesla and Elon Musk",
+   "rx": "\\bTesla\\b|\\bMusk\\b|\\bElon\\b",
+   "say": "Tesla and Elon Musk are the company and person he writes about most from 2020 onward.",
+   "quotes": [
+    {
+     "letter": "L20220930",
+     "text": "Elon's mammoth, reusable Starship makes it likely that humanity could reach Mars in our lifetimes."
+    },
+    {
+     "letter": "L20220930",
+     "text": "Yet, we still believe that Tesla and SpaceX are at the very early stages of their growth."
+    },
+    {
+     "letter": "L20210930",
+     "text": "That skill enabled Tesla to be better prepared and more nimble than its rivals."
+    }
+   ]
+  },
+  {
+   "id": "spacex",
+   "family": "world",
+   "label": "SpaceX",
+   "rx": "\\bSpaceX\\b",
+   "say": "SpaceX moves from a side note to a major theme in the later letters.",
+   "quotes": [
+    {
+     "letter": "L20240331",
+     "text": "That discussion centered on how SpaceX is able to accomplish so much so fast and at so much lower cost than its competitors."
+    },
+    {
+     "letter": "L20210930",
+     "text": "There is no better run company than SpaceX."
+    },
+    {
+     "letter": "L20241231",
+     "text": "SpaceX is now Baron Capital's second largest holding."
+    }
+   ]
+  }
+ ]
+}
