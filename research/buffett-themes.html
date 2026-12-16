@@ -188,55 +188,8 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;color:var(--muted);fon
   </div>
 </section>
 
-<section id="whatif" class="card">
-  <h2>What if you invested this way?</h2>
-  <p class="lede">Twenty-four imaginary savers each put $10,000 into the same kind of market. Change how they behave and watch what reaches them. This is arithmetic to show how the letters' ideas work together. It is not a forecast, not Berkshire's record and not data from the letters.</p>
-  <div class="bar">
-    <div class="chips" role="group" aria-label="Starting points">
-      <button type="button" class="chip" data-preset="letters" aria-pressed="true">The letters' way</button>
-      <button type="button" class="chip" data-preset="busy" aria-pressed="false">Busy: sells in drops, pays 2%</button>
-      <button type="button" class="chip" data-preset="debt" aria-pressed="false">Borrows to own more</button>
-    </div>
-    <div class="now" id="now" aria-live="polite"><p class="mini" id="mini"></p><p class="delta" id="delta"></p></div>
-  </div>
-  <div class="tiles">
-    <div class="tile"><b id="tEnd"></b><span>Typical $10,000 at the end</span></div>
-    <div class="tile"><b id="tKept"></b><span>Share of the plain market result kept</span></div>
-    <div class="tile"><b id="tDrop"></b><span>Typical worst drop on the way</span></div>
-    <div class="tile"><b id="tDead"></b><span>Accounts wiped out</span></div>
-  </div>
-  <div class="picture">
-    <figure>
-      <figcaption>24 accounts, same markets, your rules <button type="button" class="play" id="replay">Replay</button></figcaption>
-      <canvas id="eq" role="img" aria-label="Line chart of 24 simulated accounts over the chosen number of years"></canvas>
-      <div class="key"><span><i style="background:var(--good)"></i>ended above the start</span><span><i style="background:var(--bad)"></i>ended below, or at zero</span><span><i style="background:var(--ink)"></i>the typical account</span><span>Scale: each line is four times the one below</span></div>
-    </figure>
-    <div class="side">
-      <figure class="dial"><figcaption>What reached the owner</figcaption>
-        <svg viewBox="0 0 250 122" aria-hidden="true"><path class="band b" d="M35 110 A90 90 0 0 1 61.36 46.36"/><path class="band m" d="M61.36 46.36 A90 90 0 0 1 110.92 21.11"/><path class="band g" d="M110.92 21.11 A90 90 0 0 1 215 110"/>
-          <text class="tk" x="22" y="121" text-anchor="middle">0%</text><text class="tk" x="125" y="12" text-anchor="middle">100%</text><text class="tk" x="232" y="121" text-anchor="middle">200%</text>
-          <line class="needle" id="needle" x1="125" y1="110" x2="125" y2="34"/><circle class="hub" cx="125" cy="110" r="6"/></svg>
-        <b class="dial-value" id="dialValue"></b><p class="small" id="dialNote"></p></figure>
-      <figure class="gauge" id="gauge"><figcaption>Worst drop to sit through</figcaption><div class="gbar"><i id="gfill"></i><span class="mark" style="left:20%"><em>20%</em></span><span class="mark" style="left:50%"><em>50%</em></span></div><p class="small" id="gtext"></p></figure>
-      <figure><figcaption>Wiped out</figcaption><div class="run" id="run" role="img" aria-label="Accounts that fell to zero"></div><p class="small" id="runText"></p></figure>
-    </div>
-  </div>
-  <div class="controls">
-    <fieldset class="group" style="--c:var(--c-right)"><legend>The crowd</legend>
-      <label class="sw"><input type="checkbox" role="switch" id="hold" checked><span class="knob" aria-hidden="true"></span><span class="sw-text"><b>Hold through every drop</b><small>Off: sells after any year down more than 15%, and buys back only after a year up more than 15%.</small></span></label></fieldset>
-    <fieldset class="group" style="--c:var(--c-cut)"><legend>Costs</legend>
-      <label><span class="ctl-head"><span>Fees and trading</span><output id="oC"></output></span><input type="range" id="C" min="0" max="3" step="0.1" value="0.1" aria-label="Yearly cost as a percent of the account"></label><small class="h">Taken from the account every year.</small></fieldset>
-    <fieldset class="group" style="--c:var(--c-size)"><legend>Borrowed money</legend>
-      <label><span class="ctl-head"><span>Leverage</span><output id="oL"></output></span><input type="range" id="L" min="1" max="3" step="0.25" value="1" aria-label="Leverage multiple"></label><small class="h">Gains and losses are multiplied. The loan costs 5% a year.</small></fieldset>
-    <fieldset class="group" style="--c:var(--c-ride)"><legend>Time</legend>
-      <label><span class="ctl-head"><span>How long it is left alone</span><output id="oY"></output></span><input type="range" id="Y" min="10" max="50" step="5" value="40" aria-label="Years"></label></fieldset>
-  </div>
-  <p class="take"><b>What to take from it.</b> None of the four levers involves picking a better stock. Costs and time out of the market shave the result a little every year, and the gap compounds. Borrowing raises the typical result and puts zeros on the board. <q>any series of positive numbers, however impressive the numbers may be, evaporates when multiplied by a single zero.</q> <cite>2010</cite></p>
-  <p class="small" style="margin-top:10px">Assumptions: yearly market returns drawn at random around 10% with wide swings (worst year &minus;45%, best +55%), the same draws for every setting so only your rules change. An account is wiped out when a year's leveraged loss takes all but 8% of it. Cash earns 3%.</p>
-</section>
-
 <section class="card">
-  <h2>Every combination at a glance</h2>
+  <h2>The joys of compounding</h2>
   <p class="explain">What $1 becomes when it is left to compound. Buffett printed tables like this for his partners in the early 1960s under the heading &ldquo;The Joys of Compounding&rdquo;. Click a cell.</p>
   <div class="split"><div class="heat" id="heat"></div>
     <div class="stack"><p class="eyebrow" id="selLabel"></p><div class="big up" id="net"></div><p style="font-weight:650;font-variant-numeric:tabular-nums" id="eqn"></p><p class="small" id="beText"></p><p class="small"><q>Investment decisions should be made on the basis of the most probable compounding of after-tax net worth with minimum risk.</q> <cite>1963, to partners</cite></p></div></div>
@@ -323,7 +276,7 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;color:var(--muted);fon
         <li><b>How ideas were counted.</b> Each idea has a list of words and phrases. A letter counts if any of them appears once. That is generous and approximate: a passing mention counts the same as a full essay, and some phrases catch unrelated uses.</li>
         <li><b>The texts.</b> 1977&ndash;2024 from Berkshire Hathaway's own site. Earlier letters from third-party transcriptions that we have not checked against originals.</li>
         <li><b>The quotations.</b> Short, and each one checked by machine against the text of the letter it is cited to.</li>
-        <li><b>The what-if and the table</b> are our own arithmetic, not anything from the letters.</li>
+        <li><b>The compounding table</b> is our own arithmetic, not anything from the letters.</li>
       </ul>
     </div>
   </div>
@@ -341,73 +294,6 @@ footer{max-width:1080px;margin:0 auto;padding:0 16px 40px;color:var(--muted);fon
   function cite(id) { var y = id.slice(1, 5); return id.charAt(0) === "P" ? y + ", to partners" : y; }
   function money(v) { return v >= 1e9 ? "$" + (v / 1e9).toFixed(1) + "bn" : v >= 1e6 ? "$" + (v / 1e6).toFixed(v >= 1e7 ? 1 : 2) + "m" : "$" + Math.round(v).toLocaleString("en-US"); }
   var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  /* ---------- what-if: 24 imaginary savers ---------- */
-  var NACC = 24, MAXY = 50, START = 10000, seed = 20241957;
-  function rnd() { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
-  function gauss() { var u = 0, v = 0; while (!u) u = rnd(); v = rnd(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(6.283185307 * v); }
-  var PATHS = []; for (var a = 0; a < NACC; a++) { var p = []; for (var y = 0; y < MAXY; y++) p.push(Math.max(-0.45, Math.min(0.55, 0.10 + 0.17 * gauss()))); PATHS.push(p); }
-  var PRESET = { letters: { hold: true, cost: 0.1, lev: 1, yrs: 40 }, busy: { hold: false, cost: 2, lev: 1, yrs: 40 }, debt: { hold: true, cost: 0.5, lev: 2.5, yrs: 40 } };
-  var S = Object.assign({}, PRESET.letters);
-  function run(s) {
-    var out = [];
-    for (var a = 0; a < NACC; a++) {
-      var v = START, line = [v], inMkt = true, dead = false, peak = v, dd = 0;
-      for (var y = 0; y < s.yrs; y++) {
-        var r = PATHS[a][y];
-        if (dead) v = 0;
-        else if (inMkt) { var g = s.lev * r - (s.lev - 1) * 0.05 - s.cost / 100; if (1 + g <= 0.08) { v = 0; dead = true; } else v *= 1 + g; if (!s.hold && r < -0.15) inMkt = false; }
-        else { v *= 1.03; if (r > 0.15) inMkt = true; }
-        peak = Math.max(peak, v); dd = Math.max(dd, 1 - v / peak); line.push(v);
-      }
-      out.push({ line: line, end: v, dd: dd, dead: dead });
-    }
-    return out;
-  }
-  function med(xs) { var s = xs.slice().sort(function (a, b) { return a - b; }), n = s.length; return n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2; }
-  var eq = $("eq"), cx = eq.getContext("2d"), anim = 0;
-  function css(v) { return getComputedStyle(document.documentElement).getPropertyValue(v).trim(); }
-  function draw(res, frac) {
-    var dpr = window.devicePixelRatio || 1, W = eq.clientWidth, H = eq.clientHeight; eq.width = W * dpr; eq.height = H * dpr; cx.setTransform(dpr, 0, 0, dpr, 0, 0); cx.clearRect(0, 0, W, H);
-    var m = { l: 62, r: 22, t: 8, b: 24 }, n = S.yrs, lo = Math.log(2500), hi = Math.log(Math.max(4e4, Math.max.apply(null, res.map(function (r) { return Math.max.apply(null, r.line); })) * 1.15));
-    var X = function (i) { return m.l + (W - m.l - m.r) * i / n; }, Y = function (v) { return m.t + (H - m.t - m.b) * (1 - (Math.log(Math.max(v, 2500)) - lo) / (hi - lo)); };
-    cx.font = "12px " + css("--font"); cx.fillStyle = css("--muted"); cx.strokeStyle = css("--line"); cx.lineWidth = 1; cx.textAlign = "right"; cx.textBaseline = "middle";
-    for (var g = 2500; g < Math.exp(hi); g *= 4) { cx.beginPath(); cx.moveTo(m.l, Y(g)); cx.lineTo(W - m.r, Y(g)); cx.stroke(); cx.fillText(money(g), m.l - 6, Y(g)); }
-    cx.textAlign = "center"; cx.textBaseline = "top"; for (var t = 0; t <= n; t += 10) cx.fillText(t ? "yr " + t : "start", X(t), H - m.b + 6);
-    var upto = Math.max(1, Math.round(n * frac));
-    function path(line, col, w, al) { cx.beginPath(); for (var i = 0; i <= upto; i++) { var x = X(i), y = Y(line[i]); i ? cx.lineTo(x, y) : cx.moveTo(x, y); } cx.strokeStyle = col; cx.lineWidth = w; cx.globalAlpha = al; cx.stroke(); cx.globalAlpha = 1; }
-    res.forEach(function (r) { path(r.line, r.end >= START ? css("--good") : css("--bad"), 1.3, 0.55); });
-    var mid = []; for (var i = 0; i <= n; i++) mid.push(med(res.map(function (r) { return r.line[i]; }))); path(mid, css("--ink"), 2.6, 1);
-  }
-  function play(res) { cancelAnimationFrame(anim); if (reduce) return draw(res, 1); var t0 = performance.now(); (function step(now) { var f = Math.min(1, (now - t0) / 900); draw(res, f); if (f < 1) anim = requestAnimationFrame(step); })(t0); }
-  var last = null;
-  function sim(animate) {
-    var res = run(S), base = run({ hold: true, cost: 0, lev: 1, yrs: S.yrs }), end = med(res.map(function (r) { return r.end; })), b = med(base.map(function (r) { return r.end; }));
-    var kept = end / b, dd = med(res.map(function (r) { return r.dd; })), dead = res.filter(function (r) { return r.dead; }).length;
-    $("tEnd").textContent = money(end); $("tEnd").className = end >= START ? "up" : "down";
-    $("tKept").textContent = Math.round(kept * 100) + "%"; $("tKept").className = kept >= 0.9 ? "up" : kept < 0.5 ? "down" : "";
-    $("tDrop").textContent = "−" + Math.round(dd * 100) + "%"; $("tDead").textContent = dead + " of " + NACC; $("tDead").className = dead ? "down" : "up";
-    var ang = -90 + 180 * Math.min(2, kept) / 2; $("needle").style.transform = "rotate(" + ang + "deg)";
-    var cls = kept < 0.5 ? "b" : kept < 0.9 ? "m" : "g"; $("dialValue").textContent = Math.round(kept * 100) + "% kept"; $("dialValue").className = "dial-value " + cls;
-    $("dialNote").textContent = kept > 1.02 ? "More than the plain result, bought with borrowed money. Check the wiped-out row." : kept >= 0.9 ? "Nearly all of what the businesses earned reached the owner." : "The rest went to costs, to time out of the market, or both.";
-    $("gfill").style.setProperty("--w", Math.round(dd * 100) + "%"); $("gauge").className = "gauge" + (dd > 0.5 ? " red" : dd > 0.3 ? " amber" : ""); $("gtext").textContent = "The typical account fell " + Math.round(dd * 100) + "% from a high at some point. Sitting through that is part of the method.";
-    $("run").innerHTML = res.map(function (r) { return '<i class="' + (r.dead ? "on" : "") + '"></i>'; }).join(""); $("runText").textContent = dead ? dead + " of 24 accounts lost everything in a bad year. No later return can repair a zero." : "No account was wiped out.";
-    $("mini").textContent = (S.hold ? "Holds through every drop" : "Sells after a bad year") + " · " + S.cost.toFixed(1) + "% a year in costs · " + (S.lev === 1 ? "no borrowing" : S.lev + "× with borrowed money") + " · " + S.yrs + " years";
-    var lt = med(run(Object.assign({}, PRESET.letters, { yrs: S.yrs })).map(function (r) { return r.end; })), diff = end / lt - 1;
-    $("delta").textContent = Math.abs(diff) < 0.005 ? "This is the letters' way." : (diff > 0 ? "+" : "−") + Math.abs(Math.round(diff * 100)) + "% against the letters' way (" + money(lt) + ")"; $("delta").className = "delta " + (diff >= -0.005 ? "up" : "down"); $("now").className = "now" + (diff < -0.1 || dead ? " neg" : "");
-    $("oC").textContent = S.cost.toFixed(1) + "% a year"; $("oL").textContent = S.lev === 1 ? "none" : S.lev + "×"; $("oY").textContent = S.yrs + " years";
-    $("hold").checked = S.hold; $("C").value = S.cost; $("L").value = S.lev; $("Y").value = S.yrs;
-    var which = Object.keys(PRESET).filter(function (k) { var p = PRESET[k]; return p.hold === S.hold && p.cost === S.cost && p.lev === S.lev && p.yrs === S.yrs; })[0];
-    [].forEach.call(document.querySelectorAll("[data-preset]"), function (b) { b.setAttribute("aria-pressed", String(b.dataset.preset === which)); });
-    last = res; animate ? play(res) : draw(res, 1);
-  }
-  $("hold").addEventListener("change", function () { S.hold = this.checked; sim(false); });
-  [["C", "cost"], ["L", "lev"], ["Y", "yrs"]].forEach(function (p) { $(p[0]).addEventListener("input", function () { S[p[1]] = +this.value; sim(false); }); });
-  [].forEach.call(document.querySelectorAll("[data-preset]"), function (b) { b.addEventListener("click", function () { S = Object.assign({}, PRESET[b.dataset.preset]); sim(true); }); });
-  $("replay").addEventListener("click", function () { play(last); });
-  addEventListener("resize", function () { if (last) draw(last, 1); });
-  document.addEventListener("mm-theme", function () { if (last) draw(last, 1); });
-  sim(true);
 
   /* ---------- compounding table ---------- */
   var RATES = [20, 15, 12, 10, 8, 6, 4], YEARS = [10, 20, 30, 40, 50], heat = $("heat"), sel = { r: 10, y: 30 };

@@ -62,55 +62,8 @@ page = f'''<!doctype html>
   </div>
 </section>
 
-<section id="whatif" class="card">
-  <h2>What if you invested this way?</h2>
-  <p class="lede">Twenty-four imaginary savers each put $10,000 into the same kind of market. Change how they behave and watch what reaches them. This is arithmetic to show how the letters' ideas work together. It is not a forecast, not Berkshire's record and not data from the letters.</p>
-  <div class="bar">
-    <div class="chips" role="group" aria-label="Starting points">
-      <button type="button" class="chip" data-preset="letters" aria-pressed="true">The letters' way</button>
-      <button type="button" class="chip" data-preset="busy" aria-pressed="false">Busy: sells in drops, pays 2%</button>
-      <button type="button" class="chip" data-preset="debt" aria-pressed="false">Borrows to own more</button>
-    </div>
-    <div class="now" id="now" aria-live="polite"><p class="mini" id="mini"></p><p class="delta" id="delta"></p></div>
-  </div>
-  <div class="tiles">
-    <div class="tile"><b id="tEnd"></b><span>Typical $10,000 at the end</span></div>
-    <div class="tile"><b id="tKept"></b><span>Share of the plain market result kept</span></div>
-    <div class="tile"><b id="tDrop"></b><span>Typical worst drop on the way</span></div>
-    <div class="tile"><b id="tDead"></b><span>Accounts wiped out</span></div>
-  </div>
-  <div class="picture">
-    <figure>
-      <figcaption>24 accounts, same markets, your rules <button type="button" class="play" id="replay">Replay</button></figcaption>
-      <canvas id="eq" role="img" aria-label="Line chart of 24 simulated accounts over the chosen number of years"></canvas>
-      <div class="key"><span><i style="background:var(--good)"></i>ended above the start</span><span><i style="background:var(--bad)"></i>ended below, or at zero</span><span><i style="background:var(--ink)"></i>the typical account</span><span>Scale: each line is four times the one below</span></div>
-    </figure>
-    <div class="side">
-      <figure class="dial"><figcaption>What reached the owner</figcaption>
-        <svg viewBox="0 0 250 122" aria-hidden="true"><path class="band b" d="M35 110 A90 90 0 0 1 61.36 46.36"/><path class="band m" d="M61.36 46.36 A90 90 0 0 1 110.92 21.11"/><path class="band g" d="M110.92 21.11 A90 90 0 0 1 215 110"/>
-          <text class="tk" x="22" y="121" text-anchor="middle">0%</text><text class="tk" x="125" y="12" text-anchor="middle">100%</text><text class="tk" x="232" y="121" text-anchor="middle">200%</text>
-          <line class="needle" id="needle" x1="125" y1="110" x2="125" y2="34"/><circle class="hub" cx="125" cy="110" r="6"/></svg>
-        <b class="dial-value" id="dialValue"></b><p class="small" id="dialNote"></p></figure>
-      <figure class="gauge" id="gauge"><figcaption>Worst drop to sit through</figcaption><div class="gbar"><i id="gfill"></i><span class="mark" style="left:20%"><em>20%</em></span><span class="mark" style="left:50%"><em>50%</em></span></div><p class="small" id="gtext"></p></figure>
-      <figure><figcaption>Wiped out</figcaption><div class="run" id="run" role="img" aria-label="Accounts that fell to zero"></div><p class="small" id="runText"></p></figure>
-    </div>
-  </div>
-  <div class="controls">
-    <fieldset class="group" style="--c:var(--c-right)"><legend>The crowd</legend>
-      <label class="sw"><input type="checkbox" role="switch" id="hold" checked><span class="knob" aria-hidden="true"></span><span class="sw-text"><b>Hold through every drop</b><small>Off: sells after any year down more than 15%, and buys back only after a year up more than 15%.</small></span></label></fieldset>
-    <fieldset class="group" style="--c:var(--c-cut)"><legend>Costs</legend>
-      <label><span class="ctl-head"><span>Fees and trading</span><output id="oC"></output></span><input type="range" id="C" min="0" max="3" step="0.1" value="0.1" aria-label="Yearly cost as a percent of the account"></label><small class="h">Taken from the account every year.</small></fieldset>
-    <fieldset class="group" style="--c:var(--c-size)"><legend>Borrowed money</legend>
-      <label><span class="ctl-head"><span>Leverage</span><output id="oL"></output></span><input type="range" id="L" min="1" max="3" step="0.25" value="1" aria-label="Leverage multiple"></label><small class="h">Gains and losses are multiplied. The loan costs 5% a year.</small></fieldset>
-    <fieldset class="group" style="--c:var(--c-ride)"><legend>Time</legend>
-      <label><span class="ctl-head"><span>How long it is left alone</span><output id="oY"></output></span><input type="range" id="Y" min="10" max="50" step="5" value="40" aria-label="Years"></label></fieldset>
-  </div>
-  <p class="take"><b>What to take from it.</b> None of the four levers involves picking a better stock. Costs and time out of the market shave the result a little every year, and the gap compounds. Borrowing raises the typical result and puts zeros on the board. {q("safety", 3)}</p>
-  <p class="small" style="margin-top:10px">Assumptions: yearly market returns drawn at random around 10% with wide swings (worst year &minus;45%, best +55%), the same draws for every setting so only your rules change. An account is wiped out when a year's leveraged loss takes all but 8% of it. Cash earns 3%.</p>
-</section>
-
 <section class="card">
-  <h2>Every combination at a glance</h2>
+  <h2>The joys of compounding</h2>
   <p class="explain">What $1 becomes when it is left to compound. Buffett printed tables like this for his partners in the early 1960s under the heading &ldquo;The Joys of Compounding&rdquo;. Click a cell.</p>
   <div class="split"><div class="heat" id="heat"></div>
     <div class="stack"><p class="eyebrow" id="selLabel"></p><div class="big up" id="net"></div><p style="font-weight:650;font-variant-numeric:tabular-nums" id="eqn"></p><p class="small" id="beText"></p><p class="small">{q("compound", 1)}</p></div></div>
@@ -197,7 +150,7 @@ page = f'''<!doctype html>
         <li><b>How ideas were counted.</b> Each idea has a list of words and phrases. A letter counts if any of them appears once. That is generous and approximate: a passing mention counts the same as a full essay, and some phrases catch unrelated uses.</li>
         <li><b>The texts.</b> 1977&ndash;2024 from Berkshire Hathaway's own site. Earlier letters from third-party transcriptions that we have not checked against originals.</li>
         <li><b>The quotations.</b> Short, and each one checked by machine against the text of the letter it is cited to.</li>
-        <li><b>The what-if and the table</b> are our own arithmetic, not anything from the letters.</li>
+        <li><b>The compounding table</b> is our own arithmetic, not anything from the letters.</li>
       </ul>
     </div>
   </div>
