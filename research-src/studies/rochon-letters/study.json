@@ -1,0 +1,207 @@
+{
+ "slug": "rochon-letters",
+ "person": "François Rochon",
+ "doc": [
+  "letter",
+  "letters"
+ ],
+ "cite": "year",
+ "corpus": "~/marketmoods-studies/rochon-letters",
+ "min": 2,
+ "skip": [],
+ "eras": [
+  [
+   "2001–04",
+   2001,
+   2005
+  ],
+  [
+   "2005–08",
+   2005,
+   2009
+  ],
+  [
+   "2009–12",
+   2009,
+   2013
+  ],
+  [
+   "2013–16",
+   2013,
+   2017
+  ],
+  [
+   "2017–20",
+   2017,
+   2021
+  ],
+  [
+   "2021–25",
+   2021,
+   2030
+  ]
+ ],
+ "kicker": "A visual guide to the letters",
+ "title": "What François Rochon kept coming back to",
+ "byline": "to Giverny Capital partners",
+ "hero": "François Rochon writes a letter to the partners of Giverny Capital every year. We read the {N} that the firm publishes in English, {first} to {last}, and marked which ideas each one returns to. This page shows the pattern. The letters are free to read, and they are better than any summary of them.",
+ "source_url": "https://givernycapital.com/en/letters-to-our-partners/",
+ "source_btn": "Read the letters at Giverny Capital",
+ "thesis": "He does not try to forecast the market. He tries to own good companies for years, and each year he lists the mistakes he made.",
+ "lede": "The letters come back to the same few things: a business is worth more than its share price says, nobody can predict the market, patience pays, and his own errors are worth a section.",
+ "tiles": [
+  [
+   "{N}",
+   "Letters read, {first} to {last}"
+  ],
+  [
+   "{wordsk}k",
+   "Words in all"
+  ],
+  [
+   "23 of {N}",
+   "Letters that hand out gold, silver or bronze medals for his own mistakes"
+  ],
+  [
+   "{n:buffett} of {N}",
+   "Letters that bring in Buffett or Berkshire Hathaway"
+  ],
+  [
+   "20 of {N}",
+   "Letters that name a \"flavor of the day\", the fashion he avoids"
+  ]
+ ],
+ "years": null,
+ "grid_note": "The letters run from about 5,400 to about 11,100 words, so an idea has more room to appear in some years than in others. Compare periods with that in mind.",
+ "vs": {
+  "title": "The crowd does the opposite",
+  "explain": "Much of what he writes is a description of what investors do, followed by what he does instead.",
+  "left": "What the crowd does",
+  "right": "What the letters say",
+  "rows": [
+   [
+    "Follows whatever is popular this year.",
+    "fad:0"
+   ],
+   [
+    "Sells in a panic when prices fall.",
+    "mood:2"
+   ],
+   [
+    "Tries to guess the next move of the market.",
+    "predict:2"
+   ],
+   [
+    "Trades in and out of stocks.",
+    "turnover:1"
+   ]
+  ],
+  "take": "{q:predict:2}"
+ },
+ "rules": {
+  "title": "Five things he rules out",
+  "items": [
+   [
+    "Forecasting the market",
+    "predict:2"
+   ],
+   [
+    "Following the fashion",
+    "fad:0"
+   ],
+   [
+    "Paying any price",
+    "bubble:0"
+   ],
+   [
+    "Selling in a panic",
+    "mood:2"
+   ],
+   [
+    "Trading often",
+    "turnover:1"
+   ]
+  ]
+ },
+ "people": {
+  "title": "The person in the letters",
+  "explain": "These are investment letters, but a good part of each one is about people and about him: who taught him, who he quotes, the art and films he draws on, and what he got wrong.",
+  "family": "person",
+  "extra": []
+ },
+ "adds": {
+  "title": "What the letters add up to",
+  "explain": "Sorted by how each idea behaves across the {N} letters.",
+  "cols": [
+   {
+    "title": "Constant",
+    "items": [
+     "What a business is worth matters more than its daily price",
+     "Own a few outstanding companies for many years",
+     "Name his own mistakes, every year",
+     "Buffett as a teacher"
+    ]
+   },
+   {
+    "title": "Louder in some years",
+    "items": [
+     "Buying when prices have fallen",
+     "Market crashes and what followed them",
+     "Interest rates and inflation"
+    ]
+   },
+   {
+    "title": "What changed",
+    "items": [
+     "Less on return on equity, more on software, cloud and AI",
+     "More on index funds and passive investing",
+     "Bitcoin appears from 2017, as the fashion to avoid",
+     "The pandemic fills the 2020 letter"
+    ]
+   }
+  ],
+  "take": "In his words: {q:patience:1}"
+ },
+ "source": {
+  "title": "Read the letters themselves",
+  "para": "This page shows the pattern. The letters are where the reasoning lives, and Giverny Capital publishes each one free of charge.",
+  "buttons": [
+   [
+    "All letters, {first} to today",
+    "https://givernycapital.com/en/letters-to-our-partners/"
+   ],
+   [
+    "All research",
+    "./"
+   ]
+  ]
+ },
+ "method": [
+  [
+   "What was read.",
+   "The {N} annual letters to partners on Giverny Capital's English-language letters page, {first}–{last}, about {wordsk},000 words. There is one letter a year. The PDFs carry no day, so each is dated 31 December of the year it covers."
+  ],
+  [
+   "What was left out.",
+   "The French-language letters; return tables, portfolio pages and legal notices; and the closing section that is repeated for new partners in the letters from 2011 on, so that it is not counted fifteen times. Cover captions naming the artwork were left in, so the count for art includes them."
+  ],
+  [
+   "The texts.",
+   "Giverny Capital's own PDF files, converted to plain text by machine. No document needed OCR. The 2001 letter carries a note that it was translated from his native French."
+  ]
+ ],
+ "affiliation": "François Rochon or Giverny Capital",
+ "owner": "the letters are © Giverny Capital Inc.",
+ "hub": {
+  "section": "letters",
+  "kind": "Visual guide",
+  "title": "What François Rochon Kept Coming Back To",
+  "subtitle": "The ideas that recur across 25 years of letters to partners",
+  "summary": "An investor who writes a yearly letter to his partners. He owns about twenty companies for years, gives himself medals for his worst errors, and says he cannot forecast the market.",
+  "facts": [
+   "25 letters, 2001 to 2025",
+   "40 ideas",
+   "134 checked quotations"
+  ]
+ }
+}

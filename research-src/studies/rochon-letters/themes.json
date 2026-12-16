@@ -1,0 +1,942 @@
+{
+ "families": [
+  {
+   "id": "own",
+   "label": "Owning great businesses",
+   "color": "--c-ride"
+  },
+  {
+   "id": "value",
+   "label": "Price and value",
+   "color": "--c-right"
+  },
+  {
+   "id": "mood",
+   "label": "The market's mood",
+   "color": "--c-cut"
+  },
+  {
+   "id": "port",
+   "label": "How the portfolio is run",
+   "color": "--c-stk"
+  },
+  {
+   "id": "size",
+   "label": "Keeping score",
+   "color": "--c-size"
+  },
+  {
+   "id": "old",
+   "label": "Habits of mind",
+   "color": "--c-old"
+  },
+  {
+   "id": "person",
+   "label": "The person in the letters",
+   "color": "--c-feel"
+  },
+  {
+   "id": "world",
+   "label": "The world outside",
+   "color": "--c-world"
+  }
+ ],
+ "themes": [
+  {
+   "id": "moat",
+   "family": "own",
+   "label": "A business needs a moat",
+   "rx": "\\bmoat\\b|economic castle|durable competitive|sustainable competitive|competitive advantages?",
+   "say": "He wants companies whose position is hard for rivals to attack. He often borrows Buffett's picture of a moat around a castle.",
+   "quotes": [
+    {
+     "letter": "L20011231",
+     "text": "But what matters really is the moat around its castle."
+    },
+    {
+     "letter": "L20161231",
+     "text": "We have been Google shareholders since 2011 and, in our opinion, the company has an extremely strong competitive advantage."
+    },
+    {
+     "letter": "L20201231",
+     "text": "I still decided that the company should be part of the portfolio because its competitive advantage moat seemed to widen drastically."
+    },
+    {
+     "letter": "L20191231",
+     "text": "It is rare to find a company that has a simple business to understand, strong competitive advantages and high returns on equity-all with good prospects for expanding its addressable market."
+    }
+   ]
+  },
+  {
+   "id": "roe",
+   "family": "own",
+   "label": "High returns on equity",
+   "rx": "return on (equity|capital)|\\bROE\\b",
+   "say": "He watches how much profit a company earns on the money shareholders have put in, and prefers companies that keep it high year after year.",
+   "quotes": [
+    {
+     "letter": "L20021231",
+     "text": "EPS were 45% higher and its ROE reached 20%."
+    },
+    {
+     "letter": "L20051231",
+     "text": "Net margins were increased to 8% and return on equity reached 18% (without leverage), an exceptional performance in such a competitive industry."
+    },
+    {
+     "letter": "L20121231",
+     "text": "The company's ROE topped 20% for the first time in its history."
+    }
+   ]
+  },
+  {
+   "id": "great",
+   "family": "own",
+   "label": "Own great businesses",
+   "rx": "(great|outstanding|wonderful|exceptional|high[- ]quality|superb|fantastic) (business|compan)",
+   "say": "The plan is simple: find outstanding companies, pay a fair price and own them, rather than trade in and out of average ones.",
+   "quotes": [
+    {
+     "letter": "L20031231",
+     "text": "With that knowledge, we can buy great businesses sometimes well bellow their intrinsic value."
+    },
+    {
+     "letter": "L20161231",
+     "text": "I sincerely believe that this performance has been achieved because of the exceptional companies we have owned over the past twelve years, with the vast majority of them based in the United States."
+    },
+    {
+     "letter": "L20091231",
+     "text": "We did everything we could to find every possible dollar to increase our stake in this outstanding company which very seldom trades at such a bargain price."
+    }
+   ]
+  },
+  {
+   "id": "mgmt",
+   "family": "own",
+   "label": "Managers who think like owners",
+   "rx": "(talented|excellent|great|honest|outstanding|top[- ]?notch|brilliant|owner[- ]?oriented|exceptional|superb).{0,25}(manager|management|CEO|entrepreneur|founder)|(manager|management|CEO)s?.{0,25}(owners?|honest|integrity|talent|shareholder)",
+   "say": "The people running a company matter to him as much as the numbers. He praises honest, long-term, owner-minded leaders by name.",
+   "quotes": [
+    {
+     "letter": "L20131231",
+     "text": "A great management team is the other one. Most of my big winners were linked to the fact that the management of the company was outstanding."
+    },
+    {
+     "letter": "L20141231",
+     "text": "We consider the CEO of Constellation, Mark Leonard, an exceptional businessman."
+    },
+    {
+     "letter": "L20111231",
+     "text": "Pearson seems to be an exceptional CEO, despite the inherent complexity of this industry, and he has our vote of confidence to continue creating shareholder value."
+    },
+    {
+     "letter": "L20071231",
+     "text": "Reading the first annual report of Morningstar, we became great admirers of the CEO and founder Joe Mansueto."
+    }
+   ]
+  },
+  {
+   "id": "growth",
+   "family": "own",
+   "label": "Earnings growth drives value",
+   "rx": "(grow|growth).{0,40}(earnings|profits|intrinsic)|earnings (growth|per share)",
+   "say": "Over time a stock follows the profits of the business. Growth in earnings is the engine he looks for first.",
+   "quotes": [
+    {
+     "letter": "L20011231",
+     "text": "We evaluate the quality of an investment by focusing on the growth in intrinsic value instead on market price."
+    },
+    {
+     "letter": "L20111231",
+     "text": "Consequently, we study the growth in earnings of our companies and their long-term outlook."
+    },
+    {
+     "letter": "L20161231",
+     "text": "This year, the stocks of our companies as a whole, increased roughly in line with their earnings growth."
+    }
+   ]
+  },
+  {
+   "id": "patience",
+   "family": "own",
+   "label": "Patience",
+   "rx": "\\bpatien(ce|t)\\b|long[- ]term (investor|investing|holding|shareholder|perspective|view)",
+   "say": "He asks partners, and himself, to wait. Good results come from years of ownership, not months.",
+   "quotes": [
+    {
+     "letter": "L20041231",
+     "text": "We have to be able to be patient sometimes to reap the reward of good business selection."
+    },
+    {
+     "letter": "L20161231",
+     "text": "Patience was therefore the key, as we wrote at the time."
+    },
+    {
+     "letter": "L20081231",
+     "text": "It is hard for many investors to keep a long term view during market corrections, especially when it lasts many months."
+    },
+    {
+     "letter": "L20011231",
+     "text": "But our patience did prove rewarding. BMTC is now our largest Canadian investment."
+    }
+   ]
+  },
+  {
+   "id": "intrinsic",
+   "family": "value",
+   "label": "Intrinsic value, not the quote",
+   "rx": "intrinsic value|business value|true value",
+   "say": "A stock's price is one thing and the worth of the business is another. He tries to track the second and let the first wander.",
+   "quotes": [
+    {
+     "letter": "L20051231",
+     "text": "Many investors don't understand why the S&P 500 index has yielded almost no returns for the last 5 years even though we write that stock's intrinsic value has increased by a fair amount since then."
+    },
+    {
+     "letter": "L20081231",
+     "text": "So at its current level, we believe it is trading at a third of its underlying intrinsic value."
+    },
+    {
+     "letter": "L20131231",
+     "text": "Over 18 years, our portfolio has realized a return that is 5% higher than the S&P 500 primarily because the underlying companies in our portfolio have increased their intrinsic value at a rate that is 5% higher than the average."
+    }
+   ]
+  },
+  {
+   "id": "bargain",
+   "family": "value",
+   "label": "Buy when it is cheap",
+   "rx": "bargain|undervalued|cheap\\b|discount to|(buy|bought|buying).{0,40}(low price|lower price|depressed)",
+   "say": "He buys good companies when their shares are out of favour, and says when a stock he likes has become cheap.",
+   "quotes": [
+    {
+     "letter": "L20081231",
+     "text": "In 10 years, the market has gone from overvalued to undervalued."
+    },
+    {
+     "letter": "L20091231",
+     "text": "When a stock doubles in a year and is still undervalued, it shows how much undervalued it was before."
+    },
+    {
+     "letter": "L20131231",
+     "text": "We continue to consider shares in Berkshire as undervalued by the market."
+    },
+    {
+     "letter": "L20151231",
+     "text": "The stock seems to be greatly undervalued and we took advantage of the recent decrease to increase our holding."
+    }
+   ]
+  },
+  {
+   "id": "bubble",
+   "family": "value",
+   "label": "Avoid what is too expensive",
+   "rx": "overvalued|too expensive|bubble|lofty|(sky|stratospheric|extreme) (high )?(valuation|multiple)",
+   "say": "He is open about passing on great companies when the price is too high, and about the times he paid too much.",
+   "quotes": [
+    {
+     "letter": "L20031231",
+     "text": "So, I concluded that the stock was still too expensive and needed to fall 50% before becoming interesting."
+    },
+    {
+     "letter": "L20171231",
+     "text": "The reason that made me sell was always the same: after a small rise, I found the stock's valuations too expensive."
+    },
+    {
+     "letter": "L20221231",
+     "text": "Cisco is indeed an excellent company but its stock was simply way too expensive in early 2000."
+    },
+    {
+     "letter": "L20091231",
+     "text": "The market that was highly overvalued in 1999 is one that became highly undervalued in 2009."
+    }
+   ]
+  },
+  {
+   "id": "pe",
+   "family": "value",
+   "label": "Earnings multiples",
+   "rx": "\\bP/E\\b|times (earnings|estimated earnings)|price[- ]to[- ]earnings|earnings multiple",
+   "say": "He talks about price in terms of years of earnings, and compares what a stock costs today with its own past.",
+   "quotes": [
+    {
+     "letter": "L20011231",
+     "text": "At that time, there were much more opportunities than today (we could then buy great companies at less than 10 times earnings)."
+    },
+    {
+     "letter": "L20081231",
+     "text": "So the stock today is even more undervalued (at a P/E of 8x) than it was in 2002 at its low (P/E of 10x)."
+    },
+    {
+     "letter": "L20131231",
+     "text": "We would like for the stock to have a more compelling P/E multiple which is the reason why we don't have a greater allocation to PCP in our portfolios!"
+    }
+   ]
+  },
+  {
+   "id": "fad",
+   "family": "value",
+   "label": "The flavor of the day",
+   "rx": "flavou?rs? of the day|what'?s popular|popular (stock|sector)|fad\\b|hype|bitcoin|crypto\\w*",
+   "say": "Each year he names the fashionable idea on Wall Street and, as a rule, explains why he avoids it.",
+   "quotes": [
+    {
+     "letter": "L20031231",
+     "text": "But in general, it is not being rash to avoid what is popular, what I label the flavor of the day on Wall Street (or Bay Street in Canada)."
+    },
+    {
+     "letter": "L20081231",
+     "text": "The flavour of the day in 2008: guaranteed impoverishment Regularly, we try to assess what is the flavour of the day, in other words what needs to be avoided."
+    },
+    {
+     "letter": "L20171231",
+     "text": "In our opinion, the top prize for 2017 goes to bitcoin. Several people asked us throughout the year what we thought about bitcoin, the most popular cryptocurrency."
+    },
+    {
+     "letter": "L20161231",
+     "text": "It's not a coincidence if you have a feeling of déjà vu, since we proclaimed index funds as our \"flavor of the day\" in our 1998 annual letter."
+    }
+   ]
+  },
+  {
+   "id": "mood",
+   "family": "mood",
+   "label": "Mr. Market and the mood of the crowd",
+   "rx": "Mr\\.? Market|panic|euphori|\\bgreed\\b|manic|herd",
+   "say": "Prices swing with fear and enthusiasm. He treats those swings as something to use, not something to follow.",
+   "quotes": [
+    {
+     "letter": "L20021231",
+     "text": "When I say that the market is manic-depressive, here is a clear example."
+    },
+    {
+     "letter": "L20151231",
+     "text": "The manic-depressive behavior of stock market investors is immutable."
+    },
+    {
+     "letter": "L20061231",
+     "text": "To sell in a panic is not a winning strategy. We had decided to make some purchases following this correction."
+    },
+    {
+     "letter": "L20031231",
+     "text": "One thing is clear though: Farfaix stock's huge ups and downs in less than one year shows how violent Mr."
+    }
+   ]
+  },
+  {
+   "id": "predict",
+   "family": "mood",
+   "label": "Nobody can forecast the market",
+   "rx": "no ?one knows|nobody knows|cannot predict|can'?t predict|impossible to predict|unpredictable|prophet|forecaster|(market|economic) forecast|futile",
+   "say": "He does not try to guess the economy or the market and says that the people who do rarely get it right.",
+   "quotes": [
+    {
+     "letter": "L20031231",
+     "text": "It is futile to predict when it will be the best time to begin buying stocks."
+    },
+    {
+     "letter": "L20051231",
+     "text": "Trying to foresee interest rates, currency fluctuations, market levels, commodity prices and economic cycles is futile."
+    },
+    {
+     "letter": "L20131231",
+     "text": "I would like to emphasize the most important lesson of the last twenty years: It is futile to try to predict the stock market over the short run."
+    },
+    {
+     "letter": "L20141231",
+     "text": "As you know, we have a minimalist attitude towards economic forecasts."
+    }
+   ]
+  },
+  {
+   "id": "rainy",
+   "family": "mood",
+   "label": "Falling markets are chances to buy",
+   "rx": "rainy days?|(decline|drop|fell|fall|correction|crash|bear market).{0,60}(opportunit|buy|bargain|took advantage)|took advantage of",
+   "say": "Corrections are the price of owning stocks. He tells partners to expect them and to buy when others are scared.",
+   "quotes": [
+    {
+     "letter": "L20011231",
+     "text": "The steep decline that followed the September 11 attacks and the subsequent rise of stocks remind us that, in the universe of stock markets, it is better to buy in rainy days than in sunny days."
+    },
+    {
+     "letter": "L20081231",
+     "text": "And we are taking advantage of the market crash to purchase great bargains."
+    },
+    {
+     "letter": "L20171231",
+     "text": "We took advantage of the stock market gloominess that prevailed to buy two British companies for our portfolio."
+    },
+    {
+     "letter": "L20021231",
+     "text": "We did take double advantage of this correction by buying another of our retailer, Fastenal, at a third of its current quote."
+    }
+   ]
+  },
+  {
+   "id": "noise",
+   "family": "mood",
+   "label": "Ignore short-term noise",
+   "rx": "short[- ]term.{0,40}(noise|fluctuat|volatil|ignore|irrelevant|meaningless|movements)|(noise|fluctuations?|volatility).{0,40}short[- ]term|forget about market",
+   "say": "He judges a stock by what the business does over years, not by how its price moved this quarter.",
+   "quotes": [
+    {
+     "letter": "L20111231",
+     "text": "At Giverny Capital, we do not evaluate the quality of an investment by the short-term fluctuations in its stock price."
+    },
+    {
+     "letter": "L20201231",
+     "text": "It is not easy in our world of immediacy to keep an eye on the long term and not be affected by the sometime huge short term fluctuations of the stock markets."
+    },
+    {
+     "letter": "L20061231",
+     "text": "Forget about market fluctuations in short terms.  Stock prices often move in opposite directions of the fundamentals but in the long term, the direction of profits per share will prevail."
+    }
+   ]
+  },
+  {
+   "id": "rates",
+   "family": "world",
+   "label": "Interest rates and inflation",
+   "rx": "interest rates?|inflation",
+   "say": "He comes back to rates and prices as the background that moves valuations, while saying he cannot predict them.",
+   "quotes": [
+    {
+     "letter": "L20081231",
+     "text": "Short term Interest rates in Canada and US are almost zero.  The S&P 500 dividend yield is higher than 10 year treasury bonds by more than 1%, something that last happened in the mid 1950s."
+    },
+    {
+     "letter": "L20111231",
+     "text": "An annual inflation rate of 3% would create a loss of purchasing power of 10% over ten years, even after pocketing the interest."
+    },
+    {
+     "letter": "L20221231",
+     "text": "The rise in inflation that started in 2021 continued into 2022."
+    }
+   ]
+  },
+  {
+   "id": "focus",
+   "family": "port",
+   "label": "A focused portfolio",
+   "rx": "(concentrat\\w+|focus\\w*).{0,40}(portfolio|best ideas|stocks|companies|holdings)|highly focused|\\bdiworsif",
+   "say": "He owns about twenty companies and says more would only dilute his best ideas.",
+   "quotes": [
+    {
+     "letter": "L20011231",
+     "text": "Our portfolio continues to be highly focused. Ten stocks make up 75% of our fund's value."
+    },
+    {
+     "letter": "L20191231",
+     "text": "We would like to repeat, once again this year, that a concentrated portfolio can drastically exceed the performance of the indices."
+    },
+    {
+     "letter": "L20211231",
+     "text": "Rather than futilely attempting to predict the market, I focused my efforts on finding high quality companies for our portfolios."
+    }
+   ]
+  },
+  {
+   "id": "turnover",
+   "family": "port",
+   "label": "Hold for years, sell rarely",
+   "rx": "turnover|never have to sell|rarely sell|hold(ing)? (our|these|the|a) (stocks|companies|shares)|holding period",
+   "say": "Very little is sold in a year. Low turnover is a deliberate choice, set against the short holding periods of most funds.",
+   "quotes": [
+    {
+     "letter": "L20011231",
+     "text": "Like Philip Fisher, we would like to research and buy so well we never have to sell, but we did some selling in 2001."
+    },
+    {
+     "letter": "L20151231",
+     "text": "Our portfolio turnover was less than 10% in 2015 and we estimate that our average turnover during the last several years has been around 15%."
+    },
+    {
+     "letter": "L20151231",
+     "text": "Second, we can see the average holding period for these stocks exceeds 7 years."
+    }
+   ]
+  },
+  {
+   "id": "sell",
+   "family": "port",
+   "label": "When he does sell",
+   "rx": "\\bwe sold\\b|\\bI sold\\b|sold (our|the|all) (shares|stock|position)|decided to sell|(sell|selling).{0,30}(because|when|if)",
+   "say": "He explains each sale: a price that ran ahead of the business, a change in the company, or a mistake in the first idea.",
+   "quotes": [
+    {
+     "letter": "L20041231",
+     "text": "I believed that Masco was taking on too much debt and I decided to sell (at a small loss)."
+    },
+    {
+     "letter": "L20101231",
+     "text": "We deemed each of these stocks to be less undervalued than others and decided to sell them."
+    },
+    {
+     "letter": "L20021231",
+     "text": "In spite of this, I decided to sell our shares because I believed that Sun's future could be affected by Intel-HP alliance in developing a new 64 bits CPU (central processing unit)."
+    }
+   ]
+  },
+  {
+   "id": "payout",
+   "family": "port",
+   "label": "Dividends and buybacks",
+   "rx": "buybacks?|share repurchase|repurchas|dividend growth|(raised|increase[sd]?).{0,20}dividend",
+   "say": "He reads how a company uses its spare cash, and likes firms that raise dividends or buy back shares at sensible prices.",
+   "quotes": [
+    {
+     "letter": "L20041231",
+     "text": "Half of that growth was fueled by a major stock buyback plan (I usually prefer such a plan to an \"acquisition\" plan)."
+    },
+    {
+     "letter": "L20141231",
+     "text": "The rise in earnings per share (EPS) was also boosted by the repurchase of approximately 5% of the company's outstanding shares in 2014."
+    },
+    {
+     "letter": "L20151231",
+     "text": "The company is highly profitable and uses its enormous cash flow to repurchase shares."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "family": "port",
+   "label": "Technology",
+   "rx": "software|\\binternet\\b|cloud|artificial intelligence|\\bAI\\b|semiconductor|e-commerce",
+   "say": "He writes about technology both as a source of excess, in the Internet bubble, and as a source of great businesses, in software and cloud.",
+   "quotes": [
+    {
+     "letter": "L20011231",
+     "text": "I still believe that the Internet is probably the most important industrial revolution in many decades."
+    },
+    {
+     "letter": "L20251231",
+     "text": "Portfolio holdings such as Constellation Software, Booking.com, and even Charles Schwab have been penalized in the stock market not because of poor results, but due to fears that AI could affect them in the future."
+    },
+    {
+     "letter": "L20201231",
+     "text": "This speculation seems localized mostly in certain sectors of the economy which have experienced strong growth during the pandemic: software, cloud computing, electronic commerce, etc."
+    }
+   ]
+  },
+  {
+   "id": "banks",
+   "family": "port",
+   "label": "Banks and insurers",
+   "rx": "\\bbanks?\\b|insurers?|insurance|financial institution",
+   "say": "Banks and insurers are a steady part of the portfolio, from M&T Bank in 2001 to the lessons of the 2008 crisis.",
+   "quotes": [
+    {
+     "letter": "L20011231",
+     "text": "Our largest holding is - as it was last year - M&T Bank."
+    },
+    {
+     "letter": "L20111231",
+     "text": "Its conservatism enabled the bank to not only survive the financial crisis of 2008-2009, but to also make excellent acquisitions at very compelling prices in the aftermath."
+    },
+    {
+     "letter": "L20151231",
+     "text": "One of the lessons of the latest financial crisis is that US banks should be severely reined in (at least when they exceed $50 billion in assets and become considered \"too big to fail\")."
+    }
+   ]
+  },
+  {
+   "id": "bench",
+   "family": "size",
+   "label": "Measured against the benchmark",
+   "rx": "benchmark.{0,40}(beat|better|outperform|compared|return)|compared to .{0,20}benchmark|outperform|underperform|beat the (market|index)",
+   "say": "Every letter opens with the year's return next to a benchmark. He says plainly when the year was behind.",
+   "quotes": [
+    {
+     "letter": "L20141231",
+     "text": "Our objective is to outperform the S&P 500 over the long term."
+    },
+    {
+     "letter": "L20011231",
+     "text": "Since starting the fund, September 1st 1993, our annual return has been 23.5% compared to 13.6% for our benchmark and 15.9% for the S&P 500."
+    },
+    {
+     "letter": "L20161231",
+     "text": "In fact, out of the 20 stocks in the portfolio, 14 underperformed the S&P 500."
+    },
+    {
+     "letter": "L20211231",
+     "text": "This underperformance is therefore mainly behavioral in origin."
+    }
+   ]
+  },
+  {
+   "id": "goal",
+   "family": "size",
+   "label": "The stated goal",
+   "rx": "(our|the) (long-term )?(objective|goal|target)|better than the (indexes|benchmark)|\\d+% better",
+   "say": "He set a target in 1993, a few points a year better than the market, and he reminds partners of it.",
+   "quotes": [
+    {
+     "letter": "L20011231",
+     "text": "These results are in line with our initial objectives, which were stated in 1993 as \"a 20% annual return and/or 10% better than the indexes\"."
+    },
+    {
+     "letter": "L20051231",
+     "text": "Our ambitious objective is to maintain an annual return 5% better than the indexes over any five years period."
+    },
+    {
+     "letter": "L20061231",
+     "text": "We obviously did not achieve our long-term goal in 2006."
+    }
+   ]
+  },
+  {
+   "id": "index",
+   "family": "size",
+   "label": "Index funds and passive investing",
+   "rx": "index fund|indexing|passive (investing|investors|funds)|\\bETFs?\\b|closet index",
+   "say": "He admits indexing is a sensible choice for most people, and explains why he still picks companies.",
+   "quotes": [
+    {
+     "letter": "L20161231",
+     "text": "It's not a coincidence if you have a feeling of déjà vu, since we proclaimed index funds as our \"flavor of the day\" in our 1998 annual letter."
+    },
+    {
+     "letter": "L20241231",
+     "text": "It's even worse with ETFs, a security which mimic index investing."
+    },
+    {
+     "letter": "L20181231",
+     "text": "I then explained in detail the significant difference in valuation between large cap stocks (bought massively by index funds) and all others."
+    }
+   ]
+  },
+  {
+   "id": "learn",
+   "family": "old",
+   "label": "Keep learning",
+   "rx": "keep learning|continu\\w+ (to )?learn|lessons?\\b|learned (that|my|from)|(read|reading) (a )?(book|lot|every)",
+   "say": "He treats investing as something studied for life, from books, annual reports and his own errors.",
+   "quotes": [
+    {
+     "letter": "L20241231",
+     "text": "More than 30 years ago, I read everything I could of Warren Buffett's writings."
+    },
+    {
+     "letter": "L20201231",
+     "text": "It has been more than 28 years since I discovered the writings of Warren Buffett, Benjamin Graham, John Templeton, Philip Fisher and Peter Lynch."
+    },
+    {
+     "letter": "L20131231",
+     "text": "I would like to emphasize the most important lesson of the last twenty years: It is futile to try to predict the stock market over the short run."
+    }
+   ]
+  },
+  {
+   "id": "mind",
+   "family": "old",
+   "label": "The psychology of investing",
+   "rx": "\\b(bias|biases|psycholog\\w*|behavio(u)?ral|emotion\\w*|irrational\\w*)\\b",
+   "say": "He writes about how emotion pulls investors away from their own plans, himself included.",
+   "quotes": [
+    {
+     "letter": "L20041231",
+     "text": "First, the fact that PGR went down 35% just after I bought it (\"the Rochon effect\") shows us - once more - that the stock market can be irrational in the short term."
+    },
+    {
+     "letter": "L20081231",
+     "text": "We are always psychologically ready for recessions or market corrections."
+    },
+    {
+     "letter": "L20131231",
+     "text": "We witnessed incredibly irrational behaviors on the part of many investors, even from seasoned investors."
+    }
+   ]
+  },
+  {
+   "id": "mistakes",
+   "family": "person",
+   "label": "Mistakes of the year",
+   "rx": "mistake medals?|mistakes? du jour|\\b(gold|silver|bronze) medals?|\\bmistakes?\\b",
+   "say": "Nearly every letter has a section on his own errors, handed out as gold, silver and bronze medals.",
+   "quotes": [
+    {
+     "letter": "L20041231",
+     "text": "My mistake, of golden calibre, was simple : I was not patient enough!"
+    },
+    {
+     "letter": "L20161231",
+     "text": "This omission mistake has been haunting me for more than 20 years."
+    },
+    {
+     "letter": "L20121231",
+     "text": "The sale of Lumber Liquidators (LL) in 2011 was one of the worst mistakes in recent years."
+    },
+    {
+     "letter": "L20131231",
+     "text": "Following in the \"Givernian\" tradition, here are our three annual medals for the \"best\" errors of 2012 (or from past years)."
+    }
+   ]
+  },
+  {
+   "id": "omission",
+   "family": "person",
+   "label": "Mistakes of omission",
+   "rx": "omission|(didn't|did not|never) (buy|buying|purchase)|should have (bought|kept|held)|passed on",
+   "say": "He says the costliest errors are the stocks he did not buy, because they leave no trace in the statements.",
+   "quotes": [
+    {
+     "letter": "L20051231",
+     "text": "As it is so often the case, it is omission mistakes rather than commission ones that had the most tremendous consequences for our portfolio (even though they leave no clear trace)."
+    },
+    {
+     "letter": "L20091231",
+     "text": "As is often the case with stocks, errors from omission (non-purchases) are often more costly than errors from commission (purchases)."
+    },
+    {
+     "letter": "L20141231",
+     "text": "We didn't just pick good stocks in 2009-we also made some epic errors of omission (non-purchases)."
+    },
+    {
+     "letter": "L20101231",
+     "text": "But, worried that the recession would further hit the luxury goods industry, I passed on my chance."
+    }
+   ]
+  },
+  {
+   "id": "wrong",
+   "family": "person",
+   "label": "Saying I was wrong",
+   "rx": "\\bI (was|am) wrong|we were wrong|(my|our) (own )?(mistake|error|fault)|I made (a|the) (big |huge |bad )?(mistake|error)|big(gest)? mistake|worst mistake|I regret|embarrass|I (should|could) have|we should have",
+   "say": "He names his errors, and says what he should have done instead.",
+   "quotes": [
+    {
+     "letter": "L20021231",
+     "text": "I should have learned my lessons about the competitive nature of the industry after we had been shareholders of Groupe Goyette in 1993."
+    },
+    {
+     "letter": "L20061231",
+     "text": "I should have bought shares in spite of the alarmist headlines and worries of our clients."
+    },
+    {
+     "letter": "L20161231",
+     "text": "After the majestic silver medal, you may be wondering how I could have possibly done worse for the gold medal."
+    }
+   ]
+  },
+  {
+   "id": "humility",
+   "family": "person",
+   "label": "Humility and luck",
+   "rx": "humil|humble|\\blucky\\b|\\bluck\\b",
+   "say": "He returns to humility and luck, and says confidence and humility have to be held together.",
+   "quotes": [
+    {
+     "letter": "L20011231",
+     "text": "But at the same time, humility is widely needed: at the moment of analysis (to be humble enough to recognize what you know from what you don't), when errors occurs and also - ironically - after one or two great years of performance."
+    },
+    {
+     "letter": "L20031231",
+     "text": "In this line of thinking, to be humble toward the stock market becomes the supreme advantage."
+    },
+    {
+     "letter": "L20221231",
+     "text": "I've often discussed in my writings, conferences and meetings with clients the vital importance of humility."
+    }
+   ]
+  },
+  {
+   "id": "buffett",
+   "family": "person",
+   "label": "Buffett",
+   "rx": "Buffett|Berkshire",
+   "say": "Warren Buffett and Berkshire Hathaway are cited in every letter. He credits them as a main teacher.",
+   "quotes": [
+    {
+     "letter": "L20051231",
+     "text": "Once again, Warren Buffett is not in fashion these days but if Berkshire Hathaway continues to increase its value by 12% a year, eventually its stock will follow."
+    },
+    {
+     "letter": "L20091231",
+     "text": "Each year, we present to you a chart indicating the growth in the intrinsic value of the companies in our portfolio using a method created by Warren Buffett: owner's earnings."
+    },
+    {
+     "letter": "L20151231",
+     "text": "The company led by the legendary Warren Buffett had an excellent year in 2015."
+    }
+   ]
+  },
+  {
+   "id": "lynch",
+   "family": "person",
+   "label": "Lynch",
+   "rx": "Peter Lynch|\\bLynch\\b",
+   "say": "He quotes Peter Lynch for plain advice on corrections, diversification and knowing what you own.",
+   "quotes": [
+    {
+     "letter": "L20051231",
+     "text": "Both Warren Buffett and Peter Lynch often said that disregarding headlines and market/economic forecasts is a wise thing."
+    },
+    {
+     "letter": "L20141231",
+     "text": "I read Peter Lynch's \"One Up On Wall Street\" in 1992."
+    },
+    {
+     "letter": "L20161231",
+     "text": "Lynch had discussed it in the book Beating the Street published in 1992 (which I must have read ten times in my youth)."
+    }
+   ]
+  },
+  {
+   "id": "teachers",
+   "family": "person",
+   "label": "Munger, Fisher and Graham",
+   "rx": "Munger|Philip Fisher|\bFisher\b|Benjamin Graham|Ben Graham|\bGraham\b",
+   "say": "Beyond Buffett and Lynch, he cites Charlie Munger, Philip Fisher and Benjamin Graham as the people whose ideas he learned from.",
+   "quotes": [
+    {
+     "letter": "L20031231",
+     "text": "This reminds me of a Swedish car drivers poll that Charlie Munger - Warren Buffett's partner - talked about in one of his famous speeches: 90% of drivers believed they were better than the average!"
+    },
+    {
+     "letter": "L20181231",
+     "text": "Consciously or not, I realize that we have consistently followed the middle road in investing and assimilated the teachings of Ben Graham."
+    },
+    {
+     "letter": "L20221231",
+     "text": "At Giverny Capital, we always try to keep in mind the important rule taught by Ben Graham more than 70 years ago: the importance of having a margin of safety when valuing a company."
+    }
+   ]
+  },
+  {
+   "id": "art",
+   "family": "person",
+   "label": "Art",
+   "rx": "\\bart\\b|paintings?|artists?|sculpt\\w+|museum|gallery|artwork",
+   "say": "From 2004 each letter is illustrated with art from the firm's collection. He also compares investing to making art.",
+   "quotes": [
+    {
+     "letter": "L20181231",
+     "text": "Since 2004, we have illustrated the cover of our letters with a copy of an artwork from our corporate collection."
+    },
+    {
+     "letter": "L20091231",
+     "text": "We chose the work of Ed Pien, a Canadian artist of Taiwanese descent, for this year's cover."
+    },
+    {
+     "letter": "L20021231",
+     "text": "Last year, I described an analogy between investing and art."
+    },
+    {
+     "letter": "L20011231",
+     "text": "In that line of thinking, an artistic stock picking method would then be an affirmation by the manager on the kind of companies that are, in his eyes, at the avant-garde of businesses: Those companies (and people) that will create the wealth of tomorrow."
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "family": "person",
+   "label": "Film, music, sport and gardens",
+   "rx": "\\bjazz\\b|\\bmovies?\\b|\\bmusic\\b|baseball|hockey|tennis|\\bgolf\\b|\\bchess\\b|\\bpoker\\b|\\bgarden\\w*",
+   "say": "He draws on films, athletes, music and gardening to explain ideas.",
+   "quotes": [
+    {
+     "letter": "L20021231",
+     "text": "When I named my money management firm Giverny Capital, it was in honor of Claude Monet and its creations, both his garden and his paintings."
+    },
+    {
+     "letter": "L20041231",
+     "text": "When I saw it, I knew instantly that this was the best animated movie of all time and that Pixar was not a fade."
+    },
+    {
+     "letter": "L20021231",
+     "text": "And the gardener that genuinely love his craft, one day, realizes that his sense of purpose and happiness does not lie in the final results but in the daily journey."
+    }
+   ]
+  },
+  {
+   "id": "covid",
+   "family": "world",
+   "label": "The pandemic",
+   "rx": "pandemic|covid|coronavirus|lockdown",
+   "say": "The 2020 letter is about the pandemic. It is the one outside event that takes over a whole letter.",
+   "quotes": [
+    {
+     "letter": "L20201231",
+     "text": "The COVID-19 virus has hit us hard-our society, our loved ones, our freedom of movement and our economy."
+    },
+    {
+     "letter": "L20201231",
+     "text": "The 2020 pandemic is just one calamity that humans have had to overcome."
+    },
+    {
+     "letter": "L20211231",
+     "text": "The pandemic also profoundly affected the nature of what freedom and the entrepreneurial spirit mean to us."
+    }
+   ]
+  },
+  {
+   "id": "politics",
+   "family": "world",
+   "label": "Politics, wars and trade",
+   "rx": "\\btariffs?\\b|\\btrump\\b|\\belections?\\b|\\bbrexit|ukraine|september 11|terror\\w+|(trade|cold|gulf|iraq) war|geopolit\\w+",
+   "say": "He mentions political events when they shake markets, and says he pays little attention to them when choosing companies.",
+   "quotes": [
+    {
+     "letter": "L20161231",
+     "text": "Taking all the \"experts\" by surprise, the stock market rose dramatically in the days following the election."
+    },
+    {
+     "letter": "L20171231",
+     "text": "A Few Words on the United Kingdom As for the United Kingdom in 2017, predictions of economic apocalypses following Brexit did not materialize."
+    },
+    {
+     "letter": "L20221231",
+     "text": "The year began with the tragic invasion of Ukraine by Russia."
+    }
+   ]
+  },
+  {
+   "id": "crisis",
+   "family": "world",
+   "label": "The 2008 crisis and other crashes",
+   "rx": "financial crisis|great recession|2008.{0,40}(crisis|crash|bottom)|dot[- ]?com|tech bubble|nasdaq (crash|bubble)|bear market",
+   "say": "Crashes appear as lessons: the tech bubble in the early letters and 2008 in the middle years.",
+   "quotes": [
+    {
+     "letter": "L20041231",
+     "text": "The year 1999 is now known as the culminating moment of the high tech bubble (in fact the peak was reached in March of 2000)."
+    },
+    {
+     "letter": "L20091231",
+     "text": "At the time, while the Asian financial crisis was raging, the market offered us a great opportunity to buy shares in this outstanding company at a compelling price."
+    },
+    {
+     "letter": "L20111231",
+     "text": "Its conservatism enabled the bank to not only survive the financial crisis of 2008-2009, but to also make excellent acquisitions at very compelling prices in the aftermath."
+    }
+   ]
+  },
+  {
+   "id": "currency",
+   "family": "world",
+   "label": "The Canadian dollar",
+   "rx": "canadian dollar|loonie|currency (fluctuation|effect|risk|impact)|exchange rate",
+   "say": "As a Canadian manager of mostly U.S. stocks, he reports how the exchange rate helped or hurt each year.",
+   "quotes": [
+    {
+     "letter": "L20011231",
+     "text": "These returns all include around +5% due to the variation of the Canadian dollar."
+    },
+    {
+     "letter": "L20051231",
+     "text": "And it would be irrational to hedge when the Canadian dollar is as high as it is now."
+    },
+    {
+     "letter": "L20151231",
+     "text": "The Loonie has experienced wild fluctuations throughout the years, but ultimately has had a negligible impact on our returns over the long term."
+    },
+    {
+     "letter": "L20091231",
+     "text": "The Loonie climbed from $0.69 to $0.95 over the decade."
+    }
+   ]
+  }
+ ]
+}

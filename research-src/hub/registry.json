@@ -2,10 +2,26 @@
   "title": "Research",
   "lede": "Long-form studies and working tools from Market Moods. Each study separates what a source documents from our reading of it and from our own hypotheses, and links back to the original material.",
   "sections": [
-    { "id": "letters", "title": "Letters and primary writings", "blurb": "Close readings of what investors and operators wrote in their own words, over time." },
-    { "id": "authors", "title": "Authors and their work", "blurb": "Studies of a single author's body of work and the ideas that run through it." },
-    { "id": "books", "title": "Books", "blurb": "Reading notes and maps of individual books." },
-    { "id": "tools", "title": "Research tools", "blurb": "Calculators, models and data views that stand on their own." }
+    {
+      "id": "letters",
+      "title": "Letters and primary writings",
+      "blurb": "Close readings of what investors and operators wrote in their own words, over time."
+    },
+    {
+      "id": "authors",
+      "title": "Authors and their work",
+      "blurb": "Studies of a single author's body of work and the ideas that run through it."
+    },
+    {
+      "id": "books",
+      "title": "Books",
+      "blurb": "Reading notes and maps of individual books."
+    },
+    {
+      "id": "tools",
+      "title": "Research tools",
+      "blurb": "Calculators, models and data views that stand on their own."
+    }
   ],
   "items": [
     {
@@ -17,7 +33,11 @@
       "title": "The Buffett Letters",
       "subtitle": "A map of market psychology and economic reality",
       "summary": "Fifteen recurring themes in Warren Buffett's shareholder letters, with the passages behind them, seven mechanism diagrams, a timeline, four small calculators and the hypotheses they raise for Market Moods.",
-      "facts": ["Letters 1977 to 2024", "87 checked passages", "Preliminary edition"],
+      "facts": [
+        "Letters 1977 to 2024",
+        "87 checked passages",
+        "Preliminary edition"
+      ],
       "updated": "2026-12-13"
     },
     {
@@ -29,7 +49,11 @@
       "title": "What Buffett Kept Coming Back To",
       "subtitle": "The ideas that recur across 68 years of letters",
       "summary": "Thirty-seven ideas tracked through every letter Warren Buffett wrote to his partners and to Berkshire Hathaway shareholders: which ones he returned to most, which arrived later, and the passages behind each.",
-      "facts": ["87 letters, 1957 to 2024", "37 ideas", "138 checked quotations"],
+      "facts": [
+        "87 letters, 1957 to 2024",
+        "37 ideas",
+        "138 checked quotations"
+      ],
       "updated": "2026-12-15"
     },
     {
@@ -41,7 +65,27 @@
       "title": "What Howard Marks Kept Coming Back To",
       "subtitle": "The ideas that recur across 36 years of memos",
       "summary": "Forty ideas tracked through every memo Howard Marks has published for Oaktree clients: cycles, the pendulum of investor mood, risk and the limits of forecasting, with the passages behind each and a year-by-year index of the memos.",
-      "facts": ["166 memos, 1990 to 2026", "40 ideas", "112 checked quotations"],
+      "facts": [
+        "166 memos, 1990 to 2026",
+        "40 ideas",
+        "112 checked quotations"
+      ],
+      "updated": "2026-12-15"
+    },
+    {
+      "id": "rochon-letters",
+      "section": "letters",
+      "kind": "Visual guide",
+      "status": "live",
+      "href": "rochon-letters.html",
+      "title": "What François Rochon Kept Coming Back To",
+      "subtitle": "The ideas that recur across 25 years of letters to partners",
+      "summary": "An investor who writes a yearly letter to his partners. He owns about twenty companies for years, gives himself medals for his worst errors, and says he cannot forecast the market.",
+      "facts": [
+        "25 letters, 2001 to 2025",
+        "40 ideas",
+        "134 checked quotations"
+      ],
       "updated": "2026-12-15"
     }
   ]
