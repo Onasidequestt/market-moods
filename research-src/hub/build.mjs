@@ -28,7 +28,9 @@ export function page(r = registry) {
   const live = r.items.filter(i => i.status === "live");
   const desc = "Research from Market Moods: long-form studies and tools on market psychology and economic reality. Independent research; not investment advice.";
   const card = i => `<li><a class="card study" href="${esc(i.href)}"><span class="kind">${esc(i.kind)}</span><h3>${esc(i.title)}</h3>${i.subtitle ? `<p class="sub">${esc(i.subtitle)}</p>` : ""}${people[i.id] ? `<p class="who"><b>Who:</b> ${esc(people[i.id].who)}</p>` : ""}<p>${esc(i.summary)}</p>${i.facts ? `<ul class="facts">${i.facts.map(f => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}<span class="open">Open &rsaquo;</span></a></li>`;
-  const sections = r.sections.map(s => { const its = live.filter(i => i.section === s.id); return its.length ? `<section class="sec" aria-labelledby="h-${s.id}"><div class="wrap"><h2 id="h-${s.id}">${esc(s.title)}</h2><p class="lede">${esc(s.blurb)}</p><ul class="studies">${its.map(card).join("")}</ul></div></section>` : ""; }).join("\n");
+  const groups = r.sections.map(s => ({ s, its: live.filter(i => i.section === s.id) })).filter(g => g.its.length);
+  const jump = `<nav class="jump" aria-label="Sections on this page">${groups.map(g => `<a class="c-${g.s.color || "s1"}" href="#h-${g.s.id}"><i aria-hidden="true"></i>${esc(g.s.short || g.s.title)} <b>${g.its.length}</b></a>`).join("")}</nav>`;
+  const sections = groups.map(({ s, its }) => `<section class="sec grp c-${s.color || "s1"}" aria-labelledby="h-${s.id}"><div class="wrap"><div class="band"><p class="eyebrow gk"><i aria-hidden="true"></i>${its.length} ${its.length === 1 ? "page" : "pages"}</p><h2 class="h2" id="h-${s.id}">${esc(s.title)}</h2><p class="lede">${esc(s.blurb)}</p></div><ul class="studies">${its.map(card).join("")}</ul></div></section>`).join("\n");
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -46,9 +48,23 @@ export function page(r = registry) {
 <meta name="description" content="${esc(desc)}">
 <style>
 ${css}
+  .c-s1 { --c: var(--s1); } .c-s2 { --c: var(--s2); } .c-s3 { --c: var(--s3); }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+  .jump a { display: inline-flex; align-items: center; gap: 9px; padding: 9px 16px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--c) 55%, transparent); background: color-mix(in srgb, var(--c) 12%, transparent); color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 600; }
+  .jump a:hover { background: color-mix(in srgb, var(--c) 22%, transparent); }
+  .jump a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .jump i, .gk i { width: 10px; height: 10px; border-radius: 50%; background: var(--c); display: inline-block; }
+  .jump b { font-weight: 500; color: var(--ink-2); }
+  section.grp { scroll-margin-top: 16px; }
+  section.grp .band { padding: 22px 0 0 22px; border-left: 4px solid var(--c); border-top: 1px solid color-mix(in srgb, var(--c) 45%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--c) 10%, transparent), transparent 85%); border-top-left-radius: 6px; }
+  section.grp .band .lede { margin-bottom: 0; padding-bottom: 6px; }
+  .gk { display: flex; align-items: center; gap: 9px; margin: 0 0 10px; color: var(--ink-2); }
+  section.grp a.study { border-top: 3px solid var(--c); background: color-mix(in srgb, var(--c) 5%, var(--glass)); }
+  section.grp a.study:hover { border-color: var(--c); }
+  section.grp a.study .kind { color: color-mix(in srgb, var(--c) 78%, var(--ink)); }
   .studies { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 18px; }
   a.study { display: flex; flex-direction: column; height: 100%; padding: 22px 22px 18px; color: var(--ink); text-decoration: none; transition: border-color .2s ease, transform .2s ease; }
-  a.study:hover { border-color: var(--line-2); transform: translateY(-2px); }
+  a.study:hover { transform: translateY(-2px); }
   a.study:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
   a.study .kind { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
   a.study h3 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 28px; line-height: 1.1; }
@@ -66,7 +82,7 @@ ${css}
 <div class="glow" aria-hidden="true"></div>
 ${siteHeader(true)}
 <main id="main">
-<section class="hero"><div class="wrap"><p class="eyebrow">Market Moods</p><h1 class="h2" style="margin-top:14px;font-size:clamp(38px,6vw,64px)">${esc(r.title)}</h1><p class="lede" style="max-width:44rem">${esc(r.lede)}</p></div></section>
+<section class="hero"><div class="wrap"><p class="eyebrow">Market Moods</p><h1 class="h2" style="margin-top:14px;font-size:clamp(38px,6vw,64px)">${esc(r.title)}</h1><p class="lede" style="max-width:44rem">${esc(r.lede)}</p>${jump}</div></section>
 ${sections}
 <div class="wrap"><div class="end"><div class="go"><a class="btn main" href="../theory.html">The Energetic Theory of Markets &rsaquo;</a><a class="btn" href="../index.html">See the markets move &rsaquo;</a><a class="btn" href="../economy.html">See the economy &rsaquo;</a></div></div></div>
 </main>

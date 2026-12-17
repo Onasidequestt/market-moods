@@ -3,29 +3,39 @@
   "lede": "Long-form studies and working tools from Market Moods. Each study separates what a source documents from our reading of it and from our own hypotheses, and links back to the original material.",
   "sections": [
     {
-      "id": "across",
-      "title": "Across the writers",
-      "blurb": "Pages that set several of these writers side by side."
+      "id": "tools",
+      "title": "Research tools",
+      "blurb": "Live data views that refresh on their own. Each one answers a few plain questions about who is trading and what they are doing.",
+      "color": "s1",
+      "short": "Tools"
     },
     {
       "id": "letters",
       "title": "Letters and primary writings",
-      "blurb": "Close readings of what investors and operators wrote in their own words, over time."
+      "blurb": "Close readings of what investors and operators wrote in their own words, over time.",
+      "color": "s2",
+      "short": "Writings"
     },
     {
       "id": "authors",
       "title": "Authors and their work",
-      "blurb": "Studies of a single author's body of work and the ideas that run through it."
+      "blurb": "Studies of a single author's body of work and the ideas that run through it.",
+      "color": "s2",
+      "short": "Authors"
     },
     {
       "id": "books",
       "title": "Books",
-      "blurb": "Reading notes and maps of individual books."
+      "blurb": "Reading notes and maps of individual books.",
+      "color": "s2",
+      "short": "Books"
     },
     {
-      "id": "tools",
-      "title": "Research tools",
-      "blurb": "Calculators, models and data views that stand on their own."
+      "id": "across",
+      "title": "Across the writers",
+      "blurb": "A timeline and a side-by-side view that set several of these writers next to each other.",
+      "color": "s3",
+      "short": "Across the writers"
     }
   ],
   "items": [
