@@ -1,0 +1,37 @@
+# Refresh data/annual-reports.json and data/annual-reports/*.json for research/annual-reports.html (what changed in
+# each S&P 500 company's list of risk factors between its two latest annual reports).
+# Annual reports (10-K) come out all year, most of them from late January to early March. Every day is enough.
+# A company is read again only when a newer 10-K appears in its SEC filing list, so a normal run makes about 500 small
+# requests (a few minutes at 3 a second) and downloads only the new reports. The first run on an empty folder would
+# need about 35 minutes: fetch.py stops starting new companies after 45 minutes and commits what it has, and the next
+# run carries on, so the 60 minute limit is a ceiling, not the plan. A company that fails keeps its last result.
+# git add -N makes new per-company files visible to the "did anything change" check in tools/commit_data.sh.
+name: fetch annual reports data
+on:
+  schedule:
+    - cron: "35 11 * * *"   # every morning ET, after the overnight EDGAR filings
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: annualreports, cancel-in-progress: false }
+jobs:
+  annualreports:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 research-src/annual-reports/fetch.py --selfcheck && python3 research-src/annual-reports/fetch.py --minutes 45
+        env:
+          AR_CACHE: ${{ runner.temp }}/ar-cache
+      - run: |
+          git add -N data/annual-reports
+          tools/commit_data.sh "data: annual reports" data/annual-reports.json data/annual-reports
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods

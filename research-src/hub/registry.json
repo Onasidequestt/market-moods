@@ -152,6 +152,22 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "annual-reports",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "annual-reports.html",
+      "title": "What Companies Now Say Could Go Wrong",
+      "subtitle": "New risks in S&P 500 annual reports, set against the year before",
+      "summary": "A program compares each company’s “Item 1A. Risk Factors” section with last year’s and lists the risk headings it could not find before, in the company’s own words, with a link to each filing.",
+      "facts": [
+        "SEC 10-K filings",
+        "Checked for new reports every day",
+        "Look up any S&P 500 company"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",
