@@ -1,0 +1,58 @@
+  /* insiders page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css. */
+  .in-clus { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 14px; }
+  .in-clu { border: 1px solid var(--line); border-radius: 14px; padding: 16px 16px 14px; display: flex; flex-direction: column; min-width: 0; }
+  .in-cluh { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .in-cluh .nm { font: 500 19px/1.25 var(--serif, Fraunces, Georgia, serif); color: var(--ink); }
+  .in-cluh em { font-style: normal; font-size: 12.5px; font-weight: 600; letter-spacing: .08em; color: var(--ink-3); }
+  .in-meta { margin: 6px 0 10px; font-size: 14px; color: var(--ink-2); }
+  .in-who { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; flex: 1; align-content: start; }
+  .in-who li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 10px; font-size: 13.5px; color: var(--ink-2); border-left: 3px solid var(--c-funds); padding-left: 9px; }
+  .in-who .p { color: var(--ink); font-weight: 600; overflow-wrap: anywhere; }
+  .in-who .r { grid-column: 1; font-size: 12.5px; color: var(--ink-3); overflow-wrap: anywhere; }
+  .in-who b { grid-column: 2; grid-row: 1; font: 600 13px/1.4 var(--sans); color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .in-who li.in-more { border-left-color: var(--line-2); font-size: 12.5px; color: var(--ink-3); }
+  .in-see { align-self: flex-start; font-size: 13px; padding: 7px 12px; }
+  .in-none { padding: 12px 6px; font-size: 14px; color: var(--ink-2); list-style: none; }
+  .in-big .sm-row { grid-template-columns: 30px minmax(0, 20rem) minmax(0, 1fr); cursor: default; }
+  .in-big .sm-row .nm em { white-space: normal; }
+  @media (max-width: 640px) { .in-big .sm-row { grid-template-columns: 26px minmax(0, 1fr); row-gap: 5px; } .in-big .sm-row .sm-bar { grid-column: 2; grid-row: 2; } }
+  .in-find { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13.5px; color: var(--ink-2); }
+  .in-find input { font: 500 15px/1.2 var(--sans); color: var(--ink); background: transparent; border: 1px solid var(--line-2); border-radius: 10px; padding: 9px 12px; width: min(100%, 19rem); }
+  .in-find input::placeholder { color: var(--ink-3); } .in-find input:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .in-sug { list-style: none; margin: 8px 0 0; padding: 0; max-width: 30rem; }
+  .in-sug button { all: unset; box-sizing: border-box; width: 100%; padding: 8px 10px; border-radius: 8px; cursor: pointer; font-size: 14px; color: var(--ink-2); }
+  .in-sug button b { color: var(--ink); margin-right: 4px; }
+  .in-sug button:hover, .in-sug button:focus-visible { background: var(--track); outline: none; }
+  .in-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .in-chip { font: 600 13px/1 var(--sans); color: var(--ink); background: var(--track); border: 1px solid var(--line); border-radius: 999px; padding: 7px 11px; cursor: pointer; }
+  .in-chip small { font-weight: 500; color: var(--ink-3); font-size: 12px; }
+  .in-chip:hover, .in-chip:focus-visible { border-color: var(--ink-3); outline: none; }
+  .in-co { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .in-co h4 { margin: 0; font: 500 22px/1.25 var(--serif, Fraunces, Georgia, serif); color: var(--ink); }
+  .in-tag { display: inline-block; font: 600 12px/1 var(--sans); padding: 4px 8px; border-radius: 999px; white-space: nowrap; color: var(--ink); border: 1px solid; }
+  .in-tag.b { border-color: var(--c-funds); background: color-mix(in srgb, var(--c-funds) 16%, transparent); }
+  .in-tag.s { border-color: var(--c-rest); background: color-mix(in srgb, var(--c-rest) 16%, transparent); }
+  .in-tag.p { border-color: var(--c-foreign); background: color-mix(in srgb, var(--c-foreign) 16%, transparent); }
+  .in-co .sm-tbl td:first-child a { color: var(--ink); }
+  .in-co .sm-tbl td { overflow-wrap: anywhere; }
+  .in-tbl a { color: inherit; }
+  @media (max-width: 640px) {
+    .in-co .sm-tbl thead { display: none; }
+    .in-co .sm-tbl, .in-co .sm-tbl tbody { display: block; }
+    .in-co .sm-tbl tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "d t" "w v" "r s"; column-gap: 12px; row-gap: 2px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .in-co .sm-tbl td { border: 0; padding: 0; }
+    .in-co .sm-tbl td:nth-child(1) { grid-area: d; } .in-co .sm-tbl td:nth-child(2) { grid-area: w; color: var(--ink); }
+    .in-co .sm-tbl td:nth-child(3) { grid-area: r; font-size: 12.5px; color: var(--ink-3); } .in-co .sm-tbl td:nth-child(4) { grid-area: t; text-align: right; }
+    .in-co .sm-tbl td:nth-child(5) { grid-area: s; font-size: 12.5px; color: var(--ink-3); } .in-co .sm-tbl td:nth-child(5)::after { content: " shares"; }
+    .in-co .sm-tbl td:nth-child(6) { grid-area: v; color: var(--ink); font-weight: 600; }
+    .in-co .sm-tbl td[colspan] { grid-column: 1 / -1; grid-row: 1; }
+  }
+  .in-seg { display: inline-flex; flex-wrap: wrap; gap: 4px; margin-top: 12px; padding: 3px; border: 1px solid var(--line); border-radius: 999px; }
+  .in-seg button { all: unset; cursor: pointer; font: 600 13px/1 var(--sans); color: var(--ink-2); padding: 8px 12px; border-radius: 999px; }
+  .in-seg button[aria-pressed="true"] { background: var(--track); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); }
+  .in-seg button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .in-flag { align-self: flex-start; margin-top: 8px; font: 600 11.5px/1 var(--sans); letter-spacing: .04em; color: var(--ink-2); border: 1px dashed var(--line-2); border-radius: 999px; padding: 5px 9px; }
+  .in-jw { display: block; font-size: 12px; color: var(--ink-3); }
+  .in-big .sm-row .nm { white-space: normal; overflow: visible; overflow-wrap: anywhere; }
+  .in-big .sm-row .nm em { display: block; margin: 2px 0 0; letter-spacing: .02em; }
+  .sm-chart .in-bar:hover rect:not([fill]) { opacity: .85; }

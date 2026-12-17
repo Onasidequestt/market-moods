@@ -126,6 +126,22 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "insiders",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "insiders.html",
+      "title": "When Insiders Buy and Sell",
+      "subtitle": "Executives’ own trades in their company’s stock, from SEC filings",
+      "summary": "Where officers, directors and big owners of S&P 500 companies bought or sold their own stock, where several bought at once, and how often selling outnumbers buying.",
+      "facts": [
+        "SEC Form 4 filings",
+        "Refreshes on weeknights",
+        "Look up any S&P 500 company"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",
