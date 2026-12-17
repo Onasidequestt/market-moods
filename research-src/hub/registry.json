@@ -232,6 +232,22 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "market-cycle",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "market-cycle.html",
+      "title": "Market Cycles Since 1928: Where Today Sits",
+      "subtitle": "Every S&P 500 bull and bear market, and today's run among them",
+      "summary": "Every bull and bear market by one plain rule, where the current run ranks by age and gain, and how often eight watched conditions came before peaks and without one. A record, not a forecast.",
+      "facts": [
+        "Current run: +95% in 4.2 years",
+        "16 bear markets since 1928, deepest -86%",
+        "2 of 7 watched conditions present"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",
