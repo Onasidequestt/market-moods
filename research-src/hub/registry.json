@@ -264,6 +264,22 @@
       "updated": "2026-12-17"
     },
     {
+      "id": "options-activity",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "options-activity.html",
+      "title": "How Many Options Change Hands",
+      "subtitle": "Option contracts traded each day, from 1973 to now",
+      "summary": "The public record of U.S. options trading: how fast it has grown, what is traded, S&P 500 same-day contracts, and how options compare with shares.",
+      "facts": [
+        "71.5M contracts a day in 2026",
+        "25 times the 2000 level",
+        "S&P 500 index options 3.8 times five years ago"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

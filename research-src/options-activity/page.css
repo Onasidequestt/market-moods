@@ -1,0 +1,23 @@
+  /* options-activity page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css. */
+  .oa-chart rect { transition: opacity .15s ease; }
+  .oa-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .oa-chart .grid { stroke: var(--line); stroke-width: 1; } .oa-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .oa-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .oa-chart { margin-top: 14px; }
+  .oa-fig { margin-top: 24px; padding: 22px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 24px; align-items: center; }
+  .oa-fig .sm-num { font: 600 clamp(52px, 8vw, 72px)/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .oa-fig p { margin: 0; font-size: 16px; line-height: 1.5; color: var(--read); max-width: 40rem; }
+  .oa-fig .src { grid-column: 1 / -1; font-size: 13px; color: var(--ink-2); }
+  @media (max-width: 640px) { .oa-fig { grid-template-columns: 1fr; padding: 16px 14px; } }
+  .oa-days .sm-row { grid-template-columns: 30px minmax(0, 12rem) minmax(0, 1fr); cursor: default; }
+  @media (max-width: 640px) { .oa-days .sm-row { grid-template-columns: 26px minmax(0, 1fr); row-gap: 5px; } .oa-days .sm-row .sm-bar { grid-column: 2; grid-row: 2; } }
+  .oa-note { margin: 10px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+
+  @media (max-width: 640px) {
+    .oa-tbl thead { display: none; }
+    .oa-tbl, .oa-tbl tbody, .oa-tbl tr, .oa-tbl td { display: block; width: 100%; }
+    .oa-tbl tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .oa-tbl td { display: flex; justify-content: space-between; gap: 12px; padding: 3px 0; border: 0; text-align: right; }
+    .oa-tbl td::before { content: attr(data-l); color: var(--ink-3); font-weight: 500; text-align: left; }
+    .oa-tbl td:first-child { font-size: 14px; } .oa-tbl td:first-child::before { content: none; }
+  }
