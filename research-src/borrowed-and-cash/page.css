@@ -1,0 +1,21 @@
+  /* borrowed-and-cash page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css. */
+  .bc-pick { margin-top: 14px; display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border: 1px solid var(--line-2); border-radius: 999px; }
+  .bc-pick button { all: unset; cursor: pointer; padding: 7px 14px; border-radius: 999px; font: 600 13.5px/1 var(--sans); color: var(--ink-2); }
+  .bc-pick button:hover { color: var(--ink); } .bc-pick button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .bc-pick button[aria-pressed="true"] { background: var(--track); color: var(--ink); }
+  .sm-chart svg .bc-brk { stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 3 4; }
+  .sm-chart svg .bc-brk-t { fill: var(--ink-3); font-size: 11.5px; }
+  .bc-note { margin-top: 16px; padding: 14px 16px; border-left: 3px solid var(--line-2); background: var(--track); border-radius: 0 10px 10px 0; font-size: 14.5px; color: var(--ink-2); line-height: 1.5; }
+  .bc-note a { color: var(--ink); }
+  @media (max-width: 640px) { .bc-pick button { padding: 7px 11px; font-size: 13px; } }
+  @media (max-width: 640px) {
+    .bc-tbl thead { display: none; }
+    .bc-tbl tr { display: block; padding: 8px 0; border-bottom: 1px solid var(--line); }
+    .bc-tbl td { display: flex; justify-content: space-between; gap: 12px; border: 0; padding: 3px 0; }
+    .bc-tbl td.n { text-align: right; white-space: normal; }
+    .bc-tbl td.n::before { content: attr(data-l); color: var(--ink-3); text-align: left; font-variant-numeric: normal; }
+  }
+  .bc-top { margin: 0 0 18px; }
+  .sm-chart svg .bc-est { fill: var(--bg, transparent); stroke-width: 1.6; }
+  .sm-key i.bc-k-dot { width: 7px; height: 7px; border-radius: 50%; }
+  .sm-key i.bc-k-est { width: 7px; height: 7px; border-radius: 50%; background: transparent !important; border: 1.6px solid; }

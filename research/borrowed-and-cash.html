@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>Margin Debt and Money Market Funds | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/borrowed-and-cash.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="Margin Debt and Money Market Funds | Market Moods Research">
+<meta property="og:description" content="How much investors have borrowed from their brokers against their stocks, and how much sits in money market funds, since 1997, in dollars and against the value of the whole U.S. stock market. Built from FINRA and Federal Reserve data. Not investment advice.">
+<meta name="description" content="How much investors have borrowed from their brokers against their stocks, and how much sits in money market funds, since 1997, in dollars and against the value of the whole U.S. stock market. Built from FINRA and Federal Reserve data. Not investment advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+
+  /* section rail */
+  nav.rail { position: sticky; top: 0; z-index: 20; margin-top: 22px; background: rgba(10, 6, 16, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  nav.rail ol { list-style: none; margin: 0 auto; padding: 0 12px; max-width: 76rem; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.rail ol::-webkit-scrollbar { display: none; }
+  nav.rail a { display: block; padding: 13px 10px 12px; font-size: 13px; color: var(--ink-2); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav.rail a:hover { color: var(--ink); }
+  nav.rail a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.rail a:focus-visible { outline-offset: -3px; }
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .col { max-width: 43rem; }
+  .hero { padding-top: clamp(36px, 8vh, 84px); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .title { margin: 18px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(38px, 6.6vw, 66px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  .deck { margin: 20px 0 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; color: var(--ink-2); text-wrap: balance; max-width: 40ch; }
+  .by { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-3); }
+  .by b { font-weight: 600; color: var(--ink); }
+  .lede { margin-top: 30px; font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.7; color: var(--read); }
+  .lede p { margin: 0 0 1.05em; text-wrap: pretty; }
+  .thesis { margin: 1.3em 0; padding: .1em 0 .1em 22px; border-left: 2px solid var(--flat); font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 1.34em; line-height: 1.28; letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .jump .btn { height: 42px; padding: 0 18px; font-size: 14px; }
+
+  .card { border: 1px solid var(--line); border-radius: 18px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .note { padding: 18px 20px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+  .note h3, .note h2 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .note p { margin: 0 0 .7em; } .note p:last-child { margin-bottom: 0; }
+  .heroGrid { display: grid; grid-template-columns: minmax(0, 43rem) minmax(0, 1fr); gap: 40px; align-items: end; }
+  @media (max-width: 1000px) { .heroGrid { grid-template-columns: 1fr; gap: 26px; } }
+
+  /* provenance key */
+  .k { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 7px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 11px/1.5 var(--sans); letter-spacing: .04em; color: var(--ink); white-space: nowrap; vertical-align: 1px; }
+  .k::before { content: ""; width: 9px; height: 9px; flex: none; }
+  .k-doc::before { background: var(--ink); }
+  .k-edit::before { border: 1.5px solid var(--ink); transform: rotate(45deg) scale(.85); }
+  .k-hyp::before { border: 1.5px solid var(--ink); border-radius: 50%; }
+  .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
+  .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+  .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st-verified { background: var(--ink); color: var(--bg); }
+  .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
+  .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
+  .st-not_found { border: 1px dotted var(--ink-3); color: var(--ink-2); }
+
+  section.sec { padding-top: clamp(56px, 10vh, 96px); }
+  .sec > .wrap > h2, .h2 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .no { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 600 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .no::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .intro { margin: 16px 0 0; max-width: 43rem; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  h3 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; letter-spacing: -.01em; }
+  .glyph { width: 12px; height: 12px; flex: none; display: inline-block; vertical-align: -1px; }
+  .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+
+  /* atlas */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 24px; }
+  .field { position: relative; flex: 1 1 260px; max-width: 420px; }
+  input[type="search"], input[type="number"], input[type="text"], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+  select { padding-right: 28px; }
+  input::placeholder { color: var(--ink-3); }
+  .count { font-size: 13px; color: var(--ink-2); min-height: 1.5em; }
+  .nojs .needs-js { display: none !important; }
+  .atlasGrid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 22px; margin-top: 18px; align-items: start; }
+  .graph { padding: 10px; }
+  .graph svg { display: block; width: 100%; height: auto; }
+  .graph text { font-family: var(--sans); fill: var(--ink); }
+  .graph .dl { paint-order: stroke; stroke: #0d0813; stroke-width: 7px; stroke-linejoin: round; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; fill: var(--ink-3); }
+  .graph .node > rect { fill: var(--panel); stroke: var(--line-2); stroke-width: 1; }
+  .graph .node text { font-size: 13.5px; }
+  .graph .node .tid { font-size: 9.5px; fill: var(--ink-3); letter-spacing: .08em; }
+  .graph a.node { cursor: pointer; text-decoration: none; }
+  .graph a.node:hover > rect { stroke: var(--ink); }
+  .graph a.node:focus-visible { outline: none; }
+  .graph a.node:focus-visible > rect { stroke: var(--ink); stroke-width: 2.5; }
+  .graph a.node[aria-current="true"] > rect { stroke: var(--ink); stroke-width: 2; fill: #21162b; }
+  .graph .edge { fill: none; stroke: var(--ink-3); stroke-width: 1.3; }
+  .graph .edge.association { stroke-dasharray: 5 5; }
+  .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
+  .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
+  .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph a.node.miss { opacity: .22; }
+  .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
+  .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 6px 6px; padding: 12px 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); list-style: none; }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend svg { width: 44px; height: 12px; flex: none; }
+  .legend svg.glyph { width: 12px; }
+  .panel { padding: 20px 20px 18px; position: sticky; top: 62px; max-height: calc(100vh - 78px); overflow: auto; }
+  .panel .empty { color: var(--ink-2); font-size: 14.5px; }
+  .panel h3 { margin: 6px 0 0; font-size: 24px; line-height: 1.12; }
+  .thBody h4, .panel h4 { margin: 18px 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .thBody p { margin: 8px 0 0; color: var(--read); }
+  .sub { margin: 0; padding: 0; list-style: none; }
+  .sub > li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .sub > li:first-child { border-top: 0; padding-top: 2px; }
+  .sub b { display: block; font-weight: 600; font-size: 14px; }
+  .sub ul { margin: 3px 0 0; padding-left: 1.1em; color: var(--ink-2); font-size: 14px; }
+  .rel { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+  .rel li { padding: 5px 0; }
+  .rel .ty { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .ev { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .ev li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 74ch; }
+  .ev li:first-child { border-top: 0; }
+  .ev .src { display: block; margin-bottom: 3px; color: var(--ink); }
+  .ev .q { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+  .domains { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; align-items: start; }
+  .domain { padding: 16px 16px 8px; border-top: 3px solid var(--d); }
+  .domain h3 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 9px; }
+  .domain h3 small { font: 600 11px/1 var(--sans); letter-spacing: .14em; color: var(--ink-3); }
+  .domain > p { margin: 6px 0 10px; font-size: 13.5px; color: var(--ink-2); }
+  details.th { border-top: 1px solid var(--line); }
+  details.th > summary, details.x > summary { list-style: none; cursor: pointer; padding: 11px 26px 11px 0; position: relative; font-weight: 600; font-size: 15px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.th > summary::after, details.x > summary::after { content: "+"; position: absolute; right: 4px; top: 50%; translate: 0 -50%; font-weight: 400; font-size: 20px; color: var(--ink-3); }
+  details[open].th > summary::after, details[open].x > summary::after { content: "–"; }
+  details.th > summary small { font-weight: 500; font-size: 11px; letter-spacing: .08em; color: var(--ink-3); margin-right: 8px; }
+  details.th .thBody { padding: 0 0 14px; }
+  details.th.sel > summary { text-decoration: underline; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
+
+  /* propositions */
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+  .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
+  .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
+  .cross div { padding: 16px 18px; }
+  .cross h4 { margin: 0 0 6px; font: 500 18px/1.2 var(--serif); }
+  .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
+
+  /* figures */
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
+  figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
+  figure.fig.wide { grid-column: 1 / -1; }
+  .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
+  .fig figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .fig svg.dg { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .fig svg text { font-family: var(--sans); fill: var(--ink); }
+  .fig.forces svg.dg { max-width: 760px; margin-inline: auto; }
+  .seg { display: inline-flex; margin-top: 12px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px; gap: 2px; flex-wrap: wrap; }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+  .vnote { margin: 10px 0 0; font-size: 13.5px; color: var(--read); }
+  .steps { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+  .steps li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .steps li + li { margin-top: 22px; position: relative; }
+  .steps li + li::before { content: "↓"; position: absolute; top: -22px; left: 14px; color: var(--ink-3); line-height: 22px; }
+  .steps li em { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .steps + .back { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+  details.x { margin-top: 10px; border-top: 1px solid var(--line); }
+  details.x > summary { font-size: 13.5px; font-weight: 500; color: var(--ink-2); padding-block: 9px; }
+  details.x .xb { padding: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  details.x .xb ul { margin: 6px 0; padding-left: 1.2em; }
+  .only-narrow { display: none; }
+  @media (max-width: 640px) { .only-narrow { display: block; } .only-wide { display: none !important; } }
+
+  /* timeline */
+  .axis { display: flex; margin-top: 22px; gap: 3px; }
+  .axis button { appearance: none; min-width: 0; border: 1px solid var(--line-2); background: var(--panel); color: var(--ink); font: inherit; padding: 8px 8px 9px; text-align: left; cursor: pointer; border-radius: 8px; overflow: hidden; }
+  .axis button b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .axis button span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .axis button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
+  @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
+  .eras { margin-top: 20px; display: grid; gap: 14px; }
+  .era { padding: 18px 20px 8px; }
+  .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
+  .entry { border-top: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 4px 14px; }
+  .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
+  .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
+  .entry .ev { grid-column: 2; }
+  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
+  .cases details.x { margin-top: 0; }
+  .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
+  .h3b { margin: 44px 0 0; font-size: 24px; }
+
+  /* lab */
+  .labs { display: grid; gap: 18px; margin-top: 28px; }
+  .lab { padding: 20px; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 8px 30px; }
+  .lab > * { min-width: 0; }
+  .lab > header { grid-column: 1 / -1; }
+  .lab h3 { margin: 6px 0 0; font-size: 24px; }
+  .eq { margin: 10px 0 0; padding: 10px 14px; border-left: 2px solid var(--line-2); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--read); overflow-x: auto; white-space: nowrap; }
+  .ctl { display: grid; gap: 14px; align-content: start; margin-top: 10px; }
+  .ctl label { display: grid; gap: 5px; font-size: 13.5px; color: var(--ink-2); }
+  .ctl label > span b { color: var(--ink); font-weight: 600; }
+  .ctl .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.2em; gap: 10px; align-items: center; }
+  .ctl .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  input[type="range"] { width: 100%; accent-color: var(--ink); height: 28px; margin: 0; }
+  input[aria-invalid="true"] { border-color: var(--down); }
+  .err { min-height: 1.4em; font-size: 13px; color: var(--ink); }
+  .err:not(:empty)::before { content: "⚠ "; color: var(--down); }
+  .out { min-width: 0; margin-top: 10px; }
+  .out svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
+  .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
+  .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
+  .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 8px 10px 8px 0; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; font: 600 11px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 10px; }
+  td.n { white-space: nowrap; }
+  .res th[scope="row"] { font-weight: 500; }
+  .res { margin-top: 10px; }
+  .res caption { text-align: left; font-size: 12.5px; color: var(--ink-3); padding-bottom: 4px; }
+  .res i.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: 4px; }
+  .lab .x { grid-column: 1 / -1; }
+  .lab .acts { display: flex; gap: 8px; }
+  @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+
+  /* tensions */
+  .tens { display: grid; gap: 12px; margin-top: 28px; }
+  .ten { padding: 16px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8px 30px; }
+  .ten h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .ten h3 em { display: block; font: 600 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); font-style: normal; margin: 4px 0; }
+  .ten p { margin: 0; color: var(--read); }
+  .ten .x { grid-column: 1 / -1; }
+  @media (max-width: 700px) { .ten { grid-template-columns: 1fr; } }
+
+  /* essay */
+  .essayGrid { display: grid; grid-template-columns: 16rem minmax(0, 43rem); gap: 48px; margin-top: 30px; align-items: start; }
+  .toc { position: sticky; top: 66px; max-height: calc(100vh - 84px); overflow: auto; padding: 16px 16px 12px; font-size: 13.5px; }
+  .toc h3 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
+  .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
+  .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+  article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
+  article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
+  .es { padding-top: 44px; }
+  .es:first-of-type { padding-top: 18px; }
+  .es h3 { margin: 0 0 .5em; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.12; color: var(--ink); }
+  .es h3 .n { display: block; font: 600 12px/1 var(--sans); letter-spacing: .24em; color: var(--ink-3); margin-bottom: 10px; }
+  .es p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .take { margin: 0 0 1.2em; padding: 12px 16px; border-left: 2px solid var(--flat); font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink); background: rgba(244, 236, 247, .04); border-radius: 0 10px 10px 0; }
+  .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .es .meta, .es details.x { font-family: var(--sans); }
+  .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  .mx th[scope="row"], .mx thead th { white-space: normal; }
+  .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
+  .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
+
+  /* hypotheses */
+  .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; counter-reset: l; }
+  .layers div { padding: 14px 16px; counter-increment: l; }
+  .layers h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--sans); }
+  .layers h4::before { content: counter(l) "  "; color: var(--ink-3); }
+  .layers p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .hyps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .hyp { padding: 16px 18px; }
+  .hyp h4 { margin: 0 0 8px; display: flex; gap: 10px; align-items: center; font: 500 22px/1 var(--serif); }
+  .hyp p { margin: 0 0 8px; color: var(--read); }
+  .hyp p.ag { font-size: 13.5px; color: var(--ink-2); } .hyp p.ag b { color: var(--ink); font-weight: 600; }
+  .safe { margin: 12px 0 0; padding-left: 1.2em; color: var(--read); max-width: 60ch; } .safe li { padding: 3px 0; }
+
+  /* library */
+  .libGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 26px; }
+  .tw { margin-top: 14px; overflow-x: auto; padding: 4px 16px 10px; }
+  .tw table { min-width: 720px; }
+  .tw td { font-size: 13.5px; color: var(--ink-2); } .tw td:first-child { color: var(--ink); white-space: nowrap; }
+  .tw td .q { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 22px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); flex: 1 1 160px; max-width: 260px; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] nav.rail { background: rgba(247, 243, 238, .9); }
+  :root[data-theme="light"] .graph .dl { stroke: #fbf8f4; }
+  :root[data-theme="light"] .graph a.node[aria-current="true"] > rect { fill: #efe7f3; }
+  :root[data-theme="light"] .axis button[aria-pressed="true"] span { color: rgba(247, 243, 238, .8); }
+  :root[data-theme="light"] .take { background: rgba(27, 19, 32, .045); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  /* drawings carry dark-mode colours as attributes; light mode re-inks them here */
+  :root[data-theme="light"] svg [stroke="#f4ecf7"] { stroke: var(--ink); }
+  :root[data-theme="light"] svg [fill="#f4ecf7"] { fill: var(--ink); }
+  :root[data-theme="light"] svg [stroke^="rgba(244"] { stroke: rgba(27, 19, 32, .34); }
+  :root[data-theme="light"] svg [fill^="rgba(244"] { fill: rgba(27, 19, 32, .76); }
+  :root[data-theme="light"] svg [fill="#130c19"] { fill: #ffffff; }
+  :root[data-theme="light"] svg [fill="#21162b"] { fill: #efe7f3; }
+  :root[data-theme="light"] svg [fill="#0a0610"] { fill: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#0a0610"] { stroke: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#338ced"] { stroke: var(--s1); } :root[data-theme="light"] svg [fill="#338ced"] { fill: var(--s1); }
+  :root[data-theme="light"] svg [stroke="#d28e05"] { stroke: var(--s2); } :root[data-theme="light"] svg [fill="#d28e05"] { fill: var(--s2); }
+  :root[data-theme="light"] svg [stroke="#e24d8b"] { stroke: var(--s3); } :root[data-theme="light"] svg [fill="#e24d8b"] { fill: var(--s3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  @media (forced-colors: active) { .btn[aria-pressed="true"], .seg button[aria-pressed="true"], .axis button[aria-pressed="true"] { outline: 2px solid; } }
+  @media print { .glow, .bar, nav.rail, .tools, .toolbar, .seg, .ctl, .axis, .filters, .jump, .end .go { display: none !important; } body { background: #fff; color: #000; } .panel, .toc { position: static; max-height: none; } }
+
+  /* smart-money page: layout and charts. Tokens come from buffett/styles.css. */
+  :root { --c-hedge: #e24d8b; --c-small: #338ced; --c-funds: #00a888; --c-foreign: #9887ef; --c-pens: #d28e05; --c-rest: #6f6678; --c-bar: #338ced; --track: rgba(244, 236, 247, .08); --tip-bg: #1d1326; }
+  :root[data-theme="light"] { --c-hedge: #c2306f; --c-small: #1f6fd0; --c-funds: #007f69; --c-foreign: #6a54d6; --c-pens: #a36a00; --c-rest: #8d8593; --c-bar: #1f6fd0; --track: rgba(27, 19, 32, .07); --tip-bg: #ffffff; }
+  .sm-hero { padding-top: clamp(30px, 6vh, 64px); }
+  .sm-hero h1 { margin: 16px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(36px, 6vw, 62px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .sm-hero .deck { max-width: 46ch; }
+  .sm-stamp { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .sm-stamp li { font-size: 12.5px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .sm-stamp b { color: var(--ink); font-weight: 600; }
+  .sm-glance { margin-top: 30px; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .sm-glance { grid-template-columns: 1fr; } }
+  .sm-tile { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .sm-tile .sm-lab { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-tile .sm-num { margin-top: 10px; font: 600 44px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .sm-tile.lead .sm-num { font-size: clamp(60px, 9vw, 84px); }
+  .sm-tile .sm-num small { font-size: .42em; font-weight: 500; color: var(--ink-2); letter-spacing: 0; margin-left: 6px; }
+  .sm-tile .say { margin: 12px 0 0; font-size: 16px; line-height: 1.45; color: var(--read); text-wrap: pretty; }
+  .sm-tile .delta { margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .sm-tile .go { margin-top: auto; padding-top: 16px; font-size: 13.5px; font-weight: 600; }
+  .sm-sec { margin-top: clamp(54px, 9vh, 92px); scroll-margin-top: 20px; }
+  .sm-sec .q { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-sec h2 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sm-sec .lede { margin-top: 14px; max-width: 44rem; font-family: var(--text); font-size: 17.5px; line-height: 1.65; color: var(--read); }
+  .sm-panel { margin-top: 24px; padding: 22px; }
+  @media (max-width: 560px) { .sm-panel { padding: 16px 14px; } }
+  .sm-panel h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .sm-panel .cap { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+  .sm-two { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .sm-two { grid-template-columns: 1fr; } }
+  .sm-stack { display: grid; gap: 0; }
+  .sm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .sm-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .sm-key i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .sm-key i.ln { height: 3px; width: 16px; border-radius: 2px; }
+
+  /* skyline: one column per fund, one cell per top-ten spot */
+  .sm-sky { margin-top: 18px; display: grid; grid-template-columns: repeat(var(--n, 80), minmax(0, 1fr)); gap: 14px 2px; align-items: end; }
+  @media (max-width: 700px) { .sm-sky { grid-template-columns: repeat(var(--n2, 40), minmax(0, 1fr)); } }
+  .sm-sky button { all: unset; box-sizing: border-box; display: grid; gap: 2px; cursor: pointer; border-radius: 3px; }
+  .sm-sky button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-sky span { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--track); transition: background-color .5s ease; }
+  .sm-sky span.on { background: var(--c-bar); }
+  .sm-sky button:hover span, .sm-sky button.hot span { filter: brightness(1.35); }
+  .sm-sky button:hover span:not(.on), .sm-sky button.hot span:not(.on) { background: var(--line-2); filter: none; }
+
+  /* trend columns */
+  .sm-trend { margin-top: 18px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); position: relative; }
+  .sm-trend button { all: unset; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .sm-trend i { display: block; width: min(44px, 62%); border-radius: 4px 4px 0 0; background: var(--c-rest); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-trend button.now i { background: var(--c-bar); }
+  .sm-trend button:hover i, .sm-trend button:focus-visible i { filter: brightness(1.3); }
+  .sm-trend b { font: 600 12.5px/1 var(--sans); color: var(--ink); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .sm-trendx { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+  @keyframes smGrow { from { transform: scaleY(0); } }
+  @keyframes smGrowX { from { transform: scaleX(0); } }
+
+  /* ranked rows (board + moves) */
+  .sm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .sm-rows > li { border-top: 1px solid var(--line); }
+  .sm-rows > li:first-child { border-top: 0; }
+  .sm-row { all: unset; box-sizing: border-box; width: 100%; display: grid; align-items: center; gap: 12px; padding: 9px 6px; cursor: pointer; border-radius: 8px; }
+  .sm-row:hover { background: var(--track); }
+  .sm-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .sm-row .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .sm-row .nm { min-width: 0; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
+  .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+  .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
+  .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
+  .sm-board .sm-row { grid-template-columns: 22px minmax(0, 15rem) minmax(0, 1fr) 14px; }
+  @media (max-width: 640px) { .sm-board .sm-row { grid-template-columns: 20px minmax(0, 1fr) 14px; row-gap: 5px; } .sm-board .sm-row .sm-bar { grid-column: 2 / 3; grid-row: 2; } .sm-board .sm-row .chev { grid-row: 1; grid-column: 3; } }
+  .sm-more { padding: 2px 6px 14px 40px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .sm-more p { margin: 0 0 6px; } .sm-more b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .sm-more { padding-left: 32px; } }
+  .sm-all { margin-top: 14px; }
+
+  /* moves: sellers grow left, buyers grow right, from a shared centre line */
+  .sm-moves .sm-row { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; }
+  .sm-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .sm-div > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .sm-div .l { justify-content: flex-end; border-right: 1px solid var(--line-2); }
+  .sm-div i { display: block; height: 14px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-div .l i { background: var(--down); border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .sm-div .r i { background: var(--up); border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .sm-div b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sm-divhead { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; gap: 12px; padding: 0 6px; margin-top: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-divhead div { display: grid; grid-template-columns: 1fr 1fr; } .sm-divhead div span:first-child { text-align: right; padding-right: 8px; } .sm-divhead div span:last-child { padding-left: 8px; }
+  .sm-divhead + .sm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .sm-moves .sm-row, .sm-divhead { grid-template-columns: minmax(0, 1fr) 14px; row-gap: 5px; } .sm-moves .sm-row .sm-div { grid-column: 1 / 2; grid-row: 2; } .sm-moves .sm-row .chev { grid-row: 1; grid-column: 2; } .sm-divhead > span:first-child { display: none; } }
+
+  /* who owns the market: one whole, split */
+  .sm-own { margin-top: 20px; display: flex; gap: 2px; height: 28px; }
+  .sm-own button { all: unset; box-sizing: border-box; height: 100%; border-radius: 4px; min-width: 3px; cursor: pointer; display: flex; align-items: center; padding-left: 8px; font: 600 12.5px/1 var(--sans); color: #fff; overflow: visible; white-space: nowrap; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-own button.dk { color: #14101a; }
+  .sm-own button:hover, .sm-own button:focus-visible { filter: brightness(1.15); outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-ownkey { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px 22px; font-size: 14px; color: var(--ink-2); }
+  .sm-ownkey li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .sm-ownkey i { width: 11px; height: 11px; border-radius: 3px; }
+  .sm-ownkey b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .sm-ownkey span.v { font-variant-numeric: tabular-nums; }
+  .sm-ls { margin-top: 16px; display: grid; gap: 10px; }
+  .sm-ls div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .sm-ls .sm-bar { display: flex; align-items: center; gap: 8px; } .sm-ls i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-hedge); min-width: 2px; }
+  .sm-ls .sh i { background: var(--c-rest); } .sm-ls b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; }
+  @media (max-width: 560px) { .sm-ls div { grid-template-columns: 1fr; gap: 4px; } }
+
+  /* futures lines */
+  .sm-chart { margin-top: 14px; position: relative; }
+  .sm-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .sm-chart .grid { stroke: var(--line); stroke-width: 1; } .sm-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .sm-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .sm-chart text.end { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+  .sm-chart path.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .sm-chart .dot { stroke: var(--bg); stroke-width: 2; }
+  .sm-chart .cross { stroke: var(--line-2); stroke-width: 1; }
+  .sm-tip { position: fixed; z-index: 50; pointer-events: none; max-width: 280px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--tip-bg); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); opacity: 0; transition: opacity .12s ease; }
+  .sm-tip.on { opacity: 1; } .sm-tip b { color: var(--ink); font-weight: 600; } .sm-tip .r { display: flex; align-items: center; gap: 7px; } .sm-tip .r i { width: 14px; height: 3px; border-radius: 2px; flex: none; } .sm-tip .r b { margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
+  .sm-tip .t { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+
+  details.sm-d { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.sm-d summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .sm-tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+  .sm-tbl th { text-align: left; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line-2); }
+  .sm-tbl td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+  .sm-tbl td.n, .sm-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-tbl td:first-child { color: var(--ink); font-weight: 600; }
+  .sm-scroll { overflow-x: auto; }
+  .sm-notes { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .sm-notes .note ul { margin: 0; padding-left: 18px; } .sm-notes .note li { margin: 0 0 .55em; }
+  .sm-load { margin-top: 30px; padding: 22px; font-size: 15px; color: var(--ink-2); }
+  .sm-load .scan { height: 3px; margin-top: 14px; border-radius: 3px; background: var(--track); overflow: hidden; } .sm-load .scan i { display: block; width: 35%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); animation: smScan 1.1s ease-in-out infinite alternate; }
+  @keyframes smScan { from { transform: translateX(-20%); } to { transform: translateX(205%); } }
+  @media (prefers-reduced-motion: reduce) { .sm-trend i, .sm-row .sm-bar i, .sm-div i, .sm-own button, .sm-load .scan i { animation: none; } }
+
+  /* borrowed-and-cash page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css. */
+  .bc-pick { margin-top: 14px; display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border: 1px solid var(--line-2); border-radius: 999px; }
+  .bc-pick button { all: unset; cursor: pointer; padding: 7px 14px; border-radius: 999px; font: 600 13.5px/1 var(--sans); color: var(--ink-2); }
+  .bc-pick button:hover { color: var(--ink); } .bc-pick button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .bc-pick button[aria-pressed="true"] { background: var(--track); color: var(--ink); }
+  .sm-chart svg .bc-brk { stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 3 4; }
+  .sm-chart svg .bc-brk-t { fill: var(--ink-3); font-size: 11.5px; }
+  .bc-note { margin-top: 16px; padding: 14px 16px; border-left: 3px solid var(--line-2); background: var(--track); border-radius: 0 10px 10px 0; font-size: 14.5px; color: var(--ink-2); line-height: 1.5; }
+  .bc-note a { color: var(--ink); }
+  @media (max-width: 640px) { .bc-pick button { padding: 7px 11px; font-size: 13px; } }
+  @media (max-width: 640px) {
+    .bc-tbl thead { display: none; }
+    .bc-tbl tr { display: block; padding: 8px 0; border-bottom: 1px solid var(--line); }
+    .bc-tbl td { display: flex; justify-content: space-between; gap: 12px; border: 0; padding: 3px 0; }
+    .bc-tbl td.n { text-align: right; white-space: normal; }
+    .bc-tbl td.n::before { content: attr(data-l); color: var(--ink-3); text-align: left; font-variant-numeric: normal; }
+  }
+  .bc-top { margin: 0 0 18px; }
+  .sm-chart svg .bc-est { fill: var(--bg, transparent); stroke-width: 1.6; }
+  .sm-key i.bc-k-dot { width: 7px; height: 7px; border-radius: 50%; }
+  .sm-key i.bc-k-est { width: 7px; height: 7px; border-radius: 50%; background: transparent !important; border: 1.6px solid; }
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the charts</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complementary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>Margin Debt and Money Market Funds</h1>
+  <p class="deck">Two numbers that are often quoted and rarely shown plainly: the money investors have borrowed from their brokers against their stocks, and the money parked in cash-like funds. Each is shown in dollars and against the value of the whole U.S. stock market, so you can see whether a level is large or only the result of everything being bigger.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
+</div></section>
+
+<div id="live" hidden>
+<div class="wrap">
+  <p class="bc-note bc-top">Everything on this page is a record of how much was borrowed and how much was held. It is not a forecast and not a recommendation, and no level shown here says what prices will do next.</p>
+  <div class="sm-glance">
+    <a class="card sm-tile lead" href="#ratio-sec" style="text-decoration:none"><span class="sm-lab">Margin debt, share of the market</span><span class="sm-num" id="g-m"></span><p class="say" id="g-m-say"></p><p class="delta" id="g-m-delta"></p><span class="go">See it since 1997 &rsaquo;</span></a>
+    <a class="card sm-tile" href="#funds" style="text-decoration:none"><span class="sm-lab">Money market funds</span><span class="sm-num" id="g-f"></span><p class="say" id="g-f-say"></p><span class="go">See who holds it &rsaquo;</span></a>
+    <a class="card sm-tile" href="#brokers" style="text-decoration:none"><span class="sm-lab">Customers&rsquo; cash at brokers</span><span class="sm-num" id="g-c"></span><p class="say" id="g-c-say"></p><span class="go">See it next to the borrowing &rsaquo;</span></a>
+  </div>
+</div>
+
+<section class="sm-sec" id="ratio-sec" aria-labelledby="h-ratio"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-ratio">How much have investors borrowed against their stocks?</h2>
+  <p class="lede">Buying &ldquo;on margin&rdquo; means borrowing from your broker to buy securities, with the securities you hold as the pledge. The amount owed is called margin debt. Brokers report the total each month to FINRA, the body that oversees U.S. brokers. When stock prices rise, the same shares can back more borrowing, so margin debt tends to rise with the market. That is why this page leads with margin debt as a share of the market&rsquo;s value and shows the dollars second.</p>
+  <div class="card sm-panel"><h3>Margin debt as a share of the value of U.S. stocks</h3><p class="cap">Monthly, end of month. Margin debt divided by the value of all U.S. publicly traded stocks.</p>
+    <ul class="sm-key" id="ratio-key"></ul>
+    <div class="sm-chart" id="ratio"></div>
+    <p class="cap" id="ratio-read" style="margin-top:14px"></p>
+    <p class="cap" id="ratio-how" style="margin-top:8px"></p>
+    <details class="sm-d"><summary>See each year end as a table</summary><div class="sm-scroll"><table class="sm-tbl bc-tbl"><thead><tr><th>Month</th><th class="n">Margin debt</th><th class="n">Stock market value</th><th class="n">Share</th></tr></thead><tbody id="ratio-tbl"></tbody></table></div></details></div>
+  <div class="card sm-panel"><h3>Margin debt in dollars</h3><p class="cap">Monthly, end of month. &ldquo;Adjusted for inflation&rdquo; restates each month in today&rsquo;s dollars using the consumer price index.</p>
+    <div class="bc-pick" id="usd-pick" role="group" aria-label="Choose dollars as reported or adjusted for inflation"></div>
+    <ul class="sm-key"><li><i class="ln" style="background:var(--c-hedge)"></i>Margin debt</li></ul>
+    <div class="sm-chart" id="usd"></div>
+    <p class="cap" id="usd-read" style="margin-top:14px"></p>
+    <p class="cap" style="margin-top:8px">The dashed line marks February 2010, when FINRA began collecting these figures from all its member firms under one rule (Rule 4521). Before that, the New York Stock Exchange and FINRA each gathered similar figures from their own members, so the earlier numbers are close but not exactly the same measure. The older, widely quoted NYSE margin debt series is a different count and is not joined on here.</p></div>
+</div></section>
+
+<section class="sm-sec" id="growth" aria-labelledby="h-growth"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-growth">How fast has borrowing grown or shrunk, next to the market itself?</h2>
+  <p class="lede">The percent change over the previous 12 months, for margin debt and for the value of U.S. stocks. When the two lines move together, most of the change in borrowing is the market&rsquo;s own rise or fall.</p>
+  <div class="card sm-panel"><h3>Change over 12 months</h3><p class="cap">Monthly. Above zero, higher than a year earlier; below zero, lower.</p>
+    <ul class="sm-key"><li><i class="ln" style="background:var(--c-hedge)"></i>Margin debt</li><li><i class="ln" style="background:var(--c-rest)"></i>Stock market value</li></ul>
+    <div class="sm-chart" id="yoy"></div>
+    <p class="cap" id="yoy-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See each year end as a table</summary><div class="sm-scroll"><table class="sm-tbl bc-tbl"><thead><tr><th>12 months to</th><th class="n">Margin debt</th><th class="n">Stock market value</th></tr></thead><tbody id="yoy-tbl"></tbody></table></div></details>
+</div>
+</div></section>
+
+<section class="sm-sec" id="funds" aria-labelledby="h-funds"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-funds">How much sits in money market funds, and whose money is it?</h2>
+  <p class="lede">A money market fund is a fund that holds very short-term, low-risk loans such as Treasury bills, and is used much like a bank account. People often call this &ldquo;cash on the sidelines.&rdquo; The phrase misleads: every share bought is sold by someone else, so when one investor moves cash into stocks, the seller receives the same cash. Money cannot flow into the stock market as a whole; it only changes hands, apart from companies selling new shares or buying back their own.</p>
+  <div class="card sm-panel"><h3>Money market fund assets as a share of the value of U.S. stocks</h3><p class="cap">Quarterly, end of quarter. Both figures are from the Federal Reserve&rsquo;s accounts of who owns what in the U.S. economy.</p>
+    <ul class="sm-key"><li><i class="ln" style="background:var(--c-funds)"></i>Money market funds, share of the market</li></ul>
+    <div class="sm-chart" id="mmf"></div>
+    <p class="cap" id="mmf-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See each year end as a table</summary><div class="sm-scroll"><table class="sm-tbl bc-tbl"><thead><tr><th>Quarter</th><th class="n">Money market funds</th><th class="n">Stock market value</th><th class="n">Share</th></tr></thead><tbody id="mmf-tbl"></tbody></table></div></details></div>
+  <div class="card sm-panel"><h3>Retail funds and money not in retail funds, in dollars</h3><p class="cap">Quarterly. Retail funds are those sold to individuals, as counted by the Federal Reserve for its money supply figures. The second line is the Fed&rsquo;s total for all money market funds minus the retail part: money not in retail funds, mostly institutions&rsquo;.</p>
+    <ul class="sm-key" id="who-key"></ul>
+    <div class="sm-chart" id="who"></div>
+    <p class="cap" id="who-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See each year end as a table</summary><div class="sm-scroll"><table class="sm-tbl bc-tbl"><thead><tr><th>Quarter</th><th class="n">Retail funds</th><th class="n">Not in retail funds</th><th class="n">Retail share</th></tr></thead><tbody id="who-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="brokers" aria-labelledby="h-brokers"><div class="wrap">
+  <p class="q">Question 4</p>
+  <h2 id="h-brokers">How much cash do customers keep at their brokers, next to what they have borrowed?</h2>
+  <p class="lede">Customers&rsquo; cash at brokers, which FINRA calls free credit balances, is money sitting uninvested in brokerage accounts that the customer can withdraw. It is a different thing from money market funds, which are separate funds. Both are shown here as reported by brokers to FINRA, in dollars.</p>
+  <div class="card sm-panel"><h3>Borrowed and customers&rsquo; cash at brokers</h3><p class="cap">Monthly, end of month.</p>
+    <ul class="sm-key" id="brk-key"></ul>
+    <div class="sm-chart" id="brk"></div>
+    <p class="cap" id="brk-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See each year end as a table</summary><div class="sm-scroll"><table class="sm-tbl bc-tbl"><thead><tr><th>Month</th><th class="n">Borrowed</th><th class="n">Cash, cash accounts (all customer cash before 2010)</th><th class="n">Cash, margin accounts</th><th class="n">Cash per $1 owed</th></tr></thead><tbody id="brk-tbl"></tbody></table></div></details>
+    <p class="cap" style="margin-top:8px">Until January 2010 FINRA reported customers&rsquo; cash in cash accounts and in margin accounts as one number; the table shows it in the first column for those years.</p></div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">These are totals across all brokers and all funds. They show how much was borrowed and how much was held, not who did it or why. They are a record of activity, not a reading of what investors think and not a signal to buy or sell.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What is missing</h3><ul>
+      <li>Other borrowing. Margin debt counts only loans in brokerage margin accounts. Investors also borrow through bank loans, options, futures and funds that borrow, none of which is here.</li>
+      <li>Who borrowed. A few large accounts or many small ones look the same in a total.</li>
+      <li>Timeliness. FINRA publishes each month about three weeks after it ends; the Federal Reserve&rsquo;s quarterly figures come out about ten weeks after the quarter.</li>
+      <li>A clean split of fund owners. The Fed no longer publishes institutional fund totals on their own, so the amount not in retail funds is a difference between two counts and can include some individuals&rsquo; money.</li></ul></div>
+    <div class="card note"><h3>How the numbers are made</h3><ul>
+      <li>Margin debt: FINRA&rsquo;s &ldquo;debit balances in customers&rsquo; securities margin accounts,&rdquo; end of month. Customers&rsquo; cash: its free credit balances in cash accounts plus in margin accounts.</li>
+      <li>Value of the stock market: the Federal Reserve&rsquo;s market value of all U.S. publicly traded stocks, each quarter end. Months in between are estimates: the last quarter&rsquo;s value moved by the price change of the SPDR S&amp;P 500 ETF (SPY), a fund that tracks 500 large U.S. companies.</li>
+      <li>Money market funds: the Federal Reserve&rsquo;s total financial assets of money market funds. Retail funds: the Fed&rsquo;s monthly retail money fund figure (not seasonally adjusted) for the last month of each quarter. That figure is a monthly average, while the total is an end-of-quarter count. Retail and institutional fund figures have a break in 2016, when new SEC money fund rules led funds to be reclassified, so the retail share before and after is not strictly comparable.</li>
+      <li>Inflation: the consumer price index for all urban consumers from the Bureau of Labor Statistics.</li></ul></div>
+    <div class="card note"><h3>Sources</h3><ul>
+      <li><a href="https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics" target="_blank" rel="noopener">FINRA, Margin Statistics</a>, monthly since January 1997.</li>
+      <li><a href="https://www.federalreserve.gov/releases/z1/" target="_blank" rel="noopener">Federal Reserve, Financial Accounts of the United States (Z.1)</a>: public corporate equities (all domestic sectors) and money market funds&rsquo; total financial assets.</li>
+      <li><a href="https://www.federalreserve.gov/releases/h6/" target="_blank" rel="noopener">Federal Reserve, Money Stock Measures (H.6)</a>: retail money market funds, via <a href="https://fred.stlouisfed.org/series/RMFNS" target="_blank" rel="noopener">FRED</a>.</li>
+      <li><a href="https://fred.stlouisfed.org/series/CPIAUCSL" target="_blank" rel="noopener">Bureau of Labor Statistics consumer price index, via FRED</a>.</li>
+      <li>SPY month-end prices from Yahoo Finance, used only for the estimated months. The page refreshes itself each month.</li></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="foreign-holders.html">See foreign investors in U.S. stocks &rsaquo;</a><a class="btn" href="who-trades.html">See who trades &rsaquo;</a></div></div></div>
+</main>
+<footer>Educational analysis, not investment advice. A record of borrowing and holdings, not a recommendation. Independent research by Market Moods, not affiliated with or endorsed by FINRA or the Federal Reserve.</footer>
+<script>
+/* Shared by the research tools (around-the-clock, who-trades): small DOM helpers, one tooltip, one line chart.
+   Text from data goes in with textContent only. Styles for .sm-chart and .sm-tip live in smart-money/page.css. */
+var MM = (function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg", MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), i, k, c;
+    for (k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else if (k === "cls") e.className = attrs[k]; else if (k === "style") e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (i = 2; i < arguments.length; i++) { c = arguments[i]; if (c == null) continue; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return e;
+  }
+  function s(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function day(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayShort(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]); }
+  function month(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function num(v, dec) { return Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function signed(v, dec) { dec = dec == null ? 1 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + num(r, dec) + "%"; }
+  function pct(v, dec) { return num(v, dec == null ? 1 : dec) + "%"; }
+
+  var tip = h("div", { cls: "sm-tip", role: "status" }); document.body.appendChild(tip);
+  function showTip(node, x, y) {
+    tip.textContent = ""; tip.appendChild(node); tip.classList.add("on");
+    var w = tip.offsetWidth, ht = tip.offsetHeight, L = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)), T = y - ht - 14; if (T < 8) T = y + 18;
+    tip.style.left = L + "px"; tip.style.top = T + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  function tipOn(el, make) {
+    el.addEventListener("pointermove", function (e) { showTip(make(), e.clientX, e.clientY); });
+    el.addEventListener("pointerleave", hideTip);
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); showTip(make(), r.left + r.width / 2, r.top); });
+    el.addEventListener("blur", hideTip);
+  }
+  function tipBox(title) { var d = h("div"); d.appendChild(h("div", { cls: "t", text: title })); for (var i = 1; i < arguments.length; i++) if (arguments[i] != null) d.appendChild(h("div", { text: arguments[i] })); return d; }
+  function tipRows(title, rows) {   // rows: [[css colour, label, value text]]
+    var d = h("div"); d.appendChild(h("div", { cls: "t", text: title }));
+    rows.forEach(function (r) { d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + r[0] }), r[1], h("b", { text: r[2] }))); });
+    return d;
+  }
+
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, raw = span / (want || 5), mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), step = mag, out = [], v;
+    [1, 2, 2.5, 5, 10].some(function (m) { step = m * mag; return span / step <= (want || 5) + 1; });
+    for (v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* line(box, o): o.series = [{name, color, v:[numbers]}], o.x = labels (one per point), o.fmt(v) for axis and tooltip,
+     o.xTick(label, i) -> text or null, o.tipTitle(label, i), o.aria, o.log (values are multiples, drawn on a ratio scale),
+     o.zero (draw a baseline at this value), o.pad (include this value in the range). Redraws when the box changes width. */
+  function line(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var T, f = o.log ? Math.log : function (v) { return v; };
+      if (o.log) { T = [0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter(function (t) { return t >= lo * 0.999 && t <= hi * 1.001; }); if (T.length < 2) T = [lo, hi]; lo = Math.min(lo, T[0]); hi = Math.max(hi, T[T.length - 1]) * 1.04; }
+      else { T = ticks(lo, hi, small ? 4 : 6); var st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; }
+      var X = function (i) { return mL + pw * i / (n - 1); }, Y = function (v) { return mT + ph * (f(hi) - f(v)) / (f(hi) - f(lo)); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = o.fmt(v, true); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < 44) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": i === 0 ? "start" : "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      var ends = o.series.map(function (q) { return { q: q, y: Y(q.v[n - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+      for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 17) ends[k].y = ends[k - 1].y + 17;
+      o.series.forEach(function (q) {
+        var d = q.v.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); }).join("");
+        svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + q.color }));
+        svg.appendChild(s("circle", { cx: X(n - 1), cy: Y(q.v[n - 1]), r: 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (!small) ends.forEach(function (e) { var t = s("text", { x: mL + pw + 12, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[n - 1]); svg.appendChild(t); });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), i = Math.round((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (n - 1)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        showTip(tipRows(o.tipTitle(o.x[i], i), o.series.map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; })), e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._mmObs) { var lastW = box.clientWidth; box._mmObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._mmDraw(); } }); box._mmObs.observe(box); }
+    box._mmDraw = draw;
+  }
+
+  function key(el, items) { el.textContent = ""; items.forEach(function (q) { el.appendChild(h("li", null, h("i", { cls: q[2] ? "ln" : "", style: "background:" + q[0] }), q[1])); }); }
+  function load(url, fns, after) {
+    fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
+      $("load").hidden = true; $("live").hidden = false;   // charts need their real width, known only once the page is shown
+      fns.forEach(function (fn) { fn(D); }); if (after) after(D);
+    }).catch(function (e) { var L = $("load"); L.textContent = "The numbers could not be loaded just now. Please reload the page in a minute."; if (window.console) console.error(e); });
+  }
+  return { $: $, h: h, s: s, day: day, dayShort: dayShort, month: month, num: num, signed: signed, pct: pct, showTip: showTip, hideTip: hideTip, tipOn: tipOn, tipBox: tipBox, tipRows: tipRows, ticks: ticks, line: line, key: key, load: load };
+})();
+
+/* borrowed-and-cash page: reads ../data/borrowed-and-cash.json and draws everything. Uses MM from tools-shared/kit.js.
+   Colors, one meaning each: pink = margin debt (borrowed), gray = the stock market's value, amber = customers' cash at
+   brokers, green = all money market funds, blue = retail money funds, purple = all other money fund assets. */
+(function () {
+  "use strict";
+  var $ = MM.$, h = MM.h;
+  var C = { debt: "var(--c-hedge)", mkt: "var(--c-rest)", cash: "var(--c-pens)", mmf: "var(--c-funds)", retail: "var(--c-small)", inst: "var(--c-foreign)" };
+
+  /* billions -> "$398 billion" / "$1.36 trillion" (short: "$398B" / "$1.36T") */
+  function money(v, short, dec) {
+    var a = Math.abs(v);
+    if (a >= 1000) return "$" + MM.num(a / 1000, dec == null ? 2 : dec) + (short ? "T" : " trillion");
+    return "$" + MM.num(a, a < 10 ? 1 : 0) + (short ? "B" : " billion");
+  }
+  function axisMoney(v) { return v === 0 ? "$0" : v >= 1000 ? "$" + +(v / 1000).toFixed(2) + "T" : "$" + MM.num(v, 0) + "B"; }
+  function per(x) { return MM.num(x * 100, 0) + " cents"; }
+  /* the last month with a market value (and so a ratio); the newest FINRA month can lack one if SPY failed */
+  function lastR(D) { var r = D.m.ratio, k = r.length - 1; while (k >= 0 && r[k] == null) k--; return k; }
+  /* low, high, average and count of ratio months from index a to b */
+  function stats(r, a, b) { var lo = -1, hi = -1, sum = 0, n = 0; for (var i = a; i <= b; i++) { if (r[i] == null) continue; if (lo < 0 || r[i] < r[lo]) lo = i; if (hi < 0 || r[i] > r[hi]) hi = i; sum += r[i]; n++; } return { lo: lo, hi: hi, avg: sum / n, n: n }; }
+  function mon(m) { return MM.month(m + "-01"); }
+  function qName(q) { return ["the first", "the second", "the third", "the fourth"][+q.slice(-1) - 1] + " quarter of " + q.slice(0, 4); }
+  function qEnd(q) { return ["Mar", "Jun", "Sep", "Dec"][+q.slice(-1) - 1] + " " + q.slice(0, 4); }
+  function qMonth(q) { var n = +q.slice(-1) * 3; return q.slice(0, 4) + "-" + (n < 10 ? "0" : "") + n; }
+  function yearTick(M) { return function (lab, i) { var y = +lab.slice(0, 4); return lab.slice(5, 7) === "01" && y % 5 === 0 ? String(y) : null; }; }
+  function qTick(lab) { var y = +lab.slice(0, 4); return lab.slice(5) === "Q1" && y % 5 === 0 ? String(y) : null; }
+  function argMax(a) { var k = -1; a.forEach(function (v, i) { if (v != null && (k < 0 || v > a[k])) k = i; }); return k; }
+  function argMin(a) { var k = -1; a.forEach(function (v, i) { if (v != null && (k < 0 || v < a[k])) k = i; }); return k; }
+  function yoy(a, i) { return i < 12 || a[i] == null || !a[i - 12] ? null : 100 * (a[i] / a[i - 12] - 1); }
+  /* FRED series are stored by month ({"YYYY-MM": value}); always look up by date, never by position */
+  function fredAt(F, m) { var v = F.v[m]; return v == null ? null : v; }
+  function cpiLast(D) { return Object.keys(D.src.fred.cpi.v).sort().pop(); }
+  function cpiAt(D, m) { var v = fredAt(D.src.fred.cpi, m); return v == null ? D.src.fred.cpi.v[cpiLast(D)] : v; }
+  /* table rows; each cell carries its column name so the phone layout can stack a row into a card */
+  function rows(tb, list) {
+    var heads = [].map.call(tb.parentNode.querySelectorAll("thead th"), function (th) { return th.textContent; });
+    tb.textContent = "";
+    list.forEach(function (r) { tb.appendChild(h.apply(null, ["tr", null].concat(r.map(function (c, j) { return h("td", { cls: j ? "n" : "", "data-l": heads[j] || "", text: c }); })))); });
+  }
+  function pick(el, opts, cur, fn) {
+    el.textContent = "";
+    opts.forEach(function (p) {
+      var b = h("button", { type: "button", "aria-pressed": p[0] === cur ? "true" : "false" }, p[1]);
+      b.addEventListener("click", function () { pick(el, opts, p[0], fn); fn(p[0]); });
+      el.appendChild(b);
+    });
+  }
+  /* a dashed vertical line with a label at point i of an MM.line chart; redrawn whenever the chart redraws */
+  function mark(box, o, i, label) {
+    var base = box._mmDraw;
+    function add() {
+      var svg = box.querySelector("svg"); if (!svg) return;
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), pw = w - mL - mR, x = mL + pw * i / (o.x.length - 1);
+      svg.insertBefore(MM.s("line", { x1: x, x2: x, y1: 12, y2: ht - 26, "class": "bc-brk" }), svg.firstChild.nextSibling);
+      var t = MM.s("text", { x: x + 5, y: 24, "class": "bc-brk-t" }); t.textContent = label; svg.appendChild(t);
+    }
+    box._mmDraw = function () { base(); add(); };
+    add();
+  }
+
+  /* the y scale MM.line uses (same rules as kit.js), so marks can be drawn on top of a chart */
+  function scaleOf(box, o) {
+    var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), pw = w - mL - mR, ph = ht - 38;
+    var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+    if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+    var T = MM.ticks(lo, hi, small ? 4 : 6), st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6));
+    lo = T[0]; hi = T[T.length - 1];
+    return { X: function (i) { return mL + pw * i / (o.x.length - 1); }, Y: function (v) { return 12 + ph * (hi - v) / (hi - lo); } };
+  }
+  /* dots on series 0: filled where kind(i) === 1, hollow where kind(i) === 2 */
+  function dots(box, o, kind) {
+    var base = box._mmDraw;
+    function add() {
+      var svg = box.querySelector("svg"); if (!svg) return; var S = scaleOf(box, o), v = o.series[0].v;
+      v.forEach(function (x, i) { var k = kind(i); if (k) svg.appendChild(MM.s("circle", { cx: S.X(i), cy: S.Y(x), r: k === 1 ? 2.8 : 3.4, "class": k === 1 ? "bc-dot" : "bc-est", style: k === 1 ? "fill:" + o.series[0].color : "stroke:" + o.series[0].color })); });
+    }
+    box._mmDraw = function () { base(); add(); };
+    add();
+  }
+
+  /* ---- at a glance ---- */
+  function glance(D) {
+    var F = D.src.finra, M = D.m.months, L = M.length - 1, Z = D.src.z1, zq = Z.q.length - 1;
+    var r = D.m.ratio, RL = lastR(D), b0 = Math.max(0, M.indexOf("2010-02")), S = stats(r, b0, RL);
+    $("g-m").textContent = MM.pct(r[RL], 2);
+    $("g-m-say").textContent = "is the size of margin debt next to the value of U.S. stocks at the end of " + mon(M[RL]) + ": customers owed their brokers " + money(F.debit[RL]) + ", and U.S. stocks were worth about " + money(D.m.mkt[RL], false, 1) + (D.m.exact[RL] ? "." : ", an estimate between the Fed’s quarterly counts.") + (RL < L ? " The market’s value for " + mon(M[L]) + " is not in yet." : "");
+    $("g-m-delta").textContent = "Since " + mon(M[b0]) + ", under FINRA’s current rule, it has ranged from " + MM.pct(r[S.lo], 2) + " (" + mon(M[S.lo]) + ") to " + MM.pct(r[S.hi], 2) + " (" + mon(M[S.hi]) + ").";
+    $("g-f").textContent = money(Z.mmf[zq], true);
+    $("g-f-say").textContent = "in money market funds at the end of " + qEnd(Z.q[zq]) + ", equal to " + MM.pct(100 * Z.mmf[zq] / Z.mkt[zq], 1) + " of the value of U.S. stocks." + (fredAt(D.src.fred.retail, qMonth(Z.q[zq])) != null ? " Retail funds, those sold to individuals, held " + money(fredAt(D.src.fred.retail, qMonth(Z.q[zq])), true) + " of it." : "");
+    var cash = F.credCash[L] + (F.credMargin[L] || 0);
+    $("g-c").textContent = money(cash, true);
+    $("g-c-say").textContent = "of customers’ own cash sat in brokerage accounts at the end of " + mon(M[L]) + ". Separately, customers owed " + money(F.debit[L], true) + " in margin debt. These are two totals; the customers holding the cash are not necessarily the ones who borrowed.";
+    var st = $("stamp"); st.textContent = "";
+    [["Margin figures to ", mon(M[L])], ["Fund and market totals to ", Z.q[zq]], ["FINRA publishes about three weeks after month end", ""]].forEach(function (p) { st.appendChild(h("li", null, p[0], p[1] ? h("b", { text: p[1] }) : null)); });
+  }
+
+  /* ---- Q1: margin debt against the market, then in dollars ---- */
+  function borrowed(D) {
+    var F = D.src.finra, M = D.m.months, n = M.length, L = n - 1, r = D.m.ratio, brk = M.indexOf("2010-02");
+    var ok = r.map(function (v, i) { return v != null; }), first = ok.indexOf(true), RL = lastR(D);
+    var X = M.slice(first, RL + 1), R = r.slice(first, RL + 1);
+    var o = { x: X, series: [{ name: "Margin debt", color: C.debt, v: R }], pad: 0, mR: 150,
+      fmt: function (v, axis) { return MM.pct(v, axis ? 1 : 2); }, xTick: yearTick(X), tipTitle: function (lab, i) { return mon(lab) + (D.m.exact[first + i] ? "" : " (market value estimated)"); },
+      aria: "Margin debt as a share of the value of U.S. stocks, monthly since 1997. A table below has the numbers." };
+    MM.line($("ratio"), o);
+    if (brk - first > 0) mark($("ratio"), o, brk - first, "2010: new collection rule");
+    var lastExact = D.m.exact.lastIndexOf(1);
+    dots($("ratio"), o, function (i) { var j = first + i; return D.m.exact[j] ? 1 : j > lastExact ? 2 : 0; });
+    var key = [[C.debt, "Margin debt, share of the market", 1], [C.debt, "Dot: a month the Fed counted the market’s value (quarter end); the line between dots uses estimates", 0]];
+    if (lastExact < RL) key.push([C.debt, "Open circle: estimated, after the latest Fed count", 0]);
+    MM.key($("ratio-key"), key);
+    [].forEach.call($("ratio-key").querySelectorAll("li i"), function (el, k) { if (k === 1) el.className = "bc-k-dot"; if (k === 2) { el.className = "bc-k-est"; el.style.cssText = "border-color:" + C.debt; } });
+    var b0 = Math.max(first, brk), S = stats(r, b0, RL), O = stats(r, first, b0 - 1), above = 0;
+    for (var t = b0; t <= RL; t++) if (r[t] != null && r[t] > r[RL]) above++;
+    $("ratio-read").textContent = "At the end of " + mon(M[RL]) + " margin debt was " + MM.pct(r[RL], 2) + " of the stock market’s value. Since " + mon(M[b0]) + ", under FINRA’s current rule, the average is " + MM.pct(S.avg, 2) + "; the highest was " + MM.pct(r[S.hi], 2) + " in " + mon(M[S.hi]) + " and the lowest " + MM.pct(r[S.lo], 2) + " in " + mon(M[S.lo]) + ". The share was higher than in " + mon(M[RL]) + " in " + above + " of those " + S.n + " months." + (O.n ? " In the longer record from " + mon(M[first]) + " to " + mon(M[b0 - 1]) + ", collected under older rules, it ranged from " + MM.pct(r[O.lo], 2) + " to " + MM.pct(r[O.hi], 2) + "." : "");
+    var P = D.proxy, hz = Object.keys(P.err).map(Number).sort(function (a, b) { return a - b; });
+    var errTxt = hz.map(function (k) { var e = P.err[k]; return "moved " + k + " months ahead and checked against the Fed’s count then, it was off by " + MM.pct(e[0], 1) + " on average over " + e[2] + " tries, and by at most " + MM.pct(e[1], 1); }).join("; ");
+    $("ratio-how").textContent = "The Federal Reserve counts the value of all U.S. publicly traded stocks once a quarter. For months without a count (at most " + P.reach + " in a row in this data), this page moves the last count by the change in the price of an S&P 500 index fund. The Fed’s counts only allow checking that estimate at whole quarters: " + errTxt + ". Shorter stretches cannot be checked directly, so treat estimated months as a rough measure.";
+    var tb = [];
+    M.forEach(function (m, i) { if (r[i] != null && (m.slice(5) === "12" || i === L)) tb.unshift([mon(m), money(F.debit[i], true), "$" + MM.num(D.m.mkt[i] / 1000, 1) + "T" + (D.m.exact[i] ? "" : " (est.)"), MM.pct(r[i], 2)]); });
+    rows($("ratio-tbl"), tb);
+
+    /* dollars, as reported or in today's dollars */
+    var last = cpiLast(D);
+    function draw(k) {
+      var v = F.debit.map(function (x, i) { return k === "real" ? x * cpiAt(D, last) / cpiAt(D, M[i]) : x; });
+      var od = { x: M, series: [{ name: "Margin debt", color: C.debt, v: v }], pad: 0, mR: 150, fmt: function (x, axis) { return axis ? axisMoney(x) : money(x, true, 2); }, xTick: yearTick(M), tipTitle: function (lab) { return mon(lab); },
+        aria: "Margin debt in dollars, monthly since 1997" + (k === "real" ? ", adjusted for inflation" : "") + ". A table below has the numbers." };
+      MM.line($("usd"), od);
+      if (brk > 0) mark($("usd"), od, brk, "2010: new collection rule");
+      var hi2 = argMax(v), g = v[L] / v[0], RL = lastR(D), mg = (D.m.mkt[RL] / D.m.mkt[0]) * (k === "real" ? cpiAt(D, M[0]) / cpiAt(D, M[L]) : 1);
+      $("usd-read").textContent = (k === "real" ? "In " + mon(last) + " dollars, removing the rise in consumer prices, " : "In dollars as reported, ") + "margin debt went from " + money(v[0]) + " in " + mon(M[0]) + " to " + money(v[L]) + " in " + mon(M[L]) + ", " + MM.num(g, 1) + " times as much. " + (hi2 === L ? "That is the highest in this series, which starts in 1997. " : "The highest in this series, which starts in 1997, was " + money(v[hi2]) + " in " + mon(M[hi2]) + ". ") + "Measured the same way" + (k === "real" ? ", also adjusted for inflation" : "") + ", the value of U.S. stocks grew " + MM.num(mg, 1) + " times to " + mon(M[RL]) + ", so the share in the first chart went only from " + MM.pct(D.m.ratio[0], 2) + " to " + MM.pct(D.m.ratio[RL], 2) + ". A high in dollars is not by itself a high share of the market." + (k === "real" && D.src.fred.cpi.filled.length ? " The consumer price index has no reading for " + D.src.fred.cpi.filled.map(mon).join(", ") + "; the month before is used." : "");
+    }
+    pick($("usd-pick"), [["nom", "Dollars as reported"], ["real", "Adjusted for inflation"]], "nom", draw); draw("nom");
+  }
+
+  /* ---- Q2: twelve-month change, margin debt next to the market ---- */
+  function growth(D) {
+    var F = D.src.finra, M = D.m.months, L = M.length - 1, a = [], b = [], X = [];
+    M.forEach(function (m, i) { var x = yoy(F.debit, i), y = yoy(D.m.mkt, i); if (x != null && y != null) { a.push(x); b.push(y); X.push(m); } });
+    MM.line($("yoy"), { x: X, series: [{ name: "Margin debt", color: C.debt, v: a }, { name: "Stock market value", color: C.mkt, v: b }], zero: 0, pad: 0, mR: 190,
+      fmt: function (v, axis) { return axis ? (v > 0 ? "+" : v < 0 ? "−" : "") + MM.num(v, 0) + "%" : MM.signed(v, 1); }, xTick: yearTick(X), tipTitle: function (lab) { return "12 months to " + mon(lab); },
+      aria: "Twelve-month percent change in margin debt and in the value of U.S. stocks, monthly. A table below has the numbers." });
+    var same = 0, faster = 0, up = 0; a.forEach(function (v, i) { if (v * b[i] > 0) same++; if (b[i] > 0) { up++; if (v > b[i]) faster++; } });
+    var k = a.length - 1;
+    $("yoy-read").textContent = "In the 12 months to " + mon(X[k]) + ", margin debt changed by " + MM.signed(a[k], 1) + " and the value of U.S. stocks by " + MM.signed(b[k], 1) + ". Over the " + a.length + " twelve-month periods shown, the two moved in the same direction in " + same + " (" + MM.pct(100 * same / a.length, 0) + "). In the " + up + " periods when the market rose, margin debt grew faster than the market in " + faster + ". Rising prices make the same shares worth more, so they can back more borrowing, and falling prices shrink both.";
+    var tb = []; X.forEach(function (m, i) { if (m.slice(5) === "12" || i === k) tb.unshift([mon(m), MM.signed(a[i], 1), MM.signed(b[i], 1)]); });
+    rows($("yoy-tbl"), tb);
+  }
+
+  /* ---- Q3: money market funds ---- */
+  function funds(D) {
+    var Z = D.src.z1, Q = Z.q.filter(function (q) { return q >= "1997"; }), off = Z.q.indexOf(Q[0]), n = Q.length, L = n - 1;
+    var mmf = Z.mmf.slice(off), mkt = Z.mkt.slice(off), sh = mmf.map(function (v, i) { return 100 * v / mkt[i]; });
+    MM.line($("mmf"), { x: Q, series: [{ name: "Money market funds", color: C.mmf, v: sh }], pad: 0, mR: 190, fmt: function (v, axis) { return MM.pct(v, axis ? 0 : 1); }, xTick: qTick, tipTitle: function (lab) { return "End of " + qEnd(lab); },
+      aria: "Money market fund assets as a share of the value of U.S. stocks, quarterly since 1997. A table below has the numbers." });
+    var hi = argMax(sh), lo = argMin(sh);
+    $("mmf-read").textContent = "At the end of " + qEnd(Q[L]) + ", money market funds held " + money(mmf[L]) + ", equal to " + MM.pct(sh[L], 1) + " of the value of U.S. stocks. In dollars that is " + MM.num(mmf[L] / mmf[0], 1) + " times the 1997 level; against the stock market the share has ranged from " + MM.pct(sh[lo], 1) + " (" + qEnd(Q[lo]) + ") to " + MM.pct(sh[hi], 1) + " (" + qEnd(Q[hi]) + "). The share rises when stock prices fall, even if no money moves, because the market is the denominator.";
+    rows($("mmf-tbl"), Q.map(function (q, i) { return [q, money(mmf[i], true), "$" + MM.num(mkt[i] / 1000, 1) + "T", MM.pct(sh[i], 1)]; }).filter(function (r, i) { return Q[i].slice(5) === "Q4" || i === L; }).reverse());
+
+    /* who: retail funds vs everything else */
+    var R = D.src.fred.retail, X = [], rv = [], ov = [];
+    Q.forEach(function (q, i) { var v = fredAt(R, qMonth(q)); if (v != null) { X.push(q); rv.push(v); ov.push(mmf[i] - v); } });
+    MM.line($("who"), { x: X, series: [{ name: "Retail funds", color: C.retail, v: rv }, { name: "Not in retail funds", color: C.inst, v: ov }], pad: 0, mR: 170, fmt: function (v, axis) { return axis ? axisMoney(v) : money(v, true, 2); }, xTick: qTick, tipTitle: function (lab) { return "End of " + qEnd(lab); },
+      aria: "Money market fund assets split between retail funds and money not in retail funds, quarterly. A table below has the numbers." });
+    MM.key($("who-key"), [[C.retail, "Retail funds: sold to individuals", 1], [C.inst, "Not in retail funds (mostly institutions): the Fed’s total minus retail funds", 1]]);
+    var k = X.length - 1, rs = 100 * rv[k] / (rv[k] + ov[k]), rs0 = 100 * rv[0] / (rv[0] + ov[0]);
+    $("who-read").textContent = "At the end of " + qEnd(X[k]) + ", retail funds held " + money(rv[k]) + ", " + MM.pct(rs, 0) + " of the Fed’s total; the amount not in retail funds came to " + money(ov[k]) + ". In " + qEnd(X[0]) + " the retail part was " + MM.pct(rs0, 0) + (X[0] < "2016" ? ", but that comparison crosses 2016, when new SEC money fund rules led funds to be reclassified between retail and institutional" : "") + ". The second line is the difference between two separate counts, so read it as a rough measure.";
+    rows($("who-tbl"), X.map(function (q, i) { return [q, money(rv[i], true), money(ov[i], true), MM.pct(100 * rv[i] / (rv[i] + ov[i]), 0)]; }).filter(function (r, i) { return X[i].slice(5) === "Q4" || i === k; }).reverse());
+  }
+
+  /* ---- Q4: customers' cash at brokers next to what they owe ---- */
+  function brokers(D) {
+    var F = D.src.finra, M = D.m.months, L = M.length - 1, cash = F.credCash.map(function (v, i) { return v + (F.credMargin[i] || 0); });
+    var o = { x: M, series: [{ name: "Borrowed", color: C.debt, v: F.debit }, { name: "Customers’ cash", color: C.cash, v: cash }], pad: 0, mR: 190, fmt: function (v, axis) { return axis ? axisMoney(v) : money(v, true, 2); }, xTick: yearTick(M), tipTitle: function (lab) { return mon(lab); },
+      aria: "Margin debt and customers' free cash at brokers, monthly since 1997. A table below has the numbers." };
+    MM.line($("brk"), o);
+    var bi = M.indexOf("2010-02"); if (bi > 0) mark($("brk"), o, bi, "2010: new collection rule");
+    MM.key($("brk-key"), [[C.debt, "Borrowed: margin debt owed to brokers", 1], [C.cash, "Customers’ cash: free credit balances in cash and margin accounts", 1]]);
+    var rt = cash.map(function (v, i) { return v / F.debit[i]; }), s0 = Math.max(0, M.indexOf("2010-02")), rt2 = rt.map(function (v, i) { return i >= s0 ? v : null; }), hi = argMax(rt2), lo = argMin(rt2);
+    $("brk-read").textContent = "At the end of " + mon(M[L]) + ", customers had " + money(cash[L]) + " of cash at their brokers and owed " + money(F.debit[L]) + ": " + per(rt[L]) + " of cash for every dollar borrowed. Since " + mon(M[s0]) + ", when FINRA’s current collection rule began, the figure has ranged from " + per(rt[lo]) + " (" + mon(M[lo]) + ") to " + per(rt[hi]) + " (" + mon(M[hi]) + "). These are totals across all customers: they cannot show whether the customers who hold the cash are the ones who owe the debt.";
+    var tb = []; M.forEach(function (m, i) { if (m.slice(5) === "12" || i === L) tb.unshift([mon(m), money(F.debit[i], true), money(F.credCash[i], true), F.credMargin[i] == null ? "in cash column" : money(F.credMargin[i], true), per(rt[i])]); });
+    rows($("brk-tbl"), tb);
+  }
+
+  MM.load("../data/borrowed-and-cash.json", [glance, borrowed, growth, funds, brokers]);
+})();
+
+</script>
+</body>
+</html>

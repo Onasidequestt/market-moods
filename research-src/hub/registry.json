@@ -168,6 +168,22 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "borrowed-and-cash",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "borrowed-and-cash.html",
+      "title": "Margin Debt and Money Market Funds",
+      "subtitle": "Money borrowed against stocks, and cash parked in funds",
+      "summary": "How much investors owe their brokers and how much sits in money market funds since 1997, in dollars and as a share of the whole U.S. stock market.",
+      "facts": [
+        "FINRA and Federal Reserve data",
+        "Monthly since 1997",
+        "Refreshes twice a month"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",
