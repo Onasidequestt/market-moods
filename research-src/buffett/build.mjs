@@ -276,7 +276,7 @@ export const siteHeader = here => `<header class="site">
     ${HEAD_MARK}
     <div class="tag">Global markets · daily</div>
   </div>
-  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complementary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complimentary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
   <nav class="tools" aria-label="Market Moods pages">
     <a class="btn" href="../index.html">&lsaquo; Stocks</a>
     <a class="btn" href="../economy.html">Economy</a>

@@ -330,7 +330,7 @@ ok(M.econSlow({ freq: "monthly" }) && M.econSlow({ freq: "weekly" }) && !M.econS
 
 // brand (Clark 10-08): six-cell hex mark + serif wordmark in both headers, and the exact Humble credit line as one link
 {
-  const TAG = "A complementary tool provided by Humble Services Business Consulting for your eyes on the global markets.";
+  const TAG = "A complimentary tool provided by Humble Services Business Consulting for your eyes on the global markets.";
   for (const f of ["index.html", "economy.html"]) {
     const h = fs.readFileSync(path.join(__dirname, f), "utf8");
     ok(h.includes(TAG), f + ": exact Humble credit line");
