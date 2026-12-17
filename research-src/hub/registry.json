@@ -46,6 +46,38 @@
       "updated": "2026-12-15"
     },
     {
+      "id": "around-the-clock",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "around-the-clock.html",
+      "title": "The Market Around the Clock",
+      "subtitle": "Which hours of the day and night move U.S. stocks",
+      "summary": "Every trading day cut into five windows, from Asia's hours to the U.S. trading day, to show where the market's moves were made. Plus the busiest hours of the clock, night against day since 1993, and whether the overnight move predicts the day.",
+      "facts": [
+        "Hour by hour for two years",
+        "Night against day since 1993",
+        "Refreshes after each trading day"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "id": "who-trades",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "who-trades.html",
+      "title": "Who Is Trading: Individuals and Professionals",
+      "subtitle": "How much individuals trade, and which way each kind of trader leans",
+      "summary": "How much of U.S. stock trading passes through the firms that fill individual investors' orders, which S&P 500 companies individuals trade most, and how hedge funds, asset managers, dealers and small traders are positioned in ten futures markets.",
+      "facts": [
+        "FINRA, Cboe and CFTC data",
+        "Refreshes weekly",
+        "Look up any S&P 500 company"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

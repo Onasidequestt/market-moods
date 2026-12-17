@@ -1,0 +1,29 @@
+  /* who-trades page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css. */
+  .wt-bars { margin-top: 16px; display: grid; gap: 9px; }
+  .wt-bars > div { display: grid; grid-template-columns: 13rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .wt-bars .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .wt-bars i { display: block; height: 14px; border-radius: 0 4px 4px 0; min-width: 2px; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .wt-bars b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .wt-bars small { font-size: 12.5px; color: var(--ink-3); white-space: nowrap; }
+  @media (max-width: 560px) { .wt-bars > div { grid-template-columns: 1fr; gap: 4px; } }
+  .wt-find { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13.5px; color: var(--ink-2); }
+  .wt-find input { font: 500 15px/1.2 var(--sans); color: var(--ink); background: transparent; border: 1px solid var(--line-2); border-radius: 10px; padding: 9px 12px; width: min(100%, 19rem); }
+  .wt-find input::placeholder { color: var(--ink-3); } .wt-find input:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .wt-board .sm-row { grid-template-columns: 30px minmax(0, 17rem) minmax(0, 1fr); cursor: default; }
+  @media (max-width: 640px) { .wt-board .sm-row { grid-template-columns: 26px minmax(0, 1fr); row-gap: 5px; } .wt-board .sm-row .sm-bar { grid-column: 2; grid-row: 2; } }
+  .wt-none { padding: 14px 6px; font-size: 14px; color: var(--ink-2); }
+  .wt-mkts { list-style: none; margin: 6px 0 0; padding: 0; }
+  .wt-grp { margin-top: 14px; padding: 0 8px 4px; font-size: 11px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); }
+  .wt-mkt { all: unset; box-sizing: border-box; width: 100%; display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: 12px; align-items: center; padding: 9px 8px; border-radius: 8px; cursor: pointer; }
+  .wt-mkt:hover { background: var(--track); } .wt-mkt:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .wt-mkt[aria-pressed="true"] { background: var(--track); box-shadow: inset 3px 0 0 var(--ink); }
+  .wt-mkt .nm { font-size: 15px; font-weight: 600; color: var(--ink); }
+  .wt-track { position: relative; display: block; height: 18px; margin: 0 9px; }
+  .wt-track::before { content: ""; position: absolute; left: -9px; right: -9px; top: 8px; height: 2px; border-radius: 1px; background: var(--track); }
+  .wt-track u { position: absolute; top: 1px; bottom: 1px; width: 1px; background: var(--line-2); }
+  .wt-track i { position: absolute; top: 2px; width: 14px; height: 14px; margin-left: -7px; border-radius: 50%; border: 2px solid var(--bg); box-sizing: border-box; transition: left .5s cubic-bezier(.2, .7, .2, 1); }
+  .wt-axis { position: relative; height: 16px; margin: 14px 17px 0 calc(11rem + 29px); font-size: 11.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .wt-axis span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+  .wt-ends { display: flex; justify-content: space-between; margin: 2px 8px 0 calc(11rem + 20px); font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  @media (max-width: 640px) { .wt-mkt { grid-template-columns: 1fr; gap: 6px; } .wt-axis { margin-left: 17px; } .wt-ends { margin-left: 8px; } }
+  @media (prefers-reduced-motion: reduce) { .wt-bars i { animation: none; } .wt-track i { transition: none; } }

@@ -1,0 +1,32 @@
+# Refresh data/who-trades.json for research/who-trades.html (individuals' share of stock trading, futures positioning).
+# Sources move weekly: FINRA posts its weekly files on Mondays, the CFTC report comes out on Friday afternoon.
+# So: Tuesday and Saturday, with Sunday in case Saturday's trigger did not fire (see economy.yml). A run that finds
+# nothing new commits nothing. A source that fails keeps its last published numbers (fetch.py) and the run stays green
+# with the reason in the log.
+name: fetch who trades data
+on:
+  schedule:
+    - cron: "20 12 * * 2"   # Tuesday morning ET, after FINRA's Monday files
+    - cron: "40 14 * * 6"   # Saturday morning ET, after Friday's CFTC report
+    - cron: "10 10 * * 0"   # Sunday, in case Saturday's trigger did not fire
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: whotrades, cancel-in-progress: false }
+jobs:
+  whotrades:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 research-src/who-trades/fetch.py --selfcheck && python3 research-src/who-trades/fetch.py
+      - run: tools/commit_data.sh "data: who trades" data/who-trades.json
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods
