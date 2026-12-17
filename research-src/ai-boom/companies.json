@@ -1,0 +1,207 @@
+{
+ "rule": "A company is on the list when (1) it is in the S&P 500 (TSMC, listed for reference, is not and is left out of every total) and (2) its own latest annual report (10-K) names data centers, AI computing or the power to run them as its largest business or as the main reason its sales are growing, or, for the spenders, it runs a large public cloud or AI service and its 10-K says its capital spending is mostly for data centers and the servers inside them. Each company sits in one layer only. Every figure on the page for these companies is the WHOLE company, not just its AI part, unless the page says a company disclosed an AI-specific figure.",
+ "layers": [
+  {
+   "id": "spend",
+   "name": "The big spenders",
+   "short": "Spenders",
+   "what": "Cloud and AI companies building data centers"
+  },
+  {
+   "id": "chips",
+   "name": "Chips",
+   "short": "Chips",
+   "what": "Designers and makers of the processors and memory inside AI servers"
+  },
+  {
+   "id": "servers",
+   "name": "Servers and networking",
+   "short": "Servers",
+   "what": "Companies that assemble AI servers and the switches that connect them"
+  },
+  {
+   "id": "dc",
+   "name": "Data center buildings and equipment",
+   "short": "Buildings",
+   "what": "Data center landlords and makers of cooling and power gear for them"
+  },
+  {
+   "id": "power",
+   "name": "Power",
+   "short": "Power",
+   "what": "Power-plant equipment, grid builders and power producers selling to data centers"
+  }
+ ],
+ "companies": [
+  {
+   "s": "MSFT",
+   "layer": "spend",
+   "why": "Runs the Azure cloud. Its 10-K for the year to June 2026 says capital spending supports cloud growth and AI training infrastructure.",
+   "src": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+   "form": "10-K",
+   "period": "2026-06-30"
+  },
+  {
+   "s": "GOOGL",
+   "layer": "spend",
+   "why": "Runs Google Cloud. Its 10-K for 2025 reports $91.4 billion of capital spending, mainly for technical infrastructure (servers, network equipment, data centers).",
+   "src": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+   "form": "10-K",
+   "period": "2025-12-31"
+  },
+  {
+   "s": "AMZN",
+   "layer": "spend",
+   "why": "Runs Amazon Web Services. Its 10-K for 2025 reports $128.3 billion of cash capital spending, mostly technology infrastructure for AWS.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+   "form": "10-K",
+   "period": "2025-12-31"
+  },
+  {
+   "s": "META",
+   "layer": "spend",
+   "why": "Builds data centers for its AI models and apps. Its 10-K for 2025 reports $69.69 billion of purchases of property and equipment, for servers, data centers and network infrastructure.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+   "form": "10-K",
+   "period": "2025-12-31"
+  },
+  {
+   "s": "ORCL",
+   "layer": "spend",
+   "why": "Runs Oracle Cloud Infrastructure. Its 10-K for the year to May 2026 reports capital spending of $55.7 billion, up from $21.2 billion, mainly to expand data centers.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm",
+   "form": "10-K",
+   "period": "2026-05-31"
+  },
+  {
+   "s": "NVDA",
+   "layer": "chips",
+   "why": "Its 10-K for the year to January 2026 reports Data Center revenue of $193.7 billion, about 90% of the total (our arithmetic).",
+   "src": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+   "form": "10-K",
+   "period": "2026-01-25"
+  },
+  {
+   "s": "AVGO",
+   "layer": "chips",
+   "why": "Its 10-K for the year to November 2026 reports $74.9 billion of semiconductor sales (70% of revenue) and names custom AI accelerators and AI networking as the growth.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+   "form": "10-K",
+   "period": "2026-11-01"
+  },
+  {
+   "s": "AMD",
+   "layer": "chips",
+   "why": "Its 10-K for 2025 reports Data Center segment revenue of $16.6 billion, about 48% of the total (our arithmetic).",
+   "src": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+   "form": "10-K",
+   "period": "2025-12-27"
+  },
+  {
+   "s": "MU",
+   "layer": "chips",
+   "why": "Its 10-K for the year to September 2026 says about 60% of revenue came from the data center end market.",
+   "src": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+   "form": "10-K",
+   "period": "2026-09-03"
+  },
+  {
+   "s": "MRVL",
+   "layer": "chips",
+   "why": "Its 10-K for the year to January 2026 reports data center revenue of $6.1 billion, 74% of the total.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/mrvl-20260131.htm",
+   "form": "10-K",
+   "period": "2026-01-31"
+  },
+  {
+   "s": "TSM",
+   "layer": "chips",
+   "ref": true,
+   "n": "TSMC (Taiwan Semiconductor)",
+   "why": "Makes most of the world's advanced AI chips; its 20-F says high-performance computing was 58% of 2025 revenue. Not in the S&P 500 and reports in New Taiwan dollars, so it is shown for reference and left out of every total.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm",
+   "form": "20-F",
+   "period": "2025-12-31"
+  },
+  {
+   "s": "DELL",
+   "layer": "servers",
+   "why": "Its 10-K for the year to January 2026 reports $24.7 billion of AI-optimized server sales, about 22% of its $113.5 billion revenue (our arithmetic).",
+   "src": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000008/dell-20260130.htm",
+   "form": "10-K",
+   "period": "2026-01-30"
+  },
+  {
+   "s": "SMCI",
+   "layer": "servers",
+   "why": "Its 10-K for the year to June 2026 describes its business as servers, storage and rack systems for AI and cloud data centers; it gives no AI share of sales.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000022/smci-20260630.htm",
+   "form": "10-K",
+   "period": "2026-06-30"
+  },
+  {
+   "s": "ANET",
+   "layer": "servers",
+   "why": "Sells data center network switches. Its 10-K for 2025 names \"Cloud and AI Titans\" among its customers; two unnamed end customers were 26% and 16% of revenue.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000013/anet-20251231.htm",
+   "form": "10-K",
+   "period": "2025-12-31"
+  },
+  {
+   "s": "EQIX",
+   "layer": "dc",
+   "why": "Owns and rents out data centers (a real estate investment trust); its 10-K for 2025 lists 255 of them.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1101239/000110123926000032/eqix-20251231.htm",
+   "form": "10-K",
+   "period": "2025-12-31"
+  },
+  {
+   "s": "DLR",
+   "layer": "dc",
+   "why": "Owns and rents out data centers (a real estate investment trust); its 10-K for 2025 lists more than 300.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1297996/000110465926015365/dlr-20251231x10k.htm",
+   "form": "10-K",
+   "period": "2025-12-31"
+  },
+  {
+   "s": "VRT",
+   "layer": "dc",
+   "why": "Makes power and cooling equipment; its 10-K for 2025 lists data centers first among its end markets.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1674101/000167410126000008/vrt-20251231.htm",
+   "form": "10-K",
+   "period": "2025-12-31"
+  },
+  {
+   "s": "GEV",
+   "layer": "power",
+   "why": "Makes gas turbines and grid equipment; its 10-K for 2025 ties gas power orders to rising electricity demand from data centers.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000015/gev-20251231.htm",
+   "form": "10-K",
+   "period": "2025-12-31"
+  },
+  {
+   "s": "PWR",
+   "layer": "power",
+   "why": "Builds power lines and grid connections; its 10-K for 2025 names electrical systems for large load centers such as data centers.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1050915/000105091526000006/pwr-20251231.htm",
+   "form": "10-K",
+   "period": "2025-12-31"
+  },
+  {
+   "s": "CEG",
+   "layer": "power",
+   "why": "Largest U.S. nuclear power producer; its 10-K for 2025 describes Microsoft's agreement to buy a restarted plant's output for its data centers.",
+   "src": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000032/ceg-20251231.htm",
+   "form": "10-K",
+   "period": "2025-12-31"
+  },
+  {
+   "s": "VST",
+   "layer": "power",
+   "why": "Power producer; its 10-K for 2025 describes 20-year nuclear power deals with AWS (1,200 MW) and Meta (2,609 MW).",
+   "src": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm",
+   "form": "10-K",
+   "period": "2025-12-31"
+  }
+ ]
+}

@@ -1,0 +1,231 @@
+{
+ "note": "Hand-checked quotes from public filings and official or nonprofit publications. Each was read in the document at the URL given on the date in 'read'. The fetcher copies this file into data/ai-boom.json; it does not change it. Re-read and update when a newer filing replaces one.",
+ "read": "2026-12-17",
+ "depend": [
+  {
+   "who": "Nvidia",
+   "s": "NVDA",
+   "date": "2026-10-25",
+   "form": "10-Q",
+   "text": "Three direct customers were 14%, 11% and 11% of Nvidia's revenue in its quarter ended October 25, 2026.",
+   "quote": "For the third quarter of fiscal year 2027, three direct customers represented 14 %, 11 %, and 11 % of total revenue, all of which were primarily attributable to the Compute & Networking segment.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+  },
+  {
+   "who": "Nvidia",
+   "s": "NVDA",
+   "date": "2026-10-25",
+   "form": "10-Q",
+   "text": "Data Center was $107.6 billion of Nvidia's $115.8 billion revenue in the same quarter (93%).",
+   "quote": "Revenue was $115.8 billion, up 103% from a year ago and up 20% sequentially. Data Center revenue was $107.6 billion, up 110% from a year ago and up 21% sequentially.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+  },
+  {
+   "who": "TSMC",
+   "s": "TSM",
+   "date": "2025-12-31",
+   "form": "20-F",
+   "text": "TSMC's largest customer was 19% of its 2025 revenue and its second largest 17%; its ten largest were 78%.",
+   "quote": "Our largest customer in 2023, 2024 and 2025 accounted for 25%, 22% and 19% of our net revenue in the respective year. Our second largest customer in 2023, 2024 and 2025 accounted for 11%, 12%, and 17% of our net revenue in the respective year.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm"
+  },
+  {
+   "who": "Broadcom",
+   "s": "AVGO",
+   "date": "2026-11-01",
+   "form": "10-K",
+   "text": "Broadcom says its five largest end customers bought about half of everything it sold in fiscal 2026.",
+   "quote": "We believe aggregate sales, through all channels, to our top five end customers accounted for approximately 50% of our revenue for fiscal year 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
+  },
+  {
+   "who": "Arista Networks",
+   "s": "ANET",
+   "date": "2025-12-31",
+   "form": "10-Q (repeating 10-K figures)",
+   "text": "Two end customers were 26% and 16% of Arista's 2025 revenue.",
+   "quote": "Sales to one end customer represented 16%, 15%, and 21% of our total revenue, and sales to the other end customer represented 26%, 20%, and 18%",
+   "url": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000254/anet-20260930.htm"
+  },
+  {
+   "who": "Super Micro Computer",
+   "s": "SMCI",
+   "date": "2026-09-30",
+   "form": "10-Q",
+   "text": "Two customers owed Super Micro 49.0% and 16.8% of all the money customers owed it on September 30, 2026.",
+   "quote": "As of September 30, 2026, two customers accounted for 49.0 % and 16.8 % of our accounts receivable balance.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000027/smci-20260930.htm"
+  }
+ ],
+ "private": [
+  {
+   "who": "OpenAI",
+   "via": "Microsoft",
+   "s": "MSFT",
+   "date": "2026-09-30",
+   "form": "10-Q",
+   "text": "Microsoft holds about 24% of OpenAI (as converted) and has funded $12.0 billion of a $13.0 billion commitment. OpenAI was a $10.0 billion customer of Microsoft in the quarter.",
+   "quote": "We have made total funding commitments of $ 13.0 billion related to our investment, of which $ 12.0 billion has been funded as of September 30, 2026.",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+  },
+  {
+   "who": "OpenAI",
+   "via": "Amazon",
+   "s": "AMZN",
+   "date": "2026-09-30",
+   "form": "10-Q",
+   "text": "Amazon put $50.0 billion into OpenAI preferred stock in the first nine months of 2026, and OpenAI's cloud contract with Amazon Web Services was expanded by $100 billion over eight years.",
+   "quote": "During the nine months ended September 30, 2026, we invested $50.0 billion in OpenAI's Series C Preferred Stock, including $21.3 billion invested in Q3 2026, and $10.0 billion in Anthropic nonvoting preferred stock.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+  },
+  {
+   "who": "Anthropic",
+   "via": "Amazon",
+   "s": "AMZN",
+   "date": "2026-09-30",
+   "form": "10-Q",
+   "text": "Amazon invested $8.0 billion in Anthropic convertible notes from 2023 to 2025, then $10.0 billion in its preferred stock in 2026.",
+   "quote": "From Q3 2023 to Q4 2025, we invested $ 8.0 billion in convertible notes from Anthropic",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+  },
+  {
+   "who": "An unnamed private company",
+   "via": "Alphabet",
+   "s": "GOOGL",
+   "date": "2026-09-30",
+   "form": "10-Q",
+   "text": "Alphabet discloses $20.0 billion of future funding it has committed to a private company it does not name, tied to milestones through 2030.",
+   "quote": "includes $20.0 billion of future capital funding commitments with a private company contingent upon the achievement of specified operational and financial milestones through 2030",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+  }
+ ],
+ "commit": [
+  {
+   "who": "Microsoft",
+   "s": "MSFT",
+   "date": "2026-09-30",
+   "v": 364.6,
+   "text": "data center and other leases signed but not yet started",
+   "quote": "As of September 30, 2026, we had additional leases, primarily for datacenters, that had not yet commenced of $ 364.6 billion",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/msft-20260930.htm"
+  },
+  {
+   "who": "Meta",
+   "s": "META",
+   "date": "2026-09-30",
+   "v": 355.73,
+   "text": "leases for data centers, energy and network not yet started",
+   "quote": "we have operating and finance leases that have not yet commenced as of September 30, 2026. These lease obligations were approximately $ 355.73 billion, consisting of data centers, energy-related infrastructure, colocations, and certain network infrastructure",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+  },
+  {
+   "who": "Oracle",
+   "s": "ORCL",
+   "date": "2026-11-30",
+   "v": 263,
+   "text": "lease commitments, substantially all for data centers, not yet on its balance sheet",
+   "quote": "As of November 30, 2026, we had $ 263 billion of additional lease commitments, substantially all related to data center arrangements",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
+  },
+  {
+   "who": "Amazon",
+   "s": "AMZN",
+   "date": "2026-09-30",
+   "v": 164.922,
+   "text": "leases not yet started (commitments table, $ millions)",
+   "quote": "Leases not yet commenced 2,590 12,448 11,477 12,193 11,385 114,829 164,922",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm"
+  },
+  {
+   "who": "Alphabet",
+   "s": "GOOGL",
+   "date": "2026-09-30",
+   "v": 130.5,
+   "text": "leases, mainly data centers and energy, not yet started",
+   "quote": "we have entered into leases, primarily related to data centers and energy infrastructure, that have not yet commenced with future lease payments of $ 130.5 billion that are not yet recorded.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm"
+  }
+ ],
+ "said": [
+  {
+   "who": "Meta",
+   "date": "2026-09-30",
+   "form": "10-Q",
+   "quote": "We anticipate making capital expenditures of approximately $135 billion to $145 billion in 2026 to support our AI efforts and core business.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026066773/meta-20260930.htm"
+  }
+ ],
+ "anchors": [
+  {
+   "id": "apollo",
+   "label": "The whole Apollo moon program, 1960 to 1973, not adjusted for inflation",
+   "v": 25.8,
+   "year": null,
+   "text": "$25.8 billion spent from 1960 to 1973, in the dollars of those years",
+   "src": "The Planetary Society, using NASA budget records",
+   "url": "https://www.planetary.org/space-policy/cost-of-apollo"
+  },
+  {
+   "id": "nasa",
+   "label": "NASA's budget for one year (fiscal 2026)",
+   "v": 24.4,
+   "year": 2026,
+   "text": "FY2026 enacted amount, $24.4 billion",
+   "src": "Congressional Research Service, R49530, Federal R&D Funding: FY2027 Appropriations (Dec. 3, 2026), citing the FY2026 enacted amount in P.L. 119-74",
+   "url": "https://www.congress.gov/crs-product/R49530"
+  }
+ ],
+ "history": [
+  {
+   "era": "Railroads, 1840s to 1880s",
+   "fig": null,
+   "text": "Activity: 7,439 miles of railroad were built in 1872, the most in any year of the source table (Historical Statistics, series Q 329; chart above). No free official dollar series puts railroad investment on the same footing as today's figures.",
+   "then": null,
+   "url": null
+  },
+  {
+   "era": "Electrification, 1900s to 1920s",
+   "fig": null,
+   "text": "Activity: the share of U.S. homes with electric service went from 8% in 1907 to 68.2% in 1930 (Historical Statistics, series S 109; chart above). No free official figure for power-company investment as a share of the economy was found for these years.",
+   "then": null,
+   "url": null
+  },
+  {
+   "era": "Aviation after Lindbergh, 1927 to 1929",
+   "fig": "air",
+   "text": "Activity: domestic airlines flew 85 million passenger-miles in 1930 and 104,156 million in 1970 (Historical Statistics, series Q 585; chart above). The Smithsonian notes that after Lindbergh's 1927 flight, aircraft industry stocks rose and interest in flying grew.",
+   "quote": "aircraft industry stocks rose in value, and interest in flying skyrocketed.",
+   "url": "https://airandspace.si.edu/explore/stories/early-commercial-aviation"
+  },
+  {
+   "era": "Telecom and fiber, 1996 to 2001",
+   "fig": "comm",
+   "text": "Activity: the Richmond Fed reports that U.S. investment in communications equipment grew from about $62 billion a year in early 1996 to over $135 billion a year in late 2000, in constant 1996 dollars.",
+   "quote": "From the first quarter of 1996 to the fourth quarter of 2000, investment in communications equipment grew from approximately $62 billion per year to over $135 billion per year in constant 1996 dollars.",
+   "url": "https://www.richmondfed.org/~/media/richmondfedorg/publications/research/economic_quarterly/2003/fall/pdf/wolman.pdf"
+  },
+  {
+   "era": "Computers, software and data centers, now",
+   "fig": "ipe",
+   "text": "Activity: BEA's figures for business spending on information processing equipment and software, as a share of GDP, from the same series as the jet-age and telecom figures above.",
+   "then": null,
+   "url": "https://apps.bea.gov/iTable/?reqid=19&step=2&isuri=1&categories=survey"
+  }
+ ],
+ "scale": [
+  {
+   "id": "income",
+   "v": 83730,
+   "label": "Median U.S. household income, 2024",
+   "src": "Census Bureau, Income in the United States: 2024 (P60-286)",
+   "url": "https://www.census.gov/library/publications/2025/demo/p60-286.html"
+  },
+  {
+   "id": "note",
+   "v": 1,
+   "label": "Weight of one U.S. banknote, any denomination, grams (approximate)",
+   "src": "Bureau of Engraving and Printing, FAQs",
+   "url": "https://www.bep.gov/currency/faqs"
+  }
+ ]
+}

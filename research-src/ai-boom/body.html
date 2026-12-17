@@ -1,0 +1,213 @@
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>The AI Build-Out, Measured</h1>
+  <p class="deck">Five companies are <span id="deck-what">spending heavily</span> on data centers, chips and power to run artificial intelligence. How big is that spending, who receives it, how is it paid for, and how does it compare with the rest of the market, the U.S. economy and earlier American build-outs? Built from company filings with the SEC and official U.S. statistics. A record of activity, not a forecast and not advice.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
+</div></section>
+
+<div id="live" hidden>
+<div class="wrap">
+  <div class="sm-glance">
+    <a class="card sm-tile lead" href="#money" style="text-decoration:none"><span class="sm-lab">Spent on buildings and equipment by five companies</span><span class="sm-num" id="g-cap"></span><p class="say" id="g-cap-say"></p><span class="go">Follow the money &rsaquo;</span></a>
+    <a class="card sm-tile" href="#market" style="text-decoration:none"><span class="sm-lab">Share of the S&amp;P 500&rsquo;s gain since Nov. 2022</span><span class="sm-num" id="g-gain"></span><p class="say" id="g-gain-say"></p><span class="go">See the market share &rsaquo;</span></a>
+    <a class="card sm-tile" href="#physical" style="text-decoration:none"><span class="sm-lab">U.S. data center construction</span><span class="sm-num" id="g-dc"></span><p class="say" id="g-dc-say"></p><span class="go">See the buildings &rsaquo;</span></a>
+  </div>
+  <a class="card ab-hcmp" id="hero-cmp" href="#scale"><span class="ab-hsq" id="hero-cmp-sq"></span><span><span class="sm-lab">How big is big?</span><span class="ab-ht" id="hero-cmp-t"></span><span class="go">Compare any two S&amp;P 500 companies &rsaquo;</span></span></a>
+</div>
+
+<section class="sm-sec" id="money" aria-labelledby="h-money"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-money">Where does the money go?</h2>
+  <p class="lede">First, what the five biggest spenders paid for buildings and equipment (&ldquo;capital spending&rdquo;) over their latest four quarters. Then the total sales of the companies that make what data centers need, grouped in layers. Both sides are reported figures. What is <em>not</em> reported is who paid whom: companies do not disclose their purchases supplier by supplier, so the middle is left open rather than drawn as flows we cannot see.</p>
+  <div class="card sm-panel"><h3>Capital spending in, supplier sales out, last four quarters</h3><p class="cap" id="flow-cap"></p>
+    <div class="ab-flow" id="flow"></div>
+    <p class="ab-gapnote" id="flow-gap"></p>
+    <p class="cap" id="flow-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See the figures as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="flow-tbl"></table></div></details></div>
+  <div class="card sm-panel"><h3>What is reported coming back</h3><p class="cap">Revenue the spenders booked, and the revenue customers have already signed contracts for but the company has not yet delivered (&ldquo;remaining performance obligations,&rdquo; a required disclosure). Whole-company figures: they include much more than AI.</p>
+    <ul class="ab-facts" id="back"></ul>
+    <p class="cap" id="back-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See each company as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="back-tbl"></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="pay" aria-labelledby="h-pay"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-pay">How are they paying for it?</h2>
+  <p class="lede">A company can pay for building with the cash its business brings in (&ldquo;cash from operations&rdquo;), by borrowing (selling bonds or taking loans), by selling new shares, or by renting instead of buying (leases). Here are the five spenders together, each line summed over four quarters so seasons do not swing it.</p>
+  <div class="card sm-panel"><h3>The five spenders: cash in and cash out, four-quarter totals, in billions of dollars</h3><p class="cap" id="pay-cap"></p>
+    <ul class="sm-key" id="pay-key"></ul>
+    <div class="sm-chart" id="pay-chart"></div>
+    <p class="cap" id="pay-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See every quarter as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="pay-tbl"></table></div></details></div>
+  <div class="card sm-panel"><h3>Debt, and promises not yet on the balance sheet</h3><p class="cap">Long-term debt as tagged in each company&rsquo;s latest filing, next to the leases each has signed that have not started yet. Those leases are future payments, mostly for data centers, quoted from the filings.</p>
+    <ul class="ab-bars" id="commit"></ul>
+    <p class="cap" id="commit-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See the figures as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="commit-tbl"></table></div></details></div>
+  <div class="card sm-panel"><h3>The private AI companies, as seen in public filings</h3><p class="cap">OpenAI, Anthropic and other private AI firms file no public financial reports. Venture capital totals have no free public record we can republish. What we can show is what public companies have disclosed about their own stakes and contracts. <span class="ab-tag">Not from their filings</span> marks a fact about a private company that comes from a public company&rsquo;s filing.</p>
+    <ul class="ab-quote" id="priv"></ul></div>
+</div></section>
+
+<section class="sm-sec" id="market" aria-labelledby="h-market"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-market">How much of the stock market is it?</h2>
+  <p class="lede">The listed AI companies&rsquo; share of the total market value of the S&amp;P 500, month by month since the end of November 2022 (ChatGPT was released on November 30, 2022), and how much of the index&rsquo;s gain in value since then came from them.</p>
+  <div class="card sm-panel"><h3>Share of S&amp;P 500 market value, all listed AI companies together</h3><p class="cap" id="mkt-cap"></p>
+    <ul class="sm-key" id="mkt-key"></ul>
+    <div class="sm-chart" id="mkt-chart"></div>
+    <h3 style="margin-top:22px">Each layer on its own scale</h3><p class="cap">The smaller layers hold well under 1% each, so each gets its own chart and its own scale. Compare their shapes, not their heights.</p>
+    <ul class="ab-mults" id="mkt-small"></ul>
+    <p class="cap" id="mkt-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See every month as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="mkt-tbl"></table></div></details></div>
+  <div class="card sm-panel"><h3>Who added the most market value since November 2022</h3><p class="cap" id="gain-cap"></p>
+    <ul class="ab-bars" id="gain"></ul>
+    <p class="cap" id="gain-read" style="margin-top:14px"></p></div>
+</div></section>
+
+<section class="sm-sec" id="scale" aria-labelledby="h-scale"><div class="wrap">
+  <p class="q">Question 4</p>
+  <h2 id="h-scale">How big is big? Scale you can see</h2>
+  <p class="lede">Market value (share price times all shares) is hard to picture once it passes a billion. Pick any two S&amp;P 500 companies and see them as crowds of people, as squares, and as time.</p>
+  <div class="card sm-panel"><h3>Compare two companies</h3>
+    <div class="ab-pick">
+      <div><label for="pa">First company</label><input type="search" id="pa" placeholder="Name or symbol" autocomplete="off" spellcheck="false"><ul class="ab-sugg" id="sa" aria-label="Matching companies"></ul></div>
+      <div><label for="pb">Second company</label><input type="search" id="pb" placeholder="Name or symbol" autocomplete="off" spellcheck="false"><ul class="ab-sugg" id="sb" aria-label="Matching companies"></ul></div>
+    </div>
+    <div class="ab-chips" id="quick" role="group" aria-label="Quick comparisons"></div>
+    <p class="ab-cmph" id="cmp-h" aria-live="polite"></p>
+    <p class="cap" id="cmp-rank"></p>
+    <h3 style="margin-top:22px">If every $1 million were one person</h3>
+    <div class="ab-crowdbig" id="crowd-big"></div>
+    <div class="ab-field"><canvas id="crowd-cv" role="img"></canvas></div>
+    <p class="cap" id="crowd-cap" style="margin-top:8px"></p>
+    <h3 style="margin-top:22px">How many fit inside</h3><p class="cap">Whole squares the size of the smaller company, counted out; the dashed outline is the larger company&rsquo;s own square, with the same total area. The last, partial square is the remainder. Areas are true to value.</p>
+    <div class="ab-sq" id="sq"></div>
+    <h3 style="margin-top:22px">Other ways to picture it</h3><p class="cap">Plain arithmetic on the market value of the first company, with the second for comparison. Sources in Method.</p>
+    <ul class="ab-facts" id="time"></ul></div>
+  <div class="card sm-panel"><h3>The whole S&amp;P 500, one tile per company</h3><p class="cap" id="tiles-cap"></p>
+    <ul class="sm-key" id="tiles-key"></ul>
+    <div class="ab-tiles" id="tiles"></div>
+    <p class="ab-pickout" id="tiles-pick" aria-live="polite"></p>
+    <p class="cap" id="tiles-read" style="margin-top:14px"></p></div>
+  <div class="card sm-panel"><h3>The spending, next to things people know</h3><p class="cap" id="anch-cap"></p>
+    <ul class="ab-bars" id="anch"></ul>
+    <p class="cap" id="anch-read" style="margin-top:14px"></p></div>
+</div></section>
+
+<section class="sm-sec" id="economy" aria-labelledby="h-econ"><div class="wrap">
+  <p class="q">Question 5</p>
+  <h2 id="h-econ">How much of the economy is it?</h2>
+  <p class="lede">Two different measures. The five companies&rsquo; capital spending is worldwide and includes non-AI projects; U.S. gross domestic product (GDP, the value of everything produced in the country) is domestic. The second measure is the government&rsquo;s own: U.S. business investment in information processing equipment (computers, servers, communication gear) and software, from the Bureau of Economic Analysis (BEA). It covers all businesses, not only AI.</p>
+  <div class="card sm-panel"><h3>As a share of U.S. GDP</h3><p class="cap" id="gdp-cap"></p>
+    <ul class="sm-key" id="gdp-key"></ul>
+    <div class="sm-chart" id="gdp-chart"></div>
+    <p class="cap" id="gdp-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See every quarter as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="gdp-tbl"></table></div></details></div>
+  <div class="card sm-panel"><h3>How much of recent growth came from this investment</h3><p class="cap" id="ctr-cap"></p>
+    <ul class="sm-key" id="ctr-key"></ul>
+    <div class="ab-cols" id="ctr"></div>
+    <p class="cap" id="ctr-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See every quarter as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="ctr-tbl"></table></div></details></div>
+  <div class="card sm-panel ab-what"><h3>Arithmetic: what a change in this spending amounts to</h3>
+    <p class="cap">Move the slider to set the five companies&rsquo; capital spending up to half lower or half higher than its latest four quarters. The boxes show the first-round dollar change and how it compares with U.S. GDP and with all U.S. business investment. This is arithmetic on reported figures, not a prediction. It ignores every knock-on effect (jobs, supplier orders, imports, prices), and part of this spending happens outside the United States, so the U.S. share of the change would be smaller.</p>
+    <label for="cut" class="cap" style="display:block;margin-top:12px" id="cut-lab"></label>
+    <input type="range" id="cut" min="-50" max="50" step="5" value="0">
+    <div class="ab-chips" id="cut-presets" role="group" aria-label="Preset amounts"></div>
+    <div class="out" id="cut-out" aria-live="polite"></div></div>
+</div></section>
+
+<section class="sm-sec" id="physical" aria-labelledby="h-phys"><div class="wrap">
+  <p class="q">Question 6</p>
+  <h2 id="h-phys">Is it showing up in the physical world?</h2>
+  <p class="lede">Concrete and electricity are measured by the government, not by the companies. The Census Bureau surveys construction spending each month; the Energy Information Administration (EIA) counts electricity sold and power plants built.</p>
+  <div class="card sm-panel"><h3>U.S. private construction spending, in billions of dollars a year</h3><p class="cap" id="cons-cap"></p>
+    <ul class="sm-key" id="cons-key"></ul>
+    <div class="sm-chart" id="cons-chart"></div>
+    <p class="cap" id="cons-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See every month as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="cons-tbl"></table></div></details></div>
+  <div class="card sm-panel"><h3>Electricity</h3><p class="cap" id="elec-cap"></p>
+    <ul class="ab-facts" id="elec"></ul>
+    <ul class="ab-bars" id="elec-bars"></ul>
+    <p class="cap" id="elec-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See electricity sales as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="elec-tbl"></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="depend" aria-labelledby="h-dep"><div class="wrap">
+  <p class="q">Question 7</p>
+  <h2 id="h-dep">Who depends on whom?</h2>
+  <p class="lede">Companies must say when a single customer buys a large share of what they sell. Those disclosures show how concentrated the build-out is: a handful of buyers stand behind the sales of its biggest suppliers. Quoted from the latest filings, with dates.</p>
+  <div class="card sm-panel"><h3>Customer concentration, in the companies&rsquo; own words</h3>
+    <ul class="ab-quote" id="dep"></ul></div>
+  <div class="card sm-panel"><h3>Contracted revenue not yet delivered</h3><p class="cap">Remaining performance obligations: revenue customers have committed to under signed contracts that the company has not yet earned. Tagged in filings, so this list updates itself.</p>
+    <ul class="ab-bars" id="rpo"></ul>
+    <p class="cap" id="rpo-read" style="margin-top:14px"></p></div>
+</div></section>
+
+<section class="sm-sec" id="history" aria-labelledby="h-hist"><div class="wrap">
+  <p class="q">Question 8</p>
+  <h2 id="h-hist">How does it compare with earlier build-outs?</h2>
+  <p class="lede">BEA&rsquo;s investment figures by type of equipment let three build-outs since the Second World War sit on one dollar scale: aircraft (the jet age), communication equipment (the telecom and fiber build-out of the late 1990s) and today&rsquo;s computers, servers and software. Earlier build-outs (railroads, electricity, early aviation) appear below in physical units from the government&rsquo;s historical statistics.</p>
+  <div class="card sm-panel"><h3>U.S. business investment as a share of GDP, by type, every year since 1946</h3><p class="cap" id="hist-cap"></p>
+    <ul class="sm-key" id="hist-key"></ul>
+    <div class="sm-chart" id="hist-chart"></div>
+    <ul class="ab-facts ab-figs" id="hist-figs"></ul>
+    <p class="cap" id="hist-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See every year as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="hist-tbl"></table></div></details></div>
+  <div class="card sm-panel"><h3>Earlier build-outs in physical units</h3><p class="cap" id="hsus-cap"></p>
+    <ul class="ab-mults" id="hsus"></ul></div>
+  <div class="card sm-panel"><h3>Each era, and what is known</h3>
+    <ul class="ab-era" id="eras"></ul></div>
+</div></section>
+
+<section class="sm-sec" id="lookup" aria-labelledby="h-look"><div class="wrap">
+  <p class="q">Question 9</p>
+  <h2 id="h-look">Where does one company fit?</h2>
+  <p class="lede">Search any S&amp;P 500 company: its market value, its capital spending and revenue over its latest four quarters, and, for the listed AI companies, its layer, why it is on the list and its share of the layer.</p>
+  <div class="card sm-panel">
+    <div class="ab-pick" style="grid-template-columns:minmax(0,1fr);margin-top:0"><div><label for="pc">Find a company</label><input type="search" id="pc" placeholder="Name or symbol" autocomplete="off" spellcheck="false"><ul class="ab-sugg" id="sc" aria-label="Matching companies"></ul></div></div>
+    <h3 id="one-h" style="margin-top:14px" aria-live="polite"></h3>
+    <ul class="ab-facts" id="one"></ul>
+    <p class="cap" id="one-why" style="margin-top:12px"></p>
+    <details class="sm-d"><summary>See all listed AI companies as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="list-tbl"></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="more" aria-labelledby="h-more"><div class="wrap">
+  <p class="q">Question 10</p>
+  <h2 id="h-more">How much of corporate America&rsquo;s building is theirs?</h2>
+  <p class="lede">How much of all the capital spending by S&amp;P 500 companies the five spenders now make.</p>
+  <div class="card sm-panel"><h3>The five spenders&rsquo; share of S&amp;P 500 capital spending, four-quarter totals</h3><p class="cap" id="sp-cap"></p>
+    <ul class="sm-key" id="sp-key"></ul>
+    <div class="sm-chart" id="sp-chart"></div>
+    <p class="cap" id="sp-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See every quarter as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="sp-tbl"></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this page can and cannot tell you</h2>
+  <p class="lede">These are reported figures, rearranged. They show how much is being spent, where it can be traced and how big it is next to other things. They do not show whether the spending will pay off, and this page does not take a view on that. It is a record, not a forecast and not a recommendation to buy or sell anything.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What it cannot show</h3><ul>
+      <li>There is no official definition of an &ldquo;AI company.&rdquo; Our list and its rule are below; another list would give other totals.</li>
+      <li>Most figures are for the whole company. Microsoft&rsquo;s capital spending includes non-AI data centers and offices; Nvidia&rsquo;s revenue includes gaming chips. Where a company states an AI-specific figure (Nvidia&rsquo;s Data Center revenue), we quote it and say so.</li>
+      <li>Who sold what to whom. Companies do not report purchases supplier by supplier, so no flow between a spender and a supplier is drawn.</li>
+      <li>Private companies (OpenAI, Anthropic and others) file nothing public. They appear only through public companies&rsquo; filings. No free, republishable record of venture capital totals exists, so none is shown.</li>
+      <li>Where companies spend. Company capital spending is worldwide; GDP and the Census and EIA figures are U.S. only.</li>
+      <li>Market values before today are estimates (see below), and use today&rsquo;s S&amp;P 500 members.</li></ul></div>
+    <div class="card note"><h3>How the numbers are made</h3><ul id="how">
+      <li>Company figures come from the tagged numbers in each 10-K and 10-Q (XBRL). Quarterly reports give cash flows from the start of the fiscal year, so each quarter is the year-to-date figure minus the one before; the latest filing wins where a figure was restated; a fiscal quarter is placed in the calendar quarter holding most of its days. A line missing from a filed cash-flow statement counts as zero. Where a company changes the tag it uses and the new one is not standard, its later quarters are left blank, never filled in.</li>
+      <li>Capital spending is &ldquo;payments to acquire property, plant and equipment&rdquo; (or the company&rsquo;s equivalent standard tag). It leaves out equipment obtained through finance leases, which Microsoft and others also use; that is shown separately where tagged.</li>
+      <li>&ldquo;Last four quarters&rdquo; means the latest four calendar quarters a company has reported, ending no earlier than one quarter before the latest quarter most companies have reported.</li>
+      <li>Past market values: each company&rsquo;s value at the end of a month is estimated as its current market value times its price at that month-end divided by its current price. This leaves out changes in the number of shares. Only companies with a price for every month are counted.</li>
+      <li>Where a company has two listed share classes (Alphabet), it is counted once.</li>
+      <li>Where a company&rsquo;s fiscal quarters end a month off the calendar (Oracle, Nvidia and others), each is placed in the calendar quarter that holds most of its days, and the page says so next to the total.</li>
+      <li>Capital spending is compared with what goes back to shareholders (buybacks plus dividends) and with new shares sold (common and preferred). A company whose filings show no buybacks in a quarter counts as zero there; the page names any spender with none in the latest four quarters.</li>
+      <li>Contributions to growth are BEA&rsquo;s own published figures (percentage points of real GDP growth at an annual rate).</li></ul></div>
+    <div class="card note"><h3>The company list</h3><p class="cap" id="rule"></p><ul id="layers-list"></ul></div>
+    <div class="card note"><h3>Sources</h3><ul id="sources"></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="narrow-market.html">See how narrow the market is &rsaquo;</a><a class="btn" href="buybacks.html">See company buybacks &rsaquo;</a></div></div></div>

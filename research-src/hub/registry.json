@@ -280,6 +280,22 @@
       "updated": "2026-12-17"
     },
     {
+      "id": "ai-boom",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "ai-boom.html",
+      "title": "The AI Build-Out, Measured",
+      "subtitle": "Who spends, who sells, how it is paid for, how big it is",
+      "summary": "Five companies now spend about $691 billion a year on buildings and equipment, more than half of all S&P 500 capital spending. See where it goes, how it is financed, and how it compares with the stock market, the economy and earlier American build-outs, from SEC filings and official statistics.",
+      "facts": [
+        "$691B in capital spending by five companies in a year",
+        "Nvidia is worth 28 Medtronics: see it to scale",
+        "Data center construction: $1.6B a year in 2014, $105B now"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",
