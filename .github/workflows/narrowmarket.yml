@@ -1,0 +1,32 @@
+# Refresh data/narrow-market.json for research/narrow-market.html (how much of the S&P 500 sits in a few companies).
+# State Street posts SPY's holdings file each business day, and the year-to-date numbers move with each close, so one run
+# on weekday evenings after the close and a second later the same night in case the first did not fire (GitHub's schedule
+# trigger is best-effort, see economy.yml). Each run asks Yahoo for about two years of prices for SPY, RSP and the ~503
+# holdings (one request each, 0.3 s apart: about 5 minutes). A source that fails keeps its last published numbers
+# (fetch.py) and a run that finds nothing new commits nothing. The day's top-ten share is added to the page's own record.
+name: fetch narrow market data
+on:
+  schedule:
+    - cron: "15 23 * * 1-5"   # 6:15pm New York in winter, 7:15pm in summer
+    - cron: "45 2 * * 2-6"    # the same night, again
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: narrowmarket, cancel-in-progress: false }
+jobs:
+  narrowmarket:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 research-src/narrow-market/fetch.py --selfcheck && python3 research-src/narrow-market/fetch.py
+      - run: tools/commit_data.sh "data: narrow market" data/narrow-market.json
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods

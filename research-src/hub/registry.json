@@ -184,6 +184,22 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "narrow-market",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "narrow-market.html",
+      "title": "A Few Giants and the S&P 500",
+      "subtitle": "How much of the index sits in ten companies",
+      "summary": "The S&P 500 counts companies by size. See how much its ten largest weigh, how the index has done counted equally, and which companies made this year's move.",
+      "facts": [
+        "Top ten: 37.5% of the index",
+        "2026: SPY +2.9%, equal weight +10.4%",
+        "288 of 497 beat the index in 2026"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

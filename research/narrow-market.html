@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>A Few Giants and the S&amp;P 500 | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/narrow-market.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="A Few Giants and the S&amp;P 500 | Market Moods Research">
+<meta property="og:description" content="How much of the S&amp;P 500 sits in its ten largest companies, how the index has done counted by size against counted equally since 2003, how many of its companies beat it each year, and which companies made this year’s move. Not investment advice.">
+<meta name="description" content="How much of the S&amp;P 500 sits in its ten largest companies, how the index has done counted by size against counted equally since 2003, how many of its companies beat it each year, and which companies made this year’s move. Not investment advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+
+  /* section rail */
+  nav.rail { position: sticky; top: 0; z-index: 20; margin-top: 22px; background: rgba(10, 6, 16, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  nav.rail ol { list-style: none; margin: 0 auto; padding: 0 12px; max-width: 76rem; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.rail ol::-webkit-scrollbar { display: none; }
+  nav.rail a { display: block; padding: 13px 10px 12px; font-size: 13px; color: var(--ink-2); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav.rail a:hover { color: var(--ink); }
+  nav.rail a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.rail a:focus-visible { outline-offset: -3px; }
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .col { max-width: 43rem; }
+  .hero { padding-top: clamp(36px, 8vh, 84px); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .title { margin: 18px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(38px, 6.6vw, 66px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  .deck { margin: 20px 0 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; color: var(--ink-2); text-wrap: balance; max-width: 40ch; }
+  .by { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-3); }
+  .by b { font-weight: 600; color: var(--ink); }
+  .lede { margin-top: 30px; font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.7; color: var(--read); }
+  .lede p { margin: 0 0 1.05em; text-wrap: pretty; }
+  .thesis { margin: 1.3em 0; padding: .1em 0 .1em 22px; border-left: 2px solid var(--flat); font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 1.34em; line-height: 1.28; letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .jump .btn { height: 42px; padding: 0 18px; font-size: 14px; }
+
+  .card { border: 1px solid var(--line); border-radius: 18px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .note { padding: 18px 20px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+  .note h3, .note h2 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .note p { margin: 0 0 .7em; } .note p:last-child { margin-bottom: 0; }
+  .heroGrid { display: grid; grid-template-columns: minmax(0, 43rem) minmax(0, 1fr); gap: 40px; align-items: end; }
+  @media (max-width: 1000px) { .heroGrid { grid-template-columns: 1fr; gap: 26px; } }
+
+  /* provenance key */
+  .k { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 7px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 11px/1.5 var(--sans); letter-spacing: .04em; color: var(--ink); white-space: nowrap; vertical-align: 1px; }
+  .k::before { content: ""; width: 9px; height: 9px; flex: none; }
+  .k-doc::before { background: var(--ink); }
+  .k-edit::before { border: 1.5px solid var(--ink); transform: rotate(45deg) scale(.85); }
+  .k-hyp::before { border: 1.5px solid var(--ink); border-radius: 50%; }
+  .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
+  .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+  .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st-verified { background: var(--ink); color: var(--bg); }
+  .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
+  .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
+  .st-not_found { border: 1px dotted var(--ink-3); color: var(--ink-2); }
+
+  section.sec { padding-top: clamp(56px, 10vh, 96px); }
+  .sec > .wrap > h2, .h2 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .no { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 600 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .no::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .intro { margin: 16px 0 0; max-width: 43rem; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  h3 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; letter-spacing: -.01em; }
+  .glyph { width: 12px; height: 12px; flex: none; display: inline-block; vertical-align: -1px; }
+  .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+
+  /* atlas */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 24px; }
+  .field { position: relative; flex: 1 1 260px; max-width: 420px; }
+  input[type="search"], input[type="number"], input[type="text"], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+  select { padding-right: 28px; }
+  input::placeholder { color: var(--ink-3); }
+  .count { font-size: 13px; color: var(--ink-2); min-height: 1.5em; }
+  .nojs .needs-js { display: none !important; }
+  .atlasGrid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 22px; margin-top: 18px; align-items: start; }
+  .graph { padding: 10px; }
+  .graph svg { display: block; width: 100%; height: auto; }
+  .graph text { font-family: var(--sans); fill: var(--ink); }
+  .graph .dl { paint-order: stroke; stroke: #0d0813; stroke-width: 7px; stroke-linejoin: round; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; fill: var(--ink-3); }
+  .graph .node > rect { fill: var(--panel); stroke: var(--line-2); stroke-width: 1; }
+  .graph .node text { font-size: 13.5px; }
+  .graph .node .tid { font-size: 9.5px; fill: var(--ink-3); letter-spacing: .08em; }
+  .graph a.node { cursor: pointer; text-decoration: none; }
+  .graph a.node:hover > rect { stroke: var(--ink); }
+  .graph a.node:focus-visible { outline: none; }
+  .graph a.node:focus-visible > rect { stroke: var(--ink); stroke-width: 2.5; }
+  .graph a.node[aria-current="true"] > rect { stroke: var(--ink); stroke-width: 2; fill: #21162b; }
+  .graph .edge { fill: none; stroke: var(--ink-3); stroke-width: 1.3; }
+  .graph .edge.association { stroke-dasharray: 5 5; }
+  .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
+  .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
+  .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph a.node.miss { opacity: .22; }
+  .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
+  .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 6px 6px; padding: 12px 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); list-style: none; }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend svg { width: 44px; height: 12px; flex: none; }
+  .legend svg.glyph { width: 12px; }
+  .panel { padding: 20px 20px 18px; position: sticky; top: 62px; max-height: calc(100vh - 78px); overflow: auto; }
+  .panel .empty { color: var(--ink-2); font-size: 14.5px; }
+  .panel h3 { margin: 6px 0 0; font-size: 24px; line-height: 1.12; }
+  .thBody h4, .panel h4 { margin: 18px 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .thBody p { margin: 8px 0 0; color: var(--read); }
+  .sub { margin: 0; padding: 0; list-style: none; }
+  .sub > li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .sub > li:first-child { border-top: 0; padding-top: 2px; }
+  .sub b { display: block; font-weight: 600; font-size: 14px; }
+  .sub ul { margin: 3px 0 0; padding-left: 1.1em; color: var(--ink-2); font-size: 14px; }
+  .rel { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+  .rel li { padding: 5px 0; }
+  .rel .ty { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .ev { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .ev li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 74ch; }
+  .ev li:first-child { border-top: 0; }
+  .ev .src { display: block; margin-bottom: 3px; color: var(--ink); }
+  .ev .q { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+  .domains { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; align-items: start; }
+  .domain { padding: 16px 16px 8px; border-top: 3px solid var(--d); }
+  .domain h3 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 9px; }
+  .domain h3 small { font: 600 11px/1 var(--sans); letter-spacing: .14em; color: var(--ink-3); }
+  .domain > p { margin: 6px 0 10px; font-size: 13.5px; color: var(--ink-2); }
+  details.th { border-top: 1px solid var(--line); }
+  details.th > summary, details.x > summary { list-style: none; cursor: pointer; padding: 11px 26px 11px 0; position: relative; font-weight: 600; font-size: 15px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.th > summary::after, details.x > summary::after { content: "+"; position: absolute; right: 4px; top: 50%; translate: 0 -50%; font-weight: 400; font-size: 20px; color: var(--ink-3); }
+  details[open].th > summary::after, details[open].x > summary::after { content: "–"; }
+  details.th > summary small { font-weight: 500; font-size: 11px; letter-spacing: .08em; color: var(--ink-3); margin-right: 8px; }
+  details.th .thBody { padding: 0 0 14px; }
+  details.th.sel > summary { text-decoration: underline; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
+
+  /* propositions */
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+  .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
+  .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
+  .cross div { padding: 16px 18px; }
+  .cross h4 { margin: 0 0 6px; font: 500 18px/1.2 var(--serif); }
+  .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
+
+  /* figures */
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
+  figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
+  figure.fig.wide { grid-column: 1 / -1; }
+  .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
+  .fig figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .fig svg.dg { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .fig svg text { font-family: var(--sans); fill: var(--ink); }
+  .fig.forces svg.dg { max-width: 760px; margin-inline: auto; }
+  .seg { display: inline-flex; margin-top: 12px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px; gap: 2px; flex-wrap: wrap; }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+  .vnote { margin: 10px 0 0; font-size: 13.5px; color: var(--read); }
+  .steps { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+  .steps li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .steps li + li { margin-top: 22px; position: relative; }
+  .steps li + li::before { content: "↓"; position: absolute; top: -22px; left: 14px; color: var(--ink-3); line-height: 22px; }
+  .steps li em { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .steps + .back { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+  details.x { margin-top: 10px; border-top: 1px solid var(--line); }
+  details.x > summary { font-size: 13.5px; font-weight: 500; color: var(--ink-2); padding-block: 9px; }
+  details.x .xb { padding: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  details.x .xb ul { margin: 6px 0; padding-left: 1.2em; }
+  .only-narrow { display: none; }
+  @media (max-width: 640px) { .only-narrow { display: block; } .only-wide { display: none !important; } }
+
+  /* timeline */
+  .axis { display: flex; margin-top: 22px; gap: 3px; }
+  .axis button { appearance: none; min-width: 0; border: 1px solid var(--line-2); background: var(--panel); color: var(--ink); font: inherit; padding: 8px 8px 9px; text-align: left; cursor: pointer; border-radius: 8px; overflow: hidden; }
+  .axis button b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .axis button span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .axis button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
+  @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
+  .eras { margin-top: 20px; display: grid; gap: 14px; }
+  .era { padding: 18px 20px 8px; }
+  .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
+  .entry { border-top: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 4px 14px; }
+  .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
+  .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
+  .entry .ev { grid-column: 2; }
+  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
+  .cases details.x { margin-top: 0; }
+  .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
+  .h3b { margin: 44px 0 0; font-size: 24px; }
+
+  /* lab */
+  .labs { display: grid; gap: 18px; margin-top: 28px; }
+  .lab { padding: 20px; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 8px 30px; }
+  .lab > * { min-width: 0; }
+  .lab > header { grid-column: 1 / -1; }
+  .lab h3 { margin: 6px 0 0; font-size: 24px; }
+  .eq { margin: 10px 0 0; padding: 10px 14px; border-left: 2px solid var(--line-2); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--read); overflow-x: auto; white-space: nowrap; }
+  .ctl { display: grid; gap: 14px; align-content: start; margin-top: 10px; }
+  .ctl label { display: grid; gap: 5px; font-size: 13.5px; color: var(--ink-2); }
+  .ctl label > span b { color: var(--ink); font-weight: 600; }
+  .ctl .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.2em; gap: 10px; align-items: center; }
+  .ctl .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  input[type="range"] { width: 100%; accent-color: var(--ink); height: 28px; margin: 0; }
+  input[aria-invalid="true"] { border-color: var(--down); }
+  .err { min-height: 1.4em; font-size: 13px; color: var(--ink); }
+  .err:not(:empty)::before { content: "⚠ "; color: var(--down); }
+  .out { min-width: 0; margin-top: 10px; }
+  .out svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
+  .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
+  .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
+  .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 8px 10px 8px 0; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; font: 600 11px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 10px; }
+  td.n { white-space: nowrap; }
+  .res th[scope="row"] { font-weight: 500; }
+  .res { margin-top: 10px; }
+  .res caption { text-align: left; font-size: 12.5px; color: var(--ink-3); padding-bottom: 4px; }
+  .res i.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: 4px; }
+  .lab .x { grid-column: 1 / -1; }
+  .lab .acts { display: flex; gap: 8px; }
+  @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+
+  /* tensions */
+  .tens { display: grid; gap: 12px; margin-top: 28px; }
+  .ten { padding: 16px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8px 30px; }
+  .ten h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .ten h3 em { display: block; font: 600 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); font-style: normal; margin: 4px 0; }
+  .ten p { margin: 0; color: var(--read); }
+  .ten .x { grid-column: 1 / -1; }
+  @media (max-width: 700px) { .ten { grid-template-columns: 1fr; } }
+
+  /* essay */
+  .essayGrid { display: grid; grid-template-columns: 16rem minmax(0, 43rem); gap: 48px; margin-top: 30px; align-items: start; }
+  .toc { position: sticky; top: 66px; max-height: calc(100vh - 84px); overflow: auto; padding: 16px 16px 12px; font-size: 13.5px; }
+  .toc h3 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
+  .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
+  .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+  article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
+  article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
+  .es { padding-top: 44px; }
+  .es:first-of-type { padding-top: 18px; }
+  .es h3 { margin: 0 0 .5em; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.12; color: var(--ink); }
+  .es h3 .n { display: block; font: 600 12px/1 var(--sans); letter-spacing: .24em; color: var(--ink-3); margin-bottom: 10px; }
+  .es p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .take { margin: 0 0 1.2em; padding: 12px 16px; border-left: 2px solid var(--flat); font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink); background: rgba(244, 236, 247, .04); border-radius: 0 10px 10px 0; }
+  .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .es .meta, .es details.x { font-family: var(--sans); }
+  .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  .mx th[scope="row"], .mx thead th { white-space: normal; }
+  .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
+  .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
+
+  /* hypotheses */
+  .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; counter-reset: l; }
+  .layers div { padding: 14px 16px; counter-increment: l; }
+  .layers h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--sans); }
+  .layers h4::before { content: counter(l) "  "; color: var(--ink-3); }
+  .layers p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .hyps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .hyp { padding: 16px 18px; }
+  .hyp h4 { margin: 0 0 8px; display: flex; gap: 10px; align-items: center; font: 500 22px/1 var(--serif); }
+  .hyp p { margin: 0 0 8px; color: var(--read); }
+  .hyp p.ag { font-size: 13.5px; color: var(--ink-2); } .hyp p.ag b { color: var(--ink); font-weight: 600; }
+  .safe { margin: 12px 0 0; padding-left: 1.2em; color: var(--read); max-width: 60ch; } .safe li { padding: 3px 0; }
+
+  /* library */
+  .libGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 26px; }
+  .tw { margin-top: 14px; overflow-x: auto; padding: 4px 16px 10px; }
+  .tw table { min-width: 720px; }
+  .tw td { font-size: 13.5px; color: var(--ink-2); } .tw td:first-child { color: var(--ink); white-space: nowrap; }
+  .tw td .q { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 22px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); flex: 1 1 160px; max-width: 260px; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] nav.rail { background: rgba(247, 243, 238, .9); }
+  :root[data-theme="light"] .graph .dl { stroke: #fbf8f4; }
+  :root[data-theme="light"] .graph a.node[aria-current="true"] > rect { fill: #efe7f3; }
+  :root[data-theme="light"] .axis button[aria-pressed="true"] span { color: rgba(247, 243, 238, .8); }
+  :root[data-theme="light"] .take { background: rgba(27, 19, 32, .045); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  /* drawings carry dark-mode colours as attributes; light mode re-inks them here */
+  :root[data-theme="light"] svg [stroke="#f4ecf7"] { stroke: var(--ink); }
+  :root[data-theme="light"] svg [fill="#f4ecf7"] { fill: var(--ink); }
+  :root[data-theme="light"] svg [stroke^="rgba(244"] { stroke: rgba(27, 19, 32, .34); }
+  :root[data-theme="light"] svg [fill^="rgba(244"] { fill: rgba(27, 19, 32, .76); }
+  :root[data-theme="light"] svg [fill="#130c19"] { fill: #ffffff; }
+  :root[data-theme="light"] svg [fill="#21162b"] { fill: #efe7f3; }
+  :root[data-theme="light"] svg [fill="#0a0610"] { fill: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#0a0610"] { stroke: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#338ced"] { stroke: var(--s1); } :root[data-theme="light"] svg [fill="#338ced"] { fill: var(--s1); }
+  :root[data-theme="light"] svg [stroke="#d28e05"] { stroke: var(--s2); } :root[data-theme="light"] svg [fill="#d28e05"] { fill: var(--s2); }
+  :root[data-theme="light"] svg [stroke="#e24d8b"] { stroke: var(--s3); } :root[data-theme="light"] svg [fill="#e24d8b"] { fill: var(--s3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  @media (forced-colors: active) { .btn[aria-pressed="true"], .seg button[aria-pressed="true"], .axis button[aria-pressed="true"] { outline: 2px solid; } }
+  @media print { .glow, .bar, nav.rail, .tools, .toolbar, .seg, .ctl, .axis, .filters, .jump, .end .go { display: none !important; } body { background: #fff; color: #000; } .panel, .toc { position: static; max-height: none; } }
+
+  /* smart-money page: layout and charts. Tokens come from buffett/styles.css. */
+  :root { --c-hedge: #e24d8b; --c-small: #338ced; --c-funds: #00a888; --c-foreign: #9887ef; --c-pens: #d28e05; --c-rest: #6f6678; --c-bar: #338ced; --track: rgba(244, 236, 247, .08); --tip-bg: #1d1326; }
+  :root[data-theme="light"] { --c-hedge: #c2306f; --c-small: #1f6fd0; --c-funds: #007f69; --c-foreign: #6a54d6; --c-pens: #a36a00; --c-rest: #8d8593; --c-bar: #1f6fd0; --track: rgba(27, 19, 32, .07); --tip-bg: #ffffff; }
+  .sm-hero { padding-top: clamp(30px, 6vh, 64px); }
+  .sm-hero h1 { margin: 16px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(36px, 6vw, 62px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .sm-hero .deck { max-width: 46ch; }
+  .sm-stamp { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .sm-stamp li { font-size: 12.5px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .sm-stamp b { color: var(--ink); font-weight: 600; }
+  .sm-glance { margin-top: 30px; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .sm-glance { grid-template-columns: 1fr; } }
+  .sm-tile { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .sm-tile .sm-lab { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-tile .sm-num { margin-top: 10px; font: 600 44px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .sm-tile.lead .sm-num { font-size: clamp(60px, 9vw, 84px); }
+  .sm-tile .sm-num small { font-size: .42em; font-weight: 500; color: var(--ink-2); letter-spacing: 0; margin-left: 6px; }
+  .sm-tile .say { margin: 12px 0 0; font-size: 16px; line-height: 1.45; color: var(--read); text-wrap: pretty; }
+  .sm-tile .delta { margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .sm-tile .go { margin-top: auto; padding-top: 16px; font-size: 13.5px; font-weight: 600; }
+  .sm-sec { margin-top: clamp(54px, 9vh, 92px); scroll-margin-top: 20px; }
+  .sm-sec .q { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-sec h2 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sm-sec .lede { margin-top: 14px; max-width: 44rem; font-family: var(--text); font-size: 17.5px; line-height: 1.65; color: var(--read); }
+  .sm-panel { margin-top: 24px; padding: 22px; }
+  @media (max-width: 560px) { .sm-panel { padding: 16px 14px; } }
+  .sm-panel h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .sm-panel .cap { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+  .sm-two { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .sm-two { grid-template-columns: 1fr; } }
+  .sm-stack { display: grid; gap: 0; }
+  .sm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .sm-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .sm-key i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .sm-key i.ln { height: 3px; width: 16px; border-radius: 2px; }
+
+  /* skyline: one column per fund, one cell per top-ten spot */
+  .sm-sky { margin-top: 18px; display: grid; grid-template-columns: repeat(var(--n, 80), minmax(0, 1fr)); gap: 14px 2px; align-items: end; }
+  @media (max-width: 700px) { .sm-sky { grid-template-columns: repeat(var(--n2, 40), minmax(0, 1fr)); } }
+  .sm-sky button { all: unset; box-sizing: border-box; display: grid; gap: 2px; cursor: pointer; border-radius: 3px; }
+  .sm-sky button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-sky span { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--track); transition: background-color .5s ease; }
+  .sm-sky span.on { background: var(--c-bar); }
+  .sm-sky button:hover span, .sm-sky button.hot span { filter: brightness(1.35); }
+  .sm-sky button:hover span:not(.on), .sm-sky button.hot span:not(.on) { background: var(--line-2); filter: none; }
+
+  /* trend columns */
+  .sm-trend { margin-top: 18px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); position: relative; }
+  .sm-trend button { all: unset; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .sm-trend i { display: block; width: min(44px, 62%); border-radius: 4px 4px 0 0; background: var(--c-rest); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-trend button.now i { background: var(--c-bar); }
+  .sm-trend button:hover i, .sm-trend button:focus-visible i { filter: brightness(1.3); }
+  .sm-trend b { font: 600 12.5px/1 var(--sans); color: var(--ink); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .sm-trendx { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+  @keyframes smGrow { from { transform: scaleY(0); } }
+  @keyframes smGrowX { from { transform: scaleX(0); } }
+
+  /* ranked rows (board + moves) */
+  .sm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .sm-rows > li { border-top: 1px solid var(--line); }
+  .sm-rows > li:first-child { border-top: 0; }
+  .sm-row { all: unset; box-sizing: border-box; width: 100%; display: grid; align-items: center; gap: 12px; padding: 9px 6px; cursor: pointer; border-radius: 8px; }
+  .sm-row:hover { background: var(--track); }
+  .sm-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .sm-row .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .sm-row .nm { min-width: 0; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
+  .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+  .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
+  .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
+  .sm-board .sm-row { grid-template-columns: 22px minmax(0, 15rem) minmax(0, 1fr) 14px; }
+  @media (max-width: 640px) { .sm-board .sm-row { grid-template-columns: 20px minmax(0, 1fr) 14px; row-gap: 5px; } .sm-board .sm-row .sm-bar { grid-column: 2 / 3; grid-row: 2; } .sm-board .sm-row .chev { grid-row: 1; grid-column: 3; } }
+  .sm-more { padding: 2px 6px 14px 40px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .sm-more p { margin: 0 0 6px; } .sm-more b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .sm-more { padding-left: 32px; } }
+  .sm-all { margin-top: 14px; }
+
+  /* moves: sellers grow left, buyers grow right, from a shared centre line */
+  .sm-moves .sm-row { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; }
+  .sm-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .sm-div > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .sm-div .l { justify-content: flex-end; border-right: 1px solid var(--line-2); }
+  .sm-div i { display: block; height: 14px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-div .l i { background: var(--down); border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .sm-div .r i { background: var(--up); border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .sm-div b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sm-divhead { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; gap: 12px; padding: 0 6px; margin-top: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-divhead div { display: grid; grid-template-columns: 1fr 1fr; } .sm-divhead div span:first-child { text-align: right; padding-right: 8px; } .sm-divhead div span:last-child { padding-left: 8px; }
+  .sm-divhead + .sm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .sm-moves .sm-row, .sm-divhead { grid-template-columns: minmax(0, 1fr) 14px; row-gap: 5px; } .sm-moves .sm-row .sm-div { grid-column: 1 / 2; grid-row: 2; } .sm-moves .sm-row .chev { grid-row: 1; grid-column: 2; } .sm-divhead > span:first-child { display: none; } }
+
+  /* who owns the market: one whole, split */
+  .sm-own { margin-top: 20px; display: flex; gap: 2px; height: 28px; }
+  .sm-own button { all: unset; box-sizing: border-box; height: 100%; border-radius: 4px; min-width: 3px; cursor: pointer; display: flex; align-items: center; padding-left: 8px; font: 600 12.5px/1 var(--sans); color: #fff; overflow: visible; white-space: nowrap; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-own button.dk { color: #14101a; }
+  .sm-own button:hover, .sm-own button:focus-visible { filter: brightness(1.15); outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-ownkey { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px 22px; font-size: 14px; color: var(--ink-2); }
+  .sm-ownkey li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .sm-ownkey i { width: 11px; height: 11px; border-radius: 3px; }
+  .sm-ownkey b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .sm-ownkey span.v { font-variant-numeric: tabular-nums; }
+  .sm-ls { margin-top: 16px; display: grid; gap: 10px; }
+  .sm-ls div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .sm-ls .sm-bar { display: flex; align-items: center; gap: 8px; } .sm-ls i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-hedge); min-width: 2px; }
+  .sm-ls .sh i { background: var(--c-rest); } .sm-ls b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; }
+  @media (max-width: 560px) { .sm-ls div { grid-template-columns: 1fr; gap: 4px; } }
+
+  /* futures lines */
+  .sm-chart { margin-top: 14px; position: relative; }
+  .sm-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .sm-chart .grid { stroke: var(--line); stroke-width: 1; } .sm-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .sm-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .sm-chart text.end { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+  .sm-chart path.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .sm-chart .dot { stroke: var(--bg); stroke-width: 2; }
+  .sm-chart .cross { stroke: var(--line-2); stroke-width: 1; }
+  .sm-tip { position: fixed; z-index: 50; pointer-events: none; max-width: 280px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--tip-bg); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); opacity: 0; transition: opacity .12s ease; }
+  .sm-tip.on { opacity: 1; } .sm-tip b { color: var(--ink); font-weight: 600; } .sm-tip .r { display: flex; align-items: center; gap: 7px; } .sm-tip .r i { width: 14px; height: 3px; border-radius: 2px; flex: none; } .sm-tip .r b { margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
+  .sm-tip .t { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+
+  details.sm-d { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.sm-d summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .sm-tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+  .sm-tbl th { text-align: left; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line-2); }
+  .sm-tbl td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+  .sm-tbl td.n, .sm-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-tbl td:first-child { color: var(--ink); font-weight: 600; }
+  .sm-scroll { overflow-x: auto; }
+  .sm-notes { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .sm-notes .note ul { margin: 0; padding-left: 18px; } .sm-notes .note li { margin: 0 0 .55em; }
+  .sm-load { margin-top: 30px; padding: 22px; font-size: 15px; color: var(--ink-2); }
+  .sm-load .scan { height: 3px; margin-top: 14px; border-radius: 3px; background: var(--track); overflow: hidden; } .sm-load .scan i { display: block; width: 35%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); animation: smScan 1.1s ease-in-out infinite alternate; }
+  @keyframes smScan { from { transform: translateX(-20%); } to { transform: translateX(205%); } }
+  @media (prefers-reduced-motion: reduce) { .sm-trend i, .sm-row .sm-bar i, .sm-div i, .sm-own button, .sm-load .scan i { animation: none; } }
+
+  /* narrow-market page. Tokens from buffett/styles.css, shared layout classes from smart-money/page.css.
+     One colour, one meaning: blue = the index counted by size (SPY), amber = counted equally (RSP),
+     purple = the ten largest companies, green = added to the index's move, red-pink = took away from it. */
+    :root { --nm-beat: #4cc3e0; } :root[data-theme="light"] { --nm-beat: #157f9c; }
+  .nm-late { color: var(--nm-eq) !important; font-weight: 600; }
+  :root { --nm-size: var(--c-small); --nm-eq: var(--c-pens); --nm-top: var(--c-foreign); --nm-up: var(--c-funds); --nm-dn: var(--c-hedge); }
+  .nm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .nm-rows li { display: grid; grid-template-columns: 1.6rem minmax(0, 14rem) minmax(0, 1fr) 4.2rem; gap: 12px; align-items: center; padding: 8px 6px; border-top: 1px solid var(--line); border-radius: 8px; }
+  .nm-rows li:first-child { border-top: 0; }
+  .nm-rows li:hover { background: var(--track); } .nm-rows li:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .nm-rows .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .nm-rows .nmn { font-size: 14.5px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
+  .nm-rows .nmn em { display: block; font-style: normal; font-weight: 400; font-size: 12px; color: var(--ink-3); }
+  .nm-rows b { font: 600 14px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; text-align: right; }
+  .nm-bar { position: relative; display: block; height: 14px; border-radius: 4px; background: var(--track); }
+  .nm-bar i { position: absolute; top: 0; bottom: 0; display: block; border-radius: 4px; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .nm-bar .mid { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); border-radius: 1px; }
+  .nm-rows li.rest .nmn { color: var(--ink-2); }
+  @media (max-width: 640px) {
+    .nm-rows li { grid-template-columns: 1.4rem minmax(0, 1fr) 4rem; row-gap: 6px; }
+    .nm-rows .nm-bar { grid-column: 2 / 4; grid-row: 2; }
+    .nm-rows b { grid-column: 3; grid-row: 1; }
+  }
+  .nm-yr li { grid-template-columns: 6.4rem 6.2rem minmax(0, 1fr) 3.6rem; }
+  .nm-yr .ct { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  @media (max-width: 640px) { .nm-yr li { grid-template-columns: minmax(0, 1fr) 5.8rem 3.4rem; } .nm-yr .nm-bar { grid-column: 1 / 4; grid-row: 2; } .nm-yr .ct { grid-column: 2; grid-row: 1; } .nm-yr b { grid-column: 3; grid-row: 1; } }
+  .nm-head { display: grid; grid-template-columns: 6.4rem 6.2rem minmax(0, 1fr) 3.6rem; gap: 12px; padding: 0 6px; margin-top: 18px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .nm-head span:nth-child(2), .nm-head span:nth-child(4) { text-align: right; }
+  .nm-head + .nm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .nm-head { display: none; } }
+  .nm-split { margin-top: 18px; display: flex; height: 34px; border-radius: 6px; overflow: hidden; gap: 2px; }
+  .nm-split span { display: block; height: 100%; min-width: 2px; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .nm-sums { margin: 16px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 12px 20px; }
+  .nm-sums li { padding-top: 10px; border-top: 1px solid var(--line); font-size: 13.5px; line-height: 1.45; color: var(--ink-2); }
+  .nm-sums b { display: block; font: 600 26px/1.1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; margin-bottom: 4px; }
+  .nm-sums i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  .nm-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .nm-two { grid-template-columns: 1fr; } }
+  .nm-find { margin-top: 14px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .nm-find input { font: 15px/1.2 var(--sans); padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: transparent; color: var(--ink); width: min(100%, 320px); }
+  .nm-find input:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .nm-find p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .nm-tbl td:first-child { overflow-wrap: anywhere; }
+  @media (max-width: 560px) {
+    .nm-stack thead { display: none; }
+    .nm-stack tr { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+    .nm-stack td { border: 0 !important; padding: 0 !important; text-align: left !important; }
+    .nm-stack td:first-child { grid-column: 1 / 4; font-weight: 600; }
+    .nm-stack td[data-l]::before { content: attr(data-l); display: block; font-size: 11px; color: var(--ink-3); }
+  }
+  @media (prefers-reduced-motion: reduce) { .nm-bar i, .nm-split span { animation: none; } }
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the charts</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complementary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>A Few Giants and the S&amp;P 500</h1>
+  <p class="deck">The S&amp;P 500 counts each company by its size, so a few very large companies can carry much of the index. This page shows how much of the index they are, and how much of its move they made.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
+</div></section>
+
+<div id="live" hidden>
+<div class="wrap">
+  <div class="sm-glance">
+    <a class="card sm-tile lead" href="#top" style="text-decoration:none"><span class="sm-lab">In ten companies</span><span class="sm-num" id="g-top"></span><p class="say" id="g-top-say"></p><span class="go">See the ten &rsaquo;</span></a>
+    <a class="card sm-tile" href="#equal" style="text-decoration:none"><span class="sm-lab" id="g-eq-lab"></span><span class="sm-num" id="g-eq"></span><p class="say" id="g-eq-say"></p><span class="go">See every year since 2004 &rsaquo;</span></a>
+    <a class="card sm-tile" href="#beat" style="text-decoration:none"><span class="sm-lab" id="g-beat-lab"></span><span class="sm-num" id="g-beat"></span><p class="say" id="g-beat-say"></p><span class="go">See each year &rsaquo;</span></a>
+  </div>
+</div>
+
+<section class="sm-sec" id="top" aria-labelledby="h-top"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-top">How much of the index sits in its ten largest companies?</h2>
+  <p class="lede">An index fund that follows the S&amp;P 500 puts each dollar into the companies in proportion to their market value (the price of a share times the number of shares). A company worth twice as much gets twice the money. That share of the money is the company&rsquo;s <em>weight</em>.</p>
+  <div class="card sm-panel"><h3>The ten largest companies, by weight today</h3><p class="cap" id="top-cap"></p>
+    <div class="nm-split" id="top-split" aria-hidden="true"></div>
+    <ul class="sm-key" id="top-key"></ul>
+    <ul class="nm-rows" id="top-rows"></ul>
+    <p class="cap" id="top-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See the ten as a table</summary><div class="sm-scroll"><table class="sm-tbl nm-tbl"><thead><tr><th>Company</th><th>Ticker</th><th class="n">Weight</th></tr></thead><tbody id="top-tbl"></tbody></table></div></details></div>
+  <div class="card sm-panel"><h3>The share of the ten largest, day by day</h3><p class="cap">There is no free official record of past index weights. So this page keeps its own: each trading day it saves the share of the ten largest companies from that day&rsquo;s holdings file. The record starts on the day this page was first built and grows from there.</p>
+    <div class="sm-scroll"><table class="sm-tbl nm-tbl nm-stack"><thead><tr><th>Holdings as of</th><th class="n">Ten largest</th><th class="n">Largest one</th><th class="n">Companies</th></tr></thead><tbody id="rec-tbl"></tbody></table></div>
+    <p class="cap" id="rec-read" style="margin-top:14px"></p></div>
+</div></section>
+
+<section class="sm-sec" id="equal" aria-labelledby="h-equal"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-equal">Counted by size or counted equally: how have the two done?</h2>
+  <p class="lede">The same 500 companies can be counted a second way: the same amount of money in each one, put back to equal every three months. Two funds hold the index each way. SPY counts by size, like the index itself. RSP, the Invesco S&amp;P 500 Equal Weight fund, counts every company the same. When the giants do better than the typical company, SPY pulls ahead. When they do worse, RSP does.</p>
+  <div class="card sm-panel"><h3>$100 in each fund</h3><p class="cap" id="eq-cap"></p>
+    <ul class="sm-key" id="eq-key"></ul>
+    <div class="sm-chart" id="eq-chart"></div>
+    <p class="cap" id="eq-read" style="margin-top:14px"></p></div>
+  <div class="card sm-panel"><h3>Year by year</h3><p class="cap">Each fund&rsquo;s total return in each calendar year, with dividends counted. Point at a year, or tap it, for its numbers.</p>
+    <ul class="sm-key" id="yr-key"></ul>
+    <div class="sm-chart" id="yr-chart"></div>
+    <p class="cap" id="yr-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See the years as a table</summary><div class="sm-scroll"><table class="sm-tbl nm-tbl nm-stack"><thead><tr><th>Year</th><th class="n">Counted by size (SPY)</th><th class="n">Counted equally (RSP)</th><th class="n">Difference</th></tr></thead><tbody id="yr-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="beat" aria-labelledby="h-beat"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-beat">In each year, how many of the companies beat the index?</h2>
+  <p class="lede">An index counted by size can rise while most of its companies trail it, if the largest ones rise the most. For a related view of single stocks, see <a href="after-earnings.html">What Happens After Earnings</a>.</p>
+  <div class="card sm-panel"><h3>Share of companies whose total return beat SPY&rsquo;s</h3><p class="cap" id="beat-cap"></p><p class="cap" id="beat-stamp"></p>
+    <div class="nm-head" aria-hidden="true"><span>Year</span><span>Companies</span><span>Share that beat the index</span><span></span></div>
+    <ul class="nm-rows nm-yr" id="beat-rows"></ul>
+    <p class="cap" id="beat-read" style="margin-top:14px"></p>
+    <p class="cap" id="beat-warn" style="margin-top:8px"></p>
+    <details class="sm-d"><summary>See the years as a table</summary><div class="sm-scroll"><table class="sm-tbl nm-tbl nm-stack"><thead><tr><th>Year</th><th class="n">Companies</th><th class="n">Beat SPY</th><th class="n">SPY</th><th class="n">Typical company</th></tr></thead><tbody id="beat-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="made" aria-labelledby="h-made"><div class="wrap">
+  <p class="q">Question 4</p>
+  <h2 id="h-made">Which companies made this year&rsquo;s move?</h2>
+  <p class="lede">A company&rsquo;s part in the index&rsquo;s move is its weight at the start of the year times its own price change. A company that is 5% of the index and rises 20% adds about one point (5% of 20%) to the index.</p>
+  <div class="card sm-panel"><h3>The index&rsquo;s price change this year, split in three</h3><p class="cap" id="made-cap"></p><p class="cap" id="made-stamp"></p>
+    <ul class="nm-sums" id="made-sums"></ul>
+    <p class="cap" id="made-read" style="margin-top:14px"></p></div>
+  <div class="nm-two">
+    <div class="card sm-panel"><h3>Added the most</h3><p class="cap">Points of the index&rsquo;s price change this year.</p><ul class="nm-rows" id="made-up"></ul></div>
+    <div class="card sm-panel"><h3>Took the most away</h3><p class="cap">Points of the index&rsquo;s price change this year.</p><ul class="nm-rows" id="made-dn"></ul></div>
+  </div>
+  <div class="card sm-panel"><h3>Every company</h3><p class="cap">Type a ticker or a name. The list starts with the companies that added the most.</p>
+    <div class="nm-find"><input id="find" aria-label="Find a company" type="search" placeholder="Ticker or name, e.g. AAPL" autocomplete="off" spellcheck="false"><p id="find-say" role="status"></p></div>
+    <div class="sm-scroll"><table class="sm-tbl nm-tbl nm-stack"><thead><tr><th>Company</th><th class="n">Weight at start (est.)</th><th class="n">Price change this year</th><th class="n">Points added</th></tr></thead><tbody id="all-tbl"></tbody></table></div></div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">This is a record of how the index is built and what moved it. It says nothing about what comes next, and it is not a recommendation to buy or sell anything.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What it cannot show</h3><ul>
+      <li>Past weights. No free official history of S&amp;P 500 weights exists, so the ten-largest share has a record only from the day this page began saving it.</li>
+      <li>Companies that left the index. Question 3 uses today&rsquo;s members. Companies that shrank, failed or were bought out were removed along the way and are missing, so for past years the count of companies that beat the index is too high. The further back, the larger the gap. The SPY against RSP comparison in Question 2 has no such problem: both funds held the index of their day.</li>
+      <li>Exact start-of-year weights. They are estimated (see below), and share counts change during the year, so the parts of Question 4 do not add up exactly to SPY&rsquo;s price change. The gap is shown. Question 4 uses price change without dividends; Questions 2 and 3 use total return with dividends.</li></ul></div>
+    <div class="card note"><h3>How the numbers are made</h3><ul>
+      <li>Weights are SPY&rsquo;s, from State Street&rsquo;s daily holdings file. SPY holds the index&rsquo;s companies in the index&rsquo;s proportions. Cash in the fund is left out and the rest is scaled to 100%. Companies with two kinds of shares in the index count once: Alphabet (GOOGL and GOOG), Fox (FOXA and FOX) and News Corp (NWSA and NWS).</li>
+      <li>Returns are total returns: price change plus dividends, from Yahoo&rsquo;s dividend-adjusted closing prices. A year runs from the last close of the year before to the last close of the year, the same days for every company and for SPY. A company counts in a year only if it traded on both end days and on nearly every day between.</li>
+      <li id="m-w0"></li>
+      <li>The typical company is the median: half the companies did better, half did worse.</li></ul></div>
+    <div class="card note"><h3>Sources</h3><ul>
+      <li><a href="https://www.ssga.com/us/en/intermediary/etfs/state-street-spdr-sp-500-etf-trust-spy" target="_blank" rel="noopener">State Street: SPY fund page and daily holdings</a>.</li>
+      <li>Invesco S&amp;P 500 Equal Weight ETF: <a href="https://finance.yahoo.com/quote/RSP/" target="_blank" rel="noopener">RSP on Yahoo Finance</a>.</li>
+      <li>Yahoo Finance: daily prices and dividends for SPY, RSP and each company. The same feed the rest of Market Moods reads.</li>
+      <li>The page refreshes itself after each trading day.</li></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="after-earnings.html">What happens after earnings &rsaquo;</a><a class="btn" href="smart-money.html">See who owns the market &rsaquo;</a></div></div></div>
+</main>
+<footer>Educational analysis, not investment advice. Past patterns in prices do not promise future ones. Independent research by Market Moods.</footer>
+<script>
+/* Shared by the research tools (around-the-clock, who-trades): small DOM helpers, one tooltip, one line chart.
+   Text from data goes in with textContent only. Styles for .sm-chart and .sm-tip live in smart-money/page.css. */
+var MM = (function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg", MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), i, k, c;
+    for (k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else if (k === "cls") e.className = attrs[k]; else if (k === "style") e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (i = 2; i < arguments.length; i++) { c = arguments[i]; if (c == null) continue; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return e;
+  }
+  function s(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function day(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayShort(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]); }
+  function month(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function num(v, dec) { return Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function signed(v, dec) { dec = dec == null ? 1 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + num(r, dec) + "%"; }
+  function pct(v, dec) { return num(v, dec == null ? 1 : dec) + "%"; }
+
+  var tip = h("div", { cls: "sm-tip", role: "status" }); document.body.appendChild(tip);
+  function showTip(node, x, y) {
+    tip.textContent = ""; tip.appendChild(node); tip.classList.add("on");
+    var w = tip.offsetWidth, ht = tip.offsetHeight, L = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)), T = y - ht - 14; if (T < 8) T = y + 18;
+    tip.style.left = L + "px"; tip.style.top = T + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  function tipOn(el, make) {
+    el.addEventListener("pointermove", function (e) { showTip(make(), e.clientX, e.clientY); });
+    el.addEventListener("pointerleave", hideTip);
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); showTip(make(), r.left + r.width / 2, r.top); });
+    el.addEventListener("blur", hideTip);
+  }
+  function tipBox(title) { var d = h("div"); d.appendChild(h("div", { cls: "t", text: title })); for (var i = 1; i < arguments.length; i++) if (arguments[i] != null) d.appendChild(h("div", { text: arguments[i] })); return d; }
+  function tipRows(title, rows) {   // rows: [[css colour, label, value text]]
+    var d = h("div"); d.appendChild(h("div", { cls: "t", text: title }));
+    rows.forEach(function (r) { d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + r[0] }), r[1], h("b", { text: r[2] }))); });
+    return d;
+  }
+
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, raw = span / (want || 5), mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), step = mag, out = [], v;
+    [1, 2, 2.5, 5, 10].some(function (m) { step = m * mag; return span / step <= (want || 5) + 1; });
+    for (v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* line(box, o): o.series = [{name, color, v:[numbers]}], o.x = labels (one per point), o.fmt(v) for axis and tooltip,
+     o.xTick(label, i) -> text or null, o.tipTitle(label, i), o.aria, o.log (values are multiples, drawn on a ratio scale),
+     o.zero (draw a baseline at this value), o.pad (include this value in the range). Redraws when the box changes width. */
+  function line(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var T, f = o.log ? Math.log : function (v) { return v; };
+      if (o.log) { T = [0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter(function (t) { return t >= lo * 0.999 && t <= hi * 1.001; }); if (T.length < 2) T = [lo, hi]; lo = Math.min(lo, T[0]); hi = Math.max(hi, T[T.length - 1]) * 1.04; }
+      else { T = ticks(lo, hi, small ? 4 : 6); var st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; }
+      var X = function (i) { return mL + pw * i / (n - 1); }, Y = function (v) { return mT + ph * (f(hi) - f(v)) / (f(hi) - f(lo)); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = o.fmt(v, true); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < 44) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": i === 0 ? "start" : "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      var ends = o.series.map(function (q) { return { q: q, y: Y(q.v[n - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+      for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 17) ends[k].y = ends[k - 1].y + 17;
+      o.series.forEach(function (q) {
+        var d = q.v.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); }).join("");
+        svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + q.color }));
+        svg.appendChild(s("circle", { cx: X(n - 1), cy: Y(q.v[n - 1]), r: 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (!small) ends.forEach(function (e) { var t = s("text", { x: mL + pw + 12, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[n - 1]); svg.appendChild(t); });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), i = Math.round((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (n - 1)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        showTip(tipRows(o.tipTitle(o.x[i], i), o.series.map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; })), e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._mmObs) { var lastW = box.clientWidth; box._mmObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._mmDraw(); } }); box._mmObs.observe(box); }
+    box._mmDraw = draw;
+  }
+
+  function key(el, items) { el.textContent = ""; items.forEach(function (q) { el.appendChild(h("li", null, h("i", { cls: q[2] ? "ln" : "", style: "background:" + q[0] }), q[1])); }); }
+  function load(url, fns, after) {
+    fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
+      $("load").hidden = true; $("live").hidden = false;   // charts need their real width, known only once the page is shown
+      fns.forEach(function (fn) { fn(D); }); if (after) after(D);
+    }).catch(function (e) { var L = $("load"); L.textContent = "The numbers could not be loaded just now. Please reload the page in a minute."; if (window.console) console.error(e); });
+  }
+  return { $: $, h: h, s: s, day: day, dayShort: dayShort, month: month, num: num, signed: signed, pct: pct, showTip: showTip, hideTip: hideTip, tipOn: tipOn, tipBox: tipBox, tipRows: tipRows, ticks: ticks, line: line, key: key, load: load };
+})();
+
+/* narrow-market page: reads ../data/narrow-market.json and draws everything. Uses MM from tools-shared/kit.js. */
+(function () {
+  "use strict";
+  var $ = MM.$, h = MM.h, s = MM.s;
+  var SIZE = "var(--nm-size)", EQ = "var(--nm-eq)", TOP = "var(--nm-top)", UP = "var(--nm-up)", DN = "var(--nm-dn)", REST = "var(--c-rest)";
+  function pts(v, dec) { dec = dec == null ? 2 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + MM.num(r, dec) + (Math.abs(r) === 1 ? " point" : " points"); }
+  function w(v) { return MM.pct(v, v < 1 ? 2 : 1); }
+  function yearOf(d) { return d.slice(0, 4); }
+  function redraw(box, draw) { draw(); if (window.ResizeObserver) { var lastW = box.clientWidth; new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; draw(); } }).observe(box); } }
+  function curYear(D) { var Y = D.years, c = Y[Y.length - 1]; return c[0] === +yearOf(D.ytd.to) ? c : null; }
+
+  function glance(D) {
+    var N = D.now, Y = D.ytd, c = curYear(D);
+    $("g-top").textContent = MM.pct(N.top10, 1);
+    $("g-top-say").textContent = "of the money in an S&P 500 index fund sits in its ten largest companies. The other " + (N.n - 10) + " companies share the rest. Counted equally, ten companies would be " + MM.pct(1000 / N.n, 0) + ".";
+    $("g-eq-lab").textContent = yearOf(Y.to) + " so far, counted by size";
+    $("g-eq").textContent = MM.signed(Y.spy, 1);
+    $("g-eq-say").textContent = "Total return of SPY since the last close of " + (+yearOf(Y.to) - 1) + ". The same companies counted equally (RSP): " + MM.signed(Y.rsp, 1) + ".";
+    var so = c ? " so far" : "";
+    if (!c) c = D.years[D.years.length - 1];
+    if (c) {
+      $("g-beat-lab").textContent = "Beat the index in " + c[0] + so;
+      $("g-beat").textContent = c[2] + " of " + c[1];
+      $("g-beat-say").textContent = "of today’s companies had a higher total return than SPY’s " + MM.signed(c[3], 1) + ". The typical company: " + MM.signed(c[4], 1) + ". Today’s members only: companies removed from the index are missing, so this runs high.";
+    }
+    var st = $("stamp"); st.textContent = "";
+    [["Weights as of ", MM.day(N.asOf)], ["Prices through ", MM.day(Y.to)], ["Fund record from ", MM.day(D.funds.from)]].forEach(function (p) { st.appendChild(h("li", null, p[0], h("b", { text: p[1] }))); });
+  }
+
+  /* ---- Q1 ---- */
+  function top(D) {
+    var N = D.now, T = N.top, max = T[0][2], rows = $("top-rows"), tb = $("top-tbl");
+    $("top-cap").textContent = "Share of SPY’s money in each company, from State Street’s holdings file for " + MM.day(N.asOf) + ". The bar on top is the whole index: the ten largest, then the other " + (N.n - 10) + ".";
+    var sp = $("top-split"); sp.textContent = "";
+    sp.appendChild(h("span", { style: "flex:" + N.top10 + ";background:" + TOP }));
+    sp.appendChild(h("span", { style: "flex:" + (100 - N.top10) + ";background:" + REST }));
+    MM.key($("top-key"), [[TOP, "Ten largest companies: " + MM.pct(N.top10, 1)], [REST, "The other " + (N.n - 10) + ": " + MM.pct(100 - N.top10, 1)]]);
+    rows.textContent = ""; tb.textContent = "";
+    T.forEach(function (t, i) {
+      var tick = t[0] + (t[3] ? " and " + t[3] : ""), li = h("li", { tabindex: 0 }), bar = h("span", { cls: "nm-bar" });
+      bar.appendChild(h("i", { style: "left:0;width:" + (100 * t[2] / max).toFixed(1) + "%;background:" + TOP }));
+      li.appendChild(h("span", { cls: "rk", text: String(i + 1) })); li.appendChild(h("span", { cls: "nmn" }, t[1], h("em", { text: tick })));
+      li.appendChild(bar); li.appendChild(h("b", { text: MM.pct(t[2], 1) }));
+      MM.tipOn(li, function () { return MM.tipBox(t[1], (t[3] ? "Two share classes, " + tick + ", added together. " : "") + "Weight in SPY: " + MM.pct(t[2], 2) + ".", "Of every $100 in the fund, about $" + t[2].toFixed(2) + " is in this company."); });
+      rows.appendChild(li);
+      tb.appendChild(h("tr", null, h("td", { text: t[1] }), h("td", { text: tick }), h("td", { cls: "n", text: MM.pct(t[2], 2) })));
+    });
+    tb.appendChild(h("tr", null, h("td", { text: "The ten together" }), h("td", { text: "" }), h("td", { cls: "n", text: MM.pct(N.top10, 2) })));
+    $("top-read").textContent = "The largest company, " + T[0][1] + ", is " + MM.pct(N.top1, 1) + " of the index by itself. It takes the " + N.half + " largest companies to reach half the index; the other " + (N.n - N.half) + " make up the other half. The typical (median) company is " + MM.pct(N.median, 2) + " of the index. If all " + N.n + " were counted equally, each would be " + MM.pct(N.even, 2) + ".";
+    var R = D.record, rt = $("rec-tbl"); rt.textContent = "";
+    R.slice().reverse().slice(0, 30).forEach(function (r) { rt.appendChild(h("tr", null, h("td", { text: MM.day(r[0]) }), h("td", { cls: "n", "data-l": "Ten largest", text: MM.pct(r[1], 2) }), h("td", { cls: "n", "data-l": "Largest one", text: MM.pct(r[2], 2) }), h("td", { cls: "n", "data-l": "Companies", text: String(r[3]) }))); });
+    var first = R[0], last = R[R.length - 1];
+    $("rec-read").textContent = R.length < 2 ? "The record has one day so far, " + MM.day(first[0]) + ". It gains a row each trading day." :
+      "Since " + MM.day(first[0]) + " (" + R.length + " days on record) the ten largest went from " + MM.pct(first[1], 1) + " to " + MM.pct(last[1], 1) + " of the index." + (R.length > 30 ? " The table shows the latest 30 days." : "");
+  }
+
+  /* ---- Q2 ---- */
+  function equal(D) {
+    var F = D.funds, M = F.months, x = [F.from.slice(0, 7)].concat(M.map(function (m) { return m[0]; }));
+    var ser = [{ name: "Counted by size (SPY)", color: SIZE, v: [1] }, { name: "Counted equally (RSP)", color: EQ, v: [1] }];
+    M.forEach(function (m) { ser[0].v.push(m[1]); ser[1].v.push(m[2]); });
+    var money = function (v) { return "$" + MM.num(100 * v, 0); };
+    $("eq-cap").textContent = "From " + MM.day(F.from) + ", RSP’s first day of trading, to " + MM.day(F.to) + ". Dividends are counted. The scale is in equal steps of growth, so the same slope means the same rate of gain anywhere on the chart.";
+    MM.line($("eq-chart"), { x: x, series: ser, log: true, fmt: money, mR: 170, zero: 1,
+      xTick: function (lab, i) { return i > 0 && lab.slice(5) === "01" && (+lab.slice(0, 4)) % 4 === 0 ? lab.slice(0, 4) : null; },
+      tipTitle: function (lab, i) { return i ? "End of " + MM.month(lab + "-01") : "Start, " + MM.day(F.from); }, aria: "Growth of 100 dollars in SPY, counted by size, and RSP, counted equally, since 2003. The table below the next chart has the numbers by year." });
+    MM.key($("eq-key"), [[SIZE, "Counted by size (SPY)", 1], [EQ, "Counted equally (RSP)", 1]]);
+    var a = M[M.length - 1], yrs = (new Date(F.to) - new Date(F.from)) / (365.25 * 864e5), ann = function (g) { return 100 * (Math.pow(g, 1 / yrs) - 1); };
+    /* who is ahead in the running total: within 2% of each other counts as level */
+    function side(m) { var r = m[1] / m[2] - 1; return r > 0.02 ? 1 : r < -0.02 ? -1 : 0; }
+    var lead = side(a), k; for (k = M.length - 1; k >= 0 && side(M[k]) === lead; k--);
+    var gap = 100 * Math.abs(a[1] / a[2] - 1), since = k >= 0 ? MM.month(M[k + 1][0] + "-01") : MM.month(F.from);
+    $("eq-read").textContent = "$100 counted by size grew to " + money(a[1]) + " (" + MM.signed(ann(a[1]), 1) + " a year); counted equally it grew to " + money(a[2]) + " (" + MM.signed(ann(a[2]), 1) + " a year). " + (lead === 0 ? "The two are about level now (within 2% of each other; the gap is " + MM.pct(gap, 1) + ")." : (lead > 0 ? "Counted by size" : "Counted equally") + " has been more than 2% ahead since " + since + "; the gap is now " + MM.pct(gap, 1) + ".");
+    var Yr = F.years, box = $("yr-chart");
+    MM.key($("yr-key"), [[SIZE, "Counted by size (SPY)"], [EQ, "Counted equally (RSP)"]]);
+    redraw(box, function () {
+      var wd = Math.max(300, box.clientWidth), ht = wd < 560 ? 230 : 270, mL = 44, mR = 6, mT = 10, mB = 24, pw = wd - mL - mR, ph = ht - mT - mB, lo = 0, hi = 0;
+      Yr.forEach(function (y) { lo = Math.min(lo, y[1], y[2]); hi = Math.max(hi, y[1], y[2]); });
+      var T = MM.ticks(lo, hi, 5), st = T[1] - T[0]; if (T[0] > lo) T.unshift(T[0] - st); if (T[T.length - 1] < hi) T.push(T[T.length - 1] + st); lo = T[0]; hi = T[T.length - 1];
+      var Y = function (v) { return mT + ph * (hi - v) / (hi - lo); }, bw = pw / Yr.length;
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + wd + " " + ht, width: wd, height: ht, role: "img", "aria-label": "Total return of SPY and RSP in each calendar year. The table below has the numbers." }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === 0 ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = MM.signed(v, 0); svg.appendChild(t); });
+      Yr.forEach(function (y, k) {
+        var x0 = mL + bw * k, cw = Math.max(2, bw * 0.34);
+        [[y[1], SIZE, bw * 0.12], [y[2], EQ, bw * 0.12 + cw + 1]].forEach(function (p) { svg.appendChild(s("rect", { x: (x0 + p[2]).toFixed(1), width: cw.toFixed(1), y: Y(Math.max(0, p[0])).toFixed(1), height: Math.max(0.8, Math.abs(Y(p[0]) - Y(0))).toFixed(1), style: "fill:" + p[1], rx: 1 })); });
+        var so = k === Yr.length - 1 && +yearOf(F.to) === y[0] ? " so far" : "";
+        var hit = s("rect", { x: x0, width: bw, y: mT, height: ph, fill: "transparent", tabindex: 0, role: "img", "aria-label": y[0] + so + ": by size " + MM.signed(y[1], 1) + ", equally " + MM.signed(y[2], 1) });
+        MM.tipOn(hit, function () { return MM.tipRows(y[0] + so, [[SIZE, "Counted by size", MM.signed(y[1], 1)], [EQ, "Counted equally", MM.signed(y[2], 1)]]); });
+        svg.appendChild(hit);
+        if (y[0] % (wd < 560 ? 4 : 2) === 0) { var t = s("text", { x: x0 + bw / 2, y: ht - 6, "text-anchor": "middle" }); t.textContent = y[0]; svg.appendChild(t); }
+      });
+    });
+    var full = Yr.filter(function (y) { return y[0] < +yearOf(F.to); }), sizeWon = full.filter(function (y) { return y[1] > y[2]; }), streak = 0;
+    for (var i = full.length - 1; i >= 0 && (full[i][1] > full[i][2]) === (full[full.length - 1][1] > full[full.length - 1][2]); i--) streak++;
+    var lastWon = full.length && full[full.length - 1][1] > full[full.length - 1][2];
+    $("yr-read").textContent = !full.length ? "" : "Counted by size did better in " + sizeWon.length + " of " + full.length + " full years, and counted equally in " + (full.length - sizeWon.length) + ". " + (lastWon ? "Counted by size" : "Counted equally") + " has done better in each of the last " + streak + (streak === 1 ? " full year." : " full years.");
+    var tb = $("yr-tbl"); tb.textContent = "";
+    Yr.slice().reverse().forEach(function (y, k) { tb.appendChild(h("tr", null, h("td", { text: y[0] + (k === 0 && +yearOf(F.to) === y[0] ? " so far" : "") }), h("td", { cls: "n", "data-l": "By size (SPY)", text: MM.signed(y[1], 1) }), h("td", { cls: "n", "data-l": "Equally (RSP)", text: MM.signed(y[2], 1) }), h("td", { cls: "n", "data-l": "Difference", text: pts(y[1] - y[2], 1).replace(" points", " pts").replace(" point", " pt") }))); });
+  }
+
+  /* ---- Q3 ---- */
+  function beat(D) {
+    var Y = D.years, rows = $("beat-rows"), tb = $("beat-tbl"), now = +yearOf(D.ytd.to);
+    $("beat-cap").textContent = "Today’s S&P 500 members that traded through the whole calendar year, each counted once. Total returns, from the last close of the year before to the last close of the year. The upright mark is half the companies. Today’s members only: companies removed from the index are missing, so these shares run high.";
+    rows.textContent = ""; tb.textContent = "";
+    Y.slice().reverse().forEach(function (y) {
+      var share = 100 * y[2] / y[1], so = y[0] === now ? " so far" : "", li = h("li", { tabindex: 0 }), bar = h("span", { cls: "nm-bar" });
+      bar.appendChild(h("i", { style: "left:0;width:" + share.toFixed(1) + "%;background:var(--nm-beat)" }));
+      bar.appendChild(h("span", { cls: "mid", style: "left:calc(50% - 1px)" }));
+      li.appendChild(h("span", { cls: "nmn", text: y[0] + so })); li.appendChild(h("span", { cls: "ct", text: y[2] + " of " + y[1] })); li.appendChild(bar); li.appendChild(h("b", { text: MM.pct(share, 0) }));
+      MM.tipOn(li, function () { return MM.tipBox(y[0] + so, y[2] + " of " + y[1] + " companies had a higher total return than SPY.", "SPY: " + MM.signed(y[3], 1) + ". The typical company: " + MM.signed(y[4], 1) + ".", "Counted equally (RSP): " + MM.signed(rspFor(D, y[0]), 1) + "."); });
+      rows.appendChild(li);
+      tb.appendChild(h("tr", null, h("td", { text: y[0] + so }), h("td", { cls: "n", "data-l": "Companies", text: String(y[1]) }), h("td", { cls: "n", "data-l": "Beat SPY", text: y[2] + " (" + MM.pct(share, 0) + ")" }), h("td", { cls: "n", "data-l": "SPY", text: MM.signed(y[3], 1) }), h("td", { cls: "n", "data-l": "Typical company", text: MM.signed(y[4], 1) })));
+    });
+    var full = Y.filter(function (y) { return y[0] !== now; }), under = full.filter(function (y) { return y[2] * 2 < y[1]; }), recent = full.slice(-5), ru = recent.filter(function (y) { return y[2] * 2 < y[1]; }).length;
+    $("beat-read").textContent = !full.length ? "" : "In " + under.length + " of " + full.length + " full years, fewer than half of these companies beat the index. In the last " + recent.length + " full years (" + recent[0][0] + " to " + recent[recent.length - 1][0] + "), that happened " + ru + (ru === 1 ? " time." : " times.") + (under.length ? " In those " + under.length + " years, counted by size (SPY) did better than counted equally (RSP) in " + under.filter(function (y) { return y[3] > rspFor(D, y[0]); }).length + "." : "");
+    $("beat-warn").textContent = "A caution on the older years: only today’s members are counted. Companies that did badly were often removed from the index along the way, so they are missing here, and the share that beat the index is likely too high for those years. The number of companies falls as you go back (" + Y[0][1] + " in " + Y[0][0] + ") because some of today’s members were not yet listed. The SPY and RSP comparison above has no such gap.";
+  }
+  function rspFor(D, y) { var r = D.funds.years.filter(function (f) { return f[0] === y; })[0]; return r ? r[2] : 0; }
+
+  /* ---- Q4 ---- */
+  function made(D) {
+    var Y = D.ytd, co = Y.co, yr = yearOf(Y.to), top10 = {}, i;
+    Y.top10.forEach(function (t) { top10[t] = 1; });
+    var restC = Y.sum - Y.top10c;
+    $("made-cap").textContent = "Measured on price change alone, with dividends left out on both sides, because the S&P 500’s own number leaves dividends out. SPY’s price change from the last close of " + (+yr - 1) + " to " + MM.day(Y.to) + ": " + MM.signed(Y.spyPrice, 2) + ". (With dividends, its total return is " + MM.signed(Y.spy, 2) + ", the figure used in Question 2.) The ten largest are today’s ten largest, with their estimated share at the start of the year.";
+    var rough = Math.abs(Y.remainder) > 0.15 * Math.abs(Y.spyPrice);
+    var S = $("made-sums"); S.textContent = "";
+    [[TOP, pts(Y.top10c), "from today’s ten largest companies, about " + MM.pct(Y.top10w0, 0) + " of the index when the year began"],
+     [REST, pts(restC), "from the other " + (Y.n - 10) + " companies that traded all year, about " + MM.pct(100 - Y.top10w0, 0) + " of the index"],
+     ["transparent;border:1px dashed var(--ink-3)", pts(Y.remainder), "not explained by the companies: share counts changed (buybacks and new shares), companies joined or left the index, SPY charges a small fee, and the start weights are estimates" + (rough ? ". This gap is more than 15% of the move, so treat the split as a rough estimate." : ".")]].forEach(function (p) {
+      S.appendChild(h("li", null, h("b", { text: p[1] }), h("i", { style: "background:" + p[0] }), p[2]));
+    });
+    var shareTop = 100 * Y.top10c / Y.sum;
+    $("made-read").textContent = "Of the " + pts(Y.sum, 1) + " that the companies explain, " + (Y.sum > 0 && Y.top10c > Y.sum ? "the ten largest added " + pts(Y.top10c, 1) + ", more than the whole of it. " : Y.sum > 0 && Y.top10c > 0 ? MM.pct(shareTop, 0) + " came from the ten largest. " : "the ten largest made " + pts(Y.top10c, 1) + ". ") + "Without the ten largest, the other companies counted by size changed in price by " + MM.signed(Y.rest, 1) + " this year (their own average, counted by size). For comparison, RSP, the equal-weight fund: " + MM.signed(Y.rsp, 1) + " (total return).";
+    var ups = co.slice(0, 10), dns = co.slice(-10).reverse(), mx = Math.max(Math.abs(ups[0][5]), Math.abs(dns[0][5]));
+    function list(el, arr, col) {
+      el.textContent = "";
+      arr.forEach(function (c, k) {
+        var li = h("li", { tabindex: 0 }), bar = h("span", { cls: "nm-bar" }), big = top10[c[0]];
+        bar.appendChild(h("i", { style: "left:0;width:" + Math.max(0.8, 100 * Math.abs(c[5]) / mx).toFixed(1) + "%;background:" + col }));
+        li.appendChild(h("span", { cls: "rk", text: String(k + 1) })); li.appendChild(h("span", { cls: "nmn" }, c[1], h("em", { text: c[0] + (big ? ", one of the ten largest" : "") })));
+        li.appendChild(bar); li.appendChild(h("b", { text: (c[5] > 0 ? "+" : c[5] < 0 ? "−" : "") + MM.num(c[5], 2) }));
+        MM.tipOn(li, function () { return MM.tipBox(c[1] + " (" + c[0] + ")", "Weight at the start of " + yr + " (estimated): " + w(c[3]) + ". Today: " + w(c[2]) + ".", "Price change this year: " + MM.signed(c[4], 1) + ".", "Part of the index’s move: " + pts(c[5]) + "."); });
+        el.appendChild(li);
+      });
+    }
+    list($("made-up"), ups, UP); list($("made-dn"), dns, DN);
+    /* every company, with search */
+    var tb = $("all-tbl"), inp = $("find"), say = $("find-say");
+    function row(c) { return h("tr", null, h("td", { text: c[1] + " (" + c[0] + ")" }), h("td", { cls: "n", "data-l": "Start weight", text: w(c[3]) }), h("td", { cls: "n", "data-l": "Price change", text: MM.signed(c[4], 1) }), h("td", { cls: "n", "data-l": "Points", text: (c[5] > 0 ? "+" : c[5] < 0 ? "−" : "") + MM.num(c[5], 3) })); }
+    function show() {
+      var q = inp.value.trim().toLowerCase(), out;
+      var more = false;
+      if (!q) out = co.slice(0, 25);
+      else {
+        var a = [], b = [], d = [];
+        var x = [];
+        co.forEach(function (c) { var t = c[0].toLowerCase(), n = c[1].toLowerCase(), t2 = t.replace("-", "."); if (t === q || t2 === q) x.push(c); else if (t.indexOf(q) === 0 || t2.indexOf(q) === 0) a.push(c); else if (n.indexOf(q) === 0) b.push(c); else if (n.indexOf(q) >= 0) d.push(c); });
+        out = x.concat(a, b, d); more = out.length > 25; out = out.slice(0, 25);
+      }
+      tb.textContent = ""; out.forEach(function (c) { tb.appendChild(row(c)); });
+      say.textContent = !q ? "Showing the 25 that added the most, of " + co.length + "." : out.length ? "Showing " + out.length + (more ? " (the first 25)" : "") + " for “" + inp.value.trim() + "”." : "No company matches “" + inp.value.trim() + "”. Try a ticker such as MSFT, or part of a name.";
+    }
+    inp.addEventListener("input", show); show();
+      }
+
+  function method(D) {
+    var Y = D.ytd;
+    $("m-w0").textContent = "A company’s weight at the start of the year is estimated from today’s weight: its share grows or shrinks with its own price change compared with everyone else’s. So today’s weight is divided by the company’s price change since the year began, and the results are scaled to 100%. Share buybacks and new shares are not seen this way. " + (Y.missing.length ? Y.missing.length + " of today’s companies (" + MM.pct(Y.missingW, 1) + " of the index today) did not trade for the whole year, so they have no start weight: " + Y.missing.join(", ") + "." : "");
+  }
+
+  function bdays(a, b) { var n = 0, d = new Date(a + "T12:00:00Z"), e = new Date(b + "T12:00:00Z"); while (d < e) { d.setUTCDate(d.getUTCDate() + 1); var w = d.getUTCDay(); if (w && w < 6) n++; } return n; }
+  function stamps(D) {
+    var ref = D.funds.to, Yl = D.years[D.years.length - 1];
+    [["beat-stamp", Yl[7]], ["made-stamp", D.ytd.to]].forEach(function (p) {
+      var el = $(p[0]), late = bdays(p[1], ref);
+      el.textContent = "Company prices through " + MM.day(p[1]) + "." + (late > 3 ? " These numbers are " + late + " trading days behind the fund prices (" + MM.day(ref) + ") because the latest company prices could not be read. They will catch up on the next good run." : "");
+      if (late > 3) el.classList.add("nm-late");
+    });
+  }
+
+  MM.load("../data/narrow-market.json", [glance, top, equal, beat, made, method, stamps]);
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+  /* narrow-market page. Tokens from buffett/styles.css, shared layout classes from smart-money/page.css.
+     One colour, one meaning: blue = the index counted by size (SPY), amber = counted equally (RSP),
+     purple = the ten largest companies, green = added to the index's move, red-pink = took away from it. */
+    :root { --nm-beat: #4cc3e0; } :root[data-theme="light"] { --nm-beat: #157f9c; }
+  .nm-late { color: var(--nm-eq) !important; font-weight: 600; }
+  :root { --nm-size: var(--c-small); --nm-eq: var(--c-pens); --nm-top: var(--c-foreign); --nm-up: var(--c-funds); --nm-dn: var(--c-hedge); }
+  .nm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .nm-rows li { display: grid; grid-template-columns: 1.6rem minmax(0, 14rem) minmax(0, 1fr) 4.2rem; gap: 12px; align-items: center; padding: 8px 6px; border-top: 1px solid var(--line); border-radius: 8px; }
+  .nm-rows li:first-child { border-top: 0; }
+  .nm-rows li:hover { background: var(--track); } .nm-rows li:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .nm-rows .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .nm-rows .nmn { font-size: 14.5px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere; }
+  .nm-rows .nmn em { display: block; font-style: normal; font-weight: 400; font-size: 12px; color: var(--ink-3); }
+  .nm-rows b { font: 600 14px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; text-align: right; }
+  .nm-bar { position: relative; display: block; height: 14px; border-radius: 4px; background: var(--track); }
+  .nm-bar i { position: absolute; top: 0; bottom: 0; display: block; border-radius: 4px; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .nm-bar .mid { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); border-radius: 1px; }
+  .nm-rows li.rest .nmn { color: var(--ink-2); }
+  @media (max-width: 640px) {
+    .nm-rows li { grid-template-columns: 1.4rem minmax(0, 1fr) 4rem; row-gap: 6px; }
+    .nm-rows .nm-bar { grid-column: 2 / 4; grid-row: 2; }
+    .nm-rows b { grid-column: 3; grid-row: 1; }
+  }
+  .nm-yr li { grid-template-columns: 6.4rem 6.2rem minmax(0, 1fr) 3.6rem; }
+  .nm-yr .ct { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  @media (max-width: 640px) { .nm-yr li { grid-template-columns: minmax(0, 1fr) 5.8rem 3.4rem; } .nm-yr .nm-bar { grid-column: 1 / 4; grid-row: 2; } .nm-yr .ct { grid-column: 2; grid-row: 1; } .nm-yr b { grid-column: 3; grid-row: 1; } }
+  .nm-head { display: grid; grid-template-columns: 6.4rem 6.2rem minmax(0, 1fr) 3.6rem; gap: 12px; padding: 0 6px; margin-top: 18px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .nm-head span:nth-child(2), .nm-head span:nth-child(4) { text-align: right; }
+  .nm-head + .nm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .nm-head { display: none; } }
+  .nm-split { margin-top: 18px; display: flex; height: 34px; border-radius: 6px; overflow: hidden; gap: 2px; }
+  .nm-split span { display: block; height: 100%; min-width: 2px; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .nm-sums { margin: 16px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 12px 20px; }
+  .nm-sums li { padding-top: 10px; border-top: 1px solid var(--line); font-size: 13.5px; line-height: 1.45; color: var(--ink-2); }
+  .nm-sums b { display: block; font: 600 26px/1.1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; margin-bottom: 4px; }
+  .nm-sums i { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+  .nm-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .nm-two { grid-template-columns: 1fr; } }
+  .nm-find { margin-top: 14px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .nm-find input { font: 15px/1.2 var(--sans); padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: transparent; color: var(--ink); width: min(100%, 320px); }
+  .nm-find input:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .nm-find p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .nm-tbl td:first-child { overflow-wrap: anywhere; }
+  @media (max-width: 560px) {
+    .nm-stack thead { display: none; }
+    .nm-stack tr { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+    .nm-stack td { border: 0 !important; padding: 0 !important; text-align: left !important; }
+    .nm-stack td:first-child { grid-column: 1 / 4; font-weight: 600; }
+    .nm-stack td[data-l]::before { content: attr(data-l); display: block; font-size: 11px; color: var(--ink-3); }
+  }
+  @media (prefers-reduced-motion: reduce) { .nm-bar i, .nm-split span { animation: none; } }
