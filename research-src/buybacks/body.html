@@ -1,0 +1,113 @@
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>Companies Buying Their Own Shares</h1>
+  <p class="deck">When a company buys its own shares on the market (a &ldquo;buyback&rdquo;), fewer shares are left, so each one that remains owns a slightly bigger piece of the company. Here is what S&amp;P 500 companies have actually spent on buybacks, how far their share counts have really fallen, and what their own insiders traded in the same months. Built from the companies&rsquo; filings with the SEC.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
+</div></section>
+
+<div id="live" hidden>
+<div class="wrap">
+  <div class="sm-glance">
+    <a class="card sm-tile lead" href="#history" style="text-decoration:none"><span class="sm-lab">Spent on their own shares</span><span class="sm-num" id="g-tot"></span><p class="say" id="g-tot-say"></p><p class="delta" id="g-tot-delta"></p><span class="go">See ten years &rsaquo;</span></a>
+    <a class="card sm-tile" href="#most" style="text-decoration:none"><span class="sm-lab">Spent the most</span><span class="sm-num" id="g-top"></span><p class="say" id="g-top-say"></p><span class="go">See every company &rsaquo;</span></a>
+    <a class="card sm-tile" href="#shrink" style="text-decoration:none"><span class="sm-lab">Fewer shares than five years ago</span><span class="sm-num" id="g-sh"></span><p class="say" id="g-sh-say"></p><span class="go">See whose count fell &rsaquo;</span></a>
+  </div>
+</div>
+
+<section class="sm-sec" id="most" aria-labelledby="h-most"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-most">Which companies spent the most on their own shares in the last year?</h2>
+  <p class="lede">The money each company paid for its own shares over its own latest four quarters, from the cash-flow statement in its filings. This is money actually spent, not a buyback the company has announced it may do. The second view divides it by the company&rsquo;s current market value (share price times all its shares), so a smaller company that bought a lot for its size can rank high.</p>
+  <div class="card sm-panel sm-board bb-board"><h3>Buybacks, last four quarters</h3><p class="cap" id="board-cap"></p>
+    <div class="bb-tabs" id="board-tabs" role="group" aria-label="Measure"></div>
+    <ol class="sm-rows" id="board"></ol>
+    <button class="btn sm-all" type="button" id="board-all"></button>
+    <p class="cap" id="board-read" style="margin-top:14px"></p>
+    <p class="cap" id="board-zero" style="margin-top:8px"></p>
+    <details class="sm-d"><summary id="board-miss-sum"></summary><p class="cap bb-note" id="board-miss" style="margin-top:2px"></p></details></div>
+</div></section>
+
+<section class="sm-sec" id="history" aria-labelledby="h-history"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-history">How have buybacks across the S&amp;P 500 moved over ten years?</h2>
+  <p class="lede">Every quarter since 2015, the money a fixed set of S&amp;P 500 companies spent on their own shares, next to what they paid out as dividends (cash paid to shareholders). The set is the same in every quarter, so companies joining or leaving the index do not move the line.</p>
+  <div class="card sm-panel"><h3>Buybacks and dividends per quarter, in billions of dollars</h3><p class="cap" id="hist-cap"></p>
+    <ul class="sm-key" id="hist-key"></ul>
+    <div class="sm-chart" id="hist"></div>
+    <p class="cap" id="hist-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See every quarter as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="hist-tbl"></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="shrink" aria-labelledby="h-shrink"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-shrink">Whose share count has really shrunk?</h2>
+  <p class="lede">Buying shares back is only half the story. Many companies also pay their staff partly in new shares (&ldquo;stock pay&rdquo;), which adds shares back. So the share count often falls less than the buybacks suggest. Here is the change in each company&rsquo;s count of shares over five years, from its own filings.</p>
+  <div class="card sm-panel"><h3>Change in the number of shares, five years</h3><p class="cap" id="sh-cap"></p>
+    <div class="bb-tabs" id="sh-tabs" role="group" aria-label="Order"></div>
+    <ul class="bb-mv" id="sh-list"></ul>
+    <p class="cap" id="sh-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See every company as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="sh-tbl"></table></div></details></div>
+  <div class="card sm-panel"><h3>Heavy buyers whose share count barely fell</h3><p class="cap" id="flat-cap"></p>
+    <ul class="bb-mv" id="flat"></ul>
+    <p class="cap bb-note" id="flat-m" style="margin-top:12px"></p>
+    <p class="cap" id="flat-read" style="margin-top:8px"></p></div>
+</div></section>
+
+<section class="sm-sec" id="insiders" aria-labelledby="h-ins"><div class="wrap">
+  <p class="q">Question 4</p>
+  <h2 id="h-ins">What did insiders trade while their company was buying?</h2>
+  <p class="lede">Insiders are a company&rsquo;s officers, directors and largest owners. They must report each trade in its shares to the SEC within two business days. This site&rsquo;s <a href="insiders.html">insiders tool</a> collects those reports. Here, for each company, we set its most recent fully reported quarter of buybacks next to the open-market sales and purchases its insiders made in the same quarter.</p>
+  <div class="card sm-panel"><h3>Buybacks and insider trades, same quarter</h3><p class="cap" id="ins-cap"></p>
+    <ul class="bb-facts" id="ins-facts"></ul>
+    <p class="cap" id="ins-read" style="margin-top:14px"></p>
+    <h3 style="margin-top:22px">The biggest buyers, with their insiders&rsquo; trades</h3>
+    <ul class="bb-mv" id="ins-list"></ul>
+    <p class="cap" style="margin-top:14px">Both are common. Most executives are paid largely in stock and sell some on a regular schedule, often under a plan set up months ahead (a &ldquo;10b5-1 plan&rdquo;) that runs on its own. A company&rsquo;s buyback is run by the company. The record shows both happened in the same quarter; it does not say why, and it is not a sign of anything. This is a record, not a recommendation.</p>
+    <details class="sm-d"><summary>See every company as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="ins-tbl"></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="find-sec" aria-labelledby="h-find"><div class="wrap">
+  <p class="q">Question 5</p>
+  <h2 id="h-find">What has one company spent, quarter by quarter?</h2>
+  <p class="lede">Search any S&amp;P 500 company to see five years of its buybacks, dividends, share count and, for the last year, its insiders&rsquo; trades.</p>
+  <div class="card sm-panel"><h3 id="one-h"></h3><p class="cap" id="one-cap"></p>
+    <label class="bb-find">Find a company <input type="search" id="find" placeholder="Name or symbol" autocomplete="off" spellcheck="false"></label>
+    <ul class="bb-sugg" id="sugg" aria-label="Matching companies"></ul>
+    <ul class="bb-facts" id="one-facts"></ul>
+    <ul class="sm-key" id="one-key"></ul>
+    <div class="bb-cols" id="one"></div>
+    <p class="cap" id="one-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See every quarter as a table</summary><div class="sm-scroll"><table class="sm-tbl" id="one-tbl"></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">These are the companies&rsquo; own reported figures, rearranged. They say what was spent and when, not why, and not whether it was a good use of the money. It is a record, not a recommendation to buy or sell.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What is missing</h3><ul>
+      <li>Shares withheld for taxes. When employees receive stock, many companies keep some of the shares to pay the employees&rsquo; taxes, and some report that cash on the same line as market buybacks. The filings&rsquo; tagged numbers do not separate the two.</li>
+      <li>Announced buybacks. A company may announce it is allowed to buy up to some amount. We count only money paid.</li>
+      <li>Some quarters. A quarter is blank when the filings do not let us build it, for example when the SEC&rsquo;s data file for a company does not yet include its latest reports (this affects several utilities that file jointly with their subsidiaries). A blank is never filled in.</li>
+      <li>Banks and insurers. Their cash flows are shaped by lending and deposits, so &ldquo;cash from operations&rdquo; means something different for them. Their buybacks are still comparable.</li>
+      <li>Companies with less than five years of share counts on file have no five-year share change. A company with two listed share classes is shown under one symbol, with all its classes together.</li>
+      <li>Market value is today&rsquo;s, so &ldquo;share of market value&rdquo; compares past spending with a current price.</li></ul></div>
+    <div class="card note"><h3>How the numbers are made</h3><ul>
+      <li>Buybacks: the cash-flow line &ldquo;payments for repurchase of common stock&rdquo; (or &ldquo;of equity&rdquo; for the few companies that use only that label). Dividends: &ldquo;payments of dividends&rdquo; to common shareholders where given separately, else all dividends paid.</li>
+      <li>Quarterly reports give cash flows from the start of the fiscal year. We subtract: the second quarter is six months minus three, the fourth is the full year minus nine months. Where a figure was later restated, the latest filing wins.</li>
+      <li>Fiscal quarters are placed in the calendar quarter that holds most of their days, so a quarter ending in late January counts as October to December. When two short fiscal quarters fall in one calendar quarter, the later one moves to the next calendar quarter if no other quarter belongs there; otherwise it is left out of the calendar view (rankings use each company&rsquo;s own fiscal quarters).</li>
+      <li>A buyback or dividend line that is missing from a filed cash-flow statement counts as zero: companies leave out lines that are zero. The exception: when a company bought back in most quarters and then the line simply stops appearing (it may have switched to a label of its own), the later quarters are left blank and the company is listed as not ranked.</li>
+      <li>Check: where a fiscal year&rsquo;s four quarters do not add up to the full-year figure in the 10-K (within 1% or $5 million), all four are left blank.</li>
+      <li>Share counts: shares outstanding on the balance sheet, or the count on the filing&rsquo;s cover page where that is newer or the company lists more than one class. A stock split the older counts were not restated for (a jump close to 2, 3, 4 &hellip; times) is adjusted for. Any other jump of 40% or more ends the record there, so no five-year change crosses it.</li>
+      <li>Insider trades: Form 4 open-market purchases (code P) and sales (code S) of common stock, from this site&rsquo;s insiders tool. A sale is &ldquo;under a plan&rdquo; when the filing marks it as made under a 10b5-1 plan.</li></ul></div>
+    <div class="card note"><h3>Sources</h3><ul>
+      <li><a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces" target="_blank" rel="noopener">SEC, EDGAR XBRL data</a>: each company&rsquo;s tagged 10-K and 10-Q figures (&ldquo;company facts&rdquo;).</li>
+      <li><a href="https://www.sec.gov/data-research/sec-markets-data/insider-transactions-data-sets" target="_blank" rel="noopener">SEC, insider transactions data sets</a> and Form 4 filings, through this site&rsquo;s <a href="insiders.html">insiders tool</a>.</li>
+      <li>Market values from this site&rsquo;s S&amp;P 500 company list. The page refreshes itself each week.</li></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="insiders.html">See when insiders buy and sell &rsaquo;</a><a class="btn" href="short-interest.html">See short selling &rsaquo;</a></div></div></div>

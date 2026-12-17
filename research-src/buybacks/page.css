@@ -1,0 +1,48 @@
+  /* buybacks page. Tokens from buffett/styles.css, shared layout classes from smart-money/page.css. Own classes: bb-* */
+  .bb-board .sm-row { grid-template-columns: 30px minmax(0, 17rem) minmax(0, 1fr); cursor: default; }
+  @media (max-width: 640px) { .bb-board .sm-row { grid-template-columns: 26px minmax(0, 1fr); row-gap: 5px; } .bb-board .sm-row .sm-bar { grid-column: 2; grid-row: 2; } }
+  .bb-board .sm-row .sm-bar i { background: var(--c-hedge); max-width: 100%; }
+  .bb-board .bb-trk { flex: 1 1 auto; min-width: 40px; display: block; }
+  .bb-board .sm-row .nm { white-space: normal; overflow: visible; }
+  .bb-board .sm-row .sm-bar small { font-size: 12.5px; color: var(--ink-3); white-space: nowrap; margin-left: 8px; }
+  @media (max-width: 640px) { .bb-board .sm-row .sm-bar { flex-wrap: wrap; } .bb-board .sm-row .sm-bar small { flex-basis: 100%; margin-left: 0; white-space: normal; } }
+  .bb-tabs { margin-top: 16px; display: inline-flex; max-width: 100%; flex-wrap: wrap; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; }
+  .bb-tabs button { all: unset; cursor: pointer; font-size: 13.5px; font-weight: 600; padding: 7px 14px; border-radius: 999px; color: var(--ink-2); }
+  .bb-tabs button[aria-pressed="true"] { background: var(--track); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); }
+  .bb-tabs button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .bb-mv { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 2px; }
+  .bb-mv li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: baseline; padding: 9px 6px; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+  .bb-mv li:last-child { border-bottom: 0; }
+  .bb-mv .nm { color: var(--ink); font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+  .bb-mv .nm em { font-style: normal; font-weight: 500; color: var(--ink-3); margin-left: 7px; font-size: 12.5px; }
+  .bb-mv b { font: 600 14px/1 var(--sans); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--ink); }
+  .bb-mv small { display: block; margin-top: 4px; font-size: 12.5px; line-height: 1.45; color: var(--ink-3); font-weight: 400; }
+  .bb-find { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13.5px; color: var(--ink-2); }
+  .bb-find input { font: 500 15px/1.2 var(--sans); color: var(--ink); background: transparent; border: 1px solid var(--line-2); border-radius: 10px; padding: 9px 12px; width: min(100%, 19rem); }
+  .bb-find input::placeholder { color: var(--ink-3); } .bb-find input:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .bb-sugg { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .bb-sugg button { all: unset; cursor: pointer; font-size: 13px; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .bb-sugg button:hover, .bb-sugg button[aria-pressed="true"] { color: var(--ink); border-color: var(--line-2); background: var(--track); }
+  .bb-sugg button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .bb-facts { margin: 16px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 700px) { .bb-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .bb-facts li { border: 1px solid var(--line); border-radius: 12px; padding: 12px; font-size: 12.5px; color: var(--ink-2); }
+  .bb-facts b { display: block; margin-top: 6px; font: 600 22px/1.1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .bb-facts small { display: block; margin-top: 5px; color: var(--ink-3); }
+  .bb-note { font-size: 12.5px; color: var(--ink-3); }
+  .bb-cols { margin-top: 14px; }
+  .bb-cols svg { display: block; overflow: visible; }
+  .bb-cols text { font: 500 11.5px var(--sans); fill: var(--ink-3); }
+  .bb-cols .grid { stroke: var(--line); stroke-width: 1; }
+  .bb-cols .zero { stroke: var(--line-2); stroke-width: 1; }
+  .bb-cols rect.b { fill: var(--c-hedge); }
+  .bb-cols rect.d { fill: var(--c-small); }
+  .bb-cols rect.hit { fill: transparent; }
+  .bb-cols rect.hit:hover { fill: var(--track); }
+  .bb-cols .gap { fill: var(--ink-3); }
+  .bb-up { color: var(--c-foreign); } .bb-dn { color: var(--c-funds); }
+  .sm-tbl td.n, .sm-tbl th.n { white-space: nowrap; }
+  @media (max-width: 640px) { .bb-stack thead { display: none; } .bb-stack tr { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+    .bb-stack td { border: 0 !important; padding: 2px 0 !important; text-align: left !important; white-space: normal !important; }
+    .bb-stack td:first-child { grid-column: 1 / -1; font-weight: 600; color: var(--ink); }
+    .bb-stack td::before { content: attr(data-h); display: block; font-size: 11px; color: var(--ink-3); } .bb-stack td:first-child::before { display: none; } }

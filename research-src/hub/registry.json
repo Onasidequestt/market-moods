@@ -200,6 +200,22 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "buybacks",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "buybacks.html",
+      "title": "Companies Buying Their Own Shares",
+      "subtitle": "What S&P 500 companies spend on buybacks, quarter by quarter",
+      "summary": "What S&P 500 companies actually paid for their own shares, how far their share counts have fallen, and what their insiders traded in the same months. Built from SEC filings.",
+      "facts": [
+        "$1.04 trillion in the last four quarters",
+        "298 of 410 have fewer shares than five years ago",
+        "Apple spent the most: $86.4 billion"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",
