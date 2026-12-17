@@ -94,6 +94,22 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "short-interest",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "short-interest.html",
+      "title": "Short Selling, Company by Company",
+      "subtitle": "How much of each S&P 500 company is sold short",
+      "summary": "Twice a month brokers report every short position to FINRA. See which companies are most sold short, what changed, and where short selling, hedge funds’ put options and individual trading overlap.",
+      "facts": [
+        "FINRA and SEC data",
+        "Record back to 2018",
+        "Look up any S&P 500 company"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

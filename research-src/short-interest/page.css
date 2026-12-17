@@ -1,0 +1,48 @@
+  /* short-interest page. Tokens from buffett/styles.css, shared layout classes from smart-money/page.css. */
+  .si-board .sm-row { grid-template-columns: 30px minmax(0, 17rem) minmax(0, 1fr); cursor: default; }
+  @media (max-width: 640px) { .si-board .sm-row { grid-template-columns: 26px minmax(0, 1fr); row-gap: 5px; } .si-board .sm-row .sm-bar { grid-column: 2; grid-row: 2; } }
+  .si-board .sm-row .sm-bar i { background: var(--c-hedge); max-width: 100%; }
+  .si-board .si-trk { flex: 1 1 auto; min-width: 40px; display: block; }
+  .si-board .sm-row .nm { white-space: normal; overflow: visible; }
+  .si-board .sm-row .sm-bar small { font-size: 12.5px; color: var(--ink-3); white-space: nowrap; margin-left: 8px; }
+  .si-tabs { margin-top: 16px; display: inline-flex; max-width: 100%; flex-wrap: wrap; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 999px; }
+  .si-tabs button { all: unset; cursor: pointer; font-size: 13.5px; font-weight: 600; padding: 7px 14px; border-radius: 999px; color: var(--ink-2); }
+  .si-tabs button[aria-pressed="true"] { background: var(--track); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); }
+  .si-tabs button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .si-moves { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+  @media (max-width: 900px) { .si-moves { grid-template-columns: 1fr; } }
+  .si-mv { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 2px; }
+  .si-mv li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: baseline; padding: 8px 6px; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+  .si-mv li:last-child { border-bottom: 0; }
+  .si-mv .nm { color: var(--ink); font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+  .si-mv .nm em { font-style: normal; font-weight: 500; color: var(--ink-3); margin-left: 7px; font-size: 12.5px; }
+  .si-mv b { font: 600 14px/1 var(--sans); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .si-mv small { display: block; margin-top: 3px; font-size: 12.5px; color: var(--ink-3); font-weight: 400; }
+  .si-up { color: var(--c-foreign); } .si-down { color: var(--c-funds); }
+  .si-find { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13.5px; color: var(--ink-2); position: relative; }
+  .si-find input { font: 500 15px/1.2 var(--sans); color: var(--ink); background: transparent; border: 1px solid var(--line-2); border-radius: 10px; padding: 9px 12px; width: min(100%, 19rem); }
+  .si-find input::placeholder { color: var(--ink-3); } .si-find input:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .si-sugg { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .si-sugg button { all: unset; cursor: pointer; font-size: 13px; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .si-sugg button:hover, .si-sugg button[aria-pressed="true"] { color: var(--ink); border-color: var(--line-2); background: var(--track); }
+  .si-sugg button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .si-facts { margin: 16px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+  @media (max-width: 700px) { .si-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .si-facts li { border: 1px solid var(--line); border-radius: 12px; padding: 12px; font-size: 12.5px; color: var(--ink-2); }
+  .si-facts b { display: block; margin-top: 6px; font: 600 22px/1.1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .si-scatter { margin-top: 14px; position: relative; }
+  .si-scatter svg { display: block; overflow: visible; }
+  .si-scatter text { font: 500 11.5px var(--sans); fill: var(--ink-3); }
+  .si-scatter .grid { stroke: var(--line); stroke-width: 1; }
+  .si-scatter .cut { stroke: var(--line-2); stroke-width: 1; stroke-dasharray: 4 4; }
+  .si-scatter .zone { fill: var(--track); }
+  .si-scatter circle.pt { fill: var(--c-hedge); fill-opacity: .55; stroke: none; }
+  .si-scatter circle.pt.in { fill-opacity: .95; }
+  .si-scatter circle.put { fill: none; stroke: var(--c-pens); stroke-width: 2.2; }
+  .si-scatter .lab { fill: var(--ink-2); font-weight: 600; }
+  .si-scatter .ax { fill: var(--ink-2); font-weight: 600; }
+  .si-meet { margin-top: 10px; }
+  .si-tag { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 999px; border: 1.5px solid var(--c-pens); color: var(--ink); margin-left: 6px; white-space: nowrap; }
+  .si-note { font-size: 12.5px; color: var(--ink-3); }
+  @media (max-width: 640px) { .si-board .sm-row .sm-bar small { display: none; } }
+  @media (max-width: 640px) { #meet-tbl th:nth-child(3), #meet-tbl td:nth-child(3) { display: none; } #meet-tbl th, #meet-tbl td { white-space: normal; } }
