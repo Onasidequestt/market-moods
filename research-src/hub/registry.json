@@ -248,6 +248,22 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "congress-trades",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "congress-trades.html",
+      "title": "What Members of Congress Report Trading",
+      "subtitle": "Stock trades reported by House members and senators",
+      "summary": "Every trade members of Congress reported under the STOCK Act since 2021, read from the official House and Senate reports. Which companies, how often, how long reports take, and lookups by member and company.",
+      "facts": [
+        "5,194 trades in 12 months",
+        "Microsoft traded by 26 members",
+        "86% of House and 51% of Senate trades reported within 45 days"
+      ],
+      "updated": "2026-12-17"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

@@ -1,0 +1,62 @@
+  /* congress-trades page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css. */
+  .ct-cover { margin: 14px 0 0; max-width: 46rem; font-size: 14px; color: var(--ink-2); border-left: 3px solid var(--line-2); padding-left: 12px; }
+  .ct-cos .sm-row { grid-template-columns: 30px minmax(0, 19rem) minmax(0, 1fr); }
+  .ct-cos .sm-row .nm { white-space: normal; overflow: visible; overflow-wrap: anywhere; }
+  .ct-cos .sm-row .nm em { display: block; margin: 2px 0 0; letter-spacing: .02em; }
+  .ct-split i { border-radius: 0 !important; }
+  .ct-split i:first-of-type { border-radius: 4px 0 0 4px !important; }
+  .ct-split i + i { margin-left: -8px; border-radius: 0 4px 4px 0 !important; }
+  @media (max-width: 640px) { .ct-cos .sm-row { grid-template-columns: 26px minmax(0, 1fr); row-gap: 5px; } .ct-cos .sm-row .sm-bar { grid-column: 2; grid-row: 2; } }
+  .ct-kinds { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+  .ct-kind, .ct-lag { display: grid; grid-template-columns: minmax(0, 22rem) minmax(0, 1fr); gap: 4px 14px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .ct-kind .v, .ct-pair { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .ct-kind .v i, .ct-pair i { display: block; height: 12px; border-radius: 0 4px 4px 0; background: var(--c-foreign); min-width: 2px; max-width: calc(100% - 64px); }
+  .ct-kind b, .ct-pair b { font: 600 13px/1 var(--sans); color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .ct-lags { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 14px; }
+  .ct-lag { outline: none; border-radius: 8px; padding: 4px 6px; }
+  .ct-lag:focus-visible { outline: 2px solid var(--ink); }
+  .ct-lag .v { display: grid; gap: 4px; min-width: 0; }
+  .ct-lag .l { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .ct-kind, .ct-lag { grid-template-columns: minmax(0, 1fr); } }
+  .sm-chart .ct-bar.soft rect { opacity: .4; }
+  .ct-find { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13.5px; color: var(--ink-2); }
+  .ct-find input { font: 500 15px/1.2 var(--sans); color: var(--ink); background: transparent; border: 1px solid var(--line-2); border-radius: 10px; padding: 9px 12px; width: min(100%, 19rem); }
+  .ct-find input::placeholder { color: var(--ink-3); } .ct-find input:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .ct-sug { list-style: none; margin: 8px 0 0; padding: 0; max-width: 34rem; }
+  .ct-sug button { all: unset; box-sizing: border-box; width: 100%; padding: 8px 10px; border-radius: 8px; cursor: pointer; font-size: 14px; color: var(--ink-2); overflow-wrap: anywhere; }
+  .ct-sug button b { color: var(--ink); }
+  .ct-sug button:hover, .ct-sug button:focus-visible { background: var(--track); outline: none; }
+  .ct-none { padding: 12px 6px; font-size: 14px; color: var(--ink-2); list-style: none; }
+  .ct-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .ct-chip { font: 600 13px/1.2 var(--sans); color: var(--ink); background: var(--track); border: 1px solid var(--line); border-radius: 999px; padding: 7px 11px; cursor: pointer; text-align: left; }
+  .ct-chip small { font-weight: 500; color: var(--ink-3); font-size: 12px; }
+  .ct-chip:hover, .ct-chip:focus-visible { border-color: var(--ink-3); outline: none; }
+  .ct-one { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+  .ct-one h4 { margin: 0; font: 500 22px/1.25 var(--serif, Fraunces, Georgia, serif); color: var(--ink); overflow-wrap: anywhere; }
+  .ct-one .ct-where { margin: 2px 0 6px; font-size: 13px; font-weight: 600; letter-spacing: .04em; color: var(--ink-3); }
+  .ct-tag { display: inline-block; font: 600 12px/1 var(--sans); padding: 4px 8px; border-radius: 999px; white-space: nowrap; color: var(--ink); border: 1px solid var(--line-2); }
+  .ct-tag.b { border-color: var(--c-funds); background: color-mix(in srgb, var(--c-funds) 16%, transparent); }
+  .ct-tag.s { border-color: var(--c-rest); background: color-mix(in srgb, var(--c-rest) 16%, transparent); }
+  .ct-sub { display: block; font-size: 12px; color: var(--ink-3); }
+  .ct-one .sm-tbl td { overflow-wrap: anywhere; vertical-align: top; }
+  .ct-one .sm-tbl td:first-child { white-space: nowrap; }
+  .ct-one .sm-tbl td:first-child a { color: var(--ink); }
+  .ct-link { all: unset; cursor: pointer; color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
+  .ct-link:focus-visible { outline: 2px solid var(--ink); }
+  @media (max-width: 640px) {
+    .ct-one .sm-tbl thead { display: none; }
+    .ct-one .sm-tbl, .ct-one .sm-tbl tbody { display: block; }
+    .ct-one .sm-tbl tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "d t" "a a" "o v"; column-gap: 12px; row-gap: 4px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .ct-one .sm-tbl td { border: 0; padding: 0; text-align: left; }
+    .ct-one .sm-tbl td:nth-child(1) { grid-area: d; } .ct-one .sm-tbl td:nth-child(2) { grid-area: a; color: var(--ink); }
+    .ct-one .sm-tbl td:nth-child(3) { grid-area: o; font-size: 12.5px; color: var(--ink-3); } .ct-one .sm-tbl td:nth-child(4) { grid-area: t; text-align: right; }
+    .ct-one .sm-tbl td:nth-child(5) { grid-area: v; color: var(--ink); font-weight: 600; text-align: right; }
+    .ct-one .sm-tbl td[colspan] { grid-column: 1 / -1; grid-row: 1; }
+  }
+  .ct-paper { margin: 10px 0 0; padding-left: 18px; font-size: 13.5px; color: var(--ink-2); max-height: 26rem; overflow-y: auto; }
+  .ct-paper li { margin: 3px 0; overflow-wrap: anywhere; }
+  .ct-paper a { color: var(--ink); }
+  .ct-terms { margin: 8px 0 0; padding: 10px 12px; border-left: 3px solid var(--line-2); font-size: 13.5px; color: var(--ink-2); font-style: italic; }
+  .ct-stand { margin-top: 6px; padding-left: 10px; border-left: 3px solid var(--line-2); }
+  .ct-more { margin-left: 6px; font-size: 13px; padding: 6px 11px; }
+  .ct-bad { font-style: italic; }
