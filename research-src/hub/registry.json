@@ -216,6 +216,22 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "days-that-matter",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "days-that-matter.html",
+      "title": "Announcement Days",
+      "subtitle": "Fed decisions, jobs and inflation reports against ordinary days",
+      "summary": "How far U.S. stocks moved on the scheduled Fed, jobs-report and inflation-report days, and when in the day, compared with ordinary days. Dates come from the official calendars.",
+      "facts": [
+        "13.6% of movement on 12.4% of days",
+        "Jobs days: 19% larger moves",
+        "Next: Jan 8, 2027 jobs report"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

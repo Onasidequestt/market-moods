@@ -1,0 +1,1142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>Announcement Days | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/days-that-matter.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="Announcement Days | Market Moods Research">
+<meta property="og:description" content="How the U.S. stock market moved on the days of the Federal Reserve’s rate decision, the monthly jobs report and the monthly inflation report, against ordinary days, since 1994. Dates from the official calendars. Not investment advice.">
+<meta name="description" content="How the U.S. stock market moved on the days of the Federal Reserve’s rate decision, the monthly jobs report and the monthly inflation report, against ordinary days, since 1994. Dates from the official calendars. Not investment advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+
+  /* section rail */
+  nav.rail { position: sticky; top: 0; z-index: 20; margin-top: 22px; background: rgba(10, 6, 16, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  nav.rail ol { list-style: none; margin: 0 auto; padding: 0 12px; max-width: 76rem; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.rail ol::-webkit-scrollbar { display: none; }
+  nav.rail a { display: block; padding: 13px 10px 12px; font-size: 13px; color: var(--ink-2); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav.rail a:hover { color: var(--ink); }
+  nav.rail a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.rail a:focus-visible { outline-offset: -3px; }
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .col { max-width: 43rem; }
+  .hero { padding-top: clamp(36px, 8vh, 84px); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .title { margin: 18px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(38px, 6.6vw, 66px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  .deck { margin: 20px 0 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; color: var(--ink-2); text-wrap: balance; max-width: 40ch; }
+  .by { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-3); }
+  .by b { font-weight: 600; color: var(--ink); }
+  .lede { margin-top: 30px; font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.7; color: var(--read); }
+  .lede p { margin: 0 0 1.05em; text-wrap: pretty; }
+  .thesis { margin: 1.3em 0; padding: .1em 0 .1em 22px; border-left: 2px solid var(--flat); font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 1.34em; line-height: 1.28; letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .jump .btn { height: 42px; padding: 0 18px; font-size: 14px; }
+
+  .card { border: 1px solid var(--line); border-radius: 18px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .note { padding: 18px 20px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+  .note h3, .note h2 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .note p { margin: 0 0 .7em; } .note p:last-child { margin-bottom: 0; }
+  .heroGrid { display: grid; grid-template-columns: minmax(0, 43rem) minmax(0, 1fr); gap: 40px; align-items: end; }
+  @media (max-width: 1000px) { .heroGrid { grid-template-columns: 1fr; gap: 26px; } }
+
+  /* provenance key */
+  .k { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 7px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 11px/1.5 var(--sans); letter-spacing: .04em; color: var(--ink); white-space: nowrap; vertical-align: 1px; }
+  .k::before { content: ""; width: 9px; height: 9px; flex: none; }
+  .k-doc::before { background: var(--ink); }
+  .k-edit::before { border: 1.5px solid var(--ink); transform: rotate(45deg) scale(.85); }
+  .k-hyp::before { border: 1.5px solid var(--ink); border-radius: 50%; }
+  .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
+  .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+  .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st-verified { background: var(--ink); color: var(--bg); }
+  .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
+  .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
+  .st-not_found { border: 1px dotted var(--ink-3); color: var(--ink-2); }
+
+  section.sec { padding-top: clamp(56px, 10vh, 96px); }
+  .sec > .wrap > h2, .h2 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .no { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 600 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .no::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .intro { margin: 16px 0 0; max-width: 43rem; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  h3 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; letter-spacing: -.01em; }
+  .glyph { width: 12px; height: 12px; flex: none; display: inline-block; vertical-align: -1px; }
+  .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+
+  /* atlas */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 24px; }
+  .field { position: relative; flex: 1 1 260px; max-width: 420px; }
+  input[type="search"], input[type="number"], input[type="text"], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+  select { padding-right: 28px; }
+  input::placeholder { color: var(--ink-3); }
+  .count { font-size: 13px; color: var(--ink-2); min-height: 1.5em; }
+  .nojs .needs-js { display: none !important; }
+  .atlasGrid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 22px; margin-top: 18px; align-items: start; }
+  .graph { padding: 10px; }
+  .graph svg { display: block; width: 100%; height: auto; }
+  .graph text { font-family: var(--sans); fill: var(--ink); }
+  .graph .dl { paint-order: stroke; stroke: #0d0813; stroke-width: 7px; stroke-linejoin: round; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; fill: var(--ink-3); }
+  .graph .node > rect { fill: var(--panel); stroke: var(--line-2); stroke-width: 1; }
+  .graph .node text { font-size: 13.5px; }
+  .graph .node .tid { font-size: 9.5px; fill: var(--ink-3); letter-spacing: .08em; }
+  .graph a.node { cursor: pointer; text-decoration: none; }
+  .graph a.node:hover > rect { stroke: var(--ink); }
+  .graph a.node:focus-visible { outline: none; }
+  .graph a.node:focus-visible > rect { stroke: var(--ink); stroke-width: 2.5; }
+  .graph a.node[aria-current="true"] > rect { stroke: var(--ink); stroke-width: 2; fill: #21162b; }
+  .graph .edge { fill: none; stroke: var(--ink-3); stroke-width: 1.3; }
+  .graph .edge.association { stroke-dasharray: 5 5; }
+  .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
+  .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
+  .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph a.node.miss { opacity: .22; }
+  .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
+  .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 6px 6px; padding: 12px 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); list-style: none; }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend svg { width: 44px; height: 12px; flex: none; }
+  .legend svg.glyph { width: 12px; }
+  .panel { padding: 20px 20px 18px; position: sticky; top: 62px; max-height: calc(100vh - 78px); overflow: auto; }
+  .panel .empty { color: var(--ink-2); font-size: 14.5px; }
+  .panel h3 { margin: 6px 0 0; font-size: 24px; line-height: 1.12; }
+  .thBody h4, .panel h4 { margin: 18px 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .thBody p { margin: 8px 0 0; color: var(--read); }
+  .sub { margin: 0; padding: 0; list-style: none; }
+  .sub > li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .sub > li:first-child { border-top: 0; padding-top: 2px; }
+  .sub b { display: block; font-weight: 600; font-size: 14px; }
+  .sub ul { margin: 3px 0 0; padding-left: 1.1em; color: var(--ink-2); font-size: 14px; }
+  .rel { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+  .rel li { padding: 5px 0; }
+  .rel .ty { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .ev { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .ev li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 74ch; }
+  .ev li:first-child { border-top: 0; }
+  .ev .src { display: block; margin-bottom: 3px; color: var(--ink); }
+  .ev .q { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+  .domains { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; align-items: start; }
+  .domain { padding: 16px 16px 8px; border-top: 3px solid var(--d); }
+  .domain h3 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 9px; }
+  .domain h3 small { font: 600 11px/1 var(--sans); letter-spacing: .14em; color: var(--ink-3); }
+  .domain > p { margin: 6px 0 10px; font-size: 13.5px; color: var(--ink-2); }
+  details.th { border-top: 1px solid var(--line); }
+  details.th > summary, details.x > summary { list-style: none; cursor: pointer; padding: 11px 26px 11px 0; position: relative; font-weight: 600; font-size: 15px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.th > summary::after, details.x > summary::after { content: "+"; position: absolute; right: 4px; top: 50%; translate: 0 -50%; font-weight: 400; font-size: 20px; color: var(--ink-3); }
+  details[open].th > summary::after, details[open].x > summary::after { content: "–"; }
+  details.th > summary small { font-weight: 500; font-size: 11px; letter-spacing: .08em; color: var(--ink-3); margin-right: 8px; }
+  details.th .thBody { padding: 0 0 14px; }
+  details.th.sel > summary { text-decoration: underline; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
+
+  /* propositions */
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+  .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
+  .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
+  .cross div { padding: 16px 18px; }
+  .cross h4 { margin: 0 0 6px; font: 500 18px/1.2 var(--serif); }
+  .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
+
+  /* figures */
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
+  figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
+  figure.fig.wide { grid-column: 1 / -1; }
+  .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
+  .fig figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .fig svg.dg { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .fig svg text { font-family: var(--sans); fill: var(--ink); }
+  .fig.forces svg.dg { max-width: 760px; margin-inline: auto; }
+  .seg { display: inline-flex; margin-top: 12px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px; gap: 2px; flex-wrap: wrap; }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+  .vnote { margin: 10px 0 0; font-size: 13.5px; color: var(--read); }
+  .steps { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+  .steps li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .steps li + li { margin-top: 22px; position: relative; }
+  .steps li + li::before { content: "↓"; position: absolute; top: -22px; left: 14px; color: var(--ink-3); line-height: 22px; }
+  .steps li em { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .steps + .back { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+  details.x { margin-top: 10px; border-top: 1px solid var(--line); }
+  details.x > summary { font-size: 13.5px; font-weight: 500; color: var(--ink-2); padding-block: 9px; }
+  details.x .xb { padding: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  details.x .xb ul { margin: 6px 0; padding-left: 1.2em; }
+  .only-narrow { display: none; }
+  @media (max-width: 640px) { .only-narrow { display: block; } .only-wide { display: none !important; } }
+
+  /* timeline */
+  .axis { display: flex; margin-top: 22px; gap: 3px; }
+  .axis button { appearance: none; min-width: 0; border: 1px solid var(--line-2); background: var(--panel); color: var(--ink); font: inherit; padding: 8px 8px 9px; text-align: left; cursor: pointer; border-radius: 8px; overflow: hidden; }
+  .axis button b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .axis button span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .axis button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
+  @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
+  .eras { margin-top: 20px; display: grid; gap: 14px; }
+  .era { padding: 18px 20px 8px; }
+  .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
+  .entry { border-top: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 4px 14px; }
+  .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
+  .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
+  .entry .ev { grid-column: 2; }
+  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
+  .cases details.x { margin-top: 0; }
+  .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
+  .h3b { margin: 44px 0 0; font-size: 24px; }
+
+  /* lab */
+  .labs { display: grid; gap: 18px; margin-top: 28px; }
+  .lab { padding: 20px; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 8px 30px; }
+  .lab > * { min-width: 0; }
+  .lab > header { grid-column: 1 / -1; }
+  .lab h3 { margin: 6px 0 0; font-size: 24px; }
+  .eq { margin: 10px 0 0; padding: 10px 14px; border-left: 2px solid var(--line-2); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--read); overflow-x: auto; white-space: nowrap; }
+  .ctl { display: grid; gap: 14px; align-content: start; margin-top: 10px; }
+  .ctl label { display: grid; gap: 5px; font-size: 13.5px; color: var(--ink-2); }
+  .ctl label > span b { color: var(--ink); font-weight: 600; }
+  .ctl .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.2em; gap: 10px; align-items: center; }
+  .ctl .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  input[type="range"] { width: 100%; accent-color: var(--ink); height: 28px; margin: 0; }
+  input[aria-invalid="true"] { border-color: var(--down); }
+  .err { min-height: 1.4em; font-size: 13px; color: var(--ink); }
+  .err:not(:empty)::before { content: "⚠ "; color: var(--down); }
+  .out { min-width: 0; margin-top: 10px; }
+  .out svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
+  .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
+  .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
+  .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 8px 10px 8px 0; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; font: 600 11px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 10px; }
+  td.n { white-space: nowrap; }
+  .res th[scope="row"] { font-weight: 500; }
+  .res { margin-top: 10px; }
+  .res caption { text-align: left; font-size: 12.5px; color: var(--ink-3); padding-bottom: 4px; }
+  .res i.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: 4px; }
+  .lab .x { grid-column: 1 / -1; }
+  .lab .acts { display: flex; gap: 8px; }
+  @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+
+  /* tensions */
+  .tens { display: grid; gap: 12px; margin-top: 28px; }
+  .ten { padding: 16px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8px 30px; }
+  .ten h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .ten h3 em { display: block; font: 600 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); font-style: normal; margin: 4px 0; }
+  .ten p { margin: 0; color: var(--read); }
+  .ten .x { grid-column: 1 / -1; }
+  @media (max-width: 700px) { .ten { grid-template-columns: 1fr; } }
+
+  /* essay */
+  .essayGrid { display: grid; grid-template-columns: 16rem minmax(0, 43rem); gap: 48px; margin-top: 30px; align-items: start; }
+  .toc { position: sticky; top: 66px; max-height: calc(100vh - 84px); overflow: auto; padding: 16px 16px 12px; font-size: 13.5px; }
+  .toc h3 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
+  .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
+  .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+  article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
+  article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
+  .es { padding-top: 44px; }
+  .es:first-of-type { padding-top: 18px; }
+  .es h3 { margin: 0 0 .5em; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.12; color: var(--ink); }
+  .es h3 .n { display: block; font: 600 12px/1 var(--sans); letter-spacing: .24em; color: var(--ink-3); margin-bottom: 10px; }
+  .es p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .take { margin: 0 0 1.2em; padding: 12px 16px; border-left: 2px solid var(--flat); font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink); background: rgba(244, 236, 247, .04); border-radius: 0 10px 10px 0; }
+  .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .es .meta, .es details.x { font-family: var(--sans); }
+  .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  .mx th[scope="row"], .mx thead th { white-space: normal; }
+  .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
+  .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
+
+  /* hypotheses */
+  .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; counter-reset: l; }
+  .layers div { padding: 14px 16px; counter-increment: l; }
+  .layers h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--sans); }
+  .layers h4::before { content: counter(l) "  "; color: var(--ink-3); }
+  .layers p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .hyps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .hyp { padding: 16px 18px; }
+  .hyp h4 { margin: 0 0 8px; display: flex; gap: 10px; align-items: center; font: 500 22px/1 var(--serif); }
+  .hyp p { margin: 0 0 8px; color: var(--read); }
+  .hyp p.ag { font-size: 13.5px; color: var(--ink-2); } .hyp p.ag b { color: var(--ink); font-weight: 600; }
+  .safe { margin: 12px 0 0; padding-left: 1.2em; color: var(--read); max-width: 60ch; } .safe li { padding: 3px 0; }
+
+  /* library */
+  .libGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 26px; }
+  .tw { margin-top: 14px; overflow-x: auto; padding: 4px 16px 10px; }
+  .tw table { min-width: 720px; }
+  .tw td { font-size: 13.5px; color: var(--ink-2); } .tw td:first-child { color: var(--ink); white-space: nowrap; }
+  .tw td .q { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 22px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); flex: 1 1 160px; max-width: 260px; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] nav.rail { background: rgba(247, 243, 238, .9); }
+  :root[data-theme="light"] .graph .dl { stroke: #fbf8f4; }
+  :root[data-theme="light"] .graph a.node[aria-current="true"] > rect { fill: #efe7f3; }
+  :root[data-theme="light"] .axis button[aria-pressed="true"] span { color: rgba(247, 243, 238, .8); }
+  :root[data-theme="light"] .take { background: rgba(27, 19, 32, .045); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  /* drawings carry dark-mode colours as attributes; light mode re-inks them here */
+  :root[data-theme="light"] svg [stroke="#f4ecf7"] { stroke: var(--ink); }
+  :root[data-theme="light"] svg [fill="#f4ecf7"] { fill: var(--ink); }
+  :root[data-theme="light"] svg [stroke^="rgba(244"] { stroke: rgba(27, 19, 32, .34); }
+  :root[data-theme="light"] svg [fill^="rgba(244"] { fill: rgba(27, 19, 32, .76); }
+  :root[data-theme="light"] svg [fill="#130c19"] { fill: #ffffff; }
+  :root[data-theme="light"] svg [fill="#21162b"] { fill: #efe7f3; }
+  :root[data-theme="light"] svg [fill="#0a0610"] { fill: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#0a0610"] { stroke: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#338ced"] { stroke: var(--s1); } :root[data-theme="light"] svg [fill="#338ced"] { fill: var(--s1); }
+  :root[data-theme="light"] svg [stroke="#d28e05"] { stroke: var(--s2); } :root[data-theme="light"] svg [fill="#d28e05"] { fill: var(--s2); }
+  :root[data-theme="light"] svg [stroke="#e24d8b"] { stroke: var(--s3); } :root[data-theme="light"] svg [fill="#e24d8b"] { fill: var(--s3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  @media (forced-colors: active) { .btn[aria-pressed="true"], .seg button[aria-pressed="true"], .axis button[aria-pressed="true"] { outline: 2px solid; } }
+  @media print { .glow, .bar, nav.rail, .tools, .toolbar, .seg, .ctl, .axis, .filters, .jump, .end .go { display: none !important; } body { background: #fff; color: #000; } .panel, .toc { position: static; max-height: none; } }
+
+  /* smart-money page: layout and charts. Tokens come from buffett/styles.css. */
+  :root { --c-hedge: #e24d8b; --c-small: #338ced; --c-funds: #00a888; --c-foreign: #9887ef; --c-pens: #d28e05; --c-rest: #6f6678; --c-bar: #338ced; --track: rgba(244, 236, 247, .08); --tip-bg: #1d1326; }
+  :root[data-theme="light"] { --c-hedge: #c2306f; --c-small: #1f6fd0; --c-funds: #007f69; --c-foreign: #6a54d6; --c-pens: #a36a00; --c-rest: #8d8593; --c-bar: #1f6fd0; --track: rgba(27, 19, 32, .07); --tip-bg: #ffffff; }
+  .sm-hero { padding-top: clamp(30px, 6vh, 64px); }
+  .sm-hero h1 { margin: 16px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(36px, 6vw, 62px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .sm-hero .deck { max-width: 46ch; }
+  .sm-stamp { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .sm-stamp li { font-size: 12.5px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .sm-stamp b { color: var(--ink); font-weight: 600; }
+  .sm-glance { margin-top: 30px; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .sm-glance { grid-template-columns: 1fr; } }
+  .sm-tile { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .sm-tile .sm-lab { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-tile .sm-num { margin-top: 10px; font: 600 44px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .sm-tile.lead .sm-num { font-size: clamp(60px, 9vw, 84px); }
+  .sm-tile .sm-num small { font-size: .42em; font-weight: 500; color: var(--ink-2); letter-spacing: 0; margin-left: 6px; }
+  .sm-tile .say { margin: 12px 0 0; font-size: 16px; line-height: 1.45; color: var(--read); text-wrap: pretty; }
+  .sm-tile .delta { margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .sm-tile .go { margin-top: auto; padding-top: 16px; font-size: 13.5px; font-weight: 600; }
+  .sm-sec { margin-top: clamp(54px, 9vh, 92px); scroll-margin-top: 20px; }
+  .sm-sec .q { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-sec h2 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sm-sec .lede { margin-top: 14px; max-width: 44rem; font-family: var(--text); font-size: 17.5px; line-height: 1.65; color: var(--read); }
+  .sm-panel { margin-top: 24px; padding: 22px; }
+  @media (max-width: 560px) { .sm-panel { padding: 16px 14px; } }
+  .sm-panel h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .sm-panel .cap { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+  .sm-two { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .sm-two { grid-template-columns: 1fr; } }
+  .sm-stack { display: grid; gap: 0; }
+  .sm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .sm-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .sm-key i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .sm-key i.ln { height: 3px; width: 16px; border-radius: 2px; }
+
+  /* skyline: one column per fund, one cell per top-ten spot */
+  .sm-sky { margin-top: 18px; display: grid; grid-template-columns: repeat(var(--n, 80), minmax(0, 1fr)); gap: 14px 2px; align-items: end; }
+  @media (max-width: 700px) { .sm-sky { grid-template-columns: repeat(var(--n2, 40), minmax(0, 1fr)); } }
+  .sm-sky button { all: unset; box-sizing: border-box; display: grid; gap: 2px; cursor: pointer; border-radius: 3px; }
+  .sm-sky button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-sky span { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--track); transition: background-color .5s ease; }
+  .sm-sky span.on { background: var(--c-bar); }
+  .sm-sky button:hover span, .sm-sky button.hot span { filter: brightness(1.35); }
+  .sm-sky button:hover span:not(.on), .sm-sky button.hot span:not(.on) { background: var(--line-2); filter: none; }
+
+  /* trend columns */
+  .sm-trend { margin-top: 18px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); position: relative; }
+  .sm-trend button { all: unset; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .sm-trend i { display: block; width: min(44px, 62%); border-radius: 4px 4px 0 0; background: var(--c-rest); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-trend button.now i { background: var(--c-bar); }
+  .sm-trend button:hover i, .sm-trend button:focus-visible i { filter: brightness(1.3); }
+  .sm-trend b { font: 600 12.5px/1 var(--sans); color: var(--ink); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .sm-trendx { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+  @keyframes smGrow { from { transform: scaleY(0); } }
+  @keyframes smGrowX { from { transform: scaleX(0); } }
+
+  /* ranked rows (board + moves) */
+  .sm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .sm-rows > li { border-top: 1px solid var(--line); }
+  .sm-rows > li:first-child { border-top: 0; }
+  .sm-row { all: unset; box-sizing: border-box; width: 100%; display: grid; align-items: center; gap: 12px; padding: 9px 6px; cursor: pointer; border-radius: 8px; }
+  .sm-row:hover { background: var(--track); }
+  .sm-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .sm-row .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .sm-row .nm { min-width: 0; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
+  .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+  .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
+  .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
+  .sm-board .sm-row { grid-template-columns: 22px minmax(0, 15rem) minmax(0, 1fr) 14px; }
+  @media (max-width: 640px) { .sm-board .sm-row { grid-template-columns: 20px minmax(0, 1fr) 14px; row-gap: 5px; } .sm-board .sm-row .sm-bar { grid-column: 2 / 3; grid-row: 2; } .sm-board .sm-row .chev { grid-row: 1; grid-column: 3; } }
+  .sm-more { padding: 2px 6px 14px 40px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .sm-more p { margin: 0 0 6px; } .sm-more b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .sm-more { padding-left: 32px; } }
+  .sm-all { margin-top: 14px; }
+
+  /* moves: sellers grow left, buyers grow right, from a shared centre line */
+  .sm-moves .sm-row { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; }
+  .sm-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .sm-div > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .sm-div .l { justify-content: flex-end; border-right: 1px solid var(--line-2); }
+  .sm-div i { display: block; height: 14px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-div .l i { background: var(--down); border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .sm-div .r i { background: var(--up); border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .sm-div b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sm-divhead { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; gap: 12px; padding: 0 6px; margin-top: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-divhead div { display: grid; grid-template-columns: 1fr 1fr; } .sm-divhead div span:first-child { text-align: right; padding-right: 8px; } .sm-divhead div span:last-child { padding-left: 8px; }
+  .sm-divhead + .sm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .sm-moves .sm-row, .sm-divhead { grid-template-columns: minmax(0, 1fr) 14px; row-gap: 5px; } .sm-moves .sm-row .sm-div { grid-column: 1 / 2; grid-row: 2; } .sm-moves .sm-row .chev { grid-row: 1; grid-column: 2; } .sm-divhead > span:first-child { display: none; } }
+
+  /* who owns the market: one whole, split */
+  .sm-own { margin-top: 20px; display: flex; gap: 2px; height: 28px; }
+  .sm-own button { all: unset; box-sizing: border-box; height: 100%; border-radius: 4px; min-width: 3px; cursor: pointer; display: flex; align-items: center; padding-left: 8px; font: 600 12.5px/1 var(--sans); color: #fff; overflow: visible; white-space: nowrap; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-own button.dk { color: #14101a; }
+  .sm-own button:hover, .sm-own button:focus-visible { filter: brightness(1.15); outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-ownkey { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px 22px; font-size: 14px; color: var(--ink-2); }
+  .sm-ownkey li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .sm-ownkey i { width: 11px; height: 11px; border-radius: 3px; }
+  .sm-ownkey b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .sm-ownkey span.v { font-variant-numeric: tabular-nums; }
+  .sm-ls { margin-top: 16px; display: grid; gap: 10px; }
+  .sm-ls div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .sm-ls .sm-bar { display: flex; align-items: center; gap: 8px; } .sm-ls i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-hedge); min-width: 2px; }
+  .sm-ls .sh i { background: var(--c-rest); } .sm-ls b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; }
+  @media (max-width: 560px) { .sm-ls div { grid-template-columns: 1fr; gap: 4px; } }
+
+  /* futures lines */
+  .sm-chart { margin-top: 14px; position: relative; }
+  .sm-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .sm-chart .grid { stroke: var(--line); stroke-width: 1; } .sm-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .sm-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .sm-chart text.end { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+  .sm-chart path.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .sm-chart .dot { stroke: var(--bg); stroke-width: 2; }
+  .sm-chart .cross { stroke: var(--line-2); stroke-width: 1; }
+  .sm-tip { position: fixed; z-index: 50; pointer-events: none; max-width: 280px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--tip-bg); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); opacity: 0; transition: opacity .12s ease; }
+  .sm-tip.on { opacity: 1; } .sm-tip b { color: var(--ink); font-weight: 600; } .sm-tip .r { display: flex; align-items: center; gap: 7px; } .sm-tip .r i { width: 14px; height: 3px; border-radius: 2px; flex: none; } .sm-tip .r b { margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
+  .sm-tip .t { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+
+  details.sm-d { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.sm-d summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .sm-tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+  .sm-tbl th { text-align: left; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line-2); }
+  .sm-tbl td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+  .sm-tbl td.n, .sm-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-tbl td:first-child { color: var(--ink); font-weight: 600; }
+  .sm-scroll { overflow-x: auto; }
+  .sm-notes { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .sm-notes .note ul { margin: 0; padding-left: 18px; } .sm-notes .note li { margin: 0 0 .55em; }
+  .sm-load { margin-top: 30px; padding: 22px; font-size: 15px; color: var(--ink-2); }
+  .sm-load .scan { height: 3px; margin-top: 14px; border-radius: 3px; background: var(--track); overflow: hidden; } .sm-load .scan i { display: block; width: 35%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); animation: smScan 1.1s ease-in-out infinite alternate; }
+  @keyframes smScan { from { transform: translateX(-20%); } to { transform: translateX(205%); } }
+  @media (prefers-reduced-motion: reduce) { .sm-trend i, .sm-row .sm-bar i, .sm-div i, .sm-own button, .sm-load .scan i { animation: none; } }
+
+  /* days-that-matter page. Tokens from buffett/styles.css, shared layout classes from smart-money/page.css. Own prefix: dm-. */
+  :root { --dm-fed: #e24d8b; --dm-jobs: #338ced; --dm-cpi: #d28e05; --dm-ord: #8a8191; --dm-pre: #9887ef; --dm-day: #19b89a; --dm-band: rgba(244, 236, 247, .13); }
+  :root[data-theme="light"] { --dm-fed: #c2306f; --dm-jobs: #1f6fd0; --dm-cpi: #a36a00; --dm-ord: #7d7584; --dm-pre: #6a54d6; --dm-day: #008a72; --dm-band: rgba(27, 19, 32, .10); }
+  .dm-next { font-size: clamp(30px, 4vw, 40px) !important; }
+  .dm-read { margin-top: 14px !important; }
+  .dm-kinds { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px 20px; }
+  .dm-kinds li { display: grid; grid-template-columns: 12px 1fr; gap: 3px 9px; align-items: start; align-content: start; font-size: 13.5px; line-height: 1.45; color: var(--ink-2); padding-top: 10px; border-top: 1px solid var(--line); }
+  .dm-kinds i { width: 11px; height: 11px; border-radius: 3px; margin-top: 5px; }
+  .dm-kinds b { color: var(--ink); font-weight: 600; font-size: 14.5px; }
+  .dm-kinds em { display: block; font-style: normal; color: var(--ink-3); font-size: 12.5px; }
+  .dm-kinds p { grid-column: 2; margin: 0; }
+  .dm-range { margin-top: 14px; display: inline-flex; flex-wrap: wrap; padding: 3px; gap: 2px; border: 1px solid var(--line); border-radius: 18px; }
+  .dm-range button { all: unset; box-sizing: border-box; cursor: pointer; padding: 6px 13px; border-radius: 999px; font: 600 13px/1 var(--sans); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+  .dm-range button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .dm-range button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  /* rows: name, count, bar with a baseline mark, value, verdict */
+  .dm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .dm-rows li { display: grid; grid-template-columns: minmax(0, 12rem) 5rem minmax(0, 1fr) 4.2rem minmax(0, 11rem); gap: 12px; align-items: center; padding: 10px 6px; border-top: 1px solid var(--line); border-radius: 8px; }
+  .dm-rows li:first-child { border-top: 0; }
+  .dm-rows li:hover { background: var(--track); } .dm-rows li:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .dm-rows .nm { font-size: 14.5px; font-weight: 600; color: var(--ink); display: flex; align-items: center; gap: 8px; }
+  .dm-rows .nm i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .dm-rows .ct { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .dm-rows b.v { font: 600 14px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; text-align: right; }
+  .dm-rows .vd { font-size: 12.5px; line-height: 1.35; color: var(--ink-2); }
+  .dm-rows .vd.yes { color: var(--ink); font-weight: 600; }
+  .dm-bar { position: relative; display: block; height: 14px; border-radius: 4px; background: var(--track); }
+  .dm-bar > i { display: block; height: 100%; border-radius: 4px 0 0 4px; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .dm-bar > s { position: absolute; top: -4px; bottom: -4px; width: 2px; margin-left: -1px; background: var(--ink); border-radius: 1px; text-decoration: none; }
+  .dm-bar > u { position: absolute; left: 0; top: 0; height: 100%; border-left: 1px dashed var(--line-2); }
+  .dm-pair li { grid-template-columns: minmax(0, 12rem) 5rem minmax(0, 1fr) minmax(0, 1fr); }
+  .dm-pair .dm-two { display: grid; gap: 5px; }
+  .dm-pair .dm-two span { display: grid; grid-template-columns: minmax(0, 1fr) 3.6rem; gap: 8px; align-items: center; }
+  .dm-pair .dm-two b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; text-align: right; }
+  .dm-pair .dm-bar { height: 11px; }
+  .dm-pair .dm-colh { font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  @media (max-width: 760px) {
+    .dm-rows li { grid-template-columns: minmax(0, 1fr) 4.2rem; row-gap: 6px; }
+    .dm-rows .ct { grid-row: 1; grid-column: 2; }
+    .dm-rows li > .dm-bar { grid-column: 1; grid-row: 2; }
+    .dm-rows li > b.v { grid-column: 2; grid-row: 2; }
+    .dm-rows .vd { grid-column: 1 / -1; }
+    .dm-pair li { grid-template-columns: minmax(0, 1fr) 4.2rem; }
+    .dm-pair .dm-two { grid-column: 1 / -1; }
+  }
+  .dm-dot { stroke: none; }
+  .dm-mean { stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+  .dm-band { fill: var(--dm-band); }
+  .dm-med { stroke: var(--ink); stroke-width: 1.5; opacity: .7; }
+  .sm-chart text.dm-lab { font-size: 13px; font-weight: 600; fill: var(--ink); }
+  .dm-ybar { fill: var(--ink-2); opacity: .55; }
+  .dm-ytick { stroke: var(--ink); stroke-width: 2; }
+  .dm-tw { overflow-x: auto; }
+  .dm-top a { color: inherit; text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 3px; }
+  .dm-top a:hover { text-decoration-color: currentColor; }
+  .dm-tag { display: inline-flex; align-items: center; gap: 6px; margin-right: 10px; white-space: nowrap; }
+  .dm-tag i { width: 9px; height: 9px; border-radius: 2px; flex: none; }
+  .dm-tbl td.wrap { white-space: normal; }
+  @media (max-width: 560px) {
+    .dm-tbl thead { display: none; }
+    .dm-tbl, .dm-tbl tbody, .dm-tbl tr, .dm-tbl td { display: block; width: 100%; }
+    .dm-tbl tr { border-bottom: 1px solid var(--line-2); padding: 8px 0; }
+    .dm-tbl td { border: 0; padding: 3px 0; display: flex; justify-content: space-between; gap: 14px; text-align: right; white-space: normal !important; }
+    .dm-tbl td::before { content: attr(data-label); color: var(--ink-3); font-weight: 500; text-align: left; flex: none; max-width: 55%; }
+    .dm-tbl td:first-child { font-size: 14.5px; }
+    .dm-tbl td:first-child::before { content: none; }
+    .dm-tbl td:first-child { justify-content: flex-start; text-align: left; }
+    .dm-tbl td > span:not(.dm-tag) { min-width: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+    .dm-tbl .dm-tag { white-space: normal; margin-right: 0; text-align: right; justify-content: flex-end; align-items: baseline; }
+    .dm-tbl .dm-tag i { align-self: center; }
+  }
+  @media (prefers-reduced-motion: reduce) { .dm-bar > i { animation: none; } }
+  .dm-hmark { stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 3 4; }
+  .sm-chart text.dm-hlab { font-size: 11.5px; font-weight: 600; fill: var(--ink-2); }
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the charts</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complementary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>Announcement Days</h1>
+  <p class="deck">A few announcements each month are set on the calendar long in advance: the Federal Reserve&rsquo;s interest-rate decision, the jobs report and the inflation report. This page shows how far U.S. stocks moved on those days, and when in the day, next to ordinary days.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
+</div></section>
+
+<div id="live" hidden>
+<div class="wrap">
+  <div class="sm-glance">
+    <a class="card sm-tile lead" href="#years" style="text-decoration:none"><span class="sm-lab">Share of all the movement</span><span class="sm-num" id="g-share"></span><p class="say" id="g-share-say"></p><p class="delta" id="g-share-delta"></p><span class="go">See it year by year &rsaquo;</span></a>
+    <a class="card sm-tile" href="#size" style="text-decoration:none"><span class="sm-lab" id="g-size-lab"></span><span class="sm-num" id="g-size"></span><p class="say" id="g-size-say"></p><span class="go">Compare the three &rsaquo;</span></a>
+    <a class="card sm-tile" href="#next" style="text-decoration:none"><span class="sm-lab">Next on the calendar</span><span class="sm-num dm-next" id="g-next"></span><p class="say" id="g-next-say"></p><span class="go">See the coming dates &rsaquo;</span></a>
+  </div>
+  <div class="card sm-panel"><h3>The three kinds of day</h3><p class="cap">Each is on a published calendar months ahead. Everything else is an ordinary day here, including days with other news.</p>
+    <ul class="dm-kinds"><li><i style="background:var(--dm-fed)"></i><span><b>Fed decision days</b><em>Federal Reserve</em></span><p>The last day of each of the eight scheduled meetings a year of the Federal Open Market Committee, the group that sets the Fed’s key interest rate. The decision has come out at 2pm New York time since 2013. Before that the time varied: often 2:15pm, and 12:30pm at meetings with a press conference in 2011 and 2012.</p></li><li><i style="background:var(--dm-jobs)"></i><span><b>Jobs report days</b><em>Bureau of Labor Statistics</em></span><p>The monthly Employment Situation report: how many jobs were added and the unemployment rate. Out at 8:30am, an hour before the stock market opens, usually on the first Friday of the month.</p></li><li><i style="background:var(--dm-cpi)"></i><span><b>Inflation report days</b><em>Bureau of Labor Statistics</em></span><p>The monthly Consumer Price Index: how fast the prices people pay are rising. Out at 8:30am, usually in the second week of the month.</p></li><li><i style="background:var(--dm-ord)"></i><span><b>Ordinary days</b><em>for comparison</em></span><p>Every other trading day. Days of unscheduled Fed announcements are left out of both groups.</p></li></ul></div>
+</div>
+
+<section class="sm-sec" id="size" aria-labelledby="h-size"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-size">Does the market move further on these days?</h2>
+  <p class="lede">We measure each day&rsquo;s move from the previous close to that day&rsquo;s close, and count a fall the same as a rise: a day that fell 1% and a day that rose 1% are both a 1% move. Then we average.</p>
+  <div class="card sm-panel"><h3>Average size of the day&rsquo;s move</h3><p class="cap" id="size-cap"></p>
+    <div class="dm-range" id="size-range" role="group" aria-label="Which years"></div>
+    <ul class="dm-rows" id="size-rows"></ul>
+    <p class="cap dm-read" id="size-read"></p>
+    <details class="sm-d"><summary>See the numbers as a table</summary><div class="dm-tw"><table class="sm-tbl dm-tbl"><thead><tr><th>Kind of day</th><th>Years</th><th class="n">Days</th><th class="n">Average move</th><th class="n">Ordinary days</th><th class="n">Moved 1% or more</th><th>Could chance explain it?</th></tr></thead><tbody id="size-tbl"></tbody></table></div></details></div>
+  <div class="card sm-panel"><h3>Every announcement day as a dot</h3><p class="cap">An average can hide that many of these days are quiet. Each dot is one day since 1994, placed by the size of its move. The scale is stretched at the small end (a square-root scale) so the many quiet days do not pile on top of each other. The grey band is where the middle 80% of ordinary days fall, and the thin line inside it is the typical ordinary day. The thick line on each row is that row&rsquo;s average.</p>
+    <div class="sm-chart" id="dots"></div>
+    <p class="cap dm-read" id="dots-read"></p>
+    <details class="sm-d"><summary>See the numbers as a table</summary><div class="dm-tw"><table class="sm-tbl dm-tbl"><thead><tr><th>Kind of day</th><th class="n">Days</th><th class="n">Quietest 10% under</th><th class="n">Typical (median)</th><th class="n">Busiest 10% over</th></tr></thead><tbody id="dots-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="when" aria-labelledby="h-when"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-when">When in the day does the move happen?</h2>
+  <p class="lede">The jobs and inflation reports come out at 8:30am, before the stock market opens at 9:30. The Fed speaks at 2pm, in the middle of trading. If the news moves prices, the move should show up at those times.</p>
+  <div class="card sm-panel"><h3>Before the opening bell, and during the trading day, since 1994</h3><p class="cap">Average size of the move from the previous close to the opening price (before the bell), and from the open to the close (the trading day). This split uses SPY, the largest fund that tracks the S&amp;P 500, because Yahoo&rsquo;s record of the index has no trustworthy opening price; the fund&rsquo;s figures can differ slightly from the index&rsquo;s. The upright line across each bar is the same measure on ordinary days.</p>
+    <ul class="sm-key" id="when-key"></ul>
+    <ul class="dm-rows dm-pair" id="when-rows"></ul>
+    <p class="cap dm-read" id="when-read"></p>
+    <p class="cap dm-read" id="when-left"></p>
+    <details class="sm-d"><summary>See the numbers as a table</summary><div class="dm-tw"><table class="sm-tbl dm-tbl"><thead><tr><th>Kind of day</th><th class="n">Days</th><th class="n">Before the bell</th><th class="n">Ordinary</th><th class="n">Trading day</th><th class="n">Ordinary</th></tr></thead><tbody id="when-tbl"></tbody></table></div></details></div>
+  <div class="card sm-panel"><h3>Hour by hour, the recent record</h3><p class="cap" id="hours-cap"></p>
+    <ul class="sm-key" id="hours-key"></ul>
+    <div class="sm-chart" id="hours"></div>
+    <p class="cap dm-read" id="hours-read"></p>
+    <details class="sm-d"><summary>See the numbers as a table</summary><div class="dm-tw"><table class="sm-tbl dm-tbl"><thead><tr><th>Hour, New York time</th><th class="n">Fed days</th><th class="n">Jobs days</th><th class="n">Inflation days</th><th class="n">Ordinary</th></tr></thead><tbody id="hours-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="drift" aria-labelledby="h-drift"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-drift">Did stocks tend to rise on Fed days?</h2>
+  <p class="lede">Economists at the Federal Reserve Bank of New York found that from 1994 to 2011 the S&amp;P 500 tended to rise in the 24 hours before the Fed&rsquo;s afternoon announcement. That is a published finding for that period. Here is what our record shows for it and for the years since.</p>
+  <div class="card sm-panel"><h3>Average move on Fed decision days, up counted as plus and down as minus</h3><p class="cap">From the previous close to the close of the Fed day. This is not the same window the researchers used (they measured to 2pm), so it is a rough check, not a repeat of their study.</p>
+    <ul class="dm-rows" id="drift-rows"></ul>
+    <p class="cap dm-read" id="drift-read"></p>
+    <p class="cap dm-read" id="drift-hour"></p>
+    <details class="sm-d"><summary>See the numbers as a table</summary><div class="dm-tw"><table class="sm-tbl dm-tbl"><thead><tr><th>Years</th><th class="n">Fed days</th><th class="n">Average, Fed days</th><th class="n">Average, ordinary days</th><th>Could chance explain it?</th></tr></thead><tbody id="drift-tbl"></tbody></table></div></details>
+    <p class="cap" style="margin-top:12px">This is a record of the past, not a recommendation. A pattern that held in one period can fade once it is widely known.</p></div>
+</div></section>
+
+<section class="sm-sec" id="years" aria-labelledby="h-years"><div class="wrap">
+  <p class="q">Question 4</p>
+  <h2 id="h-years">How much of each year&rsquo;s movement fell on these few days?</h2>
+  <p class="lede" id="years-lede"></p>
+  <div class="card sm-panel"><h3>Share of the year&rsquo;s total movement on announcement days</h3><p class="cap">Movement is every day&rsquo;s move added up, falls counted the same as rises. The bar is the announcement days&rsquo; share of it. The short line is their share of the year&rsquo;s trading days: a bar above its line means those days moved more than their number alone would give them.</p>
+    <ul class="sm-key" id="years-key"></ul>
+    <div class="sm-chart" id="years-chart"></div>
+    <p class="cap dm-read" id="years-read"></p>
+    <p class="cap dm-read" id="net-read"></p>
+    <details class="sm-d"><summary>See the numbers as a table</summary><div class="dm-tw"><table class="sm-tbl dm-tbl"><thead><tr><th>Year</th><th class="n">Announcement days</th><th class="n">Their share of the movement</th><th class="n">Whole year&rsquo;s change</th><th class="n">On announcement days</th><th class="n">On all other days</th></tr></thead><tbody id="years-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="top" aria-labelledby="h-top"><div class="wrap">
+  <p class="q">Question 5</p>
+  <h2 id="h-top">Which announcement days moved the most?</h2>
+  <p class="lede">The twenty biggest one-day moves on announcement days since 1994. A big move on one of these days does not mean the announcement caused it: the day&rsquo;s move includes every other piece of news that day. Each link opens the official release.</p>
+  <div class="card sm-panel"><h3>The biggest moves, largest first</h3><p class="cap">The S&amp;P 500 index, previous close to close.</p>
+    <div class="dm-tw"><table class="sm-tbl dm-tbl dm-top"><thead><tr><th>Day</th><th>Announcement</th><th class="n">The day&rsquo;s move</th></tr></thead><tbody id="top-tbl"></tbody></table></div>
+    <p class="cap dm-read" id="top-read"></p></div>
+  <div class="card sm-panel"><h3>Days with two announcements</h3><p class="cap">Counted once in every total on this page, and in each kind&rsquo;s own row.</p>
+    <div class="dm-tw"><table class="sm-tbl dm-tbl"><thead><tr><th>Announcements</th><th class="n">Days</th><th class="n">Most recent</th></tr></thead><tbody id="over-tbl"></tbody></table></div></div>
+</div></section>
+
+<section class="sm-sec" id="next" aria-labelledby="h-next"><div class="wrap">
+  <p class="q">Question 6</p>
+  <h2 id="h-next">When are the next ones?</h2>
+  <p class="lede">From the official calendars of the Federal Reserve and the Bureau of Labor Statistics. Dates can move, as they did during government shutdowns. This list says nothing about what the next announcements will do.</p>
+  <div class="card sm-panel"><h3>Coming announcement days</h3><p class="cap" id="next-cap"></p>
+    <div class="dm-tw"><table class="sm-tbl dm-tbl"><thead><tr><th>Day</th><th>Announcement</th><th>Time, New York</th></tr></thead><tbody id="next-tbl"></tbody></table></div></div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">This page compares days. It cannot say why a day moved. A jobs day that fell 5% may have fallen on other news entirely, and an ordinary day may carry news just as big as any of these.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What it cannot show</h3><ul>
+      <li>Ordinary days still have news: company earnings, other government reports (such as GDP, which this page does not track), events abroad. They are &ldquo;ordinary&rdquo; only in having none of these three announcements.</li>
+      <li>We do not know what the market expected. A report can match forecasts and move nothing, or surprise and move a lot. The size of the surprise is not in this record.</li>
+      <li>&ldquo;Could chance explain it?&rdquo; uses a rough rule: a gap smaller than two standard errors (a measure of how much an average wobbles from sample to sample) could easily be luck. Daily moves have more extreme days than that rule assumes, so treat a borderline result as borderline.</li>
+      <li id="m-many"></li>
+      <li id="m-hours"></li></ul></div>
+    <div class="card note"><h3>How the numbers are made</h3><ul>
+      <li>Every daily move is the S&amp;P 500 index&rsquo;s close-to-close change. Only the split into before the bell and the trading day uses SPY, the fund that tracks the index, because the index has no trustworthy opening price in this record. The hourly view uses S&amp;P 500 futures.</li>
+      <li id="m-shift"></li>
+      <li id="m-split"></li>
+      <li id="m-fedx"></li>
+      <li>Fed decision days are the last day of each scheduled meeting. Until 1999 the Fed issued a statement only when it changed policy; the meeting day is counted either way.</li>
+      <li id="m-groups"></li>
+      <li id="m-src"></li></ul></div>
+    <div class="card note"><h3>Sources</h3><ul>
+      <li>Fed meeting dates: <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve, FOMC meeting calendars</a> and its historical pages for each year.</li>
+      <li>Release dates: <a href="https://www.bls.gov/bls/news-release/empsit.htm" target="_blank" rel="noopener">BLS archive of Employment Situation releases</a> and <a href="https://www.bls.gov/bls/news-release/cpi.htm" target="_blank" rel="noopener">of Consumer Price Index releases</a>. Coming dates: the BLS schedules for <a href="https://www.bls.gov/schedule/news_release/empsit.htm" target="_blank" rel="noopener">jobs</a> and <a href="https://www.bls.gov/schedule/news_release/cpi.htm" target="_blank" rel="noopener">inflation</a>.</li>
+      <li>Statement times: <a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20130313a.htm" target="_blank" rel="noopener">the Fed&rsquo;s 2013 notice moving them to 2pm</a>.</li>
+      <li>Prices: Yahoo Finance, S&amp;P 500 index daily, SPY daily opens and closes, and E-mini S&amp;P 500 futures hourly, the same feed as <a href="around-the-clock.html">The Market Around the Clock</a>.</li>
+      <li>The published finding on Fed days: <a href="https://www.newyorkfed.org/research/staff_reports/sr512" target="_blank" rel="noopener">Lucca and Moench, &ldquo;The Pre-FOMC Announcement Drift,&rdquo; Federal Reserve Bank of New York</a>.</li>
+      <li>The page refreshes itself after each trading day and picks up newly published dates on its own.</li></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="around-the-clock.html">See the market around the clock &rsaquo;</a><a class="btn" href="who-trades.html">See who is trading &rsaquo;</a></div></div></div>
+</main>
+<footer>Educational analysis, not investment advice. Past patterns in prices do not promise future ones. Independent research by Market Moods.</footer>
+<script>
+/* Shared by the research tools (around-the-clock, who-trades): small DOM helpers, one tooltip, one line chart.
+   Text from data goes in with textContent only. Styles for .sm-chart and .sm-tip live in smart-money/page.css. */
+var MM = (function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg", MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), i, k, c;
+    for (k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else if (k === "cls") e.className = attrs[k]; else if (k === "style") e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (i = 2; i < arguments.length; i++) { c = arguments[i]; if (c == null) continue; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return e;
+  }
+  function s(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function day(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayShort(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]); }
+  function month(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function num(v, dec) { return Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function signed(v, dec) { dec = dec == null ? 1 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + num(r, dec) + "%"; }
+  function pct(v, dec) { return num(v, dec == null ? 1 : dec) + "%"; }
+
+  var tip = h("div", { cls: "sm-tip", role: "status" }); document.body.appendChild(tip);
+  function showTip(node, x, y) {
+    tip.textContent = ""; tip.appendChild(node); tip.classList.add("on");
+    var w = tip.offsetWidth, ht = tip.offsetHeight, L = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)), T = y - ht - 14; if (T < 8) T = y + 18;
+    tip.style.left = L + "px"; tip.style.top = T + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  function tipOn(el, make) {
+    el.addEventListener("pointermove", function (e) { showTip(make(), e.clientX, e.clientY); });
+    el.addEventListener("pointerleave", hideTip);
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); showTip(make(), r.left + r.width / 2, r.top); });
+    el.addEventListener("blur", hideTip);
+  }
+  function tipBox(title) { var d = h("div"); d.appendChild(h("div", { cls: "t", text: title })); for (var i = 1; i < arguments.length; i++) if (arguments[i] != null) d.appendChild(h("div", { text: arguments[i] })); return d; }
+  function tipRows(title, rows) {   // rows: [[css colour, label, value text]]
+    var d = h("div"); d.appendChild(h("div", { cls: "t", text: title }));
+    rows.forEach(function (r) { d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + r[0] }), r[1], h("b", { text: r[2] }))); });
+    return d;
+  }
+
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, raw = span / (want || 5), mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), step = mag, out = [], v;
+    [1, 2, 2.5, 5, 10].some(function (m) { step = m * mag; return span / step <= (want || 5) + 1; });
+    for (v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* line(box, o): o.series = [{name, color, v:[numbers]}], o.x = labels (one per point), o.fmt(v) for axis and tooltip,
+     o.xTick(label, i) -> text or null, o.tipTitle(label, i), o.aria, o.log (values are multiples, drawn on a ratio scale),
+     o.zero (draw a baseline at this value), o.pad (include this value in the range). Redraws when the box changes width. */
+  function line(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var T, f = o.log ? Math.log : function (v) { return v; };
+      if (o.log) { T = [0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter(function (t) { return t >= lo * 0.999 && t <= hi * 1.001; }); if (T.length < 2) T = [lo, hi]; lo = Math.min(lo, T[0]); hi = Math.max(hi, T[T.length - 1]) * 1.04; }
+      else { T = ticks(lo, hi, small ? 4 : 6); var st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; }
+      var X = function (i) { return mL + pw * i / (n - 1); }, Y = function (v) { return mT + ph * (f(hi) - f(v)) / (f(hi) - f(lo)); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = o.fmt(v, true); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < 44) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": i === 0 ? "start" : "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      var ends = o.series.map(function (q) { return { q: q, y: Y(q.v[n - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+      for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 17) ends[k].y = ends[k - 1].y + 17;
+      o.series.forEach(function (q) {
+        var d = q.v.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); }).join("");
+        svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + q.color }));
+        svg.appendChild(s("circle", { cx: X(n - 1), cy: Y(q.v[n - 1]), r: 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (!small) ends.forEach(function (e) { var t = s("text", { x: mL + pw + 12, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[n - 1]); svg.appendChild(t); });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), i = Math.round((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (n - 1)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        showTip(tipRows(o.tipTitle(o.x[i], i), o.series.map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; })), e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._mmObs) { var lastW = box.clientWidth; box._mmObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._mmDraw(); } }); box._mmObs.observe(box); }
+    box._mmDraw = draw;
+  }
+
+  function key(el, items) { el.textContent = ""; items.forEach(function (q) { el.appendChild(h("li", null, h("i", { cls: q[2] ? "ln" : "", style: "background:" + q[0] }), q[1])); }); }
+  function load(url, fns, after) {
+    fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
+      $("load").hidden = true; $("live").hidden = false;   // charts need their real width, known only once the page is shown
+      fns.forEach(function (fn) { fn(D); }); if (after) after(D);
+    }).catch(function (e) { var L = $("load"); L.textContent = "The numbers could not be loaded just now. Please reload the page in a minute."; if (window.console) console.error(e); });
+  }
+  return { $: $, h: h, s: s, day: day, dayShort: dayShort, month: month, num: num, signed: signed, pct: pct, showTip: showTip, hideTip: hideTip, tipOn: tipOn, tipBox: tipBox, tipRows: tipRows, ticks: ticks, line: line, key: key, load: load };
+})();
+
+/* days-that-matter page: reads ../data/days-that-matter.json and draws everything. Uses MM from tools-shared/kit.js. */
+(function () {
+  "use strict";
+  var $ = MM.$, h = MM.h, s = MM.s;
+  var K = { fed: ["Fed decision days", "var(--dm-fed)", "Fed rate decision", "Fed"], jobs: ["Jobs report days", "var(--dm-jobs)", "Jobs report", "jobs"],
+            cpi: ["Inflation report days", "var(--dm-cpi)", "Inflation report", "inflation"], any: ["All announcement days", "var(--ink-2)", "Any of the three", "announcement"],
+            ord: ["Ordinary days", "var(--dm-ord)", "Ordinary", "ordinary"] };
+  var TYPES = ["fed", "jobs", "cpi"], PRE = "var(--dm-pre)", DAYC = "var(--dm-day)";
+  var MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  function p2(v) { return MM.pct(v, 2); }
+  function yrs(a, b) { return a === b ? String(a) : a + "–" + b; }
+  function differs(a, b) { return !!(a.se && b.se) && Math.abs(a.m - b.m) >= 2 * Math.sqrt(a.se * a.se + b.se * b.se); }
+  function hourName(hh) { return (hh % 12 || 12) + (hh < 12 ? "am" : "pm"); }
+  function refMonth(r) { var p = r.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function row(cells, labels) {   /* table row; data-label lets phones stack each row into a card */
+    var tr = h("tr");
+    cells.forEach(function (c, i) { var td = h("td", { cls: c[1] ? "n" : "" }); if (typeof c[0] === "string") td.textContent = c[0]; else td.appendChild(c[0]); td.setAttribute("data-label", labels[i]); tr.appendChild(td); });
+    return tr;
+  }
+  function heads(tb) { return Array.prototype.map.call(tb.parentNode.querySelectorAll("thead th"), function (t) { return t.textContent; }); }
+  function swatch(k) { return h("span", { cls: "dm-tag" }, h("i", { style: "background:" + K[k][1] }), K[k][2]); }
+  function chance(d) { return d ? "Unlikely: the gap is large" : "Possibly: the gap is small"; }
+  function fill(k, w) { return "width:" + w + "%;" + (k === "ord" ? "background:transparent;box-shadow:inset 0 0 0 1.5px " + K.ord[1] : "background:" + K[k][1]); }
+
+  function glance(D) {
+    var S = D.stats, best = null;
+    $("g-share").textContent = MM.pct(D.share.move, 1);
+    $("g-share-say").textContent = "of the market’s up-and-down movement since " + D.from.slice(0, 4) + " came on the " + MM.num(D.anyDays, 0) + " announcement days, which are " + MM.pct(D.share.days, 1) + " of all trading days.";
+    $("g-share-delta").textContent = "Movement is every day’s move added up, falls counted the same as rises. The S&P 500 index, close to close.";
+    TYPES.forEach(function (k) { var r = S[k][0].size.m / S.ord[0].size.m; if (!best || r > best[1]) best = [k, r]; });
+    var b = S[best[0]][0], o = S.ord[0];
+    $("g-size-lab").textContent = K[best[0]][0];
+    $("g-size").textContent = (best[1] >= 1 ? "+" : "−") + MM.num(Math.abs(100 * (best[1] - 1)), 0) + "%";
+    $("g-size-say").textContent = "larger moves than ordinary days on average: " + p2(b.size.m) + " against " + p2(o.size.m) + ", over " + MM.num(b.size.n, 0) + " " + K[best[0]][3] + " days since " + D.from.slice(0, 4) + ". The largest gap of the three kinds" + (b.sizeDiff ? "" : ", and even it could be chance") + "." + (function () { var o2 = TYPES.filter(function (k) { return k !== best[0]; }), ch = o2.filter(function (k) { return !S[k][0].sizeDiff; }); return ch.length === o2.length ? " For " + o2.map(function (k) { return K[k][3]; }).join(" and ") + " days the gap is within chance." : ""; })();
+    var n = D.next[0];
+    if (n) { $("g-next").textContent = MM.day(n.d); $("g-next-say").textContent = K[n.type][2] + ", " + n.time + " New York time, from the official calendar."; }
+    else { $("g-next").textContent = "Not yet set"; $("g-next-say").textContent = "The official calendars list no coming dates just now."; }
+    var st = $("stamp"); st.textContent = "";
+    [["Prices to ", MM.day(D.to)], ["Daily record from ", MM.day(D.from)], ["Hourly record from ", MM.day(D.hourly.from)]].forEach(function (p) { st.appendChild(h("li", null, p[0], h("b", { text: p[1] }))); });
+  }
+
+  /* ---- Q1: size ---- */
+  function size(D) {
+    var S = D.stats, P = [[D.stats.ord[0].from, D.stats.ord[0].to]].concat(D.periods), sel = 0, box = $("size-rows"), rg = $("size-range");
+    P.forEach(function (p, i) { var b = h("button", { type: "button", "aria-pressed": i === 0 ? "true" : "false", text: i === 0 ? "All years" : yrs(p[0], p[1]) }); b.addEventListener("click", function () { sel = i; Array.prototype.forEach.call(rg.children, function (o, j) { o.setAttribute("aria-pressed", j === i ? "true" : "false"); }); draw(); }); rg.appendChild(b); });
+    function draw() {
+      var o = S.ord[sel], max = 0, ks = TYPES.concat(["any", "ord"]);
+      ks.forEach(function (k) { max = Math.max(max, S[k][sel].size.m); });
+      box.textContent = "";
+      ks.forEach(function (k) {
+        var p = S[k][sel], li = h("li", { tabindex: 0 }), bar = h("span", { cls: "dm-bar" });
+        bar.appendChild(h("i", { style: fill(k, (100 * p.size.m / max / 1.08).toFixed(1)) }));
+        if (k !== "ord") bar.appendChild(h("s", { style: "left:" + (100 * o.size.m / max / 1.08).toFixed(1) + "%" }));
+        var vd = k === "ord" ? "The baseline" : p.sizeDiff ? (p.size.m > o.size.m ? "Larger than ordinary days, beyond chance" : "Smaller than ordinary days, beyond chance") : "About the same as ordinary days; the gap can be chance";
+        li.appendChild(h("span", { cls: "nm" }, h("i", { style: "background:" + K[k][1] }), K[k][0]));
+        li.appendChild(h("span", { cls: "ct", text: MM.num(p.size.n, 0) + " days" }));
+        li.appendChild(bar); li.appendChild(h("b", { cls: "v", text: p2(p.size.m) }));
+        li.appendChild(h("span", { cls: "vd" + (p.sizeDiff ? " yes" : ""), text: vd }));
+        MM.tipOn(li, function () { return MM.tipBox(K[k][0] + ", " + yrs(p.from, p.to), MM.num(p.size.n, 0) + " days. Average move " + p2(p.size.m) + " (give or take " + p2(2 * p.size.se) + ").", k === "ord" ? null : "Ordinary days: " + p2(o.size.m) + ".", "Days that moved 1% or more: " + MM.pct(p.big, 0) + "."); });
+        box.appendChild(li);
+      });
+      var ranked = TYPES.slice().sort(function (a, b) { return S[b][sel].size.m - S[a][sel].size.m; }), top = S[ranked[0]][sel];
+      var same = TYPES.filter(function (k) { return !S[k][sel].sizeDiff; }).map(function (k) { return K[k][3]; });
+      $("size-read").textContent = "In " + yrs(o.from, o.to) + ", " + K[ranked[0]][3] + " days moved the most: " + p2(top.size.m) + " on average, against " + p2(o.size.m) + " on ordinary days" + (top.sizeDiff ? ", a gap larger than chance would usually give." : ", but the gap is small enough to be chance.") +
+        (same.length ? " For " + (same.length === 1 ? same[0] + " days" : same.slice(0, -1).join(", ") + " and " + same[same.length - 1] + " days") + " the difference from ordinary days is within what chance could give." : " All three kinds differ from ordinary days by more than chance would usually give.");
+      $("size-cap").textContent = "The S&P 500 index, previous close to close, " + yrs(o.from, o.to) + ". The upright line across each bar is the ordinary-day average. Choose a decade to see whether it has changed.";
+    }
+    draw();
+    var tb = $("size-tbl"), L = heads(tb);
+    TYPES.concat(["any", "ord"]).forEach(function (k) {
+      S[k].forEach(function (p, i) { var o = S.ord[i]; tb.appendChild(row([[K[k][0]], [yrs(p.from, p.to)], [MM.num(p.size.n, 0), 1], [p2(p.size.m), 1], [p2(o.size.m), 1], [MM.pct(p.big, 0), 1], [k === "ord" ? "Baseline" : chance(p.sizeDiff)]], L)); });
+    });
+  }
+
+  function dots(D) {
+    var box = $("dots"), sp = D.spread[0], rowsK = TYPES, per = {};
+    rowsK.forEach(function (k) { per[k] = D.dots.filter(function (d) { return d[1].split("+").indexOf(k) >= 0; }).map(function (d) { return { d: d[0], v: Math.abs(d[2]) / 100, t: d[1] }; }); });
+    var CAP = 6;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, mL = small ? 8 : 150, mR = 14, mT = small ? 26 : 8, rh = small ? 92 : 78, mB = 28, ht = mT + rh * 3 + mB + (small ? 2 * 20 : 0);
+      var pw = w - mL - mR, X = function (v) { return mL + pw * Math.sqrt(Math.min(v, CAP) / CAP); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": "Each announcement day since 1994 as a dot, placed by the size of its move, with the range of ordinary days behind. The table below has the numbers." }); box.appendChild(svg);
+      var pts = [];
+      rowsK.forEach(function (k, r) {
+        var y0 = mT + r * (rh + (small ? 20 : 0)), cy = y0 + rh / 2;
+        svg.appendChild(s("rect", { x: X(sp.p10), width: X(sp.p90) - X(sp.p10), y: y0 + 6, height: rh - 12, rx: 6, "class": "dm-band" }));
+        svg.appendChild(s("line", { x1: X(sp.p50), x2: X(sp.p50), y1: y0 + 6, y2: y0 + rh - 6, "class": "dm-med" }));
+        var lab = s("text", { x: small ? mL : mL - 14, y: small ? y0 - 6 : cy + 4, "text-anchor": small ? "start" : "end", "class": "dm-lab" }); lab.textContent = K[k][0]; svg.appendChild(lab);
+        per[k].forEach(function (p, i) {
+          var j = Math.sin((i + 1) * 12.9898 + r * 78.233) * 43758.5453; j = j - Math.floor(j);
+          var cx = X(p.v), cyy = cy + (j - 0.5) * (rh - 24);
+          svg.appendChild(s("circle", { cx: cx.toFixed(1), cy: cyy.toFixed(1), r: small ? 2.2 : 2.8, "class": "dm-dot", style: "fill:" + K[k][1] + ";fill-opacity:.62" }));
+          pts.push([cx, cyy, p, k]);
+        });
+        var m = per[k].reduce(function (t, p) { return t + p.v; }, 0) / per[k].length;
+        svg.appendChild(s("line", { x1: X(m), x2: X(m), y1: cy - rh / 2 + 4, y2: cy + rh / 2 - 4, "class": "dm-mean" }));
+      });
+      var yb = ht - mB;
+      (small ? [0, 1, 2, 3, 6] : [0, 0.5, 1, 2, 3, 4, 6]).forEach(function (v) {
+        svg.appendChild(s("line", { x1: X(v), x2: X(v), y1: yb, y2: yb + 4, "class": "zero" }));
+        var t = s("text", { x: X(v), y: ht - 8, "text-anchor": v === 0 ? "start" : v === CAP ? "end" : "middle" }); t.textContent = v === CAP ? "6% or more" : v + "%"; svg.appendChild(t);
+      });
+      svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: yb, y2: yb, "class": "zero" }));
+      var hit = s("rect", { x: 0, y: 0, width: w, height: yb, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), x = (e.clientX - r.left) * w / r.width, y = (e.clientY - r.top) * ht / r.height, best = null, bd = 144;
+        pts.forEach(function (p) { var d = (p[0] - x) * (p[0] - x) + (p[1] - y) * (p[1] - y); if (d < bd) { bd = d; best = p; } });
+        if (!best) { MM.hideTip(); return; }
+        var p = best[2], kinds = TYPES.filter(function (k) { return p.t.split("+").indexOf(k) >= 0; }).map(function (k) { return K[k][2]; }).join(" and ");
+        MM.showTip(MM.tipBox(MM.day(p.d), kinds + ".", "The market moved " + p2(p.v) + ", up or down."), e.clientX, e.clientY);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at); hit.addEventListener("pointerleave", MM.hideTip);
+    }
+    draw(); if (window.ResizeObserver) { var lastW = box.clientWidth; new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; draw(); } }).observe(box); }
+    function q(a, f) { var v = a.map(function (p) { return p.v; }).sort(function (x, y) { return x - y; }); return v[Math.min(v.length - 1, Math.floor(f * v.length))]; }
+    var tb = $("dots-tbl"), L = heads(tb);
+    rowsK.forEach(function (k) { tb.appendChild(row([[K[k][0]], [MM.num(per[k].length, 0), 1], [p2(q(per[k], 0.1)), 1], [p2(q(per[k], 0.5)), 1], [p2(q(per[k], 0.9)), 1]], L)); });
+    tb.appendChild(row([[K.ord[0]], [MM.num(sp.n, 0), 1], [p2(sp.p10), 1], [p2(sp.p50), 1], [p2(sp.p90), 1]], L));
+    var quiet = rowsK.map(function (k) { return [k, per[k].filter(function (p) { return p.v < sp.p50; }).length / per[k].length]; });
+    $("dots-read").textContent = "A typical ordinary day moved " + p2(sp.p50) + ". " + quiet.map(function (x) { return MM.pct(100 * x[1], 0) + " of " + K[x[0]][3] + " days"; }).join(", ").replace(/, ([^,]*)$/, " and $1") + " moved less than that. Each kind of day has quiet days and a few very large ones, which pull the average up.";
+  }
+
+  /* ---- Q2: when ---- */
+  function when(D) {
+    var S = D.stats, o = S.ord[0], max = 0, box = $("when-rows");
+    MM.key($("when-key"), [[PRE, "Before the bell: previous close to the open"], [DAYC, "Trading day: open to close"], ["var(--ink)", "Upright line: ordinary days"]]);
+    TYPES.concat(["ord"]).forEach(function (k) { max = Math.max(max, S[k][0].on.m, S[k][0].dy.m); });
+    TYPES.concat(["ord"]).forEach(function (k) {
+      var p = S[k][0], li = h("li", { tabindex: 0 }), two = h("span", { cls: "dm-two" });
+      [["on", PRE], ["dy", DAYC]].forEach(function (c) {
+        var bar = h("span", { cls: "dm-bar" }); bar.appendChild(h("i", { style: "width:" + (100 * p[c[0]].m / max / 1.05).toFixed(1) + "%;background:" + c[1] }));
+        if (k !== "ord") bar.appendChild(h("s", { style: "left:" + (100 * o[c[0]].m / max / 1.05).toFixed(1) + "%" }));
+        two.appendChild(h("span", null, bar, h("b", { text: p2(p[c[0]].m) })));
+      });
+      li.appendChild(h("span", { cls: "nm" }, h("i", { style: "background:" + K[k][1] }), K[k][0]));
+      li.appendChild(h("span", { cls: "ct", text: MM.num(p.on.n, 0) + " days" }));
+      li.appendChild(two);
+      li.appendChild(h("span", { cls: "vd", text: k === "ord" ? "The baseline" : "Before the bell " + (p.onDiff ? (p.on.m > o.on.m ? "larger" : "smaller") + " than ordinary, beyond chance" : "about ordinary") + "; trading day " + (p.dyDiff ? (p.dy.m > o.dy.m ? "larger" : "smaller") + ", beyond chance" : "about ordinary") + "." }));
+      MM.tipOn(li, function () { return MM.tipBox(K[k][0] + ", " + yrs(p.from, p.to), "Before the bell: " + p2(p.on.m) + (k === "ord" ? "" : " (ordinary " + p2(o.on.m) + ")"), "Trading day: " + p2(p.dy.m) + (k === "ord" ? "" : " (ordinary " + p2(o.dy.m) + ")"), MM.num(p.size.n, 0) + " days."); });
+      box.appendChild(li);
+    });
+    var j = S.jobs[0], c = S.cpi[0], f = S.fed[0];
+    $("when-left").textContent = "Day counts here leave out " + D.noSplit.length + " days on which Yahoo’s record of SPY has no usable opening price (it is only a copy of the close); those days still count everywhere else on the page.";
+    $("when-read").textContent = "On jobs days the move before the bell averaged " + p2(j.on.m) + " and on inflation days " + p2(c.on.m) + ", against " + p2(o.on.m) + " on ordinary days: " + (j.onDiff && c.onDiff ? "both larger than chance would usually give, which fits reports that come out at 8:30am." : j.onDiff || c.onDiff ? "only the " + (j.onDiff ? "jobs" : "inflation") + " gap is larger than chance would usually give." : "gaps small enough to be chance.") +
+      " On Fed days the trading-day move averaged " + p2(f.dy.m) + " against " + p2(o.dy.m) + (f.dyDiff ? ", a gap beyond chance." : ", a gap small enough to be chance.");
+    var tb = $("when-tbl"), L = heads(tb);
+    TYPES.concat(["ord"]).forEach(function (k) { S[k].forEach(function (p, i) { tb.appendChild(row([[K[k][0] + ", " + yrs(p.from, p.to)], [MM.num(p.on.n, 0), 1], [p2(p.on.m), 1], [p2(S.ord[i].on.m), 1], [p2(p.dy.m), 1], [p2(S.ord[i].dy.m), 1]], L)); }); });
+  }
+
+  function hours(D) {
+    var H = D.hourly, P = H.profile, ks = TYPES.concat(["ord"]), x = H.hours.map(function (hh) { return hourName(hh); });
+    function val(k, i) { var v = P[k].hours[i].m; return v == null ? 0 : v; }
+    var ser = ks.map(function (k) { return { name: K[k][0].replace(" days", ""), color: K[k][1], v: H.hours.map(function (_, i) { return val(k, i); }) }; });
+    var hb = $("hours");
+    MM.line(hb, { x: x, series: ser, zero: 0, pad: 0, mR: 20, fmt: function (v, axis) { return v.toFixed(axis ? 1 : 2) + "%"; },
+      xTick: function (lab, i) { return H.hours[i] % 3 === 0 ? lab : null; }, tipTitle: function (lab, i) { return lab + " to " + hourName((H.hours[i] + 1) % 24) + ", New York time"; },
+      aria: "Average size of the move in each hour of the day for S&P 500 futures, on Fed days, jobs days, inflation days and ordinary days. The table below has the numbers." });
+    /* the shared chart labels each line's last point; here the last point is just the 4pm hour, so drop those labels */
+    var orig = hb._mmDraw; hb._mmDraw = function () {
+      orig(); Array.prototype.forEach.call(hb.querySelectorAll("text.end"), function (t) { t.remove(); });
+      /* mark the report hour and the Fed hour; positions follow kit.js line(): mL 52, mR 14 on phones else ours, top 12 */
+      var svg = hb.querySelector("svg"); if (!svg) return;
+      var w = +svg.getAttribute("width"), ht = +svg.getAttribute("height"), mL = 52, mR = w < 560 ? 14 : 20, pw = w - mL - mR, n = H.hours.length;
+      (w < 560 ? [[8, "8:30 reports"], [14, "2pm Fed"]] : [[8, "8am hour: reports at 8:30"], [14, "2pm hour: Fed"]]).forEach(function (m) {
+        var i = H.hours.indexOf(m[0]); if (i < 0) return;
+        var x0 = mL + pw * i / (n - 1);
+        svg.insertBefore(s("line", { x1: x0, x2: x0, y1: 12, y2: ht - 26, "class": "dm-hmark" }), svg.firstChild);
+        var end = w < 560 || x0 > w - 150, t = s("text", { x: end ? x0 - 4 : x0 + 4, y: 24, "text-anchor": end ? "end" : "start", "class": "dm-hlab" }); t.textContent = m[1]; svg.appendChild(t);
+      });
+    }; hb._mmDraw();
+    MM.key($("hours-key"), ks.map(function (k) { return [K[k][1], K[k][0].replace(" days", "") + " (" + P[k].days + " days)", 1]; }));
+    $("hours-cap").textContent = "S&P 500 futures, which trade almost around the clock, " + MM.day(H.from) + " to " + MM.day(H.to) + ". Each line is the average size of the move inside each hour, up or down, from 6pm the evening before to 5pm. Hourly prices only reach back this far, and each kind has only a couple of dozen days, so single hours are rough.";
+    var i8 = H.hours.indexOf(8), i14 = H.hours.indexOf(14), o8 = P.ord.hours[i8], o14 = P.ord.hours[i14];
+    function cmp(k, i, oh) { var e = P[k].hours[i]; return p2(e.m) + " on " + K[k][3] + " days against " + p2(oh.m) + " on ordinary days" + (differs(e, oh) ? "" : " (a gap that could be chance)"); }
+    $("hours-read").textContent = "In the 8am hour, when the reports come out at 8:30, the futures moved " + cmp("jobs", i8, o8) + ", and " + cmp("cpi", i8, o8) + ". In the 2pm hour, when the Fed announces, they moved " + cmp("fed", i14, o14) + ".";
+    var tb = $("hours-tbl"), L = heads(tb);
+    H.hours.forEach(function (hh, i) { tb.appendChild(row([[hourName(hh) + " to " + hourName((hh + 1) % 24)]].concat(ks.map(function (k) { var v = P[k].hours[i]; return [v.m == null ? "–" : p2(v.m), 1]; })), L)); });
+    $("m-hours").textContent = "The hourly chart covers only " + MM.day(H.from) + " to " + MM.day(H.to) + ": Yahoo serves about two years of hourly futures prices, and the record grows by a day after each trading day. An hour in which the futures switch from one contract to the next is left out.";
+  }
+
+  /* ---- Q3: Fed-day drift ---- */
+  function drift(D) {
+    var R = D.drift, box = $("drift-rows"), max = 0;
+    R.forEach(function (r) { max = Math.max(max, Math.abs(r.fed.m), Math.abs(r.ord.m)); });
+    R.forEach(function (r) {
+      [["fed", r.fed], ["ord", r.ord]].forEach(function (q) {
+        var li = h("li", { tabindex: 0 }), bar = h("span", { cls: "dm-bar" });
+        bar.appendChild(h("i", { style: fill(q[0], (100 * Math.abs(q[1].m) / max / 1.08).toFixed(1)) }));
+        li.appendChild(h("span", { cls: "nm" }, h("i", { style: "background:" + K[q[0]][1] }), K[q[0]][0] + ", " + yrs(r.from, r.to)));
+        li.appendChild(h("span", { cls: "ct", text: MM.num(q[1].n, 0) + " days" }));
+        li.appendChild(bar); li.appendChild(h("b", { cls: "v", text: MM.signed(q[1].m, 2) }));
+        li.appendChild(h("span", { cls: "vd" + (q[0] === "fed" && r.diff ? " yes" : ""), text: q[0] === "fed" ? (r.diff ? "Higher than ordinary days, beyond chance" : "The gap from ordinary days can be chance") : "The baseline" }));
+        MM.tipOn(li, function () { return MM.tipBox(K[q[0]][0] + ", " + yrs(r.from, r.to), "Average move " + MM.signed(q[1].m, 2) + ", give or take " + p2(2 * q[1].se) + ".", MM.num(q[1].n, 0) + " days."); });
+        box.appendChild(li);
+      });
+    });
+    var a = R[0], b = R[1];
+    $("drift-read").textContent = "In " + yrs(a.from, a.to) + ", the period of the published study, Fed days averaged " + MM.signed(a.fed.m, 2) + " against " + MM.signed(a.ord.m, 2) + " on ordinary days" + (a.diff ? ", a gap larger than chance would usually give. " : ", a gap that could be chance. ") +
+      "In " + yrs(b.from, b.to) + " they averaged " + MM.signed(b.fed.m, 2) + " against " + MM.signed(b.ord.m, 2) + (b.diff ? ", still a gap beyond chance." : ", a gap small enough to be chance.");
+    var F = D.hourly.fed, i14 = D.hourly.hours.indexOf(14), o14 = D.hourly.profile.ord.hours[i14];
+    $("drift-hour").textContent = "The hourly record (" + F.pre.n + " Fed days since " + MM.month(D.hourly.from) + ") can measure up to 2pm: from 6pm the evening before to 2pm, futures moved " + MM.signed(F.pre.m, 2) + " on average on Fed days, against " + MM.signed(F.ordPre.m, 2) + " over the same hours of ordinary days" + (differs(F.pre, F.ordPre) ? ", a gap beyond chance." : "; with so few days, that gap could easily be chance.") +
+      " In the 2pm hour itself the move averaged " + p2(F.absAnn.m) + " in size, against " + p2(o14.m) + " in that hour on ordinary days.";
+    var tb = $("drift-tbl"), L = heads(tb);
+    R.forEach(function (r) { tb.appendChild(row([[yrs(r.from, r.to)], [MM.num(r.fed.n, 0), 1], [MM.signed(r.fed.m, 2), 1], [MM.signed(r.ord.m, 2), 1], [chance(r.diff)]], L)); });
+  }
+
+  /* ---- Q4: years ---- */
+  function years(D) {
+    var Y = D.years, box = $("years-chart");
+    $("years-lede").textContent = "Of the " + MM.num(D.days, 0) + " trading days since " + D.from.slice(0, 4) + ", " + MM.num(D.anyDays, 0) + " (" + MM.pct(D.share.days, 1) + ") carried at least one of these announcements. If they were like other days, they would carry about the same share of the year’s up-and-down movement. Here is what they carried.";
+    MM.key($("years-key"), [["var(--ink-2)", "Announcement days’ share of the movement"], ["var(--ink)", "Their share of the trading days", 1]]);
+    function draw() {
+      var w = Math.max(300, box.clientWidth), ht = w < 560 ? 230 : 270, mL = 44, mR = 6, mT = 10, mB = 24, pw = w - mL - mR, ph = ht - mT - mB, hi = 0;
+      Y.forEach(function (y) { hi = Math.max(hi, y.move, 100 * y.ev / y.days); });
+      var T = MM.ticks(0, hi, 5); if (T[T.length - 1] < hi) T.push(T[T.length - 1] + (T[1] - T[0])); hi = T[T.length - 1];
+      var Yp = function (v) { return mT + ph * (hi - v) / hi; }, bw = pw / Y.length;
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": "For each year, the share of the market's total movement that came on announcement days, against their share of trading days. The table below has the numbers." }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Yp(v), y2: Yp(v), "class": v === 0 ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Yp(v) + 4, "text-anchor": "end" }); t.textContent = v + "%"; svg.appendChild(t); });
+      Y.forEach(function (y, k) {
+        var x0 = mL + bw * k, cw = Math.max(2, bw * 0.62), ds = 100 * y.ev / y.days;
+        svg.appendChild(s("rect", { x: (x0 + bw * 0.19).toFixed(1), width: cw.toFixed(1), y: Yp(y.move).toFixed(1), height: Math.max(0.8, Yp(0) - Yp(y.move)).toFixed(1), "class": "dm-ybar", rx: 1 }));
+        svg.appendChild(s("line", { x1: (x0 + bw * 0.08).toFixed(1), x2: (x0 + bw * 0.92).toFixed(1), y1: Yp(ds).toFixed(1), y2: Yp(ds).toFixed(1), "class": "dm-ytick" }));
+        var hit = s("rect", { x: x0, width: bw, y: mT, height: ph, fill: "transparent", tabindex: 0, role: "img", "aria-label": y.y + ": " + MM.pct(y.move, 1) + " of the movement on " + y.ev + " of " + y.days + " days" });
+        MM.tipOn(hit, function () { return MM.tipBox(y.y + (y.part ? " so far" : ""), y.ev + " announcement days of " + y.days + " (" + MM.pct(ds, 1) + ").", "They carried " + MM.pct(y.move, 1) + " of the year’s movement.", "The year’s change: " + MM.signed(y.net, 1) + "; on announcement days " + MM.signed(y.netEv, 1) + ", on all other days " + MM.signed(y.netRest, 1) + "."); });
+        svg.appendChild(hit);
+        if (y.y % 5 === 0) { var t = s("text", { x: x0 + bw / 2, y: ht - 6, "text-anchor": "middle" }); t.textContent = y.y; svg.appendChild(t); }
+      });
+    }
+    draw(); if (window.ResizeObserver) { var lastW = box.clientWidth; new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; draw(); } }).observe(box); }
+    var full = Y.filter(function (y) { return !y.part; }), more = full.filter(function (y) { return y.move > 100 * y.ev / y.days; }).length;
+    var hiY = full.slice().sort(function (a, b) { return b.move - a.move; })[0];
+    $("years-read").textContent = "In " + more + " of " + full.length + " full years, announcement days carried more of the movement than their share of the days. Over the whole record they carried " + MM.pct(D.share.move, 1) + " of it on " + MM.pct(D.share.days, 1) + " of the days, a small edge of " + MM.num(D.share.move - D.share.days, 1) + " percentage points. The highest year was " + hiY.y + ", at " + MM.pct(hiY.move, 1) + ".";
+    var ev = 1, rest = 1, negEv = 0;
+    Y.forEach(function (y) { ev *= 1 + y.netEv / 100; rest *= 1 + y.netRest / 100; if (!y.part && y.netEv < 0) negEv++; });
+    $("net-read").textContent = "The net change is another matter. Added up since " + Y[0].y + ", the announcement days came to " + MM.signed(100 * (ev - 1), 0) + " and all other days, which are far more numerous, to " + MM.signed(100 * (rest - 1), 0) + ". Day for day, announcement days averaged " + MM.signed(D.stats.any[0].net.m, 2) + " against " + MM.signed(D.stats.ord[0].net.m, 2) + " for ordinary days" + (D.stats.any[0].netDiff ? ", a gap beyond chance" : ", a gap small enough to be chance") + ". Announcement days lost ground in " + negEv + " of " + full.length + " full years. This is a record, not a way to trade: it leaves out costs and says nothing about the next announcement.";
+    var tb = $("years-tbl"), L = heads(tb);
+    Y.slice().reverse().forEach(function (y) { tb.appendChild(row([[y.y + (y.part ? " so far" : "")], [y.ev + " of " + y.days, 1], [MM.pct(y.move, 1), 1], [MM.signed(y.net, 1), 1], [MM.signed(y.netEv, 1), 1], [MM.signed(y.netRest, 1), 1]], L)); });
+  }
+
+  /* ---- Q5: the record days ---- */
+  function top(D) {
+    var tb = $("top-tbl"), L = heads(tb), cnt = { fed: 0, jobs: 0, cpi: 0 };
+    D.top.forEach(function (t) {
+      var cell = h("span");
+      t.events.forEach(function (e) {
+        cnt[e.type]++;
+        var lab = K[e.type][2] + (e.ref ? " (" + refMonth(e.ref) + ")" : "") + (e.released !== t.d ? ", released " + MM.dayShort(e.released) + " while the market was shut" : "");
+        var tag = h("span", { cls: "dm-tag" }, h("i", { style: "background:" + K[e.type][1] }));
+        tag.appendChild(e.url ? h("a", { href: e.url, target: "_blank", rel: "noopener", text: lab }) : document.createTextNode(lab));
+        cell.appendChild(tag);
+      });
+      tb.appendChild(row([[MM.day(t.d)], [cell], [MM.signed(t.cc, 2), 1]], L));
+    });
+    var c = D.counts;
+    $("top-read").textContent = "Of these " + D.top.length + ": " + cnt.jobs + " jobs days, " + cnt.cpi + " inflation days and " + cnt.fed + " Fed days (a day with two announcements counts for both). Across all announcement days the mix is " + c.jobs + " jobs, " + c.cpi + " inflation and " + c.fed + " Fed." + (function () { var by = {}; D.top.forEach(function (t) { var y = t.d.slice(0, 4); by[y] = (by[y] || 0) + 1; }); var ys = Object.keys(by).filter(function (y) { return by[y] > 1; }).sort(); return ys.length ? " Years with more than one of them: " + ys.map(function (y) { return y + " (" + by[y] + ")"; }).join(", ") + "." : ""; })();
+    var ot = $("over-tbl"), OL = heads(ot);
+    if (!D.overlaps.length) ot.appendChild(row([["None so far"], ["0", 1], ["", 1]], OL));
+    D.overlaps.forEach(function (o) { ot.appendChild(row([[o.types.split("+").map(function (k) { return K[k][2]; }).map(function (x, i) { return i ? x.toLowerCase() : x; }).join(" and ")], [String(o.n), 1], [MM.day(o.last), 1]], OL)); });
+  }
+
+  /* ---- Q6: coming dates ---- */
+  function next(D) {
+    var tb = $("next-tbl"), L = heads(tb);
+    D.next.slice(0, 14).forEach(function (n) { tb.appendChild(row([[MM.day(n.d)], [swatch(n.type)], [n.time]], L)); });
+    $("next-cap").textContent = D.next.length ? "The next " + Math.min(14, D.next.length) + " dates published by the Fed and the BLS, as read on " + MM.day(D.read_on || D.generated_at.slice(0, 10)) + " (New York date)" + "." : "The official calendars list no coming dates just now.";
+  }
+
+  function method(D) {
+    var sh = D.shifted.filter(function (x) { return x[1] !== "fedx"; });
+    $("m-shift").textContent = sh.length + " reports came out on a day the stock market was shut (" + sh.filter(function (x) { return x[1] === "jobs"; }).length + " jobs reports and " + sh.filter(function (x) { return x[1] === "cpi"; }).length + " inflation reports, mostly on Good Friday). Each counts on the next trading day, the first chance prices had to react.";
+    $("m-split").textContent = "On " + D.noSplit.length + " days Yahoo’s record of SPY gives an opening price that is only a copy of the close, although prices moved during the day. For those days the whole day’s move is used, but the split into before the bell and trading day is left out.";
+    var S = D.stats, nComp = (TYPES.length + 1) * S.ord.length * 4 + D.drift.length, minN = Infinity, minK = "";
+    TYPES.forEach(function (k) { S[k].slice(1).forEach(function (p) { if (p.size.n < minN) { minN = p.size.n; minK = K[k][3]; } }); });
+    $("m-groups").textContent = "Years are grouped into decades; the latest group runs to today. The smallest group is " + minN + " " + minK + " days, so a decade’s figures wobble more than the all-years figures.";
+    $("m-many").textContent = "The page tests about " + nComp + " gaps against ordinary days. With that many, one or two can pass the two-standard-error rule by luck alone.";
+    $("m-fedx").textContent = D.counts.fedx + " unscheduled Fed announcements since " + D.from.slice(0, 4) + ", such as the emergency rate cuts of 2001, 2008 and March 2020, were on no calendar. Those days are left out of both groups. Other unplanned Fed news, such as speeches or announcements not listed on the Fed’s meeting calendars, stays in the ordinary days.";
+    var src = D.eventSources, word = function (k) { return src[k] === "live" ? "read from the official page" : src[k]; };
+    $("m-src").textContent = "On the latest run, Fed dates were " + word("fed") + ", jobs dates " + word("jobs") + " and inflation dates " + word("cpi") + ". If a page cannot be read, the last dates read are kept, and failing that a copy kept with the page’s code.";
+  }
+
+  MM.load("../data/days-that-matter.json", [glance, size, dots, when, hours, drift, years, top, next, method]);
+})();
+
+</script>
+</body>
+</html>

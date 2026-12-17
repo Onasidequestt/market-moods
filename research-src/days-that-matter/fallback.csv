@@ -1,0 +1,1067 @@
+# Fallback copy of the event dates, used only if the official pages and data/days-that-matter.json both fail.
+# fed/fedx: federalreserve.gov FOMC calendars (statement path). jobs/cpi: bls.gov archived news releases (reference month, path of the release, how the date was found: dateline = printed in the release, file = from its file name; the file-name date).
+date,type,detail,path,how,file_date
+1994-02-04,fed,/fomc/19940204default.htm
+1994-03-22,fed,/fomc/19940322default.htm
+1994-05-17,fed,/fomc/19940517default.htm
+1994-07-06,fed,
+1994-08-16,fed,/fomc/19940816default.htm
+1994-09-27,fed,
+1994-11-15,fed,/fomc/19941115default.htm
+1994-12-20,fed,
+1995-02-01,fed,/fomc/19950201default.htm
+1995-03-28,fed,
+1995-05-23,fed,
+1995-07-06,fed,/fomc/19950706default.htm
+1995-08-22,fed,
+1995-09-26,fed,
+1995-11-15,fed,
+1995-12-19,fed,/fomc/19951219default.htm
+1996-01-31,fed,/fomc/19960131DEFAULT.htm
+1996-03-26,fed,
+1996-05-21,fed,
+1996-07-03,fed,
+1996-08-20,fed,
+1996-09-24,fed,
+1996-11-13,fed,
+1996-12-17,fed,
+1997-02-05,fed,
+1997-03-25,fed,/boarddocs/press/general/1997/19970325/
+1997-05-20,fed,
+1997-07-02,fed,
+1997-08-19,fed,
+1997-09-30,fed,
+1997-11-12,fed,
+1997-12-16,fed,
+1998-02-04,fed,
+1998-03-31,fed,
+1998-05-19,fed,
+1998-07-01,fed,
+1998-08-18,fed,
+1998-09-29,fed,/boarddocs/press/general/1998/19980929/
+1998-11-17,fed,/boarddocs/press/general/1998/19981117/
+1998-12-22,fed,
+1999-02-03,fed,
+1999-03-30,fed,
+1999-05-18,fed,/boarddocs/press/general/1999/19990518/
+1999-06-30,fed,/boarddocs/press/general/1999/19990630/
+1999-08-24,fed,/boarddocs/press/general/1999/19990824/
+1999-10-05,fed,/boarddocs/press/general/1999/19991005/
+1999-11-16,fed,/boarddocs/press/general/1999/19991116/
+1999-12-21,fed,/boarddocs/press/general/1999/19991221/
+2000-02-02,fed,/boarddocs/press/general/2000/20000202/
+2000-03-21,fed,/boarddocs/press/general/2000/20000321/
+2000-05-16,fed,/boarddocs/press/general/2000/20000516/
+2000-06-28,fed,/boarddocs/press/general/2000/20000628/
+2000-08-22,fed,/boarddocs/press/general/2000/20000822/
+2000-10-03,fed,/boarddocs/press/general/2000/20001003/
+2000-11-15,fed,/boarddocs/press/general/2000/20001115/
+2000-12-19,fed,/boarddocs/press/general/2000/20001219/
+2001-01-31,fed,/boarddocs/press/general/2001/20010131/
+2001-03-20,fed,/boarddocs/press/general/2001/20010320/
+2001-05-15,fed,/boarddocs/press/general/2001/20010515/
+2001-06-27,fed,/boarddocs/press/general/2001/20010627/
+2001-08-21,fed,/boarddocs/press/general/2001/20010821/
+2001-10-02,fed,/boarddocs/press/general/2001/20011002/
+2001-11-06,fed,/boarddocs/press/general/2001/20011106/
+2001-12-11,fed,/boarddocs/press/general/2001/20011211/
+2002-01-30,fed,/boarddocs/press/general/2002/20020130/
+2002-03-19,fed,/boarddocs/press/general/2002/20020319/
+2002-05-07,fed,/boarddocs/press/monetary/2002/20020507/
+2002-06-26,fed,/boarddocs/press/monetary/2002/20020626/
+2002-08-13,fed,/boarddocs/press/monetary/2002/20020813/
+2002-09-24,fed,/boarddocs/press/monetary/2002/20020924/
+2002-11-06,fed,/boarddocs/press/monetary/2002/20021106/
+2002-12-10,fed,/boarddocs/press/monetary/2002/20021210/
+2003-01-29,fed,/boarddocs/press/monetary/2003/20030129/default.htm
+2003-03-18,fed,/boarddocs/press/monetary/2003/20030318/default.htm
+2003-05-06,fed,/boarddocs/press/monetary/2003/20030506/default.htm
+2003-06-25,fed,/boarddocs/press/monetary/2003/20030625/default.htm
+2003-08-12,fed,/boarddocs/press/monetary/2003/20030812/default.htm
+2003-09-16,fed,/boarddocs/press/monetary/2003/20030916/default.htm
+2003-10-28,fed,/boarddocs/press/monetary/2003/20031028/default.htm
+2003-12-09,fed,/boarddocs/press/monetary/2003/20031209/default.htm
+2004-01-28,fed,/boarddocs/press/monetary/2004/20040128/default.htm
+2004-03-16,fed,/boarddocs/press/monetary/2004/20040316/default.htm
+2004-05-04,fed,/boarddocs/press/monetary/2004/20040504/default.htm
+2004-06-30,fed,/boarddocs/press/monetary/2004/20040630/default.htm
+2004-08-10,fed,/boarddocs/press/monetary/2004/20040810/default.htm
+2004-09-21,fed,/boarddocs/press/monetary/2004/20040921/default.htm
+2004-11-10,fed,/boarddocs/press/monetary/2004/20041110/default.htm
+2004-12-14,fed,/boarddocs/press/monetary/2004/20041214/default.htm
+2005-02-02,fed,/boarddocs/press/monetary/2005/20050202/default.htm
+2005-03-22,fed,/boarddocs/press/monetary/2005/20050322/default.htm
+2005-05-03,fed,/boarddocs/press/monetary/2005/20050503/default.htm
+2005-06-30,fed,/boarddocs/press/monetary/2005/20050630/default.htm
+2005-08-09,fed,/boarddocs/press/monetary/2005/20050809/default.htm
+2005-09-20,fed,/boarddocs/press/monetary/2005/20050920/
+2005-11-01,fed,/boarddocs/press/monetary/2005/20051101/
+2005-12-13,fed,/boarddocs/press/monetary/2005/20051213/
+2006-01-31,fed,/newsevents/press/monetary/20060131a.htm
+2006-03-28,fed,/newsevents/press/monetary/20060328a.htm
+2006-05-10,fed,/newsevents/press/monetary/20060510a.htm
+2006-06-29,fed,/newsevents/press/monetary/20060629a.htm
+2006-08-08,fed,/newsevents/press/monetary/20060808a.htm
+2006-09-20,fed,/newsevents/press/monetary/20060920a.htm
+2006-10-25,fed,/newsevents/press/monetary/20061025a.htm
+2006-12-12,fed,/newsevents/press/monetary/20061212a.htm
+2007-01-31,fed,/newsevents/press/monetary/20070131a.htm
+2007-03-21,fed,/newsevents/press/monetary/20070321a.htm
+2007-05-09,fed,/newsevents/press/monetary/20070509a.htm
+2007-06-28,fed,
+2007-08-07,fed,/newsevents/press/monetary/20070807a.htm
+2007-09-18,fed,/newsevents/press/monetary/20070918a.htm
+2007-10-31,fed,/newsevents/press/monetary/20071031a.htm
+2007-12-11,fed,/newsevents/press/monetary/20071211a.htm
+2008-01-30,fed,/newsevents/press/monetary/20080130a.htm
+2008-03-18,fed,/newsevents/press/monetary/20080318a.htm
+2008-04-30,fed,/newsevents/press/monetary/20080430a.htm
+2008-06-25,fed,/newsevents/press/monetary/20080625a.htm
+2008-08-05,fed,/newsevents/press/monetary/20080805a.htm
+2008-09-16,fed,/newsevents/press/monetary/20080916a.htm
+2008-10-29,fed,/newsevents/press/monetary/20081029a.htm
+2008-12-16,fed,/newsevents/press/monetary/20081216b.htm
+2009-01-28,fed,/newsevents/press/monetary/20090128a.htm
+2009-03-18,fed,/newsevents/press/monetary/20090318a.htm
+2009-04-29,fed,/newsevents/press/monetary/20090429a.htm
+2009-06-24,fed,/newsevents/press/monetary/20090624a.htm
+2009-08-12,fed,/newsevents/press/monetary/20090812a.htm
+2009-09-23,fed,/newsevents/press/monetary/20090923a.htm
+2009-11-04,fed,/newsevents/press/monetary/20091104a.htm
+2009-12-16,fed,/newsevents/press/monetary/20091216a.htm
+2010-01-27,fed,/newsevents/press/monetary/20100127a.htm
+2010-03-16,fed,/newsevents/press/monetary/20100316a.htm
+2010-04-28,fed,/newsevents/press/monetary/20100428a.htm
+2010-06-23,fed,/newsevents/press/monetary/20100623a.htm
+2010-08-10,fed,/newsevents/press/monetary/20100810a.htm
+2010-09-21,fed,/newsevents/press/monetary/20100921a.htm
+2010-11-03,fed,/newsevents/press/monetary/20101103a.htm
+2010-12-14,fed,/newsevents/press/monetary/20101214a.htm
+2011-01-26,fed,/newsevents/pressreleases/monetary20110126a.htm
+2011-03-15,fed,/newsevents/pressreleases/monetary20110315a.htm
+2011-04-27,fed,/newsevents/pressreleases/monetary20110427a.htm
+2011-06-22,fed,/newsevents/pressreleases/monetary20110622a.htm
+2011-08-09,fed,/newsevents/pressreleases/monetary20110809a.htm
+2011-09-21,fed,/newsevents/pressreleases/monetary20110921a.htm
+2011-11-02,fed,/newsevents/pressreleases/monetary20111102a.htm
+2011-12-13,fed,/newsevents/pressreleases/monetary20111213a.htm
+2012-01-25,fed,/newsevents/pressreleases/monetary20120125a.htm
+2012-03-13,fed,/newsevents/pressreleases/monetary20120313a.htm
+2012-04-25,fed,/newsevents/pressreleases/monetary20120425a.htm
+2012-06-20,fed,/newsevents/pressreleases/monetary20120620a.htm
+2012-08-01,fed,/newsevents/pressreleases/monetary20120801a.htm
+2012-09-13,fed,/newsevents/pressreleases/monetary20120913a.htm
+2012-10-24,fed,/newsevents/pressreleases/monetary20121024a.htm
+2012-12-12,fed,/newsevents/pressreleases/monetary20121212a.htm
+2013-01-30,fed,/newsevents/pressreleases/monetary20130130a.htm
+2013-03-20,fed,/newsevents/pressreleases/monetary20130320a.htm
+2013-05-01,fed,/newsevents/pressreleases/monetary20130501a.htm
+2013-06-19,fed,/newsevents/pressreleases/monetary20130619a.htm
+2013-07-31,fed,/newsevents/pressreleases/monetary20130731a.htm
+2013-09-18,fed,/newsevents/pressreleases/monetary20130918a.htm
+2013-10-30,fed,/newsevents/pressreleases/monetary20131030a.htm
+2013-12-18,fed,/newsevents/pressreleases/monetary20131218a.htm
+2014-01-29,fed,/newsevents/pressreleases/monetary20140129a.htm
+2014-03-19,fed,/newsevents/pressreleases/monetary20140319a.htm
+2014-04-30,fed,/newsevents/pressreleases/monetary20140430a.htm
+2014-06-18,fed,/newsevents/pressreleases/monetary20140618a.htm
+2014-07-30,fed,/newsevents/pressreleases/monetary20140730a.htm
+2014-09-17,fed,/newsevents/pressreleases/monetary20140917a.htm
+2014-10-29,fed,/newsevents/pressreleases/monetary20141029a.htm
+2014-12-17,fed,/newsevents/pressreleases/monetary20141217a.htm
+2015-01-28,fed,/newsevents/pressreleases/monetary20150128a.htm
+2015-03-18,fed,/newsevents/pressreleases/monetary20150318a.htm
+2015-04-29,fed,/newsevents/pressreleases/monetary20150429a.htm
+2015-06-17,fed,/newsevents/pressreleases/monetary20150617a.htm
+2015-07-29,fed,/newsevents/pressreleases/monetary20150729a.htm
+2015-09-17,fed,/newsevents/pressreleases/monetary20150917a.htm
+2015-10-28,fed,/newsevents/pressreleases/monetary20151028a.htm
+2015-12-16,fed,/newsevents/pressreleases/monetary20151216a.htm
+2016-01-27,fed,/newsevents/pressreleases/monetary20160127a.htm
+2016-03-16,fed,/newsevents/pressreleases/monetary20160316a.htm
+2016-04-27,fed,/newsevents/pressreleases/monetary20160427a.htm
+2016-06-15,fed,/newsevents/pressreleases/monetary20160615a.htm
+2016-07-27,fed,/newsevents/pressreleases/monetary20160727a.htm
+2016-09-21,fed,/newsevents/pressreleases/monetary20160921a.htm
+2016-11-02,fed,/newsevents/pressreleases/monetary20161102a.htm
+2016-12-14,fed,/newsevents/pressreleases/monetary20161214a.htm
+2017-02-01,fed,/newsevents/pressreleases/monetary20170201a.htm
+2017-03-15,fed,/newsevents/pressreleases/monetary20170315a.htm
+2017-05-03,fed,/newsevents/pressreleases/monetary20170503a.htm
+2017-06-14,fed,/newsevents/pressreleases/monetary20170614a.htm
+2017-07-26,fed,/newsevents/pressreleases/monetary20170726a.htm
+2017-09-20,fed,/newsevents/pressreleases/monetary20170920a.htm
+2017-11-01,fed,/newsevents/pressreleases/monetary20171101a.htm
+2017-12-13,fed,/newsevents/pressreleases/monetary20171213a.htm
+2018-01-31,fed,/newsevents/pressreleases/monetary20180131a.htm
+2018-03-21,fed,/newsevents/pressreleases/monetary20180321a.htm
+2018-05-02,fed,/newsevents/pressreleases/monetary20180502a.htm
+2018-06-13,fed,/newsevents/pressreleases/monetary20180613a.htm
+2018-08-01,fed,/newsevents/pressreleases/monetary20180801a.htm
+2018-09-26,fed,/newsevents/pressreleases/monetary20180926a.htm
+2018-11-08,fed,/newsevents/pressreleases/monetary20181108a.htm
+2018-12-19,fed,/newsevents/pressreleases/monetary20181219a.htm
+2019-01-30,fed,/newsevents/pressreleases/monetary20190130a.htm
+2019-03-20,fed,/newsevents/pressreleases/monetary20190320a.htm
+2019-05-01,fed,/newsevents/pressreleases/monetary20190501a.htm
+2019-06-19,fed,/newsevents/pressreleases/monetary20190619a.htm
+2019-07-31,fed,/newsevents/pressreleases/monetary20190731a.htm
+2019-09-18,fed,/newsevents/pressreleases/monetary20190918a.htm
+2019-10-30,fed,/newsevents/pressreleases/monetary20191030a.htm
+2019-12-11,fed,/newsevents/pressreleases/monetary20191211a.htm
+2020-01-29,fed,/newsevents/pressreleases/monetary20200129a.htm
+2020-04-29,fed,/newsevents/pressreleases/monetary20200429a.htm
+2020-06-10,fed,/newsevents/pressreleases/monetary20200610a.htm
+2020-07-29,fed,/newsevents/pressreleases/monetary20200729a.htm
+2020-09-16,fed,/newsevents/pressreleases/monetary20200916a.htm
+2020-11-05,fed,/newsevents/pressreleases/monetary20201105a.htm
+2020-12-16,fed,/newsevents/pressreleases/monetary20201216a.htm
+2021-01-27,fed,/newsevents/pressreleases/monetary20210127a.htm
+2021-03-17,fed,/newsevents/pressreleases/monetary20210317a.htm
+2021-04-28,fed,/newsevents/pressreleases/monetary20210428a.htm
+2021-06-16,fed,/newsevents/pressreleases/monetary20210616a.htm
+2021-07-28,fed,/newsevents/pressreleases/monetary20210728a.htm
+2021-09-22,fed,/newsevents/pressreleases/monetary20210922a.htm
+2021-11-03,fed,/newsevents/pressreleases/monetary20211103a.htm
+2021-12-15,fed,/newsevents/pressreleases/monetary20211215a.htm
+2022-01-26,fed,/newsevents/pressreleases/monetary20220126a.htm
+2022-03-16,fed,/newsevents/pressreleases/monetary20220316a.htm
+2022-05-04,fed,/newsevents/pressreleases/monetary20220504a.htm
+2022-06-15,fed,/newsevents/pressreleases/monetary20220615a.htm
+2022-07-27,fed,/newsevents/pressreleases/monetary20220727a.htm
+2022-09-21,fed,/newsevents/pressreleases/monetary20220921a.htm
+2022-11-02,fed,/newsevents/pressreleases/monetary20221102a.htm
+2022-12-14,fed,/newsevents/pressreleases/monetary20221214a.htm
+2023-02-01,fed,/newsevents/pressreleases/monetary20230201a.htm
+2023-03-22,fed,/newsevents/pressreleases/monetary20230322a.htm
+2023-05-03,fed,/newsevents/pressreleases/monetary20230503a.htm
+2023-06-14,fed,/newsevents/pressreleases/monetary20230614a.htm
+2023-07-26,fed,/newsevents/pressreleases/monetary20230726a.htm
+2023-09-20,fed,/newsevents/pressreleases/monetary20230920a.htm
+2023-11-01,fed,/newsevents/pressreleases/monetary20231101a.htm
+2023-12-13,fed,/newsevents/pressreleases/monetary20231213a.htm
+2024-01-31,fed,/newsevents/pressreleases/monetary20240131a.htm
+2024-03-20,fed,/newsevents/pressreleases/monetary20240320a.htm
+2024-05-01,fed,/newsevents/pressreleases/monetary20240501a.htm
+2024-06-12,fed,/newsevents/pressreleases/monetary20240612a.htm
+2024-07-31,fed,/newsevents/pressreleases/monetary20240731a.htm
+2024-09-18,fed,/newsevents/pressreleases/monetary20240918a.htm
+2024-11-07,fed,/newsevents/pressreleases/monetary20241107a.htm
+2024-12-18,fed,/newsevents/pressreleases/monetary20241218a.htm
+2025-01-29,fed,/newsevents/pressreleases/monetary20250129a.htm
+2025-03-19,fed,/newsevents/pressreleases/monetary20250319a.htm
+2025-05-07,fed,/newsevents/pressreleases/monetary20250507a.htm
+2025-06-18,fed,/newsevents/pressreleases/monetary20250618a.htm
+2025-07-30,fed,/newsevents/pressreleases/monetary20250730a.htm
+2025-09-17,fed,/newsevents/pressreleases/monetary20250917a.htm
+2025-10-29,fed,/newsevents/pressreleases/monetary20251029a.htm
+2025-12-10,fed,/newsevents/pressreleases/monetary20251210a.htm
+2026-01-28,fed,/newsevents/pressreleases/monetary20260128a.htm
+2026-03-18,fed,/newsevents/pressreleases/monetary20260318a.htm
+2026-04-29,fed,/newsevents/pressreleases/monetary20260429a.htm
+2026-06-17,fed,/newsevents/pressreleases/monetary20260617a.htm
+2026-07-29,fed,/newsevents/pressreleases/monetary20260729a.htm
+2026-09-16,fed,/newsevents/pressreleases/monetary20260916a.htm
+2026-10-28,fed,/newsevents/pressreleases/monetary20261028a.htm
+2026-12-09,fed,/newsevents/pressreleases/monetary20261209a.htm
+1994-04-18,fedx,/fomc/19940418default.htm
+1998-10-15,fedx,/boarddocs/press/general/1998/19981015/
+2001-01-03,fedx,/boarddocs/press/general/2001/20010103/
+2001-04-18,fedx,/boarddocs/press/general/2001/20010418/
+2001-09-17,fedx,/boarddocs/press/general/2001/20010917/
+2007-08-10,fedx,/newsevents/press/monetary/20070810a.htm
+2007-08-17,fedx,/newsevents/press/monetary/20070817b.htm
+2008-01-22,fedx,/newsevents/press/monetary/20080122b.htm
+2008-03-11,fedx,/newsevents/press/monetary/20080311a.htm
+2008-10-08,fedx,/newsevents/press/monetary/20081008a.htm
+2010-05-09,fedx,/newsevents/press/monetary/20100509a.htm
+2019-10-11,fedx,/newsevents/pressreleases/monetary20191011a.htm
+2020-03-03,fedx,/newsevents/pressreleases/monetary20200303a.htm
+2020-03-15,fedx,/newsevents/pressreleases/monetary20200315a.htm
+1994-02-04,jobs,1994-01,/news.release/history/empsit_020494.txt,dateline,1994-02-04,8:30 am
+1994-03-04,jobs,1994-02,/news.release/history/empsit_030494.txt,dateline,1994-03-04,8:30 am
+1994-04-01,jobs,1994-03,/news.release/history/empsit_040194.txt,dateline,1994-04-01,8:30 am
+1994-05-06,jobs,1994-04,/news.release/history/empsit_050694.txt,dateline,1994-05-06,8:30 am
+1994-06-03,jobs,1994-05,/news.release/history/empsit_060394.txt,dateline,1994-06-03,8:30 am
+1994-07-08,jobs,1994-06,/news.release/history/empsit_070894.txt,dateline,1994-07-08,8:30 am
+1994-08-05,jobs,1994-07,/news.release/history/empsit_080594.txt,dateline,1994-08-05,8:30 am
+1994-09-02,jobs,1994-08,/news.release/history/empsit_090294.txt,dateline,1994-09-02,8:30 am
+1994-10-07,jobs,1994-09,/news.release/history/empsit_100794.txt,dateline,1994-10-07,8:30 am
+1994-11-04,jobs,1994-10,/news.release/history/empsit_110494.txt,dateline,1994-11-04,8:30 am
+1994-12-02,jobs,1994-11,/news.release/history/empsit_120294.txt,dateline,1994-12-02,8:30 am
+1995-01-06,jobs,1994-12,/news.release/history/empsit_010695.txt,dateline,1995-01-06,8:30 am
+1995-02-03,jobs,1995-01,/news.release/archives/empsit_02031995.pdf,file,1995-02-03,
+1995-03-10,jobs,1995-02,/news.release/history/empsit_031095.txt,dateline,1995-03-10,8:30 am
+1995-04-07,jobs,1995-03,/news.release/history/empsit_040795.txt,dateline,1995-04-07,8:30 am
+1995-05-05,jobs,1995-04,/news.release/history/empsit_050595.txt,dateline,1995-05-05,8:30 am
+1995-06-02,jobs,1995-05,/news.release/archives/empsit_06021995.pdf,file,1995-06-02,
+1995-07-07,jobs,1995-06,/news.release/history/empsit_070795.txt,dateline,1995-07-07,8:30 am
+1995-08-04,jobs,1995-07,/news.release/history/empsit_080495.txt,dateline,1995-08-04,8:30 am
+1995-09-01,jobs,1995-08,/news.release/history/empsit_090195.txt,dateline,1995-09-01,8:30 am
+1995-10-06,jobs,1995-09,/news.release/history/empsit_100695.txt,dateline,1995-10-06,8:30 am
+1995-11-03,jobs,1995-10,/news.release/history/empsit_110395.txt,dateline,1995-11-03,8:30 am
+1995-12-08,jobs,1995-11,/news.release/history/empsit_120895.txt,dateline,1995-12-08,8:30 am
+1996-01-19,jobs,1995-12,/news.release/history/empsit_011996.txt,dateline,1996-01-19,8:30 am
+1996-02-02,jobs,1996-01,/news.release/history/empsit_020296.txt,dateline,1996-02-02,8:30 am
+1996-03-08,jobs,1996-02,/news.release/history/empsit_030896.txt,dateline,1996-03-08,8:30 am
+1996-04-05,jobs,1996-03,/news.release/history/empsit_040596.txt,dateline,1996-04-05,8:30 am
+1996-05-03,jobs,1996-04,/news.release/history/empsit_050396.txt,dateline,1996-05-03,8:30 am
+1996-06-07,jobs,1996-05,/news.release/history/empsit_060796.txt,dateline,1996-06-07,8:30 am
+1996-07-05,jobs,1996-06,/news.release/history/empsit_070596.txt,dateline,1996-07-05,8:30 am
+1996-08-02,jobs,1996-07,/news.release/history/empsit_080296.txt,dateline,1996-08-02,8:30 am
+1996-09-06,jobs,1996-08,/news.release/history/empsit_090696.txt,dateline,1996-09-06,8:30 am
+1996-10-04,jobs,1996-09,/news.release/history/empsit_100496.txt,dateline,1996-10-04,8:30 am
+1996-11-01,jobs,1996-10,/news.release/history/empsit_110196.txt,dateline,1996-11-01,8:30 am
+1996-12-06,jobs,1996-11,/news.release/history/empsit_120696.txt,dateline,1996-12-06,8:30 am
+1997-01-10,jobs,1996-12,/news.release/history/empsit_011097.txt,dateline,1997-01-10,8:30 am
+1997-02-07,jobs,1997-01,/news.release/history/empsit_020797.txt,dateline,1997-02-07,8:30 am
+1997-03-07,jobs,1997-02,/news.release/history/empsit_030797.txt,dateline,1997-03-07,8:30 am
+1997-04-04,jobs,1997-03,/news.release/history/empsit_040497.txt,dateline,1997-04-04,8:30 am
+1997-05-02,jobs,1997-04,/news.release/history/empsit_050297.txt,dateline,1997-05-02,8:30 am
+1997-06-06,jobs,1997-05,/news.release/history/empsit_060697.txt,dateline,1997-06-06,8:30 am
+1997-07-03,jobs,1997-06,/news.release/history/empsit_070997.txt,dateline,1997-07-09,8:30 am
+1997-08-01,jobs,1997-07,/news.release/history/empsit_080197.txt,dateline,1997-08-01,8:30 am
+1997-09-05,jobs,1997-08,/news.release/history/empsit_090597.txt,dateline,1997-09-05,8:30 am
+1997-10-03,jobs,1997-09,/news.release/history/empsit_100397.txt,dateline,1997-10-03,8:30 am
+1997-11-07,jobs,1997-10,/news.release/history/empsit_110797.txt,dateline,1997-11-07,8:30 am
+1997-12-05,jobs,1997-11,/news.release/history/empsit_120597.txt,dateline,1997-12-05,8:30 am
+1998-01-09,jobs,1997-12,/news.release/history/empsit_010998.txt,dateline,1998-01-09,8:30 am
+1998-02-06,jobs,1998-01,/news.release/history/empsit_020698.txt,dateline,1998-02-06,8:30 am
+1998-03-06,jobs,1998-02,/news.release/history/empsit_030698.txt,dateline,1998-03-06,8:30 am
+1998-04-03,jobs,1998-03,/news.release/history/empsit_040398.txt,dateline,1998-04-03,8:30 am
+1998-05-08,jobs,1998-04,/news.release/history/empsit_050898.txt,dateline,1998-05-08,8:30 am
+1998-06-05,jobs,1998-05,/news.release/history/empsit_060598.txt,dateline,1998-06-05,8:30 am
+1998-07-02,jobs,1998-06,/news.release/history/empsit_070298.txt,dateline,1998-07-02,8:30 am
+1998-08-07,jobs,1998-07,/news.release/history/empsit_080798.txt,dateline,1998-08-07,8:30 am
+1998-09-04,jobs,1998-08,/news.release/history/empsit_090498.txt,dateline,1998-09-04,8:30 am
+1998-10-02,jobs,1998-09,/news.release/history/empsit_100298.txt,dateline,1998-10-02,8:30 am
+1998-11-05,jobs,1998-10,/news.release/history/empsit_110598.txt,dateline,1998-11-05,1:30 pm
+1998-12-04,jobs,1998-11,/news.release/history/empsit_12041998.txt,dateline,1998-12-04,8:30 am
+1999-01-08,jobs,1998-12,/news.release/history/empsit_010899.txt,dateline,1999-01-08,8:30 am
+1999-02-05,jobs,1999-01,/news.release/history/empsit_020599.txt,dateline,1999-02-05,8:30 am
+1999-03-05,jobs,1999-02,/news.release/history/empsit_030599.txt,dateline,1999-03-05,8:30 am
+1999-04-02,jobs,1999-03,/news.release/history/empsit_040299.txt,dateline,1999-04-02,8:30 am
+1999-05-07,jobs,1999-04,/news.release/history/empsit_050799.txt,dateline,1999-05-07,8:30 am
+1999-06-04,jobs,1999-05,/news.release/history/empsit_06041999.txt,dateline,1999-06-04,8:30 am
+1999-07-02,jobs,1999-06,/news.release/history/empsit_07021999.txt,dateline,1999-07-02,8:30 am
+1999-08-06,jobs,1999-07,/news.release/history/empsit_08061999.txt,dateline,1999-08-06,8:30 am
+1999-09-03,jobs,1999-08,/news.release/history/empsit_09031999.txt,dateline,1999-09-03,8:30 am
+1999-10-08,jobs,1999-09,/news.release/history/empsit_10081999.txt,dateline,1999-10-08,8:30 am
+1999-11-05,jobs,1999-10,/news.release/history/empsit_11051999.txt,dateline,1999-11-05,8:30 am
+1999-12-03,jobs,1999-11,/news.release/history/empsit_12031999.txt,dateline,1999-12-03,8:30 am
+2000-01-07,jobs,1999-12,/news.release/history/empsit_01192000.txt,dateline,2000-01-19,8:30 am
+2000-02-04,jobs,2000-01,/news.release/history/empsit_02042000.txt,dateline,2000-02-04,8:30 am
+2000-03-03,jobs,2000-02,/news.release/history/empsit_03032000.txt,dateline,2000-03-03,8:30 am
+2000-04-07,jobs,2000-03,/news.release/history/empsit_04072000.txt,dateline,2000-04-07,8:30 am
+2000-05-05,jobs,2000-04,/news.release/history/empsit_05052000.txt,dateline,2000-05-05,8:30 am
+2000-06-02,jobs,2000-05,/news.release/history/empsit_06022000.txt,dateline,2000-06-02,8:30 am
+2000-07-07,jobs,2000-06,/news.release/history/empsit_07072000.txt,dateline,2000-07-07,8:30 am
+2000-08-04,jobs,2000-07,/news.release/history/empsit_08042000.txt,dateline,2000-08-04,8:30 am
+2000-09-01,jobs,2000-08,/news.release/history/empsit_09012000.txt,dateline,2000-09-01,8:30 am
+2000-10-06,jobs,2000-09,/news.release/history/empsit_10062000.txt,dateline,2000-10-06,8:30 am
+2000-11-03,jobs,2000-10,/news.release/history/empsit_11032000.txt,dateline,2000-11-03,8:30 am
+2000-12-08,jobs,2000-11,/news.release/history/empsit_12082000.txt,dateline,2000-12-08,8:30 am
+2001-01-05,jobs,2000-12,/news.release/history/empsit_01052001.txt,dateline,2001-01-05,8:30 am
+2001-02-02,jobs,2001-01,/news.release/history/empsit_02022001.txt,dateline,2001-02-02,8:30 am
+2001-03-09,jobs,2001-02,/news.release/history/empsit_03092001.txt,dateline,2001-03-09,8:30 am
+2001-04-06,jobs,2001-03,/news.release/history/empsit_04062001.txt,dateline,2001-04-06,8:30 am
+2001-05-04,jobs,2001-04,/news.release/history/empsit_05042001.txt,dateline,2001-05-04,8:30 am
+2001-06-01,jobs,2001-05,/news.release/history/empsit_06012001.txt,dateline,2001-06-01,8:30 am
+2001-07-06,jobs,2001-06,/news.release/history/empsit_07062001.txt,dateline,2001-07-06,8:30 am
+2001-08-03,jobs,2001-07,/news.release/history/empsit_08032001.txt,dateline,2001-08-03,8:30 am
+2001-09-07,jobs,2001-08,/news.release/history/empsit_09072001.txt,dateline,2001-09-07,8:30 am
+2001-10-05,jobs,2001-09,/news.release/history/empsit_10052001.txt,dateline,2001-10-05,8:30 am
+2001-11-02,jobs,2001-10,/news.release/history/empsit_11022001.txt,dateline,2001-11-02,8:30 am
+2001-12-07,jobs,2001-11,/news.release/history/empsit_12072001.txt,dateline,2001-12-07,8:30 am
+2002-01-04,jobs,2001-12,/news.release/history/empsit_01042002.txt,dateline,2002-01-04,8:30 am
+2002-02-01,jobs,2002-01,/news.release/history/empsit_02012002.txt,dateline,2002-02-01,8:30 am
+2002-03-08,jobs,2002-02,/news.release/history/empsit_03082002.txt,dateline,2002-03-08,8:30 am
+2002-04-05,jobs,2002-03,/news.release/history/empsit_04052002.txt,dateline,2002-04-05,8:30 am
+2002-05-03,jobs,2002-04,/news.release/history/empsit_05032002.txt,dateline,2002-05-03,8:30 am
+2002-06-07,jobs,2002-05,/news.release/history/empsit_06072002.txt,dateline,2002-06-07,8:30 am
+2002-07-05,jobs,2002-06,/news.release/history/empsit_07052002.txt,dateline,2002-07-05,8:30 am
+2002-08-02,jobs,2002-07,/news.release/history/empsit_08022002.txt,dateline,2002-08-02,8:30 am
+2002-09-06,jobs,2002-08,/news.release/history/empsit_09062002.txt,dateline,2002-09-06,8:30 am
+2002-10-04,jobs,2002-09,/news.release/history/empsit_10042002.txt,dateline,2002-10-04,8:30 am
+2002-11-01,jobs,2002-10,/news.release/history/empsit_11012002.txt,dateline,2002-11-01,8:30 am
+2002-12-06,jobs,2002-11,/news.release/history/empsit_12062002.txt,dateline,2002-12-06,
+2003-01-10,jobs,2002-12,/news.release/history/empsit_01102003.txt,dateline,2003-01-10,8:30 am
+2003-02-07,jobs,2003-01,/news.release/history/empsit_02072003.txt,dateline,2003-02-07,8:30 am
+2003-03-07,jobs,2003-02,/news.release/history/empsit_03072003.txt,dateline,2003-03-07,8:30 am
+2003-04-04,jobs,2003-03,/news.release/history/empsit_04042003.txt,dateline,2003-04-04,8:30 am
+2003-05-02,jobs,2003-04,/news.release/history/empsit_05022003.txt,dateline,2003-05-02,8:30 am
+2003-06-06,jobs,2003-05,/news.release/history/empsit_06062003.txt,dateline,2003-06-06,8:30 am
+2003-07-03,jobs,2003-06,/news.release/history/empsit_07032003.txt,dateline,2003-07-03,8:30 am
+2003-08-01,jobs,2003-07,/news.release/history/empsit_08012003.txt,dateline,2003-08-01,8:30 am
+2003-09-05,jobs,2003-08,/news.release/history/empsit_09052003.txt,dateline,2003-09-05,8:30 am
+2003-10-03,jobs,2003-09,/news.release/history/empsit_10032003.txt,dateline,2003-10-03,8:30 am
+2003-11-07,jobs,2003-10,/news.release/history/empsit_11072003.txt,dateline,2003-11-07,8:30 am
+2003-12-05,jobs,2003-11,/news.release/history/empsit_12052003.txt,dateline,2003-12-05,8:30 am
+2004-01-09,jobs,2003-12,/news.release/history/empsit_01092004.txt,dateline,2004-01-09,8:30 am
+2004-02-06,jobs,2004-01,/news.release/history/empsit_02062004.txt,dateline,2004-02-06,8:30 am
+2004-03-05,jobs,2004-02,/news.release/history/empsit_03052004.txt,dateline,2004-03-05,8:30 am
+2004-04-02,jobs,2004-03,/news.release/history/empsit_04022004.txt,dateline,2004-04-02,8:30 am
+2004-05-07,jobs,2004-04,/news.release/history/empsit_05072004.txt,dateline,2004-05-07,8:30 am
+2004-06-04,jobs,2004-05,/news.release/history/empsit_06042004.txt,dateline,2004-06-04,8:30 am
+2004-07-02,jobs,2004-06,/news.release/history/empsit_07022004.txt,dateline,2004-07-02,8:30 am
+2004-08-06,jobs,2004-07,/news.release/history/empsit_08062004.txt,dateline,2004-08-06,8:30 am
+2004-09-03,jobs,2004-08,/news.release/history/empsit_09032004.txt,dateline,2004-09-03,8:30 am
+2004-10-08,jobs,2004-09,/news.release/history/empsit_10082004.txt,dateline,2004-10-08,8:30 am
+2004-11-05,jobs,2004-10,/news.release/history/empsit_11052004.txt,dateline,2004-11-05,8:30 am
+2004-12-03,jobs,2004-11,/news.release/history/empsit_12032004.txt,dateline,2004-12-03,8:30 am
+2005-01-07,jobs,2004-12,/news.release/history/empsit_01072005.txt,dateline,2005-01-07,8:30 am
+2005-02-04,jobs,2005-01,/news.release/history/empsit_02042005.txt,dateline,2005-02-04,8:30 am
+2005-03-04,jobs,2005-02,/news.release/history/empsit_03042005.txt,dateline,2005-03-04,8:30 am
+2005-04-01,jobs,2005-03,/news.release/history/empsit_04012005.txt,dateline,2005-04-01,8:30 am
+2005-05-06,jobs,2005-04,/news.release/history/empsit_05062005.txt,dateline,2005-05-06,8:30 am
+2005-06-03,jobs,2005-05,/news.release/history/empsit_06032005.txt,dateline,2005-06-03,8:30 am
+2005-07-08,jobs,2005-06,/news.release/history/empsit_07082005.txt,dateline,2005-07-08,8:30 am
+2005-08-05,jobs,2005-07,/news.release/history/empsit_08052005.txt,dateline,2005-08-05,8:30 am
+2005-09-02,jobs,2005-08,/news.release/history/empsit_09022005.txt,dateline,2005-09-02,8:30 am
+2005-10-07,jobs,2005-09,/news.release/history/empsit_10072005.txt,dateline,2005-10-07,8:30 am
+2005-11-04,jobs,2005-10,/news.release/history/empsit_11042005.txt,dateline,2005-11-04,8:30 am
+2005-12-02,jobs,2005-11,/news.release/history/empsit_12022005.txt,dateline,2005-12-02,8:30 am
+2006-01-06,jobs,2005-12,/news.release/history/empsit_01062006.txt,dateline,2006-01-06,8:30 am
+2006-02-03,jobs,2006-01,/news.release/history/empsit_02032006.txt,dateline,2006-02-03,8:30 am
+2006-03-10,jobs,2006-02,/news.release/history/empsit_03102006.txt,dateline,2006-03-10,8:30 am
+2006-04-07,jobs,2006-03,/news.release/history/empsit_04072006.txt,dateline,2006-04-07,8:30 am
+2006-05-05,jobs,2006-04,/news.release/history/empsit_05052006.txt,dateline,2006-05-05,8:30 am
+2006-06-02,jobs,2006-05,/news.release/history/empsit_06022006.txt,dateline,2006-06-02,8:30 am
+2006-07-07,jobs,2006-06,/news.release/history/empsit_07072006.txt,dateline,2006-07-07,8:30 am
+2006-08-04,jobs,2006-07,/news.release/history/empsit_08042006.txt,dateline,2006-08-04,8:30 am
+2006-09-01,jobs,2006-08,/news.release/history/empsit_09012006.txt,dateline,2006-09-01,8:30 am
+2006-10-06,jobs,2006-09,/news.release/history/empsit_10062006.txt,dateline,2006-10-06,8:30 am
+2006-11-03,jobs,2006-10,/news.release/history/empsit_11032006.txt,dateline,2006-11-03,8:30 am
+2006-12-08,jobs,2006-11,/news.release/history/empsit_12082006.txt,dateline,2006-12-08,8:30 am
+2007-01-05,jobs,2006-12,/news.release/history/empsit_01052007.txt,dateline,2007-01-05,8:30 am
+2007-02-02,jobs,2007-01,/news.release/history/empsit_02022007.txt,dateline,2007-02-02,8:30 am
+2007-03-09,jobs,2007-02,/news.release/history/empsit_03092007.txt,dateline,2007-03-09,8:30 am
+2007-04-06,jobs,2007-03,/news.release/history/empsit_04062007.txt,dateline,2007-04-06,8:30 am
+2007-05-04,jobs,2007-04,/news.release/history/empsit_05042007.txt,dateline,2007-05-04,8:30 am
+2007-06-01,jobs,2007-05,/news.release/history/empsit_06012007.txt,dateline,2007-06-01,8:30 am
+2007-07-06,jobs,2007-06,/news.release/history/empsit_07062007.txt,dateline,2007-07-06,8:30 am
+2007-08-03,jobs,2007-07,/news.release/history/empsit_08032007.txt,dateline,2007-08-03,8:30 am
+2007-09-07,jobs,2007-08,/news.release/history/empsit_09072007.txt,dateline,2007-09-07,8:30 am
+2007-10-05,jobs,2007-09,/news.release/history/empsit_10052007.txt,dateline,2007-10-05,8:30 am
+2007-11-02,jobs,2007-10,/news.release/history/empsit_11022007.txt,dateline,2007-11-02,8:30 am
+2007-12-07,jobs,2007-11,/news.release/history/empsit_12072007.txt,dateline,2007-12-07,8:30 am
+2008-01-04,jobs,2007-12,/news.release/history/empsit_01042008.txt,dateline,2008-01-04,8:30 am
+2008-02-01,jobs,2008-01,/news.release/archives/empsit_02012008.htm,dateline,2008-02-01,8:30 am
+2008-03-07,jobs,2008-02,/news.release/archives/empsit_03072008.htm,dateline,2008-03-07,8:30 am
+2008-04-04,jobs,2008-03,/news.release/archives/empsit_04042008.htm,dateline,2008-04-04,8:30 am
+2008-05-02,jobs,2008-04,/news.release/archives/empsit_05022008.htm,dateline,2008-05-02,8:30 am
+2008-06-06,jobs,2008-05,/news.release/archives/empsit_06062008.htm,dateline,2008-06-06,8:30 am
+2008-07-03,jobs,2008-06,/news.release/archives/empsit_07032008.htm,dateline,2008-07-03,8:30 am
+2008-08-01,jobs,2008-07,/news.release/archives/empsit_08012008.htm,dateline,2008-08-01,8:30 am
+2008-09-05,jobs,2008-08,/news.release/archives/empsit_09052008.htm,dateline,2008-09-05,8:30 am
+2008-10-03,jobs,2008-09,/news.release/archives/empsit_10032008.htm,dateline,2008-10-03,8:30 am
+2008-11-07,jobs,2008-10,/news.release/archives/empsit_11072008.htm,dateline,2008-11-07,8:30 am
+2008-12-05,jobs,2008-11,/news.release/archives/empsit_12052008.htm,dateline,2008-12-05,8:30 am
+2009-01-09,jobs,2008-12,/news.release/archives/empsit_01092009.htm,dateline,2009-01-09,8:30 am
+2009-02-06,jobs,2009-01,/news.release/archives/empsit_02062009.htm,dateline,2009-02-06,8:30 am
+2009-03-06,jobs,2009-02,/news.release/archives/empsit_03062009.htm,dateline,2009-03-06,8:30 am
+2009-04-03,jobs,2009-03,/news.release/archives/empsit_04032009.htm,dateline,2009-04-03,8:30 am
+2009-05-08,jobs,2009-04,/news.release/archives/empsit_05082009.htm,dateline,2009-05-08,8:30 am
+2009-06-05,jobs,2009-05,/news.release/archives/empsit_06052009.htm,dateline,2009-06-05,8:30 am
+2009-07-02,jobs,2009-06,/news.release/archives/empsit_07022009.htm,dateline,2009-07-02,8:30 am
+2009-08-07,jobs,2009-07,/news.release/archives/empsit_08072009.htm,dateline,2009-08-07,8:30 am
+2009-09-04,jobs,2009-08,/news.release/archives/empsit_09042009.htm,dateline,2009-09-04,8:30 am
+2009-10-02,jobs,2009-09,/news.release/archives/empsit_10022009.htm,dateline,2009-10-02,8:30 am
+2009-11-06,jobs,2009-10,/news.release/archives/empsit_11062009.htm,dateline,2009-11-06,8:30 am
+2009-12-04,jobs,2009-11,/news.release/archives/empsit_12042009.htm,dateline,2009-12-04,8:30 am
+2010-01-08,jobs,2009-12,/news.release/archives/empsit_01082010.htm,dateline,2010-01-08,8:30 am
+2010-02-05,jobs,2010-01,/news.release/archives/empsit_02052010.htm,dateline,2010-02-05,8:30 am
+2010-03-05,jobs,2010-02,/news.release/archives/empsit_03052010.htm,dateline,2010-03-05,8:30 am
+2010-04-02,jobs,2010-03,/news.release/archives/empsit_04022010.htm,dateline,2010-04-02,8:30 am
+2010-05-07,jobs,2010-04,/news.release/archives/empsit_05072010.htm,dateline,2010-05-07,8:30 am
+2010-06-04,jobs,2010-05,/news.release/archives/empsit_06042010.htm,dateline,2010-06-04,8:30 am
+2010-07-02,jobs,2010-06,/news.release/archives/empsit_07022010.htm,dateline,2010-07-02,8:30 am
+2010-08-06,jobs,2010-07,/news.release/archives/empsit_08062010.htm,dateline,2010-08-06,8:30 am
+2010-09-03,jobs,2010-08,/news.release/archives/empsit_09032010.htm,dateline,2010-09-03,8:30 am
+2010-10-08,jobs,2010-09,/news.release/archives/empsit_10082010.htm,dateline,2010-10-08,8:30 am
+2010-11-05,jobs,2010-10,/news.release/archives/empsit_11052010.htm,dateline,2010-11-05,8:30 am
+2010-12-03,jobs,2010-11,/news.release/archives/empsit_12032010.htm,dateline,2010-12-03,8:30 am
+2011-01-07,jobs,2010-12,/news.release/archives/empsit_01072011.htm,dateline,2011-01-07,8:30 am
+2011-02-04,jobs,2011-01,/news.release/archives/empsit_02042011.htm,dateline,2011-02-04,8:30 am
+2011-03-04,jobs,2011-02,/news.release/archives/empsit_03042011.htm,dateline,2011-03-04,8:30 am
+2011-04-01,jobs,2011-03,/news.release/archives/empsit_04012011.htm,dateline,2011-04-01,8:30 am
+2011-05-06,jobs,2011-04,/news.release/archives/empsit_05062011.htm,dateline,2011-05-06,8:30 am
+2011-06-03,jobs,2011-05,/news.release/archives/empsit_06032011.htm,dateline,2011-06-03,8:30 am
+2011-07-08,jobs,2011-06,/news.release/archives/empsit_07082011.htm,dateline,2011-07-08,8:30 am
+2011-08-05,jobs,2011-07,/news.release/archives/empsit_08052011.htm,dateline,2011-08-05,8:30 am
+2011-09-02,jobs,2011-08,/news.release/archives/empsit_09022011.htm,dateline,2011-09-02,8:30 am
+2011-10-07,jobs,2011-09,/news.release/archives/empsit_10072011.htm,dateline,2011-10-07,8:30 am
+2011-11-04,jobs,2011-10,/news.release/archives/empsit_11042011.htm,dateline,2011-11-04,8:30 am
+2011-12-02,jobs,2011-11,/news.release/archives/empsit_12022011.htm,dateline,2011-12-02,8:30 am
+2012-01-06,jobs,2011-12,/news.release/archives/empsit_01062012.htm,dateline,2012-01-06,8:30 am
+2012-02-03,jobs,2012-01,/news.release/archives/empsit_02032012.htm,dateline,2012-02-03,8:30 am
+2012-03-09,jobs,2012-02,/news.release/archives/empsit_03092012.htm,dateline,2012-03-09,8:30 am
+2012-04-06,jobs,2012-03,/news.release/archives/empsit_04062012.htm,dateline,2012-04-06,8:30 am
+2012-05-04,jobs,2012-04,/news.release/archives/empsit_05042012.htm,dateline,2012-05-04,8:30 am
+2012-06-01,jobs,2012-05,/news.release/archives/empsit_06012012.htm,dateline,2012-06-01,8:30 am
+2012-07-06,jobs,2012-06,/news.release/archives/empsit_07062012.htm,dateline,2012-07-06,8:30 am
+2012-08-03,jobs,2012-07,/news.release/archives/empsit_08032012.htm,dateline,2012-08-03,8:30 am
+2012-09-07,jobs,2012-08,/news.release/archives/empsit_09072012.htm,dateline,2012-09-07,8:30 am
+2012-10-05,jobs,2012-09,/news.release/archives/empsit_10052012.htm,dateline,2012-10-05,8:30 am
+2012-11-02,jobs,2012-10,/news.release/archives/empsit_11022012.htm,dateline,2012-11-02,8:30 am
+2012-12-07,jobs,2012-11,/news.release/archives/empsit_12072012.htm,dateline,2012-12-07,8:30 am
+2013-01-04,jobs,2012-12,/news.release/archives/empsit_01042013.htm,dateline,2013-01-04,8:30 am
+2013-02-01,jobs,2013-01,/news.release/archives/empsit_02012013.htm,dateline,2013-02-01,8:30 am
+2013-03-08,jobs,2013-02,/news.release/archives/empsit_03082013.htm,dateline,2013-03-08,8:30 am
+2013-04-05,jobs,2013-03,/news.release/archives/empsit_04052013.htm,dateline,2013-04-05,8:30 am
+2013-05-03,jobs,2013-04,/news.release/archives/empsit_05032013.htm,dateline,2013-05-03,8:30 am
+2013-06-07,jobs,2013-05,/news.release/archives/empsit_06072013.htm,dateline,2013-06-07,8:30 am
+2013-07-05,jobs,2013-06,/news.release/archives/empsit_07052013.htm,dateline,2013-07-05,8:30 am
+2013-08-02,jobs,2013-07,/news.release/archives/empsit_08022013.htm,dateline,2013-08-02,8:30 am
+2013-09-06,jobs,2013-08,/news.release/archives/empsit_09062013.htm,dateline,2013-09-06,8:30 am
+2013-10-22,jobs,2013-09,/news.release/archives/empsit_10222013.htm,dateline,2013-10-22,8:30 am
+2013-11-08,jobs,2013-10,/news.release/archives/empsit_11082013.htm,dateline,2013-11-08,8:30 am
+2013-12-06,jobs,2013-11,/news.release/archives/empsit_12062013.htm,dateline,2013-12-06,8:30 am
+2014-01-10,jobs,2013-12,/news.release/archives/empsit_01102014.htm,dateline,2014-01-10,8:30 am
+2014-02-07,jobs,2014-01,/news.release/archives/empsit_02072014.htm,dateline,2014-02-07,8:30 am
+2014-03-07,jobs,2014-02,/news.release/archives/empsit_03072014.htm,dateline,2014-03-07,8:30 am
+2014-04-04,jobs,2014-03,/news.release/archives/empsit_04042014.htm,dateline,2014-04-04,8:30 am
+2014-05-02,jobs,2014-04,/news.release/archives/empsit_05022014.htm,dateline,2014-05-02,8:30 am
+2014-06-06,jobs,2014-05,/news.release/archives/empsit_06062014.htm,dateline,2014-06-06,8:30 am
+2014-07-03,jobs,2014-06,/news.release/archives/empsit_07032014.htm,dateline,2014-07-03,8:30 am
+2014-08-01,jobs,2014-07,/news.release/archives/empsit_08012014.htm,dateline,2014-08-01,8:30 am
+2014-09-05,jobs,2014-08,/news.release/archives/empsit_09052014.htm,dateline,2014-09-05,8:30 am
+2014-10-03,jobs,2014-09,/news.release/archives/empsit_10032014.htm,dateline,2014-10-03,8:30 am
+2014-11-07,jobs,2014-10,/news.release/archives/empsit_11072014.htm,dateline,2014-11-07,8:30 am
+2014-12-05,jobs,2014-11,/news.release/archives/empsit_12052014.htm,dateline,2014-12-05,8:30 am
+2015-01-09,jobs,2014-12,/news.release/archives/empsit_01092015.htm,dateline,2015-01-09,8:30 am
+2015-02-06,jobs,2015-01,/news.release/archives/empsit_02062015.htm,dateline,2015-02-06,8:30 am
+2015-03-06,jobs,2015-02,/news.release/archives/empsit_03062015.htm,dateline,2015-03-06,8:30 am
+2015-04-03,jobs,2015-03,/news.release/archives/empsit_04032015.htm,dateline,2015-04-03,8:30 am
+2015-05-08,jobs,2015-04,/news.release/archives/empsit_05082015.htm,dateline,2015-05-08,8:30 am
+2015-06-05,jobs,2015-05,/news.release/archives/empsit_06052015.htm,dateline,2015-06-05,8:30 am
+2015-07-02,jobs,2015-06,/news.release/archives/empsit_07022015.htm,dateline,2015-07-02,8:30 am
+2015-08-07,jobs,2015-07,/news.release/archives/empsit_08072015.htm,dateline,2015-08-07,8:30 am
+2015-09-04,jobs,2015-08,/news.release/archives/empsit_09042015.htm,dateline,2015-09-04,8:30 am
+2015-10-02,jobs,2015-09,/news.release/archives/empsit_10022015.htm,dateline,2015-10-02,8:30 am
+2015-11-06,jobs,2015-10,/news.release/archives/empsit_11062015.htm,dateline,2015-11-06,8:30 am
+2015-12-04,jobs,2015-11,/news.release/archives/empsit_12042015.htm,dateline,2015-12-04,8:30 am
+2016-01-08,jobs,2015-12,/news.release/archives/empsit_01082016.htm,dateline,2016-01-08,8:30 am
+2016-02-05,jobs,2016-01,/news.release/archives/empsit_02052016.htm,dateline,2016-02-05,8:30 am
+2016-03-04,jobs,2016-02,/news.release/archives/empsit_03042016.htm,dateline,2016-03-04,8:30 am
+2016-04-01,jobs,2016-03,/news.release/archives/empsit_04012016.htm,dateline,2016-04-01,8:30 am
+2016-05-06,jobs,2016-04,/news.release/archives/empsit_05062016.htm,dateline,2016-05-06,8:30 am
+2016-06-03,jobs,2016-05,/news.release/archives/empsit_06032016.htm,dateline,2016-06-03,8:30 am
+2016-07-08,jobs,2016-06,/news.release/archives/empsit_07082016.htm,dateline,2016-07-08,8:30 am
+2016-08-05,jobs,2016-07,/news.release/archives/empsit_08052016.htm,dateline,2016-08-05,8:30 am
+2016-09-02,jobs,2016-08,/news.release/archives/empsit_09022016.htm,dateline,2016-09-02,8:30 am
+2016-10-07,jobs,2016-09,/news.release/archives/empsit_10072016.htm,dateline,2016-10-07,8:30 am
+2016-11-04,jobs,2016-10,/news.release/archives/empsit_11042016.htm,dateline,2016-11-04,8:30 am
+2016-12-02,jobs,2016-11,/news.release/archives/empsit_12022016.htm,dateline,2016-12-02,8:30 am
+2017-01-06,jobs,2016-12,/news.release/archives/empsit_01062017.htm,dateline,2017-01-06,8:30 am
+2017-02-03,jobs,2017-01,/news.release/archives/empsit_02032017.htm,dateline,2017-02-03,8:30 am
+2017-03-10,jobs,2017-02,/news.release/archives/empsit_03102017.htm,dateline,2017-03-10,8:30 am
+2017-04-07,jobs,2017-03,/news.release/archives/empsit_04072017.htm,dateline,2017-04-07,8:30 am
+2017-05-05,jobs,2017-04,/news.release/archives/empsit_05052017.htm,dateline,2017-05-05,8:30 am
+2017-06-02,jobs,2017-05,/news.release/archives/empsit_06022017.htm,dateline,2017-06-02,8:30 am
+2017-07-07,jobs,2017-06,/news.release/archives/empsit_07072017.htm,dateline,2017-07-07,8:30 am
+2017-08-04,jobs,2017-07,/news.release/archives/empsit_08042017.htm,dateline,2017-08-04,8:30 am
+2017-09-01,jobs,2017-08,/news.release/archives/empsit_09012017.htm,dateline,2017-09-01,8:30 am
+2017-10-06,jobs,2017-09,/news.release/archives/empsit_10062017.htm,dateline,2017-10-06,8:30 am
+2017-11-03,jobs,2017-10,/news.release/archives/empsit_11032017.htm,dateline,2017-11-03,8:30 am
+2017-12-08,jobs,2017-11,/news.release/archives/empsit_12082017.htm,dateline,2017-12-08,8:30 am
+2018-01-05,jobs,2017-12,/news.release/archives/empsit_01052018.htm,dateline,2018-01-05,8:30 am
+2018-02-02,jobs,2018-01,/news.release/archives/empsit_02022018.htm,dateline,2018-02-02,8:30 am
+2018-03-09,jobs,2018-02,/news.release/archives/empsit_03092018.htm,dateline,2018-03-09,8:30 am
+2018-04-06,jobs,2018-03,/news.release/archives/empsit_04062018.htm,dateline,2018-04-06,8:30 am
+2018-05-04,jobs,2018-04,/news.release/archives/empsit_05042018.htm,dateline,2018-05-04,8:30 am
+2018-06-01,jobs,2018-05,/news.release/archives/empsit_06012018.htm,dateline,2018-06-01,8:30 am
+2018-07-06,jobs,2018-06,/news.release/archives/empsit_07062018.htm,dateline,2018-07-06,8:30 am
+2018-08-03,jobs,2018-07,/news.release/archives/empsit_08032018.htm,dateline,2018-08-03,8:30 am
+2018-09-07,jobs,2018-08,/news.release/archives/empsit_09072018.htm,dateline,2018-09-07,8:30 am
+2018-10-05,jobs,2018-09,/news.release/archives/empsit_10052018.htm,dateline,2018-10-05,8:30 am
+2018-11-02,jobs,2018-10,/news.release/archives/empsit_11022018.htm,dateline,2018-11-02,8:30 am
+2018-12-07,jobs,2018-11,/news.release/archives/empsit_12072018.htm,dateline,2018-12-07,8:30 am
+2019-01-04,jobs,2018-12,/news.release/archives/empsit_01042019.htm,dateline,2019-01-04,8:30 am
+2019-02-01,jobs,2019-01,/news.release/archives/empsit_02012019.htm,dateline,2019-02-01,8:30 am
+2019-03-08,jobs,2019-02,/news.release/archives/empsit_03082019.htm,dateline,2019-03-08,8:30 am
+2019-04-05,jobs,2019-03,/news.release/archives/empsit_04052019.htm,dateline,2019-04-05,8:30 am
+2019-05-03,jobs,2019-04,/news.release/archives/empsit_05032019.htm,dateline,2019-05-03,8:30 am
+2019-06-07,jobs,2019-05,/news.release/archives/empsit_06072019.htm,dateline,2019-06-07,8:30 am
+2019-07-05,jobs,2019-06,/news.release/archives/empsit_07052019.htm,dateline,2019-07-05,8:30 am
+2019-08-02,jobs,2019-07,/news.release/archives/empsit_08022019.htm,dateline,2019-08-02,8:30 am
+2019-09-06,jobs,2019-08,/news.release/archives/empsit_09062019.htm,dateline,2019-09-06,8:30 am
+2019-10-04,jobs,2019-09,/news.release/archives/empsit_10042019.htm,dateline,2019-10-04,8:30 am
+2019-11-01,jobs,2019-10,/news.release/archives/empsit_11012019.htm,dateline,2019-11-01,8:30 am
+2019-12-06,jobs,2019-11,/news.release/archives/empsit_12062019.htm,dateline,2019-12-06,8:30 am
+2020-01-10,jobs,2019-12,/news.release/archives/empsit_01102020.htm,dateline,2020-01-10,8:30 am
+2020-02-07,jobs,2020-01,/news.release/archives/empsit_02072020.htm,dateline,2020-02-07,8:30 am
+2020-03-06,jobs,2020-02,/news.release/archives/empsit_03062020.htm,dateline,2020-03-06,8:30 am
+2020-04-03,jobs,2020-03,/news.release/archives/empsit_04032020.htm,dateline,2020-04-03,8:30 am
+2020-05-08,jobs,2020-04,/news.release/archives/empsit_05082020.htm,dateline,2020-05-08,8:30 am
+2020-06-05,jobs,2020-05,/news.release/archives/empsit_06052020.htm,dateline,2020-06-05,8:30 am
+2020-07-02,jobs,2020-06,/news.release/archives/empsit_07022020.htm,dateline,2020-07-02,8:30 am
+2020-08-07,jobs,2020-07,/news.release/archives/empsit_08072020.htm,dateline,2020-08-07,8:30 am
+2020-09-04,jobs,2020-08,/news.release/archives/empsit_09042020.htm,dateline,2020-09-04,8:30 am
+2020-10-02,jobs,2020-09,/news.release/archives/empsit_10022020.htm,dateline,2020-10-02,8:30 am
+2020-11-06,jobs,2020-10,/news.release/archives/empsit_11062020.htm,dateline,2020-11-06,8:30 am
+2020-12-04,jobs,2020-11,/news.release/archives/empsit_12042020.htm,dateline,2020-12-04,8:30 am
+2021-01-08,jobs,2020-12,/news.release/archives/empsit_01082021.htm,dateline,2021-01-08,8:30 am
+2021-02-05,jobs,2021-01,/news.release/archives/empsit_02052021.htm,dateline,2021-02-05,8:30 am
+2021-03-05,jobs,2021-02,/news.release/archives/empsit_03052021.htm,dateline,2021-03-05,8:30 am
+2021-04-02,jobs,2021-03,/news.release/archives/empsit_04022021.htm,dateline,2021-04-02,8:30 am
+2021-05-07,jobs,2021-04,/news.release/archives/empsit_05072021.htm,dateline,2021-05-07,8:30 am
+2021-06-04,jobs,2021-05,/news.release/archives/empsit_06042021.htm,dateline,2021-06-04,8:30 am
+2021-07-02,jobs,2021-06,/news.release/archives/empsit_07022021.htm,dateline,2021-07-02,8:30 am
+2021-08-06,jobs,2021-07,/news.release/archives/empsit_08062021.htm,dateline,2021-08-06,8:30 am
+2021-09-03,jobs,2021-08,/news.release/archives/empsit_09032021.htm,dateline,2021-09-03,8:30 am
+2021-10-08,jobs,2021-09,/news.release/archives/empsit_10082021.htm,dateline,2021-10-08,8:30 am
+2021-11-05,jobs,2021-10,/news.release/archives/empsit_11052021.htm,dateline,2021-11-05,8:30 am
+2021-12-03,jobs,2021-11,/news.release/archives/empsit_12032021.htm,dateline,2021-12-03,8:30 am
+2022-01-07,jobs,2021-12,/news.release/archives/empsit_01072022.htm,dateline,2022-01-07,8:30 am
+2022-02-04,jobs,2022-01,/news.release/archives/empsit_02042022.htm,dateline,2022-02-04,8:30 am
+2022-03-04,jobs,2022-02,/news.release/archives/empsit_03042022.htm,dateline,2022-03-04,8:30 am
+2022-04-01,jobs,2022-03,/news.release/archives/empsit_04012022.htm,dateline,2022-04-01,8:30 am
+2022-05-06,jobs,2022-04,/news.release/archives/empsit_05062022.htm,dateline,2022-05-06,8:30 am
+2022-06-03,jobs,2022-05,/news.release/archives/empsit_06032022.htm,dateline,2022-06-03,8:30 am
+2022-07-08,jobs,2022-06,/news.release/archives/empsit_07082022.htm,dateline,2022-07-08,8:30 am
+2022-08-05,jobs,2022-07,/news.release/archives/empsit_08052022.htm,dateline,2022-08-05,8:30 am
+2022-09-02,jobs,2022-08,/news.release/archives/empsit_09022022.htm,dateline,2022-09-02,8:30 am
+2022-10-07,jobs,2022-09,/news.release/archives/empsit_10072022.htm,dateline,2022-10-07,8:30 am
+2022-11-04,jobs,2022-10,/news.release/archives/empsit_11042022.htm,dateline,2022-11-04,8:30 am
+2022-12-02,jobs,2022-11,/news.release/archives/empsit_12022022.htm,dateline,2022-12-02,8:30 am
+2023-01-06,jobs,2022-12,/news.release/archives/empsit_01062023.htm,dateline,2023-01-06,8:30 am
+2023-02-03,jobs,2023-01,/news.release/archives/empsit_02032023.htm,dateline,2023-02-03,8:30 am
+2023-03-10,jobs,2023-02,/news.release/archives/empsit_03102023.htm,dateline,2023-03-10,8:30 am
+2023-04-07,jobs,2023-03,/news.release/archives/empsit_04072023.htm,dateline,2023-04-07,8:30 am
+2023-05-05,jobs,2023-04,/news.release/archives/empsit_05052023.htm,dateline,2023-05-05,8:30 am
+2023-06-02,jobs,2023-05,/news.release/archives/empsit_06022023.htm,dateline,2023-06-02,8:30 am
+2023-07-07,jobs,2023-06,/news.release/archives/empsit_07072023.htm,dateline,2023-07-07,8:30 am
+2023-08-04,jobs,2023-07,/news.release/archives/empsit_08042023.htm,dateline,2023-08-04,8:30 am
+2023-09-01,jobs,2023-08,/news.release/archives/empsit_09012023.htm,dateline,2023-09-01,8:30 am
+2023-10-06,jobs,2023-09,/news.release/archives/empsit_10062023.htm,dateline,2023-10-06,8:30 am
+2023-11-03,jobs,2023-10,/news.release/archives/empsit_11032023.htm,dateline,2023-11-03,8:30 am
+2023-12-08,jobs,2023-11,/news.release/archives/empsit_12082023.htm,dateline,2023-12-08,8:30 am
+2024-01-05,jobs,2023-12,/news.release/archives/empsit_01052024.htm,dateline,2024-01-05,8:30 am
+2024-02-02,jobs,2024-01,/news.release/archives/empsit_02022024.htm,dateline,2024-02-02,8:30 am
+2024-03-08,jobs,2024-02,/news.release/archives/empsit_03082024.htm,dateline,2024-03-08,8:30 am
+2024-04-05,jobs,2024-03,/news.release/archives/empsit_04052024.htm,dateline,2024-04-05,8:30 am
+2024-05-03,jobs,2024-04,/news.release/archives/empsit_05032024.htm,dateline,2024-05-03,8:30 am
+2024-06-07,jobs,2024-05,/news.release/archives/empsit_06072024.htm,dateline,2024-06-07,8:30 am
+2024-07-05,jobs,2024-06,/news.release/archives/empsit_07052024.htm,dateline,2024-07-05,8:30 am
+2024-08-02,jobs,2024-07,/news.release/archives/empsit_08022024.htm,dateline,2024-08-02,8:30 am
+2024-09-06,jobs,2024-08,/news.release/archives/empsit_09062024.htm,dateline,2024-09-06,8:30 am
+2024-10-04,jobs,2024-09,/news.release/archives/empsit_10042024.htm,dateline,2024-10-04,8:30 am
+2024-11-01,jobs,2024-10,/news.release/archives/empsit_11012024.htm,dateline,2024-11-01,8:30 am
+2024-12-06,jobs,2024-11,/news.release/archives/empsit_12062024.htm,dateline,2024-12-06,8:30 am
+2025-01-10,jobs,2024-12,/news.release/archives/empsit_01102025.htm,dateline,2025-01-10,8:30 am
+2025-02-07,jobs,2025-01,/news.release/archives/empsit_02072025.htm,dateline,2025-02-07,8:30 am
+2025-03-07,jobs,2025-02,/news.release/archives/empsit_03072025.htm,dateline,2025-03-07,8:30 am
+2025-04-04,jobs,2025-03,/news.release/archives/empsit_04042025.htm,dateline,2025-04-04,8:30 am
+2025-05-02,jobs,2025-04,/news.release/archives/empsit_05022025.htm,dateline,2025-05-02,8:30 am
+2025-06-06,jobs,2025-05,/news.release/archives/empsit_06062025.htm,dateline,2025-06-06,8:30 am
+2025-07-03,jobs,2025-06,/news.release/archives/empsit_07032025.htm,dateline,2025-07-03,8:30 am
+2025-08-01,jobs,2025-07,/news.release/archives/empsit_08012025.htm,dateline,2025-08-01,8:30 am
+2025-09-05,jobs,2025-08,/news.release/archives/empsit_09052025.htm,dateline,2025-09-05,8:30 am
+2025-11-20,jobs,2025-09,/news.release/archives/empsit_11202025.htm,dateline,2025-11-20,8:30 am
+2025-12-16,jobs,2025-11,/news.release/archives/empsit_12162025.htm,dateline,2025-12-16,8:30 am
+2026-01-09,jobs,2025-12,/news.release/archives/empsit_01092026.htm,dateline,2026-01-09,8:30 am
+2026-02-11,jobs,2026-01,/news.release/archives/empsit_02112026.htm,dateline,2026-02-11,8:30 am
+2026-03-06,jobs,2026-02,/news.release/archives/empsit_03062026.htm,dateline,2026-03-06,8:30 am
+2026-04-03,jobs,2026-03,/news.release/archives/empsit_04032026.htm,dateline,2026-04-03,8:30 am
+2026-05-08,jobs,2026-04,/news.release/archives/empsit_05082026.htm,dateline,2026-05-08,8:30 am
+2026-06-05,jobs,2026-05,/news.release/archives/empsit_06052026.htm,dateline,2026-06-05,8:30 am
+2026-07-02,jobs,2026-06,/news.release/archives/empsit_07022026.htm,dateline,2026-07-02,8:30 am
+2026-08-07,jobs,2026-07,/news.release/archives/empsit_08072026.htm,dateline,2026-08-07,8:30 am
+2026-09-04,jobs,2026-08,/news.release/archives/empsit_09042026.htm,dateline,2026-09-04,8:30 am
+2026-10-02,jobs,2026-09,/news.release/archives/empsit_10022026.htm,dateline,2026-10-02,8:30 am
+2026-11-06,jobs,2026-10,/news.release/archives/empsit_11062026.htm,dateline,2026-11-06,8:30 am
+2026-12-04,jobs,2026-11,/news.release/archives/empsit_12042026.htm,dateline,2026-12-04,8:30 am
+1994-02-17,cpi,1994-01,/news.release/history/cpi_021794.txt,dateline,1994-02-17,8:30 am
+1994-03-16,cpi,1994-02,/news.release/history/cpi_031694.txt,dateline,1994-03-16,8:30 am
+1994-04-13,cpi,1994-03,/news.release/history/cpi_041394.txt,dateline,1994-04-13,8:30 am
+1994-05-13,cpi,1994-04,/news.release/history/cpi_051394.txt,dateline,1994-05-13,8:30 am
+1994-06-14,cpi,1994-05,/news.release/history/cpi_061494.txt,dateline,1994-06-14,8:30 am
+1994-07-13,cpi,1994-06,/news.release/history/cpi_071394.txt,dateline,1994-07-13,8:30 am
+1994-08-12,cpi,1994-07,/news.release/history/cpi_081294.txt,dateline,1994-08-12,8:30 am
+1994-09-13,cpi,1994-08,/news.release/history/cpi_091394.txt,dateline,1994-09-13,8:30 am
+1994-10-14,cpi,1994-09,/news.release/history/cpi_101494.txt,dateline,1994-10-14,8:30 am
+1994-11-16,cpi,1994-10,/news.release/history/cpi_111694.txt,dateline,1994-11-16,8:30 am
+1994-12-14,cpi,1994-11,/news.release/history/cpi_121494.txt,dateline,1994-12-14,8:30 am
+1995-01-11,cpi,1994-12,/news.release/history/cpi_011195.txt,dateline,1995-01-11,8:30 am
+1995-02-15,cpi,1995-01,/news.release/history/cpi_021595.txt,dateline,1995-02-15,8:30 am
+1995-03-16,cpi,1995-02,/news.release/history/cpi_031695.txt,dateline,1995-03-16,8:30 am
+1995-04-12,cpi,1995-03,/news.release/history/cpi_041295.txt,dateline,1995-04-12,8:30 am
+1995-05-12,cpi,1995-04,/news.release/history/cpi_051295.txt,dateline,1995-05-12,8:30 am
+1995-06-13,cpi,1995-05,/news.release/history/cpi_061395.txt,dateline,1995-06-13,8:30 am
+1995-07-14,cpi,1995-06,/news.release/history/cpi_071495.txt,dateline,1995-07-14,8:30 am
+1995-08-11,cpi,1995-07,/news.release/history/cpi_081195.txt,dateline,1995-08-11,8:30 am
+1995-09-13,cpi,1995-08,/news.release/history/cpi_091395.txt,dateline,1995-09-13,8:30 am
+1995-10-13,cpi,1995-09,/news.release/history/cpi_101395.txt,dateline,1995-10-13,8:30 am
+1995-11-15,cpi,1995-10,/news.release/history/cpi_111595.txt,dateline,1995-11-15,8:30 am
+1995-12-14,cpi,1995-11,/news.release/history/cpi_121495.txt,dateline,1995-12-14,8:30 am
+1996-02-01,cpi,1995-12,/news.release/history/cpi_020196.txt,dateline,1996-02-01,8:30 am
+1996-02-28,cpi,1996-01,/news.release/history/cpi_022896.txt,dateline,1996-02-28,8:30 am
+1996-03-15,cpi,1996-02,/news.release/history/cpi_031596.txt,dateline,1996-03-15,8:30 am
+1996-04-12,cpi,1996-03,/news.release/history/cpi_041296.txt,dateline,1996-04-12,8:30 am
+1996-05-14,cpi,1996-04,/news.release/history/cpi_051496.txt,dateline,1996-05-14,8:30 am
+1996-06-12,cpi,1996-05,/news.release/history/cpi_061296.txt,dateline,1996-06-12,8:30 am
+1996-07-16,cpi,1996-06,/news.release/history/cpi_071696.txt,dateline,1996-07-16,8:30 am
+1996-08-13,cpi,1996-07,/news.release/history/cpi_081396.txt,dateline,1996-08-13,8:30 am
+1996-09-13,cpi,1996-08,/news.release/history/cpi_091396.txt,dateline,1996-09-13,8:30 am
+1996-10-16,cpi,1996-09,/news.release/history/cpi_101696.txt,dateline,1996-10-16,8:30 am
+1996-11-14,cpi,1996-10,/news.release/history/cpi_111496.txt,dateline,1996-11-14,8:30 am
+1996-12-12,cpi,1996-11,/news.release/history/cpi_121296.txt,dateline,1996-12-12,8:30 am
+1997-01-14,cpi,1996-12,/news.release/history/cpi_011497.txt,file,1997-01-14,8:30 am
+1997-02-19,cpi,1997-01,/news.release/history/cpi_021997.txt,dateline,1997-02-19,8:30 am
+1997-03-19,cpi,1997-02,/news.release/history/cpi_031997.txt,dateline,1997-03-19,8:30 am
+1997-04-15,cpi,1997-03,/news.release/history/cpi_041597.txt,dateline,1997-04-15,8:30 am
+1997-05-15,cpi,1997-04,/news.release/history/cpi_051597.txt,dateline,1997-05-15,8:30 am
+1997-06-17,cpi,1997-05,/news.release/history/cpi_061797.txt,dateline,1997-06-17,8:30 am
+1997-07-16,cpi,1997-06,/news.release/history/cpi_071697.txt,dateline,1997-07-16,8:30 am
+1997-08-14,cpi,1997-07,/news.release/history/cpi_081497.txt,dateline,1997-08-14,8:30 am
+1997-09-16,cpi,1997-08,/news.release/history/cpi_091697.txt,dateline,1997-09-16,8:30 am
+1997-10-16,cpi,1997-09,/news.release/history/cpi_101697.txt,dateline,1997-10-16,8:30 am
+1997-11-18,cpi,1997-10,/news.release/history/cpi_111897.txt,dateline,1997-11-18,8:30 am
+1997-12-16,cpi,1997-11,/news.release/history/cpi_121697.txt,dateline,1997-12-16,8:30 am
+1998-01-13,cpi,1997-12,/news.release/history/cpi_011398.txt,dateline,1998-01-13,8:30 am
+1998-02-24,cpi,1998-01,/news.release/history/cpi_022598.txt,dateline,1998-02-25,8:30 am
+1998-03-19,cpi,1998-02,/news.release/history/cpi_031998.txt,dateline,1998-03-19,8:30 am
+1998-04-14,cpi,1998-03,/news.release/history/cpi_041498.txt,dateline,1998-04-14,8:30 am
+1998-05-14,cpi,1998-04,/news.release/history/cpi_051498.txt,dateline,1998-05-14,8:30 am
+1998-06-16,cpi,1998-05,/news.release/history/cpi_061698.txt,dateline,1998-06-16,8:30 am
+1998-07-14,cpi,1998-06,/news.release/history/cpi_071498.txt,dateline,1998-07-14,8:30 am
+1998-08-18,cpi,1998-07,/news.release/history/cpi_081898.txt,dateline,1998-08-18,8:30 am
+1998-09-17,cpi,1998-08,/news.release/history/cpi_091798.txt,dateline,1998-09-17,8:30 am
+1998-10-16,cpi,1998-09,/news.release/history/cpi_101698.txt,dateline,1998-10-16,8:30 am
+1998-11-17,cpi,1998-10,/news.release/history/cpi_111798.txt,dateline,1998-11-17,8:30 am
+1998-12-15,cpi,1998-11,/news.release/history/cpi_121598.txt,dateline,1998-12-15,8:30 am
+1999-01-14,cpi,1998-12,/news.release/history/cpi_011499.txt,dateline,1999-01-14,8:30 am
+1999-02-19,cpi,1999-01,/news.release/history/cpi_021999.txt,dateline,1999-02-19,8:30 am
+1999-03-18,cpi,1999-02,/news.release/history/cpi_031899.txt,dateline,1999-03-18,8:30 am
+1999-04-13,cpi,1999-03,/news.release/history/cpi_041399.txt,dateline,1999-04-13,8:30 am
+1999-05-14,cpi,1999-04,/news.release/history/cpi_051499.txt,dateline,1999-05-14,8:30 am
+1999-06-16,cpi,1999-05,/news.release/history/cpi_06161999.txt,dateline,1999-06-16,8:30 am
+1999-07-15,cpi,1999-06,/news.release/history/cpi_07151999.txt,dateline,1999-07-15,8:30 am
+1999-08-17,cpi,1999-07,/news.release/history/cpi_08171999.txt,dateline,1999-08-17,8:30 am
+1999-09-15,cpi,1999-08,/news.release/history/cpi_09151999.txt,dateline,1999-09-15,8:30 am
+1999-10-19,cpi,1999-09,/news.release/history/cpi_10191999.txt,dateline,1999-10-19,8:30 am
+1999-11-17,cpi,1999-10,/news.release/history/cpi_11171999.txt,dateline,1999-11-17,8:30 am
+1999-12-14,cpi,1999-11,/news.release/history/cpi_12141999.txt,dateline,1999-12-14,8:30 am
+2000-01-14,cpi,1999-12,/news.release/history/cpi_01142000.txt,dateline,2000-01-14,8:30 am
+2000-02-18,cpi,2000-01,/news.release/history/cpi_02182000.txt,dateline,2000-02-18,8:30 am
+2000-03-17,cpi,2000-02,/news.release/history/cpi_03172000.txt,dateline,2000-03-17,8:30 am
+2000-04-14,cpi,2000-03,/news.release/history/cpi_04142000.txt,dateline,2000-04-14,8:30 am
+2000-05-16,cpi,2000-04,/news.release/history/cpi_05162000.txt,dateline,2000-05-16,8:30 am
+2000-06-14,cpi,2000-05,/news.release/history/cpi_06142000.txt,dateline,2000-06-14,8:30 am
+2000-07-18,cpi,2000-06,/news.release/history/cpi_07182000.txt,dateline,2000-07-18,8:30 am
+2000-08-16,cpi,2000-07,/news.release/history/cpi_08162000.txt,dateline,2000-08-16,8:30 am
+2000-09-15,cpi,2000-08,/news.release/history/cpi_09152000.txt,dateline,2000-09-15,8:30 am
+2000-10-18,cpi,2000-09,/news.release/history/cpi_10182000.txt,dateline,2000-10-18,8:30 am
+2000-11-16,cpi,2000-10,/news.release/history/cpi_11162000.txt,dateline,2000-11-16,8:30 am
+2000-12-15,cpi,2000-11,/news.release/history/cpi_12152000.txt,dateline,2000-12-15,8:30 am
+2001-01-17,cpi,2000-12,/news.release/history/cpi_01172001.txt,dateline,2001-01-17,8:30 am
+2001-02-21,cpi,2001-01,/news.release/history/cpi_02212001.txt,dateline,2001-02-21,8:30 am
+2001-03-21,cpi,2001-02,/news.release/history/cpi_03212001.txt,dateline,2001-03-21,8:30 am
+2001-04-17,cpi,2001-03,/news.release/history/cpi_04172001.txt,dateline,2001-04-17,8:30 am
+2001-05-16,cpi,2001-04,/news.release/history/cpi_05162001.txt,dateline,2001-05-16,8:30 am
+2001-06-15,cpi,2001-05,/news.release/history/cpi_06152001.txt,dateline,2001-06-15,8:30 am
+2001-07-18,cpi,2001-06,/news.release/history/cpi_07182001.txt,dateline,2001-07-18,8:30 am
+2001-08-16,cpi,2001-07,/news.release/history/cpi_08162001.txt,dateline,2001-08-16,8:30 am
+2001-09-18,cpi,2001-08,/news.release/history/cpi_09182001.txt,dateline,2001-09-18,8:30 am
+2001-10-19,cpi,2001-09,/news.release/history/cpi_10192001.txt,dateline,2001-10-19,8:30 am
+2001-11-16,cpi,2001-10,/news.release/history/cpi_11162001.txt,dateline,2001-11-16,8:30 am
+2001-12-14,cpi,2001-11,/news.release/history/cpi_12142001.txt,dateline,2001-12-14,8:30 am
+2002-01-16,cpi,2001-12,/news.release/history/cpi_01162002.txt,dateline,2002-01-16,8:30 am
+2002-02-20,cpi,2002-01,/news.release/history/cpi_02202002.txt,dateline,2002-02-20,8:30 am
+2002-03-21,cpi,2002-02,/news.release/history/cpi_03212002.txt,dateline,2002-03-21,8:30 am
+2002-04-16,cpi,2002-03,/news.release/history/cpi_04162002.txt,dateline,2002-04-16,8:30 am
+2002-05-15,cpi,2002-04,/news.release/history/cpi_05152002.txt,dateline,2002-05-15,8:30 am
+2002-06-18,cpi,2002-05,/news.release/history/cpi_06182002.txt,dateline,2002-06-18,8:30 am
+2002-07-19,cpi,2002-06,/news.release/history/cpi_07192002.txt,dateline,2002-07-19,8:30 am
+2002-08-16,cpi,2002-07,/news.release/history/cpi_08162002.txt,dateline,2002-08-16,8:30 am
+2002-09-18,cpi,2002-08,/news.release/history/cpi_09182002.txt,dateline,2002-09-18,8:30 am
+2002-10-18,cpi,2002-09,/news.release/history/cpi_10182002.txt,dateline,2002-10-18,8:30 am
+2002-11-19,cpi,2002-10,/news.release/history/cpi_11192002.txt,dateline,2002-11-19,8:30 am
+2002-12-17,cpi,2002-11,/news.release/history/cpi_12172002.txt,dateline,2002-12-17,8:30 am
+2003-01-16,cpi,2002-12,/news.release/history/cpi_01162003.txt,dateline,2003-01-16,8:30 am
+2003-02-21,cpi,2003-01,/news.release/history/cpi_02212003.txt,dateline,2003-02-21,8:30 am
+2003-03-21,cpi,2003-02,/news.release/history/cpi_03212003.txt,dateline,2003-03-21,8:30 am
+2003-04-16,cpi,2003-03,/news.release/history/cpi_04162003.txt,dateline,2003-04-16,8:30 am
+2003-05-16,cpi,2003-04,/news.release/history/cpi_05162003.txt,dateline,2003-05-16,8:30 am
+2003-06-17,cpi,2003-05,/news.release/history/cpi_06172003.txt,dateline,2003-06-17,8:30 am
+2003-07-16,cpi,2003-06,/news.release/history/cpi_07162003.txt,dateline,2003-07-16,8:30 am
+2003-08-15,cpi,2003-07,/news.release/history/cpi_08152003.txt,dateline,2003-08-15,8:30 am
+2003-09-16,cpi,2003-08,/news.release/history/cpi_09162003.txt,dateline,2003-09-16,8:30 am
+2003-10-16,cpi,2003-09,/news.release/history/cpi_10162003.txt,dateline,2003-10-16,8:30 am
+2003-11-18,cpi,2003-10,/news.release/history/cpi_11182003.txt,dateline,2003-11-18,8:30 am
+2003-12-16,cpi,2003-11,/news.release/history/cpi_12162003.txt,dateline,2003-12-16,8:30 am
+2004-01-15,cpi,2003-12,/news.release/history/cpi_01152004.txt,dateline,2004-01-15,8:30 am
+2004-02-20,cpi,2004-01,/news.release/history/cpi_02202004.txt,dateline,2004-02-20,8:30 am
+2004-03-17,cpi,2004-02,/news.release/history/cpi_03172004.txt,dateline,2004-03-17,8:30 am
+2004-04-14,cpi,2004-03,/news.release/history/cpi_04142004.txt,dateline,2004-04-14,8:30 am
+2004-05-14,cpi,2004-04,/news.release/history/cpi_05142004.txt,dateline,2004-05-14,8:30 am
+2004-06-15,cpi,2004-05,/news.release/history/cpi_06152004.txt,dateline,2004-06-15,8:30 am
+2004-07-16,cpi,2004-06,/news.release/history/cpi_07162004.txt,dateline,2004-07-16,8:30 am
+2004-08-17,cpi,2004-07,/news.release/history/cpi_08172004.txt,dateline,2004-08-17,8:30 am
+2004-09-16,cpi,2004-08,/news.release/history/cpi_09162004.txt,dateline,2004-09-16,8:30 am
+2004-10-19,cpi,2004-09,/news.release/history/cpi_10192004.txt,dateline,2004-10-19,8:30 am
+2004-11-17,cpi,2004-10,/news.release/history/cpi_11172004.txt,dateline,2004-11-17,8:30 am
+2004-12-17,cpi,2004-11,/news.release/history/cpi_12172004.txt,dateline,2004-12-17,8:30 am
+2005-01-19,cpi,2004-12,/news.release/history/cpi_01192005.txt,dateline,2005-01-19,8:30 am
+2005-02-23,cpi,2005-01,/news.release/history/cpi_02232005.txt,dateline,2005-02-23,8:30 am
+2005-03-23,cpi,2005-02,/news.release/history/cpi_03232005.txt,dateline,2005-03-23,8:30 am
+2005-04-20,cpi,2005-03,/news.release/history/cpi_04202005.txt,dateline,2005-04-20,8:30 am
+2005-05-18,cpi,2005-04,/news.release/history/cpi_05182005.txt,dateline,2005-05-18,8:30 am
+2005-06-15,cpi,2005-05,/news.release/history/cpi_06152005.txt,dateline,2005-06-15,8:30 am
+2005-07-14,cpi,2005-06,/news.release/history/cpi_07142005.txt,dateline,2005-07-14,8:30 am
+2005-08-16,cpi,2005-07,/news.release/history/cpi_08162005.txt,dateline,2005-08-16,8:30 am
+2005-09-15,cpi,2005-08,/news.release/history/cpi_09152005.txt,dateline,2005-09-15,8:30 am
+2005-10-14,cpi,2005-09,/news.release/history/cpi_10142005.txt,dateline,2005-10-14,8:30 am
+2005-11-16,cpi,2005-10,/news.release/history/cpi_11162005.txt,dateline,2005-11-16,8:30 am
+2005-12-15,cpi,2005-11,/news.release/history/cpi_12152005.txt,dateline,2005-12-15,8:30 am
+2006-01-18,cpi,2005-12,/news.release/history/cpi_01182006.txt,dateline,2006-01-18,8:30 am
+2006-02-22,cpi,2006-01,/news.release/history/cpi_02222006.txt,dateline,2006-02-22,8:30 am
+2006-03-16,cpi,2006-02,/news.release/history/cpi_03162006.txt,dateline,2006-03-16,8:30 am
+2006-04-19,cpi,2006-03,/news.release/history/cpi_04192006.txt,dateline,2006-04-19,8:30 am
+2006-05-17,cpi,2006-04,/news.release/history/cpi_05172006.txt,dateline,2006-05-17,8:30 am
+2006-06-14,cpi,2006-05,/news.release/history/cpi_06142006.txt,dateline,2006-06-14,8:30 am
+2006-07-19,cpi,2006-06,/news.release/history/cpi_07192006.txt,dateline,2006-07-19,8:30 am
+2006-08-16,cpi,2006-07,/news.release/history/cpi_08162006.txt,dateline,2006-08-16,8:30 am
+2006-09-15,cpi,2006-08,/news.release/history/cpi_09152006.txt,dateline,2006-09-15,8:30 am
+2006-10-18,cpi,2006-09,/news.release/history/cpi_10182006.txt,dateline,2006-10-18,8:30 am
+2006-11-16,cpi,2006-10,/news.release/history/cpi_11162006.txt,dateline,2006-11-16,8:30 am
+2006-12-15,cpi,2006-11,/news.release/history/cpi_12152006.txt,dateline,2006-12-15,8:30 am
+2007-01-18,cpi,2006-12,/news.release/history/cpi_01182007.txt,dateline,2007-01-18,8:30 am
+2007-02-21,cpi,2007-01,/news.release/history/cpi_02212007.txt,dateline,2007-02-21,8:30 am
+2007-03-16,cpi,2007-02,/news.release/history/cpi_03162007.txt,dateline,2007-03-16,8:30 am
+2007-04-17,cpi,2007-03,/news.release/history/cpi_04172007.txt,dateline,2007-04-17,8:30 am
+2007-05-15,cpi,2007-04,/news.release/history/cpi_05152007.txt,dateline,2007-05-15,8:30 am
+2007-06-15,cpi,2007-05,/news.release/history/cpi_06152007.txt,dateline,2007-06-15,8:30 am
+2007-07-18,cpi,2007-06,/news.release/history/cpi_07182007.txt,dateline,2007-07-18,8:30 am
+2007-08-15,cpi,2007-07,/news.release/history/cpi_08152007.txt,dateline,2007-08-15,8:30 am
+2007-09-19,cpi,2007-08,/news.release/history/cpi_09192007.txt,dateline,2007-09-19,8:30 am
+2007-10-17,cpi,2007-09,/news.release/history/cpi_10172007.txt,dateline,2007-10-17,8:30 am
+2007-11-15,cpi,2007-10,/news.release/history/cpi_11152007.txt,dateline,2007-11-15,8:30 am
+2007-12-14,cpi,2007-11,/news.release/history/cpi_12142007.txt,dateline,2007-12-14,8:30 am
+2008-01-16,cpi,2007-12,/news.release/history/cpi_01162008.txt,dateline,2008-01-16,8:30 am
+2008-02-20,cpi,2008-01,/news.release/archives/cpi_02202008.htm,dateline,2008-02-20,8:30 am
+2008-03-14,cpi,2008-02,/news.release/archives/cpi_03142008.htm,dateline,2008-03-14,8:30 am
+2008-04-16,cpi,2008-03,/news.release/archives/cpi_04162008.htm,dateline,2008-04-16,8:30 am
+2008-05-14,cpi,2008-04,/news.release/archives/cpi_05142008.htm,dateline,2008-05-14,8:30 am
+2008-06-13,cpi,2008-05,/news.release/archives/cpi_06132008.htm,dateline,2008-06-13,8:30 am
+2008-07-16,cpi,2008-06,/news.release/archives/cpi_07162008.htm,dateline,2008-07-16,8:30 am
+2008-08-14,cpi,2008-07,/news.release/archives/cpi_08142008.htm,dateline,2008-08-14,8:30 am
+2008-09-16,cpi,2008-08,/news.release/archives/cpi_09162008.htm,dateline,2008-09-16,8:30 am
+2008-10-16,cpi,2008-09,/news.release/archives/cpi_10162008.htm,dateline,2008-10-16,8:30 am
+2008-11-19,cpi,2008-10,/news.release/archives/cpi_11192008.htm,dateline,2008-11-19,8:30 am
+2008-12-16,cpi,2008-11,/news.release/archives/cpi_12162008.htm,dateline,2008-12-16,8:30 am
+2009-01-16,cpi,2008-12,/news.release/archives/cpi_01162009.htm,dateline,2009-01-16,8:30 am
+2009-02-20,cpi,2009-01,/news.release/archives/cpi_02202009.htm,dateline,2009-02-20,8:30 am
+2009-03-18,cpi,2009-02,/news.release/archives/cpi_03182009.htm,dateline,2009-03-18,8:30 am
+2009-04-15,cpi,2009-03,/news.release/archives/cpi_04152009.htm,dateline,2009-04-15,8:30 am
+2009-05-15,cpi,2009-04,/news.release/archives/cpi_05152009.htm,dateline,2009-05-15,8:30 am
+2009-06-17,cpi,2009-05,/news.release/archives/cpi_06172009.htm,dateline,2009-06-17,8:30 am
+2009-07-15,cpi,2009-06,/news.release/archives/cpi_07152009.htm,dateline,2009-07-15,8:30 am
+2009-08-14,cpi,2009-07,/news.release/archives/cpi_08142009.htm,dateline,2009-08-14,8:30 am
+2009-09-16,cpi,2009-08,/news.release/archives/cpi_09162009.htm,dateline,2009-09-16,8:30 am
+2009-10-15,cpi,2009-09,/news.release/archives/cpi_10152009.htm,dateline,2009-10-15,8:30 am
+2009-11-18,cpi,2009-10,/news.release/archives/cpi_11182009.htm,dateline,2009-11-18,8:30 am
+2009-12-16,cpi,2009-11,/news.release/archives/cpi_12162009.htm,dateline,2009-12-16,8:30 am
+2010-01-15,cpi,2009-12,/news.release/archives/cpi_01152010.htm,dateline,2010-01-15,8:30 am
+2010-02-19,cpi,2010-01,/news.release/archives/cpi_02192010.htm,dateline,2010-02-19,8:30 am
+2010-03-18,cpi,2010-02,/news.release/archives/cpi_03182010.htm,dateline,2010-03-18,8:30 am
+2010-04-14,cpi,2010-03,/news.release/archives/cpi_04142010.htm,dateline,2010-04-14,8:30 am
+2010-05-19,cpi,2010-04,/news.release/archives/cpi_05192010.htm,dateline,2010-05-19,8:30 am
+2010-06-17,cpi,2010-05,/news.release/archives/cpi_06172010.htm,dateline,2010-06-17,8:30 am
+2010-07-16,cpi,2010-06,/news.release/archives/cpi_07162010.htm,dateline,2010-07-16,8:30 am
+2010-08-13,cpi,2010-07,/news.release/archives/cpi_08132010.htm,dateline,2010-08-13,8:30 am
+2010-09-17,cpi,2010-08,/news.release/archives/cpi_09172010.htm,dateline,2010-09-17,8:30 am
+2010-10-15,cpi,2010-09,/news.release/archives/cpi_10152010.htm,dateline,2010-10-15,8:30 am
+2010-11-17,cpi,2010-10,/news.release/archives/cpi_11172010.htm,dateline,2010-11-17,8:30 am
+2010-12-15,cpi,2010-11,/news.release/archives/cpi_12152010.htm,dateline,2010-12-15,8:30 am
+2011-01-14,cpi,2010-12,/news.release/archives/cpi_01142011.htm,dateline,2011-01-14,8:30 am
+2011-02-17,cpi,2011-01,/news.release/archives/cpi_02172011.htm,dateline,2011-02-17,8:30 am
+2011-03-17,cpi,2011-02,/news.release/archives/cpi_03172011.htm,dateline,2011-03-17,8:30 am
+2011-04-15,cpi,2011-03,/news.release/archives/cpi_04152011.htm,dateline,2011-04-15,8:30 am
+2011-05-13,cpi,2011-04,/news.release/archives/cpi_05132011.htm,dateline,2011-05-13,8:30 am
+2011-06-15,cpi,2011-05,/news.release/archives/cpi_06152011.htm,dateline,2011-06-15,8:30 am
+2011-07-15,cpi,2011-06,/news.release/archives/cpi_07152011.htm,dateline,2011-07-15,8:30 am
+2011-08-18,cpi,2011-07,/news.release/archives/cpi_08182011.htm,dateline,2011-08-18,8:30 am
+2011-09-15,cpi,2011-08,/news.release/archives/cpi_09152011.htm,dateline,2011-09-15,8:30 am
+2011-10-19,cpi,2011-09,/news.release/archives/cpi_10192011.htm,dateline,2011-10-19,8:30 am
+2011-11-16,cpi,2011-10,/news.release/archives/cpi_11162011.htm,dateline,2011-11-16,8:30 am
+2011-12-16,cpi,2011-11,/news.release/archives/cpi_12162011.htm,dateline,2011-12-16,8:30 am
+2012-01-19,cpi,2011-12,/news.release/archives/cpi_01192012.htm,dateline,2012-01-19,8:30 am
+2012-02-17,cpi,2012-01,/news.release/archives/cpi_02172012.htm,dateline,2012-02-17,8:30 am
+2012-03-16,cpi,2012-02,/news.release/archives/cpi_03162012.htm,dateline,2012-03-16,8:30 am
+2012-04-13,cpi,2012-03,/news.release/archives/cpi_04132012.htm,dateline,2012-04-13,8:30 am
+2012-05-15,cpi,2012-04,/news.release/archives/cpi_05152012.htm,dateline,2012-05-15,8:30 am
+2012-06-14,cpi,2012-05,/news.release/archives/cpi_06142012.htm,dateline,2012-06-14,8:30 am
+2012-07-17,cpi,2012-06,/news.release/archives/cpi_07172012.htm,dateline,2012-07-17,8:30 am
+2012-08-15,cpi,2012-07,/news.release/archives/cpi_08152012.htm,dateline,2012-08-15,8:30 am
+2012-09-14,cpi,2012-08,/news.release/archives/cpi_09142012.htm,dateline,2012-09-14,8:30 am
+2012-10-16,cpi,2012-09,/news.release/archives/cpi_10162012.htm,dateline,2012-10-16,8:30 am
+2012-11-15,cpi,2012-10,/news.release/archives/cpi_11152012.htm,dateline,2012-11-15,8:30 am
+2012-12-14,cpi,2012-11,/news.release/archives/cpi_12142012.htm,dateline,2012-12-14,8:30 am
+2013-01-16,cpi,2012-12,/news.release/archives/cpi_01162013.htm,dateline,2013-01-16,8:30 am
+2013-02-21,cpi,2013-01,/news.release/archives/cpi_02212013.htm,dateline,2013-02-21,8:30 am
+2013-03-15,cpi,2013-02,/news.release/archives/cpi_03152013.htm,dateline,2013-03-15,8:30 am
+2013-04-16,cpi,2013-03,/news.release/archives/cpi_04162013.htm,dateline,2013-04-16,8:30 am
+2013-05-16,cpi,2013-04,/news.release/archives/cpi_05162013.htm,dateline,2013-05-16,8:30 am
+2013-06-18,cpi,2013-05,/news.release/archives/cpi_06182013.htm,dateline,2013-06-18,8:30 am
+2013-07-16,cpi,2013-06,/news.release/archives/cpi_07162013.htm,dateline,2013-07-16,8:30 am
+2013-08-15,cpi,2013-07,/news.release/archives/cpi_08152013.htm,dateline,2013-08-15,8:30 am
+2013-09-17,cpi,2013-08,/news.release/archives/cpi_09172013.htm,dateline,2013-09-17,8:30 am
+2013-10-30,cpi,2013-09,/news.release/archives/cpi_10302013.htm,dateline,2013-10-30,8:30 am
+2013-11-20,cpi,2013-10,/news.release/archives/cpi_11202013.htm,dateline,2013-11-20,8:30 am
+2013-12-17,cpi,2013-11,/news.release/archives/cpi_12172013.htm,dateline,2013-12-17,8:30 am
+2014-01-16,cpi,2013-12,/news.release/archives/cpi_01162014.htm,dateline,2014-01-16,8:30 am
+2014-02-20,cpi,2014-01,/news.release/archives/cpi_02202014.htm,dateline,2014-02-20,8:30 am
+2014-03-18,cpi,2014-02,/news.release/archives/cpi_03182014.htm,dateline,2014-03-18,8:30 am
+2014-04-15,cpi,2014-03,/news.release/archives/cpi_04152014.htm,dateline,2014-04-15,8:30 am
+2014-05-15,cpi,2014-04,/news.release/archives/cpi_05152014.htm,dateline,2014-05-15,8:30 am
+2014-06-17,cpi,2014-05,/news.release/archives/cpi_06172014.htm,dateline,2014-06-17,8:30 am
+2014-07-22,cpi,2014-06,/news.release/archives/cpi_07222014.htm,dateline,2014-07-22,8:30 am
+2014-08-19,cpi,2014-07,/news.release/archives/cpi_08192014.htm,dateline,2014-08-19,8:30 am
+2014-09-17,cpi,2014-08,/news.release/archives/cpi_09172014.htm,dateline,2014-09-17,8:30 am
+2014-10-22,cpi,2014-09,/news.release/archives/cpi_10222014.htm,dateline,2014-10-22,8:30 am
+2014-11-20,cpi,2014-10,/news.release/archives/cpi_11202014.htm,dateline,2014-11-20,8:30 am
+2014-12-17,cpi,2014-11,/news.release/archives/cpi_12172014.htm,dateline,2014-12-17,8:30 am
+2015-01-16,cpi,2014-12,/news.release/archives/cpi_01162015.htm,dateline,2015-01-16,8:30 am
+2015-02-26,cpi,2015-01,/news.release/archives/cpi_02262015.htm,dateline,2015-02-26,8:30 am
+2015-03-24,cpi,2015-02,/news.release/archives/cpi_03242015.htm,dateline,2015-03-24,8:30 am
+2015-04-17,cpi,2015-03,/news.release/archives/cpi_04172015.htm,dateline,2015-04-17,8:30 am
+2015-05-22,cpi,2015-04,/news.release/archives/cpi_05222015.htm,dateline,2015-05-22,8:30 am
+2015-06-18,cpi,2015-05,/news.release/archives/cpi_06182015.htm,dateline,2015-06-18,8:30 am
+2015-07-17,cpi,2015-06,/news.release/archives/cpi_07172015.htm,dateline,2015-07-17,8:30 am
+2015-08-19,cpi,2015-07,/news.release/archives/cpi_08192015.htm,dateline,2015-08-19,8:30 am
+2015-09-16,cpi,2015-08,/news.release/archives/cpi_09162015.htm,dateline,2015-09-16,8:30 am
+2015-10-15,cpi,2015-09,/news.release/archives/cpi_10152015.htm,dateline,2015-10-15,8:30 am
+2015-11-17,cpi,2015-10,/news.release/archives/cpi_11172015.htm,dateline,2015-11-17,8:30 am
+2015-12-15,cpi,2015-11,/news.release/archives/cpi_12152015.htm,dateline,2015-12-15,8:30 am
+2016-01-20,cpi,2015-12,/news.release/archives/cpi_01202016.htm,dateline,2016-01-20,8:30 am
+2016-02-19,cpi,2016-01,/news.release/archives/cpi_02192016.htm,dateline,2016-02-19,8:30 am
+2016-03-16,cpi,2016-02,/news.release/archives/cpi_03162016.htm,dateline,2016-03-16,8:30 am
+2016-04-14,cpi,2016-03,/news.release/archives/cpi_04142016.htm,dateline,2016-04-14,8:30 am
+2016-05-17,cpi,2016-04,/news.release/archives/cpi_05172016.htm,dateline,2016-05-17,8:30 am
+2016-06-16,cpi,2016-05,/news.release/archives/cpi_06162016.htm,dateline,2016-06-16,8:30 am
+2016-07-15,cpi,2016-06,/news.release/archives/cpi_07152016.htm,dateline,2016-07-15,8:30 am
+2016-08-16,cpi,2016-07,/news.release/archives/cpi_08162016.htm,dateline,2016-08-16,8:30 am
+2016-09-16,cpi,2016-08,/news.release/archives/cpi_09162016.htm,dateline,2016-09-16,8:30 am
+2016-10-18,cpi,2016-09,/news.release/archives/cpi_10182016.htm,dateline,2016-10-18,8:30 am
+2016-11-17,cpi,2016-10,/news.release/archives/cpi_11172016.htm,dateline,2016-11-17,8:30 am
+2016-12-15,cpi,2016-11,/news.release/archives/cpi_12152016.htm,dateline,2016-12-15,8:30 am
+2017-01-18,cpi,2016-12,/news.release/archives/cpi_01182017.htm,dateline,2017-01-18,8:30 am
+2017-02-15,cpi,2017-01,/news.release/archives/cpi_02152017.htm,dateline,2017-02-15,8:30 am
+2017-03-15,cpi,2017-02,/news.release/archives/cpi_03152017.htm,dateline,2017-03-15,8:30 am
+2017-04-14,cpi,2017-03,/news.release/archives/cpi_04142017.htm,dateline,2017-04-14,8:30 am
+2017-05-12,cpi,2017-04,/news.release/archives/cpi_05122017.htm,dateline,2017-05-12,8:30 am
+2017-06-14,cpi,2017-05,/news.release/archives/cpi_06142017.htm,dateline,2017-06-14,8:30 am
+2017-07-14,cpi,2017-06,/news.release/archives/cpi_07142017.htm,dateline,2017-07-14,8:30 am
+2017-08-11,cpi,2017-07,/news.release/archives/cpi_08112017.htm,dateline,2017-08-11,8:30 am
+2017-09-14,cpi,2017-08,/news.release/archives/cpi_09142017.htm,dateline,2017-09-14,8:30 am
+2017-10-13,cpi,2017-09,/news.release/archives/cpi_10132017.htm,dateline,2017-10-13,8:30 am
+2017-11-15,cpi,2017-10,/news.release/archives/cpi_11152017.htm,dateline,2017-11-15,8:30 am
+2017-12-13,cpi,2017-11,/news.release/archives/cpi_12132017.htm,dateline,2017-12-13,8:30 am
+2018-01-12,cpi,2017-12,/news.release/archives/cpi_01122018.htm,dateline,2018-01-12,8:30 am
+2018-02-14,cpi,2018-01,/news.release/archives/cpi_02142018.htm,dateline,2018-02-14,8:30 am
+2018-03-13,cpi,2018-02,/news.release/archives/cpi_03132018.htm,dateline,2018-03-13,8:30 am
+2018-04-11,cpi,2018-03,/news.release/archives/cpi_04112018.htm,dateline,2018-04-11,8:30 am
+2018-05-10,cpi,2018-04,/news.release/archives/cpi_05102018.htm,dateline,2018-05-10,8:30 am
+2018-06-12,cpi,2018-05,/news.release/archives/cpi_06122018.htm,dateline,2018-06-12,8:30 am
+2018-07-12,cpi,2018-06,/news.release/archives/cpi_07122018.htm,dateline,2018-07-12,8:30 am
+2018-08-10,cpi,2018-07,/news.release/archives/cpi_08102018.htm,dateline,2018-08-10,8:30 am
+2018-09-13,cpi,2018-08,/news.release/archives/cpi_09132018.htm,dateline,2018-09-13,8:30 am
+2018-10-11,cpi,2018-09,/news.release/archives/cpi_10112018.htm,dateline,2018-10-11,8:30 am
+2018-11-14,cpi,2018-10,/news.release/archives/cpi_11142018.htm,dateline,2018-11-14,8:30 am
+2018-12-12,cpi,2018-11,/news.release/archives/cpi_12122018.htm,dateline,2018-12-12,8:30 am
+2019-01-11,cpi,2018-12,/news.release/archives/cpi_01112019.htm,dateline,2019-01-11,8:30 am
+2019-02-13,cpi,2019-01,/news.release/archives/cpi_02132019.htm,dateline,2019-02-13,8:30 am
+2019-03-12,cpi,2019-02,/news.release/archives/cpi_03122019.htm,dateline,2019-03-12,8:30 am
+2019-04-10,cpi,2019-03,/news.release/archives/cpi_04102019.htm,dateline,2019-04-10,8:30 am
+2019-05-10,cpi,2019-04,/news.release/archives/cpi_05102019.htm,dateline,2019-05-10,8:30 am
+2019-06-12,cpi,2019-05,/news.release/archives/cpi_06122019.htm,dateline,2019-06-12,8:30 am
+2019-07-11,cpi,2019-06,/news.release/archives/cpi_07112019.htm,dateline,2019-07-11,8:30 am
+2019-08-13,cpi,2019-07,/news.release/archives/cpi_08132019.htm,dateline,2019-08-13,8:30 am
+2019-09-12,cpi,2019-08,/news.release/archives/cpi_09122019.htm,dateline,2019-09-12,8:30 am
+2019-10-10,cpi,2019-09,/news.release/archives/cpi_10102019.htm,dateline,2019-10-10,8:30 am
+2019-11-13,cpi,2019-10,/news.release/archives/cpi_11132019.htm,dateline,2019-11-13,8:30 am
+2019-12-11,cpi,2019-11,/news.release/archives/cpi_12112019.htm,dateline,2019-12-11,8:30 am
+2020-01-14,cpi,2019-12,/news.release/archives/cpi_01142020.htm,dateline,2020-01-14,8:30 am
+2020-02-13,cpi,2020-01,/news.release/archives/cpi_02132020.htm,dateline,2020-02-13,8:30 am
+2020-03-11,cpi,2020-02,/news.release/archives/cpi_03112020.htm,dateline,2020-03-11,8:30 am
+2020-04-10,cpi,2020-03,/news.release/archives/cpi_04102020.htm,dateline,2020-04-10,8:30 am
+2020-05-12,cpi,2020-04,/news.release/archives/cpi_05122020.htm,dateline,2020-05-12,8:30 am
+2020-06-10,cpi,2020-05,/news.release/archives/cpi_06102020.htm,dateline,2020-06-10,8:30 am
+2020-07-14,cpi,2020-06,/news.release/archives/cpi_07142020.htm,dateline,2020-07-14,8:30 am
+2020-08-12,cpi,2020-07,/news.release/archives/cpi_08122020.htm,dateline,2020-08-12,8:30 am
+2020-09-11,cpi,2020-08,/news.release/archives/cpi_09112020.htm,dateline,2020-09-11,8:30 am
+2020-10-13,cpi,2020-09,/news.release/archives/cpi_10132020.htm,dateline,2020-10-13,8:30 am
+2020-11-12,cpi,2020-10,/news.release/archives/cpi_11122020.htm,dateline,2020-11-12,8:30 am
+2020-12-10,cpi,2020-11,/news.release/archives/cpi_12102020.htm,dateline,2020-12-10,8:30 am
+2021-01-13,cpi,2020-12,/news.release/archives/cpi_01132021.htm,dateline,2021-01-13,8:30 am
+2021-02-10,cpi,2021-01,/news.release/archives/cpi_02102021.htm,dateline,2021-02-10,8:30 am
+2021-03-10,cpi,2021-02,/news.release/archives/cpi_03102021.htm,dateline,2021-03-10,8:30 am
+2021-04-13,cpi,2021-03,/news.release/archives/cpi_04132021.htm,dateline,2021-04-13,8:30 am
+2021-05-12,cpi,2021-04,/news.release/archives/cpi_05122021.htm,dateline,2021-05-12,8:30 am
+2021-06-10,cpi,2021-05,/news.release/archives/cpi_06102021.htm,dateline,2021-06-10,8:30 am
+2021-07-13,cpi,2021-06,/news.release/archives/cpi_07132021.htm,dateline,2021-07-13,8:30 am
+2021-08-11,cpi,2021-07,/news.release/archives/cpi_08112021.htm,dateline,2021-08-11,8:30 am
+2021-09-14,cpi,2021-08,/news.release/archives/cpi_09142021.htm,dateline,2021-09-14,8:30 am
+2021-10-13,cpi,2021-09,/news.release/archives/cpi_10132021.htm,dateline,2021-10-13,8:30 am
+2021-11-10,cpi,2021-10,/news.release/archives/cpi_11102021.htm,dateline,2021-11-10,8:30 am
+2021-12-10,cpi,2021-11,/news.release/archives/cpi_12102021.htm,dateline,2021-12-10,8:30 am
+2022-01-12,cpi,2021-12,/news.release/archives/cpi_01122022.htm,dateline,2022-01-12,8:30 am
+2022-02-10,cpi,2022-01,/news.release/archives/cpi_02102022.htm,dateline,2022-02-10,8:30 am
+2022-03-10,cpi,2022-02,/news.release/archives/cpi_03102022.htm,dateline,2022-03-10,8:30 am
+2022-04-12,cpi,2022-03,/news.release/archives/cpi_04122022.htm,dateline,2022-04-12,8:30 am
+2022-05-11,cpi,2022-04,/news.release/archives/cpi_05112022.htm,dateline,2022-05-11,8:30 am
+2022-06-10,cpi,2022-05,/news.release/archives/cpi_06102022.htm,dateline,2022-06-10,8:30 am
+2022-07-13,cpi,2022-06,/news.release/archives/cpi_07132022.htm,dateline,2022-07-13,8:30 am
+2022-08-10,cpi,2022-07,/news.release/archives/cpi_08102022.htm,dateline,2022-08-10,8:30 am
+2022-09-13,cpi,2022-08,/news.release/archives/cpi_09132022.htm,dateline,2022-09-13,8:30 am
+2022-10-13,cpi,2022-09,/news.release/archives/cpi_10132022.htm,dateline,2022-10-13,8:30 am
+2022-11-10,cpi,2022-10,/news.release/archives/cpi_11102022.htm,dateline,2022-11-10,8:30 am
+2022-12-13,cpi,2022-11,/news.release/archives/cpi_12132022.htm,dateline,2022-12-13,8:30 am
+2023-01-12,cpi,2022-12,/news.release/archives/cpi_01122023.htm,dateline,2023-01-12,8:30 am
+2023-02-14,cpi,2023-01,/news.release/archives/cpi_02142023.htm,dateline,2023-02-14,8:30 am
+2023-03-14,cpi,2023-02,/news.release/archives/cpi_03142023.htm,dateline,2023-03-14,8:30 am
+2023-04-12,cpi,2023-03,/news.release/archives/cpi_04122023.htm,dateline,2023-04-12,8:30 am
+2023-05-10,cpi,2023-04,/news.release/archives/cpi_05102023.htm,dateline,2023-05-10,8:30 am
+2023-06-13,cpi,2023-05,/news.release/archives/cpi_06132023.htm,dateline,2023-06-13,8:30 am
+2023-07-12,cpi,2023-06,/news.release/archives/cpi_07122023.htm,dateline,2023-07-12,8:30 am
+2023-08-10,cpi,2023-07,/news.release/archives/cpi_08102023.htm,dateline,2023-08-10,8:30 am
+2023-09-13,cpi,2023-08,/news.release/archives/cpi_09132023.htm,dateline,2023-09-13,8:30 am
+2023-10-12,cpi,2023-09,/news.release/archives/cpi_10122023.htm,dateline,2023-10-12,8:30 am
+2023-11-14,cpi,2023-10,/news.release/archives/cpi_11142023.htm,dateline,2023-11-14,8:30 am
+2023-12-12,cpi,2023-11,/news.release/archives/cpi_12122023.htm,dateline,2023-12-12,8:30 am
+2024-01-11,cpi,2023-12,/news.release/archives/cpi_01112024.htm,dateline,2024-01-11,8:30 am
+2024-02-13,cpi,2024-01,/news.release/archives/cpi_02132024.htm,dateline,2024-02-13,8:30 am
+2024-03-12,cpi,2024-02,/news.release/archives/cpi_03122024.htm,dateline,2024-03-12,8:30 am
+2024-04-10,cpi,2024-03,/news.release/archives/cpi_04102024.htm,dateline,2024-04-10,8:30 am
+2024-05-15,cpi,2024-04,/news.release/archives/cpi_05152024.htm,dateline,2024-05-15,8:30 am
+2024-06-12,cpi,2024-05,/news.release/archives/cpi_06122024.htm,dateline,2024-06-12,8:30 am
+2024-07-11,cpi,2024-06,/news.release/archives/cpi_07112024.htm,dateline,2024-07-11,8:30 am
+2024-08-14,cpi,2024-07,/news.release/archives/cpi_08142024.htm,dateline,2024-08-14,8:30 am
+2024-09-11,cpi,2024-08,/news.release/archives/cpi_09112024.htm,dateline,2024-09-11,8:30 am
+2024-10-10,cpi,2024-09,/news.release/archives/cpi_10102024.htm,dateline,2024-10-10,8:30 am
+2024-11-13,cpi,2024-10,/news.release/archives/cpi_11132024.htm,dateline,2024-11-13,8:30 am
+2024-12-11,cpi,2024-11,/news.release/archives/cpi_12112024.htm,dateline,2024-12-11,8:30 am
+2025-01-15,cpi,2024-12,/news.release/archives/cpi_01152025.htm,dateline,2025-01-15,8:30 am
+2025-02-12,cpi,2025-01,/news.release/archives/cpi_02122025.htm,dateline,2025-02-12,8:30 am
+2025-03-12,cpi,2025-02,/news.release/archives/cpi_03122025.htm,dateline,2025-03-12,8:30 am
+2025-04-10,cpi,2025-03,/news.release/archives/cpi_04102025.htm,dateline,2025-04-10,8:30 am
+2025-05-13,cpi,2025-04,/news.release/archives/cpi_05132025.htm,dateline,2025-05-13,8:30 am
+2025-06-11,cpi,2025-05,/news.release/archives/cpi_06112025.htm,dateline,2025-06-11,8:30 am
+2025-07-15,cpi,2025-06,/news.release/archives/cpi_07152025.htm,dateline,2025-07-15,8:30 am
+2025-08-12,cpi,2025-07,/news.release/archives/cpi_08122025.htm,dateline,2025-08-12,8:30 am
+2025-09-11,cpi,2025-08,/news.release/archives/cpi_09112025.htm,dateline,2025-09-11,8:30 am
+2025-10-24,cpi,2025-09,/news.release/archives/cpi_10242025.htm,dateline,2025-10-24,8:30 am
+2025-12-18,cpi,2025-11,/news.release/archives/cpi_12182025.htm,dateline,2025-12-18,8:30 am
+2026-01-13,cpi,2025-12,/news.release/archives/cpi_01132026.htm,dateline,2026-01-13,8:30 am
+2026-02-13,cpi,2026-01,/news.release/archives/cpi_02132026.htm,dateline,2026-02-13,8:30 am
+2026-03-11,cpi,2026-02,/news.release/archives/cpi_03112026.htm,dateline,2026-03-11,8:30 am
+2026-04-10,cpi,2026-03,/news.release/archives/cpi_04102026.htm,dateline,2026-04-10,8:30 am
+2026-05-12,cpi,2026-04,/news.release/archives/cpi_05122026.htm,dateline,2026-05-12,8:30 am
+2026-06-10,cpi,2026-05,/news.release/archives/cpi_06102026.htm,dateline,2026-06-10,8:30 am
+2026-07-14,cpi,2026-06,/news.release/archives/cpi_07142026.htm,dateline,2026-07-14,8:30 am
+2026-08-12,cpi,2026-07,/news.release/archives/cpi_08122026.htm,dateline,2026-08-12,8:30 am
+2026-09-11,cpi,2026-08,/news.release/archives/cpi_09112026.htm,dateline,2026-09-11,8:30 am
+2026-10-14,cpi,2026-09,/news.release/archives/cpi_10142026.htm,dateline,2026-10-14,8:30 am
+2026-11-10,cpi,2026-10,/news.release/archives/cpi_11102026.htm,dateline,2026-11-10,8:30 am
