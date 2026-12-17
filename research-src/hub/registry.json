@@ -110,6 +110,22 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "after-earnings",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "after-earnings.html",
+      "title": "What Happens After Earnings",
+      "subtitle": "How far stocks jump at the open after results, and what came next",
+      "summary": "Every S&P 500 earnings report of about three years: the jump at the next opening bell, and whether the stock kept going or came back against the market.",
+      "facts": [
+        "5,904 reports from 499 companies",
+        "SEC filing times and daily prices",
+        "Look up any S&P 500 company"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

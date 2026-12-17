@@ -1,0 +1,1081 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>What Happens After Earnings | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/after-earnings.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="What Happens After Earnings | Market Moods Research">
+<meta property="og:description" content="How far S&amp;P 500 stocks jumped at the first opening bell after each quarterly earnings report, and whether they kept going or came back over the next days and weeks. About three years of reports. A record, not investment advice.">
+<meta name="description" content="How far S&amp;P 500 stocks jumped at the first opening bell after each quarterly earnings report, and whether they kept going or came back over the next days and weeks. About three years of reports. A record, not investment advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+
+  /* section rail */
+  nav.rail { position: sticky; top: 0; z-index: 20; margin-top: 22px; background: rgba(10, 6, 16, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  nav.rail ol { list-style: none; margin: 0 auto; padding: 0 12px; max-width: 76rem; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.rail ol::-webkit-scrollbar { display: none; }
+  nav.rail a { display: block; padding: 13px 10px 12px; font-size: 13px; color: var(--ink-2); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav.rail a:hover { color: var(--ink); }
+  nav.rail a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.rail a:focus-visible { outline-offset: -3px; }
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .col { max-width: 43rem; }
+  .hero { padding-top: clamp(36px, 8vh, 84px); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .title { margin: 18px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(38px, 6.6vw, 66px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  .deck { margin: 20px 0 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; color: var(--ink-2); text-wrap: balance; max-width: 40ch; }
+  .by { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-3); }
+  .by b { font-weight: 600; color: var(--ink); }
+  .lede { margin-top: 30px; font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.7; color: var(--read); }
+  .lede p { margin: 0 0 1.05em; text-wrap: pretty; }
+  .thesis { margin: 1.3em 0; padding: .1em 0 .1em 22px; border-left: 2px solid var(--flat); font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 1.34em; line-height: 1.28; letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .jump .btn { height: 42px; padding: 0 18px; font-size: 14px; }
+
+  .card { border: 1px solid var(--line); border-radius: 18px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .note { padding: 18px 20px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+  .note h3, .note h2 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .note p { margin: 0 0 .7em; } .note p:last-child { margin-bottom: 0; }
+  .heroGrid { display: grid; grid-template-columns: minmax(0, 43rem) minmax(0, 1fr); gap: 40px; align-items: end; }
+  @media (max-width: 1000px) { .heroGrid { grid-template-columns: 1fr; gap: 26px; } }
+
+  /* provenance key */
+  .k { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 7px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 11px/1.5 var(--sans); letter-spacing: .04em; color: var(--ink); white-space: nowrap; vertical-align: 1px; }
+  .k::before { content: ""; width: 9px; height: 9px; flex: none; }
+  .k-doc::before { background: var(--ink); }
+  .k-edit::before { border: 1.5px solid var(--ink); transform: rotate(45deg) scale(.85); }
+  .k-hyp::before { border: 1.5px solid var(--ink); border-radius: 50%; }
+  .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
+  .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+  .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st-verified { background: var(--ink); color: var(--bg); }
+  .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
+  .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
+  .st-not_found { border: 1px dotted var(--ink-3); color: var(--ink-2); }
+
+  section.sec { padding-top: clamp(56px, 10vh, 96px); }
+  .sec > .wrap > h2, .h2 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .no { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 600 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .no::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .intro { margin: 16px 0 0; max-width: 43rem; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  h3 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; letter-spacing: -.01em; }
+  .glyph { width: 12px; height: 12px; flex: none; display: inline-block; vertical-align: -1px; }
+  .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+
+  /* atlas */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 24px; }
+  .field { position: relative; flex: 1 1 260px; max-width: 420px; }
+  input[type="search"], input[type="number"], input[type="text"], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+  select { padding-right: 28px; }
+  input::placeholder { color: var(--ink-3); }
+  .count { font-size: 13px; color: var(--ink-2); min-height: 1.5em; }
+  .nojs .needs-js { display: none !important; }
+  .atlasGrid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 22px; margin-top: 18px; align-items: start; }
+  .graph { padding: 10px; }
+  .graph svg { display: block; width: 100%; height: auto; }
+  .graph text { font-family: var(--sans); fill: var(--ink); }
+  .graph .dl { paint-order: stroke; stroke: #0d0813; stroke-width: 7px; stroke-linejoin: round; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; fill: var(--ink-3); }
+  .graph .node > rect { fill: var(--panel); stroke: var(--line-2); stroke-width: 1; }
+  .graph .node text { font-size: 13.5px; }
+  .graph .node .tid { font-size: 9.5px; fill: var(--ink-3); letter-spacing: .08em; }
+  .graph a.node { cursor: pointer; text-decoration: none; }
+  .graph a.node:hover > rect { stroke: var(--ink); }
+  .graph a.node:focus-visible { outline: none; }
+  .graph a.node:focus-visible > rect { stroke: var(--ink); stroke-width: 2.5; }
+  .graph a.node[aria-current="true"] > rect { stroke: var(--ink); stroke-width: 2; fill: #21162b; }
+  .graph .edge { fill: none; stroke: var(--ink-3); stroke-width: 1.3; }
+  .graph .edge.association { stroke-dasharray: 5 5; }
+  .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
+  .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
+  .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph a.node.miss { opacity: .22; }
+  .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
+  .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 6px 6px; padding: 12px 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); list-style: none; }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend svg { width: 44px; height: 12px; flex: none; }
+  .legend svg.glyph { width: 12px; }
+  .panel { padding: 20px 20px 18px; position: sticky; top: 62px; max-height: calc(100vh - 78px); overflow: auto; }
+  .panel .empty { color: var(--ink-2); font-size: 14.5px; }
+  .panel h3 { margin: 6px 0 0; font-size: 24px; line-height: 1.12; }
+  .thBody h4, .panel h4 { margin: 18px 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .thBody p { margin: 8px 0 0; color: var(--read); }
+  .sub { margin: 0; padding: 0; list-style: none; }
+  .sub > li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .sub > li:first-child { border-top: 0; padding-top: 2px; }
+  .sub b { display: block; font-weight: 600; font-size: 14px; }
+  .sub ul { margin: 3px 0 0; padding-left: 1.1em; color: var(--ink-2); font-size: 14px; }
+  .rel { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+  .rel li { padding: 5px 0; }
+  .rel .ty { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .ev { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .ev li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 74ch; }
+  .ev li:first-child { border-top: 0; }
+  .ev .src { display: block; margin-bottom: 3px; color: var(--ink); }
+  .ev .q { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+  .domains { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; align-items: start; }
+  .domain { padding: 16px 16px 8px; border-top: 3px solid var(--d); }
+  .domain h3 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 9px; }
+  .domain h3 small { font: 600 11px/1 var(--sans); letter-spacing: .14em; color: var(--ink-3); }
+  .domain > p { margin: 6px 0 10px; font-size: 13.5px; color: var(--ink-2); }
+  details.th { border-top: 1px solid var(--line); }
+  details.th > summary, details.x > summary { list-style: none; cursor: pointer; padding: 11px 26px 11px 0; position: relative; font-weight: 600; font-size: 15px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.th > summary::after, details.x > summary::after { content: "+"; position: absolute; right: 4px; top: 50%; translate: 0 -50%; font-weight: 400; font-size: 20px; color: var(--ink-3); }
+  details[open].th > summary::after, details[open].x > summary::after { content: "–"; }
+  details.th > summary small { font-weight: 500; font-size: 11px; letter-spacing: .08em; color: var(--ink-3); margin-right: 8px; }
+  details.th .thBody { padding: 0 0 14px; }
+  details.th.sel > summary { text-decoration: underline; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
+
+  /* propositions */
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+  .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
+  .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
+  .cross div { padding: 16px 18px; }
+  .cross h4 { margin: 0 0 6px; font: 500 18px/1.2 var(--serif); }
+  .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
+
+  /* figures */
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
+  figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
+  figure.fig.wide { grid-column: 1 / -1; }
+  .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
+  .fig figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .fig svg.dg { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .fig svg text { font-family: var(--sans); fill: var(--ink); }
+  .fig.forces svg.dg { max-width: 760px; margin-inline: auto; }
+  .seg { display: inline-flex; margin-top: 12px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px; gap: 2px; flex-wrap: wrap; }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+  .vnote { margin: 10px 0 0; font-size: 13.5px; color: var(--read); }
+  .steps { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+  .steps li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .steps li + li { margin-top: 22px; position: relative; }
+  .steps li + li::before { content: "↓"; position: absolute; top: -22px; left: 14px; color: var(--ink-3); line-height: 22px; }
+  .steps li em { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .steps + .back { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+  details.x { margin-top: 10px; border-top: 1px solid var(--line); }
+  details.x > summary { font-size: 13.5px; font-weight: 500; color: var(--ink-2); padding-block: 9px; }
+  details.x .xb { padding: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  details.x .xb ul { margin: 6px 0; padding-left: 1.2em; }
+  .only-narrow { display: none; }
+  @media (max-width: 640px) { .only-narrow { display: block; } .only-wide { display: none !important; } }
+
+  /* timeline */
+  .axis { display: flex; margin-top: 22px; gap: 3px; }
+  .axis button { appearance: none; min-width: 0; border: 1px solid var(--line-2); background: var(--panel); color: var(--ink); font: inherit; padding: 8px 8px 9px; text-align: left; cursor: pointer; border-radius: 8px; overflow: hidden; }
+  .axis button b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .axis button span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .axis button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
+  @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
+  .eras { margin-top: 20px; display: grid; gap: 14px; }
+  .era { padding: 18px 20px 8px; }
+  .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
+  .entry { border-top: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 4px 14px; }
+  .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
+  .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
+  .entry .ev { grid-column: 2; }
+  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
+  .cases details.x { margin-top: 0; }
+  .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
+  .h3b { margin: 44px 0 0; font-size: 24px; }
+
+  /* lab */
+  .labs { display: grid; gap: 18px; margin-top: 28px; }
+  .lab { padding: 20px; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 8px 30px; }
+  .lab > * { min-width: 0; }
+  .lab > header { grid-column: 1 / -1; }
+  .lab h3 { margin: 6px 0 0; font-size: 24px; }
+  .eq { margin: 10px 0 0; padding: 10px 14px; border-left: 2px solid var(--line-2); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--read); overflow-x: auto; white-space: nowrap; }
+  .ctl { display: grid; gap: 14px; align-content: start; margin-top: 10px; }
+  .ctl label { display: grid; gap: 5px; font-size: 13.5px; color: var(--ink-2); }
+  .ctl label > span b { color: var(--ink); font-weight: 600; }
+  .ctl .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.2em; gap: 10px; align-items: center; }
+  .ctl .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  input[type="range"] { width: 100%; accent-color: var(--ink); height: 28px; margin: 0; }
+  input[aria-invalid="true"] { border-color: var(--down); }
+  .err { min-height: 1.4em; font-size: 13px; color: var(--ink); }
+  .err:not(:empty)::before { content: "⚠ "; color: var(--down); }
+  .out { min-width: 0; margin-top: 10px; }
+  .out svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
+  .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
+  .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
+  .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 8px 10px 8px 0; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; font: 600 11px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 10px; }
+  td.n { white-space: nowrap; }
+  .res th[scope="row"] { font-weight: 500; }
+  .res { margin-top: 10px; }
+  .res caption { text-align: left; font-size: 12.5px; color: var(--ink-3); padding-bottom: 4px; }
+  .res i.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: 4px; }
+  .lab .x { grid-column: 1 / -1; }
+  .lab .acts { display: flex; gap: 8px; }
+  @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+
+  /* tensions */
+  .tens { display: grid; gap: 12px; margin-top: 28px; }
+  .ten { padding: 16px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8px 30px; }
+  .ten h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .ten h3 em { display: block; font: 600 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); font-style: normal; margin: 4px 0; }
+  .ten p { margin: 0; color: var(--read); }
+  .ten .x { grid-column: 1 / -1; }
+  @media (max-width: 700px) { .ten { grid-template-columns: 1fr; } }
+
+  /* essay */
+  .essayGrid { display: grid; grid-template-columns: 16rem minmax(0, 43rem); gap: 48px; margin-top: 30px; align-items: start; }
+  .toc { position: sticky; top: 66px; max-height: calc(100vh - 84px); overflow: auto; padding: 16px 16px 12px; font-size: 13.5px; }
+  .toc h3 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
+  .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
+  .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+  article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
+  article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
+  .es { padding-top: 44px; }
+  .es:first-of-type { padding-top: 18px; }
+  .es h3 { margin: 0 0 .5em; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.12; color: var(--ink); }
+  .es h3 .n { display: block; font: 600 12px/1 var(--sans); letter-spacing: .24em; color: var(--ink-3); margin-bottom: 10px; }
+  .es p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .take { margin: 0 0 1.2em; padding: 12px 16px; border-left: 2px solid var(--flat); font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink); background: rgba(244, 236, 247, .04); border-radius: 0 10px 10px 0; }
+  .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .es .meta, .es details.x { font-family: var(--sans); }
+  .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  .mx th[scope="row"], .mx thead th { white-space: normal; }
+  .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
+  .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
+
+  /* hypotheses */
+  .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; counter-reset: l; }
+  .layers div { padding: 14px 16px; counter-increment: l; }
+  .layers h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--sans); }
+  .layers h4::before { content: counter(l) "  "; color: var(--ink-3); }
+  .layers p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .hyps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .hyp { padding: 16px 18px; }
+  .hyp h4 { margin: 0 0 8px; display: flex; gap: 10px; align-items: center; font: 500 22px/1 var(--serif); }
+  .hyp p { margin: 0 0 8px; color: var(--read); }
+  .hyp p.ag { font-size: 13.5px; color: var(--ink-2); } .hyp p.ag b { color: var(--ink); font-weight: 600; }
+  .safe { margin: 12px 0 0; padding-left: 1.2em; color: var(--read); max-width: 60ch; } .safe li { padding: 3px 0; }
+
+  /* library */
+  .libGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 26px; }
+  .tw { margin-top: 14px; overflow-x: auto; padding: 4px 16px 10px; }
+  .tw table { min-width: 720px; }
+  .tw td { font-size: 13.5px; color: var(--ink-2); } .tw td:first-child { color: var(--ink); white-space: nowrap; }
+  .tw td .q { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 22px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); flex: 1 1 160px; max-width: 260px; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] nav.rail { background: rgba(247, 243, 238, .9); }
+  :root[data-theme="light"] .graph .dl { stroke: #fbf8f4; }
+  :root[data-theme="light"] .graph a.node[aria-current="true"] > rect { fill: #efe7f3; }
+  :root[data-theme="light"] .axis button[aria-pressed="true"] span { color: rgba(247, 243, 238, .8); }
+  :root[data-theme="light"] .take { background: rgba(27, 19, 32, .045); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  /* drawings carry dark-mode colours as attributes; light mode re-inks them here */
+  :root[data-theme="light"] svg [stroke="#f4ecf7"] { stroke: var(--ink); }
+  :root[data-theme="light"] svg [fill="#f4ecf7"] { fill: var(--ink); }
+  :root[data-theme="light"] svg [stroke^="rgba(244"] { stroke: rgba(27, 19, 32, .34); }
+  :root[data-theme="light"] svg [fill^="rgba(244"] { fill: rgba(27, 19, 32, .76); }
+  :root[data-theme="light"] svg [fill="#130c19"] { fill: #ffffff; }
+  :root[data-theme="light"] svg [fill="#21162b"] { fill: #efe7f3; }
+  :root[data-theme="light"] svg [fill="#0a0610"] { fill: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#0a0610"] { stroke: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#338ced"] { stroke: var(--s1); } :root[data-theme="light"] svg [fill="#338ced"] { fill: var(--s1); }
+  :root[data-theme="light"] svg [stroke="#d28e05"] { stroke: var(--s2); } :root[data-theme="light"] svg [fill="#d28e05"] { fill: var(--s2); }
+  :root[data-theme="light"] svg [stroke="#e24d8b"] { stroke: var(--s3); } :root[data-theme="light"] svg [fill="#e24d8b"] { fill: var(--s3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  @media (forced-colors: active) { .btn[aria-pressed="true"], .seg button[aria-pressed="true"], .axis button[aria-pressed="true"] { outline: 2px solid; } }
+  @media print { .glow, .bar, nav.rail, .tools, .toolbar, .seg, .ctl, .axis, .filters, .jump, .end .go { display: none !important; } body { background: #fff; color: #000; } .panel, .toc { position: static; max-height: none; } }
+
+  /* smart-money page: layout and charts. Tokens come from buffett/styles.css. */
+  :root { --c-hedge: #e24d8b; --c-small: #338ced; --c-funds: #00a888; --c-foreign: #9887ef; --c-pens: #d28e05; --c-rest: #6f6678; --c-bar: #338ced; --track: rgba(244, 236, 247, .08); --tip-bg: #1d1326; }
+  :root[data-theme="light"] { --c-hedge: #c2306f; --c-small: #1f6fd0; --c-funds: #007f69; --c-foreign: #6a54d6; --c-pens: #a36a00; --c-rest: #8d8593; --c-bar: #1f6fd0; --track: rgba(27, 19, 32, .07); --tip-bg: #ffffff; }
+  .sm-hero { padding-top: clamp(30px, 6vh, 64px); }
+  .sm-hero h1 { margin: 16px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(36px, 6vw, 62px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .sm-hero .deck { max-width: 46ch; }
+  .sm-stamp { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .sm-stamp li { font-size: 12.5px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .sm-stamp b { color: var(--ink); font-weight: 600; }
+  .sm-glance { margin-top: 30px; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .sm-glance { grid-template-columns: 1fr; } }
+  .sm-tile { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .sm-tile .sm-lab { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-tile .sm-num { margin-top: 10px; font: 600 44px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .sm-tile.lead .sm-num { font-size: clamp(60px, 9vw, 84px); }
+  .sm-tile .sm-num small { font-size: .42em; font-weight: 500; color: var(--ink-2); letter-spacing: 0; margin-left: 6px; }
+  .sm-tile .say { margin: 12px 0 0; font-size: 16px; line-height: 1.45; color: var(--read); text-wrap: pretty; }
+  .sm-tile .delta { margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .sm-tile .go { margin-top: auto; padding-top: 16px; font-size: 13.5px; font-weight: 600; }
+  .sm-sec { margin-top: clamp(54px, 9vh, 92px); scroll-margin-top: 20px; }
+  .sm-sec .q { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-sec h2 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sm-sec .lede { margin-top: 14px; max-width: 44rem; font-family: var(--text); font-size: 17.5px; line-height: 1.65; color: var(--read); }
+  .sm-panel { margin-top: 24px; padding: 22px; }
+  @media (max-width: 560px) { .sm-panel { padding: 16px 14px; } }
+  .sm-panel h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .sm-panel .cap { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+  .sm-two { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .sm-two { grid-template-columns: 1fr; } }
+  .sm-stack { display: grid; gap: 0; }
+  .sm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .sm-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .sm-key i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .sm-key i.ln { height: 3px; width: 16px; border-radius: 2px; }
+
+  /* skyline: one column per fund, one cell per top-ten spot */
+  .sm-sky { margin-top: 18px; display: grid; grid-template-columns: repeat(var(--n, 80), minmax(0, 1fr)); gap: 14px 2px; align-items: end; }
+  @media (max-width: 700px) { .sm-sky { grid-template-columns: repeat(var(--n2, 40), minmax(0, 1fr)); } }
+  .sm-sky button { all: unset; box-sizing: border-box; display: grid; gap: 2px; cursor: pointer; border-radius: 3px; }
+  .sm-sky button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-sky span { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--track); transition: background-color .5s ease; }
+  .sm-sky span.on { background: var(--c-bar); }
+  .sm-sky button:hover span, .sm-sky button.hot span { filter: brightness(1.35); }
+  .sm-sky button:hover span:not(.on), .sm-sky button.hot span:not(.on) { background: var(--line-2); filter: none; }
+
+  /* trend columns */
+  .sm-trend { margin-top: 18px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); position: relative; }
+  .sm-trend button { all: unset; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .sm-trend i { display: block; width: min(44px, 62%); border-radius: 4px 4px 0 0; background: var(--c-rest); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-trend button.now i { background: var(--c-bar); }
+  .sm-trend button:hover i, .sm-trend button:focus-visible i { filter: brightness(1.3); }
+  .sm-trend b { font: 600 12.5px/1 var(--sans); color: var(--ink); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .sm-trendx { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+  @keyframes smGrow { from { transform: scaleY(0); } }
+  @keyframes smGrowX { from { transform: scaleX(0); } }
+
+  /* ranked rows (board + moves) */
+  .sm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .sm-rows > li { border-top: 1px solid var(--line); }
+  .sm-rows > li:first-child { border-top: 0; }
+  .sm-row { all: unset; box-sizing: border-box; width: 100%; display: grid; align-items: center; gap: 12px; padding: 9px 6px; cursor: pointer; border-radius: 8px; }
+  .sm-row:hover { background: var(--track); }
+  .sm-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .sm-row .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .sm-row .nm { min-width: 0; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
+  .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+  .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
+  .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
+  .sm-board .sm-row { grid-template-columns: 22px minmax(0, 15rem) minmax(0, 1fr) 14px; }
+  @media (max-width: 640px) { .sm-board .sm-row { grid-template-columns: 20px minmax(0, 1fr) 14px; row-gap: 5px; } .sm-board .sm-row .sm-bar { grid-column: 2 / 3; grid-row: 2; } .sm-board .sm-row .chev { grid-row: 1; grid-column: 3; } }
+  .sm-more { padding: 2px 6px 14px 40px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .sm-more p { margin: 0 0 6px; } .sm-more b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .sm-more { padding-left: 32px; } }
+  .sm-all { margin-top: 14px; }
+
+  /* moves: sellers grow left, buyers grow right, from a shared centre line */
+  .sm-moves .sm-row { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; }
+  .sm-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .sm-div > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .sm-div .l { justify-content: flex-end; border-right: 1px solid var(--line-2); }
+  .sm-div i { display: block; height: 14px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-div .l i { background: var(--down); border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .sm-div .r i { background: var(--up); border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .sm-div b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sm-divhead { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; gap: 12px; padding: 0 6px; margin-top: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-divhead div { display: grid; grid-template-columns: 1fr 1fr; } .sm-divhead div span:first-child { text-align: right; padding-right: 8px; } .sm-divhead div span:last-child { padding-left: 8px; }
+  .sm-divhead + .sm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .sm-moves .sm-row, .sm-divhead { grid-template-columns: minmax(0, 1fr) 14px; row-gap: 5px; } .sm-moves .sm-row .sm-div { grid-column: 1 / 2; grid-row: 2; } .sm-moves .sm-row .chev { grid-row: 1; grid-column: 2; } .sm-divhead > span:first-child { display: none; } }
+
+  /* who owns the market: one whole, split */
+  .sm-own { margin-top: 20px; display: flex; gap: 2px; height: 28px; }
+  .sm-own button { all: unset; box-sizing: border-box; height: 100%; border-radius: 4px; min-width: 3px; cursor: pointer; display: flex; align-items: center; padding-left: 8px; font: 600 12.5px/1 var(--sans); color: #fff; overflow: visible; white-space: nowrap; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-own button.dk { color: #14101a; }
+  .sm-own button:hover, .sm-own button:focus-visible { filter: brightness(1.15); outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-ownkey { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px 22px; font-size: 14px; color: var(--ink-2); }
+  .sm-ownkey li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .sm-ownkey i { width: 11px; height: 11px; border-radius: 3px; }
+  .sm-ownkey b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .sm-ownkey span.v { font-variant-numeric: tabular-nums; }
+  .sm-ls { margin-top: 16px; display: grid; gap: 10px; }
+  .sm-ls div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .sm-ls .sm-bar { display: flex; align-items: center; gap: 8px; } .sm-ls i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-hedge); min-width: 2px; }
+  .sm-ls .sh i { background: var(--c-rest); } .sm-ls b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; }
+  @media (max-width: 560px) { .sm-ls div { grid-template-columns: 1fr; gap: 4px; } }
+
+  /* futures lines */
+  .sm-chart { margin-top: 14px; position: relative; }
+  .sm-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .sm-chart .grid { stroke: var(--line); stroke-width: 1; } .sm-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .sm-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .sm-chart text.end { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+  .sm-chart path.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .sm-chart .dot { stroke: var(--bg); stroke-width: 2; }
+  .sm-chart .cross { stroke: var(--line-2); stroke-width: 1; }
+  .sm-tip { position: fixed; z-index: 50; pointer-events: none; max-width: 280px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--tip-bg); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); opacity: 0; transition: opacity .12s ease; }
+  .sm-tip.on { opacity: 1; } .sm-tip b { color: var(--ink); font-weight: 600; } .sm-tip .r { display: flex; align-items: center; gap: 7px; } .sm-tip .r i { width: 14px; height: 3px; border-radius: 2px; flex: none; } .sm-tip .r b { margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
+  .sm-tip .t { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+
+  details.sm-d { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.sm-d summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .sm-tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+  .sm-tbl th { text-align: left; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line-2); }
+  .sm-tbl td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+  .sm-tbl td.n, .sm-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-tbl td:first-child { color: var(--ink); font-weight: 600; }
+  .sm-scroll { overflow-x: auto; }
+  .sm-notes { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .sm-notes .note ul { margin: 0; padding-left: 18px; } .sm-notes .note li { margin: 0 0 .55em; }
+  .sm-load { margin-top: 30px; padding: 22px; font-size: 15px; color: var(--ink-2); }
+  .sm-load .scan { height: 3px; margin-top: 14px; border-radius: 3px; background: var(--track); overflow: hidden; } .sm-load .scan i { display: block; width: 35%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); animation: smScan 1.1s ease-in-out infinite alternate; }
+  @keyframes smScan { from { transform: translateX(-20%); } to { transform: translateX(205%); } }
+  @media (prefers-reduced-motion: reduce) { .sm-trend i, .sm-row .sm-bar i, .sm-div i, .sm-own button, .sm-load .scan i { animation: none; } }
+
+  /* after-earnings page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css.
+     One meaning per color: --up = the stock rose, --down = it fell, --ink-3 = not yet known / too few events. */
+  .ae-hist { margin-top: 18px; }
+  .ae-hist rect.b { transition: opacity .15s ease; } .ae-hist rect.b:hover { opacity: .75; }
+  .ae-hist text, .ae-cols text { font-size: 11.5px; fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .ae-hist line.grid, .ae-cols line.grid { stroke: var(--line); } .ae-hist line.zero, .ae-cols line.zero { stroke: var(--line-2); }
+  .ae-up { fill: var(--up); background: var(--up); } .ae-down { fill: var(--down); background: var(--down); }
+  .ae-hz { margin-top: 14px; display: inline-flex; flex-wrap: wrap; padding: 3px; gap: 2px; border: 1px solid var(--line); border-radius: 999px; }
+  .ae-hz button { all: unset; box-sizing: border-box; cursor: pointer; padding: 6px 13px; border-radius: 999px; font: 600 13px/1 var(--sans); color: var(--ink-2); }
+  .ae-hz button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .ae-hz button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .ae-sec .sm-row { grid-template-columns: minmax(0, 13rem) minmax(0, 1fr) 5.5rem; cursor: default; }
+  .ae-sec .sm-row .ct { font-size: 12.5px; color: var(--ink-3); text-align: right; font-variant-numeric: tabular-nums; }
+  .ae-sec .sm-bar i { background: var(--ink-2); border-radius: 0 4px 4px 0; }
+  @media (max-width: 640px) { .ae-sec .sm-row { grid-template-columns: minmax(0, 1fr) 5.5rem; row-gap: 5px; } .ae-sec .sm-row .sm-bar { grid-column: 1 / 3; grid-row: 2; } }
+  .ae-grphead, .ae-grp li { display: grid; grid-template-columns: minmax(0, 11.5rem) 6.5rem minmax(0, 1fr) 7rem; gap: 12px; align-items: center; }
+  .ae-grphead { margin-top: 18px; padding: 0 6px; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  .ae-grphead span:nth-child(2), .ae-grphead span:nth-child(4) { text-align: right; } .ae-grphead span:nth-child(3) { text-align: center; }
+  .ae-grp { list-style: none; margin: 6px 0 0; padding: 0; }
+  .ae-grp li { padding: 10px 6px; border-top: 1px solid var(--line); border-radius: 8px; }
+  .ae-grp li:first-child { border-top: 0; }
+  .ae-grp li:hover { background: var(--track); } .ae-grp li:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .ae-grp .nm { font-size: 14.5px; font-weight: 600; color: var(--ink); }
+  .ae-grp .ct { font-size: 12.5px; color: var(--ink-3); text-align: right; font-variant-numeric: tabular-nums; }
+  .ae-grp .few .ct, .ae-grp li.few .nm { color: var(--ink-3); }
+  .ae-grp .cont { text-align: right; font: 600 14px/1.2 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .ae-grp .cont small { display: block; font: 500 11.5px/1.3 var(--sans); color: var(--ink-3); }
+  .ae-dv { position: relative; display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; height: 22px; }
+  .ae-dv::before { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--line-2); }
+  .ae-dv > span { display: flex; align-items: center; gap: 6px; min-width: 0; }
+  .ae-dv .l { justify-content: flex-end; }
+  .ae-dv i { display: block; height: 14px; min-width: 2px; animation: smGrowX .6s cubic-bezier(.2, .7, .2, 1) both; }
+  .ae-dv .l i { border-radius: 4px 0 0 4px; transform-origin: 100% 50%; } .ae-dv .r i { border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .ae-dv b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  li.few .ae-dv i { opacity: .45; }
+  @media (max-width: 640px) {
+    .ae-grp li { grid-template-columns: minmax(0, 1fr) 6.5rem; row-gap: 6px; } .ae-grp .ct { grid-column: 1; grid-row: 2; text-align: left; }
+    .ae-grp .ae-dv { grid-column: 1 / 3; grid-row: 3; } .ae-grp .cont { grid-column: 2; grid-row: 1 / 3; } .ae-grphead { display: none; } }
+  .ae-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }
+  .ae-two .sm-panel { margin-top: 0; }
+  @media (max-width: 900px) { .ae-two { grid-template-columns: 1fr; } }
+  .ae-top { list-style: none; margin: 14px 0 0; padding: 0; }
+  .ae-top li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 12px; padding: 9px 6px; border-top: 1px solid var(--line); border-radius: 8px; }
+  .ae-top li:first-child { border-top: 0; }
+  .ae-top li:hover { background: var(--track); }
+  .ae-top .nm { min-width: 0; font-size: 14.5px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ae-top .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 6px; }
+  .ae-top .j { font: 600 15px/1.2 var(--sans); text-align: right; font-variant-numeric: tabular-nums; }
+  .ae-top .sub { font-size: 12.5px; color: var(--ink-3); } .ae-top .af { font-size: 12.5px; color: var(--ink-2); text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .ae-pos { color: var(--up); } .ae-neg { color: var(--down); }
+  .ae-find { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13.5px; color: var(--ink-2); }
+  .ae-find input { font: 500 15px/1.2 var(--sans); color: var(--ink); background: transparent; border: 1px solid var(--line-2); border-radius: 10px; padding: 9px 12px; width: min(100%, 21rem); }
+  .ae-find input::placeholder { color: var(--ink-3); } .ae-find input:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .ae-picks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .ae-picks button { all: unset; box-sizing: border-box; cursor: pointer; padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; font: 600 12.5px/1 var(--sans); color: var(--ink-2); }
+  .ae-picks button:hover { border-color: var(--line-2); color: var(--ink); } .ae-picks button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .ae-co { margin-top: 20px; }
+  .ae-co h4 { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 24px; line-height: 1.2; color: var(--ink); }
+  .ae-co h4 em { font: 500 13px/1 var(--sans); font-style: normal; letter-spacing: .04em; color: var(--ink-3); margin-left: 8px; }
+  .ae-co .cap { margin-top: 6px; }
+  .ae-cols { margin-top: 14px; }
+  .sm-tbl td.ae-na { color: var(--ink-3); }
+  .ae-none { padding: 14px 0 0; font-size: 14px; color: var(--ink-2); }
+  @media (prefers-reduced-motion: reduce) { .ae-dv i { animation: none; } }
+  @media (max-width: 640px) { .ae-top .sub, .ae-top .af { grid-column: 1 / -1; text-align: left; } }
+  .ae-phonehead { display: none; margin: 14px 0 0; font-size: 12px; color: var(--ink-3); }
+  @media (max-width: 640px) { .ae-phonehead { display: block; } }
+  .ae-ctbl { width: 100%; }
+  .ae-ctbl td.rp { white-space: normal; min-width: 14rem; }
+  @media (max-width: 640px) {
+    .ae-ctbl thead { display: none; }
+    .ae-ctbl, .ae-ctbl tbody { display: block; }
+    .ae-ctbl { min-width: 0 !important; } .ae-ctbl tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 4px 14px; padding: 12px 0; border-top: 1px solid var(--line); }
+    .ae-ctbl td { display: flex; justify-content: space-between; gap: 6px; min-width: 0; padding: 0; border: 0; text-align: right; white-space: normal; font-size: 13px; }
+    .ae-ctbl td.rp { grid-column: 1 / -1; min-width: 0; font-weight: 600; color: var(--ink); text-align: left; }
+    .ae-ctbl td[data-l]::before { content: attr(data-l); color: var(--ink-3); font-weight: 500; text-align: left; } }
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the charts</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complementary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>What Happens After Earnings</h1>
+  <p class="deck">Four times a year every company reports its results, almost always while the stock market is closed. The next morning the stock often opens far from where it closed. This page shows how far, and what the stock did in the weeks after.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
+</div></section>
+
+<div id="live" hidden>
+<div class="wrap">
+  <div class="sm-glance">
+    <a class="card sm-tile lead" href="#size" style="text-decoration:none"><span class="sm-lab">A typical earnings jump</span><span class="sm-num" id="g-size"></span><p class="say" id="g-size-say"></p><p class="delta" id="g-size-delta"></p><span class="go">See all the jumps &rsaquo;</span></a>
+    <a class="card sm-tile" href="#after" style="text-decoration:none"><span class="sm-lab" id="g-cont-lab"></span><span class="sm-num" id="g-cont"></span><p class="say" id="g-cont-say"></p><span class="go">See what came next &rsaquo;</span></a>
+    <a class="card sm-tile" href="#recent" style="text-decoration:none"><span class="sm-lab">Biggest jump, last 90 days</span><span class="sm-num" id="g-top"></span><p class="say" id="g-top-say"></p><span class="go">See the recent reports &rsaquo;</span></a>
+  </div>
+</div>
+
+<section class="sm-sec" id="size" aria-labelledby="h-size"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-size">How big is a typical earnings jump?</h2>
+  <p class="lede">The <b>jump</b> is the gap between the stock&rsquo;s last closing price before the report and its first opening price after it. The report comes out outside the regular trading session, so the opening price is the first price set by the whole market after the news. (Some shares change hands earlier, before the open and after the close, in thinner trading; this page does not count those.)</p>
+  <div class="card sm-panel"><h3>Every report, by the size of its jump</h3><p class="cap" id="hist-cap"></p>
+    <ul class="sm-key"><li><i class="ae-up"></i>Opened higher</li><li><i class="ae-down"></i>Opened lower</li></ul>
+    <div class="sm-chart ae-hist" id="hist"></div>
+    <p class="cap" id="hist-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See the counts as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Jump at the open</th><th class="n">Reports</th><th class="n">Share</th></tr></thead><tbody id="hist-tbl"></tbody></table></div></details></div>
+  <div class="card sm-panel ae-sec"><h3>The typical jump, sector by sector</h3><p class="cap">The middle value of each sector&rsquo;s jumps, up or down. Half of the reports moved the stock more than this, half less.</p>
+    <ul class="sm-rows" id="sec-rows"></ul>
+    <p class="cap" id="sec-read" style="margin-top:14px"></p>
+    <details class="sm-d"><summary>See the sectors as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Sector</th><th class="n">Reports</th><th class="n">Typical jump</th><th class="n">Opened higher</th><th class="n">Jumps of 10% or more</th></tr></thead><tbody id="sec-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="after" aria-labelledby="h-after"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-after">After a big jump, did the stock keep going or come back?</h2>
+  <p class="lede">We start the clock at the close of the first trading day after the report, once the first reaction is over, and follow each stock from there. To keep a rising or falling market from looking like a stock&rsquo;s own move, every number in this section is <b>market-adjusted</b>: the stock&rsquo;s move minus the move of SPY, the largest S&amp;P 500 fund, over the same days.</p>
+  <div class="card sm-panel"><h3>What came next, grouped by the size of the jump</h3><p class="cap">The bar is the middle value of the market-adjusted moves in each group. &ldquo;Kept going&rdquo; counts the stocks that went on in the direction of their jump. Under it is the share of <i>all</i> reports that moved that way over the same days, whatever their jump: that is what you would see anyway, so compare the two. Pale rows have fewer than 50 reports: read little into them.</p>
+    <div class="ae-hz" id="hz" role="group" aria-label="How long after the first day"><button type="button" data-k="1" aria-pressed="false">Next day</button><button type="button" data-k="5" aria-pressed="false">Next week</button><button type="button" data-k="20" aria-pressed="true">Next month</button><button type="button" data-k="60" aria-pressed="false">Next 3 months</button></div>
+    <div class="ae-grphead" aria-hidden="true"><span>Jump at the open</span><span>Reports</span><span>Typical later move, against the market</span><span>Kept going</span></div>
+    <p class="ae-phonehead" aria-hidden="true">Bars: typical later move, against the market. Right: share that kept going.</p>
+    <ul class="ae-grp" id="grp"></ul>
+    <p class="cap" id="grp-read" style="margin-top:14px"></p>
+    <p class="cap" style="margin-top:8px">This is an average of many past reports, not a forecast for the next one. Single stocks often move far against the average, and trading costs are not counted. A record, not a recommendation.</p>
+    <details class="sm-d"><summary>See the groups as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Jump at the open</th><th class="n">Reports</th><th class="n">Rest of the first day</th><th class="n">Later move, middle value</th><th class="n">Later move, average</th><th class="n">Kept going</th><th class="n">All reports, same way</th></tr></thead><tbody id="grp-tbl"></tbody></table></div><p class="cap" style="margin-top:8px">&ldquo;Rest of the first day&rdquo; is the move from the first opening price to that day&rsquo;s close, not market-adjusted. The later moves are market-adjusted and start from that close.</p></details></div>
+</div></section>
+
+<section class="sm-sec" id="recent" aria-labelledby="h-recent"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-recent">Which recent reports brought the biggest jumps?</h2>
+  <p class="lede" id="recent-lede">The largest moves at the opening bell in the last 90 days, and what each stock has done against the market since its first trading day closed.</p>
+  <div class="ae-two">
+    <div class="card sm-panel"><h3>Biggest jumps up</h3><ul class="ae-top" id="top-up"></ul></div>
+    <div class="card sm-panel"><h3>Biggest drops</h3><ul class="ae-top" id="top-down"></ul></div>
+  </div>
+  <p class="cap" id="recent-read" style="margin-top:14px"></p>
+  <details class="sm-d"><summary>See the 40 biggest recent jumps as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Company</th><th>Opening after the report</th><th class="n">Jump</th><th class="n">First day</th><th class="n">Since, against the market</th></tr></thead><tbody id="recent-tbl"></tbody></table></div></details>
+</div></section>
+
+<section class="sm-sec" id="find-sec" aria-labelledby="h-find"><div class="wrap">
+  <p class="q">Question 4</p>
+  <h2 id="h-find">How has one company&rsquo;s stock met its reports?</h2>
+  <p class="lede">Pick a company to see its last eight reports. Which company reports next cannot be told from these filings, so this is a record of the past only.</p>
+  <div class="card sm-panel">
+    <label class="ae-find">Find a company <input type="search" id="find" list="find-list" placeholder="Name or symbol" autocomplete="off" spellcheck="false"></label>
+    <datalist id="find-list"></datalist>
+    <div class="ae-picks" id="picks" aria-label="Some companies to try"></div>
+    <div class="ae-co" id="co" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">The numbers show how prices moved after past reports. They do not show why, and they say nothing reliable about how any one stock will meet its next report.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What it cannot show</h3><ul>
+      <li>The company list is the S&amp;P 500 as it stands today, with each company&rsquo;s reports of about the last three years. Companies that left the index in that time are missing, and companies that started trading or were spun off recently have fewer reports.</li>
+      <li>The page does not know what the company reported or what analysts expected. A jump up can follow weak results and a drop can follow strong ones.</li>
+      <li>Shares also trade before 9:30am and after 4pm, in thinner trading. Those trades are left out: the jump runs to the official opening price.</li>
+      <li>Trading costs, taxes and the price you could really have got are not counted.</li></ul></div>
+    <div class="card note"><h3>How the numbers are made</h3><ul>
+      <li>Companies must file a form called an 8-K with the SEC, marked &ldquo;Item 2.02 Results of Operations and Financial Condition&rdquo;, when they release results. Its acceptance time, in New York time, is our guide to when the news came out. Filed before 9:30am, or on a weekend, means the next opening bell is the first reaction.</li>
+      <li id="m-rules"></li>
+      <li id="m-overlap"></li>
+      <li>Prices are adjusted for stock splits and dividends, so neither shows up as a move.</li>
+      <li>Market-adjusted means the stock&rsquo;s percentage move minus SPY&rsquo;s over the same trading days. The jump and the first day are not market-adjusted: the market&rsquo;s own overnight move is small next to them.</li>
+      <li>&ldquo;Middle value&rdquo; is the median: half the reports above it, half below. It is less pulled about by a few extreme moves than the average.</li></ul></div>
+    <div class="card note"><h3>Sources</h3><ul>
+      <li>Report dates and times: <a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces" target="_blank" rel="noopener">SEC EDGAR</a> company filings, read from data.sec.gov.</li>
+      <li>Daily opening and closing prices, splits and dividends: Yahoo Finance&rsquo;s chart feed, which is unofficial (Yahoo does not publish it as a service); the same feed the rest of Market Moods reads.</li>
+      <li>Why so much of the market&rsquo;s movement happens while it is closed: <a href="around-the-clock.html">The Market Around the Clock</a>.</li>
+      <li>The page refreshes itself after each trading day.</li></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="around-the-clock.html">See the market around the clock &rsaquo;</a><a class="btn" href="who-trades.html">See who is trading &rsaquo;</a></div></div></div>
+</main>
+<footer>Educational analysis, not investment advice. Past patterns in prices do not promise future ones. Independent research by Market Moods.</footer>
+<script>
+/* Shared by the research tools (around-the-clock, who-trades): small DOM helpers, one tooltip, one line chart.
+   Text from data goes in with textContent only. Styles for .sm-chart and .sm-tip live in smart-money/page.css. */
+var MM = (function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg", MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), i, k, c;
+    for (k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else if (k === "cls") e.className = attrs[k]; else if (k === "style") e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (i = 2; i < arguments.length; i++) { c = arguments[i]; if (c == null) continue; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return e;
+  }
+  function s(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function day(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayShort(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]); }
+  function month(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function num(v, dec) { return Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function signed(v, dec) { dec = dec == null ? 1 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + num(r, dec) + "%"; }
+  function pct(v, dec) { return num(v, dec == null ? 1 : dec) + "%"; }
+
+  var tip = h("div", { cls: "sm-tip", role: "status" }); document.body.appendChild(tip);
+  function showTip(node, x, y) {
+    tip.textContent = ""; tip.appendChild(node); tip.classList.add("on");
+    var w = tip.offsetWidth, ht = tip.offsetHeight, L = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)), T = y - ht - 14; if (T < 8) T = y + 18;
+    tip.style.left = L + "px"; tip.style.top = T + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  function tipOn(el, make) {
+    el.addEventListener("pointermove", function (e) { showTip(make(), e.clientX, e.clientY); });
+    el.addEventListener("pointerleave", hideTip);
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); showTip(make(), r.left + r.width / 2, r.top); });
+    el.addEventListener("blur", hideTip);
+  }
+  function tipBox(title) { var d = h("div"); d.appendChild(h("div", { cls: "t", text: title })); for (var i = 1; i < arguments.length; i++) if (arguments[i] != null) d.appendChild(h("div", { text: arguments[i] })); return d; }
+  function tipRows(title, rows) {   // rows: [[css colour, label, value text]]
+    var d = h("div"); d.appendChild(h("div", { cls: "t", text: title }));
+    rows.forEach(function (r) { d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + r[0] }), r[1], h("b", { text: r[2] }))); });
+    return d;
+  }
+
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, raw = span / (want || 5), mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), step = mag, out = [], v;
+    [1, 2, 2.5, 5, 10].some(function (m) { step = m * mag; return span / step <= (want || 5) + 1; });
+    for (v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* line(box, o): o.series = [{name, color, v:[numbers]}], o.x = labels (one per point), o.fmt(v) for axis and tooltip,
+     o.xTick(label, i) -> text or null, o.tipTitle(label, i), o.aria, o.log (values are multiples, drawn on a ratio scale),
+     o.zero (draw a baseline at this value), o.pad (include this value in the range). Redraws when the box changes width. */
+  function line(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var T, f = o.log ? Math.log : function (v) { return v; };
+      if (o.log) { T = [0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter(function (t) { return t >= lo * 0.999 && t <= hi * 1.001; }); if (T.length < 2) T = [lo, hi]; lo = Math.min(lo, T[0]); hi = Math.max(hi, T[T.length - 1]) * 1.04; }
+      else { T = ticks(lo, hi, small ? 4 : 6); var st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; }
+      var X = function (i) { return mL + pw * i / (n - 1); }, Y = function (v) { return mT + ph * (f(hi) - f(v)) / (f(hi) - f(lo)); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = o.fmt(v, true); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < 44) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": i === 0 ? "start" : "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      var ends = o.series.map(function (q) { return { q: q, y: Y(q.v[n - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+      for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 17) ends[k].y = ends[k - 1].y + 17;
+      o.series.forEach(function (q) {
+        var d = q.v.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); }).join("");
+        svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + q.color }));
+        svg.appendChild(s("circle", { cx: X(n - 1), cy: Y(q.v[n - 1]), r: 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (!small) ends.forEach(function (e) { var t = s("text", { x: mL + pw + 12, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[n - 1]); svg.appendChild(t); });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), i = Math.round((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (n - 1)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        showTip(tipRows(o.tipTitle(o.x[i], i), o.series.map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; })), e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._mmObs) { var lastW = box.clientWidth; box._mmObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._mmDraw(); } }); box._mmObs.observe(box); }
+    box._mmDraw = draw;
+  }
+
+  function key(el, items) { el.textContent = ""; items.forEach(function (q) { el.appendChild(h("li", null, h("i", { cls: q[2] ? "ln" : "", style: "background:" + q[0] }), q[1])); }); }
+  function load(url, fns, after) {
+    fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
+      $("load").hidden = true; $("live").hidden = false;   // charts need their real width, known only once the page is shown
+      fns.forEach(function (fn) { fn(D); }); if (after) after(D);
+    }).catch(function (e) { var L = $("load"); L.textContent = "The numbers could not be loaded just now. Please reload the page in a minute."; if (window.console) console.error(e); });
+  }
+  return { $: $, h: h, s: s, day: day, dayShort: dayShort, month: month, num: num, signed: signed, pct: pct, showTip: showTip, hideTip: hideTip, tipOn: tipOn, tipBox: tipBox, tipRows: tipRows, ticks: ticks, line: line, key: key, load: load };
+})();
+
+/* after-earnings page: reads ../data/after-earnings.json and draws everything. Uses MM from tools-shared/kit.js.
+   Event row: [yyyymmdd of the first reaction day, "b" before the open | "a" after the close, jump, first day,
+   stock after 1/5/20/60 days, SPY after 1/5/20/60 days], basis points, null = window still open. */
+(function () {
+  "use strict";
+  var $ = MM.$, h = MM.h, s = MM.s;
+  var KS = [1, 5, 20, 60], KNAME = { 1: "next day", 5: "next week (5 trading days)", 20: "next month (20 trading days)", 60: "next 3 months (60 trading days)" };
+  var UP = "var(--up)", DOWN = "var(--down)";
+  var GROUPS = [[null, -1000, "Dropped 10% or more"], [-1000, -500, "Dropped 5% to 10%"], [-500, -200, "Dropped 2% to 5%"], [-200, 200, "Moved less than 2%"],
+                [200, 500, "Rose 2% to 5%"], [500, 1000, "Rose 5% to 10%"], [1000, null, "Rose 10% or more"]];
+  var FEW = 50, ALL = [], D;
+
+  function back(d, n) { var t = new Date(d + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() - n); return t.toISOString().slice(0, 10); }
+  /* the one wording used everywhere: "Reported Nov 4 after the close · first open Nov 5" */
+  function relText(e, yr) {
+    var f = yr ? MM.day : MM.dayShort;
+    if (e.how === "w") return "Reported Saturday " + f(e.rel) + " · first open " + f(e.d);
+    if (e.how === "d") return "Results out by the open on " + f(e.d);
+    return "Reported " + f(e.rel) + " " + when(e) + (e.rel === e.d ? ", first open that morning" : " · first open " + f(e.d));
+  }
+  function iso(n) { n = String(n); return n.slice(0, 4) + "-" + n.slice(4, 6) + "-" + n.slice(6, 8); }
+  function pc(bp) { return bp / 100; }
+  function sg(bp, dec) { return MM.signed(bp / 100, dec == null ? 1 : dec); }
+  function med(a) { if (!a.length) return null; var b = a.slice().sort(function (x, y) { return x - y; }), m = b.length >> 1; return b.length % 2 ? b[m] : (b[m - 1] + b[m]) / 2; }
+  function mean(a) { return a.length ? a.reduce(function (t, x) { return t + x; }, 0) / a.length : null; }
+  function when(e) { return e.tm === "b" ? "before the open" : "after the close"; }
+  function opening(e) { return e.tm === "b" ? "Same morning" : "Next morning"; }
+  function adj(e, k) { var i = KS.indexOf(k); return e.s[i] == null || e.m[i] == null ? null : e.s[i] - e.m[i]; }
+  function rest(e) { return Math.round(10000 * ((1 + e.d1 / 10000) / (1 + e.j / 10000) - 1)); }
+  function inGroup(g, j) { return (g[0] == null || j >= g[0]) && (g[1] == null || j < g[1]); }
+  function cls(bp) { return bp > 0 ? "ae-pos" : bp < 0 ? "ae-neg" : ""; }
+  function base(k, dir) { var v = ALL.map(function (e) { return adj(e, k); }).filter(function (x) { return x != null; }); return { n: v.length, share: 100 * v.filter(function (x) { return x * dir > 0; }).length / v.length, med: med(v) }; }
+  /* p, b in percent; n = reports behind p. A gap under two standard errors is called chance. */
+  function vs(p, b, n) { var d = p - b, se = 100 * Math.sqrt(b / 100 * (1 - b / 100) / n); return Math.abs(d) < 2 * se ? "about the same; a difference this small can be chance" : MM.num(Math.abs(d), 0) + " points " + (d > 0 ? "more" : "less") + " often than for all reports"; }
+  function latest(e) { for (var i = 3; i >= 0; i--) if (adj(e, KS[i]) != null) return [KS[i], adj(e, KS[i])]; return null; }
+
+  function prep(data) {
+    D = data; ALL = [];
+    Object.keys(D.co).forEach(function (t) {
+      var c = D.co[t];
+      c[2].forEach(function (r) { ALL.push({ t: t, n: c[0], sec: D.sectors[c[1]], d: iso(r[0]), rel: back(iso(r[0]), r[12] || 0), tm: r[1], j: r[2], d1: r[3], s: r.slice(4, 8), m: r.slice(8, 12), how: r[13] }); });
+    });
+  }
+
+  function glance() {
+    var abs = ALL.map(function (e) { return Math.abs(e.j); }), m = med(abs);
+    $("g-size").textContent = MM.pct(pc(m), 1);
+    $("g-size-say").textContent = "Half of the " + MM.num(ALL.length, 0) + " reports since " + MM.month(D.from_) + " moved the stock at least this far, up or down, between the last close before the report and the first opening price after it.";
+    $("g-size-delta").textContent = "On an ordinary night the S&P 500 fund SPY moved about " + MM.pct(pc(D.spyNight), 2) + " over the same years.";
+    var big = ALL.filter(function (e) { return Math.abs(e.j) >= 500 && adj(e, 20) != null; }), kept = big.filter(function (e) { return e.j * adj(e, 20) > 0; }).length;
+    var bu = base(20, 1), bd = base(20, -1), expect = big.reduce(function (t, e) { return t + (e.j > 0 ? bu.share : bd.share); }, 0) / big.length, kp = 100 * kept / big.length;
+    $("g-cont-lab").textContent = "Did big jumps keep going?";
+    $("g-cont").textContent = MM.pct(kp, 0);
+    $("g-cont-say").textContent = "of " + MM.num(big.length, 0) + " jumps of 5% or more went on the same way, against the market, in the 20 trading days after the first day. Among all reports, " + MM.pct(expect, 0) + " moved that way too: " + vs(kp, expect, big.length) + ".";
+    var rec = recentList(), top = rec[0];
+    $("g-top").textContent = sg(top.j, 1); $("g-top").className = "sm-num " + cls(top.j);
+    $("g-top-say").textContent = top.n + " (" + top.t + "). " + relText(top, true) + ".";
+    var st = $("stamp"); st.textContent = "";
+    [["Reports ", MM.num(ALL.length, 0)], ["Companies ", MM.num(Object.keys(D.co).length, 0)], ["Prices through ", MM.day(D.to_)]].forEach(function (p) { st.appendChild(h("li", null, p[0], h("b", { text: p[1] }))); });
+  }
+
+  /* ---- Q1: histogram and sectors ---- */
+  function hist() {
+    var lo = -15, hi = 15, bins = [];
+    for (var b = lo - 1; b <= hi; b++) bins.push({ a: b, n: 0 });   /* bins[0] = below lo, last = hi and above */
+    ALL.forEach(function (e) { var v = e.j / 100, i = v < lo ? 0 : v >= hi ? bins.length - 1 : Math.floor(v) - lo + 1; bins[i].n++; });
+    function lab(i) { return i === 0 ? "Down " + -lo + "% or more" : i === bins.length - 1 ? "Up " + hi + "% or more" : bins[i].a < 0 ? "Down " + -(bins[i].a + 1) + "% to " + -bins[i].a + "%" : "Up " + bins[i].a + "% to " + (bins[i].a + 1) + "%"; }
+    var box = $("hist");
+    function draw() {
+      var w = Math.max(300, box.clientWidth), ht = w < 560 ? 220 : 280, mL = 46, mR = 6, mT = 10, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var max = Math.max.apply(null, bins.map(function (x) { return x.n; })), T = MM.ticks(0, max, 4), top = T[T.length - 1] < max ? T[T.length - 1] + (T[1] - T[0]) : T[T.length - 1];
+      if (T[T.length - 1] < top) T.push(top);
+      var Y = function (v) { return mT + ph * (1 - v / top); }, bw = pw / bins.length;
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": "Number of reports by the size of the jump at the open, in steps of one percent. The table below has the counts." }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === 0 ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = MM.num(v, 0); svg.appendChild(t); });
+      bins.forEach(function (x, i) {
+        var up = i === bins.length - 1 || (i > 0 && x.a >= 0), r = s("rect", { x: (mL + bw * i + bw * 0.1).toFixed(1), width: (bw * 0.8).toFixed(1), y: Y(x.n).toFixed(1), height: Math.max(0.5, Y(0) - Y(x.n)).toFixed(1), rx: 1.5, "class": "b " + (up ? "ae-up" : "ae-down"), tabindex: 0, role: "img", "aria-label": lab(i) + ": " + x.n + " reports" });
+        MM.tipOn(r, function () { return MM.tipBox(lab(i), MM.num(x.n, 0) + " reports, " + MM.pct(100 * x.n / ALL.length, 1) + " of all."); });
+        svg.appendChild(r);
+        var a = i === 0 ? lo : i === bins.length - 1 ? hi : x.a;
+        if ((i > 1 && i < bins.length - 2 && x.a % 5 === 0) || i === 0 || i === bins.length - 1) {
+          var tx = i === 0 ? "≤" + MM.signed(lo, 0) : i === bins.length - 1 ? "≥" + MM.signed(hi, 0) : MM.signed(a, 0).replace("+0%", "0%");
+          if (w < 560 && i > 0 && i < bins.length - 1 && x.a !== 0) return;
+          var t = s("text", { x: (mL + bw * i + (i === 0 || i === bins.length - 1 ? bw / 2 : 0)).toFixed(1), y: ht - 6, "text-anchor": i === 0 ? "start" : i === bins.length - 1 ? "end" : "middle" });
+          if (i === 0) t.setAttribute("x", mL); if (i === bins.length - 1) t.setAttribute("x", mL + pw);
+          t.textContent = tx; svg.appendChild(t);
+        }
+      });
+    }
+    draw(); if (window.ResizeObserver) { var lastW = box.clientWidth; new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; draw(); } }).observe(box); }
+    $("hist-cap").textContent = "All " + MM.num(ALL.length, 0) + " reports since " + MM.month(D.from_) + ", counted in steps of one percent. Point at a bar, or tap it, for its count.";
+    var tb = $("hist-tbl"); tb.textContent = "";
+    bins.forEach(function (x, i) { tb.appendChild(h("tr", null, h("td", { text: lab(i) }), h("td", { cls: "n", text: MM.num(x.n, 0) }), h("td", { cls: "n", text: MM.pct(100 * x.n / ALL.length, 1) }))); });
+    var n5 = ALL.filter(function (e) { return Math.abs(e.j) >= 500; }).length, n10 = ALL.filter(function (e) { return Math.abs(e.j) >= 1000; }).length, up = ALL.filter(function (e) { return e.j > 0; }).length;
+    var bm = med(ALL.filter(function (e) { return e.tm === "b"; }).map(function (e) { return Math.abs(e.j); })), am = med(ALL.filter(function (e) { return e.tm === "a"; }).map(function (e) { return Math.abs(e.j); }));
+    $("hist-read").textContent = MM.pct(100 * n5 / ALL.length, 0) + " of reports moved the stock 5% or more at the open, and " + MM.pct(100 * n10 / ALL.length, 0) + " moved it 10% or more. " + MM.pct(100 * up / ALL.length, 0) + " opened higher. Reports released after the close brought a typical jump of " + MM.pct(pc(am), 1) + "; those released before the open, " + MM.pct(pc(bm), 1) + ".";
+  }
+
+  function sectors() {
+    var rows = D.sectors.map(function (name) {
+      var ev = ALL.filter(function (e) { return e.sec === name; }), a = ev.map(function (e) { return Math.abs(e.j); });
+      return { name: name, n: ev.length, m: med(a), up: ev.filter(function (e) { return e.j > 0; }).length, ten: a.filter(function (x) { return x >= 1000; }).length };
+    }).filter(function (r) { return r.n; }).sort(function (a, b) { return b.m - a.m; });
+    var max = rows[0].m, ul = $("sec-rows"), tb = $("sec-tbl"); ul.textContent = ""; tb.textContent = "";
+    rows.forEach(function (r) {
+      var li = h("li"), row = h("div", { cls: "sm-row" }), bar = h("span", { cls: "sm-bar" });
+      bar.appendChild(h("i", { style: "width:" + (88 * r.m / max).toFixed(1) + "%" })); bar.appendChild(h("b", { text: MM.pct(pc(r.m), 1) }));
+      row.appendChild(h("span", { cls: "nm", text: r.name })); row.appendChild(bar); row.appendChild(h("span", { cls: "ct", text: MM.num(r.n, 0) + " reports" }));
+      li.appendChild(row); ul.appendChild(li);
+      tb.appendChild(h("tr", null, h("td", { text: r.name }), h("td", { cls: "n", text: MM.num(r.n, 0) }), h("td", { cls: "n", text: MM.pct(pc(r.m), 1) }), h("td", { cls: "n", text: MM.pct(100 * r.up / r.n, 0) }), h("td", { cls: "n", text: MM.pct(100 * r.ten / r.n, 0) })));
+    });
+    var a = rows[0], z = rows[rows.length - 1];
+    $("sec-read").textContent = a.name + " had the largest typical jump, " + MM.pct(pc(a.m), 1) + ", about " + (a.m / z.m).toFixed(1) + " times that of " + z.name + " at " + MM.pct(pc(z.m), 1) + ".";
+  }
+
+  /* ---- Q2: what came next ---- */
+  function after() {
+    var k = 20, btns = $("hz").querySelectorAll("button");
+    function draw() {
+      var stats = GROUPS.map(function (g) {
+        var ev = ALL.filter(function (e) { return inGroup(g, e.j) && adj(e, k) != null; }), v = ev.map(function (e) { return adj(e, k); });
+        var dir = g[0] != null && g[0] >= 200 ? 1 : g[1] != null && g[1] <= -200 ? -1 : 0;
+        return { g: g, n: ev.length, med: med(v), mean: mean(v), dir: dir, kept: dir ? ev.filter(function (e) { return adj(e, k) * dir > 0; }).length : null, rest: med(ev.map(rest)), base: dir ? base(k, dir).share : null };
+      });
+      var span = Math.max.apply(null, stats.map(function (x) { return Math.abs(x.med || 0); })) || 1, ul = $("grp"), tb = $("grp-tbl"); ul.textContent = ""; tb.textContent = "";
+      stats.forEach(function (x) {
+        var few = x.n < FEW, li = h("li", { tabindex: 0, cls: few ? "few" : "" }), dv = h("span", { cls: "ae-dv" }), l = h("span", { cls: "l" }), r = h("span", { cls: "r" });
+        var wpc = (82 * Math.abs(x.med || 0) / span).toFixed(1) + "%", bar = h("i", { cls: x.med >= 0 ? "ae-up" : "ae-down", style: "width:" + wpc }), lab = h("b", { text: x.med == null ? "" : sg(x.med, 1) });
+        if (x.med >= 0) { r.appendChild(bar); r.appendChild(lab); } else { l.appendChild(lab); l.appendChild(bar); }
+        dv.appendChild(l); dv.appendChild(r);
+        var cont = h("span", { cls: "cont", text: x.dir && x.n ? MM.pct(100 * x.kept / x.n, 0) : "–" });
+        cont.appendChild(h("small", { text: x.dir ? "all reports: " + MM.pct(x.base, 0) : "no direction" }));
+        li.appendChild(h("span", { cls: "nm", text: x.g[2] })); li.appendChild(h("span", { cls: "ct", text: MM.num(x.n, 0) + (x.n === 1 ? " report" : " reports") + (few ? ", few" : "") })); li.appendChild(dv); li.appendChild(cont);
+        MM.tipOn(li, function () { return MM.tipBox(x.g[2] + " at the open", MM.num(x.n, 0) + " reports with a full " + KNAME[k] + " after the first day.", x.n ? "Market-adjusted move over the " + KNAME[k] + ": middle value " + sg(x.med, 2) + ", average " + sg(x.mean, 2) + "." : null, x.dir && x.n ? MM.pct(100 * x.kept / x.n, 0) + " went on " + (x.dir > 0 ? "rising" : "falling") + " against the market; among all reports, " + MM.pct(x.base, 0) + " did." : null, few ? "Few reports: one or two stocks can swing this row." : null); });
+        ul.appendChild(li);
+        tb.appendChild(h("tr", null, h("td", { text: x.g[2] }), h("td", { cls: "n", text: MM.num(x.n, 0) }), h("td", { cls: "n", text: x.n ? sg(x.rest, 2) : "–" }), h("td", { cls: "n", text: x.n ? sg(x.med, 2) : "–" }), h("td", { cls: "n", text: x.n ? sg(x.mean, 2) : "–" }), h("td", { cls: "n", text: x.dir && x.n ? MM.pct(100 * x.kept / x.n, 0) : "–" }), h("td", { cls: "n", text: x.dir ? MM.pct(x.base, 0) : "–" })));
+      });
+      function pool(dir) {
+        var ev = ALL.filter(function (e) { return e.j * dir >= 500 && adj(e, k) != null; });
+        return { n: ev.length, kept: 100 * ev.filter(function (e) { return adj(e, k) * dir > 0; }).length / ev.length, base: base(k, dir) };
+      }
+      var u = pool(1), d = pool(-1), all = base(k, 1);
+      function say(p, word, dir) { return "Of the " + MM.num(p.n, 0) + " jumps " + word + " of 5% or more, " + MM.pct(p.kept, 0) + " kept " + (dir > 0 ? "rising" : "falling") + " against the market over the " + KNAME[k] + ", against " + MM.pct(p.base.share, 0) + " of all reports: " + vs(p.kept, p.base.share, p.n) + ". "; }
+      $("grp-read").textContent = say(u, "up", 1) + say(d, "down", -1) + "Across all reports, the middle stock moved " + sg(all.med, 1) + " against SPY over the same days. SPY gives the biggest companies the most weight, and in these years the biggest companies rose more than the typical one, so the typical stock tended to trail it.";
+    }
+    Array.prototype.forEach.call(btns, function (b) { b.addEventListener("click", function () { k = +b.getAttribute("data-k"); Array.prototype.forEach.call(btns, function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); }); draw(); }); });
+    draw();
+  }
+
+  /* ---- Q3: recent ---- */
+  function recentList() {
+    var to = new Date(D.to_ + "T12:00:00Z"), cut = new Date(to.getTime() - 90 * 864e5).toISOString().slice(0, 10);
+    return ALL.filter(function (e) { return e.d >= cut; }).sort(function (a, b) { return Math.abs(b.j) - Math.abs(a.j); });
+  }
+  function since(e) { var l = latest(e); return l ? sg(l[1], 1) + " over " + (l[0] === 1 ? "1 trading day" : l[0] + " trading days") + " after the first day" : "too soon to tell"; }
+  function recent() {
+    var rec = recentList();
+    function fill(id, list) {
+      var ul = $(id); ul.textContent = "";
+      list.slice(0, 8).forEach(function (e) {
+        var li = h("li"), nm = h("span", { cls: "nm", text: e.n }); nm.appendChild(h("em", { text: e.t }));
+        li.appendChild(nm); li.appendChild(h("span", { cls: "j " + cls(e.j), text: sg(e.j, 1) }));
+        li.appendChild(h("span", { cls: "sub", text: relText(e) }));
+        li.appendChild(h("span", { cls: "af", text: "since: " + since(e) }));
+        ul.appendChild(li);
+      });
+    }
+    fill("top-up", rec.filter(function (e) { return e.j > 0; })); fill("top-down", rec.filter(function (e) { return e.j < 0; }));
+    var tb = $("recent-tbl"); tb.textContent = "";
+    rec.slice(0, 40).forEach(function (e) { var l = latest(e); tb.appendChild(h("tr", null, h("td", { text: e.n + " (" + e.t + ")" }), h("td", { text: relText(e, true) }), h("td", { cls: "n", text: sg(e.j, 1) }), h("td", { cls: "n", text: sg(e.d1, 1) }), h("td", { cls: "n" + (l ? "" : " ae-na"), text: l ? sg(l[1], 1) + " (" + l[0] + "d)" : "too soon" }))); });
+    var big = rec.filter(function (e) { return Math.abs(e.j) >= 1000; }).length;
+    $("recent-lede").textContent = "The largest moves at the opening bell among the " + MM.num(rec.length, 0) + " reports of the last 90 days, and what each stock has done against the market since its first trading day closed.";
+    $("recent-read").textContent = big + " of these " + MM.num(rec.length, 0) + " recent reports moved the stock 10% or more at the open. “First open” is the first opening bell after the report. “Since” is market-adjusted and starts at that day’s close; it is a record, not a recommendation.";
+  }
+
+  /* ---- Q4: one company ---- */
+  var ALIAS = { GOOGLE: "GOOGL", ALPHABET: "GOOGL", FACEBOOK: "META", "BERKSHIRE": "BRK-B", "BERKSHIRE HATHAWAY": "BRK-B", COKE: "KO", "COCA COLA": "KO", "COCA-COLA": "KO", WALMART: "WMT", "WAL-MART": "WMT", JPMORGAN: "JPM", "JP MORGAN": "JPM", EXXON: "XOM", GOLDMAN: "GS", "MORGAN STANLEY": "MS", PEPSI: "PEP", "HOME DEPOT": "HD", DISNEY: "DIS", NETFLIX: "NFLX", TESLA: "TSLA", AMAZON: "AMZN", APPLE: "AAPL", MICROSOFT: "MSFT", NVIDIA: "NVDA", BOEING: "BA", CITI: "C", CITIGROUP: "C", SCHWAB: "SCHW" };
+  function lookup() {
+    var tick = Object.keys(D.co), dl = $("find-list"), input = $("find"), out = $("co");
+    tick.forEach(function (t) { dl.appendChild(h("option", { value: t + " — " + D.co[t][0] })); });
+    function find(q) {
+      q = q.trim().toUpperCase(); if (!q) return null;
+      var t = q.split(" — ")[0].trim().replace(".", "-");
+      if (ALIAS[t]) t = ALIAS[t];
+      if (D.co[t]) return t;
+      q = t;
+      var by = function (f) { return tick.filter(f)[0]; };
+      return by(function (x) { return x.indexOf(q) === 0; }) || by(function (x) { return D.co[x][0].toUpperCase().indexOf(q) === 0; }) || by(function (x) { return D.co[x][0].toUpperCase().indexOf(q) >= 0; }) || null;
+    }
+    function show(t) {
+      out.textContent = "";
+      if (!t) { out.appendChild(h("p", { cls: "ae-none", text: "No company in the S&P 500 list matches that. Try a symbol such as MSFT, or part of a name." })); return; }
+      var c = D.co[t], ev = ALL.filter(function (e) { return e.t === t; }).slice(-8).reverse(), all = ALL.filter(function (e) { return e.t === t; });
+      var mine = med(all.map(function (e) { return Math.abs(e.j); })), secm = med(ALL.filter(function (e) { return e.sec === D.sectors[c[1]]; }).map(function (e) { return Math.abs(e.j); }));
+      var hd = h("h4", { text: c[0] }); hd.appendChild(h("em", { text: t })); out.appendChild(hd);
+      var nr = all.length + (all.length === 1 ? " report" : " reports");
+      out.appendChild(h("p", { cls: "cap", text: D.sectors[c[1]] + ". " + nr + " found since " + MM.month(D.from_) + ". The typical jump was " + MM.pct(pc(mine), 1) + ", against " + MM.pct(pc(secm), 1) + " for its sector. Most often it reported " + (all.filter(function (e) { return e.tm === "a"; }).length * 2 >= all.length ? "after the close." : "before the open.") }));
+      if (all.length < 10) out.appendChild(h("p", { cls: "cap", text: "Fewer reports than most: the company may have started trading, been spun off, or moved to a new parent company in these years, or some of its results filings could not be found. Read little into so few." }));
+      out.appendChild(h("p", { cls: "cap", text: "The chart runs from oldest on the left to newest on the right; the table lists the newest first." }));
+      /* columns: the jump at each of the last reports, oldest on the left */
+      var box = h("div", { cls: "sm-chart ae-cols" }); out.appendChild(box);
+      var row = ev.slice().reverse();
+      (function draw() {
+        var w = Math.max(280, out.clientWidth || 600), ht = w < 560 ? 170 : 200, mL = 46, mR = 6, mT = 18, mB = 24, pw = w - mL - mR, ph = ht - mT - mB;
+        var lo = Math.min(0, Math.min.apply(null, row.map(function (e) { return e.j; }))) / 100, hi = Math.max(0, Math.max.apply(null, row.map(function (e) { return e.j; }))) / 100;
+        var T = MM.ticks(lo, hi, 4), st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(T[0] - st); if (T[T.length - 1] < hi) T.push(T[T.length - 1] + st); lo = T[0]; hi = T[T.length - 1]; if (hi === lo) hi = lo + 1;
+        var Y = function (v) { return mT + ph * (hi - v) / (hi - lo); }, bw = pw / Math.max(row.length, 4);
+        var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": "Jump at the open after each of " + c[0] + "’s last " + row.length + " reports. The table below has the numbers." });
+        T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": Math.abs(v) < 1e-9 ? "zero" : "grid" })); var tx = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); tx.textContent = MM.signed(v, st < 1 ? 1 : 0); svg.appendChild(tx); });
+        row.forEach(function (e, i) {
+          var v = e.j / 100, x = mL + bw * i + bw * 0.2, r = s("rect", { x: x.toFixed(1), width: (bw * 0.6).toFixed(1), y: Y(Math.max(0, v)).toFixed(1), height: Math.max(1, Math.abs(Y(v) - Y(0))).toFixed(1), rx: 2, "class": e.j >= 0 ? "ae-up" : "ae-down", tabindex: 0, role: "img", "aria-label": MM.day(e.d) + ": " + sg(e.j, 1) });
+          MM.tipOn(r, function () { return MM.tipBox(relText(e, true), "Jump at the open: " + sg(e.j, 1) + ". First day: " + sg(e.d1, 1) + ".", "Since, against the market: " + since(e) + "."); });
+          svg.appendChild(r);
+          if (w >= 560) { var lb = s("text", { x: (x + bw * 0.3).toFixed(1), y: (v >= 0 ? Y(v) - 5 : Y(v) + 14).toFixed(1), "text-anchor": "middle" }); lb.textContent = sg(e.j, 1); svg.appendChild(lb); }
+          var dt = s("text", { x: (x + bw * 0.3).toFixed(1), y: ht - 6, "text-anchor": "middle" }); dt.textContent = MM.month(e.d).replace(" 20", " ’"); if (w >= 560 || (row.length - 1 - i) % 2 === 0) svg.appendChild(dt);
+        });
+        box.appendChild(svg);
+      })();
+      var HD = ["Report", "Jump at the first open", "First day", "Next week*", "Next month*", "Next 3 months*"];
+      var tbl = h("table", { cls: "sm-tbl ae-ctbl" }), th = h("tr");
+      HD.forEach(function (x, i) { th.appendChild(h("th", { cls: i ? "n" : "", text: x })); });
+      tbl.appendChild(h("thead", null, th)); var tb = h("tbody"); tbl.appendChild(tb);
+      ev.forEach(function (e) {
+        var tr = h("tr", null, h("td", { cls: "rp", text: relText(e, true) }), h("td", { cls: "n " + cls(e.j), "data-l": "Jump", text: sg(e.j, 1) }), h("td", { cls: "n", "data-l": HD[2], text: sg(e.d1, 1) }));
+        [5, 20, 60].forEach(function (k, i) { var v = adj(e, k); tr.appendChild(h("td", { cls: "n" + (v == null ? " ae-na" : ""), "data-l": HD[3 + i], text: v == null ? "not yet" : sg(v, 1) })); });
+        tb.appendChild(tr);
+      });
+      out.appendChild(tbl);
+      out.appendChild(h("p", { cls: "cap", text: "* Market-adjusted: the stock’s move from the first day’s close, minus SPY’s move over the same trading days. The jump and the first day are not market-adjusted. Past reactions say little about the next one." }));
+    }
+    function go() { var t = find(input.value); if (input.value.trim()) show(t); }
+    input.addEventListener("change", go);
+    input.addEventListener("keydown", function (e) { if (e.key === "Enter") go(); });
+    input.addEventListener("input", function () { var t = input.value.split(" — ")[0].trim().toUpperCase(); if (D.co[t] && input.value.indexOf(" — ") > 0) show(t); });
+    var picks = $("picks"), first = ["AAPL", "NVDA", "JPM", "WMT", "BRK-B", "TSLA"].filter(function (t) { return D.co[t]; });
+    first.forEach(function (t) { var b = h("button", { type: "button", text: t }); b.addEventListener("click", function () { input.value = t + " — " + D.co[t][0]; show(t); }); picks.appendChild(b); });
+    show(first[0] || tick[0]);
+  }
+
+  function method() {
+    var c = D.check;
+    $("m-overlap").textContent = "Windows can overlap: two companies that reported in the same week share most of their next month, so the reports are not fully independent of each other, and the true uncertainty is larger than the counts suggest.";
+    $("m-rules").textContent = "The filing time is when the 8-K reached the SEC, not always when the news came out: many companies release results first and file later. So: " + MM.num(c.inSession, 0) + " filings made between 9:30am and 3:45pm are counted as released before that morning’s open (the news was out before the close; banks often file around 10am). A filing at 3:45pm or later counts as after the close, unless most of that company’s such filings show the bigger opening gap that same morning, as with Charles Schwab, which files around 4:15pm after a morning release (" + MM.num(c.lateFilers, 0) + " reports). A release made during trading hours would be mis-timed; these are rare. Berkshire Hathaway publishes on a Saturday and files days later, so its reports count from the Saturday. When a company filed more than once within 45 days (early figures, such as Tesla’s quarterly delivery counts, then the full results), one is kept: the one that falls at the same time of year as the company’s other reports, then a plain results filing over one that also announces a deal or a vote, then the last. Results come about a quarter apart, so of two filings under 50 days apart the earlier is dropped unless only it fits the yearly rhythm. " + MM.num(c.dup, 0) + " of " + MM.num(c.filings, 0) + " filings were dropped this way. A few quarters are missing because the company did not tag its results filing as item 2.02." + (c.noprice ? " Another " + MM.num(c.noprice, 0) + " lacked prices." : "") + " Checked against the known dates of " + D.verify.n + " reports by " + D.verify.companies + " well-known companies (banks, retailers, Berkshire Hathaway, technology and energy companies): " + D.verify.ok + " matched." + (D.verify.n > D.verify.ok ? " " + D.verify.note : "");
+  }
+
+  MM.load("../data/after-earnings.json", [function (d) { d.from_ = iso(d.from); d.to_ = iso(d.to); prep(d); }, glance, hist, sectors, after, recent, lookup, method]);
+})();
+
+</script>
+</body>
+</html>
