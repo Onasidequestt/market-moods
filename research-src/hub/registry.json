@@ -78,6 +78,22 @@
       "updated": "2026-12-16"
     },
     {
+      "id": "foreign-holders",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "foreign-holders.html",
+      "title": "Foreign Investors in U.S. Stocks and Treasuries",
+      "subtitle": "How much the world owns, who holds it, and who is buying",
+      "summary": "U.S. Treasury Department and Federal Reserve records of foreign holdings of U.S. stocks and government debt, country by country, with monthly net buying and selling.",
+      "facts": [
+        "29% of Treasuries held abroad",
+        "18% of U.S. stocks",
+        "Refreshes monthly"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",
