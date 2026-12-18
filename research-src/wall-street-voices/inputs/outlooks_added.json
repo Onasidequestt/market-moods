@@ -21,7 +21,13 @@
   "Edward Jones: underweight international large caps kept as cautious; the favored international value slice is under 'value stocks'.",
   "Morgan Stanley Research article: same unit as the existing record; not counted, its link added as a second source on that row.",
   "Barclays Private Bank: 'upgrade' mapped to up, ordinary.",
-  "Deutsche Bank Wealth: direction set to not stated; 8,200 target kept."
+  "Deutsche Bank Wealth: direction set to not stated; 8,200 target kept.",
+  "Dates checked against each linked page (review pass): Janus Henderson Dec 9, Allianz Nov 24, Capital Group Dec 3, MFS Dec 9, Northern Trust Dec 8; J.P. Morgan Global Research Dec 7 (page metadata), Morgan Stanley podcast Nov 18; LPL's report shows no date, so none is stated.",
+  "Lazard: 'raise rates to 4.25%-4.5% in the first quarter' counted as one 2027 increase (same rule as RBC); link points to its United States chapter, which holds the Fed words.",
+  "Barclays Private Bank: sector views from its equities chapter added (health care, energy, technology, large companies; cautious on financials and listed real estate); link points to that chapter, other chapters listed for the other quotes.",
+  "Capital Group: 'emerging markets' and 'bonds' removed; 'Fed tightening' relabeled 'rising interest rates' (the article's own words).",
+  "MFS: international stocks, municipal bonds and consumer staples added.",
+  "10-year yield: each figure marked as an end-of-year point, an average or a range."
  ],
  "records": [
   {
@@ -162,8 +168,8 @@
   {
    "firm": "Capital Group",
    "unit": "Capital Group (2027 Outlook; stock market outlook article)",
-   "title": "2027 Investment Outlook / Stock market outlook: 5 reasons to seek balance in 2027",
-   "published": "2026-12-16",
+   "title": "Stock market outlook: 5 reasons to seek balance in 2027",
+   "published": "2026-12-03",
    "authors": [
     "Martin Romo",
     "Chris Buchbinder",
@@ -192,8 +198,6 @@
     "international stocks",
     "health care",
     "consumer staples",
-    "emerging markets",
-    "bonds",
     "industrial metals"
    ],
    "cautious_on": [],
@@ -201,16 +205,16 @@
    "risks": [
     "market concentration",
     "AI spending slows",
-    "Fed tightening",
+    "rising interest rates",
     "geopolitics"
    ],
    "risk_quote": "Investor concerns about the AI boom, rising interest rates and ongoing geopolitical conflicts brought market volatility back to the forefront.",
    "theme_quote": "This is a market that should be carefully navigated, and I think a balanced approach is critical.",
    "terms": "Public advisor-site article, no login (site says intended for U.S. residents); quoted briefly with link for personal, non-commercial use.",
    "notes": [
-    "Landing page dated Dec 16 2026; stock article Dec 3 2026.",
-    "'consumer staples' is a new favored label (Cheryl Frank: 'healthcare and consumer staples').",
-    "Fed tightening label from 'rising interest rates' in the text."
+    "Article dated December 3, 2026.",
+    "'consumer staples' from Cheryl Frank: 'healthcare and consumer staples'; 'industrial metals' from 'demand for resources such as copper'.",
+    "'rising interest rates' is the article's own phrase; it does not name the Fed. 'bonds' and 'emerging markets' removed: the linked article does not name them."
    ]
   },
   {
@@ -250,7 +254,8 @@
    },
    "ten_year_yield_2027": {
     "value": 4.75,
-    "quote": "We are now forecasting 4.75% at year end 2027"
+    "quote": "We are now forecasting 4.75% at year end 2027",
+    "kind": "end"
    },
    "inflation": {
     "quote": "forecasting CPI of 2.7% in 2027 and 2.5% in 2028"
@@ -386,7 +391,7 @@
    "firm": "Northern Trust",
    "unit": "Northern Trust Asset Management",
    "title": "2027 Outlook: Three Portfolio Calls (Out of Sync: Three Bold Calls for 2027)",
-   "published": null,
+   "published": "2026-12-08",
    "authors": [],
    "link": "https://ntam.northerntrust.com/en-us/individual/insights/global-investment-outlook",
    "source_type": "primary",
@@ -429,12 +434,12 @@
   {
    "firm": "Lazard",
    "unit": "Lazard Asset Management (Chief Market Strategist Ronald Temple)",
-   "title": "Global Outlook 2027: Resilient Growth, Unsettled World",
+   "title": "Global Outlook 2027: United States: Resilient but AI-Reliant",
    "published": "2026-12-07",
    "authors": [
     "Ronald Temple"
    ],
-   "link": "https://www.lazardassetmanagement.com/us/en_us/research-insights/investment-insights/investment-research/global-outlook-2027",
+   "link": "https://www.lazardassetmanagement.com/us/en_us/research-insights/investment-insights/investment-research/global-outlook-2027/united-states",
    "source_type": "primary",
    "us_stocks": {
     "direction": null,
@@ -452,9 +457,10 @@
    },
    "recession_odds": null,
    "fed": {
-    "hikes_in_2027": null,
+    "hikes_in_2027": 1,
     "end_2027_rate": "4.25-4.50",
-    "quote": "I expect the Federal Open Market Committee to raise rates to 4.25%–4.5% in the first quarter and then end the tightening cycle"
+    "quote": "I expect the Federal Open Market Committee to raise rates to 4.25%–4.5% in the first quarter and then end the tightening cycle",
+    "note": "One increase in the first quarter of 2027 to 4.25%-4.5%, the same end point as RBC's single 2027 increase; counted as one 2027 increase by the same rule."
    },
    "ten_year_yield_2027": null,
    "inflation": {
@@ -476,6 +482,13 @@
    "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
    "notes": [
     "Fed path conditional on an 'unstable equilibrium in Iran' in 1H 2027. Also expects the dollar to weaken and 'higher for longer' rates."
+   ],
+   "pages": [
+    {
+     "link": "https://www.lazardassetmanagement.com/us/en_us/research-insights/investment-insights/investment-research/global-outlook-2027/investment-implications",
+     "title": "Global Outlook 2027: Investment Implications: Three Core Convictions",
+     "holds": "the words on U.S. and non-U.S. stocks and the main theme"
+    }
    ]
   },
   {
@@ -521,7 +534,8 @@
      4.75,
      5.25
     ],
-    "quote": "We expect the benchmark 10-year Treasury yield to average close to 5.0% in 2027, generally fluctuating in the 4.75%–5.25% range."
+    "quote": "We expect the benchmark 10-year Treasury yield to average close to 5.0% in 2027, generally fluctuating in the 4.75%–5.25% range.",
+    "kind": "average"
    },
    "inflation": {
     "quote": "Overall, we expect core inflation to average about 2.5% in 2027."
@@ -591,7 +605,8 @@
      4.5,
      5.0
     ],
-    "quote": "the 10-year Treasury yield to range from 4.5 percent to 5.0 percent"
+    "quote": "the 10-year Treasury yield to range from 4.5 percent to 5.0 percent",
+    "kind": "range"
    },
    "inflation": null,
    "favors": [
@@ -671,7 +686,7 @@
    "firm": "Janus Henderson",
    "unit": "Janus Henderson Investors (Jeremiah Buckley, U.S. large caps)",
    "title": "U.S. large caps in 2027: Focus shifts to AI monetization and inflation",
-   "published": "2026-11-18",
+   "published": "2026-12-09",
    "authors": [
     "Jeremiah Buckley"
    ],
@@ -785,12 +800,13 @@
   {
    "firm": "Barclays",
    "unit": "Barclays Private Bank (Outlook 2027)",
-   "title": "Outlook 2027 (Barclays Private Bank)",
+   "title": "Outlook 2027: Who feeds the jukebox? (equities)",
    "published": "2026-11-16",
    "authors": [
-    "Julien Lafargue"
+    "Julien Lafargue",
+    "Judiyah Amirthanathar"
    ],
-   "link": "https://privatebank.barclays.com/insights/outlook-2027-11-2026/",
+   "link": "https://privatebank.barclays.com/insights/outlook-2027-11-2026/who-feeds-the-jukebox/",
    "source_type": "primary",
    "us_stocks": {
     "direction": "up",
@@ -821,15 +837,21 @@
     "alternatives",
     "inflation-linked bonds",
     "gold",
-    "infrastructure"
+    "infrastructure",
+    "health care",
+    "energy",
+    "technology",
+    "large companies"
    ],
    "cautious_on": [
     "European stocks",
     "Japan",
     "commodities",
-    "high-yield bonds"
+    "high-yield bonds",
+    "financials",
+    "real estate"
    ],
-   "favor_quote": "We therefore favour selected AI adopters and enabling infrastructure, such as grid and power suppliers",
+   "favor_quote": "We reopen our overweight in healthcare after having taken profits earlier this year",
    "risks": [
     "inflation returns",
     "government debt",
@@ -843,13 +865,52 @@
     "Different unit from the first pass's 'Barclays (equity strategy)' 8,700 target.",
     "Scenario weights: 50% 'Steady Groove' (central), 10% 'Great Crescendo', 40% 'Broken Time' downside (stagflation 15%, growth/AI shock 15%, fiscal 10%). Not recession odds.",
     "'Japan' and 'commodities' added to cautious_on ('We maintain a cautious view on Japan'; 'We are cautious on commodities')."
+   ],
+   "other_quotes": [
+    {
+     "text": "We like the broadly defined technology sector, in particular companies that turn AI into revenue and margins",
+     "by": "On sectors"
+    },
+    {
+     "text": "we account for the geopolitical uncertainty by keeping energy overweight",
+     "by": "On sectors"
+    },
+    {
+     "text": "we maintain a cautious stance on financials, given stretched valuations",
+     "by": "On sectors"
+    },
+    {
+     "text": "We are also cautious on listed real estate in a context of elevated yields.",
+     "by": "On sectors"
+    },
+    {
+     "text": "we prefer larger companies to their smaller peers",
+     "by": "On company size"
+    }
+   ],
+   "pages": [
+    {
+     "link": "https://privatebank.barclays.com/insights/outlook-2027-11-2026/global-asset-class-preferences/",
+     "title": "Outlook 2027: Global asset class preferences",
+     "holds": "the words on U.S. stocks and the cautious views on Japan and commodities"
+    },
+    {
+     "link": "https://privatebank.barclays.com/insights/outlook-2027-11-2026/same-tune-slower-tempo/",
+     "title": "Outlook 2027: Same tune, slower tempo",
+     "holds": "the growth figure and the words on the Fed and inflation"
+    },
+    {
+     "link": "https://privatebank.barclays.com/insights/outlook-2027-11-2026/all-that-jazz-in-search-of-harmony/",
+     "title": "Outlook 2027: All that JAZZ: In search of harmony",
+     "holds": "the main theme and the risks named"
+    }
    ]
   },
   {
    "firm": "Allianz Global Investors",
    "unit": "Allianz Global Investors (Outlook 2027)",
    "title": "Outlook 2027",
-   "published": null,
+   "published": "2026-11-24",
    "authors": [
     "Michael Heldmann"
    ],
@@ -942,7 +1003,8 @@
    },
    "ten_year_yield_2027": {
     "value": 4.7,
-    "quote": "10-year US Treasury and German Bund yields are expected to be at 4.70% and 3.30% respectively by end-year"
+    "quote": "10-year US Treasury and German Bund yields are expected to be at 4.70% and 3.30% respectively by end-year",
+    "kind": "end"
    },
    "inflation": {
     "quote": "We forecast that the average annual rate of inflation will fall in the US from 3.4% in 2026 to 2.9% in 2027"
@@ -970,7 +1032,7 @@
    "firm": "MFS",
    "unit": "MFS Investment Management (2027 key themes)",
    "title": "2027 Key Themes",
-   "published": "2026-11-30",
+   "published": "2026-12-09",
    "authors": [],
    "link": "https://www.mfs.com/en-us/individual-investor/insights/market-insights/key-themes/2027-key-themes.html",
    "source_type": "primary",
@@ -991,7 +1053,10 @@
    "favors": [
     "investment-grade corporate bonds",
     "health care",
-    "bonds"
+    "bonds",
+    "international stocks",
+    "municipal bonds",
+    "consumer staples"
    ],
    "cautious_on": [],
    "favor_quote": "Favor high-quality credit over long-dated sovereigns to capture carry with less exposure to fiscal slippage.",
@@ -1003,7 +1068,8 @@
    "theme_quote": "The AI debate is shifting from who builds capacity to who keeps the profits.",
    "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
    "notes": [
-    "Published date approximated from 'As of 30 November 2026' data footnote.",
+    "Page metadata 'publisheddate': December 9, 2026.",
+    "'international stocks', 'consumer staples' and 'municipal bonds' from: 'Rebalance concentrated US growth exposure toward healthcare, international equities'; 'healthcare and consumer staples offer healthy balance sheets'; 'municipal bonds appear to offer potential diversification benefits'.",
     "Thematic piece; no macro numbers."
    ]
   }

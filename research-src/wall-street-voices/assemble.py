@@ -53,7 +53,7 @@ for r in OL["records"] + OA["records"]:
                  "y10": r["ten_year_yield_2027"], "infl": r["inflation"], "favors": r["favors"], "cautious": r["cautious_on"],
                  "favor_q": r["favor_quote"], "risks": r["risks"], "risk_q": r["risk_quote"], "theme": r["theme_quote"],
                  "global": r.get("global_stock_view"), "other_q": r.get("other_quotes"), "stock_note": (r["us_stocks"] or {}).get("note") if r in OA["records"] else None,
-                 "global_note": r.get("global_gdp_note")})
+                 "global_note": r.get("global_gdp_note"), "pages": r.get("pages")})
     if r["unit"].startswith("Morgan Stanley Research (U.S."):   # its own written article (same unit) states the same direction and the same 8,700
         recs[-1]["also"] = {"link": MS2["link"], "title": MS2["title"], "quotes": [MS2["quote_stocks"], MS2["quote_target"]], "supports": "the same direction (up, strong wording) and the same 8,700"}
 OLD = recs[:FIRST]
@@ -111,7 +111,7 @@ rows = [dict(r, direction="selling less") if r["measureId"] == "insiders_net" an
 rows = [dict(r, note=r["note"].replace('"adding to" here means selling less / buying more than before.', '"Selling less" means the net figure rose: less selling or more buying than before.').replace("Part of selling is scheduled 10b5-1 plans.", "Part of the selling is scheduled ahead of time under 10b5-1 plans (trading plans set in advance, which insiders use to sell on a fixed schedule).")) if r["measureId"] == "insiders_net" else r for r in rows if not r["measureId"].startswith("ici_") and r["measureId"] != "finra_margin"]
 # Futures expiry weeks. S&P 500 futures contracts expire on the third Friday of March, June, September and December. In the week
 # of each expiry the asset-manager reading dips 2.5 to 7.4 points and recovers 8.6 to 12.7 points the next week (all 11 complete
-# cases since Dec 2023), and so does the dealers' (not shown). A separate measurement found the leveraged-fund reading NOT clearly
+# cases since Dec 2023); the dealers' reading (not shown) moves the other way, up and then back. A separate measurement found the leveraged-fund reading NOT clearly
 # affected (in 8 of 11 expiry weeks its move was smaller than a typical week's). Expiry weeks are still left out of both rows so the
 # two are compared on the same weeks: the latest reading for comparison is the last one before the expiry week.
 import statistics
@@ -321,15 +321,22 @@ def selfcheck():
     assert sum(1 for r in recs if r["gdp"] and r["gdp"].get("value") is not None) == 14
     assert sum(1 for r in recs if r["y10"] and r["y10"].get("value") is not None) == 10
     hk = sorted(r["fed"]["hikes_in_2027"] for r in recs if r["fed"] and r["fed"].get("hikes_in_2027") is not None)
-    assert len(hk) == 10 and (hk[0], hk[-1]) == (0, 3) and (hk[4] + hk[5]) / 2 == 1, hk
-    assert sum(1 for r in prim if r["fed"]) == 21 and sum(1 for r in prim if r["fed"] and r["fed"].get("hikes_in_2027") is None) == 11
+    assert len(hk) == 11 and (hk[0], hk[-1]) == (0, 3) and hk[5] == 1, hk   # Lazard counted as 1 (same rule as RBC)
+    yk = {}
+    for r in recs:
+        if r["y10"] and r["y10"].get("value") is not None: yk[r["y10"]["kind"]] = yk.get(r["y10"]["kind"], 0) + 1
+    assert yk == {"end": 5, "average": 1, "range": 4}, yk
+    yv = sorted(r["y10"]["value"] for r in recs if r["y10"] and r["y10"].get("value") is not None); assert (yv[4] + yv[5]) / 2 == 4.85, yv
+    assert all(r["y10"]["value"] == (r["y10"]["range"][0] + r["y10"]["range"][1]) / 2 for r in recs if r["y10"] and r["y10"].get("range"))
+    assert sum(1 for r in prim if r["fed"]) == 21 and sum(1 for r in prim if r["fed"] and r["fed"].get("hikes_in_2027") is None) == 10
     assert not any(re.search(r"\bcuts?\b", (r["fed"] or {}).get("quote") or "", re.I) for r in recs if r not in OLD), "a new record mentions a cut"
     assert len({r["firm"] for r in OLD if r["type"] == "primary"}) == 11
     assert sum(1 for r in recs if r["shown"]) == 23 and sum(1 for r in recs if not r["shown"]) == 11, sum(1 for r in recs if r["shown"])
     rk = count("risks"); assert rk[0] == ("inflation returns", 23) and rk[1] == ("AI spending slows", 20), rk[:3]
-    fv = count("favors"); assert fv[0] == ("health care", 10), fv[:3]
+    fv = count("favors"); assert fv[0] == ("health care", 11), fv[:3]
     cs = count("cautious"); assert cs[0][1] == 3, cs[:4]
-    assert "municipal bonds" not in [x for r in recs if r["firm"] == "Capital Group" for x in r["favors"]]
+    assert not {"municipal bonds", "bonds", "emerging markets"} & {x for r in recs if r["firm"] == "Capital Group" for x in r["favors"]}
+    assert all(r["pub"] in (None,) or re.match(r"^2026-1[12](-\d\d)?$", r["pub"]) for r in recs if r["type"] == "primary"), [r["pub"] for r in recs]
     assert not any(r["unit"].startswith("Morgan Stanley Research (cross") for r in recs) and sum(1 for r in recs if r.get("also")) == 1
     assert abs(F["bottom_up_target_price"] / F["index_close_used"] - 1 - F["upside_pct"] / 100) < 0.001
     assert abs(F["ratings"]["buy_pct"] + F["ratings"]["hold_pct"] + F["ratings"]["sell_pct"] - 100) < 0.2

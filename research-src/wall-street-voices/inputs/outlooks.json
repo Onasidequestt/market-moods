@@ -83,7 +83,8 @@
    },
    "ten_year_yield_2027": {
     "value": 4.6,
-    "quote": "Goldman Sachs Research forecasts the 10-year Treasury yield to be somewhat range- bound in the near term, then ease to 4.6% by the end of 2027 once it is clear Fed hikes are over."
+    "quote": "Goldman Sachs Research forecasts the 10-year Treasury yield to be somewhat range- bound in the near term, then ease to 4.6% by the end of 2027 once it is clear Fed hikes are over.",
+    "kind": "end"
    },
    "inflation": {
     "quote": "In our view, US core inflation should moderate by the end of 2027 as tariff and energy effects fade, though not to pre- pandemic lows."
@@ -111,7 +112,7 @@
    "firm": "JPMorgan",
    "unit": "J.P. Morgan Global Research",
    "title": "2027 Global Market Outlook: Economy, Equities, Rates & FX",
-   "published": null,
+   "published": "2026-12-07",
    "authors": [
     "Dubravko Lakos-Bujas",
     "Bruce Kasman",
@@ -152,7 +153,8 @@
    },
    "ten_year_yield_2027": {
     "value": 4.95,
-    "quote": "The team forecasts 10-year yields to peak around 5.10% in the first quarter of 2027 before retracing to 4.95% by year-end"
+    "quote": "The team forecasts 10-year yields to peak around 5.10% in the first quarter of 2027 before retracing to 4.95% by year-end",
+    "kind": "end"
    },
    "inflation": {
     "quote": "Despite this, core PCE inflation should remain at around 2.5% ar."
@@ -222,7 +224,8 @@
      4.75,
      5.25
     ],
-    "quote": "We expect the U.S. 10-year Treasury yield to spend much of 2027 in a 4.75% to 5.25% range."
+    "quote": "We expect the U.S. 10-year Treasury yield to spend much of 2027 in a 4.75% to 5.25% range.",
+    "kind": "range"
    },
    "inflation": {
     "quote": "we expect headline consumption deflator inflation to drift down from 3.7% year-over-year in the fourth quarter of 2026 to 2.3% by the fourth quarter of 2027"
@@ -353,7 +356,7 @@
    "firm": "Morgan Stanley",
    "unit": "Morgan Stanley Research (U.S. equity strategy; podcast summary of published outlook)",
    "title": "2027 Equities Outlook: Why the Correction Isn't the End of the Bull Market",
-   "published": null,
+   "published": "2026-11-18",
    "authors": [
     "Mike Wilson",
     "Seth Carpenter (economics episode)"
@@ -457,7 +460,8 @@
    },
    "ten_year_yield_2027": {
     "value": 4.75,
-    "quote": "Mark Cabana ... expects the 10-year yield to end 2027 at 4.75%."
+    "quote": "Mark Cabana ... expects the 10-year yield to end 2027 at 4.75%.",
+    "kind": "end"
    },
    "inflation": {
     "quote": "global inflation is expected to ease only modestly"
@@ -530,7 +534,8 @@
      5.0,
      5.5
     ],
-    "quote": "10-year U.S. Treasury yield (%) 4.95 5.00–5.50"
+    "quote": "10-year U.S. Treasury yield (%) 4.95 5.00–5.50",
+    "kind": "range"
    },
    "inflation": {
     "value_cpi_dec_2027": 3.0,
@@ -676,7 +681,7 @@
    "firm": "LPL Financial",
    "unit": "LPL Research",
    "title": "Outlook 2027: The Long and Winding Road (Investor Report)",
-   "published": "2026-12-09",
+   "published": null,
    "authors": [
     "Marc Zabicki"
    ],
@@ -712,7 +717,8 @@
      4.75,
      5.25
     ],
-    "quote": "10-year Treasury yield primarily between 4.75% and 5.25%"
+    "quote": "LPL Research expects the 10-year Treasury yield to remain elevated and rangebound between 4.75% and 5.25%.",
+    "kind": "range"
    },
    "inflation": {
     "quote": "helping core annual inflation decline to approximately 2.3% by the end of 2027"

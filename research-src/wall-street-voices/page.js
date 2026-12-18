@@ -11,7 +11,7 @@
     return MM.h.apply(null, out);
   }
   var UP = "var(--mt-u)", SU = "var(--mt-su)", DN = "var(--mt-d)", SD = "var(--mt-sd)", MX = "var(--wq-mix)";
-  var SAY = "var(--ws-say)", ODD = "var(--ws-odds)", INK = "var(--ink)", CNT = "var(--ws-cnt)";
+  var SAY = "var(--ws-say)", SRV = "var(--c-bar)", ODD = "var(--ws-odds)", INK = "var(--ink)", CNT = "var(--ws-cnt)";
   var COL = { up: { ordinary: UP, strong: SU }, down: { ordinary: DN, strong: SD }, mixed: { ordinary: MX, strong: MX } };
   var WORD = { up: "up", down: "down", mixed: "mixed or neutral" };
   var D, SPX, SPXD, T, O, PRIM;
@@ -209,6 +209,7 @@
     if (f.hikes_in_2027 == null) return h("span", null, f.end_2027_rate ? "no count for 2027" : "rate increases named", h("small", { text: f.end_2027_rate ? "rate " + f.end_2027_rate.replace(/^([\d.\-]+)/, "$1%") : "no count given" }));
     var k = f.hikes_in_2027; return h("span", null, incWord(k), f.end_2027_rate ? h("small", { text: "rate " + f.end_2027_rate.replace(/^([\d.\-]+)/, "$1%") }) : null);
   }
+  var Y10K = { end: "end of 2027", average: "2027 average", range: "range for 2027" };
   function incWord(k) { return k === 0 ? "no rate increases in 2027" : k + " rate increase" + (k > 1 ? "s" : "") + " in 2027"; }
   function outlooks() {
     var c = dirs(), firms = {}; PRIM.forEach(function (r) { firms[r.firm] = 1; });
@@ -225,16 +226,16 @@
     sp.appendChild(bar);
     sp.appendChild(h("p", { text: "Stock view in the " + PRIM.length + " documents: " + c.up + " point up, " + c.mixed + " mixed, " + c.down + " down, " + c.ns + " state no direction for U.S. stocks." }));
     var G = $("ol-grid"); G.textContent = "";
-    G.appendChild(h("div", { cls: "ws-ghead", role: "row" }, ["Firm", "U.S. stocks", "S&P 500, end of 2027", "U.S. growth 2027", "Fed in 2027", "10-year yield, end 2027", ""].map(function (t) { return h("span", { role: "columnheader", text: t }); })));
+    G.appendChild(h("div", { cls: "ws-ghead", role: "row" }, ["Firm", "U.S. stocks", "S&P 500, end of 2027", "U.S. growth 2027", "Fed in 2027", "10-year yield in 2027", ""].map(function (t) { return h("span", { role: "columnheader", text: t }); })));
     var quiet = O.records.filter(function (r) { return !r.shown; }), fold = null;
     O.records.forEach(function (r, i) {
       var st = r.stocks && r.stocks.direction, tg = r.target;
       var stockC = st ? pill(COL[st] ? COL[st][r.stocks.strength === "strong" ? "strong" : "ordinary"] : MX, st === "up" ? (r.stocks.strength === "strong" ? "Up, strong wording" : "Up") : st === "mixed" ? "Mixed" : "Down") : null;
       var tgC = tg ? h("span", null, fmtVal(tg, ""), tg.as_reported_by ? h("sup", { cls: "ws-ar", text: "†" }) : null, tg.document_value ? h("small", { text: "own page: " + MM.num(tg.document_value, 0) }) : tg.range ? h("small", { text: "a range" }) : (tg.note ? h("small", { text: /twelve-month/i.test(tg.note) ? "a 12-month target" : "" }) : null)) : null;
       var gdp = r.gdp && r.gdp.value != null ? h("span", null, (r.gdp.approx ? "about " : "") + fmtVal(r.gdp, "%", 1), r.gdp.approx ? h("small", { text: "approximate, " + r.gdp.approx }) : null) : null;
-      var y10 = r.y10 ? (r.y10.value != null ? h("span", null, fmtVal(r.y10, "%", 1)) : h("span", null, "in words only", h("small", { text: "no point figure" }))) : null;
+      var y10 = r.y10 ? (r.y10.value != null ? h("span", null, r.y10.kind === "average" ? n2(r.y10.value) + "%" : fmtVal(r.y10, "%", 1), h("small", { text: Y10K[r.y10.kind] + (r.y10.kind === "average" && r.y10.range ? "; range " + n2(r.y10.range[0]) + "–" + n2(r.y10.range[1]) + "%" : "") })) : h("span", null, "in words only", h("small", { text: "no point figure" }))) : null;
       var sum = h("summary", { role: "row" }, h("div", { cls: "ws-gf" }, h("b", { text: r.short }), h("small", { text: r.type === "primary" ? when(r.pub) : "press report only" })),
-        cell("U.S. stocks", stockC, r), cell("S&P 500, end 2027", tgC, r), cell("Growth 2027", gdp, r), cell("Fed in 2027", fedText(r.fed), r), cell("10-year, end 2027", y10, r));
+        cell("U.S. stocks", stockC, r), cell("S&P 500, end 2027", tgC, r), cell("Growth 2027", gdp, r), cell("Fed in 2027", fedText(r.fed), r), cell("10-year in 2027", y10, r));
       var body = h("div", { cls: "ws-gbody" }), L = h("div"), R = h("div");
       function q(text, by) { if (text) L.appendChild(h("blockquote", null, "“" + text + "”", by ? h("small", { text: by }) : null, gloss(text))); }
       q(r.theme, "The outlook's main theme"); if (r.stocks && r.stocks.quote && r.stocks.quote !== r.theme) q(r.stocks.quote, st ? "On U.S. stocks" : "On stocks (no direction for U.S. stocks stated)");
@@ -252,6 +253,7 @@
       if (r.authors && r.authors.length) R.appendChild(h("p", null, h("b", { text: "Named in the document: " }), r.authors.join(", ")));
       R.appendChild(h("p", null, h("b", { text: r.unit + ": " }), link(r.link, r.title || "the source")));
       if (tg && tg.link && tg.link !== r.link) R.appendChild(h("p", null, h("b", { text: "Target source: " }), link(tg.link, tg.as_reported_by || "report")));
+      (r.pages || []).forEach(function (pg) { R.appendChild(h("p", null, h("b", { text: "Same outlook, another chapter (" + pg.holds + "): " }), link(pg.link, pg.title))); });
       if (r.also) R.appendChild(h("p", null, h("b", { text: "Also in the firm's own written article, with " + r.also.supports + ": " }), link(r.also.link, r.also.title), " (“" + r.also.quotes.join("”; “") + "”)"));
       body.appendChild(L); body.appendChild(R);
       var prev = O.records[i - 1], row = h("details", { cls: "ws-grow" + (prev && prev.firm === r.firm && prev.shown === r.shown ? " ws-same" : "") }, sum, body);
@@ -262,6 +264,16 @@
       }
     });
     if (fold) G.appendChild(h("details", { cls: "sm-d ws-quiet" }, h("summary", { text: "Show " + quiet.length + " more documents that state no U.S. stock direction and no number in these columns" }), fold));
+    // phones: show the first 8 rows, the rest behind a button (the CSS hides .ws-late only at phone width)
+    var oldMore = G.parentNode.querySelector(".ws-more"); if (oldMore) oldMore.parentNode.removeChild(oldMore);
+    var shownRows = G.querySelectorAll(":scope > .ws-grow");
+    if (shownRows.length > 8) {
+      Array.prototype.forEach.call(shownRows, function (el, i) { if (i >= 8) el.classList.add("ws-late"); });
+      G.classList.add("ws-cut");
+      var more = h("button", { type: "button", cls: "ws-more", "aria-expanded": "false", "aria-controls": "ol-grid", text: "Show all " + shownRows.length + " firm rows" });
+      more.addEventListener("click", function () { var open = G.classList.toggle("ws-cut") === false; more.setAttribute("aria-expanded", open ? "true" : "false"); more.textContent = open ? "Show fewer rows" : "Show all " + shownRows.length + " firm rows"; });
+      G.parentNode.insertBefore(more, G.nextSibling);
+    }
     var tv = O.records.filter(function (r) { return r.target; }).map(function (r) { return r.target.value; });
     var ar = O.records.filter(function (r) { return r.target && r.target.as_reported_by; }).map(function (r) { return r.target.value; }), ow = O.records.filter(function (r) { return r.target && !r.target.as_reported_by; }).map(function (r) { return r.target.value; });
     function span(v) { return "middle " + MM.num(median(v), 0) + ", range " + MM.num(Math.min.apply(null, v), 0) + " to " + MM.num(Math.max.apply(null, v), 0); }
@@ -278,6 +290,7 @@
       var g = HK.filter(function (r) { return r.fed.hikes_in_2027 === k; });
       HB.appendChild(h("div", { cls: "ws-hk" }, h("h4", null, h("b", { text: String(g.length) }), incWord(k)), h("ul", null, g.map(function (r) { return h("li", { text: r.short }); }))));
     });
+    HB.style.setProperty("--hk-n", String(HB.children.length));   // one column per count tile, so the row fills the panel
     if (noCount.length) HB.appendChild(h("div", { cls: "ws-hk ws-hkw" }, h("h4", null, h("b", { text: String(noCount.length) }), "discuss the Fed, no 2027 count"), h("ul", null, noCount.map(function (r) { return h("li", null, r.short, r.fed.end_2027_rate ? h("small", { text: " rate " + r.fed.end_2027_rate.replace(/^([\d.\-]+)/, "$1%") }) : null); }))));
     var recs = O.recession;
     $("cuts-read").textContent = noCut() + " in 2027 in its main case. " + HK.length + " give a count of rate increases in 2027, from " + Math.min.apply(null, hv) + " to " + Math.max.apply(null, hv) + " (middle " + median(hv) + "); " + noCount.length + " more discuss the Fed without a count for 2027. The only mention of a cut in the documents' quoted words is conditional, from BlackRock: “" + D.outlooks.cuts.quote_blackrock + "” On recession, " + recs.stated_odds.map(function (x) { return x.source.split(" / ")[1] + " puts the odds at " + x.value_pct + "%"; }).join("; ") + ", and " + recs.no_recession_base_case.length + " documents say a recession is not their main case.";
@@ -287,30 +300,34 @@
     // number strips
     var SB = $("ol-strips"); SB.textContent = "";
     function strip(title, sub, pick, fmt, opts) {
-      var R = O.records.filter(function (r) { var o = pick(r); return o && o.value != null; }).map(function (r) { var o = pick(r); return { r: r, v: o.value, lo: o.range ? o.range[0] : null, hi: o.range ? o.range[1] : null, ar: !!o.as_reported_by, ap: o.approx }; })
+      var R = O.records.filter(function (r) { var o = pick(r); return o && o.value != null; }).map(function (r) { var o = pick(r); return { r: r, v: o.value, lo: o.range ? o.range[0] : null, hi: o.range ? o.range[1] : null, ar: !!o.as_reported_by, ap: o.approx, kind: o.kind }; })
         .sort(function (a, b) { return b.v - a.v; });
       var all = []; R.forEach(function (x) { all.push(x.v); if (x.lo != null) all.push(x.lo, x.hi); }); if (opts.ref != null) all.push(opts.ref);
       var tk = MM.ticks(Math.min.apply(null, all), Math.max.apply(null, all), 4), st = tk[1] - tk[0];
       if (tk[0] > Math.min.apply(null, all)) tk.unshift(+(tk[0] - st).toFixed(6)); if (tk[tk.length - 1] < Math.max.apply(null, all)) tk.push(+(tk[tk.length - 1] + st).toFixed(6));
       var lo = tk[0], hi = tk[tk.length - 1], P = function (v) { return 100 * (v - lo) / (hi - lo); }, md = median(R.map(function (x) { return x.v; }));
-      var box = h("div", { cls: "ws-strip" }, h("h4", { text: title }), h("p", { text: sub + " Middle " + fmt(md) + (opts.ref != null ? "; solid line: " + opts.refLab : "") + "." }));
+      var box = h("div", { cls: "ws-strip" }, h("h4", { text: title }), h("p", { text: sub + " " + (opts.midLab || "Middle") + " " + fmt(md) + (opts.ref != null ? "; solid line: " + opts.refLab : "") + "." }));
+      var rowsBox = h("div", { cls: "ws-srows" });   // on phones the reference lines are drawn once across all rows (see page.css)
+      rowsBox.appendChild(h("u", { cls: "ws-ovl", style: "left:" + P(md) + "%", "aria-hidden": "true" })); if (opts.ref != null) rowsBox.appendChild(h("s", { cls: "ws-ovl", style: "left:" + P(opts.ref) + "%", "aria-hidden": "true" }));
+      box.appendChild(rowsBox);
       R.forEach(function (x) {
         var t = h("span", { cls: "ws-trk" });
         t.appendChild(h("u", { style: "left:" + P(md) + "%" })); if (opts.ref != null) t.appendChild(h("s", { style: "left:" + P(opts.ref) + "%" }));
         if (x.lo != null) t.appendChild(h("em", { style: "left:" + P(x.lo) + "%;width:" + (P(x.hi) - P(x.lo)) + "%" }));
         t.appendChild(h("i", { style: "left:" + P(x.v) + "%" }));
-        var row = h("div", { cls: "ws-srow", tabindex: 0 }, h("span", { cls: "ws-l", text: x.r.short }), t, h("span", { cls: "ws-v", text: (x.ap ? "about " : "") + (x.lo != null ? fmt(x.lo) + "–" + fmt(x.hi) : fmt(x.v)) + (x.ar ? " †" : "") }));
-        MM.tipOn(row, function () { return MM.tipBox(x.r.unit, title + ": " + (x.lo != null ? fmt(x.lo) + " to " + fmt(x.hi) + " (middle " + fmt(x.v) + ")" : fmt(x.v)), x.ar ? "As reported by a news outlet" : x.ap ? "Approximate, " + x.ap : "From the firm's own document"); });
-        box.appendChild(row);
+        var row = h("div", { cls: "ws-srow", tabindex: 0 }, h("span", { cls: "ws-l", text: x.r.short }), t, h("span", { cls: "ws-v", text: (x.ap ? "about " : "") + (x.kind === "average" ? fmt(x.v) + " avg." : x.lo != null ? fmt(x.lo) + "–" + fmt(x.hi) : fmt(x.v)) + (x.kind === "end" ? " end" : "") + (x.ar ? " †" : "") }));
+        MM.tipOn(row, function () { return MM.tipBox(x.r.unit, title + ": " + (x.kind === "average" ? "average " + fmt(x.v) + (x.lo != null ? ", range " + fmt(x.lo) + " to " + fmt(x.hi) : "") : x.lo != null ? fmt(x.lo) + " to " + fmt(x.hi) + " (middle " + fmt(x.v) + ")" : fmt(x.v)) + (x.kind ? " · " + Y10K[x.kind] : ""), x.ar ? "As reported by a news outlet" : x.ap ? "Approximate, " + x.ap : "From the firm's own document"); });
+        rowsBox.appendChild(row);
       });
       var ax = h("div", { cls: "ws-saxis", "aria-hidden": "true" }); tk.forEach(function (v, k) { ax.appendChild(h("span", { style: "left:" + P(v) + "%" + (k === 0 ? ";transform:none" : k === tk.length - 1 ? ";transform:translateX(-100%)" : ""), text: fmt(v) })); }); box.appendChild(ax);
       SB.appendChild(box); return R;
     }
     var r1 = strip("S&P 500 at the end of 2027", "Index level.", function (r) { return r.target; }, function (v) { return MM.num(v, 0); }, { ref: SPX, refLab: MM.dayShort(SPXD) + " close, " + MM.num(SPX, 0) });
     var r2 = strip("U.S. economic growth in 2027", "Real GDP, percent; definitions differ slightly by firm.", function (r) { return r.gdp; }, function (v) { return n2(v) + "%"; }, {});
-    var r3 = strip("10-year Treasury yield at the end of 2027", "Percent.", function (r) { return r.y10; }, function (v) { return n2(v) + "%"; }, {});
-    var rows = []; [["S&P 500 end 2027", r1, function (v) { return MM.num(v, 0); }], ["Growth 2027", r2, function (v) { return n2(v) + "%"; }], ["10-year end 2027", r3, function (v) { return n2(v) + "%"; }]].forEach(function (g) {
-      g[1].forEach(function (x) { rows.push([g[0], x.r.unit, (x.ap ? "about " : "") + (x.lo != null ? g[2](x.lo) + " to " + g[2](x.hi) : g[2](x.v)), x.ar ? "as reported" : x.ap ? "approximate, " + x.ap : "own document"]); });
+    var YK = O.records.filter(function (r) { return r.y10 && r.y10.value != null; }), yc = function (k) { return YK.filter(function (r) { return r.y10.kind === k; }).length; };
+    var r3 = strip("10-year Treasury yield in 2027", "Percent. The firms give different kinds of figure: " + yc("end") + " a point for the end of 2027 (“end”), " + yc("range") + " a range for the year (bar, dot at its midpoint) and " + yc("average") + " an average for the year (“avg.”, its range shown as a bar). They are not the same measure, so read them side by side.", function (r) { return r.y10; }, function (v) { return n2(v) + "%"; }, { midLab: "Middle of the " + YK.length + " figures, counting each range by its midpoint:" });
+    var rows = []; [["S&P 500 end 2027", r1, function (v) { return MM.num(v, 0); }], ["Growth 2027", r2, function (v) { return n2(v) + "%"; }], ["10-year in 2027", r3, function (v) { return n2(v) + "%"; }]].forEach(function (g) {
+      g[1].forEach(function (x) { rows.push([g[0], x.r.unit, (x.ap ? "about " : "") + (x.kind === "average" ? "average " + g[2](x.v) + (x.lo != null ? " (range " + g[2](x.lo) + " to " + g[2](x.hi) + ")" : "") : x.lo != null ? g[2](x.lo) + " to " + g[2](x.hi) : g[2](x.v)) + (x.kind ? ", " + Y10K[x.kind] : ""), x.ar ? "as reported" : x.ap ? "approximate, " + x.ap : "own document"]); });
     });
     table("ol-num-tbl", ["Field", "Firm", "Value", "Seen in"], rows);
 
@@ -365,7 +382,7 @@
     var R = D.money.rows;
     $("mo-lede").textContent = "Words cost nothing; positions cost money if they turn out wrong. Here is what " + R.length + " groups did over about three months, each from its own official record and each with its own most recent date. A direction word describes only the change in the number. It is not a call on what comes next.";
     var mg = moneyRow("cftc_sp500_managers");
-    $("mo-cap").textContent = "Rule for the direction words: " + D.money.directionRule.replace("one standard deviation", "one standard deviation (the typical distance of a reading from its average)").replace(" Each row states its exact rule.", "") + " For the two futures rows: contract-expiry weeks (the weeks of the third Friday of March, June, September and December) are left out of both rows, so the two are compared on the same weeks. The swing in those weeks is clear for asset managers (their number dips and recovers, as dealers' does), not for leveraged funds. The reading compared is the one from " + MM.day(mg.cmpDate) + ", the last before the " + MM.day(mg.latestDate) + " expiry-week reading. The strip shows where the reading used sits in the history held for that measure: left is the lowest reading, right the highest.";
+    $("mo-cap").textContent = "Rule for the direction words: " + D.money.directionRule.replace("one standard deviation", "one standard deviation (the typical distance of a reading from its average)").replace(" Each row states its exact rule.", "") + " For the two futures rows: contract-expiry weeks (the weeks of the third Friday of March, June, September and December) are left out of both rows, so the two are compared on the same weeks. The swing in those weeks is clear for asset managers (their number dips in the expiry week and recovers the next; dealers' number moves the other way, up and then back), not for leveraged funds. The reading compared is the one from " + MM.day(mg.cmpDate) + ", the last before the " + MM.day(mg.latestDate) + " expiry-week reading. The strip shows where the reading used sits in the history held for that measure: left is the lowest reading, right the highest.";
     var G = $("svd"); G.textContent = "";
     G.appendChild(h("div", { cls: "ws-shead", role: "row" }, ["Group", "What is measured", "Reading used", "Change over about three months", "Where it sits in its own history"].map(function (t) { return h("span", { role: "columnheader", text: t }); })));
     R.forEach(function (r) {
@@ -423,8 +440,8 @@
     // history
     var H = F.livingston.rows;
     $("lvh-cap").textContent = "Each pair is one survey: the median forecast for the S&P 500 a year later, and the month-end close the index actually reached in that month (Market Moods market data). Surveys since " + when(F.livingston.first) + ", when the question moved to the S&P 500. Ratio scale, so equal steps are equal percent changes.";
-    MM.key($("lvh-key"), [[SAY, "Median forecast, 12 months ahead"], [INK, "Level reached in the target month", 1]]);
-    xy($("lvh"), { x: H.map(function (r) { return r.target_month_end; }), series: [{ name: "Median forecast", color: SAY, v: H.map(function (r) { return r.median_12m; }), dots: true, thin: true }, { name: "Level reached", color: INK, v: H.map(function (r) { return r.level_at_target; }) }],
+    MM.key($("lvh-key"), [[SRV, "Median forecast, 12 months ahead"], [INK, "Level reached in the target month", 1]]);
+    xy($("lvh"), { x: H.map(function (r) { return r.target_month_end; }), series: [{ name: "Median forecast", color: SRV, v: H.map(function (r) { return r.median_12m; }), dots: true, thin: true }, { name: "Level reached", color: INK, v: H.map(function (r) { return r.level_at_target; }) }],
       log: true, ticks: [250, 500, 1000, 2000, 4000, 8000, 16000], fmt: function (v) { return MM.num(v, 0); }, xTick: function (l, i, sm) { var y = +l.slice(0, 4); return l.slice(5) === "12" && y % (sm ? 10 : 5) === 0 ? String(y) : null; },
       tipTitle: function (l, i) { return "Survey of " + when(H[i].survey) + ", for " + when(l); }, aria: "Livingston Survey median 12-month S&P 500 forecasts against the level reached, since " + F.livingston.first, height: 320 });
     var done = H.filter(function (r) { return r.level_at_target != null; }), ab = done.filter(function (r) { return r.level_at_target > r.median_12m; }).length, be = done.filter(function (r) { return r.level_at_target < r.median_12m; }).length;
@@ -437,10 +454,10 @@
     var SP = F.spf.latest, PD = SP.probability_of_decline_in_real_gdp_pct, prev = PD.previous_survey;
     $("spf-cap").textContent = F.spf.name + ", " + SP.survey + " (" + SP.panel + "), released " + MM.day(SP.released) + ". The average chance the forecasters give that real GDP (the economy's output after inflation) shrinks in each quarter. The upright tick is the previous survey's figure for the same quarter.";
     var qs = Object.keys(PD).filter(function (k) { return /^q\d{4}Q\d$/.test(k); }).sort();
-    pbars($("spf-bars"), qs.map(function (k) { var lab = "Q" + k.slice(6) + " " + k.slice(1, 5); return { lab: lab, v: PD[k], color: SAY, mark: prev[k], tip: function () { return MM.tipBox(lab, "Chance of a decline: " + MM.pct(PD[k], 1), prev[k] != null ? "Previous survey: " + MM.pct(prev[k], 1) : "Not asked in the previous survey"); } }; }));
+    pbars($("spf-bars"), qs.map(function (k) { var lab = "Q" + k.slice(6) + " " + k.slice(1, 5); return { lab: lab, v: PD[k], color: SRV, mark: prev[k], tip: function () { return MM.tipBox(lab, "Chance of a decline: " + MM.pct(PD[k], 1), prev[k] != null ? "Previous survey: " + MM.pct(prev[k], 1) : "Not asked in the previous survey"); } }; }));
     var SR = F.spf.rows;
-    MM.key($("spfh-key"), [[SAY, "Chance of a decline in the next quarter (survey average)"], ["var(--ws-shade)", "A recession quarter, as dated by the National Bureau of Economic Research (NBER), shaded"]]);
-    xy($("spfh"), { x: SR.map(function (r) { return r[0] + "Q" + r[1]; }), series: [{ name: "Chance of a decline", color: SAY, v: SR.map(function (r) { return r[2]; }) }], shade: SR.map(function (r) { return r[3] === 1; }), pad: 0,
+    MM.key($("spfh-key"), [[SRV, "Chance of a decline in the next quarter (survey average)"], ["var(--ws-shade)", "A recession quarter, as dated by the National Bureau of Economic Research (NBER), shaded"]]);
+    xy($("spfh"), { x: SR.map(function (r) { return r[0] + "Q" + r[1]; }), series: [{ name: "Chance of a decline", color: SRV, v: SR.map(function (r) { return r[2]; }) }], shade: SR.map(function (r) { return r[3] === 1; }), pad: 0,
       fmt: function (v) { return MM.pct(v, 0); }, xTick: function (l, i, sm) { var y = +l.slice(0, 4); return l.slice(4) === "Q1" && y % (sm ? 20 : 10) === 0 ? String(y) : null; }, tipTitle: function (l) { return when(l) + (SR[0] ? "" : ""); },
       aria: "Survey of Professional Forecasters chance of a decline in real GDP, by quarter asked about, since " + SR[0][0], height: 240 });
     var hiR = SR.reduce(function (a, r) { return r[2] > a[2] ? r : a; }), mdn = median(SR.map(function (r) { return r[2]; })), lastR = SR[SR.length - 1];
@@ -460,7 +477,7 @@
     var SM = F.sme.latest, BD = SM.fed_funds_probability_end_2027_pct, mod = SM.fed_funds_modal_forecast_pct, RP = SM.us_recession_probability_pct;
     $("sme-cap").textContent = SM.survey + " survey. " + SM.panel + ". " + SM.who_is_asked + ". The bars: the average chance respondents give to each range for the funds rate at the end of 2027. " + SM.note;
     var bk = Object.keys(BD.bands), top = bk.reduce(function (a, k) { return BD.bands[k] > BD.bands[a] ? k : a; });
-    pbars($("sme-bars"), bk.map(function (k) { return { lab: k.replace("<=", "≤ ").replace(">=", "≥ ") + "%", v: BD.bands[k], color: SAY, dec: 0 }; }));
+    pbars($("sme-bars"), bk.map(function (k) { return { lab: k.replace("<=", "≤ ").replace(">=", "≥ ") + "%", v: BD.bands[k], color: SRV, dec: 0 }; }));
     $("sme-read").textContent = "The most likely range is " + top.replace(">=", "at or above ").replace("<=", "at or below ") + "% (" + BD.bands[top] + "% average chance). The middle respondent's most likely funds rate for the end of 2027 is " + n2(mod.end_2027_q4[1]) + "%, against " + n2(parseFloat(mod.current_midpoint_after_oct_meeting)) + "% after the October meeting. The middle chance of a U.S. recession within six months: " + RP.in_6_months.median + "%.";
     table("sme-tbl", ["Median (25th to 75th percentile)", "Value"], [
       ["Funds rate, end of 2027 (midpoint)", n2(mod.end_2027_q4[1]) + "% (" + n2(mod.end_2027_q4[0]) + " to " + n2(mod.end_2027_q4[2]) + ")"],
@@ -470,8 +487,8 @@
     // CFO
     var CF = F.cfo.latest, E = CF.sp500_expected_annual_return_pct, R12 = E.next_12_months, R10 = E.next_10_years, CR = F.cfo.rows;
     $("cfo-cap").textContent = F.cfo.name + ", " + CF.survey + " (asked " + CF.fielded.split(" to ").map(when).join(" to ") + ", released " + MM.day(CF.released) + "). " + CF.who_is_asked + ". The band runs from the worst case (a 1-in-10 chance of doing worse) to the best case (a 1-in-10 chance of doing better); the dot is the most likely return. Averages across respondents.";
-    MM.key($("cfo-key"), [[SAY, "Worst to best case"], [SAY, "Most likely return", 1]]);
-    rng($("cfo"), { items: CR.map(function (r) { return { x: r[0] + "Q" + r[1], lo: r[2], hi: r[4], marks: [{ v: r[3], color: SAY }], r: r }; }), band: SAY, zero: 0, fmt: function (v) { return neg(v, MM.num(v, 0) + "%"); }, height: 260,
+    MM.key($("cfo-key"), [[SRV, "Worst to best case"], [SRV, "Most likely return", 1]]);
+    rng($("cfo"), { items: CR.map(function (r) { return { x: r[0] + "Q" + r[1], lo: r[2], hi: r[4], marks: [{ v: r[3], color: SRV }], r: r }; }), band: SRV, zero: 0, fmt: function (v) { return neg(v, MM.num(v, 0) + "%"); }, height: 260,
       xTick: function (it, i, sm) { return it.r[1] === 1 && (!sm || it.r[0] % 2 === 0) ? String(it.r[0]) : null; }, tip: function (it) { return MM.tipBox("Q" + it.r[1] + " " + it.r[0], "Most likely: " + neg(it.r[3], MM.num(it.r[3], 1)) + "%", "Worst case: " + neg(it.r[2], MM.num(it.r[2], 1)) + "%", "Best case: " + neg(it.r[4], MM.num(it.r[4], 1)) + "%"); },
       aria: "CFO Survey expected S&P 500 return over 12 months, worst, most likely and best case, by quarter" });
     $("cfo-read").textContent = "For the next 12 months, the finance chiefs' most likely S&P 500 return is " + R12.most_likely + "%, with a worst case of " + neg(R12.worst_1_in_10_below, MM.num(R12.worst_1_in_10_below, 1)) + "% and a best case of " + R12.best_1_in_10_above + "% (" + MM.num(R12.n, 0) + " answers). A quarter earlier the most likely return was " + E.q3_2026.next_12_months[1] + "%. Over ten years they expect " + R10.most_likely + "% a year. They put the chance of the economy shrinking over the next four quarters at " + CF.real_gdp_next_4_quarters.probability_of_negative_growth_pct + "%.";
@@ -580,14 +597,15 @@
   function history_() {
     var Hs = D.board.history, items = Hs.map(function (y) {
       var lo = y.lo != null ? y.lo : T.lo, hi = y.hi != null ? y.hi : T.hi, mids = y.year === 2027 ? [{ v: T.mid, kind: "middle", who: "this page's board" }].concat(y.mids) : y.mids;
-      var mk = mids.map(function (m) { return { v: m.v, color: SAY, shape: "bar" }; });
+      var mk = mids.map(function (m) { return { v: m.v, color: SRV, shape: "bar" }; });
       if (y.then) mk.push({ v: y.then.v, color: INK, shape: "ring" });
       var close = y.close != null ? { v: y.close, lab: "Year-end close (Dec " + y.year + " month-end)" } : y.year === +SPXD.slice(0, 4) ? { v: SPX, lab: "Close on " + MM.day(SPXD) + " (year not over)" } : null;
       if (close) mk.push({ v: close.v, color: INK, shape: "dot" });
       return { y: y, lo: lo, hi: hi, mids: mids, close: close, marks: mk };
     });
     $("th-cap").textContent = "For each year: the range of strategists' targets published the December before, survey middles where a source states them, the index level on the day the range was published (where the source gives it), and where the index closed that year (Market Moods month-end closes). The roundups behind each year differ; each is named in the table.";
-    MM.key($("th-key"), [[SAY, "Range of published targets"], [SAY, "A survey's middle (median or average)", 1], [INK, "Index when the range was published (ring)"], [INK, "Year-end close (dot)"]]);
+    MM.key($("th-key"), [[SAY, "Range of published targets"], [SRV, "A survey's middle (median or average)", 1], [INK, "Index when the range was published (ring)"], [INK, "Year-end close (dot)"]]);
+    (function () { var li = $("th-key").children; if (li[2]) li[2].querySelector("i").className = "ws-ringk"; if (li[3]) li[3].querySelector("i").className = "ws-dotk"; })();
     rng($("th"), { items: items, band: SAY, fmt: function (v) { return MM.num(v, 0); }, height: 300, xTick: function (it) { return String(it.y.year); },
       tip: function (it) { return MM.tipBox("Targets for the end of " + it.y.year, "Range " + MM.num(it.lo, 0) + " to " + MM.num(it.hi, 0), it.mids.length ? it.mids.map(function (m) { return m.kind + " " + MM.num(m.v, 0); }).join(", ") : "No middle stated", it.y.then ? "Index then: " + MM.num(it.y.then.v, 2) + " (" + MM.dayShort(it.y.then.d) + ")" : null, it.close ? it.close.lab + ": " + MM.num(it.close.v, 2) : "Year not over"); },
       aria: "Strategists' year-end S&P 500 target ranges and the year-end close, " + Hs[0].year + " to " + Hs[Hs.length - 1].year });
@@ -671,7 +689,7 @@
     });
     var up = V.filter(function (c) { return c.dir === "up"; }).length, dn = V.filter(function (c) { return c.dir === "down"; }).length;
     var R = K.filter(function (c) { return c.kind === "report"; }), ru = R.filter(function (c) { return c.dir === "up"; }).length, rd = R.filter(function (c) { return c.dir === "down"; }).length;
-    $("air-read").textContent = "Of " + V.length + " calls by named guests, " + up + " pointed up, " + dn + " down and " + (V.length - up - dn) + " mixed or neutral; " + V.filter(function (c) { return /2027/.test(c.tf); }).length + " named a 2027 time frame. After a hand check, " + A.set_aside.length + " titles the model had read as named calls were set aside because the title does not say which way stocks are going (see Method). The " + R.length + " reports of what the market did split " + ru + " up and " + rd + " down. The other " + MM.num(A.n - K.length, 0) + " clips were about other subjects or a single company.";
+    $("air-read").textContent = "Of " + V.length + " calls by named guests, " + up + " pointed up, " + dn + " down and " + (V.length - up - dn) + " mixed or neutral; " + V.filter(function (c) { return /2027/.test(c.tf); }).length + " named a 2027 time frame. After a second AI pass, " + A.set_aside.length + " titles the model had read as named calls were set aside because the title does not say which way stocks are going (see Method). The " + R.length + " reports of what the market did split " + ru + " up and " + rd + " down. The other " + MM.num(A.n - K.length, 0) + " clips were about other subjects or a single company.";
     var P = {}; V.forEach(function (c) { (P[c.who] = P[c.who] || { firm: c.firm, items: [] }).items.push(c); });
     var ul = $("who"); ul.textContent = "";
     Object.keys(P).sort(function (a, b) { return P[b].items.length - P[a].items.length || (a < b ? -1 : 1); }).forEach(function (n) {
@@ -725,8 +743,8 @@
     ai.appendChild(h("p", { text: "The clip titles were read by " + D.model + ", not by a word list. It was told to mark a title a market call only if it states which way U.S. stocks as a whole, or a large part of them, are going or went; to name a speaker only when the title or description names one; to give the direction, strength and exact words; and to make no judgment of whether a call is right." }));
     var k = D.onair.check, cb = $("check-body"); cb.textContent = "";
     var sa = h("ul", { cls: "ws-plain" }); D.onair.set_aside.forEach(function (x) { sa.appendChild(h("li", null, "“" + x[0] + "”: ", x[1] + ".")); });
-    ai.appendChild(h("p", { text: "A hand check then read every named call against that same rule. " + D.onair.set_aside.length + " titles the model had marked as named calls do not say which way U.S. stocks are going, so they were set aside as not market calls, and every count on this page leaves them out:" })); ai.appendChild(sa);
-    cb.appendChild(h("p", { text: k.n + " of the " + MM.num(D.onair.n, 0) + " titles were drawn at random (seed " + k.seed + ") and read a second time without looking at the first labels. The two readings agreed on whether a title was a market call for " + k.agree_call + " of " + k.n + " (" + MM.pct(100 * k.agree_call / k.n, 0) + "), and on call, direction and strength together for " + k.agree_full + " of " + k.n + " (" + MM.pct(100 * k.agree_full / k.n, 0) + "). This is the model checking itself, a weak test that shares its own blind spots; a human check has not been done yet." }));
+    ai.appendChild(h("p", { text: "A second AI pass (Claude again) then re-read every named call against that same rule. " + D.onair.set_aside.length + " titles the model had marked as named calls do not say which way U.S. stocks are going, so they were set aside as not market calls, and every count on this page leaves them out:" })); ai.appendChild(sa);
+    cb.appendChild(h("p", { text: k.n + " of the " + MM.num(D.onair.n, 0) + " titles were drawn at random (seed " + k.seed + ") and read a second time without looking at the first labels. The two readings agreed on whether a title was a market call for " + k.agree_call + " of " + k.n + " (" + MM.pct(100 * k.agree_call / k.n, 0) + "), and on call, direction and strength together for " + k.agree_full + " of " + k.n + " (" + MM.pct(100 * k.agree_full / k.n, 0) + "). This is the model checking itself, a weak test that shares its own blind spots. No person has checked these readings." }));
     cb.appendChild(h("p", { text: "The outlook fields and the risk and favored-area labels were entered from the documents' own words; every label in the grid carries its quote and link so it can be checked." }));
     var tu = $("m-terms"); tu.textContent = "";
     tu.appendChild(h("li", null, h("b", { text: "FINRA and ICI: " }), "their terms restrict republishing their figures, and permission was not asked, so margin debt and money fund assets are not shown."));
