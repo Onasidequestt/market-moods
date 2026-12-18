@@ -4,6 +4,19 @@
   var $ = MM.$, h = MM.h;
   var PLACE = [["exch", "Stock exchanges", "var(--c-rest)"], ["dark", "Dark pools", "var(--c-foreign)"], ["whole", "Firms that fill individuals’ orders", "var(--c-small)"], ["other", "Other dealers", "var(--c-pens)"]];
   var GROUP = [[1, "Hedge funds", "var(--c-hedge)"], [2, "Asset managers", "var(--c-funds)"], [3, "Dealers", "var(--c-pens)"], [4, "Small traders", "var(--c-small)"]];
+  /* Futures expiry weeks. Stock-index futures expire on the third Friday of March, June, September and December; a CFTC report
+     dated 0 to 4 days before that Friday is an expiry week. Measured on this file's three years (11 complete cases each): the
+     S&P 500 asset-manager number moved -2.5 to -7.0 points that week (typical week 0.8) and came back the next week 11 times of 11,
+     S&P 500 dealers +1.3 to +7.8 and back 11 of 11, Nasdaq-100 asset managers -1.4 to -8.9 and back 11 of 11. No other market or
+     group showed a pattern that clear, so only these markets are treated: their sentences, rows and history comparisons use the
+     latest week that is not an expiry week, and their charts and tables mark expiry weeks. */
+  var EXPIRY = { sp500: [2, 3], nasdaq: [2] };
+  function thirdFri(y, m) { var d = new Date(Date.UTC(y, m - 1, 15)); d.setUTCDate(15 + (5 - d.getUTCDay() + 7) % 7); return d; }
+  function isExp(s) { var y = +s.slice(0, 4), m = +s.slice(5, 7); if (m % 3) return false; var d = (thirdFri(y, m) - Date.UTC(y, m - 1, +s.slice(8, 10))) / 864e5; return d >= 0 && d <= 4; }
+  function hit(m, s) { return !!EXPIRY[m.id] && isExp(s); }
+  function ref(m) { var W = m.weeks; for (var i = W.length - 1; i >= 0; i--) if (!hit(m, W[i][0])) return W[i]; return W[W.length - 1]; }
+  function names(m) { return (EXPIRY[m.id] || []).map(function (g) { return GROUP[g - 1][1].toLowerCase() + "’"; }).join(" and "); }
+  function leftOut(m, s, who) { return "The week of " + MM.day(s) + " is left out: it is the week futures contracts expire, when " + who + " numbers swing for one week and then return."; }
   function side(v) { return v > 0 ? "net long by " + v.toFixed(1) + "%" : v < 0 ? "net short by " + Math.abs(v).toFixed(1) + "%" : "flat"; }
 
   function glance(D) {
@@ -15,9 +28,10 @@
     $("g-top").textContent = MM.pct(top.pct, 0);
     $("g-top-lab").textContent = top.n;
     $("g-top-say").textContent = "of its shares traded went through those firms, the most of any S&P 500 company that week. Across all of them: " + MM.pct(D.stocks.all, 1) + ".";
-    var sp = D.futures.markets[0].weeks, last = sp[sp.length - 1];
+    var m0 = D.futures.markets[0], sp = m0.weeks, raw = sp[sp.length - 1], last = ref(m0);
     $("g-fut").textContent = MM.signed(last[4], 1);
-    $("g-fut-say").textContent = "Small traders are " + side(last[4]) + " of all open S&P 500 futures contracts. Hedge funds are " + side(last[1]) + ".";
+    $("g-fut-say").textContent = "Small traders are " + side(last[4]) + " of all open S&P 500 futures contracts. Hedge funds are " + side(last[1]) + "." +
+      (last !== raw ? " Week of " + MM.day(last[0]) + ". " + leftOut(m0, raw[0], "some groups’") : "");
     var st = $("stamp"); st.textContent = "";
     [["Where trades happen, week of ", MM.day(L.week)], ["Stock by stock, week of ", MM.day(D.stocks.week)], ["Futures as of ", MM.day(D.futures.asOf)]].forEach(function (p) { st.appendChild(h("li", null, p[0], h("b", { text: p[1] }))); });
   }
@@ -82,14 +96,14 @@
   /* ---- Q3: futures, market by market ---- */
   function futures(D) {
     var M = D.futures.markets, box = $("mkts"), sel = 0, ext = 0;
-    M.forEach(function (m) { var L = m.weeks[m.weeks.length - 1]; for (var i = 1; i < 5; i++) ext = Math.max(ext, Math.abs(L[i])); });
+    M.forEach(function (m) { var L = ref(m); for (var i = 1; i < 5; i++) ext = Math.max(ext, Math.abs(L[i])); });
     ext = Math.ceil(ext / 10) * 10;
     var X = function (v) { return (50 + 50 * v / ext).toFixed(2) + "%"; };
     $("mkts-axis").textContent = ""; [-ext, -ext / 2, 0, ext / 2, ext].forEach(function (v) { $("mkts-axis").appendChild(h("span", { style: "left:" + X(v), text: v === 0 ? "0" : MM.signed(v, 0) })); });
     function drawRows() {
       box.textContent = ""; var grp = "";
       M.forEach(function (m, k) {
-        var L = m.weeks[m.weeks.length - 1], li = h("li");
+        var L = ref(m), li = h("li");
         if (m.group !== grp) { grp = m.group; box.appendChild(h("li", { cls: "wt-grp", text: grp })); }
         var b = h("button", { type: "button", cls: "wt-mkt", "aria-pressed": k === sel ? "true" : "false", "aria-label": m.name + ": hedge funds " + side(L[1]) + ", asset managers " + side(L[2]) + ", dealers " + side(L[3]) + ", small traders " + side(L[4]) });
         var tr = h("span", { cls: "wt-track" }); tr.appendChild(h("u", { style: "left:50%" }));
@@ -101,21 +115,36 @@
       });
     }
     function drawOne() {
-      var m = M[sel], W = m.weeks, x = W.map(function (w) { return w[0]; }), L = W[W.length - 1];
+      var m = M[sel], W = m.weeks, x = W.map(function (w) { return w[0]; }), raw = W[W.length - 1], L = ref(m), ex = !!EXPIRY[m.id];
+      var N = W.filter(function (w) { return !hit(m, w[0]); });
       $("one-h").textContent = m.name + " futures: net position of each group, week by week";
       MM.line($("one"), { x: x, series: GROUP.map(function (g) { return { name: g[1], color: g[2], v: W.map(function (w) { return w[g[0]]; }) }; }), zero: 0, pad: 0, mR: 180,
         fmt: function (v, axis) { return MM.signed(v, axis ? 0 : 1); }, xTick: function (lab, i) { return i > 0 && lab.slice(0, 4) !== x[i - 1].slice(0, 4) ? lab.slice(0, 4) : null; },
-        tipTitle: function (lab) { return "Week of " + MM.day(lab); }, aria: "Net position of each group of traders in " + m.name + " futures, weekly, about three years. The table below has recent weeks." });
-      function where(i) { var v = W.map(function (w) { return w[i]; }), below = v.filter(function (z) { return z < L[i]; }).length; return Math.round(100 * below / (v.length - 1)); }
+        tipTitle: function (lab) { return "Week of " + MM.day(lab) + (hit(m, lab) ? ", futures expiry week" : ""); }, aria: "Net position of each group of traders in " + m.name + " futures, weekly, about three years. The table below has recent weeks." });
+      var box1 = $("one"), draw0 = box1._mmDraw;
+      function mark() {   // open circles on expiry weeks, for the groups whose number swings in those weeks
+        if (!ex) return;
+        var svg = box1.querySelector("svg"), P = svg.querySelectorAll("path.ln");
+        EXPIRY[m.id].forEach(function (g) {
+          var pts = P[g - 1].getAttribute("d").slice(1).split("L").map(function (q) { return q.split(" ").map(Number); });
+          W.forEach(function (w, i) { if (hit(m, w[0])) svg.appendChild(MM.s("circle", { cx: pts[i][0], cy: pts[i][1], r: 4, "class": "wt-exp", style: "stroke:" + GROUP[g - 1][2] })); });
+        });
+      }
+      box1._mmDraw = function () { draw0(); mark(); }; mark();
+      var ky = $("one-key"); MM.key(ky, GROUP.map(function (g) { return [g[2], g[1], 1]; }));
+      if (ex) ky.appendChild(h("li", null, h("i", { cls: "wt-open" }), "Futures expiry week"));
+      function where(i) { var v = N.map(function (w) { return w[i]; }), below = v.filter(function (z) { return z < L[i]; }).length; return Math.round(100 * below / (v.length - 1)); }
       function rank(p) { return p >= 99 ? "further toward net long than in any other week" : p <= 1 ? "further toward net short than in any other week" : "higher than in " + p + "% of weeks"; }
       var hp = where(1), sp = where(4);
-      $("one-read").textContent = "In the week of " + MM.day(L[0]) + ", hedge funds were " + side(L[1]) + " of all open contracts, asset managers " + side(L[2]) + ", dealers " + side(L[3]) + " and small traders " + side(L[4]) + ". Set against their own last three years, hedge funds’ position is " + rank(hp) + ", and small traders’ is " + rank(sp) + ".";
+      $("one-read").textContent = (L !== raw ? leftOut(m, raw[0], "the " + names(m)) + " " : "") + "In the week of " + MM.day(L[0]) + ", hedge funds were " + side(L[1]) + " of all open contracts, asset managers " + side(L[2]) + ", dealers " + side(L[3]) + " and small traders " + side(L[4]) + ". Set against their own last three years" + (ex ? ", leaving out expiry weeks" : "") + ", hedge funds’ position is " + rank(hp) + ", and small traders’ is " + rank(sp) + ".";
       var tb = $("one-tbl"); tb.textContent = "";
-      W.slice(-12).reverse().forEach(function (w) { var tr = h("tr", null, h("td", { text: MM.day(w[0]) })); for (var i = 1; i < 5; i++) tr.appendChild(h("td", { cls: "n", text: MM.signed(w[i], 1) })); tb.appendChild(tr); });
+      W.slice(-12).reverse().forEach(function (w) { var tr = h("tr", null, h("td", { text: MM.day(w[0]) }, hit(m, w[0]) ? h("small", { cls: "wt-tag", text: "expiry week" }) : null)); for (var i = 1; i < 5; i++) tr.appendChild(h("td", { cls: "n", text: MM.signed(w[i], 1) })); tb.appendChild(tr); });
     }
     drawRows(); drawOne();
     MM.key($("mkts-key"), GROUP.map(function (g) { return [g[2], g[1]]; }));
-    $("mkts-cap").textContent = "Contracts held long minus contracts held short, as a share of all open contracts in that market. Right of the center line, the group holds more contracts that gain when the price rises than contracts that gain when it falls. Left of it, the reverse. This is how each group is placed, not what it expects. Week of " + MM.day(D.futures.asOf) + ". Point at a row for its numbers, and choose a market to see its history below.";
+    $("mkts-cap").textContent = "Contracts held long minus contracts held short, as a share of all open contracts in that market. Right of the center line, the group holds more contracts that gain when the price rises than contracts that gain when it falls. Left of it, the reverse. This is how each group is placed, not what it expects. Week of " + MM.day(D.futures.asOf) + "." +
+      (function (A) { return A.length ? " " + A.map(function (m) { return m.name; }).join(" and ") + (A.length > 1 ? " show" : " shows") + " the week of " + MM.day(ref(A[0])[0]) + ". " + leftOut(A[0], D.futures.asOf, "some groups’") : ""; })(M.filter(function (m) { return ref(m) !== m.weeks[m.weeks.length - 1]; })) +
+      " Point at a row for its numbers, and choose a market to see its history below.";
     /* where small traders are: full-size contract vs the micro */
     var mb = $("micro"); mb.textContent = "";
     M.filter(function (m) { return m.microSmallShare != null; }).forEach(function (m) {

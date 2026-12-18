@@ -98,6 +98,7 @@ ${siteHeader(false)}
     <div class="wt-ends" aria-hidden="true"><span>&lsaquo; Net short</span><span>Net long &rsaquo;</span></div>
     <ul class="wt-mkts" id="mkts"></ul></div>
   <div class="card sm-panel"><h3 id="one-h"></h3><p class="cap">Weekly, about three years. Above zero is net long, below zero net short.</p>
+    <ul class="sm-key" id="one-key"></ul>
     <div class="sm-chart" id="one"></div>
     <p class="cap" id="one-read" style="margin-top:14px"></p>
     <p class="cap" style="margin-top:8px">Read the groups with care. Hedge funds and dealers often hold futures as one half of a two-sided trade, so a net short does not mean they expect a fall. Asset managers are mostly pension and mutual funds that buy futures to stay invested. Small traders are accounts too small to be reported one by one, the closest public stand-in for individuals.</p>
@@ -119,7 +120,8 @@ ${siteHeader(false)}
     <div class="card note"><h3>How the numbers are made</h3><ul>
       <li>Where trades take place: each exchange&rsquo;s and reporting facility&rsquo;s dollar volume from Cboe gives the total and the off-exchange part. FINRA&rsquo;s weekly files split the off-exchange part into dark pools and dealers, firm by firm. The two sources agree on the off-exchange total to within a few percent; weeks where they do not are left out.</li>
       <li>Stock by stock: shares through the five firms from FINRA, divided by all shares traded that week from Yahoo Finance. Companies with more than one share class are counted class by class.</li>
-      <li>Futures: long contracts minus short contracts for each group, divided by all open contracts. Hedge funds are the group the CFTC calls leveraged funds; small traders are its non-reportable positions.</li></ul></div>
+      <li>Futures: long contracts minus short contracts for each group, divided by all open contracts. Hedge funds are the group the CFTC calls leveraged funds; small traders are its non-reportable positions.</li>
+      <li>Expiry weeks: stock-index futures expire on the third Friday of March, June, September and December. In the report for that week, the asset managers&rsquo; number in S&amp;P 500 and Nasdaq-100 futures, and the dealers&rsquo; number in S&amp;P 500 futures, jump for one week and return the next, as positions move from the expiring contract to the next one. We checked every market and group on this page; no other showed a pattern that regular. For those two markets, expiry weeks are marked with open circles and in the tables, the sentences use the latest other week, and comparisons with a group&rsquo;s own history leave expiry weeks out.</li></ul></div>
     <div class="card note"><h3>Sources</h3><ul>
       <li><a href="https://www.finra.org/filing-reporting/otc-transparency" target="_blank" rel="noopener">FINRA, OTC Transparency data</a>, weekly trading by dark pool and by dealer.</li>
       <li><a href="https://www.cboe.com/us/equities/market_statistics/historical_market_volume/" target="_blank" rel="noopener">Cboe, U.S. equities historical market volume</a>.</li>
