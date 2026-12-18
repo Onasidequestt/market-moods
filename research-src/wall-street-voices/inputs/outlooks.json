@@ -1,0 +1,1470 @@
+{
+ "part": "outlooks",
+ "as_of": "2026-12-18",
+ "title": "What the big banks and asset managers wrote in their 2027 outlooks",
+ "records": [
+  {
+   "firm": "Goldman Sachs",
+   "unit": "Goldman Sachs Research (US equity strategy)",
+   "title": "US Stocks Are Predicted to Extend Their Historic Rally as Gains Moderate",
+   "published": "2026-11-19",
+   "authors": [
+    "Ben Snider"
+   ],
+   "link": "https://www.goldmansachs.com/insights/articles/us-stocks-predicted-to-extend-historic-rally-as-gains-moderate",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "While US stocks are forecast to climb higher in 2027, Goldman Sachs Research expects US stock returns to moderate as earnings growth slows."
+   },
+   "sp500_target_end_2027": {
+    "value": 8700,
+    "quote": "the 8,700 projections maintained by Barclays Plc, Goldman Sachs Group (GS) and Morgan Stanley (MS)",
+    "as_reported_by": "Yahoo Finance (Stocktwits, citing Bloomberg)",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sets-wall-street-lowest-191329871.html",
+    "note": "Goldman's own article gives an 18% total return, not an index level."
+   },
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": {
+    "value": 11,
+    "quote": "Earnings are expected to grow by a robust 11% in 2027"
+   },
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": null,
+   "inflation": null,
+   "favors": [
+    "buybacks / cash return",
+    "quality",
+    "large technology",
+    "health care",
+    "defensive stocks"
+   ],
+   "cautious_on": [],
+   "favor_quote": "Key equity themes for next year include “buyback aristocrats,” companies with secular growth prospects, and stocks with quality attributes",
+   "risks": [
+    "AI spending slows",
+    "high valuations",
+    "market concentration",
+    "Fed tightening"
+   ],
+   "risk_quote": "“The biggest downside risk to equities in 2027 is a deterioration in the earnings outlook for 2028,” Snider writes.",
+   "theme_quote": "Our strategists expect earnings, rather than valuations, to continue to drive US equity performance in 2027.",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "Goldman Sachs",
+   "unit": "Goldman Sachs Asset Management",
+   "title": "Up and Over: Investment Outlook 2027",
+   "published": "2026-11-26",
+   "authors": [],
+   "link": "https://am.gs.com/cms-assets/gsam-app/documents/insights/en/evergreen/am-2027-outlook.pdf",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "We are constructive, but demanding with every dollar we deploy.",
+    "note": "General stance on risk; no U.S.-stock direction stated."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": {
+    "value": 2.4,
+    "quote": "United States Resilient: 2.4%"
+   },
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": null,
+    "end_2027_rate": null,
+    "quote": "Modest, risk-management tightening"
+   },
+   "ten_year_yield_2027": {
+    "value": 4.6,
+    "quote": "Goldman Sachs Research forecasts the 10-year Treasury yield to be somewhat range- bound in the near term, then ease to 4.6% by the end of 2027 once it is clear Fed hikes are over."
+   },
+   "inflation": {
+    "quote": "In our view, US core inflation should moderate by the end of 2027 as tariff and energy effects fade, though not to pre- pandemic lows."
+   },
+   "favors": [
+    "short-term bonds",
+    "private credit",
+    "corporate credit",
+    "hedge funds",
+    "emerging markets"
+   ],
+   "cautious_on": [],
+   "favor_quote": "For potential durable income, we favor public and private credit, including asset-backed finance secured by hard collateral.",
+   "risks": [
+    "AI spending slows",
+    "inflation returns",
+    "government debt",
+    "geopolitics"
+   ],
+   "risk_quote": "An AI disappointment, an energy-driven rise in inflation, and a fiscal shock each call for a different safeguard",
+   "theme_quote": "The question is not whether to take risk, but where it is rewarded enough.",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. PDF labeled a financial promotion."
+  },
+  {
+   "firm": "JPMorgan",
+   "unit": "J.P. Morgan Global Research",
+   "title": "2027 Global Market Outlook: Economy, Equities, Rates & FX",
+   "published": null,
+   "authors": [
+    "Dubravko Lakos-Bujas",
+    "Bruce Kasman",
+    "Michael Feroli",
+    "Jay Barry"
+   ],
+   "link": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "the global outlook remains constructive for risk assets in 2027"
+   },
+   "sp500_target_end_2027": {
+    "value": 7700,
+    "document_value": 8200,
+    "quote_document": "J.P. Morgan Global Research has set a 2027 price target of 8,200 for the S&P 500",
+    "quote": "JPMorgan strategists lowered their year-end 2027 S&P 500 target from 8,200 to 7,700",
+    "as_reported_by": "Yahoo Finance (Stocktwits, citing Bloomberg), Dec 15 2026",
+    "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sets-wall-street-lowest-191329871.html"
+   },
+   "sp500_eps_2027": {
+    "value": 415,
+    "quote": "The bank reduced its 2027 S&P 500 earnings-per-share forecast from $430 to $415.",
+    "as_reported_by": "Yahoo Finance (Stocktwits, citing Bloomberg)"
+   },
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": {
+    "value": 2.0,
+    "quote": "with GDP growth estimated at around 2.0% for the year — compared with IMF projections showing 2.3% GDP growth in 2026",
+    "note": "Sentence refers to the U.S. economy; the page's text was partly cut in extraction."
+   },
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": 2,
+    "end_2027_rate": "4.50-4.75",
+    "quote": "we expect three Federal Reserve (Fed) rate hikes in December, January and March, taking the funds rate to 4.5%–4.75%"
+   },
+   "ten_year_yield_2027": {
+    "value": 4.95,
+    "quote": "The team forecasts 10-year yields to peak around 5.10% in the first quarter of 2027 before retracing to 4.95% by year-end"
+   },
+   "inflation": {
+    "quote": "Despite this, core PCE inflation should remain at around 2.5% ar."
+   },
+   "favors": [
+    "AI infrastructure",
+    "quality",
+    "health care"
+   ],
+   "cautious_on": [
+    "consumer (lower-income)"
+   ],
+   "favor_quote": "we see the most attractive short- to medium-term risk-reward profile in AI upstream names",
+   "risks": [
+    "Fed tightening",
+    "inflation returns",
+    "geopolitics"
+   ],
+   "risk_quote": "The biggest risk is policy overshoot, with collateral damage via tighter credit transmission, wider risk premia and broadly weaker capital markets.",
+   "theme_quote": "Our baseline remains constructive for risk assets, but also entails fatter tails given tightening monetary policy",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "JPMorgan",
+   "unit": "J.P. Morgan Asset Management",
+   "title": "2027 Year-Ahead Investment Outlook: Finding Balance in a Moderating Economic Environment",
+   "published": null,
+   "authors": [
+    "David Kelly",
+    "Gabriela Santos",
+    "Meera Pandit",
+    "Jack Manley",
+    "Jordan Jackson",
+    "Stephanie Aliaga",
+    "Aaron Mulvihill"
+   ],
+   "link": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/investment-outlook/",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "Overall, less demanding valuations and a strong earnings backdrop leave us constructive on equities in 2027."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": {
+    "value": 16,
+    "quote": "consensus expects earnings growth of 16% in 2027",
+    "note": "This is consensus, not J.P. Morgan AM's own forecast; excluded from tally."
+   },
+   "us_gdp_2027_pct": {
+    "value": 1.6,
+    "quote": "we expect real GDP to climb by 1.6% over the next four quarters"
+   },
+   "recession_odds": {
+    "value": null,
+    "quote": "A substantial decline also seems unlikely outside a recession or severe market correction, neither of which is our base case."
+   },
+   "fed": {
+    "hikes_in_2027": 0,
+    "end_2027_rate": null,
+    "quote": "We expect a rate hike in December 2026, with upside risk of another hike in March 2027 if inflation proves more persistent. Thereafter, we expect the Fed to pause"
+   },
+   "ten_year_yield_2027": {
+    "value": 5.0,
+    "range": [
+     4.75,
+     5.25
+    ],
+    "quote": "We expect the U.S. 10-year Treasury yield to spend much of 2027 in a 4.75% to 5.25% range."
+   },
+   "inflation": {
+    "quote": "we expect headline consumption deflator inflation to drift down from 3.7% year-over-year in the fourth quarter of 2026 to 2.3% by the fourth quarter of 2027"
+   },
+   "favors": [
+    "international stocks",
+    "value stocks",
+    "bonds",
+    "alternatives",
+    "health care",
+    "financials",
+    "industrials"
+   ],
+   "cautious_on": [
+    "large technology"
+   ],
+   "favor_quote": "argues for a bigger role in 2027 for select value sectors whose earnings are less dependent on the AI theme",
+   "risks": [
+    "AI spending slows",
+    "government debt",
+    "market concentration",
+    "inflation returns"
+   ],
+   "risk_quote": "investors should recognize that the strong gains in U.S. equity markets over the past four years may have left them overexposed to U.S. stocks in general and mega-cap tech stocks in particular",
+   "theme_quote": "If 2026 was the year of boom and doom, 2027, at least from an economic perspective, should be a year of moderation.",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "JPMorgan",
+   "unit": "J.P. Morgan Wealth Management (Chase)",
+   "title": "Stock market forecast 2027: Why the S&P 500 could rise about 25% by year-end",
+   "published": "2026-12-17",
+   "authors": [
+    "Sergei Klebnikov (editorial)",
+    "Phil Camporeale (quoted)"
+   ],
+   "link": "https://www.chase.com/personal/investments/learning-and-insights/article/stock-market-forecast-2027-sp-500-25-percent-gain",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "strong",
+    "quote": "J.P. Morgan Wealth Management strategists expect the S&P 500 to reach 8,600 by the end of 2027, implying a gain of around 25%"
+   },
+   "sp500_target_end_2027": {
+    "value": 8600,
+    "quote": "our year-end target for 2027 of 8,600 on the S&P 500 remains intact"
+   },
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": {
+    "value": 30,
+    "quote": "They put the odds of a U.S. recession at 30%, tied mainly to the risk that AI investment stalls."
+   },
+   "fed": {
+    "hikes_in_2027": 1,
+    "end_2027_rate": null,
+    "quote": "allowing the Fed to end its rate-hiking cycle with one more increase in early 2027, even as Fed officials project two"
+   },
+   "ten_year_yield_2027": null,
+   "inflation": {
+    "quote": "our strategists expect core inflation to ease to 2.3%–2.5%"
+   },
+   "favors": [
+    "large companies",
+    "large technology",
+    "bonds"
+   ],
+   "cautious_on": [
+    "AI infrastructure"
+   ],
+   "favor_quote": "our strategists favor large-cap companies, including high-quality hyperscalers (the biggest cloud computing providers), over AI infrastructure companies such as semiconductor makers",
+   "risks": [
+    "AI spending slows",
+    "geopolitics",
+    "inflation returns",
+    "market concentration"
+   ],
+   "risk_quote": "The biggest risk to our strategists' outlook is a sharp pullback in AI spending.",
+   "theme_quote": "This is driven by current valuations that are likely pricing in overly pessimistic outcomes and our view that earnings growth remains durable and diversified.",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "JPMorgan",
+   "unit": "J.P. Morgan Private Bank / Wealth Management",
+   "title": "Outlook 2027: The Price of Progress",
+   "published": null,
+   "authors": [],
+   "link": "https://www.jpmorgan.com/content/dam/jpmorgan/documents/wealth-management/outlook-2027.pdf",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "Froth could build, but the greater risk would be failing to participate in a transformative technology.",
+    "note": "No explicit U.S. index call found in the extracted text."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": null,
+   "inflation": {
+    "quote": "Thus, we believe that inflation will begin to moderate."
+   },
+   "favors": [
+    "corporate credit",
+    "preferred stock",
+    "European stocks",
+    "Asian technology markets (Korea/Taiwan)"
+   ],
+   "cautious_on": [
+    "European government bonds"
+   ],
+   "favor_quote": "We remain constructive on South Korea and Taiwan equities and selectively positive on Japan.",
+   "risks": [
+    "inflation returns",
+    "Fed tightening",
+    "government debt",
+    "geopolitics"
+   ],
+   "risk_quote": "If we are wrong, the cycle could end with a hiking campaign that breaks economic demand and pressures risk assets.",
+   "theme_quote": "The rising cost of capital in a world of AI, fragmentation and inflation",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "Morgan Stanley",
+   "unit": "Morgan Stanley Research (U.S. equity strategy; podcast summary of published outlook)",
+   "title": "2027 Equities Outlook: Why the Correction Isn't the End of the Bull Market",
+   "published": null,
+   "authors": [
+    "Mike Wilson",
+    "Seth Carpenter (economics episode)"
+   ],
+   "link": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/2027-stock-market-outlook-sp-500-equities-mike-wilson",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "strong",
+    "quote": "The correction is not breaking the bull market. It's resetting the launch pad for the next leg higher."
+   },
+   "sp500_target_end_2027": {
+    "value": 8700,
+    "quote": "We're raising our twelve-month S&P 500 target to 8700.",
+    "note": "Stated as a twelve-month target, not explicitly end-2027."
+   },
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": {
+    "value": 14,
+    "quote": "That earnings number is based on growth of 14% in 2027 and 9% in 2028.",
+    "note": "Target rests on 19x 2028 EPS of $458; no 2027 EPS level stated."
+   },
+   "us_gdp_2027_pct": {
+    "value": 2.625,
+    "range": [
+     2.5,
+     2.75
+    ],
+    "quote": "we're looking for growth, call it two and a half to two and three quarters percent this year and about the same next year",
+    "note": "Spoken by Seth Carpenter in the linked 2027 global outlook episode shown on the same page; midpoint used."
+   },
+   "recession_odds": {
+    "value": null,
+    "quote": "And for us, that means a slowdown. Probably not a recession.",
+    "note": "Said about a downside AI-spending scenario."
+   },
+   "fed": {
+    "hikes_in_2027": 1,
+    "end_2027_rate": null,
+    "quote": "We think we've got two more hikes from here, December and March, and then that's it."
+   },
+   "ten_year_yield_2027": null,
+   "inflation": {
+    "quote": "if our forecast is right, Q1 will be the peak of inflation"
+   },
+   "favors": [
+    "quality",
+    "industrials",
+    "financials",
+    "consumer discretionary",
+    "equal-weight index"
+   ],
+   "cautious_on": [
+    "small companies"
+   ],
+   "favor_quote": "industrials is our top sector pick",
+   "risks": [
+    "Fed tightening"
+   ],
+   "risk_quote": "The main risk is policy. A Fed that is more hawkish than we expect ... could renew tightening in financial conditions and pressure multiples.",
+   "theme_quote": "In 2027, I still want to favor quality stocks, but with more cyclicality, more AI adoption, and more earning stability.",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. Podcast transcript page."
+  },
+  {
+   "firm": "Bank of America",
+   "unit": "BofA Global Research (press release)",
+   "title": "BofA Global Research Sees Steady Global Economic Growth in 2027, Boosted by Continued Strong AI Capex",
+   "published": "2026-12-01",
+   "authors": [
+    "Candace Browning",
+    "Savita Subramanian",
+    "Claudio Irigoyen",
+    "Mark Cabana",
+    "Michael Hartnett"
+   ],
+   "link": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/12/bofa-global-research-sees-steady-global-economic-growth-in-2027-",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "Michael Hartnett, Chief Investment Strategist, expects a soft landing and positive returns for stocks and credit in 2027."
+   },
+   "sp500_target_end_2027": {
+    "value": 7800,
+    "quote": "calls for a year-end S&P 500 7800"
+   },
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": {
+    "value": 14,
+    "quote": "We expect S&P 500 earnings to rise 14% in 2027"
+   },
+   "us_gdp_2027_pct": {
+    "value": 2.3,
+    "quote": "resulting in a GDP forecast of 2.3%"
+   },
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": 2,
+    "end_2027_rate": "4.50-4.75",
+    "quote": "The U.S. Economics team calls for the Fed to hike three more times (December, January, and March), for a terminal rate of 4.5-4.75%."
+   },
+   "ten_year_yield_2027": {
+    "value": 4.75,
+    "quote": "Mark Cabana ... expects the 10-year yield to end 2027 at 4.75%."
+   },
+   "inflation": {
+    "quote": "global inflation is expected to ease only modestly"
+   },
+   "favors": [
+    "corporate credit",
+    "AI-related debt",
+    "industrial metals",
+    "grains",
+    "emerging markets"
+   ],
+   "cautious_on": [
+    "European stocks",
+    "oil"
+   ],
+   "favor_quote": "after a year of being a clear value trap, the team thinks AI debt is now the value proposition for 2027",
+   "risks": [
+    "AI spending slows",
+    "Fed tightening",
+    "inflation returns"
+   ],
+   "risk_quote": "Though an AI-led pullback remains a risk, neither our economists nor strategists have built a substantial AI slowdown into their base cases.",
+   "theme_quote": "Once rate hikes come to an end, we could see a 'Goldilocks' backdrop for many risk assets.",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. Corporate press release."
+  },
+  {
+   "firm": "Wells Fargo",
+   "unit": "Wells Fargo Investment Institute",
+   "title": "2027 Outlook: A market that makes you earn it",
+   "published": "2026-12",
+   "authors": [
+    "Darrell L. Cronk"
+   ],
+   "link": "https://www.wellsfargomedia.com/im/ps/research/wfii/wfii_reports/investment_strategy/outlook_report.pdf",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "S&P 500 Index 7,345 [latest] 8,200–8,400 [year-end 2027]"
+   },
+   "sp500_target_end_2027": {
+    "value": 8300,
+    "range": [
+     8200,
+     8400
+    ],
+    "quote": "S&P 500 Index 7,345 8,200–8,400"
+   },
+   "sp500_eps_2027": {
+    "value": 400,
+    "quote": "S&P 500 EPS $356 $400"
+   },
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": {
+    "value": 2.2,
+    "quote": "U.S. GDP growth 2.3 (Q3) 2.2"
+   },
+   "recession_odds": {
+    "value": null,
+    "quote": "Although we do not anticipate a recession, these headwinds likely will make it harder for the global economy to progress"
+   },
+   "fed": {
+    "hikes_in_2027": 3,
+    "end_2027_rate": "4.75-5.00",
+    "quote": "Our current outlook calls for three more rate hikes in 2027."
+   },
+   "ten_year_yield_2027": {
+    "value": 5.25,
+    "range": [
+     5.0,
+     5.5
+    ],
+    "quote": "10-year U.S. Treasury yield (%) 4.95 5.00–5.50"
+   },
+   "inflation": {
+    "value_cpi_dec_2027": 3.0,
+    "quote": "bringing topline CPI inflation close to our 3.0% year-end 2027 target"
+   },
+   "favors": [
+    "large companies",
+    "communication services",
+    "industrials",
+    "semiconductors",
+    "corporate credit",
+    "municipal bonds",
+    "gold",
+    "commodities"
+   ],
+   "cautious_on": [
+    "small companies",
+    "consumer discretionary",
+    "consumer staples",
+    "real estate"
+   ],
+   "favor_quote": "At the sector level of the S&P 500 Index, we favor the Communication Services and Industrials sectors.",
+   "risks": [
+    "inflation returns",
+    "Fed tightening",
+    "government debt",
+    "market concentration",
+    "AI spending slows"
+   ],
+   "risk_quote": "Higher energy prices, tighter monetary conditions, rising mortgage rates, fading fiscal support, and growing sovereign debt",
+   "theme_quote": "its fifth year will likely bring a heavier burden of proof",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "BlackRock",
+   "unit": "BlackRock Investment Institute",
+   "title": "2027 Global Investment Outlook",
+   "published": "2026-12-01",
+   "authors": [
+    "Jean Boivin"
+   ],
+   "link": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "We go overweight U.S. equities on broadening AI adoption."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": {
+    "value": 2.0,
+    "quote": "We expect U.S. growth to cool to around 2%"
+   },
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": null,
+    "end_2027_rate": null,
+    "quote": "Further Fed tightening could add modestly to that drag."
+   },
+   "ten_year_yield_2027": {
+    "value": null,
+    "quote": "with 10-year Treasury yields likely to stay above 5%",
+    "note": "Above 5%, no point forecast; not in numeric tally."
+   },
+   "inflation": {
+    "quote": "We see inflation settling above pre-pandemic levels"
+   },
+   "favors": [
+    "short-term bonds",
+    "emerging markets",
+    "financials",
+    "industrials",
+    "health care",
+    "infrastructure",
+    "private credit",
+    "inflation-linked bonds"
+   ],
+   "cautious_on": [
+    "long-term corporate credit",
+    "European government bonds",
+    "Japanese government bonds"
+   ],
+   "favor_quote": "We favor short-term U.S. Treasuries and see selective opportunities in high-quality public credit, local currency emerging market debt and private credit.",
+   "risks": [
+    "AI spending slows",
+    "inflation returns"
+   ],
+   "risk_quote": "AI is the key uncertainty for growth and inflation",
+   "theme_quote": "We look beyond infrastructure spending to companies that can translate AI into higher revenues, productivity and earnings.",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "Vanguard",
+   "unit": "Vanguard (Investment Strategy Group)",
+   "title": "2027 outlook: AI nearing a critical phase",
+   "published": "2026-12-15",
+   "authors": [],
+   "link": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/2027-outlook-ai-nearing-critical-phase.html",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "mixed",
+    "strength": "ordinary",
+    "quote": "setting up a potentially unusual combination for investors: a strong near-term outlook alongside rising market risk"
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": {
+    "value": 3.0,
+    "quote": "AI investment drives Vanguard’s above-consensus forecast of around 3% U.S. growth in 2027"
+   },
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": 0,
+    "end_2027_rate": "4.4 (rounded midpoint)",
+    "quote": "We expect the Fed to pause after that, keeping rates around the 4.25%–4.5% level for some time"
+   },
+   "ten_year_yield_2027": null,
+   "inflation": {
+    "quote": "core inflation recedes toward 2.5%"
+   },
+   "favors": [
+    "value stocks",
+    "international stocks",
+    "bonds"
+   ],
+   "cautious_on": [
+    "AI infrastructure"
+   ],
+   "favor_quote": "directing new money toward reasonably valued stocks beyond it, in the U.S. and abroad, as well as high-quality government bonds",
+   "risks": [
+    "inflation returns",
+    "AI spending slows",
+    "high valuations"
+   ],
+   "risk_quote": "Inflation is the key 2027 risk, challenging consumers and the Fed.",
+   "theme_quote": "In essence, stay invested but broaden out.",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. Summary page plus full PDF isg_vemo_2027.pdf read."
+  },
+  {
+   "firm": "LPL Financial",
+   "unit": "LPL Research",
+   "title": "Outlook 2027: The Long and Winding Road (Investor Report)",
+   "published": "2026-12-09",
+   "authors": [
+    "Marc Zabicki"
+   ],
+   "link": "https://deliveryapi.lpl.com/adobe/assets/urn:aaid:aem:1d5afbfc-d958-421a-8810-e5ea3b1e3f6d/renditions/original/as/outlook-2027-investor-report.pdf",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "LPL Research expects stocks to continue higher in 2027"
+   },
+   "sp500_target_end_2027": {
+    "value": 8200,
+    "range": [
+     8150,
+     8250
+    ],
+    "quote": "LPL Research’s year-end fair value target range for the S&P 500 is 8,150–8,250."
+   },
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": {
+    "value": 8,
+    "quote": "Approximately 8% S&P 500 earnings growth in 2027"
+   },
+   "us_gdp_2027_pct": {
+    "value": 2.2,
+    "quote": "LPL Research expects real U.S. gross domestic product (GDP) growth of 2.2% in 2027."
+   },
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": {
+    "value": 5.0,
+    "range": [
+     4.75,
+     5.25
+    ],
+    "quote": "10-year Treasury yield primarily between 4.75% and 5.25%"
+   },
+   "inflation": {
+    "quote": "helping core annual inflation decline to approximately 2.3% by the end of 2027"
+   },
+   "favors": [
+    "large companies",
+    "value stocks",
+    "short-term bonds",
+    "alternatives",
+    "gold",
+    "U.S. dollar"
+   ],
+   "cautious_on": [],
+   "favor_quote": "We favor equities over fixed income, with an emphasis on large cap stocks",
+   "risks": [
+    "AI spending slows",
+    "geopolitics",
+    "inflation returns",
+    "power grid limits"
+   ],
+   "risk_quote": "A key risk is weaker-than-expected AI spending, which could cut growth by 0.2–0.4% and create negative wealth effects.",
+   "theme_quote": "LPL Research sees a solid foundation for 2027, with some turns along the way.",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. Date from search listing of the outlook page."
+  },
+  {
+   "firm": "Invesco",
+   "unit": "Invesco Strategy & Insights",
+   "title": "2027 investment outlook: Beyond concentration",
+   "published": "2026-12-03",
+   "authors": [
+    "Brian Levitt"
+   ],
+   "link": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "We would expect non AI names to potentially outperform if macro pressures fade",
+    "note": "Page gives no index direction."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": null,
+    "end_2027_rate": null,
+    "quote": "take the Federal Reserve (Fed) off its tightening path"
+   },
+   "ten_year_yield_2027": null,
+   "inflation": null,
+   "favors": [
+    "mid-size companies",
+    "value stocks",
+    "international stocks",
+    "emerging markets",
+    "Japan",
+    "Europe",
+    "private credit"
+   ],
+   "cautious_on": [
+    "large technology"
+   ],
+   "favor_quote": "In the US, we see opportunities further down the capitalization spectrum, particularly among mid-cap companies",
+   "risks": [
+    "inflation returns",
+    "market concentration"
+   ],
+   "risk_quote": "today’s combination of elevated oil prices, slower growth, and tighter monetary policy may be less conducive to broadening",
+   "theme_quote": "The surprise in 2027 may be that oil and rates stabilize and central banks step back from tightening",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "Nuveen",
+   "unit": "Nuveen Global Investment Committee",
+   "title": "2027 outlook: Our best investment ideas",
+   "published": "2026-12-08",
+   "authors": [
+    "Willis Tsai",
+    "Anders Persson",
+    "Chad Phillips",
+    "Jessica Bailey"
+   ],
+   "link": "https://www.nuveen.com/en-us/insights/investment-outlook/outlook-best-investment-ideas",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "We remain constructive on global equities, but the bar has risen. ... we remain overweight U.S. stocks."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": 1,
+    "end_2027_rate": null,
+    "quote": "We expect the Fed to possibly enact one more hike early next year"
+   },
+   "ten_year_yield_2027": {
+    "value": null,
+    "quote": "the 10-year Treasury yield to stay elevated"
+   },
+   "inflation": null,
+   "favors": [
+    "dividend growers",
+    "financials",
+    "industrials",
+    "infrastructure",
+    "European banks",
+    "senior loans",
+    "municipal bonds",
+    "private credit"
+   ],
+   "cautious_on": [
+    "small companies",
+    "emerging markets",
+    "investment-grade corporate bonds",
+    "U.S. apartments"
+   ],
+   "favor_quote": "We favor companies that can turn heavy AI investment into lasting economic value.",
+   "risks": [
+    "high valuations",
+    "market concentration",
+    "Fed tightening"
+   ],
+   "risk_quote": "Index concentration and full valuations in some areas make flexibility and bottom-up differentiation essential.",
+   "theme_quote": "We remain constructive on global equities, but the bar has risen.",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. Some Nuveen content is advisor-gated; this page was public."
+  },
+  {
+   "firm": "T. Rowe Price",
+   "unit": "T. Rowe Price",
+   "title": "2027 Global Market Outlook: The great scramble for capital",
+   "published": "2026-11",
+   "authors": [],
+   "link": "https://www.troweprice.com/en/us/insights/global-market-outlook",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": null,
+    "note": "Landing page gives no stock-market direction; full PDF not read."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": null,
+   "inflation": null,
+   "favors": [
+    "industrials",
+    "energy",
+    "materials",
+    "bonds",
+    "private credit"
+   ],
+   "cautious_on": [],
+   "favor_quote": "businesses across industrials, energy, materials, and other sectors could benefit from stronger pricing power and returns on capital",
+   "risks": [
+    "government debt",
+    "AI-related debt"
+   ],
+   "risk_quote": "Large government deficits and surging AI-related debt issuance are increasing demand for capital just as central banks retreat from bond markets.",
+   "theme_quote": "Governments, technology companies, and physical infrastructure providers are competing for funding.",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "Barclays",
+   "unit": "Barclays (equity strategy)",
+   "title": null,
+   "published": null,
+   "authors": [],
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sets-wall-street-lowest-191329871.html",
+   "source_type": "as_reported",
+   "us_stocks": null,
+   "sp500_target_end_2027": {
+    "value": 8700,
+    "quote": "the 8,700 projections maintained by Barclays Plc, Goldman Sachs Group (GS) and Morgan Stanley (MS)",
+    "as_reported_by": "Yahoo Finance (Stocktwits, citing Bloomberg)"
+   },
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": null,
+   "inflation": null,
+   "favors": [],
+   "cautious_on": [],
+   "favor_quote": null,
+   "risks": [],
+   "risk_quote": null,
+   "theme_quote": null,
+   "terms": "Yahoo Finance article; public, personal use. Barclays' own outlook not searched/opened."
+  },
+  {
+   "firm": "Jefferies",
+   "unit": "Jefferies (equity strategy)",
+   "title": null,
+   "published": null,
+   "authors": [],
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sets-wall-street-lowest-191329871.html",
+   "source_type": "as_reported",
+   "us_stocks": null,
+   "sp500_target_end_2027": {
+    "value": 8200,
+    "quote": "Jefferies lowered its 2027 target on Monday from 9,000 to 8,200, pointing to rising risks that call for greater caution.",
+    "as_reported_by": "Yahoo Finance (Stocktwits, citing Bloomberg)"
+   },
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": null,
+   "inflation": null,
+   "favors": [],
+   "cautious_on": [],
+   "favor_quote": null,
+   "risks": [],
+   "risk_quote": null,
+   "theme_quote": null,
+   "terms": "Yahoo Finance article; public, personal use. Jefferies' own note not opened."
+  }
+ ],
+ "tally": {
+  "firms_counted": 15,
+  "note": "Counts use primary records only (15 firm/unit documents across 10 firms); targets also include as-reported numbers. Units of the same firm are counted separately.",
+  "us_stocks_direction": {
+   "up": 10,
+   "not stated": 4,
+   "mixed": 1
+  },
+  "us_stocks_strength": {
+   "ordinary": 9,
+   "strong": 2
+  },
+  "sp500_target_end_2027": {
+   "count": 9,
+   "median": 8300,
+   "low": 7700,
+   "high": 8700,
+   "values": [
+    {
+     "source": "Goldman Sachs / Goldman Sachs Research (US equity strategy)",
+     "value": 8700
+    },
+    {
+     "source": "JPMorgan / J.P. Morgan Global Research",
+     "value": 7700
+    },
+    {
+     "source": "JPMorgan / J.P. Morgan Wealth Management (Chase)",
+     "value": 8600
+    },
+    {
+     "source": "Morgan Stanley / Morgan Stanley Research (U.S. equity strategy; podcast summary of published outlook)",
+     "value": 8700
+    },
+    {
+     "source": "Bank of America / BofA Global Research (press release)",
+     "value": 7800
+    },
+    {
+     "source": "Wells Fargo / Wells Fargo Investment Institute",
+     "value": 8300
+    },
+    {
+     "source": "LPL Financial / LPL Research",
+     "value": 8200
+    },
+    {
+     "source": "Barclays / Barclays (equity strategy)",
+     "value": 8700
+    },
+    {
+     "source": "Jefferies / Jefferies (equity strategy)",
+     "value": 8200
+    }
+   ],
+   "note": "Range targets use midpoints (Wells Fargo 8,200-8,400; LPL 8,150-8,250). Morgan Stanley's 8,700 is a twelve-month target. JPMorgan 7,700 is the Dec 15 revision as reported (its outlook page says 8,200). Goldman, Barclays and Jefferies values are as reported by Yahoo Finance."
+  },
+  "sp500_eps_2027_dollars": {
+   "count": 2,
+   "median": 407.5,
+   "low": 400,
+   "high": 415,
+   "values": [
+    {
+     "source": "JPMorgan / J.P. Morgan Global Research",
+     "value": 415
+    },
+    {
+     "source": "Wells Fargo / Wells Fargo Investment Institute",
+     "value": 400
+    }
+   ]
+  },
+  "sp500_eps_growth_2027_pct": {
+   "count": 4,
+   "median": 12.5,
+   "low": 8,
+   "high": 14,
+   "values": [
+    {
+     "source": "Goldman Sachs / Goldman Sachs Research (US equity strategy)",
+     "value": 11
+    },
+    {
+     "source": "Morgan Stanley / Morgan Stanley Research (U.S. equity strategy; podcast summary of published outlook)",
+     "value": 14
+    },
+    {
+     "source": "Bank of America / BofA Global Research (press release)",
+     "value": 14
+    },
+    {
+     "source": "LPL Financial / LPL Research",
+     "value": 8
+    }
+   ],
+   "note": "Own forecasts only; J.P. Morgan AM's 16% is consensus and excluded."
+  },
+  "us_gdp_2027_pct": {
+   "count": 9,
+   "median": 2.2,
+   "low": 1.6,
+   "high": 3.0,
+   "values": [
+    {
+     "source": "Goldman Sachs / Goldman Sachs Asset Management",
+     "value": 2.4
+    },
+    {
+     "source": "JPMorgan / J.P. Morgan Global Research",
+     "value": 2.0
+    },
+    {
+     "source": "JPMorgan / J.P. Morgan Asset Management",
+     "value": 1.6
+    },
+    {
+     "source": "Morgan Stanley / Morgan Stanley Research (U.S. equity strategy; podcast summary of published outlook)",
+     "value": 2.625
+    },
+    {
+     "source": "Bank of America / BofA Global Research (press release)",
+     "value": 2.3
+    },
+    {
+     "source": "Wells Fargo / Wells Fargo Investment Institute",
+     "value": 2.2
+    },
+    {
+     "source": "BlackRock / BlackRock Investment Institute",
+     "value": 2.0
+    },
+    {
+     "source": "Vanguard / Vanguard (Investment Strategy Group)",
+     "value": 3.0
+    },
+    {
+     "source": "LPL Financial / LPL Research",
+     "value": 2.2
+    }
+   ],
+   "note": "Morgan Stanley spoken range 2.5-2.75 uses midpoint 2.625. Definitions differ (Q4/Q4 vs annual; JPM AM is next four quarters)."
+  },
+  "fed_hikes_in_2027": {
+   "count": 8,
+   "median": 1.0,
+   "low": 0,
+   "high": 3,
+   "values": [
+    {
+     "source": "JPMorgan / J.P. Morgan Global Research",
+     "value": 2
+    },
+    {
+     "source": "JPMorgan / J.P. Morgan Asset Management",
+     "value": 0
+    },
+    {
+     "source": "JPMorgan / J.P. Morgan Wealth Management (Chase)",
+     "value": 1
+    },
+    {
+     "source": "Morgan Stanley / Morgan Stanley Research (U.S. equity strategy; podcast summary of published outlook)",
+     "value": 1
+    },
+    {
+     "source": "Bank of America / BofA Global Research (press release)",
+     "value": 2
+    },
+    {
+     "source": "Wells Fargo / Wells Fargo Investment Institute",
+     "value": 3
+    },
+    {
+     "source": "Vanguard / Vanguard (Investment Strategy Group)",
+     "value": 0
+    },
+    {
+     "source": "Nuveen / Nuveen Global Investment Committee",
+     "value": 1
+    }
+   ],
+   "note": "No firm in this set expects Fed rate CUTS in 2027 in its base case; the debate is how many more HIKES. Counts are hikes dated in calendar 2027 (a December 2026 hike, expected by most, is excluded). Nuveen's one hike is 'possibly'."
+  },
+  "fed_rate_cuts_expected_2027": {
+   "count_expecting_cuts": 0,
+   "quote_blackrock": "If inflation pressure eases as a result, rate cuts could then be back on the table.",
+   "note": "Only conditional mention of cuts (BlackRock)."
+  },
+  "ten_year_yield_end_2027_pct": {
+   "count": 6,
+   "median": 4.975,
+   "low": 4.6,
+   "high": 5.25,
+   "values": [
+    {
+     "source": "Goldman Sachs / Goldman Sachs Asset Management",
+     "value": 4.6
+    },
+    {
+     "source": "JPMorgan / J.P. Morgan Global Research",
+     "value": 4.95
+    },
+    {
+     "source": "JPMorgan / J.P. Morgan Asset Management",
+     "value": 5.0
+    },
+    {
+     "source": "Bank of America / BofA Global Research (press release)",
+     "value": 4.75
+    },
+    {
+     "source": "Wells Fargo / Wells Fargo Investment Institute",
+     "value": 5.25
+    },
+    {
+     "source": "LPL Financial / LPL Research",
+     "value": 5.0
+    }
+   ],
+   "note": "Ranges use midpoints. BlackRock says 'above 5%' and Nuveen 'stay elevated' (not counted)."
+  },
+  "recession": {
+   "stated_odds": [
+    {
+     "source": "JPMorgan / J.P. Morgan Wealth Management (Chase)",
+     "value_pct": 30
+    }
+   ],
+   "no_recession_base_case": [
+    "Wells Fargo Investment Institute",
+    "J.P. Morgan Asset Management",
+    "Morgan Stanley (downside scenario: 'Probably not a recession')"
+   ]
+  },
+  "most_named_risks": [
+   [
+    "inflation returns",
+    11
+   ],
+   [
+    "AI spending slows",
+    9
+   ],
+   [
+    "Fed tightening",
+    7
+   ],
+   [
+    "market concentration",
+    6
+   ],
+   [
+    "government debt",
+    5
+   ],
+   [
+    "geopolitics",
+    5
+   ],
+   [
+    "high valuations",
+    3
+   ],
+   [
+    "power grid limits",
+    1
+   ],
+   [
+    "AI-related debt",
+    1
+   ]
+  ],
+  "most_favored": [
+   [
+    "industrials",
+    6
+   ],
+   [
+    "private credit",
+    5
+   ],
+   [
+    "health care",
+    4
+   ],
+   [
+    "corporate credit",
+    4
+   ],
+   [
+    "emerging markets",
+    4
+   ],
+   [
+    "value stocks",
+    4
+   ],
+   [
+    "bonds",
+    4
+   ],
+   [
+    "financials",
+    4
+   ],
+   [
+    "quality",
+    3
+   ],
+   [
+    "short-term bonds",
+    3
+   ],
+   [
+    "international stocks",
+    3
+   ],
+   [
+    "large companies",
+    3
+   ]
+  ],
+  "most_cautious_on": [
+   [
+    "small companies",
+    3
+   ],
+   [
+    "large technology",
+    2
+   ],
+   [
+    "AI infrastructure",
+    2
+   ],
+   [
+    "European government bonds",
+    2
+   ],
+   [
+    "consumer (lower-income)",
+    1
+   ],
+   [
+    "European stocks",
+    1
+   ],
+   [
+    "oil",
+    1
+   ],
+   [
+    "consumer discretionary",
+    1
+   ]
+  ],
+  "biggest_disagreements": [
+   {
+    "topic": "S&P 500 level",
+    "detail": "Targets span 7,700 (JPMorgan, revised) to 8,700 (Morgan Stanley; Goldman and Barclays as reported); BofA at 7,800 vs J.P. Morgan Wealth Management at 8,600 even inside the same week."
+   },
+   {
+    "topic": "How many more Fed hikes",
+    "detail": "From none after December 2026 (Vanguard, J.P. Morgan AM) to three more in 2027 (Wells Fargo, funds rate 4.75-5.00%)."
+   },
+   {
+    "topic": "10-year yield",
+    "detail": "Goldman Sachs AM (citing GS Research) 4.6% vs Wells Fargo 5.00-5.50% and BlackRock 'above 5%'."
+   },
+   {
+    "topic": "U.S. growth",
+    "detail": "J.P. Morgan AM 1.6% vs Vanguard about 3% ('above-consensus')."
+   },
+   {
+    "topic": "AI winners",
+    "detail": "J.P. Morgan Global Research favors 'AI upstream names'; J.P. Morgan Wealth Management favors hyperscalers 'over AI infrastructure companies such as semiconductor makers'; Vanguard and Invesco steer new money beyond the AI complex."
+   },
+   {
+    "topic": "Small companies",
+    "detail": "Morgan Stanley prefers equal-weight S&P 500 to the 'lower quality Russell 2000', Wells Fargo is 'unfavorable' and Nuveen 'wary' of U.S. small caps, while Invesco sees opportunity in mid caps."
+   }
+  ]
+ },
+ "notes": [
+  "Snapshot of public 2027 outlooks opened Dec 18, 2026. Records quote the documents; nothing here is a forecast or advice of this page.",
+  "Context visible in the documents: the Fed is raising rates (a December 2026 hike), oil is elevated after a U.S.-Iran war, and the S&P 500 is in a correction near 6,900-7,300. Hence 'rate cuts' fields are recorded as expected hikes.",
+  "JPMorgan appears as several units (Global Research, Asset Management, Wealth Management, Private Bank) and Goldman as two (Research, Asset Management); their views differ and are kept separate.",
+  "Morgan Stanley record is from the firm's own podcast transcript summarizing its published outlook; the full research report is client-only. Publication date not shown on page.",
+  "J.P. Morgan Global Research outlook page still shows 8,200; the 7,700 cut and $415 EPS are as reported by Yahoo Finance/Stocktwits citing Bloomberg, not seen in a JPM document.",
+  "Goldman Sachs Research's own article gives an 18% total return, not an index level; the 8,700 level is as reported.",
+  "Wells Fargo Investment Institute (WFII) is separate from Wells Fargo Securities; Yahoo reports a Wells Fargo equity strategist trading range of 7,000-7,500 which is not included.",
+  "Publication dates: null where the page did not show one. LPL date is from the search listing.",
+  "Not obtained: Charles Schwab (both outlook page and press room returned an authorization error/failed fetch); UBS (Year Ahead behind registration form); Fidelity (outlook hub has no stated views; sub-pages not read for budget); Citi, Deutsche Bank, HSBC, BNP Paribas, State Street, PIMCO, Schroders, Amundi, Northern Trust, Apollo, KKR, Franklin Templeton, Capital Group, Neuberger Berman, Lazard, Principal, Morgan Stanley Wealth Management, Ameriprise not attempted in this pass.",
+  "Labels for favors/risks are this file's own consistent categories mapped from each quote; check the quote for exact wording."
+ ],
+ "sources": [
+  {
+   "firm": "Goldman Sachs",
+   "unit": "Goldman Sachs Research (US equity strategy)",
+   "link": "https://www.goldmansachs.com/insights/articles/us-stocks-predicted-to-extend-historic-rally-as-gains-moderate",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "Goldman Sachs",
+   "unit": "Goldman Sachs Asset Management",
+   "link": "https://am.gs.com/cms-assets/gsam-app/documents/insights/en/evergreen/am-2027-outlook.pdf",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. PDF labeled a financial promotion."
+  },
+  {
+   "firm": "JPMorgan",
+   "unit": "J.P. Morgan Global Research",
+   "link": "https://www.jpmorgan.com/insights/global-research/outlook/market-outlook",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "JPMorgan",
+   "unit": "J.P. Morgan Asset Management",
+   "link": "https://am.jpmorgan.com/us/en/asset-management/adv/insights/market-insights/investment-outlook/",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "JPMorgan",
+   "unit": "J.P. Morgan Wealth Management (Chase)",
+   "link": "https://www.chase.com/personal/investments/learning-and-insights/article/stock-market-forecast-2027-sp-500-25-percent-gain",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "JPMorgan",
+   "unit": "J.P. Morgan Private Bank / Wealth Management",
+   "link": "https://www.jpmorgan.com/content/dam/jpmorgan/documents/wealth-management/outlook-2027.pdf",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "Morgan Stanley",
+   "unit": "Morgan Stanley Research (U.S. equity strategy; podcast summary of published outlook)",
+   "link": "https://www.morganstanley.com/insights/podcasts/thoughts-on-the-market/2027-stock-market-outlook-sp-500-equities-mike-wilson",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. Podcast transcript page."
+  },
+  {
+   "firm": "Bank of America",
+   "unit": "BofA Global Research (press release)",
+   "link": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2026/12/bofa-global-research-sees-steady-global-economic-growth-in-2027-",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. Corporate press release."
+  },
+  {
+   "firm": "Wells Fargo",
+   "unit": "Wells Fargo Investment Institute",
+   "link": "https://www.wellsfargomedia.com/im/ps/research/wfii/wfii_reports/investment_strategy/outlook_report.pdf",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "BlackRock",
+   "unit": "BlackRock Investment Institute",
+   "link": "https://www.blackrock.com/us/individual/insights/blackrock-investment-institute/outlook",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "Vanguard",
+   "unit": "Vanguard (Investment Strategy Group)",
+   "link": "https://corporate.vanguard.com/content/corporatesite/us/en/corp/vemo/2027-outlook-ai-nearing-critical-phase.html",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. Summary page plus full PDF isg_vemo_2027.pdf read."
+  },
+  {
+   "firm": "LPL Financial",
+   "unit": "LPL Research",
+   "link": "https://deliveryapi.lpl.com/adobe/assets/urn:aaid:aem:1d5afbfc-d958-421a-8810-e5ea3b1e3f6d/renditions/original/as/outlook-2027-investor-report.pdf",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. Date from search listing of the outlook page."
+  },
+  {
+   "firm": "Invesco",
+   "unit": "Invesco Strategy & Insights",
+   "link": "https://www.invesco.com/us/en/insights/global-investment-outlook.html",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "Nuveen",
+   "unit": "Nuveen Global Investment Committee",
+   "link": "https://www.nuveen.com/en-us/insights/investment-outlook/outlook-best-investment-ideas",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link. Some Nuveen content is advisor-gated; this page was public."
+  },
+  {
+   "firm": "T. Rowe Price",
+   "unit": "T. Rowe Price",
+   "link": "https://www.troweprice.com/en/us/insights/global-market-outlook",
+   "type": "primary",
+   "terms": "Public marketing/insight page, no login; site terms allow viewing for personal, non-commercial use; quoted briefly with link."
+  },
+  {
+   "firm": "Barclays",
+   "unit": "Barclays (equity strategy)",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sets-wall-street-lowest-191329871.html",
+   "type": "as_reported",
+   "terms": "Yahoo Finance article; public, personal use. Barclays' own outlook not searched/opened."
+  },
+  {
+   "firm": "Jefferies",
+   "unit": "Jefferies (equity strategy)",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sets-wall-street-lowest-191329871.html",
+   "type": "as_reported",
+   "terms": "Yahoo Finance article; public, personal use. Jefferies' own note not opened."
+  },
+  {
+   "firm": "Yahoo Finance",
+   "unit": "Stocktwits article Dec 15 2026",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-sets-wall-street-lowest-191329871.html",
+   "type": "press report",
+   "terms": "Public news page; Yahoo terms allow personal, non-commercial use."
+  }
+ ]
+}

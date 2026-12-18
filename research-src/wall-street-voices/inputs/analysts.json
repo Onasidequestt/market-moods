@@ -1,0 +1,476 @@
+{
+ "bottom_up": {
+  "as_of": "FactSet Earnings Insight dated Dec 11 2026 (data as of Dec 10 close)",
+  "factset_latest": {
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
+   "issue_date": "2026-12-11",
+   "bottom_up_target_price": 9045.4,
+   "index_close_used": 7046.57,
+   "upside_pct": 28.4,
+   "ratings": {
+    "total": 13524,
+    "buy_pct": 59.6,
+    "hold_pct": 35.6,
+    "sell_pct": 4.8
+   },
+   "sectors_highest_buy_pct": {
+    "Communication Services": 71,
+    "Information Technology": 69,
+    "Energy": 63,
+    "Materials": 61,
+    "Health Care": 60
+   },
+   "sector_lowest_buy_pct": {
+    "Consumer Staples": 48
+   },
+   "sector_target_upside_pct": {
+    "Information Technology": 43.8,
+    "Communication Services": 32.9,
+    "Consumer Staples": 9.5
+   },
+   "forward_12m_pe": 16.6,
+   "pe_5yr_avg": 19.7,
+   "pe_10yr_avg": 19.1,
+   "trailing_12m_pe": 22.6,
+   "cy2026_eps_growth_pct": 34.4,
+   "cy2027_eps_growth_pct": 16.3,
+   "q4_2026_eps_growth_pct": 29.4,
+   "bottom_up_q4_eps": "$94.89 (aggregate of median Q4 estimates, per the same issue)",
+   "exact_sentences": [
+    "Industry analysts in aggregate predict the S&P 500 will have a closing price of 9,045.40 in 12 months.",
+    "This bottom-up target price for the index is calculated by aggregating the median target price estimates (based on the company-level target prices submitted by industry analysts) for all the companies in the index.",
+    "Overall, there are 13,524 ratings on stocks in the S&P 500. Of these 13,524 ratings, 59.6% are Buy ratings, 35.6% are Hold ratings, and 4.8% are Sell ratings.",
+    "At the sector level, the Communication Services (71%), Information Technology (69%), Energy (63%), Materials (61%), and Health Care (60%) sectors have the highest percentages of Buy ratings, while the Consumer Staples (48%) sector has the lowest percentage of Buy ratings.",
+    "The forward 12-month P/E ratio for the S&P 500 is 16.6. This P/E ratio is below the 5-year average of 19.7 and below the 10-year average of 19.1.",
+    "For CY 2026, analysts are predicting (year-over-year) earnings growth of 34.4%. For CY 2027, analysts are predicting (year-over-year) earnings growth of 16.3%."
+   ]
+  },
+  "history_confirmed": {
+   "factset_dec_2025": {
+    "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121225.pdf",
+    "issue_date": "2025-12-12",
+    "bottom_up_target": 7968.78,
+    "index_close_used": 6901.0,
+    "upside_pct": 15.5,
+    "ratings": {
+     "total": 12648,
+     "buy_pct": 57.3,
+     "hold_pct": 37.9,
+     "sell_pct": 4.9
+    },
+    "buy_leaders": "Information Technology (66%), Communication Services (65%), Energy (65%)",
+    "lowest_buy": "Consumer Staples (44%)",
+    "forward_pe": 22.5,
+    "pe_5yr_avg": 20.0,
+    "pe_10yr_avg": 18.7,
+    "words": "Of these 12,648 ratings, 57.3% are Buy ratings, 37.9% are Hold ratings, and 4.9% are Sell ratings."
+   },
+   "start_of_year_targets_stated_in_text": [
+    {
+     "year": 2025,
+     "target_dec31_prior": 6728.4,
+     "source_issue": "2025-12-12",
+     "words": "At the end of last year (December 31, 2024), the bottom-up target price for the S&P 500 was 6,728.40."
+    },
+    {
+     "year": 2026,
+     "target_dec31_prior": 8016.78,
+     "source_issue": "2026-12-11",
+     "words": "At the end of last year (December 31, 2025), the bottom-up target price for the S&P 500 was 8,016.78. Based on yesterday's closing price of 7,046.57, analysts overestimated the price of the index by 13.8% at the start of CY 2026 as of yesterday."
+    }
+   ],
+   "twenty_year_record_factset": {
+    "dec2026_issue": "Over the previous 20 years (2006 - 2025), the average difference between the bottom-up target price estimate at the beginning of the year (December 31) and the closing price for the index for that same year has been 5.4%. ... Analysts overestimated the final value (the final value finished below the estimate) in 10 of the 20 years and underestimated the final value ... in the other 10 years.",
+    "dec2025_issue": "Over the previous 20 years (2005 - 2024), the average difference ... has been 5.9% ... overestimated ... in 11 of the 20 years ... underestimated ... in the other 9 years. ... analysts have underestimated the final value in five of the past six years (2019 - 2024).",
+    "note": "The year-by-year bottom-up target chart in these issues is an image and could not be read as text; only the figures above are confirmed."
+   },
+   "buy_share_change_over_year": "Buy 57.3% (Dec 12 2025) to 59.6% (Dec 11 2026); Sell 4.9% to 4.8%; bottom-up target 7,968.78 to 9,045.40"
+  },
+  "lseg_ibes": {
+   "url": "https://lipperalpha.refinitiv.com/wp-content/uploads/2026/12/TRPR_82221_881.pdf",
+   "issue_date": "2026-12-11",
+   "forward_four_quarter_pe": 17.3,
+   "q3_2026_yoy_earnings_growth_pct": 34.7,
+   "words": "The forward four-quarter (26Q4- 27Q3) P/E ratio for the S&P 500 is 17.3.",
+   "also": "83.9% of 498 reporting companies beat Q3 earnings estimates vs long-term average 67.7%",
+   "note": "LSEG's published pages hold no bottom-up price target or ratings split"
+  },
+  "sp_dji_eps_xlsx": "NOT OBTAINED: spglobal.com/spdji sp-500-eps-est.xlsx returns HTTP 403 to automated requests; not worked around. No 2026/2027 operating or as-reported EPS from S&P DJI in this file. FactSet and LSEG growth rates above are the substitutes.",
+  "per_company_free_sources": {
+   "finnhub": "Recommendation trends endpoint is listed as non-Premium, but every request needs a token (API key) from a free signup; not signed up (instruction). Price Target and Upgrade/Downgrade are marked Premium on the same docs page. Free tier covers per-company buy/hold/sell counts only if someone adds a key.",
+   "stockanalysis_com": "terms page (stockanalysis.com/terms/) returned 404; no terms read, so not collected.",
+   "nasdaq_com": "terms page (nasdaq.com/policy/terms-of-use) returned 404; no terms read, so not collected.",
+   "financial_modeling_prep": "not checked (needs API key).",
+   "yahoo": "not used (instruction).",
+   "verdict": "No free, terms-confirmed source covering all ~500 members without a key was found. Rely on the FactSet published aggregate. Company list for any later work: /Users/humbleservicesinc./mm-tools/data/companies.json."
+  },
+  "notes": [
+   "Bottom-up target is FactSet's aggregation of each company's MEDIAN analyst target, not a mean.",
+   "The page should state the 12-month target (9,045.40) is for roughly Dec 2027, per FactSet's wording 'in 12 months'.",
+   "Index closes differ across sources in Dec 2026 (7,046.57 FactSet Dec 10; 7,196.60 market.json Dec 17); always quote the close FactSet itself used."
+  ]
+ },
+ "target_history": {
+  "description": "Strategists' year-end S&P 500 targets vs where the index closed. Rows are mostly partial; None means not confirmed from an opened source.",
+  "rows": [
+   {
+    "target_year": 2000,
+    "year_end_close_derived": 1320.4,
+    "avg_forecast_gap_pct_chart_read": -15,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2001,
+    "year_end_close_derived": 1148.2,
+    "avg_forecast_gap_pct_chart_read": -27,
+    "strategist_forecast_return_pct": 19,
+    "forecast_return_source": {
+     "url": "https://6meridian.com/2025/01/market-predictions-a-25-year-retrospective",
+     "words": "the largest forecasted target increase was in 2001. On average, the expectation was for the S&P to be up 19%. In actuality, the S&P 500 finished down 13% that year."
+    }
+   },
+   {
+    "target_year": 2002,
+    "year_end_close_derived": 879.9,
+    "avg_forecast_gap_pct_chart_read": -32,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2003,
+    "year_end_close_derived": 1112.0,
+    "avg_forecast_gap_pct_chart_read": 11,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2004,
+    "year_end_close_derived": 1212.0,
+    "avg_forecast_gap_pct_chart_read": 3,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2005,
+    "year_end_close_derived": 1248.3,
+    "avg_forecast_gap_pct_chart_read": 0,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2006,
+    "year_end_close_derived": 1418.3,
+    "avg_forecast_gap_pct_chart_read": 4,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2007,
+    "year_end_close_derived": 1468.4,
+    "avg_forecast_gap_pct_chart_read": -5,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2008,
+    "year_end_close_derived": 903.2,
+    "avg_forecast_gap_pct_chart_read": -44,
+    "strategist_forecast_return_pct": 9.2,
+    "forecast_return_source": {
+     "url": "https://6meridian.com/2025/01/market-predictions-a-25-year-retrospective",
+     "words": "Strategists' average forecast for the S&P 500 in 2008 was a +9.2% return. Ultimately, the S&P 500 ended down 38.5% in 2008"
+    }
+   },
+   {
+    "target_year": 2009,
+    "year_end_close_derived": 1115.0,
+    "avg_forecast_gap_pct_chart_read": 5,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2010,
+    "year_end_close_derived": 1257.5,
+    "avg_forecast_gap_pct_chart_read": 2,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2011,
+    "year_end_close_derived": 1257.5,
+    "avg_forecast_gap_pct_chart_read": -9,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2012,
+    "year_end_close_derived": 1426.2,
+    "avg_forecast_gap_pct_chart_read": 6,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2013,
+    "year_end_close_derived": 1848.3,
+    "avg_forecast_gap_pct_chart_read": 20,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2014,
+    "year_end_close_derived": 2058.8,
+    "avg_forecast_gap_pct_chart_read": 5,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2015,
+    "year_end_close_derived": 2043.8,
+    "avg_forecast_gap_pct_chart_read": -8,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2016,
+    "year_end_close_derived": 2238.8,
+    "avg_forecast_gap_pct_chart_read": 2,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2017,
+    "year_end_close_derived": 2673.5,
+    "avg_forecast_gap_pct_chart_read": 13,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2018,
+    "year_end_close_derived": 2506.7,
+    "avg_forecast_gap_pct_chart_read": -14,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2019,
+    "year_end_close_derived": 3230.6,
+    "avg_forecast_gap_pct_chart_read": 11,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2020,
+    "year_end_close_derived": 3755.9,
+    "avg_forecast_gap_pct_chart_read": 12,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2021,
+    "year_end_close_derived": 4765.9,
+    "avg_forecast_gap_pct_chart_read": 17,
+    "strategist_level_source": null,
+    "note": "year-end close derived and forecast gap read from chart only; no strategist level confirmed from an opened source"
+   },
+   {
+    "target_year": 2022,
+    "year_end_close_derived": 3839.4,
+    "avg_forecast_gap_pct_chart_read": -23,
+    "survey": "TKer (Sam Ro) roundup of 14 strategists, Dec 5 2021",
+    "n": 14,
+    "low": 4400,
+    "high": 5300,
+    "index_then": 4538,
+    "index_then_note": "S&P closed Friday Dec 3 2021 at 4,538 per TKer",
+    "source": {
+     "url": "https://www.tker.co/p/wall-street-2022-stock-market-outlook",
+     "words": "Below is a roundup of 14 of these 2022 forecasts for the S&P 500 ... The targets range from 4,400 to 5,300. The S&P closed on Friday at 4,538"
+    },
+    "extra_median_seen_in_search_snippet_only": {
+     "median": 4825,
+     "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7114978",
+     "words": "they expected modest gains for 2022, with a median S&P 500 target of. 4,825",
+     "caveat": "search-result snippet of an SSRN paper (survey and count unknown, page itself would not open); do not display without opening"
+    }
+   },
+   {
+    "target_year": 2023,
+    "year_end_close_derived": 4769.7,
+    "avg_forecast_gap_pct_chart_read": 18,
+    "survey": "TKer roundup of 16 strategists (range); Bloomberg survey of 17 (average); Reuters poll of 41 (median); all as reported by TKer Dec 4 2022",
+    "low": 3675,
+    "high": 4500,
+    "n_tker": 16,
+    "bloomberg_average": 4009,
+    "bloomberg_n": 17,
+    "reuters_median": 4200,
+    "reuters_n": 41,
+    "index_then": 4071,
+    "index_then_note": "S&P closed Friday Dec 2 2022 at 4,071 per TKer",
+    "source": {
+     "url": "https://www.tker.co/p/wall-street-2023-stock-market-outlook",
+     "words": "The targets range from 3,675 to 4,500. The S&P closed on Friday at 4,071 ... Bloomberg surveyed 17 strategists who had an average forecast of 4,009. Reuters' poll of 41 strategists revealed a median forecast of 4,200."
+    }
+   },
+   {
+    "target_year": 2024,
+    "year_end_close_derived": 5881.5,
+    "avg_forecast_gap_pct_chart_read": 21,
+    "survey": "TKer range of strategists followed, Dec 3 2023",
+    "low": 4200,
+    "high": 5500,
+    "index_then": 4594.63,
+    "index_then_note": "S&P 500 closed 4,594.63 per TKer Dec 3 2023",
+    "cnbc_average": 5705,
+    "cnbc_average_source": {
+     "url": "https://www.cnbc.com/2024/12/13/heres-the-2025-forecast-for-the-sp-500-from-wall-streets-top-strategists.html",
+     "words": "Last year, strategists, on average, expected the S&P 500 would end 2024 at 5,705, which the index first surpassed in September."
+    },
+    "nyt_factset_median_snippet_only": {
+     "median": 5068,
+     "url": "https://www.nytimes.com/2023/12/29/business/dealbook/stock-market-forecasts-2024.html",
+     "words": "The median year-end 2024 forecast for the S&P 500 is 5,068, according to FactSet.",
+     "caveat": "search snippet only; article would not open (paywall); n not known"
+    },
+    "source": {
+     "url": "https://www.tker.co/p/wall-street-2024-stock-market-outlook",
+     "words": "The targets range from 4,200 to 5,500. This implies returns between -8.5% and +19.7% from Friday's close."
+    }
+   },
+   {
+    "target_year": 2025,
+    "year_end_close_derived": 6845.5,
+    "avg_forecast_gap_pct_chart_read": null,
+    "survey": "CNBC Market Strategist Survey, released Dec 13 2024",
+    "low": 6400,
+    "high": 7100,
+    "average": 6630,
+    "median": 6600,
+    "n": null,
+    "reuters_median": 6500,
+    "reuters_note": "Reuters poll fielded Nov 15-26 2024; median 6,500 (as reported by InvestingLive/forexlive on TradingView; poll size not stated in the text)",
+    "bloomberg_average_jan": 6512,
+    "bloomberg_note": "6 Meridian, Bloomberg average strategist target as of 12/31/2024; 'S&P 500 Index = $5,882 @ 12/31/2024'",
+    "index_then_note": "CNBC: 6,630 'represents about a 9.6% advance from where the S&P 500 closed Thursday' (Dec 12 2024); level not stated in text",
+    "source": {
+     "url": "https://www.cnbc.com/2024/12/13/heres-the-2025-forecast-for-the-sp-500-from-wall-streets-top-strategists.html",
+     "words": "The S&P 500 is expected to end next year at 6,630, according to the average forecast from the CNBC Market Strategist Survey ... On a median basis, the S&P 500 is expected to end 2025 at 6,600 ... Maximum target: 7,100 - John Stoltzfus, Oppenheimer Minimum target: 6,400 - Jonathan Golub, UBS"
+    },
+    "reuters_url": "https://de.tradingview.com/news/forexlive:155d44849094b:0-equity-strategists-see-s-p-500-ending-2025-at-6-500-poll/"
+   },
+   {
+    "target_year": 2026,
+    "survey": "Strategists as they stood early Dec 2025 (several surveys)",
+    "tker_range": {
+     "low": 7100,
+     "high": 8000,
+     "words": "The strategists followed by TKer have year-end S&P 500 targets ranging from 7,100 to 8,000.",
+     "url": "https://www.tker.co/p/wall-street-2026-stock-market-outlook",
+     "note": "free preview of paywalled post, dated Dec 7 2025, updated 12/17/25"
+    },
+    "cnbc_middle_as_remembered_in_dec_2026": {
+     "value": 7600,
+     "url": "https://www.cnbc.com/2026/12/15/sp-500-2027-wall-street-strategist-survey-ai-outlook.html",
+     "words": "Coming into the year, the S&P 500 was expected to rise to 7,600 by Dec. 31, but the broader index is now just below 7,000 -- up just 2% year to date",
+     "note": "CNBC does not say here whether 7,600 is its average or median"
+    },
+    "reuters_median_snippet_only": {
+     "median": 7490,
+     "url": "https://www.reuters.com/business/finance/jp-morgan-sees-sp-500-7500-by-end-2026-double-digit-gain-here-2025-11-26/",
+     "words": "The forecast is close to the 7,490 median year-end 2026 target in a new Reuters poll of equity strategists.",
+     "caveat": "search-result snippet; page would not open"
+    },
+    "cnbc_survey_page_current_numbers_do_not_use": {
+     "url": "https://www.cnbc.com/2025/12/19/wall-streets-official-2026-stock-market-outlook-the-latest-cnbc-market-strategist-survey.html",
+     "words": "Maximum target: 8,150 -- Lori Calvasina, RBC Minimum target: 7,400 -- Savita Subramanian, Bank of America Average target: 7,943 Median Target: 8,000",
+     "caveat": "page was last modified Sep 14 2026 and is a live survey updated quarterly, so these figures are NOT the early-Dec-2025 snapshot"
+    },
+    "verdict_on_draft": "Range 7,100-8,000 CONFIRMED (TKer, Dec 2025). Middle near 7,600 CONFIRMED only as CNBC's Dec 2026 recollection (7,600) and roughly by Reuters median 7,490; treat as 'about 7,500 to 7,600'.",
+    "index_close_2025_12_31": 6845.5,
+    "index_latest_2026": "7,196.60 on 2026-12-17 (data/market.json)",
+    "year_end_close": null,
+    "year_end_note": "2026 not closed; last value 7,196.60 on Dec 17 2026 from data/market.json. Other sources in this batch give different December closes (FactSet 7,046.57 on Dec 10; TKer 7,297.07 on Dec 4; CNBC 6,984.58 'Monday'); not reconciled."
+   },
+   {
+    "target_year": 2027,
+    "survey": "Reuters poll of 42 financial firms (median) and CNBC Market Strategist Survey of 13 strategists (Dec 15 2026), TKer range",
+    "reuters": {
+     "median": 8150,
+     "n": 42,
+     "url": "https://www.reuters.com/commentary/reuters-open-interest/after-ai-shakeout-wall-street-remains-worryingly-bullish-2027-mike-dolan-2026-12-02/",
+     "words": "that median S&P 500 forecast of 8,150 from a Reuters poll of 42 financial firms last week",
+     "caveat": "search snippet only"
+    },
+    "cnbc": {
+     "average": 8423,
+     "median": 8550,
+     "n": 13,
+     "high": 9000,
+     "low": 7700,
+     "url": "https://www.cnbc.com/2026/12/15/sp-500-2027-wall-street-strategist-survey-ai-outlook.html",
+     "words": "the average S & P 500 target of 8,423 implying 21% upside. The survey, which polls 13 strategists, also shows the median target ticking up to 8,550",
+     "note": "high 9,000 = Deutsche Bank; low 7,700 = JPMorgan per same article; index closed 6,984.58 'on Monday'"
+    },
+    "tker_range": {
+     "low": 7800,
+     "high": 9000,
+     "words": "Strategists tracked by TKer have year-end S&P 500 targets ranging from 7,800 to 9,000.",
+     "url": "https://www.tker.co/p/wall-street-2027-stock-market-outlook"
+    }
+   }
+  ],
+  "gaps": "2000-2007, 2009-2021 have no strategist LEVEL confirmed; only the chart-read gap vs Bloomberg average and the derived year-end close. 2008 and 2001 have forecast returns from text.",
+  "fabricated_nothing": "Derived closes and chart-read gaps are labelled as such."
+ },
+ "notes": [
+  "Chart-read gaps (6 Meridian, Bloomberg average, January average) come from an image I viewed; integers as labelled on the chart.",
+  "I fetched macrotrends.net S&P annual returns and index pages before reading its terms, which forbid scraping; none of that data is used in this file (market.json and Wikipedia returns were used instead).",
+  "Stooq year CSV and S&P DJI xlsx were blocked by bot challenges; no workaround attempted.",
+  "Reuters pages did not open directly; Reuters-attributed numbers come from search-result snippets or secondary reports and are flagged.",
+  "Yahoo and FRED not used.",
+  "Page copy must avoid saying anyone was right or wrong."
+ ],
+ "sources": [
+  {
+   "name": "FactSet Earnings Insight Dec 11 2026",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
+   "terms": "Free public PDF; footer says information for informational purposes, no reuse licence stated; quote briefly with credit, personal non-commercial use."
+  },
+  {
+   "name": "FactSet Earnings Insight Dec 12 2025",
+   "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121225.pdf",
+   "terms": "same"
+  },
+  {
+   "name": "LSEG This Week in Earnings Dec 11 2026",
+   "url": "https://lipperalpha.refinitiv.com/wp-content/uploads/2026/12/TRPR_82221_881.pdf",
+   "terms": "Free public PDF; reuse terms not read"
+  },
+  {
+   "name": "CNBC strategist survey pages",
+   "url": "https://www.cnbc.com/2024/12/13/heres-the-2025-forecast-for-the-sp-500-from-wall-streets-top-strategists.html",
+   "terms": "Public article; terms not read; quote briefly"
+  },
+  {
+   "name": "TKer posts 2022-2027 outlooks",
+   "url": "https://www.tker.co/archive",
+   "terms": "Public previews of a Substack; terms not read; quote briefly; paid parts not read"
+  },
+  {
+   "name": "6 Meridian retrospective",
+   "url": "https://6meridian.com/2025/01/market-predictions-a-25-year-retrospective",
+   "terms": "Public blog; cites Bloomberg; terms not read"
+  },
+  {
+   "name": "Wikipedia S&P 500 annual returns",
+   "url": "https://en.wikipedia.org/wiki/S%26P_500",
+   "terms": "CC BY-SA"
+  },
+  {
+   "name": "mm-tools data/market.json",
+   "url": "/Users/humbleservicesinc./mm-tools/data/market.json",
+   "terms": "site's own file (originally Yahoo chart data; only the 2025-12-31 and 2026-12-17 values are used)"
+  }
+ ]
+}

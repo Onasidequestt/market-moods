@@ -1,0 +1,98 @@
+{
+ "note": "Trimmed copy of the transcripts part: only why no show transcripts were read.",
+ "summary": "All 23 official feeds answered plain urllib, but every mainstream network's own terms forbid scripted download, scraping or text/data mining of its content (Bloomberg's feed says so inside the feed). Per the shared rules (sources that forbid automated reading are out), no audio was downloaded, nothing was transcribed and no calls were extracted.",
+ "feeds_dropped": [
+  {
+   "network": "CNBC",
+   "terms_source": "https://www.nbcuniversal.com/terms/prohibited-actions"
+  },
+  {
+   "network": "CNBC",
+   "terms_source": "https://www.nbcuniversal.com/terms/prohibited-actions"
+  },
+  {
+   "network": "CNBC",
+   "terms_source": "https://www.nbcuniversal.com/terms/prohibited-actions"
+  },
+  {
+   "network": "CNBC",
+   "terms_source": "https://www.nbcuniversal.com/terms/prohibited-actions"
+  },
+  {
+   "network": "CNBC",
+   "terms_source": "https://www.nbcuniversal.com/terms/prohibited-actions"
+  },
+  {
+   "network": "CNBC",
+   "terms_source": "https://www.nbcuniversal.com/terms/prohibited-actions"
+  },
+  {
+   "network": "CNBC",
+   "terms_source": "https://www.nbcuniversal.com/terms/prohibited-actions"
+  },
+  {
+   "network": "CNBC",
+   "terms_source": "https://www.nbcuniversal.com/terms/prohibited-actions"
+  },
+  {
+   "network": "CNBC",
+   "terms_source": "https://www.nbcuniversal.com/terms/prohibited-actions"
+  },
+  {
+   "network": "Bloomberg",
+   "terms_source": "feed <copyright> element; https://www.iheart.com/legal/terms/"
+  },
+  {
+   "network": "Bloomberg",
+   "terms_source": "feed <copyright> element; https://www.iheart.com/legal/terms/"
+  },
+  {
+   "network": "Bloomberg",
+   "terms_source": "feed <copyright> element; https://www.iheart.com/legal/terms/"
+  },
+  {
+   "network": "Bloomberg",
+   "terms_source": "feed <copyright> element; https://www.iheart.com/legal/terms/"
+  },
+  {
+   "network": "Yahoo Finance",
+   "terms_source": "https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html"
+  },
+  {
+   "network": "Yahoo Finance",
+   "terms_source": "https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html"
+  },
+  {
+   "network": "Yahoo Finance",
+   "terms_source": "https://legal.yahoo.com/us/en/yahoo/terms/otos/index.html"
+  },
+  {
+   "network": "Fox Business",
+   "terms_source": "https://www.foxnews.com/terms-of-use"
+  },
+  {
+   "network": "Fox Business",
+   "terms_source": "https://www.foxnews.com/terms-of-use"
+  },
+  {
+   "network": "Fox Business",
+   "terms_source": "https://www.foxnews.com/terms-of-use"
+  },
+  {
+   "network": "WSJ",
+   "terms_source": "https://www.dowjones.com/terms-of-use/"
+  },
+  {
+   "network": "WSJ",
+   "terms_source": "https://www.dowjones.com/terms-of-use/"
+  },
+  {
+   "network": "Barron's",
+   "terms_source": "https://www.dowjones.com/terms-of-use/"
+  },
+  {
+   "network": "Morningstar",
+   "terms_source": "https://www.morningstar.com/company/terms-of-use"
+  }
+ ]
+}
