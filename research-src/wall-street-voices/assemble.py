@@ -179,7 +179,7 @@ transcripts = {"summary": TR["summary"], "feeds": len(TR["feeds_dropped"]), "net
                "examples": sorted({(x["network"], x["terms_source"]) for x in TR["feeds_dropped"] if x["network"] in ("CNBC", "Bloomberg")})}
 
 out = {"snapshot": "2026-12-18", "taken": ["2026-12-17", "2026-12-18"], "model": V2["model"],
-       "spx": {"date": MK[-1][0], "close": round(MK[-1][1], 2)},
+       "spx": {"date": V2["spx"]["date"], "close": V2["spx"]["close"]},   # pinned to the snapshot day; the live market file moves on
        "outlooks": outlooks, "money": money, "forecasters": forecasters, "analysts": analysts,
        "board": {"strategists": [dict(x, note=WFS_NOTE) if x["firm"] == "Wells Fargo Securities" else dict(x, twelve_month=True) if x["firm"] == "Morgan Stanley" else x for x in V2["strategists"]], "context": V2["strategist_context"], "prior": V2["prior_range"], "history": history, "hidden": hidden_history, "recon": recon},
        "odds": odds, "surveys": [dict(x, read=BOFA_READ if x["key"] == "bofa" else x["read"], terms=x.get("terms", "").replace("This draft shows", "This page shows") or None, rows=[r for r in x["rows"] if "optimism" not in r[0].lower()]) for x in V2["surveys"] if any("optimism" not in r[0].lower() for r in x["rows"])], "surveys_not_used": [[a, b.replace("it is an emotion index.", "it is a blend of market measures, not a survey of stated views.").replace("Barron's feed answered 401 in round 2.", "Barron's feed refused automated access.")] for a, b in V2["surveys_not_used"]], "onair": onair, "transcripts": transcripts, "headlines": V2["headlines"]}
