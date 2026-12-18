@@ -77,8 +77,8 @@
   .wq-strip circle:focus-visible { outline: 2px solid var(--ink); }
   .wq-surveys { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   @media (max-width: 960px) { .wq-surveys { grid-template-columns: minmax(0, 1fr); } }
-  .wq-survey { padding: 20px; } .wq-survey h3 { margin: 0 0 4px; font-size: 16px; }
-  .wq-survey .sm-tbl { margin-top: 10px; } .wq-dim { color: var(--ink-3); font-size: 12.5px; }
+  .wq-survey { padding: 20px; } .wq-survey h3 { margin: 0 0 4px; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .wq-survey .sm-tbl { margin-top: 10px; } .wq-survey .cap { font-size: 13px; line-height: 1.5; } .wq-dim { color: var(--ink-3); font-size: 12.5px; }
   .wq-bar { display: flex; height: 14px; border-radius: 4px; overflow: hidden; margin-top: 12px; background: var(--track); }
   .wq-bar i { display: block; height: 100%; }
   .wq-notused { margin-top: 14px; }
