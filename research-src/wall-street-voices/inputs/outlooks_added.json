@@ -1,0 +1,1104 @@
+{
+ "part": "outlooks_added",
+ "as_of": "2026-12-18",
+ "title": "Further 2027 outlooks from the firms' own documents (merged into the page)",
+ "from": [
+  "media-tone/v2/parts/outlooks_more.json (own-document records only)",
+  "media-tone/v2/parts/outlooks_more2.json (own documents, second Morgan Stanley Research record left out)"
+ ],
+ "morgan_stanley_second_source": {
+  "link": "https://www.morganstanley.com/insights/articles/stock-market-investment-outlook-2027",
+  "title": "2027 Investment Outlook: Embrace Risk, but Favor Quality",
+  "quote_stocks": "The Firm’s strategists recommend a maximum overweight allocation to equities",
+  "quote_target": "In Morgan Stanley Research’s base case, the S&P 500 reaches 8,700 by the end of 2027"
+ },
+ "edits": [
+  "Amundi: its rate quote is about central banks worldwide, so it is not counted as discussing the Fed.",
+  "UBS CIO: global downgrade moved to global_stock_view, U.S. direction not stated; press-reported 8,200 target dropped (task: ignore press-reported targets in outlooks_more.json).",
+  "Capital Group: 'municipal bonds' dropped (headline only).",
+  "Apollo: rate quote is about rates in general, not the Fed; not counted as discussing the Fed.",
+  "Northern Trust: consumer favors are Chinese consumer stocks, relabeled.",
+  "Edward Jones: underweight international large caps kept as cautious; the favored international value slice is under 'value stocks'.",
+  "Morgan Stanley Research article: same unit as the existing record; not counted, its link added as a second source on that row.",
+  "Barclays Private Bank: 'upgrade' mapped to up, ordinary.",
+  "Deutsche Bank Wealth: direction set to not stated; 8,200 target kept."
+ ],
+ "records": [
+  {
+   "firm": "Amundi",
+   "unit": "Amundi Investment Institute",
+   "title": "2027 Investment Outlook: The Price of Power",
+   "published": "2026-11-19",
+   "authors": [
+    "Monica Defend",
+    "Vincent Mortier",
+    "Philippe d'Orgeval"
+   ],
+   "link": "https://research-center.amundi.com/article/2027-investment-outlook",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "combine quality fixed income and broad equity exposure with targeted investments in alternatives, private assets and commodities",
+    "note": "No U.S.-stock direction stated on the page."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": null,
+   "inflation": {
+    "quote": "Inflation is set to remain above central bank targets, but to ease over the course of the year"
+   },
+   "favors": [
+    "short-term bonds",
+    "emerging markets",
+    "investment-grade corporate bonds",
+    "dividend growers",
+    "infrastructure",
+    "private credit",
+    "hedge funds",
+    "commodities",
+    "industrials",
+    "financials"
+   ],
+   "cautious_on": [],
+   "favor_quote": "Emerging market debt with solid fundamentals and investment grade credit are key convictions for 2027.",
+   "risks": [
+    "geopolitics",
+    "government debt",
+    "AI spending slows",
+    "funding squeeze / supply disruptions"
+   ],
+   "risk_quote": "A funding squeeze, supply disruptions and geopolitical escalation are key downside risks",
+   "theme_quote": "Policy instability and momentum-driven flows will keep markets fragile.",
+   "terms": "Public research-center article, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Global GDP 3.3% for 2027 stated; no U.S. GDP figure on the page.",
+    "'emerging markets' here means EM debt; 'private credit' stands for 'private assets'; 'industrials'/'financials' from 'industrial automation and financial services'.",
+    "'40% probability assigned to alternative scenarios' (combined), not recession odds."
+   ],
+   "global_gdp_2027_pct": {
+    "value": 3.3,
+    "quote": "In 2027, we expect global GDP growth to reach 3.3%"
+   },
+   "other_quotes": [
+    {
+     "by": "On central banks worldwide (not the Fed alone)",
+     "text": "synchronised monetary tightening likely to peak in the first quarter"
+    }
+   ],
+   "global_gdp_note": "Global growth 3.3% in 2027; no U.S. figure."
+  },
+  {
+   "firm": "UBS",
+   "unit": "UBS Chief Investment Office (Global Wealth Management)",
+   "title": "Year Ahead 2027: Sustaining resilience (CIO Daily summary, 'Building resilience for 2027')",
+   "published": "2026-11-18",
+   "authors": [
+    "UBS Chief Investment Office"
+   ],
+   "link": "https://www.ubs.com/global/en/wealthmanagement/insights/chief-investment-office/house-view/daily/2026/latest-18112026.html",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": null,
+    "note": "The downgrade to Neutral is said of global stocks; the page gives no U.S.-specific rating."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": {
+    "value": null,
+    "quote": "Easing inflation should also allow bond yields to decline modestly later in the year."
+   },
+   "inflation": {
+    "quote": "Easing inflation should also allow bond yields to decline modestly later in the year."
+   },
+   "favors": [
+    "bonds",
+    "commodities",
+    "European stocks",
+    "industrials",
+    "health care",
+    "equal-weight index",
+    "emerging markets",
+    "high-yield bonds",
+    "gold",
+    "hedge funds",
+    "infrastructure"
+   ],
+   "cautious_on": [
+    "cash",
+    "large technology"
+   ],
+   "favor_quote": "Across asset classes, we see the most favorable risk-reward in bonds and commodities, followed by equities, with cash as our least preferred asset class.",
+   "risks": [
+    "inflation returns",
+    "government debt",
+    "geopolitics",
+    "AI spending slows",
+    "market concentration",
+    "Fed tightening"
+   ],
+   "risk_quote": "Sticky inflation, elevated government debt, and geopolitical risks could drive bond yields higher and equity markets lower.",
+   "theme_quote": "Our central message for 2027 is not to retreat from markets, but to take risk more deliberately.",
+   "terms": "Public UBS CIO page, no login (full Year Ahead PDF sits behind a registration form and was not used); quoted briefly with link.",
+   "notes": [
+    "Eurozone 2027 EPS growth forecast 15%: 'We forecast earnings growth of 15% in 2027, comparable with the S&P 500' (Eurozone, not S&P 500).",
+    "Gold target 'toward USD 5,000 an ounce by December 2027'."
+   ],
+   "global_stock_view": {
+    "direction": "neutral (downgraded from Attractive)",
+    "quote": "We have downgraded global equities from Attractive to Neutral."
+   }
+  },
+  {
+   "firm": "Capital Group",
+   "unit": "Capital Group (2027 Outlook; stock market outlook article)",
+   "title": "2027 Investment Outlook / Stock market outlook: 5 reasons to seek balance in 2027",
+   "published": "2026-12-16",
+   "authors": [
+    "Martin Romo",
+    "Chris Buchbinder",
+    "Mark Casey",
+    "Cheryl Frank",
+    "Nicholas J. Grace"
+   ],
+   "link": "https://www.capitalgroup.com/advisor/insights/articles/2027-stock-market-outlook.html",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "We could be in for a bumpy road in the year ahead",
+    "note": "No U.S.-stock direction or target given; theme is balance."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": null,
+   "inflation": null,
+   "favors": [
+    "dividend growers",
+    "international stocks",
+    "health care",
+    "consumer staples",
+    "emerging markets",
+    "bonds",
+    "industrial metals"
+   ],
+   "cautious_on": [],
+   "favor_quote": "That's why diversification in dividend-paying stocks and companies outside the U.S. is so important.",
+   "risks": [
+    "market concentration",
+    "AI spending slows",
+    "Fed tightening",
+    "geopolitics"
+   ],
+   "risk_quote": "Investor concerns about the AI boom, rising interest rates and ongoing geopolitical conflicts brought market volatility back to the forefront.",
+   "theme_quote": "This is a market that should be carefully navigated, and I think a balanced approach is critical.",
+   "terms": "Public advisor-site article, no login (site says intended for U.S. residents); quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Landing page dated Dec 16 2026; stock article Dec 3 2026.",
+    "'consumer staples' is a new favored label (Cheryl Frank: 'healthcare and consumer staples').",
+    "Fed tightening label from 'rising interest rates' in the text."
+   ]
+  },
+  {
+   "firm": "KKR",
+   "unit": "KKR Global Macro & Asset Allocation (Henry McVey)",
+   "title": "Outlook for 2027: Escalator to Staircase (Insights Vol. 16.4)",
+   "published": "2026-12",
+   "authors": [
+    "Henry H. McVey"
+   ],
+   "link": "https://www.kkr.com/content/dam/kkr/insights/pdf/2027-outlook-escalator-to-staircase.pdf",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "Following the late 2026 correction, we now target approximately 8,200 at year end 2027"
+   },
+   "sp500_target_end_2027": {
+    "value": 8200,
+    "quote": "we now target approximately 8,200 at year end 2027",
+    "note": "About 12% above KKR's assumed 2026 year-end start of 7,300."
+   },
+   "sp500_eps_2027": {
+    "value": 406,
+    "quote": "We forecast 2027 EPS of $406 versus bottom-up consensus of $428"
+   },
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": {
+    "value": 2.5,
+    "quote": "forecasting real GDP growth of 2.5% in 2027"
+   },
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": 2,
+    "end_2027_rate": "4.625 (by mid-2027, then hold)",
+    "quote": "We expect two additional hikes in the first half of 2027, taking Fed funds to 4.625% by mid-2027"
+   },
+   "ten_year_yield_2027": {
+    "value": 4.75,
+    "quote": "We are now forecasting 4.75% at year end 2027"
+   },
+   "inflation": {
+    "quote": "forecasting CPI of 2.7% in 2027 and 2.5% in 2028"
+   },
+   "favors": [
+    "infrastructure",
+    "alternatives",
+    "investment-grade corporate bonds",
+    "short-term bonds",
+    "health care"
+   ],
+   "cautious_on": [],
+   "favor_quote": "Overweight collateral-based cash flows, especially around energy, power, and logistics.",
+   "risks": [
+    "inflation returns",
+    "Fed tightening",
+    "high valuations"
+   ],
+   "risk_quote": "Inflationary pressures are once again broadening in the U.S., reinforcing our more hawkish monetary policy outlook.",
+   "theme_quote": "we want to build more resilient portfolios that are less correlated and less concentrated than the S&P 500.",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Equities row: 'More constructive after the correction, but we still have lower forward expectations'.",
+    "'short-term bonds' = 'shorter duration, high-quality corporate debt'; 'alternatives' = Healthcare Royalties, Asset Based Finance, Sports; 'health care' = equity leadership shift 'to include Biotechnology, Healthcare'.",
+    "Web page https://www.kkr.com/insights/outlook (raw kkr.txt) dated December 2026 links the PDF."
+   ]
+  },
+  {
+   "firm": "Apollo",
+   "unit": "Apollo (Chief Economist Torsten Slok)",
+   "title": "2027 Outlook From Apollo's Chief Economist",
+   "published": "2026-12-07",
+   "authors": [
+    "Torsten Slok"
+   ],
+   "link": "https://www.apollo.com/insights-news/insights/2026/12/2027-outlook-from-apollo-chief-economist",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "the outlook for 2027 hinges on what happens with AI, and we are starting to see some cracks develop in the investment thesis",
+    "note": "No U.S.-stock direction stated."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": null,
+   "inflation": {
+    "quote": "the consensus expects solid growth of about 2% and elevated inflation hovering around 3% in 2027",
+    "note": "Consensus figure cited, not Apollo's own forecast."
+   },
+   "favors": [],
+   "cautious_on": [],
+   "favor_quote": null,
+   "risks": [
+    "AI spending slows",
+    "inflation returns",
+    "government debt",
+    "geopolitics"
+   ],
+   "risk_quote": "Dwindling demand for long-duration Treasuries and worries about US fiscal sustainability are likely to push rates higher still.",
+   "theme_quote": "Higher-for-longer interest rates and how the AI story plays out are likely to have an outsized influence on the economy in the year ahead.",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Short summary page; the full 'Macro Outlook' download was not opened. GDP 2% is consensus, so us_gdp_2027_pct left null."
+   ],
+   "other_quotes": [
+    {
+     "by": "On interest rates (no Fed path stated)",
+     "text": "we expect rates to stay higher for longer, with a persistently higher rate environment in 2027"
+    }
+   ]
+  },
+  {
+   "firm": "Neuberger Berman",
+   "unit": "Neuberger (Asset Allocation Committee / CIOs)",
+   "title": "Solving for 2027",
+   "published": null,
+   "authors": [],
+   "link": "https://www.nb.com/solving",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "Higher long-end rates and the start of a rate-hike cycle, even a modest one, are reasons for caution",
+    "note": "Public equities: caution on rate- and energy-sensitive industries; no overall U.S.-stock direction."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": null,
+    "end_2027_rate": null,
+    "quote": "The Fed has an inflation challenge, while the ECB has a growth problem"
+   },
+   "ten_year_yield_2027": null,
+   "inflation": {
+    "quote": "Inflation could re-accelerate and force central banks to hike more than the markets expect."
+   },
+   "favors": [
+    "quality",
+    "infrastructure",
+    "industrials",
+    "short-term bonds",
+    "financials",
+    "health care"
+   ],
+   "cautious_on": [
+    "AI infrastructure"
+   ],
+   "favor_quote": "We favor companies with defensible competitive moats and sturdy balance sheets spanning technology, cyclicals and health care.",
+   "risks": [
+    "government debt",
+    "inflation returns",
+    "Fed tightening",
+    "AI spending slows"
+   ],
+   "risk_quote": "More worrisome is the enormous debt burden on the horizon.",
+   "theme_quote": "investors should be more discerning and shift their focus from broad AI-related exposure toward asset classes, sectors and companies that stand to benefit most",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Publication date not printed on the page; 2027 annual outlook with webinar replay. Kept since it is clearly the 2027 annual piece; flag if a date is needed.",
+    "'AI infrastructure' caution from: 'Data center exposure now carries political risk that sits outside fundamentals.'",
+    "'industrials' also covers 'infrastructure, industrials and defense'; 'financials' from credit view."
+   ]
+  },
+  {
+   "firm": "Northern Trust",
+   "unit": "Northern Trust Asset Management",
+   "title": "2027 Outlook: Three Portfolio Calls (Out of Sync: Three Bold Calls for 2027)",
+   "published": null,
+   "authors": [],
+   "link": "https://ntam.northerntrust.com/en-us/individual/insights/global-investment-outlook",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "Global equity labels can hide concentration. Review revenue, sector and rate exposures beneath the benchmark.",
+    "note": "No U.S.-stock direction stated."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": null,
+    "end_2027_rate": null,
+    "quote": "The Federal Reserve is likely to raise rates once more and then hold",
+    "note": "One more hike; its month is not given, so not counted as a 2027 hike."
+   },
+   "ten_year_yield_2027": null,
+   "inflation": null,
+   "favors": [
+    "Chinese consumer stocks"
+   ],
+   "cautious_on": [],
+   "favor_quote": "Consider household-driven exposure, such as consumer staples and discretionary, as a satellite position",
+   "risks": [
+    "market concentration",
+    "government debt"
+   ],
+   "risk_quote": "Artificial intelligence investment, government borrowing and trade friction are pulling economies and markets in different directions",
+   "theme_quote": "We expect monetary policy divergence to become a defining portfolio issue in 2027.",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Favors refer to Chinese consumer stocks, not U.S.",
+    "Page undated; it calls the December 2026 Central Economic Work Conference something to 'watch', so it was published before mid-December 2026."
+   ]
+  },
+  {
+   "firm": "Lazard",
+   "unit": "Lazard Asset Management (Chief Market Strategist Ronald Temple)",
+   "title": "Global Outlook 2027: Resilient Growth, Unsettled World",
+   "published": "2026-12-07",
+   "authors": [
+    "Ronald Temple"
+   ],
+   "link": "https://www.lazardassetmanagement.com/us/en_us/research-insights/investment-insights/investment-research/global-outlook-2027",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "this is not a bearish call on US equities as much as a bullish call on non-US stocks",
+    "note": "Relative call: non-US to outperform U.S.; no absolute U.S. direction."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": {
+    "value": null,
+    "quote": "real GDP growth of over 2% expected to continue into the next year",
+    "note": "'over 2%', no point figure."
+   },
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": null,
+    "end_2027_rate": "4.25-4.50",
+    "quote": "I expect the Federal Open Market Committee to raise rates to 4.25%–4.5% in the first quarter and then end the tightening cycle"
+   },
+   "ten_year_yield_2027": null,
+   "inflation": {
+    "quote": "In 2027, US inflation is likely to remain well above the Fed’s 2% target, at least through the first half of the year"
+   },
+   "favors": [
+    "international stocks"
+   ],
+   "cautious_on": [],
+   "favor_quote": "Non-US equities are likely to deliver stronger relative performance versus US peers",
+   "risks": [
+    "geopolitics",
+    "AI spending slows",
+    "government debt",
+    "inflation returns"
+   ],
+   "risk_quote": "Apart from excessive AI enthusiasm, my second biggest concern regarding the US outlook relates to fiscal deficits.",
+   "theme_quote": "Once again, I find myself expecting volatility in 2027 with risk to the downside.",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Fed path conditional on an 'unstable equilibrium in Iran' in 1H 2027. Also expects the dollar to weaken and 'higher for longer' rates."
+   ]
+  },
+  {
+   "firm": "Edward Jones",
+   "unit": "Edward Jones Investment Strategy",
+   "title": "2027 Outlook: Slowing, not stalling – Navigating a maturing bull market and AI cycle",
+   "published": "2026-11-27",
+   "authors": [
+    "Mona Mahajan",
+    "James McCann",
+    "Angelo Kourkafas",
+    "Brian Therien",
+    "Brock Weimer"
+   ],
+   "link": "https://www.edwardjones.com/us-en/market-news-insights/stock-market-news/annual-market-outlook",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "we see the bull market continuing in 2027"
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": {
+    "value": 15,
+    "quote": "We would expect 30% earnings growth to moderate to about 15%"
+   },
+   "us_gdp_2027_pct": {
+    "value": 2.0,
+    "quote": "our forecast for GDP growth to slow from around 2.5% at the end of this year to 2% by the end of 2027",
+    "note": "Q4/Q4."
+   },
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": null,
+    "end_2027_rate": "4.25-4.75",
+    "quote": "we expect one to two additional rate hikes, bringing the federal funds rate into the 4.25%–4.75% range",
+    "note": "Timing of the one-to-two hikes not split between Dec 2026 and 2027; 'pausing its rate hiking cycle in the first half of next year'."
+   },
+   "ten_year_yield_2027": {
+    "value": 5.0,
+    "range": [
+     4.75,
+     5.25
+    ],
+    "quote": "We expect the benchmark 10-year Treasury yield to average close to 5.0% in 2027, generally fluctuating in the 4.75%–5.25% range."
+   },
+   "inflation": {
+    "quote": "Overall, we expect core inflation to average about 2.5% in 2027."
+   },
+   "favors": [
+    "large companies",
+    "mid-size companies",
+    "value stocks",
+    "investment-grade corporate bonds",
+    "high-yield bonds"
+   ],
+   "cautious_on": [
+    "international stocks"
+   ],
+   "favor_quote": "Equity — overweight overall; overweight for U.S. large-cap stocks and U.S. mid-cap stocks",
+   "risks": [
+    "AI spending slows",
+    "inflation returns",
+    "geopolitics"
+   ],
+   "risk_quote": "A large correction in AI stocks would weigh heavily on growth",
+   "theme_quote": "Our message for 2027 is slowing, not stalling.",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Cautious 'international stocks' = underweight international large-cap; favors 'international developed-market value stocks'. Both appear in the same piece."
+   ]
+  },
+  {
+   "firm": "RBC",
+   "unit": "RBC Wealth Management (Global Insight 2027 Outlook: United States)",
+   "title": "Global Insight 2027 Outlook: United States",
+   "published": "2026-12-08",
+   "authors": [
+    "Kelly Bogdanova",
+    "Michael Schuette",
+    "Thomas Garretson"
+   ],
+   "link": "https://www.rbcwealthmanagement.com/en-us/insights/global-insight-2027-outlook-united-states",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "the AI development cycle will likely be uneven in 2027 and could inject volatility into the S&P 500",
+    "note": "No direction or index target on the page."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": {
+    "value": null,
+    "quote": "could still rise at an above-average double-digit rate in 2027",
+    "note": "Double-digit, no figure."
+   },
+   "us_gdp_2027_pct": null,
+   "recession_odds": {
+    "value": null,
+    "quote": "barring heightened recession risks, which is not our base case"
+   },
+   "fed": {
+    "hikes_in_2027": 1,
+    "end_2027_rate": "4.50 (upper bound)",
+    "quote": "We anticipate two more Fed rate hikes, one in Dec. 2026 and the next in Jan. 2027, bringing the upper-bound target rate to 4.5 percent.",
+    "note": "The chart caption on the same page dates the second hike March 2027."
+   },
+   "ten_year_yield_2027": {
+    "value": 4.75,
+    "range": [
+     4.5,
+     5.0
+    ],
+    "quote": "the 10-year Treasury yield to range from 4.5 percent to 5.0 percent"
+   },
+   "inflation": null,
+   "favors": [
+    "dividend growers",
+    "equal-weight index"
+   ],
+   "cautious_on": [],
+   "favor_quote": "We start the year favoring dividend-growth stocks and the S&P 500 Equal Weight Index.",
+   "risks": [
+    "power grid limits",
+    "AI spending slows"
+   ],
+   "risk_quote": "We think data center permitting and power infrastructure bottlenecks are the greatest near- and medium-term risks for the domestic AI cycle.",
+   "theme_quote": "AI should remain the key swing factor for the stock market. The bond market will likely have to navigate a less predictable Fed.",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Different unit from RBC Capital Markets' press-reported 8,050 target in outlooks_more.json.",
+    "10-year range midpoint 4.75 used as value."
+   ]
+  },
+  {
+   "firm": "Russell Investments",
+   "unit": "Russell Investments (Global Market Outlook)",
+   "title": "2027 Global Market Outlook",
+   "published": "2026-12-01",
+   "authors": [
+    "Paul Eitelman"
+   ],
+   "link": "https://russellinvestments.com/content/ri/us/en/insights/global-market-outlook.html",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "keep us constructive on the market outlook into 2027",
+    "note": "Global view, not U.S.-specific."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": null,
+   "inflation": {
+    "quote": "the Federal Reserve and most private sector forecasters expect a gradual return to price stability over the next few years. We agree with this baseline."
+   },
+   "favors": [
+    "Japan",
+    "alternatives",
+    "private credit",
+    "hedge funds",
+    "infrastructure"
+   ],
+   "cautious_on": [
+    "corporate credit"
+   ],
+   "favor_quote": "In public markets, we favor equities over corporate credit.",
+   "risks": [
+    "inflation returns",
+    "funding squeeze / supply disruptions",
+    "geopolitics"
+   ],
+   "risk_quote": "there is a risk that an adverse sentiment shock turns into a fundamental shock if lower quality issuers can’t access the funding they need",
+   "theme_quote": "We remain constructive, expecting resilient growth and broadening earnings.",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "'This outlook reflects our views as of December 1, 2026.' Canada recession risk 35% (not U.S.); says the comparable U.S. risk is lower but gives no number.",
+    "'alternatives' = private equity; 'private credit' = investment grade private credit.",
+    "Page also has a 'Financial Professional' audience switcher; content itself opened without a gate."
+   ],
+   "global_stock_view": {
+    "direction": "up",
+    "quote": "Russell Investments remains constructive, expecting resilient growth and broadening earnings."
+   }
+  },
+  {
+   "firm": "Janus Henderson",
+   "unit": "Janus Henderson Investors (Jeremiah Buckley, U.S. large caps)",
+   "title": "U.S. large caps in 2027: Focus shifts to AI monetization and inflation",
+   "published": "2026-11-18",
+   "authors": [
+    "Jeremiah Buckley"
+   ],
+   "link": "https://www.janushenderson.com/en-us/investor/article/u-s-large-caps-in-2027-focus-shifts-to-ai-monetization-and-inflation/",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "As we look toward 2027, we remain constructive on U.S. large-cap equities."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": null,
+   "inflation": {
+    "quote": "We believe the economy can manage inflation near current levels and work through existing supply constraints."
+   },
+   "favors": [
+    "quality",
+    "consumer discretionary",
+    "financials"
+   ],
+   "cautious_on": [
+    "defensive stocks"
+   ],
+   "favor_quote": "we see attractive opportunities in quality growth stocks, particularly in select consumer and financial services companies",
+   "risks": [
+    "inflation returns",
+    "AI spending slows"
+   ],
+   "risk_quote": "whether companies can turn substantial AI investment into stronger profits and cash flow",
+   "theme_quote": "Can a broader set of companies convert AI spending into profits and cash flow?",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "One portfolio manager's 2027 outlook article (U.S. large caps), not a house-wide macro outlook. A companion 'Fixed Income outlook 2027' was saved (raw janus_fi.txt) but not coded.",
+    "'defensive stocks' from: 'We remain cautious on defensives'."
+   ]
+  },
+  {
+   "firm": "Truist",
+   "unit": "Truist Advisory Services, Investment Advisory Group (Keith Lerner)",
+   "title": "2027 Annual Outlook: More in the tank",
+   "published": "2026-12-02",
+   "authors": [
+    "Keith Lerner"
+   ],
+   "link": "https://www.truist.com/content/dam/truist-bank/us/en/documents/article/wealth/insights/2027-annual-outlook-more-in-the-tank.pdf",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "We continue to give this bull market the benefit of the doubt."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": {
+    "value": null,
+    "quote": "digit earnings growth, slightly below consensus estimates, could deliver double-digit gains",
+    "note": "Low double digits, no figure."
+   },
+   "us_gdp_2027_pct": {
+    "value": 2.2,
+    "quote": "Real GDP growth estimates │ Annual % change, year over year | United States 2026 2.4% 2027 2.2%",
+    "note": "Chart table; quote assembled from consecutive table cells."
+   },
+   "recession_odds": {
+    "value": null,
+    "quote": "That resilience supports our view that the economy can power through the obstacles in 2027."
+   },
+   "fed": {
+    "hikes_in_2027": null,
+    "end_2027_rate": null,
+    "quote": "the Federal Reserve (Fed) remains in tightening mode",
+    "note": "No 2027 rate path given."
+   },
+   "ten_year_yield_2027": {
+    "value": null,
+    "quote": "With the 10-year U.S. Treasury yield around 5%",
+    "note": "Current level, not a forecast."
+   },
+   "inflation": null,
+   "favors": [
+    "large companies",
+    "large technology",
+    "health care",
+    "energy",
+    "emerging markets",
+    "high-yield bonds"
+   ],
+   "cautious_on": [
+    "international stocks"
+   ],
+   "favor_quote": "Overweight U.S. large caps, given the valuation reset and robust earnings trends.",
+   "risks": [
+    "Fed tightening",
+    "inflation returns",
+    "geopolitics"
+   ],
+   "risk_quote": "A tighter policy stance or persistently elevated intermediate- and long-term rates could pressure growth, valuations, and consumers.",
+   "theme_quote": "year, the bull market likely has more in the tank",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "'large technology' from the growth tilt and 'Technology' sector favorite; 'international stocks' = 'Stay underweight international developed markets'. Favored sectors marker: '► Technology► Health care► Energy'.",
+    "PDF says 'From the Investment Advisory Group of Truist Advisory Services, Inc.'; it links from the open page truist.com/wealth/insights/special-commentary/annual-outlook.",
+    "Quotes from the PDF are line-wrapped in the raw text; checked with whitespace collapsed."
+   ]
+  },
+  {
+   "firm": "Barclays",
+   "unit": "Barclays Private Bank (Outlook 2027)",
+   "title": "Outlook 2027 (Barclays Private Bank)",
+   "published": "2026-11-16",
+   "authors": [
+    "Julien Lafargue"
+   ],
+   "link": "https://privatebank.barclays.com/insights/outlook-2027-11-2026/",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": "up",
+    "strength": "ordinary",
+    "quote": "We turn positive on US equities, consolidating our AI exposure where earnings delivery and quality are strongest.",
+    "note": "The firm's word is a turn to positive ('the move is modest'); shown as up, ordinary wording."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": {
+    "value": 2.1,
+    "quote": "a gradual slowdown in gross domestic product (GDP) growth from 2.4% in 2026 to 2.1% in 2027"
+   },
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": null,
+    "end_2027_rate": null,
+    "quote": "we expect a couple more rate hikes around the turn of the year, before what could be a long pause",
+    "note": "Hikes straddle Dec 2026/early 2027; not split."
+   },
+   "ten_year_yield_2027": null,
+   "inflation": {
+    "quote": "That should keep inflation well above the Fed’s target for most of 2027."
+   },
+   "favors": [
+    "investment-grade corporate bonds",
+    "alternatives",
+    "inflation-linked bonds",
+    "gold",
+    "infrastructure"
+   ],
+   "cautious_on": [
+    "European stocks",
+    "Japan",
+    "commodities",
+    "high-yield bonds"
+   ],
+   "favor_quote": "We therefore favour selected AI adopters and enabling infrastructure, such as grid and power suppliers",
+   "risks": [
+    "inflation returns",
+    "government debt",
+    "AI-related debt",
+    "geopolitics"
+   ],
+   "risk_quote": "Inflation surprises, as well as strains in government bond markets and AI financing, remain the main risks",
+   "theme_quote": "Our central case for 2027 is a resilient economy, with energy prices and interest rates shaping the outlook and AI supporting growth.",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Different unit from the first pass's 'Barclays (equity strategy)' 8,700 target.",
+    "Scenario weights: 50% 'Steady Groove' (central), 10% 'Great Crescendo', 40% 'Broken Time' downside (stagflation 15%, growth/AI shock 15%, fiscal 10%). Not recession odds.",
+    "'Japan' and 'commodities' added to cautious_on ('We maintain a cautious view on Japan'; 'We are cautious on commodities')."
+   ]
+  },
+  {
+   "firm": "Allianz Global Investors",
+   "unit": "Allianz Global Investors (Outlook 2027)",
+   "title": "Outlook 2027",
+   "published": null,
+   "authors": [
+    "Michael Heldmann"
+   ],
+   "link": "https://www.allianzgi.com/en/insights/outlook-2027",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "US equities benefit from robust AI-led earnings, but elevated valuations and rising real yields require judgement.",
+    "note": "Mixed language, no stated U.S. direction."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": {
+    "value": 16,
+    "quote": "we expect US earnings to grow by around 16%"
+   },
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": null,
+    "end_2027_rate": "4.75 (by June 2027)",
+    "quote": "We expect the Fed to raise rates to 4.75% by June 2027, with risks skewed towards more."
+   },
+   "ten_year_yield_2027": {
+    "value": null,
+    "quote": "the 10-year US Treasury yield is closer to its theoretical fair-value range, broadly consistent with nominal growth, at around 4.5% to 5% in this cycle",
+    "note": "Fair-value range, not a year-end forecast."
+   },
+   "inflation": {
+    "quote": "Our highest conviction is that inflation will remain high almost everywhere."
+   },
+   "favors": [
+    "emerging markets",
+    "dividend growers",
+    "financials",
+    "bonds",
+    "Japan"
+   ],
+   "cautious_on": [],
+   "favor_quote": "We prefer emerging markets, which benefit from exceptionally strong earnings growth while remaining under-owned globally.",
+   "risks": [
+    "geopolitics",
+    "inflation returns",
+    "AI spending slows",
+    "Fed tightening"
+   ],
+   "risk_quote": "The key risk for investors is that rising interest rates, driven by central bank tightening and heavy borrowing by governments and AI firms, make it harder for investment projects worldwide to generate attractive returns.",
+   "theme_quote": "The economic cycle looks set to remain resilient in 2027, with solid growth, stubborn inflation and further central bank rate hikes.",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "No publication date shown; data notes 'as of 11 November 2026', so published after that.",
+    "'bonds' = US Treasuries case ('We don’t need a recession to make the case for US Treasuries')."
+   ]
+  },
+  {
+   "firm": "Deutsche Bank",
+   "unit": "Deutsche Bank Private Bank / Wealth (CIO, PERSPECTIVES Annual Outlook 2027)",
+   "title": "PERSPECTIVES: Annual Outlook 2027 – Resilient portfolios in challenging times",
+   "published": "2026-12",
+   "authors": [
+    "Christian Nolting"
+   ],
+   "link": "https://wealth.db.com/dam/deutschewealth/insights/investing-insights/economic-and-market-outlook/2027/perspectives-annual-outlook-2027.pdf",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "We expect 2027 to be another good year for equities",
+    "note": "Said of stocks in general. The direction was first inferred from the 8,200 target, which this page does not do; the target stays in the target column."
+   },
+   "sp500_target_end_2027": {
+    "value": 8200,
+    "quote": "United States (S&P 500)8,200",
+    "note": "Table 'Asset class forecasts for end-December 2027'."
+   },
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": {
+    "value": 2.0,
+    "quote": "For the US, GDP growth Q4/Q4 is 2.5% in 2026 and 2.0% in 2027.",
+    "note": "Q4/Q4."
+   },
+   "recession_odds": null,
+   "fed": {
+    "hikes_in_2027": null,
+    "end_2027_rate": "4.25-4.50",
+    "quote": "United States (federal funds rate)4.25-4.50",
+    "note": "End-2027 forecast table; text: 'we expect most of the major ones to hike rates further in 2027'."
+   },
+   "ten_year_yield_2027": {
+    "value": 4.7,
+    "quote": "10-year US Treasury and German Bund yields are expected to be at 4.70% and 3.30% respectively by end-year"
+   },
+   "inflation": {
+    "quote": "We forecast that the average annual rate of inflation will fall in the US from 3.4% in 2026 to 2.9% in 2027"
+   },
+   "favors": [
+    "bonds"
+   ],
+   "cautious_on": [],
+   "favor_quote": "Positive real yields will maintain the appeal of bonds",
+   "risks": [
+    "geopolitics",
+    "AI spending slows",
+    "inflation returns",
+    "government debt"
+   ],
+   "risk_quote": "three quite distinct themes will overshadow the investment landscape in 2027. They are geopolitics, artificial intelligence (AI) and inflation",
+   "theme_quote": "Our emphasis on resilience in this annual outlook does not imply that we have a negative view of 2027.",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Different unit from the press-reported Deutsche Bank Research target in outlooks_more.json. Earnings growth 18% cited is analysts' consensus, not DB's own, so not recorded.",
+    "Quotes from the forecast table appear as rendered in the raw PDF text (no space before the number)."
+   ]
+  },
+  {
+   "firm": "MFS",
+   "unit": "MFS Investment Management (2027 key themes)",
+   "title": "2027 Key Themes",
+   "published": "2026-11-30",
+   "authors": [],
+   "link": "https://www.mfs.com/en-us/individual-investor/insights/market-insights/key-themes/2027-key-themes.html",
+   "source_type": "primary",
+   "us_stocks": {
+    "direction": null,
+    "strength": null,
+    "quote": "Bonds are at yield parity with equities.",
+    "note": "No U.S.-stock direction stated."
+   },
+   "sp500_target_end_2027": null,
+   "sp500_eps_2027": null,
+   "sp500_eps_growth_2027_pct": null,
+   "us_gdp_2027_pct": null,
+   "recession_odds": null,
+   "fed": null,
+   "ten_year_yield_2027": null,
+   "inflation": null,
+   "favors": [
+    "investment-grade corporate bonds",
+    "health care",
+    "bonds"
+   ],
+   "cautious_on": [],
+   "favor_quote": "Favor high-quality credit over long-dated sovereigns to capture carry with less exposure to fiscal slippage.",
+   "risks": [
+    "government debt",
+    "AI-related debt"
+   ],
+   "risk_quote": "weaker fiscal credibility poses a more lasting risk",
+   "theme_quote": "The AI debate is shifting from who builds capacity to who keeps the profits.",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use.",
+   "notes": [
+    "Published date approximated from 'As of 30 November 2026' data footnote.",
+    "Thematic piece; no macro numbers."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "firm": "Amundi",
+   "unit": "Amundi Investment Institute",
+   "link": "https://research-center.amundi.com/article/2027-investment-outlook",
+   "type": "primary",
+   "terms": "Public research-center article, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "UBS",
+   "unit": "UBS Chief Investment Office (Global Wealth Management)",
+   "link": "https://www.ubs.com/global/en/wealthmanagement/insights/chief-investment-office/house-view/daily/2026/latest-18112026.html",
+   "type": "primary",
+   "terms": "Public UBS CIO page, no login (full Year Ahead PDF sits behind a registration form and was not used); quoted briefly with link."
+  },
+  {
+   "firm": "Capital Group",
+   "unit": "Capital Group (2027 Outlook; stock market outlook article)",
+   "link": "https://www.capitalgroup.com/advisor/insights/articles/2027-stock-market-outlook.html",
+   "type": "primary",
+   "terms": "Public advisor-site article, no login (site says intended for U.S. residents); quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "KKR",
+   "link": "https://www.kkr.com/content/dam/kkr/insights/pdf/2027-outlook-escalator-to-staircase.pdf",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "Apollo",
+   "link": "https://www.apollo.com/insights-news/insights/2026/12/2027-outlook-from-apollo-chief-economist",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "Neuberger Berman",
+   "link": "https://www.nb.com/solving",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "Northern Trust",
+   "link": "https://ntam.northerntrust.com/en-us/individual/insights/global-investment-outlook",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "Lazard",
+   "link": "https://www.lazardassetmanagement.com/us/en_us/research-insights/investment-insights/investment-research/global-outlook-2027",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "Edward Jones",
+   "link": "https://www.edwardjones.com/us-en/market-news-insights/stock-market-news/annual-market-outlook",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "RBC",
+   "link": "https://www.rbcwealthmanagement.com/en-us/insights/global-insight-2027-outlook-united-states",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "Russell Investments",
+   "link": "https://russellinvestments.com/content/ri/us/en/insights/global-market-outlook.html",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "Janus Henderson",
+   "link": "https://www.janushenderson.com/en-us/investor/article/u-s-large-caps-in-2027-focus-shifts-to-ai-monetization-and-inflation/",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "Truist",
+   "link": "https://www.truist.com/content/dam/truist-bank/us/en/documents/article/wealth/insights/2027-annual-outlook-more-in-the-tank.pdf",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "Barclays",
+   "link": "https://privatebank.barclays.com/insights/outlook-2027-11-2026/",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "Allianz Global Investors",
+   "link": "https://www.allianzgi.com/en/insights/outlook-2027",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "Deutsche Bank",
+   "link": "https://wealth.db.com/dam/deutschewealth/insights/investing-insights/economic-and-market-outlook/2027/perspectives-annual-outlook-2027.pdf",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  },
+  {
+   "firm": "MFS",
+   "link": "https://www.mfs.com/en-us/individual-investor/insights/market-insights/key-themes/2027-key-themes.html",
+   "terms": "Public page on the firm's own site, no login; quoted briefly with link for personal, non-commercial use."
+  }
+ ]
+}

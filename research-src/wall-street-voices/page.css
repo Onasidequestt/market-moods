@@ -38,10 +38,16 @@
   .ws-split .ws-bar i.ws-nsb { color: var(--ink-2); background: repeating-linear-gradient(135deg, transparent 0 6px, var(--ws-shade) 6px 12px); }
   .ws-split p { margin: 6px 0 0; font-size: 13px; color: var(--ink-2); }
   /* outlook grid */
-  .ws-grid { border-top: 1px solid var(--line); }
+  .ws-grid { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .ws-grid > .ws-grow + .ws-grow, .ws-gfold > .ws-grow + .ws-grow { border-top: 1px solid var(--line); }
+  .ws-grid > .ws-grow.ws-same, .ws-gfold > .ws-grow.ws-same { border-top: 1px dashed var(--line); }
+  .ws-grow.ws-same > summary .ws-gf b::before { content: "\21B3\00A0"; color: var(--ink-3); font-weight: 400; }
+  details.ws-quiet { margin: 0; padding-top: 0; border-top: 1px solid var(--line); }
+  details.ws-quiet > summary { padding: 12px 4px; }
+  .ws-gfold { border-top: 1px solid var(--line); }
+  .ws-note { margin: 0 0 8px; font-size: 12.5px; color: var(--ink-3); }
   .ws-grow > summary, .ws-ghead { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.05fr) minmax(0, 1fr) minmax(0, .7fr) minmax(0, 1fr) minmax(0, .9fr) 18px; gap: 12px; align-items: center; padding: 10px 4px; }
   .ws-ghead { font-size: 11.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); border-bottom: 1px solid var(--line); }
-  .ws-grow { border-bottom: 1px solid var(--line); }
   .ws-grow > summary { cursor: pointer; list-style: none; font-size: 14px; }
   .ws-grow > summary::-webkit-details-marker { display: none; }
   .ws-grow > summary:hover { background: var(--track); }
@@ -73,8 +79,10 @@
   .ws-hk h4 b { display: block; font-size: 26px; line-height: 1.05; color: var(--ink); }
   .ws-hk ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
   .ws-hk li { font-size: 12.5px; color: var(--ink); padding: 3px 8px; border-radius: 6px; background: var(--track); overflow-wrap: anywhere; }
+  .ws-hk.ws-hkw { grid-column: 1 / -1; min-height: 0; } .ws-hk.ws-hkw ul { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+  .ws-hk li small { color: var(--ink-3); font-size: 11.5px; }
   .ws-hk.ws-none { border-style: dashed; } .ws-hk.ws-none li { background: transparent; color: var(--ink-3); padding-left: 0; }
-  @media (max-width: 440px) { .ws-hikes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 440px) { .ws-hikes { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ws-hk.ws-hkw ul { grid-template-columns: minmax(0, 1fr); } }
   .ws-quotes { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
   .ws-quotes b { color: var(--ink); }
   /* number strips */

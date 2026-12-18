@@ -1,7 +1,8 @@
 """Builds data/wall-street-voices.json, a one-time snapshot taken Dec 17 to 18, 2026 (it does not update). Python standard library only.
 Inputs (read only, all in inputs/ except the market files):
   inputs/v2.json             strategist board, investor surveys, on-air clip reading, headline counts
-  inputs/outlooks.json       firms' 2027 outlook documents (quotes, targets, Fed path, yields, risks, favored areas)
+  inputs/outlooks.json       firms' 2027 outlook documents (quotes, targets, Fed path, yields, risks, favored areas), first pass
+  inputs/outlooks_added.json further outlooks from the firms' own documents (later passes, same record structure; edits listed in the file)
   inputs/positioning.json    what the money did: CFTC futures, SEC buybacks and insider filings, OCC options (FINRA and ICI held but not shown)
   inputs/forecasters.json    Livingston, SPF, NY Fed SME, Fed SEP, CFO Survey, NABE, Polymarket (Kalshi links only)
   inputs/analysts.json       FactSet bottom-up target and ratings, LSEG P/E, strategists' target history
@@ -15,7 +16,7 @@ from datetime import datetime
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(H, "..", "..")
 P = os.path.join(H, "inputs")
 J = lambda *p: json.load(open(os.path.join(*p)))
-V2, OL, PO, FC, AN, TR = J(P, "v2.json"), J(P, "outlooks.json"), J(P, "positioning.json"), J(P, "forecasters.json"), J(P, "analysts.json"), J(P, "transcripts.json")
+V2, OL, OA, PO, FC, AN, TR = J(P, "v2.json"), J(P, "outlooks.json"), J(P, "outlooks_added.json"), J(P, "positioning.json"), J(P, "forecasters.json"), J(P, "analysts.json"), J(P, "transcripts.json")
 MC = J(ROOT, "data", "market-cycle.json")["src"]["spx"]
 MK = next(x for x in J(ROOT, "data", "market.json")["indexes"] if x["key"] == "sp500")["daily"]
 
@@ -30,16 +31,43 @@ SHORT = {"Goldman Sachs Research (US equity strategy)": "Goldman Sachs Research"
          "BofA Global Research (press release)": "BofA Global Research", "Wells Fargo Investment Institute": "Wells Fargo Inv. Institute",
          "BlackRock Investment Institute": "BlackRock Inv. Institute", "Vanguard (Investment Strategy Group)": "Vanguard", "LPL Research": "LPL Research",
          "Invesco Strategy & Insights": "Invesco", "Nuveen Global Investment Committee": "Nuveen", "T. Rowe Price": "T. Rowe Price",
-         "Barclays (equity strategy)": "Barclays", "Jefferies (equity strategy)": "Jefferies"}
+         "Barclays (equity strategy)": "Barclays (equity strategy)", "Jefferies (equity strategy)": "Jefferies",
+         "Amundi Investment Institute": "Amundi", "UBS Chief Investment Office (Global Wealth Management)": "UBS Chief Investment Office",
+         "Capital Group (2027 Outlook; stock market outlook article)": "Capital Group", "KKR Global Macro & Asset Allocation (Henry McVey)": "KKR",
+         "Apollo (Chief Economist Torsten Slok)": "Apollo", "Neuberger (Asset Allocation Committee / CIOs)": "Neuberger Berman",
+         "Northern Trust Asset Management": "Northern Trust", "Lazard Asset Management (Chief Market Strategist Ronald Temple)": "Lazard",
+         "Edward Jones Investment Strategy": "Edward Jones", "RBC Wealth Management (Global Insight 2027 Outlook: United States)": "RBC Wealth Mgmt",
+         "Russell Investments (Global Market Outlook)": "Russell Investments", "Janus Henderson Investors (Jeremiah Buckley, U.S. large caps)": "Janus Henderson",
+         "Truist Advisory Services, Investment Advisory Group (Keith Lerner)": "Truist", "Barclays Private Bank (Outlook 2027)": "Barclays Private Bank",
+         "Allianz Global Investors (Outlook 2027)": "Allianz Global Investors", "Deutsche Bank Private Bank / Wealth (CIO, PERSPECTIVES Annual Outlook 2027)": "Deutsche Bank Wealth",
+         "MFS Investment Management (2027 key themes)": "MFS"}
 def pick(d, *keys):
     return {k: d[k] for k in keys if d.get(k) is not None} if d else None
 recs = []
-for r in OL["records"]:
+FIRST = len(OL["records"])
+MS2 = OA["morgan_stanley_second_source"]
+for r in OL["records"] + OA["records"]:
     recs.append({"firm": r["firm"], "unit": r["unit"], "short": SHORT.get(r["unit"], r["firm"]), "title": r["title"], "pub": r["published"], "authors": r["authors"], "link": r["link"],
                  "type": r["source_type"], "stocks": r["us_stocks"], "target": r["sp500_target_end_2027"], "eps": r["sp500_eps_2027"],
                  "epsg": r["sp500_eps_growth_2027_pct"], "gdp": r["us_gdp_2027_pct"], "rec": r["recession_odds"], "fed": r["fed"],
                  "y10": r["ten_year_yield_2027"], "infl": r["inflation"], "favors": r["favors"], "cautious": r["cautious_on"],
-                 "favor_q": r["favor_quote"], "risks": r["risks"], "risk_q": r["risk_quote"], "theme": r["theme_quote"]})
+                 "favor_q": r["favor_quote"], "risks": r["risks"], "risk_q": r["risk_quote"], "theme": r["theme_quote"],
+                 "global": r.get("global_stock_view"), "other_q": r.get("other_quotes"), "stock_note": (r["us_stocks"] or {}).get("note") if r in OA["records"] else None,
+                 "global_note": r.get("global_gdp_note")})
+    if r["unit"].startswith("Morgan Stanley Research (U.S."):   # its own written article (same unit) states the same direction and the same 8,700
+        recs[-1]["also"] = {"link": MS2["link"], "title": MS2["title"], "quotes": [MS2["quote_stocks"], MS2["quote_target"]], "supports": "the same direction (up, strong wording) and the same 8,700"}
+OLD = recs[:FIRST]
+# Group units of the same firm together (first-appearance order), then put documents that state neither a U.S. stock direction
+# nor any number in the table's fields behind a fold on the page.
+def states_something(r):
+    f = r["fed"] or {}
+    return bool((r["stocks"] or {}).get("direction") or r["target"] or (r["gdp"] and r["gdp"].get("value") is not None) or
+                (r["y10"] and r["y10"].get("value") is not None) or f.get("hikes_in_2027") is not None or f.get("end_2027_rate"))
+ORDER = []
+for r in recs:
+    if r["firm"] not in ORDER: ORDER.append(r["firm"])
+for r in recs: r["shown"] = states_something(r)
+recs.sort(key=lambda r: (not any(q["shown"] for q in recs if q["firm"] == r["firm"]), ORDER.index(r["firm"])))
 for r in recs:   # Morgan Stanley's growth figure was spoken in a podcast ("call it two and a half to two and three quarters"): mark it approximate
     if r["gdp"] and "Spoken" in (r["gdp"].get("note") or ""): r["gdp"] = dict(r["gdp"], approx="spoken in a podcast")
 T = OL["tally"]
@@ -63,14 +91,17 @@ def plain_dis(x):
         elif a in x["detail"]: x["detail"] = x["detail"].replace(a, b)
     if "Fed rate increases" in x["topic"]: x["detail"] += " The " + FED_MET + " increase, already made, is not counted."
     return x
-def count(field):
+def count(field, rs=None):
     c = {}
-    for r in recs:
+    for r in (recs if rs is None else rs):
         for x in r[field]: c[x] = c.get(x, 0) + 1
     return sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))
 outlooks = {"as_of": OL["as_of"], "records": recs, "risks": count("risks"), "favored": count("favors"), "cautious": count("cautious"),
             "disagree": [plain_dis(dict(x, detail=no_same_week(x["detail"]))) for x in T["biggest_disagreements"]], "cuts": T["fed_rate_cuts_expected_2027"], "recession": T["recession"],
-            "notes": OL["notes"], "sources": OL["sources"]}
+            "notes": OL["notes"], "sources": OL["sources"] + OA["sources"], "edits": OA["edits"]}
+outlooks["recession"]["no_recession_base_case"] = outlooks["recession"]["no_recession_base_case"] + ["RBC Wealth Management"]
+outlooks["disagree"].append({"topic": "U.S. stocks or the rest of the world",
+    "detail": "Lazard expects non-U.S. stocks to do better (“not a bearish call on US equities as much as a bullish call on non-US stocks”) and Capital Group stresses companies outside the U.S., while Edward Jones and Truist are underweight international developed-market stocks."})
 
 # ---------- 2. what the money did ----------
 M = {m["id"]: m for m in PO["measures"]}
@@ -80,8 +111,9 @@ rows = [dict(r, direction="selling less") if r["measureId"] == "insiders_net" an
 rows = [dict(r, note=r["note"].replace('"adding to" here means selling less / buying more than before.', '"Selling less" means the net figure rose: less selling or more buying than before.').replace("Part of selling is scheduled 10b5-1 plans.", "Part of the selling is scheduled ahead of time under 10b5-1 plans (trading plans set in advance, which insiders use to sell on a fixed schedule).")) if r["measureId"] == "insiders_net" else r for r in rows if not r["measureId"].startswith("ici_") and r["measureId"] != "finra_margin"]
 # Futures expiry weeks. S&P 500 futures contracts expire on the third Friday of March, June, September and December. In the week
 # of each expiry the asset-manager reading dips 2.5 to 7.4 points and recovers 8.6 to 12.7 points the next week (all 11 complete
-# cases since Dec 2023); the leveraged-fund reading moves the other way and reverses in 10 of 11. So direction and place-in-history
-# leave those weeks out on both sides: the latest reading for comparison is the last one before the expiry week.
+# cases since Dec 2023), and so does the dealers' (not shown). A separate measurement found the leveraged-fund reading NOT clearly
+# affected (in 8 of 11 expiry weeks its move was smaller than a typical week's). Expiry weeks are still left out of both rows so the
+# two are compared on the same weeks: the latest reading for comparison is the last one before the expiry week.
 import statistics
 from datetime import date, timedelta
 def third_friday(y, m):
@@ -267,13 +299,38 @@ def selfcheck():
     assert all(r["unit"] in SHORT for r in recs), [r["unit"] for r in recs if r["unit"] not in SHORT]
     assert out["spx"]["close"] == V2["spx"]["close"] and out["spx"]["date"] == V2["spx"]["date"], "S&P close differs from v2"
     assert (above, below, len(done)) == (LH["n_level_above_median"], LH["n_level_below_median"], LH["n_surveys_with_outcome"]), (above, below, len(done))
-    assert dict(count("risks")) == dict(T["most_named_risks"]), "risk counts differ from the file's tally"
-    for k, v in T["most_favored"]: assert dict(count("favors"))[k] == v, k
-    prim = [r for r in recs if r["type"] == "primary"]; d = {}
-    for r in prim: x = (r["stocks"] or {}).get("direction") or "not stated"; d[x] = d.get(x, 0) + 1
+    # the first-pass records still reproduce the first file's own tally
+    assert dict(count("risks", OLD)) == dict(T["most_named_risks"]), "risk counts differ from the file's tally"
+    for k, v in T["most_favored"]: assert dict(count("favors", OLD))[k] == v, k
+    d = {}
+    for r in OLD:
+        if r["type"] == "primary": x = (r["stocks"] or {}).get("direction") or "not stated"; d[x] = d.get(x, 0) + 1
     assert d == T["us_stocks_direction"], d
-    hk = [r["fed"]["hikes_in_2027"] for r in recs if r["fed"] and r["fed"].get("hikes_in_2027") is not None]
-    assert len(hk) == T["fed_hikes_in_2027"]["count"] and sorted(hk)[len(hk) // 2] >= 0
+    assert len([r for r in OLD if r["fed"] and r["fed"].get("hikes_in_2027") is not None]) == T["fed_hikes_in_2027"]["count"]
+    # headline counts on the merged set (each one is shown on the page, computed in page.js from the same records)
+    prim = [r for r in recs if r["type"] == "primary"]
+    assert len(prim) == 32 and len({r["firm"] for r in prim}) == 28, (len(prim), len({r["firm"] for r in prim}))
+    dm = {}
+    for r in prim: x = (r["stocks"] or {}).get("direction") or "not stated"; dm[x] = dm.get(x, 0) + 1
+    assert dm == {"up": 15, "mixed": 1, "not stated": 16}, dm
+    assert all((r["stocks"] or {}).get("strength") in (None, "ordinary", "strong") for r in recs)
+    assert all(not r["global"] or not (r["stocks"] or {}).get("direction") for r in recs), "a global view must not fill the U.S. column"
+    tg = [r for r in recs if r["target"]]; own = [r for r in tg if not r["target"].get("as_reported_by")]
+    assert (len(tg), len(own), len(tg) - len(own)) == (11, 7, 4), (len(tg), len(own))
+    ov = sorted(r["target"]["value"] for r in own); assert (ov[0], ov[len(ov) // 2], ov[-1]) == (7800, 8200, 8700), ov
+    assert sum(1 for r in recs if r["gdp"] and r["gdp"].get("value") is not None) == 14
+    assert sum(1 for r in recs if r["y10"] and r["y10"].get("value") is not None) == 10
+    hk = sorted(r["fed"]["hikes_in_2027"] for r in recs if r["fed"] and r["fed"].get("hikes_in_2027") is not None)
+    assert len(hk) == 10 and (hk[0], hk[-1]) == (0, 3) and (hk[4] + hk[5]) / 2 == 1, hk
+    assert sum(1 for r in prim if r["fed"]) == 21 and sum(1 for r in prim if r["fed"] and r["fed"].get("hikes_in_2027") is None) == 11
+    assert not any(re.search(r"\bcuts?\b", (r["fed"] or {}).get("quote") or "", re.I) for r in recs if r not in OLD), "a new record mentions a cut"
+    assert len({r["firm"] for r in OLD if r["type"] == "primary"}) == 11
+    assert sum(1 for r in recs if r["shown"]) == 23 and sum(1 for r in recs if not r["shown"]) == 11, sum(1 for r in recs if r["shown"])
+    rk = count("risks"); assert rk[0] == ("inflation returns", 23) and rk[1] == ("AI spending slows", 20), rk[:3]
+    fv = count("favors"); assert fv[0] == ("health care", 10), fv[:3]
+    cs = count("cautious"); assert cs[0][1] == 3, cs[:4]
+    assert "municipal bonds" not in [x for r in recs if r["firm"] == "Capital Group" for x in r["favors"]]
+    assert not any(r["unit"].startswith("Morgan Stanley Research (cross") for r in recs) and sum(1 for r in recs if r.get("also")) == 1
     assert abs(F["bottom_up_target_price"] / F["index_close_used"] - 1 - F["upside_pct"] / 100) < 0.001
     assert abs(F["ratings"]["buy_pct"] + F["ratings"]["hold_pct"] + F["ratings"]["sell_pct"] - 100) < 0.2
     assert record20["close_below"] + record20["close_above"] == record20["years"] == 20
@@ -285,7 +342,7 @@ def selfcheck():
         assert w not in js or w in json.dumps(money["hidden"]).lower(), w
     assert soy[-1]["over_pct"] == 13.8 and "same week" not in js and not re.search(r"\bround 2\b", js)
     prim = [r for r in recs if r["type"] == "primary"]
-    assert sum(1 for r in prim if not r["fed"]) == 4, "Fed-silent documents"
+    assert sum(1 for r in prim if not r["fed"]) == 11, "Fed-silent documents"
     # recomputed counts after the review fixes
     V = [c for c in onair["calls"] if c.get("kind") == "view" and c.get("who")]
     dv = {d: sum(1 for c in V if c["dir"] == d) for d in ("up", "down", "mixed")}
@@ -300,7 +357,7 @@ def selfcheck():
     assert all(a < 0 and b > 0 for a, b in EXPIRY["cftc_sp500_managers"]["moves"]), "asset-manager expiry dip and recovery"
     assert abs(mg["valueNow"] - 43.1) < 0.01 and abs(mg["valueThen"] - 45.65) < 0.01 and abs(hf["valueNow"] + 11.1) < 0.01 and abs(hf["valueThen"] + 15.25) < 0.01
     fed_docs = [r for r in recs if r["type"] == "primary" and r["fed"]]
-    assert len(fed_docs) == 11 and T["fed_rate_cuts_expected_2027"]["count_expecting_cuts"] == 0
+    assert len(fed_docs) == 21 and T["fed_rate_cuts_expected_2027"]["count_expecting_cuts"] == 0
     fo = odds["polymarket"]["markets"]["fed_rate_cuts_2027"]["options"]
     assert len(fo) == 5 and FOLD["n"] == 9 and abs(sum(x["yes_price"] for x in fo) - sum(x["yes_price"] for x in pm["markets"]["fed_rate_cuts_2027"]["options"])) < 1e-6
     assert sum(1 for x in outlooks["disagree"] if "Fed rate increases" in x["topic"] and FED_MET in x["detail"]) == 1

@@ -165,7 +165,7 @@
     [["lead", "#outlooks", "Firm outlooks pointing U.S. stocks up in 2027", c.up + " of " + PRIM.length,
       c.mixed + " mixed and " + c.ns + " with no stated direction for U.S. stocks.", "See every firm"],
      ["", "#fed", "Outlooks that discuss the Fed and expect a rate cut in 2027", cutsN() + " of " + fd.length,
-      "None of the " + fd.length + " documents that discuss the Fed expects a cut. " + hk.length + " give a count of rate increases in 2027, from " + Math.min.apply(null, hv) + " to " + Math.max.apply(null, hv) + ".", "See the Fed views"],
+      noCut() + ". " + hk.length + " give a count of rate increases in 2027, from " + Math.min.apply(null, hv) + " to " + Math.max.apply(null, hv) + ".", "See the Fed views"],
      ["", "#analysts", "Company analysts' combined 12-month target", MM.num(F.bottom_up_target_price, 0),
       MM.signed(F.upside_pct, 1) + " from " + MM.num(F.index_close_used, 2) + ", the " + MM.dayShort(D.analysts.close_date) + " close FactSet used. " + MM.pct(F.ratings.buy_pct, 1) + " of " + MM.num(F.ratings.total, 0) + " ratings are Buy.", "See the analysts"],
      ["", "#econ", "Economists' median S&P 500 level for the end of 2027", MM.num(med.level, 0),
@@ -206,7 +206,7 @@
   function cell(label, content, r) { var c = h("div", { cls: "ws-gc" }, h("span", { cls: "ws-cl", text: label })); if (content) c.appendChild(content); else c.appendChild(r && r.type !== "primary" ? pill("transparent", "no document opened", true) : ns()); return c; }
   function fedText(f) {
     if (!f) return null;
-    if (f.hikes_in_2027 == null) return h("span", null, "rate increases named", h("small", { text: "no count given" }));
+    if (f.hikes_in_2027 == null) return h("span", null, f.end_2027_rate ? "no count for 2027" : "rate increases named", h("small", { text: f.end_2027_rate ? "rate " + f.end_2027_rate.replace(/^([\d.\-]+)/, "$1%") : "no count given" }));
     var k = f.hikes_in_2027; return h("span", null, incWord(k), f.end_2027_rate ? h("small", { text: "rate " + f.end_2027_rate.replace(/^([\d.\-]+)/, "$1%") }) : null);
   }
   function incWord(k) { return k === 0 ? "no rate increases in 2027" : k + " rate increase" + (k > 1 ? "s" : "") + " in 2027"; }
@@ -214,8 +214,9 @@
     var c = dirs(), firms = {}; PRIM.forEach(function (r) { firms[r.firm] = 1; });
     var AR = O.records.filter(function (r) { return r.type !== "primary"; });
     var dates = O.records.map(function (r) { return r.pub; }).filter(function (d) { return d && d.length === 10; }).sort();
-    $("ol-lede").textContent = "A firm's yearly outlook is the strongest record on this page: written, dated and published under its name. We opened " + PRIM.length + " outlook documents from " + Object.keys(firms).length + " firms (JPMorgan and Goldman Sachs each publish several, from different arms, and their views differ), dated " + MM.dayShort(dates[0]) + " to " + MM.day(dates[dates.length - 1]) + " where a date is shown, plus press reports of the targets of " + AR.map(function (r) { return r.firm; }).join(" and ") + ", whose own outlooks we could not open.";
-    $("ol-cap").textContent = "Source: each firm's own outlook page or document, opened by " + MM.day(O.as_of) + "; open a row for its words and link. † marks a value as reported by a news outlet, not seen in the firm's own document. A blank field says “not stated”: the document gives no figure for it.";
+    var multi = Object.keys(firms).filter(function (f) { return PRIM.filter(function (r) { return r.firm === f; }).length > 1; });
+    $("ol-lede").textContent = "A firm's yearly outlook is the strongest record on this page: written, dated and published under its name. We opened " + PRIM.length + " outlook documents from " + Object.keys(firms).length + " firms" + (multi.length ? " (" + multi.join(" and ") + " each publish several, from different arms, and their views differ)" : "") + ", dated " + MM.dayShort(dates[0]) + " to " + MM.day(dates[dates.length - 1]) + " where a date is shown, plus press reports of the targets of " + AR.map(function (r) { return r.short; }).join(" and ") + ", whose own notes we could not open.";
+    $("ol-cap").textContent = "Source: each firm's own outlook page or document, opened by " + MM.day(O.as_of) + "; open a row for its words and link. Units of the same firm sit together (↳); documents with no direction and no number are folded at the foot. † marks a value as reported by a news outlet, not seen in the firm's own document. A blank field says “not stated”: the document gives no figure for it.";
     MM.key($("ol-key"), [[UP, "Points up"], [SU, "Points up, strong wording"], [MX, "Mixed"], [SAY, "A stated number (charts below)"], ["transparent", "Not stated: the document gives no figure"]]);
     var nsk = $("ol-key").lastChild; if (nsk && nsk.querySelector("i")) nsk.querySelector("i").className = "ws-nsk";
     var sp = $("ol-split"); sp.textContent = "";
@@ -225,7 +226,8 @@
     sp.appendChild(h("p", { text: "Stock view in the " + PRIM.length + " documents: " + c.up + " point up, " + c.mixed + " mixed, " + c.down + " down, " + c.ns + " state no direction for U.S. stocks." }));
     var G = $("ol-grid"); G.textContent = "";
     G.appendChild(h("div", { cls: "ws-ghead", role: "row" }, ["Firm", "U.S. stocks", "S&P 500, end of 2027", "U.S. growth 2027", "Fed in 2027", "10-year yield, end 2027", ""].map(function (t) { return h("span", { role: "columnheader", text: t }); })));
-    O.records.forEach(function (r) {
+    var quiet = O.records.filter(function (r) { return !r.shown; }), fold = null;
+    O.records.forEach(function (r, i) {
       var st = r.stocks && r.stocks.direction, tg = r.target;
       var stockC = st ? pill(COL[st] ? COL[st][r.stocks.strength === "strong" ? "strong" : "ordinary"] : MX, st === "up" ? (r.stocks.strength === "strong" ? "Up, strong wording" : "Up") : st === "mixed" ? "Mixed" : "Down") : null;
       var tgC = tg ? h("span", null, fmtVal(tg, ""), tg.as_reported_by ? h("sup", { cls: "ws-ar", text: "†" }) : null, tg.document_value ? h("small", { text: "own page: " + MM.num(tg.document_value, 0) }) : tg.range ? h("small", { text: "a range" }) : (tg.note ? h("small", { text: /twelve-month/i.test(tg.note) ? "a 12-month target" : "" }) : null)) : null;
@@ -235,7 +237,11 @@
         cell("U.S. stocks", stockC, r), cell("S&P 500, end 2027", tgC, r), cell("Growth 2027", gdp, r), cell("Fed in 2027", fedText(r.fed), r), cell("10-year, end 2027", y10, r));
       var body = h("div", { cls: "ws-gbody" }), L = h("div"), R = h("div");
       function q(text, by) { if (text) L.appendChild(h("blockquote", null, "“" + text + "”", by ? h("small", { text: by }) : null, gloss(text))); }
-      q(r.theme, "The outlook's main theme"); if (r.stocks && r.stocks.quote && r.stocks.quote !== r.theme) q(r.stocks.quote, "On stocks");
+      q(r.theme, "The outlook's main theme"); if (r.stocks && r.stocks.quote && r.stocks.quote !== r.theme) q(r.stocks.quote, st ? "On U.S. stocks" : "On stocks (no direction for U.S. stocks stated)");
+      if (r.global) q(r.global.quote, "On stocks worldwide, not a U.S. view: " + r.global.direction);
+      if (r.stock_note && !st) L.appendChild(h("p", { cls: "ws-note", text: r.stock_note }));
+      (r.other_q || []).forEach(function (x) { q(x.text, x.by); });
+      if (r.global_note) L.appendChild(h("p", { cls: "ws-note", text: r.global_note }));
       if (tg) q(tg.quote, tg.as_reported_by ? "Target, as reported by " + tg.as_reported_by : "Target");
       if (tg && tg.quote_document) q(tg.quote_document, "The firm's own outlook page");
       if (r.fed && r.fed.quote) q(r.fed.quote, "On the Fed"); if (r.rec && r.rec.quote) q(r.rec.quote, "On recession" + (r.rec.value != null ? ": " + r.rec.value + "% odds" : ""));
@@ -246,17 +252,25 @@
       if (r.authors && r.authors.length) R.appendChild(h("p", null, h("b", { text: "Named in the document: " }), r.authors.join(", ")));
       R.appendChild(h("p", null, h("b", { text: r.unit + ": " }), link(r.link, r.title || "the source")));
       if (tg && tg.link && tg.link !== r.link) R.appendChild(h("p", null, h("b", { text: "Target source: " }), link(tg.link, tg.as_reported_by || "report")));
+      if (r.also) R.appendChild(h("p", null, h("b", { text: "Also in the firm's own written article, with " + r.also.supports + ": " }), link(r.also.link, r.also.title), " (“" + r.also.quotes.join("”; “") + "”)"));
       body.appendChild(L); body.appendChild(R);
-      G.appendChild(h("details", { cls: "ws-grow" }, sum, body));
+      var prev = O.records[i - 1], row = h("details", { cls: "ws-grow" + (prev && prev.firm === r.firm && prev.shown === r.shown ? " ws-same" : "") }, sum, body);
+      if (r.shown) G.appendChild(row);
+      else {
+        if (!fold) fold = h("div", { cls: "ws-gfold", role: "rowgroup" });
+        fold.appendChild(row);
+      }
     });
+    if (fold) G.appendChild(h("details", { cls: "sm-d ws-quiet" }, h("summary", { text: "Show " + quiet.length + " more documents that state no U.S. stock direction and no number in these columns" }), fold));
     var tv = O.records.filter(function (r) { return r.target; }).map(function (r) { return r.target.value; });
-    var ar = O.records.filter(function (r) { return r.target && r.target.as_reported_by; }).length;
-    $("ol-read").textContent = "Of the " + (PRIM.length - c.ns) + " documents that state a direction for U.S. stocks, " + c.up + " point up. The " + tv.length + " S&P 500 targets run from " + MM.num(Math.min.apply(null, tv), 0) + " to " + MM.num(Math.max.apply(null, tv), 0) + " (middle " + MM.num(median(tv), 0) + "), against the " + MM.day(SPXD) + " close of " + MM.num(SPX, 2) + "; " + ar + " of them are as reported (†). A direction word is the firm's own; we did not grade how sure it sounds beyond marking strong wording.";
+    var ar = O.records.filter(function (r) { return r.target && r.target.as_reported_by; }).map(function (r) { return r.target.value; }), ow = O.records.filter(function (r) { return r.target && !r.target.as_reported_by; }).map(function (r) { return r.target.value; });
+    function span(v) { return "middle " + MM.num(median(v), 0) + ", range " + MM.num(Math.min.apply(null, v), 0) + " to " + MM.num(Math.max.apply(null, v), 0); }
+    $("ol-read").textContent = "Of the " + (PRIM.length - c.ns) + " documents that state a direction for U.S. stocks, " + c.up + " point up. The " + tv.length + " S&P 500 targets run from " + MM.num(Math.min.apply(null, tv), 0) + " to " + MM.num(Math.max.apply(null, tv), 0) + " (middle " + MM.num(median(tv), 0) + "), against the " + MM.day(SPXD) + " close of " + MM.num(SPX, 2) + ": " + ow.length + " seen in the firms' own documents (" + span(ow) + ") and " + ar.length + " as reported by the press (†; " + span(ar) + "). " + quiet.length + " documents state no U.S. stock direction and no number in these columns; they are folded at the foot of the table. A direction word is the firm's own; we did not grade how sure it sounds beyond marking strong wording.";
 
     // Fed: no cuts
     var F = fedAny().filter(function (r) { return r.type === "primary"; }), HK = hikes(), hv = HK.map(function (r) { return r.fed.hikes_in_2027; }), noCount = F.filter(function (r) { return r.fed.hikes_in_2027 == null; });
     $("cuts-h").textContent = noCut() + " in 2027";
-    $("cuts-cap").textContent = "What each document says about the federal funds rate (the Fed's main interest rate) in calendar 2027: how many rate increases (hikes) it expects that year. The Dec 9, 2026 increase, already made, is not counted. Most documents were written before that meeting, so their own words may count it. " + (PRIM.length - F.length) + " of the " + PRIM.length + " documents say nothing about the Fed.";
+    $("cuts-cap").textContent = "What each document says about the federal funds rate (the Fed's main interest rate) in calendar 2027: how many rate increases (hikes) it expects that year. The Dec 9, 2026 increase, already made, is not counted. Most documents were written before that meeting, so their own words may count it; where a document's increases run across December 2026 and early 2027 without saying which fall in 2027, it is listed by the rate it expects instead and left out of the count. " + (PRIM.length - F.length) + " of the " + PRIM.length + " documents say nothing about the Fed.";
     var HB = $("hikes"); HB.textContent = "";
     HB.appendChild(h("div", { cls: "ws-hk ws-none" }, h("h4", null, h("b", { text: String(cutsN()) }), "expect cuts"), h("ul", null, h("li", { text: cutsN() === 0 ? "No document's main case has a cut" : "" }))));
     var ks = hv.filter(function (v, i) { return hv.indexOf(v) === i; }).sort();
@@ -264,9 +278,9 @@
       var g = HK.filter(function (r) { return r.fed.hikes_in_2027 === k; });
       HB.appendChild(h("div", { cls: "ws-hk" }, h("h4", null, h("b", { text: String(g.length) }), incWord(k)), h("ul", null, g.map(function (r) { return h("li", { text: r.short }); }))));
     });
-    if (noCount.length) HB.appendChild(h("div", { cls: "ws-hk" }, h("h4", null, h("b", { text: String(noCount.length) }), "increases named, no count"), h("ul", null, noCount.map(function (r) { return h("li", { text: r.short }); }))));
+    if (noCount.length) HB.appendChild(h("div", { cls: "ws-hk ws-hkw" }, h("h4", null, h("b", { text: String(noCount.length) }), "discuss the Fed, no 2027 count"), h("ul", null, noCount.map(function (r) { return h("li", null, r.short, r.fed.end_2027_rate ? h("small", { text: " rate " + r.fed.end_2027_rate.replace(/^([\d.\-]+)/, "$1%") }) : null); }))));
     var recs = O.recession;
-    $("cuts-read").textContent = noCut() + " in 2027 in its main case. " + HK.length + " give a count of rate increases in 2027, from " + Math.min.apply(null, hv) + " to " + Math.max.apply(null, hv) + " (middle " + median(hv) + "). The only mention of cuts is conditional, from BlackRock: “" + D.outlooks.cuts.quote_blackrock + "” On recession, " + recs.stated_odds.map(function (x) { return x.source.split(" / ")[1] + " puts the odds at " + x.value_pct + "%"; }).join("; ") + ", and " + recs.no_recession_base_case.length + " documents say a recession is not their main case.";
+    $("cuts-read").textContent = noCut() + " in 2027 in its main case. " + HK.length + " give a count of rate increases in 2027, from " + Math.min.apply(null, hv) + " to " + Math.max.apply(null, hv) + " (middle " + median(hv) + "); " + noCount.length + " more discuss the Fed without a count for 2027. The only mention of a cut in the documents' quoted words is conditional, from BlackRock: “" + D.outlooks.cuts.quote_blackrock + "” On recession, " + recs.stated_odds.map(function (x) { return x.source.split(" / ")[1] + " puts the odds at " + x.value_pct + "%"; }).join("; ") + ", and " + recs.no_recession_base_case.length + " documents say a recession is not their main case.";
     var fq = $("fed-q"); fq.textContent = "";
     F.forEach(function (r) { fq.appendChild(h("li", null, h("b", { text: r.short + ": " }), "“" + r.fed.quote + "” ", link(r.link, "source"))); });
 
@@ -351,7 +365,7 @@
     var R = D.money.rows;
     $("mo-lede").textContent = "Words cost nothing; positions cost money if they turn out wrong. Here is what " + R.length + " groups did over about three months, each from its own official record and each with its own most recent date. A direction word describes only the change in the number. It is not a call on what comes next.";
     var mg = moneyRow("cftc_sp500_managers");
-    $("mo-cap").textContent = "Rule for the direction words: " + D.money.directionRule.replace("one standard deviation", "one standard deviation (the typical distance of a reading from its average)").replace(" Each row states its exact rule.", "") + " For the two futures rows: each quarter, in the week futures contracts expire (the third Friday of March, June, September and December), the asset managers' number dips and recovers, and the leveraged funds' number moves the other way and back; those weeks are left out, so the reading compared is the one from " + MM.day(mg.cmpDate) + ", the last before the " + MM.day(mg.latestDate) + " expiry-week reading. The strip shows where the reading used sits in the history held for that measure: left is the lowest reading, right the highest.";
+    $("mo-cap").textContent = "Rule for the direction words: " + D.money.directionRule.replace("one standard deviation", "one standard deviation (the typical distance of a reading from its average)").replace(" Each row states its exact rule.", "") + " For the two futures rows: contract-expiry weeks (the weeks of the third Friday of March, June, September and December) are left out of both rows, so the two are compared on the same weeks. The swing in those weeks is clear for asset managers (their number dips and recovers, as dealers' does), not for leveraged funds. The reading compared is the one from " + MM.day(mg.cmpDate) + ", the last before the " + MM.day(mg.latestDate) + " expiry-week reading. The strip shows where the reading used sits in the history held for that measure: left is the lowest reading, right the highest.";
     var G = $("svd"); G.textContent = "";
     G.appendChild(h("div", { cls: "ws-shead", role: "row" }, ["Group", "What is measured", "Reading used", "Change over about three months", "Where it sits in its own history"].map(function (t) { return h("span", { role: "columnheader", text: t }); })));
     R.forEach(function (r) {
@@ -376,7 +390,7 @@
         h("details", { cls: "sm-d" }, h("summary", { text: "See the " + S.length + " readings as a table" }), h("div", { cls: "sm-scroll" }, h("table", { cls: "sm-tbl", id: tid }))));
       if (m.seriesNote) card.insertBefore(h("p", { cls: "cap", text: "The chart shows the last " + S.length + " readings; the history strip above uses all " + m.percentile.n + " since " + when(m.percentile.from) + "." }), card.querySelector(".sm-chart"));
       var EX = m.expiry || [], isX = S.map(function (p) { return EX.indexOf(p[0]) >= 0; });
-      if (EX.length) card.insertBefore(h("p", { cls: "cap", text: "Open circles mark the " + EX.length + " contract-expiry weeks; each quarter, in the week futures contracts expire, this number " + (S[S.length - 1][1] > 0 ? "dips and recovers" : "jumps and falls back") + ", and those weeks are left out of the comparisons above. The last reading, " + MM.day(S[S.length - 1][0]) + ", is one of them." }), card.querySelector(".sm-chart"));
+      if (EX.length) card.insertBefore(h("p", { cls: "cap", text: "Open circles mark the " + EX.length + " contract-expiry weeks. " + (m.id === "cftc_sp500_managers" ? "Each quarter, in the week futures contracts expire, this number dips and recovers; those weeks are left out of the comparisons above. " : "This number shows no clear swing in those weeks; they are still left out of the comparisons above, so both futures rows use the same weeks. ") + "The last reading, " + MM.day(S[S.length - 1][0]) + ", is one of them." }), card.querySelector(".sm-chart"));
       box.appendChild(card);
       var lowZero = Math.min.apply(null, S.map(function (p) { return p[1]; })) < 0;
       xy($(id), { x: S.map(function (p) { return p[0]; }), series: [{ name: "Reading", color: INK, v: S.map(function (p) { return p[1]; }), rings: EX.length ? isX : null }], zero: lowZero ? 0 : undefined, pad: lowZero ? 0 : undefined,
@@ -695,8 +709,8 @@
   function method() {
     var c = dirs(), F = D.forecasters;
     var parts = [
-      ["Written outlooks", "the " + PRIM.length + " outlook documents opened, quoted field by field. Cannot show: views in client-only reports (UBS, Schwab and others could not be opened), or how sure a firm is beyond its wording. Firms that publish no number for a field show “not stated”."],
-      ["What the money did", "official records of positions and flows: CFTC futures positions, SEC buyback and insider filings, OCC options volumes. FINRA margin debt and ICI money fund assets were collected but are not shown: their terms restrict republishing, and permission was not asked. Cannot show: why anyone acted, or the groups' stock holdings. Futures can be hedges against stocks held elsewhere."],
+      ["Written outlooks", "the " + PRIM.length + " outlook documents opened, quoted field by field. Cannot show: views in client-only or registration-only reports (Schwab, Citi and others could not be opened; for UBS only a summary page was read), or how sure a firm is beyond its wording. Firms that publish no number for a field show “not stated”."],
+      ["What the money did", "official records of positions and flows: CFTC futures positions, SEC buyback and insider filings, OCC options volumes. FINRA margin debt and ICI money fund assets were collected but are not shown: their terms restrict republishing, and permission was not asked. Contract-expiry weeks are left out of both futures rows so the two are compared on the same weeks; the expiry-week swing is clear for asset managers (and dealers, not shown), not for leveraged funds. Cannot show: why anyone acted, or the groups' stock holdings. Futures can be hedges against stocks held elsewhere."],
       ["Economists and forecasters", "the most recent round of each survey published by " + MM.day(D.taken[1]) + ", in its own terms, and the Livingston and Survey of Professional Forecasters histories from the Philadelphia Fed's files. The Livingston history pairs each median with the month-end close in Market Moods market data."],
       ["Company analysts", "FactSet's free weekly Earnings Insight. The bottom-up target adds up the median target of each company; it is not one person's call on the index. Its percent uses FactSet's own close."],
       ["Strategists' targets", "a board of " + T.n + " firms, each entered by hand from news roundups we opened (CNBC, TKer, Business Insider), and a history from " + D.board.history[0].year + " that uses only levels confirmed from an opened page."],
