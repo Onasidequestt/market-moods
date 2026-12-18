@@ -15,7 +15,7 @@
 - `quarters`, `agg`: calendar quarters since 2015Q1; `agg.buy`/`agg.div` in billions for a fixed set (`agg.set`) of
   companies with every quarter known.
 - `hq`: the last 20 calendar quarters. `rows`: one per company (CIK; extra listed classes in `also`): `cap` market value
-  ($M), `q` = [[buybacks, dividends, cash from operations] in $M per `hq` quarter, null = gap], `sc` shares (millions)
+  ($M; where two classes are listed, each carries the whole company's value, so the larger one is used, never the sum), `q` = [[buybacks, dividends, cash from operations] in $M per `hq` quarter, null = gap], `sc` shares (millions)
   at the last count inside each quarter, `b4`/`d4`/`s4` the four latest reported quarters (`b4q` when they end before
   `lastQ`), `b20`/`s20` five-year sums, `sh5` five-year % change in shares (`shThen`, `shNow`; `shWhy` when blank),
   `fy` fiscal year-end month, `tag` when the buyback tag is not PaymentsForRepurchaseOfCommonStock,

@@ -250,7 +250,7 @@ def build(old):
     for c in C:
         k = cikOf.get(c["s"].upper())
         if not k: log("no CIK for", c["s"]); continue
-        if k in co: co[k]["also"].append(c["s"]); co[k]["cap"] += c.get("cap") or 0; continue
+        if k in co: co[k]["also"].append(c["s"]); co[k]["cap"] = max(co[k]["cap"], c.get("cap") or 0); continue   # a second share class: the list gives each class the whole company's value, so never add them
         co[k] = {"s": c["s"], "n": c["n"].replace(" (Class A)", "").replace(" (Class B)", ""), "sec": c.get("sec"), "cap": c.get("cap") or 0, "also": []}
     ins = {}; insMeta = {}
     try:
