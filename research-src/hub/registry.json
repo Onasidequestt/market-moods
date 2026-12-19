@@ -298,16 +298,16 @@
     {
       "id": "wall-street-voices",
       "section": "tools",
-      "kind": "Snapshot · Dec 2026",
+      "kind": "Live tool",
       "status": "live",
       "href": "wall-street-voices.html",
       "title": "What Wall Street's Voices Are Saying",
       "subtitle": "Outlooks, money, forecasts and odds for 2027, each on its own terms",
-      "summary": "A snapshot taken Dec 17–18, 2026 of what the big firms wrote, what money moved, and what economists, analysts, strategists, traders and polls said about U.S. stocks in 2027. It is a record, not a forecast, and it does not update.",
+      "summary": "What the big firms wrote, what money moved, and what economists, analysts, strategists, traders, polls and TV guests said about U.S. stocks in 2027. The money rows, prediction-market odds, the S&P 500 close and on-air clip titles refresh on their own; firm outlooks, forecasts and investor polls are kept by hand, each with its date. A record, not a forecast.",
       "facts": [
-        "At Dec 18, 2026, 15 of the 16 firm outlooks that stated a direction pointed U.S. stocks up for 2027",
-        "None of the 21 outlooks that discuss the Fed expected a rate cut in 2027 (Dec 18, 2026)",
-        "Polymarket priced a 2027 U.S. recession at 32.5% on Dec 18, 2026"
+        "Firm outlooks opened by Dec 18, 2026: 15 of the 16 that state a direction point U.S. stocks up for 2027",
+        "Polymarket priced a U.S. recession by the end of 2027 at 32% on Dec 18, 2026",
+        "On-air clip titles, Nov 18, 2026 to Dec 18, 2026: 10 calls by named guests on the direction of U.S. stocks (6 up, 3 down, 1 mixed)"
       ],
       "updated": "2026-12-18"
     },

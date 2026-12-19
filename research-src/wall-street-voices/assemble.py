@@ -1,23 +1,32 @@
-"""Builds data/wall-street-voices.json, a one-time snapshot taken Dec 17 to 18, 2026 (it does not update). Python standard library only.
+"""Builds data/wall-street-voices.json. Python standard library only. Run after update.py (the daily refresh); see README.md.
+Blocks that refresh (written by update.py): inputs/live.json (money moved, Polymarket odds, S&P 500 close) and
+inputs/onair_store.json (clip titles of the last 30 days and their readings). Blocks kept by hand, each with its own date:
 Inputs (read only, all in inputs/ except the market files):
   inputs/v2.json             strategist board, investor surveys, on-air clip reading, headline counts
   inputs/outlooks.json       firms' 2027 outlook documents (quotes, targets, Fed path, yields, risks, favored areas), first pass
   inputs/outlooks_added.json further outlooks from the firms' own documents (later passes, same record structure; edits listed in the file)
-  inputs/positioning.json    what the money did: CFTC futures, SEC buybacks and insider filings, OCC options (FINRA and ICI held but not shown)
+  inputs/positioning.json    the Dec 18, 2026 copy of the money block; only its notes and the reasons for hidden series are still used
   inputs/forecasters.json    Livingston, SPF, NY Fed SME, Fed SEP, CFO Survey, NABE, Polymarket (Kalshi links only)
   inputs/analysts.json       FactSet bottom-up target and ratings, LSEG P/E, strategists' target history
   inputs/transcripts.json    only the reason no show transcripts were read
   data/market-cycle.json, data/market.json   S&P 500 closes (month-end and daily)
 Left out on purpose: FINRA margin debt and ICI money fund assets (their terms restrict republishing), ICI stock mutual fund flows (unexplained outliers), the VIX-based one-year range (VIX covers 30 days),
 target-history values marked snippet-only or chart-read, and Kalshi prices (its terms bar storing them).
+Also writes the three facts and the date on the hub card (research-src/hub/registry.json, item wall-street-voices), from current data.
 Run: python3 -B research-src/wall-street-voices/assemble.py [--selfcheck]"""
 import json, os, re, sys
-from datetime import datetime
+from datetime import datetime, date as _date
 H = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(H, "..", "..")
 P = os.path.join(H, "inputs")
 J = lambda *p: json.load(open(os.path.join(*p)))
 V2, OL, OA, PO, FC, AN, TR = J(P, "v2.json"), J(P, "outlooks.json"), J(P, "outlooks_added.json"), J(P, "positioning.json"), J(P, "forecasters.json"), J(P, "analysts.json"), J(P, "transcripts.json")
 MC = J(ROOT, "data", "market-cycle.json")["src"]["spx"]
+def opt(*p):
+    try: return J(*p)
+    except FileNotFoundError: return None
+LIVE = opt(P, "live.json") or {}; STORE = opt(P, "onair_store.json")
+TODAY = _date.fromisoformat(os.environ["VOICES_TODAY"]) if os.environ.get("VOICES_TODAY") else _date.today()
+def fmt_day(d): return datetime.strptime(d[:10], "%Y-%m-%d").strftime("%b %-d, %Y")
 MK = next(x for x in J(ROOT, "data", "market.json")["indexes"] if x["key"] == "sp500")["daily"]
 
 def month_close(ym):
@@ -98,7 +107,7 @@ def count(field, rs=None):
     return sorted(c.items(), key=lambda kv: (-kv[1], kv[0]))
 outlooks = {"as_of": OL["as_of"], "records": recs, "risks": count("risks"), "favored": count("favors"), "cautious": count("cautious"),
             "disagree": [plain_dis(dict(x, detail=no_same_week(x["detail"]))) for x in T["biggest_disagreements"]], "cuts": T["fed_rate_cuts_expected_2027"], "recession": T["recession"],
-            "notes": OL["notes"], "sources": OL["sources"] + OA["sources"], "edits": OA["edits"]}
+            "notes": [n.replace("Snapshot of public 2027 outlooks", "Public 2027 outlooks") for n in OL["notes"]], "sources": OL["sources"] + OA["sources"], "edits": OA["edits"]}
 outlooks["recession"]["no_recession_base_case"] = outlooks["recession"]["no_recession_base_case"] + ["RBC Wealth Management"]
 outlooks["disagree"].append({"topic": "U.S. stocks or the rest of the world",
     "detail": "Lazard expects non-U.S. stocks to do better (“not a bearish call on US equities as much as a bullish call on non-US stocks”) and Capital Group stresses companies outside the U.S., while Edward Jones and Truist are underweight international developed-market stocks."})
@@ -106,8 +115,17 @@ outlooks["disagree"].append({"topic": "U.S. stocks or the rest of the world",
 # ---------- 2. what the money did ----------
 M = {m["id"]: m for m in PO["measures"]}
 SHOW = ["cftc_sp500_managers", "cftc_sp500_hedge", "buybacks", "insiders_net", "opt_pc_equity"]
+PO_ROWS = PO["say_vs_do"]["rows"]
+LM = LIVE.get("money")
+if LM:   # refreshed daily by update.py from the site's own data files; the frozen copy is kept only for its hidden-series notes
+    M.update({k: dict(M.get(k, {}), **v) for k, v in LM["measures"].items()})
+    PO_ROWS = [dict(LM["rows"][r["measureId"]], rule=r.get("rule")) if r["measureId"] in LM["rows"] else r for r in PO_ROWS]
+MONEY_ASOF = LM["as_of"] if LM else PO["generated"]   # the oldest of the source files the rows come from
+MSRC = (LM or {}).get("sources", {})
+def src_late(v, today): return (today - _date.fromisoformat(v["date"])).days > v["cadence"] + 7
+PO_ROWS = [dict(r, src=dict(MSRC[r["measureId"]], late=src_late(MSRC[r["measureId"]], TODAY))) if r["measureId"] in MSRC else r for r in PO_ROWS]
 rows = [dict(r, direction="selling less") if r["measureId"] == "insiders_net" and r["direction"] == "adding to" and r["valueNow"] < 0 else
-        dict(r, direction="selling more") if r["measureId"] == "insiders_net" and r["direction"] == "cutting" and r["valueNow"] < 0 else r for r in PO["say_vs_do"]["rows"]]
+        dict(r, direction="selling more") if r["measureId"] == "insiders_net" and r["direction"] == "cutting" and r["valueNow"] < 0 else r for r in PO_ROWS]
 rows = [dict(r, note=r["note"].replace('"adding to" here means selling less / buying more than before.', '"Selling less" means the net figure rose: less selling or more buying than before.').replace("Part of selling is scheduled 10b5-1 plans.", "Part of the selling is scheduled ahead of time under 10b5-1 plans (trading plans set in advance, which insiders use to sell on a fixed schedule).")) if r["measureId"] == "insiders_net" else r for r in rows if not r["measureId"].startswith("ici_") and r["measureId"] != "finra_margin"]
 # Futures expiry weeks. S&P 500 futures contracts expire on the third Friday of March, June, September and December. In the week
 # of each expiry the asset-manager reading dips 2.5 to 7.4 points and recovers 8.6 to 12.7 points the next week (all 11 complete
@@ -142,6 +160,7 @@ rows.append({"group": "Options traders (everyone)", "measure": o["title"], "meas
              "unit": o["unit"], "comparedWith": "3 months earlier (" + o["threeMonthsAgo"]["date"] + ")", "valueThen": o["threeMonthsAgo"]["value"],
              "valueNow": o["latest"]["value"], "change": round(o["latest"]["value"] - o["threeMonthsAgo"]["value"], 3), "direction": None,
              "percentile": o["percentile"]["value"], "percentileBasis": o["percentile"]["basis"], "note": "Counts contracts traded by everyone; it does not say who traded."})
+if "opt_pc_equity" in MSRC: rows[-1]["src"] = dict(MSRC["opt_pc_equity"], late=src_late(MSRC["opt_pc_equity"], TODAY))
 measures = []
 for k in SHOW:
     m = M[k]
@@ -154,9 +173,9 @@ money = {"rows": rows, "measures": measures, "directionRule": PO["say_vs_do"]["d
                     ["Money into or out of stock mutual funds (ICI, monthly and weekly)", "The October 2026 reading (" + format(M["ici_equity_flows_monthly"]["latest"]["value"], ",.0f") +
                      " billion dollars) and a July 2025 reading are far outside the rest of the file and are not explained by the source; they look like a data problem, so the series is not shown."],
                     ["Nasdaq-100, Russell 2000 and Dow futures positions, and the dealer and small-trader groups", "Held in the same CFTC file; left out to keep the page to the S&P 500."],
-                    ["Who owns U.S. stocks (Federal Reserve Z.1)", "Only one quarter, the most recent when this snapshot was taken, is held, so it cannot show a change."],
+                    ["Who owns U.S. stocks (Federal Reserve Z.1)", "Only one quarter is held, so it cannot show a change."],
                     ["Concentration of big managers' largest holdings (SEC 13F)", "Only nine quarters held, filed about 45 days late."]],
-         "notes": [n for n in PO["notes"] if not re.search(r"FINRA|ICI|margin", n)], "sources": [dict(x, name=re.sub(r" \(via data/[^)]*\)", "", x["name"])) for x in PO["sources"] if not re.search(r"FINRA|ICI|Investment Company", x["name"])]}
+         "notes": [n for n in PO["notes"] if not re.search(r"FINRA|ICI|margin|Static snapshot", n)], "sources": [dict(x, name=re.sub(r" \(via data/[^)]*\)", "", x["name"])) for x in PO["sources"] if not re.search(r"FINRA|ICI|Investment Company", x["name"])]}
 
 # ---------- 3. economists and forecasters ----------
 S = FC["surveys"]
@@ -166,35 +185,37 @@ above = sum(1 for r in done if r["level_at_target"] > r["median_12m"]); below = 
 forecasters = {"livingston": {"latest": L["latest"], "rows": LH["rows"], "first": LH["first_survey"], "n": len(done), "above": above, "below": below,
                               "series_change": LH["series_change"], "actual_src": LH["actual_level_source"], "file_url": LH["file_url"], "name": L["name"]},
                "spf": {"name": S["spf"]["name"], "latest": S["spf"]["latest"], "rows": S["spf"]["history"]["rows"], "page": S["spf"]["history"]["page"], "series": S["spf"]["history"]["series"]},
-               "sme": {"name": S["new_york_fed_sme"]["name"], "latest": dict(S["new_york_fed_sme"]["latest"], note="Its December 2026 results were not yet out (the New York Fed's markets staff publish them about three weeks after each meeting); the October 2026 results were the latest published when this snapshot was taken.",
+               "sme": {"name": S["new_york_fed_sme"]["name"], "latest": dict(S["new_york_fed_sme"]["latest"], note="Its December 2026 results were not yet out (the New York Fed's markets staff publish them about three weeks after each meeting); the October 2026 results were the latest published when this block was collected on Dec 18, 2026.",
                        panel=S["new_york_fed_sme"]["latest"]["panel"].replace("primary dealers", "primary dealers (the banks that trade government bonds directly with the Fed)"))},
                "sep": {"name": S["fed_sep"]["name"], "latest": S["fed_sep"]["latest"]},
                "cfo": {"name": S["cfo_survey"]["name"], "latest": S["cfo_survey"]["latest"], "rows": S["cfo_survey"]["history"]["rows"], "file_url": S["cfo_survey"]["history"]["file_url"]},
-               "nabe": {"name": S["nabe"]["name"], "latest": S["nabe"]["latest"]}, "not_included": S["not_included"], "notes": [n.replace(" (federalreserve.gov/disclaimer.htm)", "").replace("data/market-cycle.json (Yahoo Finance daily closes)", "Market Moods market data") for n in FC["notes"]]}
+               "nabe": {"name": S["nabe"]["name"], "latest": S["nabe"]["latest"]}, "not_included": S["not_included"], "notes": [n.replace("Static snapshot taken 2026-12-18; nothing updates.", "Collected Dec 18, 2026 and kept by hand; this block does not refresh on its own.").replace(" (federalreserve.gov/disclaimer.htm)", "").replace("data/market-cycle.json (Yahoo Finance daily closes)", "Market Moods market data") for n in FC["notes"]]}
 
 # ---------- 6. odds ----------
 def lo_of(q):
     m = re.search(r"([<>]?)\$([\d,]+)", q); v = int(m.group(2).replace(",", ""))
     return v - 0.5 if m.group(1) == "<" else v + 0.5 if m.group(1) == ">" else v
 pm = FC["odds"]["polymarket"]; mk = {}; FOLD = {}
+PM_MARKETS = LIVE["odds"]["markets"] if LIVE.get("odds") else pm["markets"]   # refreshed daily by update.py; closed markets are dropped there
 RES_SHORT = {"fed_rate_cuts_2027": "Counts every cut in the Fed's target rate announced from Jan 1 to Dec 31, 2027.",
              "sp500_bear_market_by": "Yes if the S&P 500 closes in a bear market on any trading day up to the listed date.",
              "us_recession_by_end_2027": "Yes if U.S. real GDP shrinks for two quarters in a row between Q2 2025 and Q4 2027, or if the NBER (the National Bureau of Economic Research, the body that dates U.S. recessions) announces a recession in that time."}
-for k, m in pm["markets"].items():
+for k, m in PM_MARKETS.items():
     opts = m["options"]
     if k == "sp500_close_end_2026": opts = sorted(opts, key=lambda x: lo_of(x["question"]))
     if k == "fed_rate_cuts_2027":   # fold the many thin rows above 3 into one "4 or more" row
         nc = lambda x: int(re.search(r"(\d+)(?: or more)? Fed rate cuts?", x["question"]).group(1)) if re.search(r"\d+(?: or more)? Fed rate cuts?", x["question"]) else 0
-        big = [x for x in opts if nc(x) >= 4]; assert len(big) == 9, len(big)
+        big = [x for x in opts if nc(x) >= 4]; assert big and all(nc(x) <= 12 for x in big), len(big)
         opts = [x for x in opts if nc(x) < 4] + [{"question": "Will 4 or more Fed rate cuts happen in 2027?", "yes_price": round(sum(x["yes_price"] for x in big), 4),
                                                  "volume_usd": sum(x["volume_usd"] for x in big), "folded": len(big), "best_bid": None, "best_ask": None}]
         FOLD.update(n=len(big), p=round(sum(x["yes_price"] for x in big), 4))
-    rd = m["date_read"][:10]
-    for x in opts:   # questions that settle on Dec 31, 2026, a few days after this snapshot
+    if "read" not in m:   # an older live.json: one UTC time stamp, turned into the local date
+        m = dict(m, read=datetime.fromisoformat(m["date_read"].replace("Z", "+00:00")).astimezone().date().isoformat()); m["price_changed"] = m["read"]
+    for x in opts:   # questions that settle on Dec 31, 2026
         if k == "sp500_close_end_2026" or "December 31, 2026" in x["question"]: x["settles"] = "2026-12-31"
     first = re.split(r"(?<=[.:])\s", m["resolution_text"].strip(), maxsplit=1)[0]
-    mk[k] = {x: m[x] for x in ["title", "link", "end", "date_read"]}; mk[k]["options"] = opts; mk[k]["res_short"] = RES_SHORT.get(k); mk[k]["res_quote"] = None if k in RES_SHORT else first
-odds = {"polymarket": {"terms": "Polymarket publishes a public market-data service. Its terms of use bar scraping the website and bar use of the data by market-data resellers; prices were read once through the public service, and dollar volumes are not shown.", "how": pm["how_to_read"], "markets": mk, "not_found": pm["not_found"]},
+    mk[k] = {x: m[x] for x in ["title", "link", "end", "read", "price_changed"]}; mk[k]["options"] = opts; mk[k]["res_short"] = RES_SHORT.get(k); mk[k]["res_quote"] = None if k in RES_SHORT else first
+odds = {"polymarket": {"terms": "Polymarket publishes a public market-data service. Its terms of use bar scraping the website and bar use of the data by market-data resellers; prices are read once a day through the public service, and dollar volumes are not shown.", "how": pm["how_to_read"], "markets": mk, "not_found": pm["not_found"]},
         "kalshi": {"reason": "Kalshi's developer agreement forbids storing or sharing its prices except for one's own trading, so its prices are not shown; prices seen while looking were discarded.", "markets_that_exist": FC["odds"]["kalshi"]["markets_that_exist"]},
         "cme": {"reason": "No free official data file from CME Group was found, so the rate path implied by futures prices is not shown; the New York Fed survey and the Polymarket cuts market cover the rate outlook."}}
 
@@ -217,7 +238,7 @@ analysts = {"close_date": cd, "latest": {k: F[k] for k in ["url", "issue_date", 
 # ---------- 5. strategists' target history: only levels confirmed from an opened source, 2022 onward ----------
 TH = {r["target_year"]: r for r in AN["target_history"]["rows"]}
 def hist(y, lo, hi, rng_src, mids, then=None):
-    close = month_close(str(y) + "-12") if y <= 2025 else None
+    close = month_close(str(y) + "-12") if TODAY > _date(y, 12, 31) and (str(y) + "-12") in MC["months"] else None   # a year counts once it is over
     return {"year": y, "lo": lo, "hi": hi, "range_src": rng_src, "mids": mids, "then": then, "close": close}
 r22, r23, r24, r25, r26, r27 = (TH[y] for y in range(2022, 2028))
 history = [
@@ -272,32 +293,93 @@ NOT_CALLS = {
     "Expect tension between AI investment, restrictive Fed in 2027: Vanguard's Davis": "about the economy and the Fed, with no direction for stocks",
     "We're at a 'critical juncture' for both the S&P 500 and Nasdaq-100, says Fairlead's Katie Stockton": "names a turning point but not which way",
     "No growth scare despite AI-driven selloff, says SMBC's Joe Lavorgna": "about the economy, not the direction of stocks"}
-C = []
-for c in V2["onair"]["clips"]:
-    if c["t"] in NOT_CALLS:
-        assert c.get("kind") == "view" and c.get("who"), c["t"]
-        c = {k: v for k, v in c.items() if k not in ("kind", "dir", "str", "tf", "who", "firm")}
-    C.append(c)
-assert sum(1 for c in V2["onair"]["clips"] if c["t"] in NOT_CALLS) == len(NOT_CALLS)
+# The clip store (update.py) holds the clips of the last 30 days and one reading per clip. Readings marked "dec" are the
+# Nov 17 to Dec 18, 2026 ones (Claude, then checked by hand); the rest are by the local model (two-step strict rule).
+# A clip not yet read (model server down) is not counted anywhere.
+DEC_IDS = {re.search(r"(?:v=|shorts/)([\w-]+)", c["u"]).group(1) for c in V2["onair"]["clips"]}
+C, unread, xcheck, local_n = [], 0, 0, 0
+if STORE:
+    for vid, (d, ch, show, t, u) in STORE["items"].items():
+        r = STORE["read"].get(vid)
+        if r is None: unread += 1; continue
+        c = {"t": t, "ch": ch, "show": show, "d": d, "u": u}
+        if vid not in DEC_IDS: local_n += 1
+        if r in ("x", "w"): xcheck += 1
+        if isinstance(r, dict) and t not in NOT_CALLS: c.update({k: r[k] for k in ("kind", "dir", "str", "who", "firm", "tf", "words", "by")})
+        C.append(c)
+else:
+    for c in V2["onair"]["clips"]:
+        if c["t"] in NOT_CALLS: c = {k: v for k, v in c.items() if k not in ("kind", "dir", "str", "tf", "who", "firm")}
+        C.append(dict(c, by="dec") if c.get("kind") else c)
+C.sort(key=lambda c: (c["d"], c["t"]), reverse=True)
 shows = {}
 for c in C:
     k = c["ch"] + " | " + (c["show"] or "Uploads"); s_ = shows.setdefault(k, {"ch": c["ch"], "show": c["show"] or "Uploads", "n": 0, "k": 0, "v": 0})
     s_["n"] += 1; s_["k"] += 1 if c.get("kind") else 0; s_["v"] += 1 if (c.get("kind") == "view" and c.get("who")) else 0
-onair = {"n": len(C), "d0": min(c["d"] for c in C), "d1": max(c["d"] for c in C), "channels": len({c["ch"] for c in C}),
-         "calls": [c for c in C if c.get("kind")], "shows": list(shows.values()), "feeds": V2["onair"]["feeds"], "instructions": V2["onair"]["instructions"], "check": V2["onair"]["check"],
-         "set_aside": [[t, w] for t, w in NOT_CALLS.items()]}
+in_window = {c["t"] for c in C}
+dec_calls = sum(1 for c in C if c.get("by") == "dec")
+onair = {"n": len(C), "d0": min(c["d"] for c in C), "d1": max(c["d"] for c in C), "channels": len({c["ch"] for c in C}), "window": 30,
+         "fetched": STORE["fetched"] if STORE else "2026-12-17", "feeds_n": (STORE or {}).get("feeds_n"), "feeds_failed": len((STORE or {}).get("feeds_failed", [])), "unread": unread, "local_read": local_n, "local_set_aside": xcheck,
+         "dec_in_window": len(C) - local_n, "dec_calls": dec_calls,
+         "calls": [c for c in C if c.get("kind")], "shows": list(shows.values()), "check": V2["onair"]["check"],
+         "accuracy": {"titles": 525, "real_calls": 42, "kept": 28, "extra": 1, "first_alone_kept": 37, "first_alone_extra": 28},
+         "set_aside": [[t, w] for t, w in NOT_CALLS.items() if t in in_window]}
 transcripts = {"feeds": len(TR["feeds_dropped"]), "networks": sorted({x["network"] for x in TR["feeds_dropped"]})}
 
-out = {"snapshot": "2026-12-18", "taken": ["2026-12-17", "2026-12-18"], "model": V2["model"],
-       "spx": {"date": V2["spx"]["date"], "close": V2["spx"]["close"]},   # pinned to the snapshot day; the live market file moves on
+# ---------- investor polls: AAII and Bank of America both kept by hand (AAII's site blocks automated reading) ----------
+SURVEYS = V2["surveys"]
+SPX = LIVE.get("spx") or {"date": V2["spx"]["date"], "close": V2["spx"]["close"]}
+blocks = {"outlooks": {"as_of": OL["as_of"], "how": "hand"}, "money": {"as_of": MONEY_ASOF, "how": "daily", "src": sorted({(v["date"], v["cadence"]) for v in MSRC.values()})}, "econ": {"as_of": FC["asof"], "how": "hand"},
+          "analysts": {"as_of": analysts["latest"]["issue_date"], "how": "hand"}, "board": {"as_of": "2026-12-18", "how": "hand"},
+          "odds": {"as_of": max(m["read"] for m in mk.values()), "how": "daily"},   # local date of the last successful read
+          "aaii": {"as_of": next(x["date"] for x in SURVEYS if x["key"] == "aaii"), "how": "hand"}, "bofa": {"as_of": next(x["date"] for x in SURVEYS if x["key"] == "bofa"), "how": "hand"},
+          "onair": {"as_of": onair["fetched"], "how": "daily"}, "headlines": {"as_of": V2["headlines"]["weeks"][-1][1], "how": "hand"}, "spx": {"as_of": SPX["date"], "how": "daily"}}
+
+STALE_DAYS = 7
+def mark_fresh(blocks, checked, today):
+    """Daily blocks carry the date of their last successful refresh ('checked', never the run date) and a 'stale'
+    flag when that refresh, or the data it found, is more than STALE_DAYS old. The page then shows the plain date."""
+    for k, b in blocks.items():
+        if b["how"] != "daily": continue
+        b["checked"] = checked.get(k) or b["as_of"][:10]
+        late = (today - _date.fromisoformat(b["checked"])).days > STALE_DAYS
+        if "src" in b:   # data from source files: each is late only past its own cadence + STALE_DAYS
+            late = late or any((today - _date.fromisoformat(d)).days > cad + STALE_DAYS for d, cad in b["src"])
+        else: late = late or (today - _date.fromisoformat(b["as_of"][:10])).days > STALE_DAYS
+        b["stale"] = late
+    return blocks
+_st = STORE or {}
+mark_fresh(blocks, {"money": (LIVE.get("money") or {}).get("checked"), "odds": (LIVE.get("odds") or {}).get("checked"),
+                    "spx": (LIVE.get("spx") or {}).get("checked"), "onair": min(_st.get("fetched") or "9", _st.get("read_ok") or _st.get("fetched") or "9") if _st else None}, TODAY)
+
+out = {"blocks": blocks, "spx": {"date": SPX["date"], "close": SPX["close"]},
        "outlooks": outlooks, "money": money, "forecasters": forecasters, "analysts": analysts,
        "board": {"strategists": [dict(x, note=WFS_NOTE) if x["firm"] == "Wells Fargo Securities" else dict(x, twelve_month=True) if x["firm"] == "Morgan Stanley" else x for x in V2["strategists"]], "context": V2["strategist_context"], "prior": V2["prior_range"], "history": history, "hidden": hidden_history, "recon": recon},
-       "odds": odds, "surveys": [dict(x, read=BOFA_READ if x["key"] == "bofa" else x["read"], terms=x.get("terms", "").replace("This draft shows", "This page shows").replace("only the latest week", "only the week to " + datetime.strptime(x["date"], "%Y-%m-%d").strftime("%b %-d, %Y")) or None, rows=[r for r in x["rows"] if "optimism" not in r[0].lower()]) for x in V2["surveys"] if any("optimism" not in r[0].lower() for r in x["rows"])], "surveys_not_used": [[a, b.replace("it is an emotion index.", "it is a blend of market measures, not a survey of stated views.").replace("Barron's feed answered 401 in round 2.", "Barron's feed refused automated access.")] for a, b in V2["surveys_not_used"]], "onair": onair, "transcripts": transcripts, "headlines": V2["headlines"]}
+       "odds": odds, "surveys": [dict(x, read=BOFA_READ if x["key"] == "bofa" else x["read"], terms=x.get("terms", "").replace("This draft shows", "This page shows").replace("only the latest week", "only the week to " + datetime.strptime(x["date"], "%Y-%m-%d").strftime("%b %-d, %Y")) or None, rows=[r for r in x["rows"] if "optimism" not in r[0].lower()]) for x in SURVEYS if any("optimism" not in r[0].lower() for r in x["rows"])], "surveys_not_used": [[a, b.replace("it is an emotion index.", "it is a blend of market measures, not a survey of stated views.").replace("Barron's feed answered 401 in round 2.", "Barron's feed refused automated access.")] for a, b in V2["surveys_not_used"]], "onair": onair, "transcripts": transcripts, "headlines": V2["headlines"]}
 
 def selfcheck():
     assert analysts["close_date"] == "2026-12-10"
     assert all(r["unit"] in SHORT for r in recs), [r["unit"] for r in recs if r["unit"] not in SHORT]
-    assert out["spx"]["close"] == V2["spx"]["close"] and out["spx"]["date"] == V2["spx"]["date"], "S&P close differs from v2"
+    # updating blocks: shapes, ranges and dates, never pinned numbers
+    td = max(TODAY.isoformat(), datetime.now(__import__("datetime").timezone.utc).strftime("%Y-%m-%d"))   # Polymarket read times are UTC
+    assert 1000 < out["spx"]["close"] < 50000 and out["spx"]["date"] <= td, out["spx"]
+    for k, b in blocks.items(): assert b["as_of"] and b["as_of"][:10] <= td and b["how"] in ("hand", "daily", "weekly"), (k, b)
+    # staleness guard: tags come from last-success dates; a block not refreshed for over 7 days is marked stale
+    for k, b in blocks.items():
+        if b["how"] == "daily": assert b["checked"] <= td and (b["stale"] or (TODAY - _date.fromisoformat(b["checked"])).days <= STALE_DAYS), (k, b)
+        else: assert "checked" not in b and "stale" not in b, k
+    t_ = mark_fresh({"x": {"as_of": "2026-12-01", "how": "daily"}, "y": {"as_of": "2026-12-17", "how": "daily"}, "z": {"as_of": "2026-12-17", "how": "daily"},
+                     "h": {"as_of": "2026-01-01", "how": "hand"}}, {"x": "2026-12-18", "y": "2026-12-09", "z": "2026-12-18"}, _date(2026, 12, 18))
+    assert (t_["x"]["stale"], t_["y"]["stale"], t_["z"]["stale"], t_["y"]["checked"]) == (True, True, False, "2026-12-09") and "stale" not in t_["h"], t_
+    m_ = mark_fresh({"a": {"as_of": "2026-12-01", "how": "daily", "src": [("2026-12-08", 10), ("2026-12-17", 3)]},
+                     "b": {"as_of": "2026-12-01", "how": "daily", "src": [("2026-12-01", 3), ("2026-12-17", 3)]}}, {"a": "2026-12-18", "b": "2026-12-18"}, _date(2026, 12, 18))
+    assert (m_["a"]["stale"], m_["b"]["stale"]) == (False, True), m_   # a weekly file 10 days old is on time; a daily one 17 days old is not
+    assert src_late({"date": "2026-12-01", "cadence": 3}, _date(2026, 12, 18)) and not src_late({"date": "2026-12-08", "cadence": 10}, _date(2026, 12, 18))
+    for r in out["money"]["rows"] if isinstance(out["money"], dict) and "rows" in out["money"] else []:
+        assert "src" in r or not MSRC, r["measureId"]
+        if "src" in r: assert r["src"]["date"] <= td and r["src"]["late"] == src_late(r["src"], TODAY), r["measureId"]
+    assert blocks["aaii"]["how"] == "hand" and "aaii" not in LIVE, "AAII is kept by hand"
+    a_ = next(x for x in out["surveys"] if x["key"] == "aaii"); assert abs(sum(float(r[1].rstrip("%")) for r in a_["rows"]) - 100) < 1.01 and a_["date"] <= td
     assert (above, below, len(done)) == (LH["n_level_above_median"], LH["n_level_below_median"], LH["n_surveys_with_outcome"]), (above, below, len(done))
     # the first-pass records still reproduce the first file's own tally
     assert dict(count("risks", OLD)) == dict(T["most_named_risks"]), "risk counts differ from the file's tally"
@@ -344,29 +426,40 @@ def selfcheck():
     assert month_close("2025-12") == 6845.5 and history[0]["close"] == 3839.5
     for r in rows: assert not r["measureId"].startswith("ici_")
     assert "options_implied_range" not in json.dumps(odds)
-    js = json.dumps(out).lower()
-    for w in ("finra", "margin debt", "money fund", "draft", "preview", "event_volume_usd",):
+    js = json.dumps(dict(out, analysts=dict(analysts, start_of_year=[{k: v for k, v in x.items() if k != "words"} for x in analysts["start_of_year"]]))).lower()   # FactSet's own quoted words are exempt
+    for w in ("finra", "margin debt", "money fund", "draft", "preview", "event_volume_usd", "snapshot", "yesterday", "last week"):
         assert w not in js or w in json.dumps(money["hidden"]).lower(), w
     assert soy[-1]["over_pct"] == 13.8 and "same week" not in js and not re.search(r"\bround 2\b", js)
     prim = [r for r in recs if r["type"] == "primary"]
     assert sum(1 for r in prim if not r["fed"]) == 11, "Fed-silent documents"
     # recomputed counts after the review fixes
     V = [c for c in onair["calls"] if c.get("kind") == "view" and c.get("who")]
-    dv = {d: sum(1 for c in V if c["dir"] == d) for d in ("up", "down", "mixed")}
-    assert len(V) == 10 and dv == {"up": 6, "down": 3, "mixed": 1}, (len(V), dv)
-    assert len(onair["calls"]) == sum(1 for c in V2["onair"]["clips"] if c.get("kind")) - len(NOT_CALLS)
-    assert sum(x["k"] for x in onair["shows"]) == len(onair["calls"]) and sum(x["v"] for x in onair["shows"]) == len(V)
+    assert sum(x["k"] for x in onair["shows"]) == len(onair["calls"]) and sum(x["v"] for x in onair["shows"]) == len(V) and sum(x["n"] for x in onair["shows"]) == onair["n"]
+    assert all(c["dir"] in ("up", "down", "mixed") and c["str"] in ("ordinary", "strong") and c["kind"] in ("view", "report") for c in onair["calls"])
+    assert all(c["words"] in c["t"] for c in onair["calls"] if c["by"] == "local"), "model words must be in the title"
+    assert not any(c["t"] in NOT_CALLS for c in onair["calls"]), "a hand set-aside title came back"
+    assert onair["d1"] <= td and (not STORE or onair["d0"] >= (_date.fromisoformat(onair["fetched"]) - __import__("datetime").timedelta(days=onair["window"])).isoformat()), (onair["d0"], onair["d1"])
+    assert onair["n"] + onair["unread"] == (len(STORE["items"]) if STORE else onair["n"])
     mg, hf = (next(r for r in rows if r["measureId"] == k) for k in ("cftc_sp500_managers", "cftc_sp500_hedge"))
-    assert mg["rawExpiry"] and mg["latestDate"] == "2026-12-14" and mg["latest"] == 35.7, mg
-    assert (mg["cmpDate"], mg["cmpValue"], mg["percentile"], mg["direction"]) == ("2026-12-08", 43.1, 23, "cutting"), mg
-    assert (hf["cmpDate"], hf["cmpValue"], hf["percentile"], hf["direction"]) == ("2026-12-08", -10.6, 96, "less short than before"), hf
-    assert mg["pctN"] == 145 and len(EXPIRY["cftc_sp500_managers"]["weeks"]) == 12
-    assert all(a < 0 and b > 0 for a, b in EXPIRY["cftc_sp500_managers"]["moves"]), "asset-manager expiry dip and recovery"
-    assert abs(mg["valueNow"] - 43.1) < 0.01 and abs(mg["valueThen"] - 45.65) < 0.01 and abs(hf["valueNow"] + 11.1) < 0.01 and abs(hf["valueThen"] + 15.25) < 0.01
+    for r in (mg, hf):
+        assert not is_expiry(r["cmpDate"]) and r["cmpDate"] <= r["latestDate"] <= td and 0 <= r["percentile"] <= 100 and r["pctN"] == EXPIRY[r["measureId"]]["n_kept"]
+        assert len(r["nowWeeks"]) == 4 and len(r["thenWeeks"]) == 4 and not any(is_expiry(w) for w in r["nowWeeks"] + r["thenWeeks"]) and r["thenWeeks"][-1] < r["nowWeeks"][0]
+    for r in rows: assert r["latestDate"] <= td or r["latestDate"][:4] <= td[:4], r
+    if mg["latestDate"] == "2026-12-14":   # the Dec 18, 2026 figures, recomputed from the site's files, must come out the same
+        assert mg["rawExpiry"] and mg["latest"] == 35.7 and (mg["cmpDate"], mg["cmpValue"], mg["percentile"], mg["direction"]) == ("2026-12-08", 43.1, 23, "cutting"), mg
+        assert (hf["cmpDate"], hf["cmpValue"], hf["percentile"], hf["direction"]) == ("2026-12-08", -10.6, 96, "less short than before"), hf
+        assert mg["pctN"] == 145 and len(EXPIRY["cftc_sp500_managers"]["weeks"]) == 12
+        assert abs(mg["valueNow"] - 43.1) < 0.01 and abs(mg["valueThen"] - 45.65) < 0.01 and abs(hf["valueNow"] + 11.1) < 0.01 and abs(hf["valueThen"] + 15.25) < 0.01
+    if next(r for r in rows if r["measureId"] == "insiders_net")["latestDate"] == "2026-11":
+        ir = next(r for r in rows if r["measureId"] == "insiders_net"); assert (ir["valueNow"], ir["valueThen"], ir["direction"], ir["percentile"]) == (-3.33, -4.68, "selling less", 66), ir
+    assert all(a < 0 and b > 0 for a, b in EXPIRY["cftc_sp500_managers"]["moves"][:11]), "asset-manager expiry dip and recovery"
     fed_docs = [r for r in recs if r["type"] == "primary" and r["fed"]]
     assert len(fed_docs) == 21 and T["fed_rate_cuts_expected_2027"]["count_expecting_cuts"] == 0
-    fo = odds["polymarket"]["markets"]["fed_rate_cuts_2027"]["options"]
-    assert len(fo) == 5 and FOLD["n"] == 9 and abs(sum(x["yes_price"] for x in fo) - sum(x["yes_price"] for x in pm["markets"]["fed_rate_cuts_2027"]["options"])) < 1e-6
+    for k, m in odds["polymarket"]["markets"].items():
+        assert m["price_changed"] <= m["read"] <= td and all(0 <= x["yes_price"] <= 1 for x in m["options"]), k
+    if "fed_rate_cuts_2027" in odds["polymarket"]["markets"]:
+        fo = odds["polymarket"]["markets"]["fed_rate_cuts_2027"]["options"]
+        assert abs(sum(x["yes_price"] for x in fo) - sum(x["yes_price"] for x in PM_MARKETS["fed_rate_cuts_2027"]["options"])) < 1e-6 and sum(1 for x in fo if x.get("folded")) <= 1
     assert sum(1 for x in outlooks["disagree"] if "Fed rate increases" in x["topic"] and FED_MET in x["detail"]) == 1
     for a_, b_ in DIS_FIX: assert any(b_ in x["topic"] or b_ in x["detail"] for x in outlooks["disagree"]), a_
     def texts(o):
@@ -384,7 +477,31 @@ if "--find" in sys.argv:
         elif isinstance(o, list): [walk(v, p + "[" + str(i) + "]") for i, v in enumerate(o)]
         elif isinstance(o, str) and re.search(sys.argv[-1], o, re.I): print(p, "::", o[:160])
     walk(out); sys.exit()
+# ---------- hub card: three facts that are true on the day they are written, each with its date ----------
+def hub_card():
+    prim_ = [r for r in recs if r["type"] == "primary"]; dir_ = [r for r in prim_ if (r["stocks"] or {}).get("direction")]
+    facts = ["Firm outlooks opened by " + fmt_day(OL["as_of"]) + ": " + str(sum(1 for r in dir_ if r["stocks"]["direction"] == "up")) + " of the " + str(len(dir_)) +
+             " that state a direction point U.S. stocks up for 2027"]
+    rec = odds["polymarket"]["markets"].get("us_recession_by_end_2027")
+    if rec: facts.append("Polymarket priced a U.S. recession by the end of 2027 at " + format(100 * rec["options"][0]["yes_price"], ".1f").replace(".0", "") + "% on " + fmt_day(blocks["odds"]["as_of"]))
+    named = [c for c in onair["calls"] if c["kind"] == "view" and c.get("who")]
+    nd = {k: sum(1 for c in named if c["dir"] == k) for k in ("up", "down", "mixed")}
+    facts.append("On-air clip titles, " + fmt_day(onair["d0"]) + " to " + fmt_day(onair["d1"]) + ": " + str(len(named)) + " calls by named guests on the direction of U.S. stocks (" +
+                 str(nd["up"]) + " up, " + str(nd["down"]) + " down, " + str(nd["mixed"]) + " mixed)")
+    return {"kind": "Live tool", "facts": facts, "updated": max(b["checked"] for b in blocks.values() if b["how"] == "daily"),
+            "summary": "What the big firms wrote, what money moved, and what economists, analysts, strategists, traders, polls and TV guests said about U.S. stocks in 2027. "
+                       "The money rows, prediction-market odds, the S&P 500 close and on-air clip titles refresh on their own; firm outlooks, forecasts and investor polls are kept by hand, each with its date. A record, not a forecast."}
+def write_if_changed(path, text):
+    try:
+        if open(path).read() == text: return False
+    except FileNotFoundError: pass
+    open(path, "w").write(text); return True
 selfcheck()
+card = hub_card()
+for f in card["facts"]: assert not re.search(r"\b(yesterday|today|last week|this week|snapshot)\b", f, re.I) and re.search(r"\d{4}", f), f
 if "--selfcheck" not in sys.argv:
-    p = os.path.join(ROOT, "data", "wall-street-voices.json"); json.dump(out, open(p, "w"), separators=(",", ":"))
-    print("wrote", p, os.path.getsize(p) // 1024, "KB")
+    p = os.path.join(ROOT, "data", "wall-street-voices.json")
+    print("wrote" if write_if_changed(p, json.dumps(out, separators=(",", ":"))) else "unchanged", p, os.path.getsize(p) // 1024, "KB")
+    rp = os.path.join(ROOT, "research-src", "hub", "registry.json"); reg = json.load(open(rp))
+    it = next(i for i in reg["items"] if i["id"] == "wall-street-voices"); it.update(card)
+    print("hub card", "written" if write_if_changed(rp, json.dumps(reg, indent=2, ensure_ascii=False) + "\n") else "unchanged", card["facts"])

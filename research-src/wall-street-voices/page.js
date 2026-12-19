@@ -1,4 +1,4 @@
-/* Wall Street voices: reads ../data/wall-street-voices.json (a one-time snapshot, Dec 17 to 18, 2026) and draws everything. Uses MM from kit.js.
+/* Wall Street voices: reads ../data/wall-street-voices.json (refreshed daily on the Mac mini by update.py + assemble.py; hand-kept blocks carry their own dates) and draws everything. Uses MM from kit.js.
    Own classes: ws-* (plus wq-* and mt-* from base.css). Text from data goes in with textContent only.
    One colour, one meaning: teal = points up / Buy, orange = points down / Sell, grey = mixed / Hold, violet = a number someone
    forecast or targeted, gold = a price traders paid, ink = what actually happened, faint ink = a count of documents. */
@@ -151,12 +151,41 @@
   function meas(id) { return D.money.measures.filter(function (m) { return m.id === id; })[0]; }
   function survey(k) { return D.surveys.filter(function (x) { return x.key === k; })[0]; }
 
+  function lastRefresh() { var B = D.blocks, m = ""; Object.keys(B).forEach(function (k) { if (B[k].how === "daily" && B[k].checked > m) m = B[k].checked; }); return m; }
+  var DAILY = [["onair", "the on-air clip titles"], ["money", "the money rows"], ["odds", "the Polymarket prices"], ["spx", "the S&P 500 close"]];
+  function list(a) { return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]; }
   function stamp() {
-    var el = $("stamp"); el.textContent = "";
-    [["Snapshot taken ", MM.dayShort(D.taken[0]) + " to " + MM.day(D.taken[1]), "; it does not update"],
+    var el = $("stamp"), B = D.blocks; el.textContent = "";
+    [["Latest refresh: ", MM.day(lastRefresh()), ""],
      ["S&P 500 close used on this page: ", MM.num(SPX, 2), " on " + MM.day(SPXD)],
-     ["Outlooks opened by ", MM.day(O.as_of), ""],
+     ["Outlooks and forecasts kept by hand, as of ", MM.day(B.outlooks.as_of), ""],
      ["Each block shows its own dates", "", ""]].forEach(function (q) { el.appendChild(h("li", null, q[0], q[1] ? h("b", { text: q[1] }) : null, q[2])); });
+    fresh(); asofs();
+  }
+  function freshText() {
+    var B = D.blocks;
+    var ok = DAILY.filter(function (p) { return !B[p[0]].stale; }), old = DAILY.filter(function (p) { return B[p[0]].stale; });
+    var t0 = (ok.length ? "Checked every day: " + list(ok.map(function (p) { return p[1]; })) + " (last checked " + MM.day(ok.map(function (p) { return B[p[0]].checked; }).sort()[0]) + "). " : "") +
+      old.map(function (p) { return "Not refreshed since " + MM.day(B[p[0]].checked < B[p[0]].as_of.slice(0, 10) ? B[p[0]].checked : B[p[0]].as_of.slice(0, 10)) + ": " + p[1] + ". "; }).join("");
+    return [t0,
+      "Kept by hand, each with its own date: the firms' outlooks (opened by " + MM.day(B.outlooks.as_of) + "), the strategists' targets (" + MM.day(B.board.as_of) + "), the economists' surveys (" + MM.day(B.econ.as_of) +
+      "), FactSet's analyst figures (issue of " + MM.day(B.analysts.as_of) + "), the AAII poll (week to " + MM.day(B.aaii.as_of) + "), the fund manager survey (" + MM.day(B.bofa.as_of) + ") and the headline counts (to " + MM.day(B.headlines.as_of) + ")."];
+  }
+  function fresh() { var t = freshText(), el = $("fresh"); el.textContent = ""; el.appendChild(h("b", { text: "What refreshes. " })); el.appendChild(document.createTextNode(t[0] + t[1])); }
+  function asofs() {
+    var B = D.blocks, A = D.onair;
+    function tag(id, parts) { var el = $("asof-" + id); if (!el) return; el.textContent = ""; parts.forEach(function (p) { el.appendChild(h("span", { cls: p[1] ? "ws-auto" : "", text: p[0] })); }); }
+    function auto(b, text) { return b.stale ? [text + " · not refreshed since " + MM.day(b.checked < b.as_of.slice(0, 10) ? b.checked : b.as_of.slice(0, 10)), false] : [text + " · checked " + MM.day(b.checked), true]; }
+    var hand = function (lab, d) { return [lab + " " + MM.day(d) + " · kept by hand", false]; };
+    tag("outlooks", [hand("As of", B.outlooks.as_of)]);
+    tag("money", [auto(B.money, "Oldest source data " + MM.day(B.money.as_of.slice(0, 10)) + " · each row shows its own date")]);
+    tag("econ", [hand("As of", B.econ.as_of)]);
+    tag("analysts", [hand("FactSet issue of", B.analysts.as_of)]);
+    tag("board", [hand("As of", B.board.as_of)]);
+    tag("odds", [auto(B.odds, "Prices read " + MM.day(B.odds.as_of))]);
+    tag("surveys", [hand("AAII: week to", B.aaii.as_of), hand("Bank of America:", B.bofa.as_of)]);
+    tag("onair", [auto(B.onair, "Clips of " + MM.dayShort(A.d0) + " to " + MM.day(A.d1) + (A.feeds_failed && A.feeds_n ? " · " + (A.feeds_n - A.feeds_failed) + " of " + A.feeds_n + " feeds answered on " + MM.day(A.fetched) : ""))]);
+    tag("heads", [hand("To", B.headlines.as_of)]);
   }
   function tiles() {
     var c = dirs(), hk = hikes(), F = D.analysts.latest, L = D.forecasters.livingston.latest, fd = fedDocs(), hv = hk.map(function (r) { return r.fed.hikes_in_2027; });
@@ -186,7 +215,7 @@
      ["3", "Economists", "S&P 500 at the end of 2027", "Median " + MM.num(med.level, 0), "Livingston Survey, " + MM.month(L.released.slice(0, 7)) + ": " + MM.signed(med.change_from_base_pct, 1) + " from its own base", "#econ"],
      ["3", "Company analysts", "Where their targets add up to", MM.num(F.bottom_up_target_price, 0) + " in 12 months", "FactSet: " + MM.signed(F.upside_pct, 1) + " from its " + MM.num(F.index_close_used, 2) + " close; " + MM.pct(F.ratings.buy_pct, 1) + " of ratings Buy", "#analysts"],
      ["3", "Strategists' targets", "S&P 500 at the end of 2027", "Middle " + MM.num(T.mid, 0), T.above + " of " + T.n + " firms above the " + MM.dayShort(SPXD) + " close; range " + MM.num(T.lo, 0) + " to " + MM.num(T.hi, 0), "#board"],
-     ["4", "Prediction-market traders", "U.S. recession by the end of 2027", MM.num(100 * rec.options[0].yes_price, 1) + "% Yes price", "Polymarket, price as of " + MM.day(rec.date_read.slice(0, 10)) + "; a price, not a forecast by this page", "#odds"],
+     ["4", "Prediction-market traders", "U.S. recession by the end of 2027", MM.num(100 * rec.options[0].yes_price, 1) + "% Yes price", "Polymarket, read " + MM.day(rec.read) + "; a price, not a forecast by this page", "#odds"],
      ["5", "Fund managers", "How they held stocks in the " + MM.month(b.date.slice(0, 7)) + " survey", "Net " + b.rows[0][1] + " overweight", "Share holding more stocks than usual minus share holding fewer. Bank of America survey, " + MM.day(b.date) + " (" + b.rows[0][2] + ")", "#surveys"],
      ["5", "Individual investors", "Stocks in six months", a.rows[0][1] + " higher, " + a.rows[2][1] + " lower", "AAII, week to " + MM.day(a.date), "#surveys"],
      ["6", "Guests on air", "Direction calls in clip titles", up + " up, " + dn + " down, " + (V.length - up - dn) + " mixed", "Of " + V.length + " named calls, read by an AI model", "#onair"]
@@ -391,7 +420,7 @@
         h("div", { cls: "ws-posl" }, h("span", { text: "lowest" }), h("span", { text: "highest" })),
         h("small", { text: P.value + "% of " + P.n + " " + (m.freq.split(" ")[0]) + " readings since " + when(P.from) + (X ? ", expiry weeks left out," : "") + " were at or below this." }));
       G.appendChild(h("div", { cls: "ws-srow2", role: "row" },
-        h("div", null, h("b", { cls: "ws-g", text: r.group })),
+        h("div", null, h("b", { cls: "ws-g", text: r.group }), r.src && r.src.late ? h("small", { cls: "ws-late", text: "Source file last updated " + MM.day(r.src.date) + "; not refreshed since." }) : null),
         h("div", null, h("span", { cls: "ws-cl", text: "Measure" }), m.title, h("small", { text: LINE[r.measureId] })),
         h("div", null, h("span", { cls: "ws-cl", text: "Reading used" }), h("span", { cls: "ws-big", text: f(X ? r.cmpValue : r.latest) }), h("small", { text: X ? MM.day(r.cmpDate) + ". The " + MM.day(r.latestDate) + " reading, " + f(r.latest) + ", fell in a contract-expiry week and is left out." : when(r.latestDate) })),
         h("div", null, h("span", { cls: "ws-cl", text: "Change" }), h("span", { cls: "ws-dir", text: dir }), h("small", { text: changeText(r, f) + (r.note ? " " + r.note : "") })),
@@ -540,7 +569,7 @@
   /* ---------- 5: strategists ---------- */
   function board() {
     var R = D.board.strategists.slice().sort(function (a, b) { return b.target - a.target || (a.firm < b.firm ? -1 : 1); });
-    $("board-lede").textContent = "Each firm's chief stock strategist publishes one number for where the S&P 500 will close at the end of next year. Here are " + T.n + " of them, from news roundups we opened (CNBC, TKer, Business Insider). The middle target is " + MM.num(T.mid, 0) + ", " + MM.signed(100 * (T.mid / SPX - 1), 1) + " from the " + MM.day(SPXD) + " close of " + MM.num(SPX, 2) + ".";
+    $("board-lede").textContent = "Each firm's chief stock strategist publishes one number for where the S&P 500 will close at the end of 2027. Here are " + T.n + " of them, from news roundups we opened (CNBC, TKer, Business Insider). The middle target is " + MM.num(T.mid, 0) + ", " + MM.signed(100 * (T.mid / SPX - 1), 1) + " from the " + MM.day(SPXD) + " close of " + MM.num(SPX, 2) + ".";
     $("board-src").textContent = "Sources: news roundups we opened (CNBC, TKer, and Business Insider as carried by Yahoo Finance), which report the firms' notes; each row links to its own. † Morgan Stanley's 8,700 is a 12-month target. ‡ See the note under the table. S&P 500 close: Market Moods market data.";
     $("board-h").textContent = "Every published year-end 2027 target, against the S&P 500's " + MM.day(SPXD) + " close";
     MM.key($("board-key"), [[UP, "A target above the " + MM.day(SPXD) + " close"], [DN, "A target below the " + MM.day(SPXD) + " close"], ["var(--ink)", "S&P 500 close, " + MM.dayShort(SPXD), 1], ["var(--ink-3)", "Middle target", 1]]);
@@ -623,15 +652,15 @@
   /* ---------- 6: odds ---------- */
   function odds() {
     var PM = D.odds.polymarket, K = D.odds.kalshi;
-    $("od-lede").textContent = "On prediction markets people put money on yes-or-no questions. The price of Yes, from 0 to 100 cents, is read as the chance traders give it. These prices were read once, on " + MM.day(PM.markets.us_recession_by_end_2027.date_read.slice(0, 10)) + ", and move all the time. Faint rows are questions with very little trading, so their prices say little. " + PM.not_found.replace(/\d{4}-\d{2}-\d{2}/g, function (d) { return MM.day(d); });
+    $("od-lede").textContent = "On prediction markets people put money on yes-or-no questions. The price of Yes, from 0 to 100 cents, is read as the chance traders give it. Prices are read once a day; the ones below were read on " + MM.day(D.blocks.odds.as_of) + ", and they move all the time. Faint rows are questions with very little trading, so their prices say little. " + PM.not_found.replace(/\d{4}-\d{2}-\d{2}/g, function (d) { return MM.day(d); });
     var box = $("pm"); box.textContent = "";
     var F = D.forecasters, SR = F.spf.rows, lastR = SR[SR.length - 1], CF = F.cfo.latest, SM = F.sme.latest;
     ["us_recession_by_end_2027", "sp500_close_end_2026", "fed_rate_cuts_2027", "sp500_bear_market_by"].forEach(function (k) {
       var m = PM.markets[k]; if (!m) return;
-      var bars = h("div", { cls: "ws-pbars" }), rd = MM.day(m.date_read.slice(0, 10)), all = m.options.every(function (o) { return o.settles; });
+      var bars = h("div", { cls: "ws-pbars" }), rd = MM.day(m.read), all = m.options.every(function (o) { return o.settles; });
       var stl = function (d) { return "settles " + MM.day(d) + "; price as of " + rd; };
       var card = h("div", { cls: "card" }, h("h3", { text: m.title + (all ? " (" + stl(m.options[0].settles) + ")" : "") }),
-        h("p", { cls: "cap", text: "Polymarket. Read " + rd + " at " + m.date_read.slice(11, 16) + " UTC. Closes " + MM.day(m.end.slice(0, 10)) + "." + (k === "sp500_bear_market_by" ? " A bear market here means a close at least 20% below the record close." : "") }), bars,
+        h("p", { cls: "cap", text: "Polymarket. Read " + rd + (m.price_changed !== m.read ? "; prices unchanged since " + MM.day(m.price_changed) : "") + ". Closes " + MM.day(m.end.slice(0, 10)) + "." + (k === "sp500_bear_market_by" ? " A bear market here means a close at least 20% below the record close." : "") }), bars,
         m.res_quote ? h("p", { cls: "cap ws-res" }, h("b", { text: "How it is settled, in Polymarket's words: " }), "“" + m.res_quote + "”") : h("p", { cls: "cap ws-res" }, h("b", { text: "How it is settled, in short: " }), m.res_short),
         h("p", { cls: "cap" }, "Source: ", link(m.link, "the market on Polymarket")));
       pbars(bars, m.options.map(function (o) {
@@ -675,8 +704,8 @@
   function named() { return D.onair.calls.filter(function (c) { return c.kind === "view" && c.who; }); }
   function onair() {
     var A = D.onair, K = A.calls, V = named();
-    $("air-lede").textContent = "The weakest spoken record, kept short. We read " + MM.num(A.n, 0) + " clip titles from " + A.channels + " channels' official YouTube uploads and show playlists, " + MM.dayShort(A.d0) + " to " + MM.day(A.d1) + ". " + K.length + " were about the direction of U.S. stocks or a large part of them; " + V.length + " of those named the person making the call.";
-    $("air-src").textContent = "Source: YouTube's public feeds for each channel and show. Reading: an AI model, from titles and descriptions only (see Method).";
+    $("air-lede").textContent = "The weakest spoken record, kept short. We keep the clips of the last " + A.window + " days from the channels' official YouTube uploads and show playlists: " + MM.num(A.n, 0) + " clip titles from " + A.channels + " channels, " + MM.dayShort(A.d0) + " to " + MM.day(A.d1) + (A.unread ? " (" + A.unread + " more not yet read)" : "") + ". " + K.length + " were about the direction of U.S. stocks or a large part of them; " + V.length + " of those named the person making the call.";
+    $("air-src").textContent = "Source: YouTube's public feeds for each channel and show, read every day. Reading: an AI model running on our own computer, from titles and descriptions only, with a strict two-step rule that misses some calls (see Method).";
     MM.key($("air-key"), [[SU, "Up, strong words"], [UP, "Up"], [MX, "Mixed or neutral"], [DN, "Down"], [SD, "Down, strong words"]]);
     var box = $("air-count"); box.textContent = "";
     [["Named guests' calls", V], ["Calls with no named speaker", K.filter(function (c) { return c.kind === "view" && !c.who; })], ["Reports of what the market did", K.filter(function (c) { return c.kind === "report"; })]].forEach(function (g) {
@@ -688,8 +717,8 @@
       row.appendChild(sq); box.appendChild(row);
     });
     var up = V.filter(function (c) { return c.dir === "up"; }).length, dn = V.filter(function (c) { return c.dir === "down"; }).length;
-    var R = K.filter(function (c) { return c.kind === "report"; }), ru = R.filter(function (c) { return c.dir === "up"; }).length, rd = R.filter(function (c) { return c.dir === "down"; }).length;
-    $("air-read").textContent = "Of " + V.length + " calls by named guests, " + up + " pointed up, " + dn + " down and " + (V.length - up - dn) + " mixed or neutral; " + V.filter(function (c) { return /2027/.test(c.tf); }).length + " named a 2027 time frame. After a second AI pass, " + A.set_aside.length + " titles the model had read as named calls were set aside because the title does not say which way stocks are going (see Method). The " + R.length + " reports of what the market did split " + ru + " up and " + rd + " down. The other " + MM.num(A.n - K.length, 0) + " clips were about other subjects or a single company.";
+    var R = K.filter(function (c) { return c.kind === "report"; }), ru = R.filter(function (c) { return c.dir === "up"; }).length, rd = R.filter(function (c) { return c.dir === "down"; }).length, rm = R.length - ru - rd;
+    $("air-read").textContent = "Of " + V.length + " calls by named guests, " + up + " pointed up, " + dn + " down and " + (V.length - up - dn) + " mixed or neutral; " + V.filter(function (c) { return /2027/.test(c.tf); }).length + " named a 2027 time frame." + (A.set_aside.length ? " " + A.set_aside.length + " earlier titles first read as named calls were set aside because the title does not say which way stocks are going (see Method)." : "") + " The " + R.length + " reports of what the market did split " + ru + " up, " + rd + " down and " + rm + " mixed. The other " + MM.num(A.n - K.length, 0) + " clips were about other subjects or a single company.";
     var P = {}; V.forEach(function (c) { (P[c.who] = P[c.who] || { firm: c.firm, items: [] }).items.push(c); });
     var ul = $("who"); ul.textContent = "";
     Object.keys(P).sort(function (a, b) { return P[b].items.length - P[a].items.length || (a < b ? -1 : 1); }).forEach(function (n) {
@@ -728,23 +757,28 @@
     var c = dirs(), F = D.forecasters;
     var parts = [
       ["Written outlooks", "the " + PRIM.length + " outlook documents opened, quoted field by field. Cannot show: views in client-only or registration-only reports (Schwab, Citi and others could not be opened; for UBS only a summary page was read), or how sure a firm is beyond its wording. Firms that publish no number for a field show “not stated”."],
-      ["What the money did", "official records of positions and flows: CFTC futures positions, SEC buyback and insider filings, OCC options volumes. FINRA margin debt and ICI money fund assets were collected but are not shown: their terms restrict republishing, and permission was not asked. Contract-expiry weeks are left out of both futures rows so the two are compared on the same weeks; the expiry-week swing is clear for asset managers (and dealers, not shown), not for leveraged funds. Cannot show: why anyone acted, or the groups' stock holdings. Futures can be hedges against stocks held elsewhere."],
-      ["Economists and forecasters", "the most recent round of each survey published by " + MM.day(D.taken[1]) + ", in its own terms, and the Livingston and Survey of Professional Forecasters histories from the Philadelphia Fed's files. The Livingston history pairs each median with the month-end close in Market Moods market data."],
+      ["What the money did", "official records of positions and flows: CFTC futures positions, SEC buyback and insider filings, OCC options volumes, recomputed every day from the files Market Moods' other tools keep current, so each row moves on when its source publishes. FINRA margin debt and ICI money fund assets were collected but are not shown: their terms restrict republishing, and permission was not asked. Contract-expiry weeks are left out of both futures rows so the two are compared on the same weeks; the expiry-week swing is clear for asset managers (and dealers, not shown), not for leveraged funds. Cannot show: why anyone acted, or the groups' stock holdings. Futures can be hedges against stocks held elsewhere."],
+      ["Economists and forecasters", "the most recent round of each survey published by " + MM.day(D.blocks.econ.as_of) + ", kept by hand, in its own terms, and the Livingston and Survey of Professional Forecasters histories from the Philadelphia Fed's files. The Livingston history pairs each median with the month-end close in Market Moods market data."],
       ["Company analysts", "FactSet's free weekly Earnings Insight. The bottom-up target adds up the median target of each company; it is not one person's call on the index. Its percent uses FactSet's own close."],
       ["Strategists' targets", "a board of " + T.n + " firms, each entered by hand from news roundups we opened (CNBC, TKer, Business Insider), and a history from " + D.board.history[0].year + " that uses only levels confirmed from an opened page."],
-      ["Odds", "Polymarket prices read once through its documented public data service. Thin markets are faint. Kalshi is linked, not shown."],
-      ["Investor polls", "the most recent reading of each survey published by " + MM.day(D.taken[1]) + ", with its own question and date; only public figures are shown."],
-      ["On air", "clip titles and descriptions from the channels' public YouTube feeds, read by an AI model. The wording shown is the channel's title for each clip, not a transcript of what the guest said."],
+      ["Odds", "Polymarket prices read once a day through its documented public data service, each with the time it was read. A market that has closed is dropped. Thin markets are faint. Kalshi is linked, not shown."],
+      ["Investor polls", "AAII's week to " + MM.day(D.blocks.aaii.as_of) + " and the Bank of America survey of " + MM.day(D.blocks.bofa.as_of) + ", both kept by hand (AAII's site does not allow automated reading, so this page does not read it by machine); each with its own question and date; only public figures are shown."],
+      ["On air", "clip titles and descriptions from the channels' public YouTube feeds, read every day by an AI model on our own computer. The feeds list only each channel's latest uploads, so on a busy day some clips are never seen. The wording shown is the channel's title for each clip, not a transcript of what the guest said."],
       ["Headlines", "word-list counts of online headlines from GDELT (a wide set of news sites) and the big outlets' own public RSS feeds, grouped into seven-day periods."]];
     var ul = $("m-parts"); ul.textContent = "";
     parts.forEach(function (p) { ul.appendChild(h("li", null, h("b", { text: p[0] + ": " }), p[1])); });
     ul.appendChild(h("li", null, h("b", { text: "Three S&P 500 closes appear, each labeled with its date: " }), MM.num(D.analysts.latest.index_close_used, 2) + " on " + MM.day(D.analysts.close_date) + " (FactSet's base); " + MM.num(F.livingston.latest.sp500.base_level, 2) + " (the Livingston Survey's own base, the last level known on " + MM.day(F.livingston.latest.questionnaire_sent) + "); and " + MM.num(SPX, 2) + " on " + MM.day(SPXD) + " (Market Moods market data), used everywhere else."));
-    var ai = $("ai"); ai.textContent = "";
-    ai.appendChild(h("p", { text: "The clip titles were read by " + D.model + ", not by a word list. It was told to mark a title a market call only if it states which way U.S. stocks as a whole, or a large part of them, are going or went; to name a speaker only when the title or description names one; to give the direction, strength and exact words; and to make no judgment of whether a call is right." }));
-    var k = D.onair.check, cb = $("check-body"); cb.textContent = "";
-    var sa = h("ul", { cls: "ws-plain" }); D.onair.set_aside.forEach(function (x) { sa.appendChild(h("li", null, "“" + x[0] + "”: ", x[1] + ".")); });
-    ai.appendChild(h("p", { text: "A second AI pass (Claude again) then re-read every named call against that same rule. " + D.onair.set_aside.length + " titles the model had marked as named calls do not say which way U.S. stocks are going, so they were set aside as not market calls, and every count on this page leaves them out:" })); ai.appendChild(sa);
-    cb.appendChild(h("p", { text: k.n + " of the " + MM.num(D.onair.n, 0) + " titles were drawn at random (seed " + k.seed + ") and read a second time without looking at the first labels. The two readings agreed on whether a title was a market call for " + k.agree_call + " of " + k.n + " (" + MM.pct(100 * k.agree_call / k.n, 0) + "), and on call, direction and strength together for " + k.agree_full + " of " + k.n + " (" + MM.pct(100 * k.agree_full / k.n, 0) + "). This is the model checking itself, a weak test that shares its own blind spots. No person has checked these readings." }));
+    var ai = $("ai"), A = D.onair, AC = A.accuracy; ai.textContent = "";
+    ai.appendChild(h("p", { text: "The clip titles are read by an AI model running on our own computer (an open-weight Qwen model on the Mac that builds this page), not by a cloud service and not by a word list. It reads each title in two steps. First it marks whether the title itself says which way U.S. stocks as a whole, or a large part of them, moved or will move, and copies the exact words that say so. Then a second, stricter check keeps a reading only if those words are about U.S. stocks (not one company and not another country's market), the title plainly states a direction, and both steps agree on which way. A speaker is named only if the title or its description names them, and the quoted words must appear letter for letter in the title. The model makes no judgment of whether a call is right." }));
+    ai.appendChild(h("p", { text: "How well it works: we ran the same two steps on " + AC.titles + " earlier clip titles whose labels were set before the test; " + AC.real_calls + " of them were real market calls. The model kept " + AC.kept + " of the " + AC.real_calls + " and added " + AC.extra + " that was not a call. So it misses some calls and under-counts, but it rarely adds one that is not there. With the first step alone it found " + AC.first_alone_kept + " of the " + AC.real_calls + " but added " + AC.first_alone_extra + " that were not calls, mostly headlines about one company or about another country's stocks; that is why the second check is used." }));
+    ai.appendChild(h("p", { text: "No person checks each new reading. Each clip is read once, when it first appears in a feed, and the reading is kept. If the model is not running, new clips wait and are left out of every count until they are read." + (A.local_read ? " In the " + A.window + " days shown, the model read " + MM.num(A.local_read, 0) + " clips; its checks set aside " + A.local_set_aside + " that the first step had marked as calls." : "") }));
+    var k = A.check, cb = $("check-body"); cb.textContent = "";
+    if (A.dec_in_window) {
+      var sa = h("ul", { cls: "ws-plain" }); A.set_aside.forEach(function (x) { sa.appendChild(h("li", null, "“" + x[0] + "”: ", x[1] + ".")); });
+      cb.appendChild(h("p", { text: "Clips published up to Dec 18, 2026 (" + MM.num(A.dec_in_window, 0) + " of those shown) were read earlier, once, by a different AI model, Claude, a cloud service, under the same rule; those readings are kept as they were. A second Claude pass re-read every named call" + (A.set_aside.length ? ", and " + A.set_aside.length + " titles marked as named calls were set aside as not market calls because the title does not say which way U.S. stocks are going; every count on this page leaves them out:" : ".") }));
+      if (A.set_aside.length) cb.appendChild(sa);
+      cb.appendChild(h("p", { text: "For those earlier readings, " + k.n + " titles were drawn at random (seed " + k.seed + ") and read a second time without looking at the first labels; the two readings agreed on whether a title was a market call for " + k.agree_call + " of " + k.n + ". That is the model checking itself, a weak test." }));
+    }
     cb.appendChild(h("p", { text: "The outlook fields and the risk and favored-area labels were entered from the documents' own words; every label in the grid carries its quote and link so it can be checked." }));
     var tu = $("m-terms"); tu.textContent = "";
     tu.appendChild(h("li", null, h("b", { text: "FINRA and ICI: " }), "their terms restrict republishing their figures, and permission was not asked, so margin debt and money fund assets are not shown."));
@@ -755,6 +789,10 @@
     var fn = F.notes.filter(function (t) { return /terms/i.test(t); }); fn.forEach(function (t) { tu.appendChild(h("li", null, h("b", { text: "Federal Reserve surveys: " }), t)); });
     tu.appendChild(h("li", null, h("b", { text: "FactSet: " }), "a free public report; quoted briefly with credit and a link."));
     tu.appendChild(h("li", null, h("b", { text: "Business TV audio: " }), "the networks' own terms forbid automated download, scraping or data mining of their content, so none was downloaded."));
+    var mf = $("m-fresh"), ft = freshText(); mf.textContent = "";
+    mf.appendChild(h("li", { text: ft[0] + "A part whose source fails keeps its last good numbers and its own date." }));
+    mf.appendChild(h("li", { text: ft[1] + " Firms revise targets and surveys publish new rounds on their own schedules, so a hand-kept part can be behind; its date says how far." }));
+    mf.appendChild(h("li", { text: "Once a week we check whether the firm outlook pages and target reports linked here have changed. A change goes on a list for a person to review; nothing on this page changes until that review." }));
     var mh = $("m-hidden"); mh.textContent = "";
     mh.appendChild(h("li", null, h("b", { text: "Money measures: " }), "margin debt, money fund assets, stock fund flows and others are listed with their reasons under ", h("a", { href: "#mo-hidden-h", text: "Collected but not shown" }), " in Question 2."));
     mh.appendChild(h("li", null, h("b", { text: "A one-year S&P 500 range from options prices: " }), "considered and dropped. The VIX measures the swings options traders price over the next 30 days only; stretching it to a full year is not sound."));
@@ -779,7 +817,7 @@
     D.board.strategists.forEach(function (r) { add(r.src, r.src_name); }); D.board.context.forEach(function (r) { add(r.src, r.src_name); });
     D.board.history.forEach(function (y) { add(y.range_src.url, y.range_src.name); y.mids.forEach(function (m) { add(m.url, m.who); }); });
     D.surveys.forEach(function (q) { add(q.src, q.src_name); });
-    src.appendChild(h("li", { text: "YouTube: each channel's and show's public list of uploads, read " + MM.day(D.taken[0]) + "." }));
+    src.appendChild(h("li", { text: "YouTube: each channel's and show's public list of uploads, read every day; last read " + MM.day(D.onair.fetched) + "." }));
     src.appendChild(h("li", { text: "Headline counts: GDELT and the outlets' public RSS feeds, word-list counts made by Market Moods." }));
     src.appendChild(h("li", { text: "S&P 500 closes: Market Moods market data (daily and month-end closes, from Yahoo Finance)." }));
   }

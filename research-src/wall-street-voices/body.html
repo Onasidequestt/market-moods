@@ -1,10 +1,11 @@
 <section class="sm-hero"><div class="wrap">
-  <p class="eyebrow">Research tool &middot; snapshot</p>
+  <p class="eyebrow">Research tool</p>
   <h1>What Wall Street&rsquo;s Voices Are Saying</h1>
-  <p class="deck">Going into 2027, which way do the professionals say U.S. stocks and the economy are heading, and how firmly? Here is what the big firms wrote in their outlooks, what money actually moved, what economists, company analysts and strategists published, what traders priced, what investors told surveys and what guests said on air. Each group is shown on its own terms and never merged into one number. It is a record of what was published and done, not a forecast and not a recommendation. It is a snapshot taken Dec 17 to 18, 2026, and it does not update.</p>
+  <p class="deck">Going into 2027, which way do the professionals say U.S. stocks and the economy are heading, and how firmly? Here is what the big firms wrote in their outlooks, what money actually moved, what economists, company analysts and strategists published, what traders priced, what investors told surveys and what guests said on air. Each group is shown on its own terms and never merged into one number. It is a record of what was published and done, not a forecast and not a recommendation.</p>
+  <p class="ws-fresh" id="fresh"></p>
   <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
   <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
-  <div class="sm-load card" id="load">Reading the snapshot<div class="scan" aria-hidden="true"><i></i></div></div>
+  <div class="sm-load card" id="load">Reading the data<div class="scan" aria-hidden="true"><i></i></div></div>
 </div></section>
 
 <div id="live" hidden>
@@ -20,7 +21,7 @@
 </div>
 
 <section class="sm-sec" id="outlooks" aria-labelledby="h-outlooks"><div class="wrap">
-  <p class="q">Question 1 &middot; Written and signed</p>
+  <p class="q">Question 1 &middot; Written and signed</p><p class="ws-asof" id="asof-outlooks"></p>
   <h2 id="h-outlooks">What did the big firms write in their 2027 outlooks?</h2>
   <p class="lede" id="ol-lede"></p>
   <div class="card sm-panel"><h3>Each firm&rsquo;s outlook, field by field</h3><p class="cap" id="ol-cap"></p>
@@ -43,7 +44,7 @@
 </div></section>
 
 <section class="sm-sec" id="money" aria-labelledby="h-money"><div class="wrap">
-  <p class="q">Question 2 &middot; Money moved</p>
+  <p class="q">Question 2 &middot; Money moved</p><p class="ws-asof" id="asof-money"></p>
   <h2 id="h-money">What did the money actually do?</h2>
   <p class="lede" id="mo-lede"></p>
   <div class="card sm-panel"><h3>Say versus do: what each group did over about three months</h3><p class="cap" id="mo-cap"></p>
@@ -55,7 +56,7 @@
 </div></section>
 
 <section class="sm-sec" id="econ" aria-labelledby="h-econ"><div class="wrap">
-  <p class="q">Question 3 &middot; Surveyed numbers</p>
+  <p class="q">Question 3 &middot; Surveyed numbers</p><p class="ws-asof" id="asof-econ"></p>
   <h2 id="h-econ">What do economists and forecasters expect?</h2>
   <p class="lede" id="ec-lede"></p>
   <div class="card sm-panel"><h3 id="lv-h"></h3><p class="cap mt-src" id="lv-src"></p>
@@ -90,7 +91,7 @@
 </div></section>
 
 <section class="sm-sec" id="analysts" aria-labelledby="h-analysts"><div class="wrap">
-  <p class="q">Question 4 &middot; Published numbers</p>
+  <p class="q">Question 4 &middot; Published numbers</p><p class="ws-asof" id="asof-analysts"></p>
   <h2 id="h-analysts">What do the analysts who follow each company add up to?</h2>
   <p class="lede" id="an-lede"></p>
   <div class="ws-facts" id="an-facts"></div>
@@ -115,7 +116,7 @@
 </div></section>
 
 <section class="sm-sec" id="board" aria-labelledby="h-board"><div class="wrap">
-  <p class="q">Question 5 &middot; Published numbers</p>
+  <p class="q">Question 5 &middot; Published numbers</p><p class="ws-asof" id="asof-board"></p>
   <h2 id="h-board">Where do the strategists put the S&amp;P 500 at the end of 2027?</h2>
   <p class="lede" id="board-lede"></p>
   <div class="card sm-panel"><h3 id="board-h"></h3><p class="cap mt-src" id="board-src"></p>
@@ -134,7 +135,7 @@
 </div></section>
 
 <section class="sm-sec" id="odds" aria-labelledby="h-odds"><div class="wrap">
-  <p class="q">Question 6 &middot; Odds with money behind them</p>
+  <p class="q">Question 6 &middot; Odds with money behind them</p><p class="ws-asof" id="asof-odds"></p>
   <h2 id="h-odds">What odds are traders paying for?</h2>
   <p class="lede" id="od-lede"></p>
   <div class="ws-odds" id="pm"></div>
@@ -142,7 +143,7 @@
 </div></section>
 
 <section class="sm-sec" id="surveys" aria-labelledby="h-surveys"><div class="wrap">
-  <p class="q">Question 7 &middot; Investor polls</p>
+  <p class="q">Question 7 &middot; Investor polls</p><p class="ws-asof" id="asof-surveys"></p>
   <h2 id="h-surveys">What did fund managers and individual investors tell surveys?</h2>
   <p class="lede">Each survey asks a different group a different question, so each is shown with its own numbers and its own scale.</p>
   <div class="wq-surveys" id="survey-cards"></div>
@@ -150,7 +151,7 @@
 </div></section>
 
 <section class="sm-sec" id="onair" aria-labelledby="h-onair"><div class="wrap">
-  <p class="q">Question 8 &middot; Spoken on air</p>
+  <p class="q">Question 8 &middot; Spoken on air</p><p class="ws-asof" id="asof-onair"></p>
   <h2 id="h-onair">What did guests on the business channels say?</h2>
   <p class="lede" id="air-lede"></p>
   <div class="card sm-panel"><h3>Calls on the direction of U.S. stocks in clip titles</h3><p class="cap mt-src" id="air-src"></p>
@@ -164,7 +165,7 @@
 </div></section>
 
 <section class="sm-sec" id="heads" aria-labelledby="h-heads"><div class="wrap">
-  <p class="q">Question 9 &middot; Headlines</p>
+  <p class="q">Question 9 &middot; Headlines</p><p class="ws-asof" id="asof-heads"></p>
   <h2 id="h-heads">And the news headlines?</h2>
   <p class="lede">The loosest record on the page: word-list counts of online headlines, not statements by named people.</p>
   <div class="card sm-panel"><h3>Share of direction headlines pointing up, every seven days</h3><p class="cap mt-src">Source: GDELT (a wide set of news sites), word-list counts. The method is described under Method below.</p><p class="cap" id="hl-cap"></p>
@@ -174,15 +175,14 @@
 
 <section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
   <p class="q">Method</p>
-  <h2 id="h-method">What this snapshot can and cannot tell you</h2>
+  <h2 id="h-method">What this page can and cannot tell you</h2>
   <p class="lede">A record of published statements and reported activity, not a forecast or a recommendation. Nothing here says who is right, and no one&rsquo;s past calls are scored.</p>
   <div class="sm-notes">
     <div class="card note"><h3>What each part is, and what it cannot show</h3><ul id="m-parts"></ul></div>
-    <div class="card note"><h3>The AI reading of clip titles, and how it was checked</h3><div id="ai"></div><div id="check-body"></div></div>
+    <div class="card note"><h3>How the clip titles are read, and how well</h3><div id="ai"></div><div id="check-body"></div></div>
     <div class="card note"><h3>Terms of use</h3><ul id="m-terms"></ul></div>
     <div class="card note"><h3>Collected but not shown</h3><ul id="m-hidden"></ul></div>
-    <div class="card note"><h3>A snapshot, not a live page</h3><ul>
-      <li>Everything here was collected Dec 17 to 18, 2026 and does not update. Firms revise targets, and surveys publish new readings on their own schedules, so later figures will differ.</li></ul></div>
+    <div class="card note"><h3>What refreshes, and what is kept by hand</h3><ul id="m-fresh"></ul></div>
     <div class="card note"><h3>Sources</h3><ul class="ws-srcs" id="sources"></ul></div>
   </div>
 </div></section>

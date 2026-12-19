@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Daily wall-street-voices round at 06:30 local time (tools/voices_round.sh). Not installed by default: to install, copy to
+     ~/Library/LaunchAgents/ and `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.marketmoods.voices.plist`.
+     Silent: no sounds, no notifications; output only to the log file. No MM_LOCAL: this job publishes through its own
+     throwaway worktree and never writes into ~/MARKET_MOODS's working tree. -->
+<plist version="1.0"><dict>
+<key>Label</key><string>com.marketmoods.voices</string>
+<key>ProgramArguments</key><array><string>/bin/sh</string><string>tools/voices_round.sh</string></array>
+<key>WorkingDirectory</key><string>/Users/humbleservicesinc./MARKET_MOODS</string>
+<key>EnvironmentVariables</key><dict><key>PATH</key><string>/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string></dict>
+<key>StartCalendarInterval</key><dict><key>Hour</key><integer>6</integer><key>Minute</key><integer>30</integer></dict>
+<key>RunAtLoad</key><false/>
+<key>LowPriorityIO</key><true/>
+<key>StandardOutPath</key><string>/Users/humbleservicesinc./MARKET_MOODS/logs/voices.log</string><key>StandardErrorPath</key><string>/Users/humbleservicesinc./MARKET_MOODS/logs/voices.log</string>
+</dict></plist>
