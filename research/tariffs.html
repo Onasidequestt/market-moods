@@ -1,0 +1,1620 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>Tariffs: What Is Being Charged, and What Has Changed | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/tariffs.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="Tariffs: What Is Being Charged, and What Has Changed | Market Moods Research">
+<meta property="og:description" content="The tariff rate charged on U.S. imports as they enter, month by month, by country and by product; the tariffs in force today with their sources; refunds; and what has happened to imports, exports, prices and factories since. Built from Census Bureau, Treasury and Labor Department data. Not investment advice.">
+<meta name="description" content="The tariff rate charged on U.S. imports as they enter, month by month, by country and by product; the tariffs in force today with their sources; refunds; and what has happened to imports, exports, prices and factories since. Built from Census Bureau, Treasury and Labor Department data. Not investment advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+
+  /* section rail */
+  nav.rail { position: sticky; top: 0; z-index: 20; margin-top: 22px; background: rgba(10, 6, 16, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  nav.rail ol { list-style: none; margin: 0 auto; padding: 0 12px; max-width: 76rem; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.rail ol::-webkit-scrollbar { display: none; }
+  nav.rail a { display: block; padding: 13px 10px 12px; font-size: 13px; color: var(--ink-2); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav.rail a:hover { color: var(--ink); }
+  nav.rail a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.rail a:focus-visible { outline-offset: -3px; }
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .col { max-width: 43rem; }
+  .hero { padding-top: clamp(36px, 8vh, 84px); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .title { margin: 18px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(38px, 6.6vw, 66px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  .deck { margin: 20px 0 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; color: var(--ink-2); text-wrap: balance; max-width: 40ch; }
+  .by { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-3); }
+  .by b { font-weight: 600; color: var(--ink); }
+  .lede { margin-top: 30px; font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.7; color: var(--read); }
+  .lede p { margin: 0 0 1.05em; text-wrap: pretty; }
+  .thesis { margin: 1.3em 0; padding: .1em 0 .1em 22px; border-left: 2px solid var(--flat); font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 1.34em; line-height: 1.28; letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .jump .btn { height: 42px; padding: 0 18px; font-size: 14px; }
+
+  .card { border: 1px solid var(--line); border-radius: 18px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .note { padding: 18px 20px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+  .note h3, .note h2 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .note p { margin: 0 0 .7em; } .note p:last-child { margin-bottom: 0; }
+  .heroGrid { display: grid; grid-template-columns: minmax(0, 43rem) minmax(0, 1fr); gap: 40px; align-items: end; }
+  @media (max-width: 1000px) { .heroGrid { grid-template-columns: 1fr; gap: 26px; } }
+
+  /* provenance key */
+  .k { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 7px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 11px/1.5 var(--sans); letter-spacing: .04em; color: var(--ink); white-space: nowrap; vertical-align: 1px; }
+  .k::before { content: ""; width: 9px; height: 9px; flex: none; }
+  .k-doc::before { background: var(--ink); }
+  .k-edit::before { border: 1.5px solid var(--ink); transform: rotate(45deg) scale(.85); }
+  .k-hyp::before { border: 1.5px solid var(--ink); border-radius: 50%; }
+  .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
+  .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+  .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st-verified { background: var(--ink); color: var(--bg); }
+  .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
+  .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
+  .st-not_found { border: 1px dotted var(--ink-3); color: var(--ink-2); }
+
+  section.sec { padding-top: clamp(56px, 10vh, 96px); }
+  .sec > .wrap > h2, .h2 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .no { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 600 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .no::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .intro { margin: 16px 0 0; max-width: 43rem; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  h3 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; letter-spacing: -.01em; }
+  .glyph { width: 12px; height: 12px; flex: none; display: inline-block; vertical-align: -1px; }
+  .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+
+  /* atlas */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 24px; }
+  .field { position: relative; flex: 1 1 260px; max-width: 420px; }
+  input[type="search"], input[type="number"], input[type="text"], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+  select { padding-right: 28px; }
+  input::placeholder { color: var(--ink-3); }
+  .count { font-size: 13px; color: var(--ink-2); min-height: 1.5em; }
+  .nojs .needs-js { display: none !important; }
+  .atlasGrid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 22px; margin-top: 18px; align-items: start; }
+  .graph { padding: 10px; }
+  .graph svg { display: block; width: 100%; height: auto; }
+  .graph text { font-family: var(--sans); fill: var(--ink); }
+  .graph .dl { paint-order: stroke; stroke: #0d0813; stroke-width: 7px; stroke-linejoin: round; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; fill: var(--ink-3); }
+  .graph .node > rect { fill: var(--panel); stroke: var(--line-2); stroke-width: 1; }
+  .graph .node text { font-size: 13.5px; }
+  .graph .node .tid { font-size: 9.5px; fill: var(--ink-3); letter-spacing: .08em; }
+  .graph a.node { cursor: pointer; text-decoration: none; }
+  .graph a.node:hover > rect { stroke: var(--ink); }
+  .graph a.node:focus-visible { outline: none; }
+  .graph a.node:focus-visible > rect { stroke: var(--ink); stroke-width: 2.5; }
+  .graph a.node[aria-current="true"] > rect { stroke: var(--ink); stroke-width: 2; fill: #21162b; }
+  .graph .edge { fill: none; stroke: var(--ink-3); stroke-width: 1.3; }
+  .graph .edge.association { stroke-dasharray: 5 5; }
+  .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
+  .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
+  .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph a.node.miss { opacity: .22; }
+  .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
+  .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 6px 6px; padding: 12px 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); list-style: none; }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend svg { width: 44px; height: 12px; flex: none; }
+  .legend svg.glyph { width: 12px; }
+  .panel { padding: 20px 20px 18px; position: sticky; top: 62px; max-height: calc(100vh - 78px); overflow: auto; }
+  .panel .empty { color: var(--ink-2); font-size: 14.5px; }
+  .panel h3 { margin: 6px 0 0; font-size: 24px; line-height: 1.12; }
+  .thBody h4, .panel h4 { margin: 18px 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .thBody p { margin: 8px 0 0; color: var(--read); }
+  .sub { margin: 0; padding: 0; list-style: none; }
+  .sub > li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .sub > li:first-child { border-top: 0; padding-top: 2px; }
+  .sub b { display: block; font-weight: 600; font-size: 14px; }
+  .sub ul { margin: 3px 0 0; padding-left: 1.1em; color: var(--ink-2); font-size: 14px; }
+  .rel { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+  .rel li { padding: 5px 0; }
+  .rel .ty { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .ev { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .ev li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 74ch; }
+  .ev li:first-child { border-top: 0; }
+  .ev .src { display: block; margin-bottom: 3px; color: var(--ink); }
+  .ev .q { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+  .domains { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; align-items: start; }
+  .domain { padding: 16px 16px 8px; border-top: 3px solid var(--d); }
+  .domain h3 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 9px; }
+  .domain h3 small { font: 600 11px/1 var(--sans); letter-spacing: .14em; color: var(--ink-3); }
+  .domain > p { margin: 6px 0 10px; font-size: 13.5px; color: var(--ink-2); }
+  details.th { border-top: 1px solid var(--line); }
+  details.th > summary, details.x > summary { list-style: none; cursor: pointer; padding: 11px 26px 11px 0; position: relative; font-weight: 600; font-size: 15px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.th > summary::after, details.x > summary::after { content: "+"; position: absolute; right: 4px; top: 50%; translate: 0 -50%; font-weight: 400; font-size: 20px; color: var(--ink-3); }
+  details[open].th > summary::after, details[open].x > summary::after { content: "–"; }
+  details.th > summary small { font-weight: 500; font-size: 11px; letter-spacing: .08em; color: var(--ink-3); margin-right: 8px; }
+  details.th .thBody { padding: 0 0 14px; }
+  details.th.sel > summary { text-decoration: underline; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
+
+  /* propositions */
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+  .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
+  .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
+  .cross div { padding: 16px 18px; }
+  .cross h4 { margin: 0 0 6px; font: 500 18px/1.2 var(--serif); }
+  .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
+
+  /* figures */
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
+  figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
+  figure.fig.wide { grid-column: 1 / -1; }
+  .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
+  .fig figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .fig svg.dg { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .fig svg text { font-family: var(--sans); fill: var(--ink); }
+  .fig.forces svg.dg { max-width: 760px; margin-inline: auto; }
+  .seg { display: inline-flex; margin-top: 12px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px; gap: 2px; flex-wrap: wrap; }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+  .vnote { margin: 10px 0 0; font-size: 13.5px; color: var(--read); }
+  .steps { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+  .steps li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .steps li + li { margin-top: 22px; position: relative; }
+  .steps li + li::before { content: "↓"; position: absolute; top: -22px; left: 14px; color: var(--ink-3); line-height: 22px; }
+  .steps li em { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .steps + .back { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+  details.x { margin-top: 10px; border-top: 1px solid var(--line); }
+  details.x > summary { font-size: 13.5px; font-weight: 500; color: var(--ink-2); padding-block: 9px; }
+  details.x .xb { padding: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  details.x .xb ul { margin: 6px 0; padding-left: 1.2em; }
+  .only-narrow { display: none; }
+  @media (max-width: 640px) { .only-narrow { display: block; } .only-wide { display: none !important; } }
+
+  /* timeline */
+  .axis { display: flex; margin-top: 22px; gap: 3px; }
+  .axis button { appearance: none; min-width: 0; border: 1px solid var(--line-2); background: var(--panel); color: var(--ink); font: inherit; padding: 8px 8px 9px; text-align: left; cursor: pointer; border-radius: 8px; overflow: hidden; }
+  .axis button b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .axis button span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .axis button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
+  @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
+  .eras { margin-top: 20px; display: grid; gap: 14px; }
+  .era { padding: 18px 20px 8px; }
+  .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
+  .entry { border-top: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 4px 14px; }
+  .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
+  .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
+  .entry .ev { grid-column: 2; }
+  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
+  .cases details.x { margin-top: 0; }
+  .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
+  .h3b { margin: 44px 0 0; font-size: 24px; }
+
+  /* lab */
+  .labs { display: grid; gap: 18px; margin-top: 28px; }
+  .lab { padding: 20px; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 8px 30px; }
+  .lab > * { min-width: 0; }
+  .lab > header { grid-column: 1 / -1; }
+  .lab h3 { margin: 6px 0 0; font-size: 24px; }
+  .eq { margin: 10px 0 0; padding: 10px 14px; border-left: 2px solid var(--line-2); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--read); overflow-x: auto; white-space: nowrap; }
+  .ctl { display: grid; gap: 14px; align-content: start; margin-top: 10px; }
+  .ctl label { display: grid; gap: 5px; font-size: 13.5px; color: var(--ink-2); }
+  .ctl label > span b { color: var(--ink); font-weight: 600; }
+  .ctl .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.2em; gap: 10px; align-items: center; }
+  .ctl .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  input[type="range"] { width: 100%; accent-color: var(--ink); height: 28px; margin: 0; }
+  input[aria-invalid="true"] { border-color: var(--down); }
+  .err { min-height: 1.4em; font-size: 13px; color: var(--ink); }
+  .err:not(:empty)::before { content: "⚠ "; color: var(--down); }
+  .out { min-width: 0; margin-top: 10px; }
+  .out svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
+  .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
+  .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
+  .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 8px 10px 8px 0; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; font: 600 11px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 10px; }
+  td.n { white-space: nowrap; }
+  .res th[scope="row"] { font-weight: 500; }
+  .res { margin-top: 10px; }
+  .res caption { text-align: left; font-size: 12.5px; color: var(--ink-3); padding-bottom: 4px; }
+  .res i.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: 4px; }
+  .lab .x { grid-column: 1 / -1; }
+  .lab .acts { display: flex; gap: 8px; }
+  @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+
+  /* tensions */
+  .tens { display: grid; gap: 12px; margin-top: 28px; }
+  .ten { padding: 16px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8px 30px; }
+  .ten h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .ten h3 em { display: block; font: 600 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); font-style: normal; margin: 4px 0; }
+  .ten p { margin: 0; color: var(--read); }
+  .ten .x { grid-column: 1 / -1; }
+  @media (max-width: 700px) { .ten { grid-template-columns: 1fr; } }
+
+  /* essay */
+  .essayGrid { display: grid; grid-template-columns: 16rem minmax(0, 43rem); gap: 48px; margin-top: 30px; align-items: start; }
+  .toc { position: sticky; top: 66px; max-height: calc(100vh - 84px); overflow: auto; padding: 16px 16px 12px; font-size: 13.5px; }
+  .toc h3 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
+  .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
+  .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+  article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
+  article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
+  .es { padding-top: 44px; }
+  .es:first-of-type { padding-top: 18px; }
+  .es h3 { margin: 0 0 .5em; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.12; color: var(--ink); }
+  .es h3 .n { display: block; font: 600 12px/1 var(--sans); letter-spacing: .24em; color: var(--ink-3); margin-bottom: 10px; }
+  .es p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .take { margin: 0 0 1.2em; padding: 12px 16px; border-left: 2px solid var(--flat); font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink); background: rgba(244, 236, 247, .04); border-radius: 0 10px 10px 0; }
+  .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .es .meta, .es details.x { font-family: var(--sans); }
+  .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  .mx th[scope="row"], .mx thead th { white-space: normal; }
+  .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
+  .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
+
+  /* hypotheses */
+  .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; counter-reset: l; }
+  .layers div { padding: 14px 16px; counter-increment: l; }
+  .layers h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--sans); }
+  .layers h4::before { content: counter(l) "  "; color: var(--ink-3); }
+  .layers p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .hyps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .hyp { padding: 16px 18px; }
+  .hyp h4 { margin: 0 0 8px; display: flex; gap: 10px; align-items: center; font: 500 22px/1 var(--serif); }
+  .hyp p { margin: 0 0 8px; color: var(--read); }
+  .hyp p.ag { font-size: 13.5px; color: var(--ink-2); } .hyp p.ag b { color: var(--ink); font-weight: 600; }
+  .safe { margin: 12px 0 0; padding-left: 1.2em; color: var(--read); max-width: 60ch; } .safe li { padding: 3px 0; }
+
+  /* library */
+  .libGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 26px; }
+  .tw { margin-top: 14px; overflow-x: auto; padding: 4px 16px 10px; }
+  .tw table { min-width: 720px; }
+  .tw td { font-size: 13.5px; color: var(--ink-2); } .tw td:first-child { color: var(--ink); white-space: nowrap; }
+  .tw td .q { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 22px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); flex: 1 1 160px; max-width: 260px; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] nav.rail { background: rgba(247, 243, 238, .9); }
+  :root[data-theme="light"] .graph .dl { stroke: #fbf8f4; }
+  :root[data-theme="light"] .graph a.node[aria-current="true"] > rect { fill: #efe7f3; }
+  :root[data-theme="light"] .axis button[aria-pressed="true"] span { color: rgba(247, 243, 238, .8); }
+  :root[data-theme="light"] .take { background: rgba(27, 19, 32, .045); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  /* drawings carry dark-mode colours as attributes; light mode re-inks them here */
+  :root[data-theme="light"] svg [stroke="#f4ecf7"] { stroke: var(--ink); }
+  :root[data-theme="light"] svg [fill="#f4ecf7"] { fill: var(--ink); }
+  :root[data-theme="light"] svg [stroke^="rgba(244"] { stroke: rgba(27, 19, 32, .34); }
+  :root[data-theme="light"] svg [fill^="rgba(244"] { fill: rgba(27, 19, 32, .76); }
+  :root[data-theme="light"] svg [fill="#130c19"] { fill: #ffffff; }
+  :root[data-theme="light"] svg [fill="#21162b"] { fill: #efe7f3; }
+  :root[data-theme="light"] svg [fill="#0a0610"] { fill: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#0a0610"] { stroke: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#338ced"] { stroke: var(--s1); } :root[data-theme="light"] svg [fill="#338ced"] { fill: var(--s1); }
+  :root[data-theme="light"] svg [stroke="#d28e05"] { stroke: var(--s2); } :root[data-theme="light"] svg [fill="#d28e05"] { fill: var(--s2); }
+  :root[data-theme="light"] svg [stroke="#e24d8b"] { stroke: var(--s3); } :root[data-theme="light"] svg [fill="#e24d8b"] { fill: var(--s3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  @media (forced-colors: active) { .btn[aria-pressed="true"], .seg button[aria-pressed="true"], .axis button[aria-pressed="true"] { outline: 2px solid; } }
+  @media print { .glow, .bar, nav.rail, .tools, .toolbar, .seg, .ctl, .axis, .filters, .jump, .end .go { display: none !important; } body { background: #fff; color: #000; } .panel, .toc { position: static; max-height: none; } }
+
+  /* smart-money page: layout and charts. Tokens come from buffett/styles.css. */
+  :root { --c-hedge: #e24d8b; --c-small: #338ced; --c-funds: #00a888; --c-foreign: #9887ef; --c-pens: #d28e05; --c-rest: #6f6678; --c-bar: #338ced; --track: rgba(244, 236, 247, .08); --tip-bg: #1d1326; }
+  :root[data-theme="light"] { --c-hedge: #c2306f; --c-small: #1f6fd0; --c-funds: #007f69; --c-foreign: #6a54d6; --c-pens: #a36a00; --c-rest: #8d8593; --c-bar: #1f6fd0; --track: rgba(27, 19, 32, .07); --tip-bg: #ffffff; }
+  .sm-hero { padding-top: clamp(30px, 6vh, 64px); }
+  .sm-hero h1 { margin: 16px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(36px, 6vw, 62px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .sm-hero .deck { max-width: 46ch; }
+  .sm-stamp { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .sm-stamp li { font-size: 12.5px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .sm-stamp b { color: var(--ink); font-weight: 600; }
+  .sm-glance { margin-top: 30px; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .sm-glance { grid-template-columns: 1fr; } }
+  .sm-tile { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .sm-tile .sm-lab { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-tile .sm-num { margin-top: 10px; font: 600 44px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .sm-tile.lead .sm-num { font-size: clamp(60px, 9vw, 84px); }
+  .sm-tile .sm-num small { font-size: .42em; font-weight: 500; color: var(--ink-2); letter-spacing: 0; margin-left: 6px; }
+  .sm-tile .say { margin: 12px 0 0; font-size: 16px; line-height: 1.45; color: var(--read); text-wrap: pretty; }
+  .sm-tile .delta { margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .sm-tile .go { margin-top: auto; padding-top: 16px; font-size: 13.5px; font-weight: 600; }
+  .sm-sec { margin-top: clamp(54px, 9vh, 92px); scroll-margin-top: 20px; }
+  .sm-sec .q { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-sec h2 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sm-sec .lede { margin-top: 14px; max-width: 44rem; font-family: var(--text); font-size: 17.5px; line-height: 1.65; color: var(--read); }
+  .sm-panel { margin-top: 24px; padding: 22px; }
+  @media (max-width: 560px) { .sm-panel { padding: 16px 14px; } }
+  .sm-panel h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .sm-panel .cap { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+  .sm-two { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .sm-two { grid-template-columns: 1fr; } }
+  .sm-stack { display: grid; gap: 0; }
+  .sm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .sm-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .sm-key i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .sm-key i.ln { height: 3px; width: 16px; border-radius: 2px; }
+
+  /* skyline: one column per fund, one cell per top-ten spot */
+  .sm-sky { margin-top: 18px; display: grid; grid-template-columns: repeat(var(--n, 80), minmax(0, 1fr)); gap: 14px 2px; align-items: end; }
+  @media (max-width: 700px) { .sm-sky { grid-template-columns: repeat(var(--n2, 40), minmax(0, 1fr)); } }
+  .sm-sky button { all: unset; box-sizing: border-box; display: grid; gap: 2px; cursor: pointer; border-radius: 3px; }
+  .sm-sky button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-sky span { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--track); transition: background-color .5s ease; }
+  .sm-sky span.on { background: var(--c-bar); }
+  .sm-sky button:hover span, .sm-sky button.hot span { filter: brightness(1.35); }
+  .sm-sky button:hover span:not(.on), .sm-sky button.hot span:not(.on) { background: var(--line-2); filter: none; }
+
+  /* trend columns */
+  .sm-trend { margin-top: 18px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); position: relative; }
+  .sm-trend button { all: unset; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .sm-trend i { display: block; width: min(44px, 62%); border-radius: 4px 4px 0 0; background: var(--c-rest); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-trend button.now i { background: var(--c-bar); }
+  .sm-trend button:hover i, .sm-trend button:focus-visible i { filter: brightness(1.3); }
+  .sm-trend b { font: 600 12.5px/1 var(--sans); color: var(--ink); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .sm-trendx { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+  @keyframes smGrow { from { transform: scaleY(0); } }
+  @keyframes smGrowX { from { transform: scaleX(0); } }
+
+  /* ranked rows (board + moves) */
+  .sm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .sm-rows > li { border-top: 1px solid var(--line); }
+  .sm-rows > li:first-child { border-top: 0; }
+  .sm-row { all: unset; box-sizing: border-box; width: 100%; display: grid; align-items: center; gap: 12px; padding: 9px 6px; cursor: pointer; border-radius: 8px; }
+  .sm-row:hover { background: var(--track); }
+  .sm-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .sm-row .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .sm-row .nm { min-width: 0; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
+  .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+  .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
+  .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
+  .sm-board .sm-row { grid-template-columns: 22px minmax(0, 15rem) minmax(0, 1fr) 14px; }
+  @media (max-width: 640px) { .sm-board .sm-row { grid-template-columns: 20px minmax(0, 1fr) 14px; row-gap: 5px; } .sm-board .sm-row .sm-bar { grid-column: 2 / 3; grid-row: 2; } .sm-board .sm-row .chev { grid-row: 1; grid-column: 3; } }
+  .sm-more { padding: 2px 6px 14px 40px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .sm-more p { margin: 0 0 6px; } .sm-more b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .sm-more { padding-left: 32px; } }
+  .sm-all { margin-top: 14px; }
+
+  /* moves: sellers grow left, buyers grow right, from a shared centre line */
+  .sm-moves .sm-row { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; }
+  .sm-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .sm-div > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .sm-div .l { justify-content: flex-end; border-right: 1px solid var(--line-2); }
+  .sm-div i { display: block; height: 14px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-div .l i { background: var(--down); border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .sm-div .r i { background: var(--up); border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .sm-div b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sm-divhead { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; gap: 12px; padding: 0 6px; margin-top: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-divhead div { display: grid; grid-template-columns: 1fr 1fr; } .sm-divhead div span:first-child { text-align: right; padding-right: 8px; } .sm-divhead div span:last-child { padding-left: 8px; }
+  .sm-divhead + .sm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .sm-moves .sm-row, .sm-divhead { grid-template-columns: minmax(0, 1fr) 14px; row-gap: 5px; } .sm-moves .sm-row .sm-div { grid-column: 1 / 2; grid-row: 2; } .sm-moves .sm-row .chev { grid-row: 1; grid-column: 2; } .sm-divhead > span:first-child { display: none; } }
+
+  /* who owns the market: one whole, split */
+  .sm-own { margin-top: 20px; display: flex; gap: 2px; height: 28px; }
+  .sm-own button { all: unset; box-sizing: border-box; height: 100%; border-radius: 4px; min-width: 3px; cursor: pointer; display: flex; align-items: center; padding-left: 8px; font: 600 12.5px/1 var(--sans); color: #fff; overflow: visible; white-space: nowrap; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-own button.dk { color: #14101a; }
+  .sm-own button:hover, .sm-own button:focus-visible { filter: brightness(1.15); outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-ownkey { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px 22px; font-size: 14px; color: var(--ink-2); }
+  .sm-ownkey li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .sm-ownkey i { width: 11px; height: 11px; border-radius: 3px; }
+  .sm-ownkey b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .sm-ownkey span.v { font-variant-numeric: tabular-nums; }
+  .sm-ls { margin-top: 16px; display: grid; gap: 10px; }
+  .sm-ls div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .sm-ls .sm-bar { display: flex; align-items: center; gap: 8px; } .sm-ls i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-hedge); min-width: 2px; }
+  .sm-ls .sh i { background: var(--c-rest); } .sm-ls b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; }
+  @media (max-width: 560px) { .sm-ls div { grid-template-columns: 1fr; gap: 4px; } }
+
+  /* futures lines */
+  .sm-chart { margin-top: 14px; position: relative; }
+  .sm-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .sm-chart .grid { stroke: var(--line); stroke-width: 1; } .sm-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .sm-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .sm-chart text.end { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+  .sm-chart path.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .sm-chart .dot { stroke: var(--bg); stroke-width: 2; }
+  .sm-chart .cross { stroke: var(--line-2); stroke-width: 1; }
+  .sm-tip { position: fixed; z-index: 50; pointer-events: none; max-width: 280px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--tip-bg); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); opacity: 0; transition: opacity .12s ease; }
+  .sm-tip.on { opacity: 1; } .sm-tip b { color: var(--ink); font-weight: 600; } .sm-tip .r { display: flex; align-items: center; gap: 7px; } .sm-tip .r i { width: 14px; height: 3px; border-radius: 2px; flex: none; } .sm-tip .r b { margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
+  .sm-tip .t { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+
+  details.sm-d { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.sm-d summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .sm-tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+  .sm-tbl th { text-align: left; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line-2); }
+  .sm-tbl td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+  .sm-tbl td.n, .sm-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-tbl td:first-child { color: var(--ink); font-weight: 600; }
+  .sm-scroll { overflow-x: auto; }
+  .sm-notes { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .sm-notes .note ul { margin: 0; padding-left: 18px; } .sm-notes .note li { margin: 0 0 .55em; }
+  .sm-load { margin-top: 30px; padding: 22px; font-size: 15px; color: var(--ink-2); }
+  .sm-load .scan { height: 3px; margin-top: 14px; border-radius: 3px; background: var(--track); overflow: hidden; } .sm-load .scan i { display: block; width: 35%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); animation: smScan 1.1s ease-in-out infinite alternate; }
+  @keyframes smScan { from { transform: translateX(-20%); } to { transform: translateX(205%); } }
+  @media (prefers-reduced-motion: reduce) { .sm-trend i, .sm-row .sm-bar i, .sm-div i, .sm-own button, .sm-load .scan i { animation: none; } }
+
+  /* tariffs page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css. All classes here start with tf-. */
+  :root { --tf-inforce: #5fe39e; --tf-ended: #ff8f9a; --tf-wait: #ffb13b; }
+  :root[data-theme="light"] { --tf-inforce: #0c7a45; --tf-ended: #b3202f; --tf-wait: #8a5200; }
+  .sm-hero .deck { max-width: 52ch; }
+
+  /* working state: a chart line drawing itself */
+  .tf-load span { display: block; }
+  .tf-load svg { display: block; width: 100%; height: 64px; margin-top: 14px; overflow: visible; }
+  .tf-ld-grid { fill: none; stroke: var(--line); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .tf-ld-line { fill: none; stroke: var(--c-small); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 1; animation: tfDraw 1.6s cubic-bezier(.4, 0, .2, 1) infinite; }
+  @keyframes tfDraw { 0% { stroke-dashoffset: 1; opacity: 1; } 70% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+
+  .tf-glance { grid-template-columns: 1.3fr 1fr 1fr 1fr; }
+  .tf-glance .sm-tile .sm-num { font-size: clamp(34px, 3.4vw, 44px); font-variant-numeric: tabular-nums; }
+  .tf-glance .sm-tile.lead .sm-num { font-size: clamp(60px, 7vw, 84px); }
+  .tf-glance .sm-tile .say { font-size: 15px; }
+  .tf-glance .sm-tile.lead .say { font-size: 16.5px; }
+  @media (max-width: 1100px) { .tf-glance { grid-template-columns: 1fr 1fr 1fr; } .tf-glance .lead { grid-column: 1 / -1; } }
+  @media (max-width: 760px) { .tf-glance { grid-template-columns: 1fr; } }
+  .tf-stale { margin: 24px 0 0; padding: 14px 16px; border-left: 3px solid var(--flat); font-size: 14.5px; line-height: 1.5; color: var(--read); }
+  .tf-fair { margin: 22px 0 0; max-width: 60rem; padding: 14px 16px; border-left: 3px solid var(--line-2); background: var(--track); border-radius: 0 10px 10px 0; font-size: 15px; line-height: 1.55; color: var(--read); }
+  .tf-glance .sm-tile .delta { font-size: 13px; line-height: 1.45; }
+  /* the section bar: stays at the top of the screen, scrolls sideways on a phone, marks the section in view */
+  .tf-nav { position: sticky; top: 0; z-index: 20; margin-top: 26px; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  .tf-nav[hidden] { display: none; }
+  .tf-nav-in { max-width: 76rem; margin: 0 auto; padding: 8px 22px; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .tf-nav-in::-webkit-scrollbar { display: none; }
+  .tf-nav a { flex: none; font: 600 13px/1 var(--sans); color: var(--ink-2); text-decoration: none; padding: 8px 12px; border: 1px solid transparent; border-radius: 999px; white-space: nowrap; }
+  .tf-nav a:hover, .tf-nav a:focus-visible { color: var(--ink); border-color: var(--line-2); }
+  .tf-nav a.on { color: var(--bg); background: var(--ink); }
+  @media (max-width: 560px) { .tf-nav-in { padding: 7px 14px; } }
+  .tf-top { position: fixed; right: max(14px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); z-index: 25; font: 600 13px/1 var(--sans); color: var(--ink); text-decoration: none; padding: 11px 14px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--panel); box-shadow: 0 6px 20px rgba(0, 0, 0, .25); opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity .2s, transform .2s; }
+  .tf-top.on { opacity: 1; pointer-events: auto; transform: none; }
+  /* on a phone the button is small and see-through until touched, so it does not hide the end of a line; the page ends with room for it */
+  @media (max-width: 680px) { .tf-top { padding: 8px 10px; font-size: 12px; right: max(8px, env(safe-area-inset-right)); bottom: max(10px, env(safe-area-inset-bottom)); box-shadow: none; background: color-mix(in srgb, var(--panel) 55%, transparent); border-color: var(--line); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+    .tf-top.on { opacity: .5; } .tf-top.on:hover, .tf-top.on:focus-visible, .tf-top.on:active { opacity: 1; background: var(--panel); } }
+  .sm-sec, #top-now { scroll-margin-top: 54px; }
+  /* what applies now: the short list near the top */
+  .tf-now { margin-top: 16px; padding: 20px 22px; }
+  .tf-now h2 { margin: 0; font: 600 12px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2); }
+  .tf-now ul { margin: 12px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 28px; }
+  .tf-now li { padding-left: 14px; border-left: 3px solid var(--tf-inforce); font-size: 15.5px; line-height: 1.45; }
+  .tf-now li:nth-child(3) { border-left-color: var(--tf-ended); } .tf-now li:nth-child(4) { border-left-color: var(--tf-wait); }
+  .tf-now li a { color: var(--ink); text-decoration: none; } .tf-now li a:hover, .tf-now li a:focus-visible { text-decoration: underline; }
+  .tf-now p { margin: 14px 0 0; font-size: 13.5px; color: var(--ink-2); } .tf-now p a { color: var(--ink); font-weight: 600; }
+  @media (max-width: 760px) { .tf-now ul { grid-template-columns: 1fr; } .tf-now { padding: 16px 14px; } }
+  /* a panel that starts folded: the title is the handle */
+  .tf-fold > summary { cursor: pointer; list-style: none; display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; align-items: center; }
+  .tf-fold > summary::-webkit-details-marker { display: none; }
+  .tf-fold > summary::after { content: "Show"; grid-column: 2; grid-row: 1 / span 2; font: 600 12.5px/1 var(--sans); color: var(--ink); padding: 8px 12px; border: 1px solid var(--line-2); border-radius: 999px; }
+  .tf-fold[open] > summary::after { content: "Hide"; }
+  .tf-fold-t { font: 600 15px/1.35 var(--sans); color: var(--ink); } .tf-fold-s { grid-column: 1; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+  .tf-fold[open] > summary { margin-bottom: 6px; }
+  .tf-fold > summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 6px; }
+  .sm-key.tf-autokey { margin: 12px 0 2px; } .sm-key.tf-autokey[hidden] { display: none; }
+  .sm-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); } @media (max-width: 760px) { .sm-notes { grid-template-columns: 1fr; } }
+
+  .sm-panel .tf-read { margin-top: 14px; font-size: 15px; line-height: 1.55; color: var(--read); }
+  .sm-chart .tf-mark { stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 3 3; }
+  .sm-chart .tf-markn circle { fill: var(--panel); stroke: var(--ink-3); stroke-width: 1; }
+  .sm-chart .tf-markn text { font: 600 10.5px var(--sans); fill: var(--ink); }
+  .sm-chart .tf-markn:focus-visible { outline: none; } .sm-chart .tf-markn:focus-visible circle { stroke: var(--ink); stroke-width: 2; }
+  .sm-chart .tf-col { fill: var(--tfc); }
+  .sm-chart .tf-hatch { fill: color-mix(in srgb, var(--tfc) 28%, transparent); stroke: var(--tfc); stroke-width: 1.2; }
+  .sm-chart path.tf-thin { stroke-width: 1.6; }
+  .tf-marks { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 6px 22px; font-size: 13px; line-height: 1.4; color: var(--ink-2); }
+  .tf-marks li { display: grid; grid-template-columns: 20px 1fr; gap: 8px; align-items: start; }
+  .tf-marks b { width: 18px; height: 18px; border-radius: 50%; border: 1px solid var(--ink-3); font: 600 10.5px/17px var(--sans); text-align: center; color: var(--ink); }
+  .tf-marks em { font-style: normal; font-weight: 600; color: var(--ink); }
+  .sm-key i.tf-tick { width: 3px; height: 14px; border-radius: 1px; background: var(--ink); }
+  .sm-key i.tf-hatchkey { background: color-mix(in srgb, var(--c-hedge) 28%, transparent); box-shadow: inset 0 0 0 1.2px var(--c-hedge); }
+
+  /* ranked rows */
+  .tf-list { margin-top: 14px; display: grid; gap: 1px; }
+  .tf-row { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 9.5rem; gap: 12px; align-items: center; padding: 6px; border-radius: 8px; font-size: 14.5px; color: var(--ink); }
+  .tf-row:hover { background: var(--track); } .tf-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .tf-row .nm { font-weight: 600; min-width: 0; }
+  .tf-row.tf-rest .nm { font-weight: 500; color: var(--ink-2); }
+  .tf-track { display: block; min-width: 0; }
+  .tf-bar { position: relative; display: block; height: 16px; }
+  .tf-bar i { display: block; height: 16px; border-radius: 0 4px 4px 0; min-width: 2px; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .tf-bar u { position: absolute; top: -3px; bottom: -3px; width: 3px; margin-left: -1.5px; border-radius: 1px; background: var(--ink); box-shadow: 0 0 0 1.5px var(--panel); text-decoration: none; }
+  .tf-row .val { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .tf-row .val b { font: 600 14px/1 var(--sans); } .tf-row .val small { font: 500 12px/1 var(--sans); color: var(--ink-3); }
+  .tf-drow { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 8.5rem; }
+  .tf-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .tf-div .l { display: flex; justify-content: flex-end; border-right: 1px solid var(--line-2); height: 24px; align-items: center; }
+  .tf-div .r { display: flex; height: 24px; align-items: center; }
+  .tf-div i { display: block; height: 16px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .tf-div .r i { border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .tf-div .l i { border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .tf-div i.tf-neg { background: repeating-linear-gradient(135deg, var(--tfc) 0 5px, transparent 5px 8px); box-shadow: inset 0 0 0 1.5px var(--tfc); }
+  .tf-row.tf-lead { margin-bottom: 6px; padding-bottom: 12px; border-bottom: 1px solid var(--line); border-radius: 8px 8px 0 0; }
+  .tf-pairs { margin-top: 16px; display: grid; gap: 14px; }
+  .tf-pair { border-radius: 8px; outline-offset: 4px; display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: 12px; align-items: center; font-size: 14.5px; }
+  .tf-pair .nm { font-weight: 600; color: var(--ink); }
+  .tf-pairbars { display: grid; gap: 3px; }
+  .tf-pb { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr) 4.6rem; gap: 8px; align-items: center; }
+  .tf-pb small { font: 500 12px/1 var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .tf-pb i { display: block; height: 11px; border-radius: 0 3px 3px 0; min-width: 2px; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .tf-pb b { font: 600 13px/1 var(--sans); color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .tf-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } .tf-two .sm-panel { min-width: 0; }
+  @media (max-width: 900px) { .tf-two { grid-template-columns: 1fr; gap: 0; } }
+  @media (max-width: 640px) {
+    .tf-row, .tf-drow { grid-template-columns: minmax(0, 1fr) auto; row-gap: 6px; padding: 8px 4px; }
+    .tf-row .tf-track, .tf-row .tf-div { grid-column: 1 / -1; grid-row: 2; }
+    .tf-row .val { flex-direction: row; align-items: baseline; gap: 8px; }
+    .tf-pair { grid-template-columns: 1fr; gap: 6px; }
+  }
+
+  /* the hand-kept list */
+  .tf-checked { margin: 22px 0 0; padding: 16px 18px; border-left: 3px solid var(--flat); font-size: 14.5px; line-height: 1.55; color: var(--ink-2); max-width: 60rem; }
+  .tf-checked b { display: block; font: 600 17px/1.3 var(--sans); color: var(--ink); margin-bottom: 4px; }
+  .tf-gh { margin: 34px 0 0; display: flex; align-items: center; gap: 10px; font: 600 12px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2); }
+  .tf-gh span { font: 600 11.5px/1 var(--sans); letter-spacing: 0; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--ink); }
+  /* cards in a row share one height; the sources line sits at the bottom of each */
+  .tf-acts { margin-top: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+  .tf-acts.tf-acts-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 1040px) { .tf-acts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 680px) { .tf-acts, .tf-acts.tf-acts-2 { grid-template-columns: minmax(0, 1fr); } }
+  .tf-act { padding: 18px 18px 14px; border-top: 3px solid var(--tf-inforce); scroll-margin-top: 64px; display: flex; flex-direction: column; }
+  .tf-act .tf-act-b { flex: 1; }
+  .tf-act.tf-wide { grid-column: 1 / -1; }
+  @media (min-width: 900px) { .tf-act.tf-wide { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 32px; } .tf-act.tf-wide .tf-src { grid-column: 1 / -1; } .tf-act.tf-wide .tf-act-b .tf-covers { margin-top: 0; } }
+  .tf-act.tf-s-struck_down, .tf-act.tf-s-expired { border-top-color: var(--tf-ended); }
+  .tf-act.tf-s-paused, .tf-act.tf-s-proposed, .tf-act.tf-s-scheduled, .tf-act.tf-s-refunds { border-top-color: var(--tf-wait); }
+  .tf-act header { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  .tf-act h4 { margin: 0; font: 600 16px/1.3 var(--sans); color: var(--ink); text-wrap: balance; }
+  .tf-chip { flex: none; font: 600 10.5px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; padding: 5px 8px; border-radius: 999px; border: 1px solid currentColor; color: var(--tf-inforce); white-space: nowrap; }
+  .tf-s-struck_down .tf-chip, .tf-s-expired .tf-chip { color: var(--tf-ended); }
+  .tf-s-paused .tf-chip, .tf-s-proposed .tf-chip, .tf-s-scheduled .tf-chip, .tf-s-refunds .tf-chip { color: var(--tf-wait); }
+  .tf-rate { margin: 12px 0 0; font: 600 24px/1.15 var(--sans); letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .tf-s-struck_down .tf-rate, .tf-s-expired .tf-rate { text-decoration: line-through; text-decoration-thickness: 1.5px; color: var(--ink-2); }
+  .tf-note { margin: 6px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+  .tf-covers { margin: 12px 0 0; font-size: 14px; line-height: 1.5; color: var(--read); }
+  .tf-status { margin: 10px 0 0; padding-left: 10px; border-left: 2px solid var(--line-2); font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+  .tf-meta { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--read); }
+  .tf-meta b { font: 600 10.5px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); margin-right: 5px; }
+  .tf-src { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 13px; }
+  .tf-src summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+  .tf-src p { margin: 8px 0 0; color: var(--ink-2); line-height: 1.5; }
+  .tf-src ul { margin: 8px 0 0; padding-left: 18px; color: var(--ink-2); } .tf-src li { margin: 0 0 .4em; } .tf-src a { color: var(--ink); }
+  .tf-abroad ul { margin: 12px 0 0; padding-left: 18px; font-size: 14.5px; line-height: 1.6; color: var(--read); max-width: 52rem; }
+  .tf-abroad li { margin: 0 0 .7em; } .tf-abroad b { color: var(--ink); } .tf-abroad li i { font-style: normal; color: var(--ink-2); }
+  .tf-inl { display: block; font-size: 13px; color: var(--ink-3); } .tf-inl a { color: var(--ink-2); }
+  .tf-sum-n, .tf-next-m { display: none; }
+  /* on a phone a card shows its name, status and rate; a tap on the last line opens the rest */
+  @supports selector(:has(*)) { @media (max-width: 680px) {
+    .tf-act .tf-note:not(.tf-next), .tf-act .tf-act-b { display: none; } .tf-act:has(.tf-src[open]) .tf-note, .tf-act:has(.tf-src[open]) .tf-act-b { display: block; }
+    .tf-act .tf-next-m { display: block; } .tf-act:has(.tf-src[open]) .tf-next-m { display: none; }      /* the open card shows the start date in its own line */
+    .tf-sum-w { display: none; } .tf-sum-n { display: inline; }
+  } }
+  @media (min-width: 1100px) { .tf-lists .tf-row { grid-template-columns: minmax(0, 10.5rem) minmax(0, 1fr) 6.2rem; } }
+  @media (max-width: 1099px) { .tf-two.tf-lists { grid-template-columns: 1fr; gap: 0; } }
+  .tf-two .sm-panel { display: flex; flex-direction: column; } .tf-two .sm-panel > details.sm-d { margin-top: auto; } .tf-two .sm-panel > .tf-read { margin-bottom: 16px; }
+  .tf-notefold > summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .tf-notefold > summary::-webkit-details-marker { display: none; }
+  .tf-notefold > summary h3 { margin: 0; }
+  .tf-notefold > summary::after { content: "Show"; font: 600 12.5px/1 var(--sans); color: var(--ink); padding: 7px 11px; border: 1px solid var(--line-2); border-radius: 999px; }
+  .tf-notefold[open] > summary::after { content: "Hide"; } .tf-notefold[open] > summary { margin-bottom: 12px; }
+  .sm-notes { align-items: start; }
+  /* the shared site header is a few pixels too wide for the narrowest phones; on this page it may wrap */
+  @media (max-width: 360px) { header.site .tools { flex-wrap: wrap; row-gap: 6px; max-width: 100%; } }
+  @media (max-width: 380px) { .end .btn { white-space: normal; max-width: 100%; } }
+  @media (prefers-reduced-motion: reduce) { .tf-bar i, .tf-div i, .tf-pb i { animation: none; } .tf-ld-line { animation: none; stroke-dashoffset: 0; } }
+  @media print { .tf-nav, .tf-top, .tf-load { display: none !important; } }
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the charts</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complimentary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>Tariffs: What Is Being Charged, and What Has Changed</h1>
+  <p class="deck">A tariff, also called a duty, is a tax charged on goods as they enter the country. This page shows how much is being charged, on what and from where, which tariffs are in force today, how much has been refunded, and what has happened to trade, prices and factories since.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card tf-load" id="load"><span>Reading the latest customs numbers</span>
+    <svg viewBox="0 0 600 64" preserveAspectRatio="none" aria-hidden="true"><path class="tf-ld-grid" d="M0 63.5H600M0 42.5H600M0 21.5H600"/><path class="tf-ld-line" pathLength="1" d="M0 54 L70 53 L130 50 L190 51 L250 47 L300 46 L340 22 L390 12 L440 16 L480 30 L520 34 L560 33 L600 32"/></svg>
+  </div>
+</div></section>
+
+<nav class="tf-nav" id="tf-nav" aria-label="On this page" hidden><div class="tf-nav-in"><a href="#top-now">Now</a><a href="#rate">Rate charged</a><a href="#law">In force today</a><a href="#money">Receipts and refunds</a><a href="#imports">Imports</a><a href="#exports">Exports</a><a href="#gap">Trade gap</a><a href="#prices">Prices</a><a href="#factories">Factories</a><a href="#estimates">Estimates</a><a href="#method">Method</a></div></nav>
+
+<div id="live" hidden>
+<div class="wrap" id="top-now">
+  <p class="tf-stale card" id="stale" hidden></p>
+  <div class="sm-glance tf-glance">
+    <a class="card sm-tile lead" href="#rate" style="text-decoration:none"><span class="sm-lab">Tariff rate charged at entry</span><span class="sm-num" id="g-rate"></span><p class="say" id="g-rate-say"></p><p class="delta" id="g-rate-delta"></p><span class="go">See it month by month &rsaquo;</span></a>
+    <a class="card sm-tile" href="#money" style="text-decoration:none"><span class="sm-lab">Duties received, latest month</span><span class="sm-num" id="g-duty"></span><p class="say" id="g-duty-say"></p><span class="go">See receipts and refunds &rsaquo;</span></a>
+    <a class="card sm-tile" href="#money" style="text-decoration:none"><span class="sm-lab">Refunds since March 2026</span><span class="sm-num" id="g-ref"></span><p class="say" id="g-ref-say"></p><span class="go">See the refunds &rsaquo;</span></a>
+    <a class="card sm-tile" href="#imports" style="text-decoration:none"><span class="sm-lab">Goods imports against 2024</span><span class="sm-num" id="g-imp"></span><p class="say" id="g-imp-say"></p><p class="delta" id="g-imp-mix"></p><span class="go">See who gained and lost &rsaquo;</span></a>
+  </div>
+  <div class="card tf-now"><h2>What applies now</h2><ul><li><a href="#act-s301-60">Most goods from 60 economies pay an added tariff of up to 10% or 12.5%, since July 24, 2026.</a></li>
+<li><a href="#act-s232-metals">Steel, aluminum and copper pay 50% or 25%, cars 25% and patented medicines 100%. Five more product tariffs stand under the same national-security law.</a></li>
+<li><a href="#act-ieepa">The 2025 emergency-powers tariffs were struck down on February 20, 2026. The money is being refunded.</a></li>
+<li><a href="#law-waiting">Next dated changes: January 1, 2027 (furniture and cabinets rise; Nicaragua starts at 10%), January 9 (the pause on Chinese ship fees ends) and January 11 (anthracite coal starts).</a></li></ul><p>From the list of tariff actions below, last checked December 28, 2026. <a href="#law">See the full list with sources &rsaquo;</a></p></div>
+  <p class="tf-fair">This page measures what has happened since the tariffs changed. It does not show what the tariffs caused. Trade, prices and jobs also moved with interest rates, the dollar, the business cycle and decisions made abroad, and the numbers here cannot separate those.</p>
+</div>
+
+<section class="sm-sec" id="rate" aria-labelledby="h-rate"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-rate">What tariff rate is being charged?</h2>
+  <p class="lede">An announced tariff rate and the rate charged across all imports are different things. Many goods are exempt, some enter under trade agreements, and the mix of goods and countries changes from month to month. The rate charged at entry is simple: the tariffs calculated on imports in a month, divided by the value of the goods imported that month. It is a Census Bureau estimate made as goods enter, before any refund.</p>
+  <div class="card sm-panel"><h3>The tariff rate charged at entry on U.S. imports, month by month</h3><p class="cap">Tariffs calculated at entry divided by the value of imported goods, all countries and products. Not seasonally adjusted, which means the regular swings of the calendar year are left in. The numbered lines are tariff dates, listed below the chart.</p>
+    <div class="sm-chart" id="rate-chart"></div>
+    <ol class="tf-marks" id="rate-marks"></ol>
+    <p class="cap tf-read" id="rate-read"></p>
+    <p class="cap tf-read" id="rate-mix"></p>
+    <p class="cap" id="rate-dutiable" style="margin-top:8px"></p>
+    <details class="sm-d"><summary>See the last 14 months as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Month</th><th class="n">Goods imported</th><th class="n">Tariffs charged</th><th class="n">Rate charged</th></tr></thead><tbody id="rate-tbl"></tbody></table></div></details></div>
+  <details class="card sm-panel tf-fold" id="duty-panel"><summary><span class="tf-fold-t">Tariffs charged each month, in dollars</span><span class="tf-fold-s">Billions of dollars, as calculated on each shipment at entry.</span></summary>
+    <div class="sm-chart" id="duty-chart"></div>
+    <p class="cap tf-read" id="duty-read"></p></details>
+  <div class="tf-two tf-lists">
+  <div class="card sm-panel"><h3>The rate charged, by country</h3><p class="cap" id="cty-cap"></p>
+    <ul class="sm-key"><li><i style="background:var(--c-small)"></i>Rate charged now</li><li><i class="tf-tick"></i>Average in 2024</li></ul>
+    <div class="tf-list" id="cty-rate"></div>
+    <p class="cap tf-read" id="cty-read"></p>
+    <details class="sm-d"><summary>See every country we track as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Country</th><th class="n">Goods imported, 3 months</th><th class="n">Tariffs charged</th><th class="n">Rate charged</th><th class="n">Rate in 2024</th></tr></thead><tbody id="cty-rate-tbl"></tbody></table></div></details></div>
+  <div class="card sm-panel"><h3>The rate charged, by kind of product</h3><p class="cap" id="grp-cap"></p>
+    <ul class="sm-key"><li><i style="background:var(--c-small)"></i>Rate charged now</li><li><i class="tf-tick"></i>Average in 2024</li></ul>
+    <div class="tf-list" id="grp-rate"></div>
+    <p class="cap tf-read" id="grp-read"></p>
+    <details class="sm-d"><summary>See the groups as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Product group</th><th class="n">Goods imported, 3 months</th><th class="n">Tariffs charged</th><th class="n">Rate charged</th><th class="n">Rate in 2024</th></tr></thead><tbody id="grp-rate-tbl"></tbody></table></div></details></div>
+  </div>
+</div></section>
+
+<section class="sm-sec" id="law" aria-labelledby="h-law"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-law">Which tariffs are in force today?</h2>
+  <p class="lede">The main U.S. tariff actions, each read in its official source. Two words come up often. The &ldquo;normal duty&rdquo; is the rate in the regular U.S. tariff schedule, before any added tariff; where a rate is &ldquo;in all&rdquo; or &ldquo;topped up&rdquo;, the normal duty and the added tariff together come to that figure. An &ldquo;economy&rdquo; is a country or a territory that sets its own tariffs, such as the European Union or Taiwan. The picture changed several times in 2025 and 2026: a court ruling ended one set of tariffs, a temporary one replaced it and lapsed, and others were added under different laws.</p>
+  <p class="tf-checked card"><b>List last checked: December 28, 2026.</b> <span>The charts on this page refresh themselves. This list does not: a person reads the sources and updates it. Tariffs change often, so confirm the current rate with the linked source or with Customs before acting on it. Several rates have exemptions and special cases that a short list cannot carry.</span></p>
+  <h3 class="tf-gh" id="law-now">In force <span>13</span></h3>
+  <div class="tf-acts"><article class="card tf-act tf-s-in_force tf-wide" id="act-s301-60">
+  <div class="tf-act-a"><header><h4>Tariffs on most goods from 60 economies</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">10% or 12.5%, by country</p>
+  <p class="tf-note">10% for 17 named economies, among them Canada, Mexico, India and the United Kingdom. For the European Union and Taiwan the normal duty is topped up to 10%. For Japan, South Korea and Switzerland it is topped up to 12.5%. Every other economy on the list: 12.5%.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Most goods from 60 economies, among them China, the European Union, Japan, South Korea, Canada, Mexico, India, Vietnam, the United Kingdom and Brazil. Goods already under a national-security tariff are exempt, with other listed exemptions. Goods from Canada and Mexico that enter free of duty under the U.S.-Mexico-Canada trade agreement are also exempt.</p>
+  <p class="tf-status">In force since July 24, 2026. Some importers have sued in the Court of International Trade to cancel these tariffs; we found no ruling.</p>
+  <p class="tf-meta"><span><b>Started</b> July 24, 2026</span><span><b>Law</b> Section 301 (unfair foreign practices)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 2 sources</span><span class="tf-sum-n">What it covers, the law, and 2 sources</span></summary><p>Section 301 of the Trade Act of 1974 lets the U.S. Trade Representative put tariffs on a country’s goods after an investigation finds that its practices are unfair to U.S. business. These investigations concern imports made with forced labor.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/07/28/2026-15181/notice-of-actions-in-section-301-investigations-of-acts-policies-and-practices-of-various-economies" target="_blank" rel="noopener">U.S. Trade Representative notice, Federal Register, July 28, 2026</a></li><li><a href="https://www.congress.gov/crs-product/R48435" target="_blank" rel="noopener">Congressional Research Service, report R48435, updated December 9, 2026</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-s232-metals">
+  <div class="tf-act-a"><header><h4>Steel, aluminum and copper, and products made from them</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">50% or 25%</p>
+  <p class="tf-note">50% on the main list and 25% on a second list of products, charged on the full value of the product since April 6, 2026. Lower rates apply for some partners, such as 15% in all for certain goods from Japan, South Korea, the European Union and others.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Steel, aluminum, most copper articles and listed products made from them, from all countries.</p>
+  <p class="tf-status">In force. First set in March 2018; the copper tariff began August 1, 2025; the rates were reorganized on April 6 and June 8, 2026.</p>
+  <p class="tf-meta"><span><b>Started</b> March 2018</span><span><b>Law</b> Section 232 (national security)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 3 sources</span><span class="tf-sum-n">What it covers, the law, and 3 sources</span></summary><p>Section 232 of the Trade Expansion Act of 1962 lets the president tax or limit imports that the Commerce Department finds are a threat to national security.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/04/09/2026-06960/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states" target="_blank" rel="noopener">Proclamation of April 2, 2026, Federal Register</a></li><li><a href="https://www.federalregister.gov/documents/2026/06/04/2026-11314/further-adjusting-the-tariff-regimes-for-imports-of-aluminum-steel-and-copper-into-the-united-states" target="_blank" rel="noopener">Proclamation of June 1, 2026, Federal Register</a></li><li><a href="https://www.federalregister.gov/documents/2025/08/05/2025-14893/adjusting-imports-of-copper-into-the-united-states" target="_blank" rel="noopener">Copper proclamation, Federal Register, August 5, 2025</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-s232-autos">
+  <div class="tf-act-a"><header><h4>Cars, light trucks and car parts</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">25%</p>
+  <p class="tf-note">15% in all, normal duty included, for Japan and the European Union. For the United Kingdom, 10% on up to 100,000 cars a year.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Passenger vehicles, light trucks and listed parts. Vehicles that qualify under the U.S.-Mexico-Canada trade agreement pay only on their non-U.S. content.</p>
+  <p class="tf-status">In force since April 3, 2025. We found no later change to the rate.</p>
+  <p class="tf-meta"><span><b>Started</b> April 3, 2025</span><span><b>Law</b> Section 232 (national security)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 4 sources</span><span class="tf-sum-n">What it covers, the law, and 4 sources</span></summary><p>Section 232 of the Trade Expansion Act of 1962 lets the president tax or limit imports that the Commerce Department finds are a threat to national security.</p><ul><li><a href="https://www.federalregister.gov/documents/2025/04/03/2025-05930/adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states" target="_blank" rel="noopener">Proclamation 10908, Federal Register, April 3, 2025</a></li><li><a href="https://www.federalregister.gov/documents/2025/09/16/2025-17908/implementing-certain-tariff-related-elements-of-the-united-states-japan-agreement" target="_blank" rel="noopener">Notice carrying out the U.S.-Japan agreement, Federal Register, September 16, 2025</a></li><li><a href="https://www.federalregister.gov/documents/2025/09/25/2025-18660/implementing-certain-tariff-related-elements-of-the-us-eu-framework-on-an-agreement-on-reciprocal" target="_blank" rel="noopener">Notice carrying out the U.S.-EU framework, Federal Register, September 25, 2025</a></li><li><a href="https://www.federalregister.gov/documents/2025/06/23/2025-11473/implementing-the-general-terms-of-the-united-states-of-america-united-kingdom-economic-prosperity" target="_blank" rel="noopener">Order carrying out the U.S.-U.K. deal, Federal Register, June 23, 2025</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-s232-wood">
+  <div class="tf-act-a"><header><h4>Lumber, upholstered furniture, kitchen cabinets and vanities</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">10% lumber, 25% furniture and cabinets</p>
+  <p class="tf-note tf-next">Scheduled to rise on January 1, 2027, to 30% on upholstered furniture and 50% on cabinets and vanities.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Softwood timber and lumber; upholstered wooden furniture; kitchen cabinets and vanities.</p>
+  <p class="tf-status">In force since October 14, 2025. An increase is scheduled for January 1, 2027.</p>
+  <p class="tf-meta"><span><b>Started</b> October 14, 2025</span><span><b>Law</b> Section 232 (national security)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 2 sources</span><span class="tf-sum-n">What it covers, the law, and 2 sources</span></summary><p>Section 232 of the Trade Expansion Act of 1962 lets the president tax or limit imports that the Commerce Department finds are a threat to national security.</p><ul><li><a href="https://www.federalregister.gov/documents/2025/10/06/2025-19482/adjusting-imports-of-timber-lumber-and-their-derivative-products-into-the-united-states" target="_blank" rel="noopener">Proclamation 10976, Federal Register, October 6, 2025</a></li><li><a href="https://www.federalregister.gov/documents/2026/01/09/2026-00327/amendments-to-adjusting-imports-of-timber-lumber-and-their-derivative-products-into-the-united" target="_blank" rel="noopener">Amendment of December 31, 2025, Federal Register</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-s232-pharma">
+  <div class="tf-act-a"><header><h4>Patented medicines</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">100%</p>
+  <p class="tf-note">Lower rates apply to companies with approved plans to make medicines in the United States, and to listed partners.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Patented medicines and their ingredients. Generic medicines are not covered.</p>
+  <p class="tf-status">In force: from July 31, 2026, for a first list of companies and from September 29, 2026, for the rest.</p>
+  <p class="tf-meta"><span><b>Started</b> July 31, 2026</span><span><b>Law</b> Section 232 (national security)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and the source</span><span class="tf-sum-n">What it covers, the law, and the source</span></summary><p>Section 232 of the Trade Expansion Act of 1962 lets the president tax or limit imports that the Commerce Department finds are a threat to national security.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/04/09/2026-06956/adjusting-imports-of-pharmaceuticals-and-pharmaceutical-ingredients-into-the-united-states" target="_blank" rel="noopener">Proclamation of April 2, 2026, Federal Register</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-s232-drones">
+  <div class="tf-act-a"><header><h4>Drones</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">100% or 25%</p>
+  <p class="tf-note tf-next">100% on drones, docking stations and critical components on the main list; 25% on a second list of drones. A third list, of components, is scheduled to start at 25% on February 9, 2027.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Drones, their docking stations and key components.</p>
+  <p class="tf-status">In force since September 3, 2026. A further list starts February 9, 2027.</p>
+  <p class="tf-meta"><span><b>Started</b> September 3, 2026</span><span><b>Law</b> Section 232 (national security)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and the source</span><span class="tf-sum-n">What it covers, the law, and the source</span></summary><p>Section 232 of the Trade Expansion Act of 1962 lets the president tax or limit imports that the Commerce Department finds are a threat to national security.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/08/19/2026-16979/adjusting-imports-of-unmanned-aircraft-systems-and-unmanned-aircraft-systems-components-into-the" target="_blank" rel="noopener">Proclamation of August 13, 2026, Federal Register</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-s301-china">
+  <div class="tf-act-a"><header><h4>Older tariffs on Chinese goods</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">25% on the first two lists; 100% on electric vehicles</p>
+  <p class="tf-note">The first two lists (2018) carry 25%. The 2024 changes raised electric vehicles to 100%.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Four lists of Chinese goods set in 2018 and 2019, with higher rates added from 2024 on goods such as electric vehicles, solar cells and computer chips.</p>
+  <p class="tf-status">In force. On October 7, 2026, the Trade Representative said the tariffs continue while a second four-year review runs.</p>
+  <p class="tf-meta"><span><b>Started</b> July 6, 2018</span><span><b>Law</b> Section 301 (unfair foreign practices)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 3 sources</span><span class="tf-sum-n">What it covers, the law, and 3 sources</span></summary><p>Section 301 of the Trade Act of 1974 lets the U.S. Trade Representative put tariffs on a country’s goods after an investigation finds that its practices are unfair to U.S. business.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/10/07/2026-20510/continuation-of-actions-chinas-acts-policies-and-practices-related-to-technology-transfer" target="_blank" rel="noopener">U.S. Trade Representative, continuation notice, Federal Register, October 7, 2026</a></li><li><a href="https://www.federalregister.gov/documents/2026/05/06/2026-08806/initiation-of-second-four-year-review-process-chinas-acts-policies-and-practices-related-to" target="_blank" rel="noopener">Second four-year review notice, Federal Register, May 6, 2026</a></li><li><a href="https://www.federalregister.gov/documents/2024/09/18/2024-21217/notice-of-modification-chinas-acts-policies-and-practices-related-to-technology-transfer" target="_blank" rel="noopener">2024 changes, Federal Register, September 18, 2024</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-s338-canada">
+  <div class="tf-act-a"><header><h4>Listed Canadian goods</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">50%</p>
+  </div>
+  <div class="tf-act-b"><p class="tf-covers">Listed Canadian goods, among them alcoholic drinks, dairy products, paper and wood products, sports equipment and household items. The three proclamations of July 20, 2026, cite Canada’s treatment of U.S. alcoholic drinks, dairy products and motor vehicles. Some listed goods have been barred from import altogether since September 29, 2026.</p>
+  <p class="tf-status">In force since August 22, 2026. The list of goods was changed on September 15 and October 30, 2026. An importer has asked the Court of International Trade to cancel these tariffs; we found no ruling.</p>
+  <p class="tf-meta"><span><b>Started</b> August 22, 2026</span><span><b>Law</b> Section 338 (discrimination against U.S. trade)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 8 sources</span><span class="tf-sum-n">What it covers, the law, and 8 sources</span></summary><p>Section 338 of the Tariff Act of 1930 lets the president add duties on goods from a country found to discriminate against U.S. commerce, and bar its goods if that continues.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/07/23/2026-14997/imposing-additional-duties-to-offset-canadian-discrimination-against-the-commerce-of-the-united" target="_blank" rel="noopener">Proclamation of July 20, 2026 (finding on motor vehicles), Federal Register</a></li><li><a href="https://www.federalregister.gov/d/2026-14992" target="_blank" rel="noopener">Proclamation of July 20, 2026 (finding on dairy), Federal Register</a></li><li><a href="https://www.federalregister.gov/d/2026-14991" target="_blank" rel="noopener">Proclamation of July 20, 2026 (finding on alcoholic drinks), Federal Register</a></li><li><a href="https://www.federalregister.gov/documents/2026/08/24/2026-17294/temporary-suspension-of-additional-duties-to-offset-canadian-discrimination-against-the-commerce-of" target="_blank" rel="noopener">Start date, Federal Register, August 24, 2026</a></li><li><a href="https://www.federalregister.gov/documents/2026/09/14/2026-18837/excluding-certain-canadian-products-from-importation-into-the-united-states-in-response-to-continued" target="_blank" rel="noopener">Import ban, Federal Register, September 14, 2026</a></li><li><a href="https://www.federalregister.gov/d/2026-18838" target="_blank" rel="noopener">First change to the list, Federal Register, September 14, 2026</a></li><li><a href="https://www.federalregister.gov/documents/2026/10/30/2026-22292/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset" target="_blank" rel="noopener">Latest change to the list, Federal Register, October 30, 2026</a></li><li><a href="https://www.congress.gov/crs-product/R48435" target="_blank" rel="noopener">Congressional Research Service, report R48435, updated December 9, 2026</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-de-minimis">
+  <div class="tf-act-a"><header><h4>No more duty-free entry for small packages</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">Normal duties apply</p>
+  </div>
+  <div class="tf-act-b"><p class="tf-covers">Shipments worth $800 or less, from every country, which used to enter free of duty. They now pay the normal duty, which is the rate in the regular U.S. tariff schedule, plus any added tariff that applies.</p>
+  <p class="tf-status">In force since August 29, 2025. It was not ended by the Supreme Court ruling, and the Court of International Trade upheld it on August 13, 2026.</p>
+  <p class="tf-meta"><span><b>Started</b> August 29, 2025</span><span><b>Law</b> Executive order and customs rules</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 3 sources</span><span class="tf-sum-n">What it covers, the law, and 3 sources</span></summary><p>The Tariff Act lets Customs wave through shipments of low value without duty. That allowance was suspended, first by an emergency-powers order and, since June 24, 2026, also by a Customs rule under the Tariff Act (19 U.S.C. 1321).</p><ul><li><a href="https://www.federalregister.gov/documents/2025/08/05/2025-14897/suspending-duty-free-de-minimis-treatment-for-all-countries" target="_blank" rel="noopener">Executive Order 14324, Federal Register, August 5, 2025</a></li><li><a href="https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other" target="_blank" rel="noopener">Customs rule, Federal Register, June 24, 2026</a></li><li><a href="https://www.cit.uscourts.gov/sites/cit/files/26-94.pdf" target="_blank" rel="noopener">Court of International Trade, Slip Opinion 26-94, August 13, 2026</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-s232-polysilicon">
+  <div class="tf-act-a"><header><h4>Polysilicon, solar cells and panels</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">15%, plus minimum import prices</p>
+  <p class="tf-note">Imports must also be priced at or above set minimums, starting at $21 per kilogram for polysilicon.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Polysilicon and the wafers, solar cells and panels made from it.</p>
+  <p class="tf-status">In force since December 4, 2026.</p>
+  <p class="tf-meta"><span><b>Started</b> December 4, 2026</span><span><b>Law</b> Section 232 (national security)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and the source</span><span class="tf-sum-n">What it covers, the law, and the source</span></summary><p>Section 232 of the Trade Expansion Act of 1962 lets the president tax or limit imports that the Commerce Department finds are a threat to national security.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/08/11/2026-16400/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states" target="_blank" rel="noopener">Proclamation of August 6, 2026, Federal Register</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-s232-trucks">
+  <div class="tf-act-a"><header><h4>Medium and heavy trucks, truck parts and buses</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">25% (buses 10%)</p>
+  </div>
+  <div class="tf-act-b"><p class="tf-covers">Medium- and heavy-duty vehicles, their main parts, and buses.</p>
+  <p class="tf-status">In force since November 1, 2025. We found no later change.</p>
+  <p class="tf-meta"><span><b>Started</b> November 1, 2025</span><span><b>Law</b> Section 232 (national security)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and the source</span><span class="tf-sum-n">What it covers, the law, and the source</span></summary><p>Section 232 of the Trade Expansion Act of 1962 lets the president tax or limit imports that the Commerce Department finds are a threat to national security.</p><ul><li><a href="https://www.federalregister.gov/documents/2025/10/22/2025-19639/adjusting-imports-of-medium--and-heavy-duty-vehicles-medium--and-heavy-duty-vehicle-parts-and-buses" target="_blank" rel="noopener">Proclamation of October 17, 2025, Federal Register</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-s232-semis">
+  <div class="tf-act-a"><header><h4>Certain computer chips</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">25%</p>
+  </div>
+  <div class="tf-act-b"><p class="tf-covers">A defined list of semiconductor products, with exemptions for several uses.</p>
+  <p class="tf-status">In force since January 15, 2026. We found no later change.</p>
+  <p class="tf-meta"><span><b>Started</b> January 15, 2026</span><span><b>Law</b> Section 232 (national security)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and the source</span><span class="tf-sum-n">What it covers, the law, and the source</span></summary><p>Section 232 of the Trade Expansion Act of 1962 lets the president tax or limit imports that the Commerce Department finds are a threat to national security.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/01/20/2026-01052/adjusting-imports-of-semiconductors-semiconductor-manufacturing-equipment-and-their-derivative" target="_blank" rel="noopener">Proclamation of January 14, 2026, Federal Register</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-in_force" id="act-s301-brazil">
+  <div class="tf-act-a"><header><h4>Brazil</h4><span class="tf-chip">In force</span></header>
+  <p class="tf-rate">25%</p>
+  </div>
+  <div class="tf-act-b"><p class="tf-covers">All imports from Brazil, with listed exemptions.</p>
+  <p class="tf-status">In force since July 22, 2026. A change for some sugar products and aircraft was proposed on November 30, 2026, and is not decided.</p>
+  <p class="tf-meta"><span><b>Started</b> July 22, 2026</span><span><b>Law</b> Section 301 (unfair foreign practices)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and the source</span><span class="tf-sum-n">What it covers, the law, and the source</span></summary><p>Section 301 of the Trade Act of 1974 lets the U.S. Trade Representative put tariffs on a country’s goods after an investigation finds that its practices are unfair to U.S. business.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/07/20/2026-14542/notice-of-action-brazils-acts-policies-and-practices-related-to-digital-trade-and-electronic-payment" target="_blank" rel="noopener">U.S. Trade Representative notice, Federal Register, July 20, 2026</a></li></ul></details>
+</article></div>
+  <h3 class="tf-gh" id="law-ended">Ended <span>2</span></h3>
+  <div class="tf-acts tf-acts-2"><article class="card tf-act tf-s-struck_down" id="act-ieepa">
+  <div class="tf-act-a"><header><h4>Emergency-powers tariffs of 2025</h4><span class="tf-chip">Struck down</span></header>
+  <p class="tf-rate">10% to 25% and higher, by country</p>
+  </div>
+  <div class="tf-act-b"><p class="tf-covers">The 2025 tariffs on most goods from Canada, Mexico and China, and the tariff of at least 10% on imports from nearly every country, with higher rates for dozens of them.</p>
+  <p class="tf-status">Struck down. On February 20, 2026, the Supreme Court held that this law does not let the president set tariffs. Customs stopped collecting them on February 24, 2026.</p>
+  <p class="tf-meta"><span><b>Started</b> February 2025</span><span><b>Ended</b> February 24, 2026</span><span><b>Law</b> Emergency powers law (IEEPA)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 3 sources</span><span class="tf-sum-n">What it covers, the law, and 3 sources</span></summary><p>The International Emergency Economic Powers Act, known as IEEPA, gives the president powers over trade and finance in a declared national emergency. In February 2026 the Supreme Court held that those powers do not include setting tariffs.</p><ul><li><a href="https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf" target="_blank" rel="noopener">Supreme Court, Learning Resources v. Trump, February 20, 2026</a></li><li><a href="https://www.federalregister.gov/documents/2026/02/25/2026-03832/ending-certain-tariff-actions" target="_blank" rel="noopener">Executive order ending the tariffs, Federal Register, February 25, 2026</a></li><li><a href="https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9" target="_blank" rel="noopener">Customs message on the end of collection</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-expired" id="act-s122">
+  <div class="tf-act-a"><header><h4>Temporary 10% surcharge on most imports</h4><span class="tf-chip">Expired</span></header>
+  <p class="tf-rate">10%</p>
+  </div>
+  <div class="tf-act-b"><p class="tf-covers">Most imports, with exceptions such as goods under national-security tariffs and qualifying goods from Canada and Mexico.</p>
+  <p class="tf-status">Expired. It ran its 150 days and lapsed on July 24, 2026. On May 7, 2026, the Court of International Trade ruled it invalid for three importers that had sued, the State of Washington and two companies, and declined a wider order. An appeals court paused that ruling on June 11, and the appeal is pending.</p>
+  <p class="tf-meta"><span><b>Started</b> February 24, 2026</span><span><b>Ended</b> July 24, 2026</span><span><b>Law</b> Section 122 (temporary surcharge)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 3 sources</span><span class="tf-sum-n">What it covers, the law, and 3 sources</span></summary><p>Section 122 of the Trade Act of 1974 lets the president add a surcharge on imports for up to 150 days to deal with balance-of-payments problems, which are large imbalances in the money flowing in and out of the country.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/02/25/2026-03824/imposing-a-temporary-import-surcharge-to-address-fundamental-international-payments-problems" target="_blank" rel="noopener">Proclamation 11012, Federal Register, February 25, 2026</a></li><li><a href="https://www.congress.gov/crs-product/R48435" target="_blank" rel="noopener">Congressional Research Service, report R48435</a></li><li><a href="https://www.cit.uscourts.gov/sites/cit/files/26-47.pdf" target="_blank" rel="noopener">Court of International Trade, Slip Opinion 26-47, May 7, 2026</a></li></ul></details>
+</article></div>
+  <h3 class="tf-gh" id="law-refunds">Refunds being paid <span>1</span></h3>
+  <div class="tf-acts"><article class="card tf-act tf-s-refunds tf-wide" id="act-refunds">
+  <div class="tf-act-a"><header><h4>Refunds of the emergency-powers tariffs</h4><span class="tf-chip">Being paid</span></header>
+  <p class="tf-rate">About $138.73 billion accepted so far</p>
+  <p class="tf-note">Refund claims accepted for processing as of November 24, 2026, by Customs’ own count to the court.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Duties paid under the struck-down tariffs, returned with interest. Customs pays the importer of record (the company that brought the goods in) or a party the importer names.</p>
+  <p class="tf-status">Being paid. Customs told the court it had collected about $166 billion as of March 4, 2026, and that about $138.73 billion in refunds had been accepted for processing as of November 24, 2026. On December 18, 2026, the court extended the same relief to a class of importers.</p>
+  <p class="tf-meta"><span><b>Started</b> April 20, 2026</span><span><b>Law</b> Court orders</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 4 sources</span><span class="tf-sum-n">What it covers, the law, and 4 sources</span></summary><p>Orders of the Court of International Trade, the federal court for customs disputes, carried out by Customs through a claims process it set up for these refunds.</p><ul><li><a href="https://www.cit.uscourts.gov/sites/cit/files/1st%20CBP%20Decl.pdf" target="_blank" rel="noopener">Customs declaration to the court, March 2026</a></li><li><a href="https://www.cit.uscourts.gov/sites/cit/files/17th%20CBP%20Decl.pdf" target="_blank" rel="noopener">Customs declaration to the court, December 1, 2026</a></li><li><a href="https://www.cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds" target="_blank" rel="noopener">Customs and Border Protection, refund page</a></li><li><a href="https://www.cit.uscourts.gov/sites/cit/files/26-156.pdf" target="_blank" rel="noopener">Court of International Trade, Slip Opinion 26-156, December 18, 2026</a></li></ul></details>
+</article></div>
+  <h3 class="tf-gh" id="law-waiting">Paused, proposed or scheduled <span>4</span></h3>
+  <div class="tf-acts tf-acts-2"><article class="card tf-act tf-s-paused" id="act-china-ships">
+  <div class="tf-act-a"><header><h4>Port fees on Chinese ships and duties on Chinese cranes</h4><span class="tf-chip">Paused</span></header>
+  <p class="tf-rate">Suspended</p>
+  </div>
+  <div class="tf-act-b"><p class="tf-covers">Fees on certain shipping services and duties on ship-to-shore cranes from China.</p>
+  <p class="tf-status">Paused through January 9, 2027.</p>
+  <p class="tf-meta"><span><b>Started</b> April 2025</span><span><b>Law</b> Section 301 (unfair foreign practices)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and the source</span><span class="tf-sum-n">What it covers, the law, and the source</span></summary><p>Section 301 of the Trade Act of 1974 lets the U.S. Trade Representative put tariffs on a country’s goods after an investigation finds that its practices are unfair to U.S. business.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/11/10/2026-22867/notice-of-modification-of-section-301-action-chinas-targeting-of-the-maritime-logistics-and" target="_blank" rel="noopener">U.S. Trade Representative notice, Federal Register, November 10, 2026</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-scheduled" id="act-s301-nicaragua">
+  <div class="tf-act-a"><header><h4>Nicaragua</h4><span class="tf-chip">Scheduled</span></header>
+  <p class="tf-rate">0% now; 10% from January 1, 2027</p>
+  <p class="tf-note tf-next">Scheduled to rise again, to 15%, on January 1, 2028.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Goods from Nicaragua that do not count as originating there under the Central America free trade agreement (CAFTA-DR).</p>
+  <p class="tf-status">Set at 0% for 2026 and scheduled to rise to 10% on January 1, 2027. We found no later change.</p>
+  <p class="tf-meta"><span><b>Started</b> January 1, 2026</span><span><b>Law</b> Section 301 (unfair foreign practices)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 2 sources</span><span class="tf-sum-n">What it covers, the law, and 2 sources</span></summary><p>Section 301 of the Trade Act of 1974 lets the U.S. Trade Representative put tariffs on a country’s goods after an investigation finds that its practices are unfair to U.S. business.</p><ul><li><a href="https://www.federalregister.gov/documents/2025/12/12/2025-22690/notice-of-action-nicaraguas-acts-policies-and-practices-related-to-labor-rights-human-rights-and" target="_blank" rel="noopener">U.S. Trade Representative notice of action, Federal Register, December 12, 2025</a></li><li><a href="https://www.federalregister.gov/documents/2025/12/29/2025-23892/notice-of-implementation-of-action-nicaraguas-acts-policies-and-practices-related-to-labor-rights" target="_blank" rel="noopener">Notice putting it into the tariff schedule, Federal Register, December 29, 2025</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-proposed" id="act-s301-capacity">
+  <div class="tf-act-a"><header><h4>Proposed tariffs after ’excess capacity’ investigations</h4><span class="tf-chip">Proposed</span></header>
+  <p class="tf-rate">Proposed, none in force</p>
+  <p class="tf-note">The proposed rates differ by economy. For China: up to 20% on most goods, less the forced-labor tariff already charged, and up to 10% on a listed set of goods.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Investigations of 16 economies. In notices published December 3, 2026, added duties were proposed on goods from 14 of them: Bangladesh, Cambodia, China, the European Union, India, Indonesia, Japan, Malaysia, Singapore, South Korea, Switzerland, Taiwan, Thailand and Vietnam. Mexico’s practices were found actionable on December 11, with any action left for later. We found no notice for Norway.</p>
+  <p class="tf-status">Proposed, not in force. Written comments are due January 5, 2027, and public hearings begin January 25, 2027.</p>
+  <p class="tf-meta"><span><b>Law</b> Section 301 (unfair foreign practices)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and 3 sources</span><span class="tf-sum-n">What it covers, the law, and 3 sources</span></summary><p>Section 301 of the Trade Act of 1974 lets the U.S. Trade Representative put tariffs on a country’s goods after an investigation finds that its practices are unfair to U.S. business.</p><ul><li><a href="https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301" target="_blank" rel="noopener">U.S. Trade Representative notice on China, Federal Register, December 3, 2026</a></li><li><a href="https://www.federalregister.gov/d/2026-25558" target="_blank" rel="noopener">U.S. Trade Representative determination on Mexico, Federal Register, December 16, 2026</a></li><li><a href="https://www.congress.gov/crs-product/R48435" target="_blank" rel="noopener">Congressional Research Service, report R48435, updated December 9, 2026</a></li></ul></details>
+</article>
+<article class="card tf-act tf-s-scheduled" id="act-s232-anthracite">
+  <div class="tf-act-a"><header><h4>Anthracite coal</h4><span class="tf-chip">Scheduled</span></header>
+  <p class="tf-rate">100%</p>
+  <p class="tf-note">Lower for listed partners: 15% in all, normal duty included, for Japan, South Korea, Taiwan, Switzerland, Liechtenstein and the European Union, and 10% for the United Kingdom.</p><p class="tf-note tf-next tf-next-m">Starts January 11, 2027.</p></div>
+  <div class="tf-act-b"><p class="tf-covers">Imports of anthracite coal.</p>
+  <p class="tf-status">Ordered on December 21, 2026, to start January 11, 2027. Not yet in force.</p>
+  <p class="tf-meta"><span><b>Starts</b> January 11, 2027</span><span><b>Law</b> Section 232 (national security)</span></p></div>
+  <details class="tf-src"><summary><span class="tf-sum-w">The law in plain words, and the source</span><span class="tf-sum-n">What it covers, the law, and the source</span></summary><p>Section 232 of the Trade Expansion Act of 1962 lets the president tax or limit imports that the Commerce Department finds are a threat to national security.</p><ul><li><a href="https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/" target="_blank" rel="noopener">White House proclamation, December 21, 2026</a></li></ul></details>
+</article></div>
+  <div class="card sm-panel tf-abroad"><h3>Other countries&rsquo; tariffs on U.S. goods</h3><p class="cap">Only what an official source confirms. This is not a full list.</p><ul><li><b>Canada.</b> Canada’s finance department announced tariffs of 15%, 25% and 50% on a list of U.S. products from September 8, 2026, in answer to the U.S. tariffs on Canadian goods. Its page warns that the list may have changed since. <span class="tf-inl"><a href="https://www.canada.ca/en/department-finance/news/2026/08/list-of-products-from-the-united-states-subject-to-counter-tariffs-effective-september-8-2026.html" target="_blank" rel="noopener">Department of Finance Canada, list of products</a></span></li>
+<li><b>China.</b> A U.S. Department of Agriculture staff report dated November 4, 2026, says U.S. soybeans sold to China still face a 10% tariff, and that certain other U.S. farm goods are still subject to answering tariffs. <span class="tf-inl"><a href="https://www.fas.usda.gov/data/gain-report/2026/11/Oilseeds%20and%20Products%20Update_Beijing_China%20-%20People%27s%20Republic%20of_CH2026-0139.pdf" target="_blank" rel="noopener">USDA Foreign Agricultural Service, report CH2026-0139</a></span></li></ul></div>
+</div></section>
+
+<section class="sm-sec" id="money" aria-labelledby="h-money"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-money">How much reaches the Treasury, and how much is being refunded?</h2>
+  <p class="lede">Importers pay tariffs to Customs, which deposits the money at the Treasury. After the Supreme Court ruled in February 2026 that the emergency-powers tariffs were not lawful, the government began paying that money back to the importers who had paid it.</p>
+  <div class="card sm-panel"><h3>Customs duties at the Treasury, month by month</h3><p class="cap">Billions of dollars. The bar above zero is what the Treasury received. The hatched part was paid back as refunds that month; the solid part is what it kept. In a month when refunds were larger than receipts, the extra refund is drawn below zero.</p>
+    <ul class="sm-key"><li><i style="background:var(--c-pens)"></i>Kept</li><li><i class="tf-hatchkey"></i>Refunded</li></ul>
+    <div class="sm-chart" id="mts-chart"></div>
+    <p class="cap tf-read" id="mts-read"></p>
+    <p class="cap tf-read" id="mts-neg"></p>
+    <p class="cap" id="dts-read" style="margin-top:8px"></p>
+    <p class="cap" style="margin-top:8px"><span id="mts-gap"></span> They differ in what they cover as well as in timing. The Census Bureau describes its figure as an estimate that does &ldquo;not necessarily reflect amounts of duty paid&rdquo;; it <a href="https://www.census.gov/foreign-trade/guide/sec2.html" target="_blank" rel="noopener">leaves out</a> antidumping and countervailing duties (extra duties on goods found to be sold below a fair price or subsidized) and counts no duty where a rate is &ldquo;various or special&rdquo;. The Treasury counts cash as it is received, and importers who pay by monthly statement <a href="https://www.federalregister.gov/documents/2025/10/16/2025-19572/modification-of-the-national-customs-automation-program-test-regarding-periodic-monthly-statements" target="_blank" rel="noopener">may pay as late as the 15th working day of the following month</a>. The Treasury does not publish what its customs line includes item by item, and neither agency publishes a reconciliation. We have not made one.</p>
+    <p class="cap" style="margin-top:8px">The Treasury&rsquo;s figures do not say which tariff a refund belongs to. Customs gave a court its own count of the emergency-powers refunds: see &ldquo;Refunds of the emergency-powers tariffs&rdquo; <a href="#act-refunds">in the list above</a>.</p>
+    <details class="sm-d"><summary>See the last 14 months as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Month</th><th class="n">Received</th><th class="n">Refunded</th><th class="n">Net (received minus refunded)</th></tr></thead><tbody id="mts-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="imports" aria-labelledby="h-imports"><div class="wrap">
+  <p class="q">Question 4</p>
+  <h2 id="h-imports">What has happened to imports?</h2>
+  <p class="lede">Imports swing with the seasons, so each chart here compares the same months of different years. The comparison year is 2024, the last full year before the 2025 tariffs. All figures are in dollars and are not adjusted for prices.</p>
+  <div class="card sm-panel"><h3 id="imp-h">Goods imports by month</h3><p class="cap">Billions of dollars, all countries. Not seasonally adjusted. The axis does not start at zero.</p>
+    <ul class="sm-key" id="imp-key"></ul>
+    <div class="sm-chart" id="imp-chart"></div>
+    <p class="cap tf-read" id="imp-read"></p>
+    <p class="cap tf-read" id="imp-mix"></p></div>
+  <div class="card sm-panel"><h3>Who gained and who lost share of U.S. imports</h3><p class="cap" id="imp-cty-cap"></p>
+    <div class="tf-list" id="imp-cty"></div>
+    <p class="cap tf-read" id="imp-cty-read"></p>
+    <details class="sm-d"><summary>See every country we track as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Country</th><th class="n">Imports this year</th><th class="n">Same months of 2024</th><th class="n">Change</th><th class="n">Share now</th><th class="n">Share in 2024</th></tr></thead><tbody id="imp-cty-tbl"></tbody></table></div></details></div>
+  <details class="card sm-panel tf-fold" id="imp-grp-panel"><summary><span class="tf-fold-t">Imports by kind of product</span><span class="tf-fold-s">Every product group, change against the same part of 2024.</span></summary><p class="cap" id="imp-grp-cap"></p>
+    <div class="tf-list" id="imp-grp"></div>
+    <details class="sm-d"><summary>See the groups as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Product group</th><th class="n">Imports this year</th><th class="n">Same months of 2024</th><th class="n">Change</th></tr></thead><tbody id="imp-grp-tbl"></tbody></table></div></details></details>
+</div></section>
+
+<section class="sm-sec" id="exports" aria-labelledby="h-exports"><div class="wrap">
+  <p class="q">Question 5</p>
+  <h2 id="h-exports">What has happened to exports?</h2>
+  <p class="lede">Other countries answered some U.S. tariffs with tariffs of their own on American goods. Exports also depend on demand abroad, crop sizes, energy prices and the dollar.</p>
+  <div class="card sm-panel"><h3 id="exp-h">Goods exports by month</h3><p class="cap">Billions of dollars, all countries. Not seasonally adjusted. The axis does not start at zero.</p>
+    <ul class="sm-key" id="exp-key"></ul>
+    <div class="sm-chart" id="exp-chart"></div>
+    <p class="cap tf-read" id="exp-read"></p></div>
+  <details class="card sm-panel tf-fold" id="exp-cty-panel"><summary><span class="tf-fold-t">Exports by buyer country</span><span class="tf-fold-s">The largest buyers of U.S. goods, change against the same part of 2024.</span></summary><p class="cap" id="exp-cty-cap"></p>
+    <div class="tf-list" id="exp-cty"></div>
+    <p class="cap tf-read" id="exp-cty-read"></p>
+    <details class="sm-d"><summary>See every country we track as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Country</th><th class="n">Exports this year</th><th class="n">Same months of 2024</th><th class="n">Change</th></tr></thead><tbody id="exp-cty-tbl"></tbody></table></div></details></details>
+  <div class="card sm-panel"><h3>What the United States sells to China</h3><p class="cap" id="exp-china-cap"></p>
+    <div class="tf-pairs" id="exp-china"></div>
+    <p class="cap tf-read" id="exp-china-read"></p>
+    <details class="sm-d"><summary>See these goods as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Good</th><th class="n">This year</th><th class="n">Last year</th><th class="n">2024</th><th class="n">Change against 2024</th></tr></thead><tbody id="exp-china-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="gap" aria-labelledby="h-gap"><div class="wrap">
+  <p class="q">Question 6</p>
+  <h2 id="h-gap">What has happened to the trade gap in goods?</h2>
+  <p class="lede">The goods trade gap is the value of goods the country imports minus the value of goods it exports. Services, such as travel and software, are not counted here.</p>
+  <div class="card sm-panel"><h3>The goods trade gap, month by month</h3><p class="cap">Imports minus exports of goods, billions of dollars, seasonally adjusted (the regular swings of the calendar year taken out). A taller bar is a wider gap.</p>
+    <div class="sm-chart" id="gap-chart"></div>
+    <p class="cap tf-read" id="gap-read"></p>
+    <details class="sm-d tf-in"><summary>What the numbered lines mean</summary><ol class="tf-marks" id="gap-marks"></ol></details>
+    <details class="sm-d"><summary>See the last 14 months as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Month</th><th class="n">Goods exports</th><th class="n">Goods imports</th><th class="n">Gap</th></tr></thead><tbody id="gap-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="prices" aria-labelledby="h-prices"><div class="wrap">
+  <p class="q">Question 7</p>
+  <h2 id="h-prices">What has happened to prices?</h2>
+  <p class="lede">Two measures from the Labor Department. Import prices are the prices importers are billed for goods from abroad, before any tariff is added. Consumer prices are what households pay in the store. All lines are set to 100 in December 2024.</p>
+  <div class="card sm-panel"><h3>Import prices, before tariffs</h3><p class="cap">Index, December 2024 = 100. Not seasonally adjusted. The axis does not start at zero.</p>
+    <div class="sm-chart" id="ip-chart"></div>
+    <p class="cap tf-read" id="ip-read"></p></div>
+  <div class="card sm-panel"><h3>Consumer prices for goods that are largely imported</h3><p class="cap" id="cpi-cap"></p>
+    <div class="tf-list" id="cpi-rows"></div>
+    <p class="cap tf-read" id="cpi-read"></p>
+    <details class="sm-d tf-in"><summary>What the numbered lines mean</summary><ol class="tf-marks" id="price-marks"></ol></details>
+    <details class="sm-d tf-in"><summary>See the two price lines month by month</summary><p class="cap">Index, December 2024 = 100, seasonally adjusted. The axis does not start at zero.</p><div class="sm-chart" id="cpi-chart" style="margin-top:10px"></div></details>
+    <details class="sm-d"><summary>See the index values as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Month</th><th class="n">Import prices</th><th class="n">Without fuels</th><th class="n">From China</th><th class="n">All consumer prices</th><th class="n">Goods</th><th class="n">Furniture</th><th class="n">Appliances</th><th class="n">Clothing</th><th class="n">Toys</th><th class="n">New cars</th></tr></thead><tbody id="price-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="factories" aria-labelledby="h-factories"><div class="wrap">
+  <p class="q">Question 8</p>
+  <h2 id="h-factories">What has happened in factories?</h2>
+  <p class="lede">Two plain measures of U.S. manufacturing since the start of 2024: how many people factories employ, and how much they produce.</p>
+  <div class="tf-two">
+    <div class="card sm-panel"><h3>Manufacturing jobs</h3><p class="cap">Millions of jobs, seasonally adjusted. The axis does not start at zero.</p><div class="sm-chart" id="job-chart"></div><p class="cap tf-read" id="job-read"></p></div>
+    <div class="card sm-panel"><h3>Factory output</h3><p class="cap">Federal Reserve index, 2017 = 100, seasonally adjusted. The axis does not start at zero.</p><div class="sm-chart" id="ip2-chart"></div><p class="cap tf-read" id="ip2-read"></p></div>
+  </div>
+</div></section>
+</div>
+
+<section class="sm-sec" id="estimates" aria-labelledby="h-est"><div class="wrap">
+  <p class="q">Estimates</p>
+  <h2 id="h-est">What the Federal Reserve and its researchers have said about prices</h2>
+  <p class="lede">Everything above is a measurement. The three items below are different: they are estimates of what the tariffs did to consumer prices, made with models and assumptions. They cover prices only, not trade or jobs. Each is quoted with its date and its own caution, and none is ours.</p>
+  <div class="card sm-panel tf-abroad"><ul><li><b>Federal Reserve Board staff, April 8, 2026.</b> Estimated that the tariffs put in place through November 2025 had raised the prices of core goods (goods other than food and energy, in the Fed’s preferred price measure) by 3.1% through February 2026. <i>FEDS Notes carry the views of Board staff, not of the Board. The estimate is for consumer prices only.</i> <span class="tf-inl"><a href="https://www.federalreserve.gov/econres/notes/feds-notes/detecting-tariff-effects-on-consumer-prices-in-real-time-part-ii-20260408.html" target="_blank" rel="noopener">FEDS Notes, &quot;Detecting Tariff Effects on Consumer Prices in Real Time, Part II&quot;</a></span></li>
+<li><b>Federal Reserve Board, July 2026.</b> Wrote in its July 2026 report to Congress that the pattern of price changes in 2025 &quot;suggests that tariff increases contributed in part to the upturn in consumer goods price increases.&quot; <i>This is the Board’s own report. The sentence is about consumer prices only.</i> <span class="tf-inl"><a href="https://www.federalreserve.gov/monetarypolicy/2026-07-mpr-part1.htm" target="_blank" rel="noopener">Monetary Policy Report, July 2026</a></span></li>
+<li><b>Economists at the Federal Reserve Bank of St. Louis, August 18, 2026.</b> Estimated that the effect of tariffs on inflation &quot;appears to have leveled off in the last few months or even declined slightly.&quot; Written before the July 24, 2026, tariffs. <i>The post says its views are not necessarily those of the St. Louis Fed or the Federal Reserve System. It is about consumer prices only.</i> <span class="tf-inl"><a href="https://www.stlouisfed.org/on-the-economy/2026/aug/tariff-effects-inflation-stabilize-recent-months" target="_blank" rel="noopener">&quot;Tariff Effects on Inflation Stabilize in Recent Months&quot;</a></span></li></ul>
+    <p class="cap" style="margin-top:12px">The Congressional Budget Office also publishes estimates of what tariffs mean for the federal budget, at <a href="https://www.cbo.gov/topics/trade" target="_blank" rel="noopener">cbo.gov</a>.</p></div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">These are counts of what crossed the border, what was charged and what things cost. They show what happened and when. They do not show why.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What is missing</h3><ul>
+      <li>Cause. A change after a tariff date is not proof the tariff caused it. Nothing on this page is a forecast.</li>
+      <li>Timeliness. Trade figures come out about five weeks after the month ends. Price and job figures come out two to six weeks after.</li>
+      <li>Revisions. The Census Bureau revises recent months, and all of the prior year each June. This page picks the revisions up.</li>
+      <li>Who bears the cost. The tariff is paid by the importer. These records do not show how much is passed on to shoppers or back to the foreign seller.</li>
+      <li>Price changes. Trade values are in dollars of the day, so a rise can be higher prices, more goods, or both.</li>
+      <li>Small packages. Shipments worth $800 or less entered free of duty until August 29, 2025, and low-value shipments are counted less fully in the trade data.</li></ul></div>
+    <div class="card note"><h3>Sources</h3><ul>
+      <li><a href="https://www.census.gov/foreign-trade/data/dataproducts.html" target="_blank" rel="noopener">U.S. Census Bureau, monthly merchandise trade files</a> (imports and exports by country and by tariff code), the data behind its monthly <a href="https://www.census.gov/foreign-trade/Press-Release/current_press_release/index.html" target="_blank" rel="noopener">trade release</a>.</li>
+      <li><a href="https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Monthly Treasury Statement</a> and <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">Daily Treasury Statement</a>.</li>
+      <li><a href="https://www.bls.gov/mxp/" target="_blank" rel="noopener">Bureau of Labor Statistics, import price indexes</a>, <a href="https://www.bls.gov/cpi/" target="_blank" rel="noopener">consumer price index</a> and <a href="https://www.bls.gov/ces/" target="_blank" rel="noopener">payroll jobs</a>. BLS.gov cannot vouch for the data or analyses derived from these data after the data have been retrieved from BLS.gov.</li>
+      <li>Seasonally adjusted goods trade (Census Bureau and Bureau of Economic Analysis) and the <a href="https://www.federalreserve.gov/releases/g17/" target="_blank" rel="noopener">Federal Reserve&rsquo;s factory output index</a>, read through <a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener">FRED</a>, Federal Reserve Bank of St. Louis.</li>
+      <li>Tariff actions: the Federal Register, court opinions and agency pages linked beside each item. The page refreshes its numbers twice a week.</li></ul></div>
+    <details class="card note tf-notefold"><summary><h3>How the numbers are made</h3></summary><ul>
+      <li>The rate charged at entry: &ldquo;calculated duty&rdquo; divided by the customs value of &ldquo;imports for consumption&rdquo; (goods cleared through Customs in the month), from the Census Bureau&rsquo;s monthly files. The <a href="https://www.census.gov/foreign-trade/reference/definitions/index.html" target="_blank" rel="noopener">Census Bureau says</a>: &ldquo;Estimates of calculated duty do not necessarily reflect amounts of duty paid and should, therefore, be used with caution.&rdquo; Refunds and later corrections are not taken out, and antidumping and countervailing duties are not included.</li>
+      <li>Import and export values: &ldquo;general imports&rdquo; and &ldquo;total exports&rdquo; from the same files, not seasonally adjusted. Countries are the country of origin for imports and of destination for exports.</li>
+      <li>Product groups: we sort all tariff codes into plain groups by their first digits. Electronics and computers, for example, is chapter 85 plus computers and their parts (8471 and 8473). The groups add up to the total.</li>
+      <li>Treasury receipts: the &ldquo;Customs Duties&rdquo; line of the Monthly Treasury Statement: gross receipts, refunds, and net. These are cash amounts: money is counted in the month it reaches or leaves the Treasury, not the month the goods arrived. They differ from the duty calculated at entry in coverage as well as timing; see the note under the receipts chart.</li>
+      <li>The trade gap: goods exports and imports on a balance-of-payments basis, seasonally adjusted, from the Census Bureau and the Bureau of Economic Analysis.</li>
+      <li>Prices: Bureau of Labor Statistics import price indexes (not seasonally adjusted) and consumer price indexes for all urban consumers (seasonally adjusted), set to 100 in December 2024.</li></ul></details>
+    <details class="card note tf-notefold"><summary><h3>Words used on this page</h3></summary><ul>
+      <li>Tariff and duty mean the same thing here: a tax on imported goods, paid by the importer.</li>
+      <li>Seasonally adjusted: the regular swings of the calendar year have been taken out, so one month can be compared with the next. Where a chart is not adjusted, we compare the same months of different years.</li>
+      <li>General imports: everything that arrives in the country. Imports for consumption: goods that cleared Customs in the month. Tariffs are counted on the second.</li>
+      <li>Balance-of-payments basis: the customs count of trade, adjusted by the government statisticians to fit the country&rsquo;s international accounts. The trade gap chart uses it.</li>
+      <li>Normal duty: the rate in the regular U.S. tariff schedule, before any added tariff.</li>
+      <li>Economy: a country or a territory that sets its own tariffs.</li>
+      <li>Section 232 of the Trade Expansion Act of 1962 lets the president tax or limit imports that the Commerce Department finds are a threat to national security.</li>
+      <li>Section 301 of the Trade Act of 1974 lets the U.S. Trade Representative put tariffs on a country’s goods after an investigation finds that its practices are unfair to U.S. business.</li>
+      <li>Section 122 of the Trade Act of 1974 lets the president add a surcharge on imports for up to 150 days to deal with balance-of-payments problems, which are large imbalances in the money flowing in and out of the country.</li>
+      <li>Section 338 of the Tariff Act of 1930 lets the president add duties on goods from a country found to discriminate against U.S. commerce, and bar its goods if that continues.</li>
+      <li>The International Emergency Economic Powers Act, known as IEEPA, gives the president powers over trade and finance in a declared national emergency. In February 2026 the Supreme Court held that those powers do not include setting tariffs.</li></ul></details>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="foreign-holders.html">See foreign investors in U.S. stocks and Treasuries &rsaquo;</a></div></div></div>
+<a class="tf-top" id="tf-top" href="#main" aria-label="Back to the top of the page">&uarr; Top</a>
+</main>
+<footer>Educational analysis, not investment advice or legal advice. A record of trade, tariffs and prices, not a recommendation. Independent research by Market Moods, not affiliated with or endorsed by the U.S. Census Bureau, the Treasury, the Bureau of Labor Statistics or the Federal Reserve.</footer>
+<script>
+/* Shared by the research tools (around-the-clock, who-trades): small DOM helpers, one tooltip, one line chart.
+   Text from data goes in with textContent only. Styles for .sm-chart and .sm-tip live in smart-money/page.css. */
+var MM = (function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg", MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), i, k, c;
+    for (k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else if (k === "cls") e.className = attrs[k]; else if (k === "style") e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (i = 2; i < arguments.length; i++) { c = arguments[i]; if (c == null) continue; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return e;
+  }
+  function s(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function day(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayShort(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]); }
+  function month(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function num(v, dec) { return Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function signed(v, dec) { dec = dec == null ? 1 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + num(r, dec) + "%"; }
+  function pct(v, dec) { return num(v, dec == null ? 1 : dec) + "%"; }
+
+  var tip = h("div", { cls: "sm-tip", role: "status" }); document.body.appendChild(tip);
+  function showTip(node, x, y) {
+    tip.textContent = ""; tip.appendChild(node); tip.classList.add("on");
+    var w = tip.offsetWidth, ht = tip.offsetHeight, L = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)), T = y - ht - 14; if (T < 8) T = y + 18;
+    tip.style.left = L + "px"; tip.style.top = T + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  function tipOn(el, make) {
+    el.addEventListener("pointermove", function (e) { showTip(make(), e.clientX, e.clientY); });
+    el.addEventListener("pointerleave", hideTip);
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); showTip(make(), r.left + r.width / 2, r.top); });
+    el.addEventListener("blur", hideTip);
+  }
+  function tipBox(title) { var d = h("div"); d.appendChild(h("div", { cls: "t", text: title })); for (var i = 1; i < arguments.length; i++) if (arguments[i] != null) d.appendChild(h("div", { text: arguments[i] })); return d; }
+  function tipRows(title, rows) {   // rows: [[css colour, label, value text]]
+    var d = h("div"); d.appendChild(h("div", { cls: "t", text: title }));
+    rows.forEach(function (r) { d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + r[0] }), r[1], h("b", { text: r[2] }))); });
+    return d;
+  }
+
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, raw = span / (want || 5), mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), step = mag, out = [], v;
+    [1, 2, 2.5, 5, 10].some(function (m) { step = m * mag; return span / step <= (want || 5) + 1; });
+    for (v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* line(box, o): o.series = [{name, color, v:[numbers]}], o.x = labels (one per point), o.fmt(v) for axis and tooltip,
+     o.xTick(label, i) -> text or null, o.tipTitle(label, i), o.aria, o.log (values are multiples, drawn on a ratio scale),
+     o.zero (draw a baseline at this value), o.pad (include this value in the range). Redraws when the box changes width. */
+  function line(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var T, f = o.log ? Math.log : function (v) { return v; };
+      if (o.log) { T = [0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter(function (t) { return t >= lo * 0.999 && t <= hi * 1.001; }); if (T.length < 2) T = [lo, hi]; lo = Math.min(lo, T[0]); hi = Math.max(hi, T[T.length - 1]) * 1.04; }
+      else { T = ticks(lo, hi, small ? 4 : 6); var st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; }
+      var X = function (i) { return mL + pw * i / (n - 1); }, Y = function (v) { return mT + ph * (f(hi) - f(v)) / (f(hi) - f(lo)); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = o.fmt(v, true); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < 44) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": i === 0 ? "start" : "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      var ends = o.series.map(function (q) { return { q: q, y: Y(q.v[n - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+      for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 17) ends[k].y = ends[k - 1].y + 17;
+      o.series.forEach(function (q) {
+        var d = q.v.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); }).join("");
+        svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + q.color }));
+        svg.appendChild(s("circle", { cx: X(n - 1), cy: Y(q.v[n - 1]), r: 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (!small) ends.forEach(function (e) { var t = s("text", { x: mL + pw + 12, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[n - 1]); svg.appendChild(t); });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), i = Math.round((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (n - 1)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        showTip(tipRows(o.tipTitle(o.x[i], i), o.series.map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; })), e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._mmObs) { var lastW = box.clientWidth; box._mmObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._mmDraw(); } }); box._mmObs.observe(box); }
+    box._mmDraw = draw;
+  }
+
+  function key(el, items) { el.textContent = ""; items.forEach(function (q) { el.appendChild(h("li", null, h("i", { cls: q[2] ? "ln" : "", style: "background:" + q[0] }), q[1])); }); }
+  function load(url, fns, after) {
+    fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
+      $("load").hidden = true; $("live").hidden = false;   // charts need their real width, known only once the page is shown
+      fns.forEach(function (fn) { fn(D); }); if (after) after(D);
+    }).catch(function (e) { var L = $("load"); L.textContent = "The numbers could not be loaded just now. Please reload the page in a minute."; if (window.console) console.error(e); });
+  }
+  return { $: $, h: h, s: s, day: day, dayShort: dayShort, month: month, num: num, signed: signed, pct: pct, showTip: showTip, hideTip: hideTip, tipOn: tipOn, tipBox: tipBox, tipRows: tipRows, ticks: ticks, line: line, key: key, load: load };
+})();
+
+var TF_MARKS = [{"m":"2018-03","t":"Steel and aluminum tariffs start","s":"Steel, aluminum"},{"m":"2018-07","t":"First tariffs on Chinese goods under Section 301","s":"China list 1"},{"m":"2025-02","t":"Emergency-powers tariffs on Canada, Mexico and China are ordered","s":"Emergency tariffs"},{"m":"2025-04","t":"Emergency-powers tariffs on nearly all countries are ordered; car tariffs start","s":"All countries"},{"m":"2026-02","t":"Supreme Court rules against the emergency-powers tariffs; a 10% surcharge replaces them for 150 days","s":"Court ruling"},{"m":"2026-07","t":"The 10% surcharge lapses; Section 301 tariffs on 60 economies start","s":"Section 301"}], TF_CHECKED = "December 28, 2026";
+/* tariffs page: reads ../data/tariffs.json and draws everything. Uses MM from tools-shared/kit.js.
+   TF_MARKS (the dated tariff steps drawn on the charts) is written into the page by build.mjs from actions.json.
+   Money in the data file is in millions of dollars. Colors: blue = now / imports, grey = 2024, amber = duties,
+   teal = exports, pink (hatched) = refunds. */
+(function () {
+  "use strict";
+  var $ = MM.$, h = MM.h, s = MM.s;
+  var C = { now: "var(--c-small)", base: "var(--c-rest)", duty: "var(--c-pens)", exp: "var(--c-funds)", refund: "var(--c-hedge)", gap: "var(--c-foreign)", y25: "var(--c-pens)" };
+  var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  var BASE = "2024";
+
+  /* millions of dollars -> "$29.3 billion" / "$850 million" (short: "$29.3B" / "$850M") */
+  function money(v, short) {
+    var a = Math.abs(v), sg = v < 0 ? "−\u2060" : "";      // a negative amount keeps its minus sign; the joiner keeps the sign on the same line as the number
+    if (a >= 1e6) return sg + "$" + MM.num(a / 1e6, 2) + (short ? "T" : " trillion");
+    if (a >= 1000) return sg + "$" + MM.num(a / 1000, a >= 100000 ? 0 : 1) + (short ? "B" : " billion");
+    return sg + "$" + MM.num(a, 0) + (short ? "M" : " million");
+  }
+  function sm(k) { return k === 1 ? "the same month of " : "the same months of "; }
+  function Sm(k) { return k === 1 ? "Same month of " : "Same months of "; }
+  function smoney(v, short) { return (v > 0 ? "+" : "") + money(v, short); }
+  function bn(v, d) { return (v < 0 ? "−" : "") + "$" + MM.num(Math.abs(v), d == null ? 1 : d) + "B"; }      // billions, for charts
+  function r1(v) { return Math.round(v * 10) / 10; }
+  function list(a) { return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]; }
+  /* axis ticks in steps of 1, 2 or 5 (times a power of ten), with the decimals those steps need: no label is ever
+     a rounded copy of another */
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, mag = Math.pow(10, Math.floor(Math.log(span / want) / Math.LN10)), step = mag, out = [], i;
+    [1, 2, 5, 10].some(function (m) { step = m * mag; return span / step <= want + .5; });
+    for (i = Math.floor(lo / step + 1e-9); i <= Math.ceil(hi / step - 1e-9); i++) out.push(+(i * step).toFixed(8));
+    return { t: out, dec: Math.max(0, -Math.floor(Math.log(step) / Math.LN10 + 1e-9)) };
+  }
+  function mon(m) { return MONTHS[+m.slice(5, 7) - 1] + " " + m.slice(0, 4); }
+  function monS(m) { return MM.month(m + "-01"); }
+  function pc(v, d) { return MM.pct(v, d == null ? 1 : d); }
+  function spc(v, d) { return MM.signed(v, d == null ? 1 : d); }
+  function pts(v) { var r = +v.toFixed(1); return (r > 0 ? "+" : r < 0 ? "−" : "") + MM.num(r, 1) + " pts"; }
+  function sum(a, i0, i1) { var t = 0; for (var i = i0; i <= i1; i++) t += a[i] || 0; return t; }
+  function span(a, b) { return a.slice(0, 4) === b.slice(0, 4) ? MONTHS[+a.slice(5) - 1] + " to " + mon(b) : mon(a) + " to " + mon(b); }
+  function idxOf(M, m) { return M.indexOf(m); }
+  function txt(id, t) { var e = $(id); if (e) e.textContent = t; }
+  function fill(id, rows) { var b = $(id); b.textContent = ""; rows.forEach(function (r) { var tr = h("tr"); r.forEach(function (c, i) { tr.appendChild(h("td", { cls: i ? "n" : "", text: c })); }); b.appendChild(tr); }); }
+
+  /* ---- one chart for the whole page ----
+     plot(box, o): o.x = month labels; o.series = [{name, color, v:[number|null], kind:"line"|"bar"|"stack", hatch}]
+     (bars: one series, or "stack" series piled up, negatives below zero); o.fmt(v, decimals): decimals is given for
+     axis labels only; o.marks = [{m, t, no}] drawn as numbered dashed lines; o.zero; o.pad; o.xTick(label, i) ->
+     text|null; o.tipTitle(label); o.tip(i) -> rows that replace the series rows; o.hasKey: the panel has its own
+     key. Lines break at nulls. On a phone the end labels go and a key with the latest values is added instead. */
+  var touchTip = 0, navUpd = null, byTouch = 0;
+  function dropTip() { touchTip = 0; MM.hideTip(); var a = document.activeElement; if (a && a.classList && (a.classList.contains("tf-row") || a.classList.contains("tf-pair"))) a.blur(); }      // blur, so a second tap on the same row shows it again
+  document.addEventListener("pointerdown", function (e) { byTouch = e.pointerType === "touch" ? 1 : 0; if (byTouch && !(e.target.closest && e.target.closest(".tf-row, .tf-pair, .sm-chart"))) dropTip(); }, true);
+  document.addEventListener("keydown", function () { byTouch = 0; }, true);
+  window.addEventListener("scroll", function () { if (byTouch || touchTip) dropTip(); }, { passive: true });
+  /* a row or cell with a tooltip: hover and keyboard focus through the kit, and a tap shows it too */
+  function tipRow(el, make) { MM.tipOn(el, make); el.addEventListener("click", function (e) { if (!byTouch) return; var r = el.getBoundingClientRect(); MM.showTip(make(), e.clientX || r.left + r.width / 2, r.top); touchTip = 1; }); }
+  function plot(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(240, box.clientWidth), small = w < 560, ht = small ? 250 : (o.height || 330), lines = o.series.filter(function (q) { return (q.kind || "line") === "line"; });
+      var mL = o.mL || 52, mR = small || !lines.length || o.noEnd ? 12 : (o.mR || 150), mB = 26, pw = w - mL - mR;
+      var lo = Infinity, hi = -Infinity, stacks = o.series.filter(function (q) { return q.kind === "stack"; }), i, k;
+      o.series.forEach(function (q) { if (q.kind !== "stack") q.v.forEach(function (v) { if (v == null) return; if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (stacks.length) for (i = 0; i < n; i++) { var up = 0, dn = 0; stacks.forEach(function (q) { var v = q.v[i] || 0; if (v >= 0) up += v; else dn += v; }); if (up > hi) hi = up; if (dn < lo) lo = dn; }
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var TK = ticks(lo, hi, small ? 4 : 6), T = TK.t; lo = T[0]; hi = T[T.length - 1];
+      var bars = o.series.some(function (q) { return q.kind === "bar" || q.kind === "stack"; }), slot = pw / (bars ? n : n - 1);
+      var X = function (i) { return bars ? mL + slot * (i + .5) : mL + slot * i; };
+      // numbered date badges: each sits on its own line; badges that would touch go on a second or third row
+      var mk = [], rowX = []; (o.marks || []).forEach(function (m) { var i = o.x.indexOf(m.m); if (i >= 0) mk.push({ m: m, x: bars ? X(i) - slot / 2 : X(i) }); });
+      mk.forEach(function (p) { var r = 0; while (rowX[r] != null && p.x - rowX[r] < 19) r++; p.r = r; rowX[r] = p.x; });
+      var mT = o.marks ? 23 + 19 * Math.max(0, rowX.length - 1) : 12, ph = ht - mT - mB, Y = function (v) { return mT + ph * (hi - v) / (hi - lo); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end", "class": "tf-yt", "data-v": v }); t.textContent = o.fmt(v, TK.dec); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < (small ? 40 : 46)) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      mk.forEach(function (p) {
+        var cy = 10 + 19 * p.r, m = p.m;
+        svg.appendChild(s("line", { x1: p.x, x2: p.x, y1: cy + 8.5, y2: mT + ph, "class": "tf-mark" }));
+        var g = s("g", { "class": "tf-markn", tabindex: 0, role: "img", "aria-label": mon(m.m) + ": " + m.t }); g.appendChild(s("circle", { cx: p.x, cy: cy, r: 8.5 }));
+        var t = s("text", { x: p.x, y: cy + 3.8, "text-anchor": "middle" }); t.textContent = String(m.no); g.appendChild(t); svg.appendChild(g);
+        MM.tipOn(g, function () { return MM.tipBox(mon(m.m), m.t); });
+      });
+      var bw = Math.max(1, Math.min(26, slot * .72));
+      if (stacks.length) for (i = 0; i < n; i++) { var yu = 0, yd = 0; stacks.forEach(function (q) { var v = q.v[i]; if (!v) return; var a = v >= 0 ? yu : yd, b = a + v; if (v >= 0) yu = b; else yd = b; svg.appendChild(s("rect", { x: X(i) - bw / 2, width: bw, y: Y(Math.max(a, b)), height: Math.max(.5, Math.abs(Y(a) - Y(b))), rx: Math.min(2, bw / 3), "class": "tf-col" + (q.hatch ? " tf-hatch" : ""), style: "--tfc:" + q.color })); }); }
+      o.series.forEach(function (q) {
+        if (q.kind === "bar") { q.v.forEach(function (v, i) { if (v == null) return; var z = Math.max(lo, Math.min(hi, o.zero || 0)); svg.appendChild(s("rect", { x: X(i) - bw / 2, width: bw, y: Y(Math.max(v, z)), height: Math.max(.5, Math.abs(Y(v) - Y(z))), rx: Math.min(2, bw / 3), "class": "tf-col", style: "--tfc:" + (q.colorAt ? q.colorAt(i) : q.color) })); }); return; }
+        if (q.kind === "stack") return;
+        var d = "", pen = false, lastI = -1; q.v.forEach(function (v, i) { if (v == null) { pen = false; return; } d += (pen ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); pen = true; lastI = i; });
+        svg.appendChild(s("path", { d: d, "class": "ln" + (q.thin ? " tf-thin" : ""), style: "stroke:" + q.color + (q.dash ? ";stroke-dasharray:5 4" : "") }));
+        q._last = lastI; if (lastI >= 0) svg.appendChild(s("circle", { cx: X(lastI), cy: Y(q.v[lastI]), r: q.thin ? 3.5 : 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (mR > 20) {
+        var ends = lines.filter(function (q) { return q._last >= 0; }).map(function (q) { return { q: q, y: Y(q.v[q._last]), x: X(q._last) }; }).sort(function (a, b) { return a.y - b.y; });
+        for (k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 16) ends[k].y = ends[k - 1].y + 16;
+        for (k = ends.length - 1; k >= 0; k--) { if (ends[k].y > mT + ph + 2) ends[k].y = mT + ph + 2; if (k < ends.length - 1 && ends[k + 1].y - ends[k].y < 16) ends[k].y = ends[k + 1].y - 16; }
+        ends.forEach(function (e) { var t = s("text", { x: Math.max(e.x, mL + pw) + 10, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[e.q._last]); svg.appendChild(t); });
+      }
+      // no room for end labels (a phone): every chart with more than one line gets a key with the latest values
+      var key = box._tfKey, need = lines.length > 1 && mR <= 20 && !o.hasKey;
+      if (need && !key) { key = box._tfKey = h("ul", { cls: "sm-key tf-autokey" }); box.parentNode.insertBefore(key, box); }
+      if (key) { key.hidden = !need; if (need) MM.key(key, lines.map(function (q) { return [q.color, q.name + (q._last >= 0 ? " " + o.fmt(q.v[q._last]) : ""), true]; })); }
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), px = (e.clientX - r.left) * w / r.width, i = bars ? Math.floor((px - mL) / slot) : Math.round((px - mL) / slot); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        var rows = o.tip ? o.tip(i) : o.series.filter(function (q) { return q.v[i] != null; }).map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; });
+        if (o.tipExtra) rows = rows.concat(o.tipExtra(i));
+        MM.showTip(MM.tipRows(o.tipTitle ? o.tipTitle(o.x[i], i) : mon(o.x[i]), rows), e.clientX, r.top + mT * r.height / ht + 40);
+        touchTip = e.pointerType === "touch" ? 1 : 0;
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      // a finger lifts straight after a tap: keep the values up until the next tap or scroll
+      hit.addEventListener("pointerleave", function (e) { if (e.pointerType === "touch") return; cross.setAttribute("visibility", "hidden"); MM.hideTip(); });
+      hit.addEventListener("pointercancel", function () { cross.setAttribute("visibility", "hidden"); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._tfObs) { var lastW = box.clientWidth; box._tfObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._tfDraw(); } }); box._tfObs.observe(box); }
+    box._tfDraw = draw;
+  }
+  function yearTick(every) { return function (m) { return m.slice(5) === "01" && (+m.slice(0, 4)) % (every || 1) === 0 ? m.slice(0, 4) : null; }; }
+  function monthTick(m) { var k = +m.slice(5); return k === 1 ? m.slice(0, 4) : (k === 7 ? "Jul" : null); }
+  function marks(from, to) { return TF_MARKS.map(function (m, i) { return { m: m.m, t: m.t, s: m.s, no: i + 1 }; }).filter(function (m) { return m.m >= from && m.m <= to; }); }
+  function markKey(id, from, to) {
+    var el = $(id); el.textContent = "";
+    marks(from, to).forEach(function (m) { el.appendChild(h("li", null, h("b", { text: String(m.no) }), h("span", null, h("em", { text: monS(m.m) + ". " }), m.t + "."))); });
+  }
+
+  /* ---- ranked rows: a bar for now, a tick for the base year ---- */
+  function rows(el, items, o) {   // items: [{n, now, base, sub, tip}]
+    el.textContent = ""; var max = 0; items.forEach(function (r) { max = Math.max(max, r.now, r.base || 0); });
+    items.forEach(function (r) {
+      var bar = h("span", { cls: "tf-bar" }, h("i", { style: "width:" + (100 * r.now / max).toFixed(2) + "%;background:" + (r.color || o.color) }));
+      if (r.base != null) bar.appendChild(h("u", { style: "left:" + (100 * r.base / max).toFixed(2) + "%", title: o.baseLabel + " " + o.fmt(r.base) }));
+      var row = h("div", { cls: "tf-row" + (r.cls ? " " + r.cls : ""), tabindex: 0 }, h("span", { cls: "nm", text: r.n }), h("span", { cls: "tf-track" }, bar), h("span", { cls: "val" }, h("b", { text: o.fmt(r.now) }), r.base != null ? h("small", { text: o.was + " " + o.fmt(r.base) }) : null));
+      if (r.tip) tipRow(row, r.tip); el.appendChild(row);
+    });
+  }
+  /* diverging rows: change left (down) or right (up) of a centre line */
+  function divRows(el, items, o) {   // items: [{n, v, sub, tip}]
+    el.textContent = ""; var max = 0; items.forEach(function (r) { max = Math.max(max, Math.abs(r.v)); });
+    items.forEach(function (r) {
+      var wd = (100 * Math.abs(r.v) / max).toFixed(2) + "%", neg = r.v < 0;
+      var row = h("div", { cls: "tf-row tf-drow", tabindex: 0 }, h("span", { cls: "nm", text: r.n }),
+        h("span", { cls: "tf-div" }, h("span", { cls: "l" }, neg ? h("i", { cls: "tf-neg", style: "width:" + wd + ";--tfc:" + o.color }) : null), h("span", { cls: "r" }, neg ? null : h("i", { style: "width:" + wd + ";background:" + o.color }))),
+        h("span", { cls: "val" }, h("b", { text: o.fmt(r.v) }), r.sub ? h("small", { text: r.sub }) : null));
+      if (r.tip) tipRow(row, r.tip); el.appendChild(row);
+    });
+  }
+
+  /* same months of two years: sums over January..month k for year y */
+  function ytd(M, a, y, k) { var i0 = idxOf(M, y + "-01"), i1 = idxOf(M, y + "-" + ("0" + k).slice(-2)); return i0 < 0 || i1 < 0 ? null : sum(a, i0, i1); }
+
+  function win(M, L) { return [Math.max(0, L - 2), L]; }
+  /* The product group whose dollar change this year (against the same months of BASE) is the largest, with what
+     the rest did and the rate charged with and without it. Nothing here is fixed in advance: it is whatever the
+     files show. `big` = the group moved by more than half as much as all imports together. */
+  function mix(T) {
+    var M = T.months, L = M.length - 1, k = +M[L].slice(5), Y = M[L].slice(0, 4), g = T.imp.tot.gen, cur = ytd(M, g, Y, k), was = ytd(M, g, BASE, k), x = null, w = win(M, L);
+    T.imp.grp.forEach(function (q) { var c = ytd(M, q.gen, Y, k), b = ytd(M, q.gen, BASE, k); if (!x || Math.abs(c - b) > Math.abs(x.c - x.b)) x = { q: q, n: q.n, c: c, b: b }; });
+    x.cur = cur; x.was = was; x.ch = 100 * (x.c / x.b - 1); x.rest = 100 * ((cur - x.c) / (was - x.b) - 1); x.sc = 100 * x.c / cur; x.sb = 100 * x.b / was; x.all = 100 * (cur / was - 1);
+    x.big = Math.abs(x.c - x.b) > .5 * Math.abs(cur - was);
+    var con = sum(T.imp.tot.con, w[0], w[1]), dut = sum(T.imp.tot.dut, w[0], w[1]), gc = sum(x.q.con, w[0], w[1]), gd = sum(x.q.dut, w[0], w[1]);
+    x.period = span(M[w[0]], M[w[1]]); x.rAll = 100 * dut / con; x.rG = 100 * gd / gc; x.rRest = 100 * (dut - gd) / (con - gc);
+    x.subs = (T.imp.sub || []).filter(function (q) { return q.g === x.q.k; }).map(function (q) { return { n: q.n, c: ytd(M, q.gen, Y, k), b: ytd(M, q.gen, BASE, k) }; }).filter(function (q) { return q.c > 0 && q.b > 0; });
+    return x;
+  }
+
+  /* ================= top of page ================= */
+  function glance(D) {
+    var T = D.trade, M = T.months, L = M.length - 1, it = T.imp.tot, rate = function (i) { return 100 * it.dut[i] / it.con[i]; };
+    var b0 = idxOf(M, BASE + "-01"), b1 = idxOf(M, BASE + "-12"), base = 100 * sum(it.dut, b0, b1) / sum(it.con, b0, b1), now = rate(L);
+    var pk = b1 + 1; for (var i = b1 + 1; i <= L; i++) if (rate(i) > rate(pk)) pk = i;
+    txt("g-rate", pc(now, 1));
+    txt("g-rate-say", "of the value of goods imported in " + mon(M[L]) + " was charged in tariffs as the goods entered: " + money(it.dut[L]) + " on " + money(it.con[L]) + " of goods. A Census Bureau estimate, before refunds.");
+    txt("g-rate-delta", "The " + BASE + " average was " + pc(base, 1) + ". The highest month since then was " + mon(M[pk]) + ", at " + pc(rate(pk), 1) + ".");
+    var mts = D.treasury.mts, tm = Object.keys(mts).sort(), tl = tm[tm.length - 1], g24 = 0, n24 = 0;
+    tm.forEach(function (m) { if (m.slice(0, 4) === BASE) { g24 += mts[m][0]; n24++; } });
+    txt("g-duty", money(mts[tl][0], true));
+    txt("g-duty-say", "in customs duties reached the Treasury in " + mon(tl) + ", before refunds. In " + BASE + " an average month brought in " + money(g24 / n24) + ".");
+    var rf = 0, r0 = "2026-03", cnt = 0; tm.forEach(function (m) { if (m >= r0) { rf += mts[m][1]; cnt++; } });
+    var r24 = 0; tm.forEach(function (m) { if (m.slice(0, 4) === BASE) r24 += mts[m][1]; });
+    txt("g-ref", money(rf, true));
+    var rmin = Infinity, rmax = 0; tm.forEach(function (m) { if (m.slice(0, 4) === BASE) { rmin = Math.min(rmin, mts[m][1]); rmax = Math.max(rmax, mts[m][1]); } });
+    txt("g-ref-say", "in customs refunds paid by the Treasury from March to " + mon(tl) + ", after the Supreme Court ruled against the emergency-powers tariffs. This counts every customs refund, routine ones included: in " + BASE + " those ran from " + money(rmin) + " to " + money(rmax) + " a month, " + money(r24) + " for the year.");
+    var k = +M[L].slice(5), Y = M[L].slice(0, 4), cur = ytd(M, it.gen, Y, k), was = ytd(M, it.gen, BASE, k);
+    txt("g-imp", spc(100 * (cur / was - 1), 1));
+    txt("g-imp-say", "Goods imports in " + (k === 1 ? "January " + Y : "January to " + mon(M[L])) + ", against " + sm(k) + BASE + ": " + money(cur) + " against " + money(was) + ". Not adjusted for prices.");
+    var mx = mix(T); txt("g-imp-mix", mx.big ? "One group accounts for most of this. " + mx.n + ": " + spc(mx.ch, 0) + ", from " + money(mx.b) + " to " + money(mx.c) + ". All other goods together: " + spc(mx.rest, 1) + "." : "");
+    var nav = $("tf-nav"); if (nav) nav.hidden = false;
+    var bl = D.bls, st = $("stamp"); st.textContent = "";
+    [["Trade data to ", mon(M[L])], ["Treasury receipts to ", mon(tl)], ["Prices and jobs to ", mon(bl.months[bl.months.length - 1])], ["Tariff list checked ", TF_CHECKED]].forEach(function (p) { st.appendChild(h("li", null, p[0], h("b", { text: p[1] }))); });
+    var stale = D.stale || {}, keys = Object.keys(stale), NAMES = { trade: "the Census Bureau trade files", treasury: "the Treasury statements", bop: "the seasonally adjusted trade and factory series", bls: "the Bureau of Labor Statistics series" };
+    if (keys.length) { var box = $("stale"); box.hidden = false; box.textContent = "On the last refresh we could not read " + keys.map(function (k) { return NAMES[k] + " (since " + MM.day(stale[k].since) + ")"; }).join(" or ") + ". Those numbers are the last ones published and may be behind. The other figures are current."; }
+  }
+
+  /* ================= 1. the rate charged at entry ================= */
+  function rateSec(D) {
+    var T = D.trade, M = T.months, L = M.length - 1, it = T.imp.tot, r = M.map(function (m, i) { return +(100 * it.dut[i] / it.con[i]).toFixed(2); });
+    var b0 = idxOf(M, BASE + "-01"), b1 = idxOf(M, BASE + "-12"), base = 100 * sum(it.dut, b0, b1) / sum(it.con, b0, b1);
+    plot($("rate-chart"), { x: M, series: [{ name: "Rate charged", color: C.now, v: r }], pad: 0, zero: 0, mR: 120, marks: marks(M[0], M[L]), fmt: function (v, d) { return pc(v, d == null ? 1 : d); }, xTick: yearTick(1),
+      tipExtra: function (i) { return [["transparent", "Tariffs charged", money(it.dut[i])], ["transparent", "Goods imported", money(it.con[i])]]; }, aria: "The tariff rate charged at entry on U.S. imports, monthly since " + mon(M[0]) });
+    markKey("rate-marks", M[0], M[L]);
+    var y17 = 100 * sum(it.dut, 0, 11) / sum(it.con, 0, 11), i19 = idxOf(M, "2019-12"), pk = b1 + 1; for (var i = b1 + 1; i <= L; i++) if (r[i] > r[pk]) pk = i;
+    txt("rate-read", "In " + M[0].slice(0, 4) + " importers were charged " + pc(y17, 1) + " of the value of what they brought in. After the 2018 and 2019 tariffs the rate was " + pc(r[i19], 1) + " in December 2019, and it averaged " + pc(base, 1) + " in " + BASE + ". It reached " + pc(r[pk], 1) + " in " + mon(M[pk]) + " and was " + pc(r[L], 1) + " in " + mon(M[L]) + ", the latest month.");
+    var mx = mix(D.trade);
+    var kk = +M[L].slice(5), ytdPer = (kk === 1 ? "January " : "January to " + MONTHS[kk - 1] + " ") + M[L].slice(0, 4);
+    txt("rate-mix", mx.big ? "The mix of goods changed too. In " + ytdPer + ", " + mx.n.toLowerCase() + " made up " + pc(mx.sc, 1) + " of imports, against " + pc(mx.sb, 1) + " in " + sm(kk) + BASE + ". Over " + mx.period + ", that group was charged " + pc(mx.rG, 1) + ", all imports together " + pc(mx.rAll, 1) + ", and everything except that group " + pc(mx.rRest, 1) + "." : "");
+    var dutiable = 100 * it.dv[L] / it.con[L], dut24 = 100 * sum(it.dv, b0, b1) / sum(it.con, b0, b1);
+    txt("rate-dutiable", "Not every import is taxed. In " + mon(M[L]) + ", " + pc(dutiable, 0) + " of imports by value were charged any tariff at all, against " + pc(dut24, 0) + " in " + BASE + ". On those goods alone the rate was " + pc(100 * it.dut[L] / it.dv[L], 1) + ".");
+    var rowsT = []; for (i = L; i > L - 14 && i >= 0; i--) rowsT.push([mon(M[i]), money(it.con[i]), money(it.dut[i]), pc(r[i], 2)]);
+    fill("rate-tbl", rowsT);
+    // dollars: Census calculated duty, stacked view is not needed; bars
+    var j0 = idxOf(M, "2023-01");
+    plot($("duty-chart"), { x: M.slice(j0), series: [{ name: "Tariffs charged", color: C.duty, kind: "bar", v: it.dut.slice(j0).map(function (v) { return +(v / 1000).toFixed(2); }) }], pad: 0, zero: 0, marks: marks(M[j0], M[L]), fmt: bn, xTick: monthTick, aria: "Tariffs charged on imports each month, billions of dollars" });
+    var d24 = sum(it.dut, b0, b1) / 12;
+    txt("duty-read", "Importers were charged " + money(it.dut[L]) + " in " + mon(M[L]) + ". An average month in " + BASE + " was " + money(d24) + ". These are the tariffs calculated on each shipment as it enters, as estimated by the Census Bureau. The cash that reaches the Treasury, and the refunds, are under question 3.");
+  }
+
+  function rateBy(D) {
+    var T = D.trade, M = T.months, L = M.length - 1, w = win(M, L), b0 = idxOf(M, BASE + "-01"), b1 = idxOf(M, BASE + "-12");
+    function calc(x) { var con = sum(x.con, w[0], w[1]); return { n: x.n, now: 100 * sum(x.dut, w[0], w[1]) / con, base: 100 * sum(x.dut, b0, b1) / sum(x.con, b0, b1), con: con, dut: sum(x.dut, w[0], w[1]), share: 100 * con / sum(T.imp.tot.con, w[0], w[1]) }; }
+    var period = span(M[w[0]], M[w[1]]), o = { color: C.now, baseLabel: BASE + ":", was: BASE + ":", fmt: function (v) { return pc(v, 1); } };
+    function tip(c) { return function () { return MM.tipBox(c.n, "Rate charged, " + period + ": " + pc(c.now, 1), "Average in " + BASE + ": " + pc(c.base, 1), "Tariffs charged: " + money(c.dut), "Goods imported: " + money(c.con) + " (" + pc(c.share, 1) + " of all imports)"); }; }
+    var cs = T.imp.cty.filter(function (c) { return c.c !== "other"; }).map(calc).sort(function (a, b) { return b.con - a.con; }).slice(0, 15).sort(function (a, b) { return b.now - a.now; });
+    cs.forEach(function (c) { c.tip = tip(c); }); rows($("cty-rate"), cs, o);
+    txt("cty-cap", "The " + cs.length + " countries the United States imported the most from in " + period + ", ranked by the rate charged over those three months. The bar is the rate now; the small mark is the " + BASE + " average.");
+    var all = T.imp.cty.map(calc).concat([calc(T.imp.eu)]), tot = calc({ n: "All countries", con: T.imp.tot.con, dut: T.imp.tot.dut });
+    fill("cty-rate-tbl", all.slice(0, -1).sort(function (a, b) { return b.con - a.con; }).concat([tot, all[all.length - 1]]).map(function (c) { return [c.n, money(c.con), money(c.dut), pc(c.now, 1), pc(c.base, 1)]; }));
+    var hi = cs[0], lo = cs[cs.length - 1], ch = cs.filter(function (c) { return c.n === "China"; })[0];
+    txt("cty-read", "Among these countries the rate charged ran from " + pc(lo.now, 1) + " for goods from " + lo.n + " to " + pc(hi.now, 1) + " for goods from " + hi.n + (ch && ch !== hi ? ". Goods from China were charged " + pc(ch.now, 1) + ", against " + pc(ch.base, 1) + " in " + BASE : "") + ". The rate depends on what a country sells as much as on the tariff set for it: oil, medicines and goods that qualify under the trade agreement with Canada and Mexico often enter free.");
+    var gs = T.imp.grp.map(calc).sort(function (a, b) { return b.now - a.now; }); gs.forEach(function (g) { g.tip = tip(g); if (/else/.test(g.n)) g.cls = "tf-rest"; });
+    rows($("grp-rate"), gs, o);
+    txt("grp-cap", "Every import, sorted into " + gs.length + " plain groups by its tariff code. Rate charged over " + period + "; the small mark is the " + BASE + " average.");
+    fill("grp-rate-tbl", gs.concat([tot]).map(function (c) { return [c.n, money(c.con), money(c.dut), pc(c.now, 1), pc(c.base, 1)]; }));
+    var top = gs[0], up = gs.slice().sort(function (a, b) { return (b.now - b.base) - (a.now - a.base); })[0];
+    txt("grp-read", top.n + " were charged the highest rate, " + pc(top.now, 1) + (up !== top ? ". The largest rise since " + BASE + " was for " + up.n.toLowerCase() + ", from " + pc(up.base, 1) + " to " + pc(up.now, 1) : ", up from " + pc(top.base, 1) + " in " + BASE) + ". A group’s rate is an average: within it some goods are charged the full tariff and others enter free under an exemption or a trade agreement.");
+  }
+
+  /* ================= refunds and the Treasury ================= */
+  function treasury(D) {
+    var mts = D.treasury.mts, tm = Object.keys(mts).sort().filter(function (m) { return m >= "2024-01"; }), L = tm.length - 1;
+    var B = function (v) { return +(v / 1000).toFixed(2); };
+    /* One bar per month. Above zero: receipts, split into the part kept (solid) and the part refunded (hatched).
+       When refunds were larger than receipts the whole bar is hatched and the extra is drawn below zero, so the
+       hatched area is always the true refund and the solid area the true net when it is positive. */
+    plot($("mts-chart"), { x: tm, series: [
+        { name: "Kept", color: C.duty, kind: "stack", v: tm.map(function (m) { return B(Math.max(0, mts[m][2])); }) },
+        { name: "Refunded", color: C.refund, kind: "stack", hatch: true, v: tm.map(function (m) { return B(Math.min(mts[m][1], mts[m][0])); }) },
+        { name: "Refunded beyond receipts", color: C.refund, kind: "stack", hatch: true, v: tm.map(function (m) { return B(Math.min(0, mts[m][2])); }) }],
+      pad: 0, zero: 0, marks: marks(tm[0], tm[L]), fmt: bn, xTick: monthTick,
+      tip: function (i) { var r = mts[tm[i]], rows = [[C.duty, "Received", money(r[0])], [C.refund, "Refunded", money(r[1])], ["transparent", "Net (received minus refunded)", money(r[2])]]; if (r[2] < 0) rows.push(["transparent", "Refunds were larger than receipts", ""]); return rows; },
+      aria: "Customs duties received by the Treasury each month and the refunds paid; in some months refunds were larger than receipts" });
+    var rf = 0, gross = 0, first = null; tm.forEach(function (m) { if (m >= "2026-03") { rf += mts[m][1]; gross += mts[m][0]; if (!first) first = m; } });
+    var pk = tm[0]; tm.forEach(function (m) { if (mts[m][1] > mts[pk][1]) pk = m; });
+    var negs = tm.filter(function (m) { return mts[m][2] < 0; }), l = mts[tm[L]];
+    txt("mts-read", "From " + mon(first) + " to " + mon(tm[L]) + " the Treasury received " + money(gross) + " in customs duties and paid back " + money(rf) + " in refunds, a net " + money(gross - rf) + ". The largest month for refunds was " + mon(pk) + ", at " + money(mts[pk][1]) + ". In " + mon(tm[L]) + " it received " + money(l[0]) + " and refunded " + money(l[1]) + (l[2] >= 0 ? ", keeping " + money(l[2]) + "." : ": refunds were larger than receipts by " + money(-l[2]) + "."));
+    txt("mts-neg", negs.length ? "In " + (negs.length === 1 ? "one month" : negs.length + " months") + " refunds were larger than receipts, so the net was below zero: " + list(negs.map(function (m) { return money(mts[m][2]) + " in " + mon(m); })) + ". The chart draws that part below the zero line." : "");
+    var T = D.trade, M = T.months, it = T.imp.tot, b0 = idxOf(M, BASE + "-01"), b1 = idxOf(M, BASE + "-12"), c24 = sum(it.dut, b0, b1) / 12, g24 = 0, n24 = 0, cm = M[M.length - 1];
+    tm.forEach(function (m) { if (m.slice(0, 4) === BASE) { g24 += mts[m][0]; n24++; } });
+    txt("mts-gap", "The two counts on this page are not the same thing. In " + BASE + " the Treasury received " + money(g24 / n24) + " a month in customs duties and the Census Bureau calculated " + money(c24) + " a month" + (mts[cm] ? "; in " + mon(cm) + " the figures were " + money(mts[cm][0]) + " and " + money(it.dut[M.length - 1]) : "") + ".");
+    var d = D.treasury.dts; txt("dts-read", "Most recent daily figure: " + money(d.mtd) + " deposited so far in " + mon(d.date.slice(0, 7)) + ", through " + MM.day(d.date) + ". This daily line (“" + d.line.replace(/^DHS - /, "") + "”) also counts some taxes and fees collected at the border, and most of each month’s payments arrive on one day near the 22nd.");
+    var out = []; for (var i = L; i > L - 14 && i >= 0; i--) out.push([mon(tm[i]), money(mts[tm[i]][0]), money(mts[tm[i]][1]), money(mts[tm[i]][2])]);
+    fill("mts-tbl", out);
+  }
+
+  /* ================= imports and exports ================= */
+  function overlay(box, M, a, color, what) {
+    var L = M.length - 1, Y = +M[L].slice(0, 4), yrs = [BASE, String(Y - 1), String(Y)].filter(function (y, i, arr) { return arr.indexOf(y) === i; }), cols = [C.base, C.y25, color];
+    if (yrs.length === 2) cols = [C.base, color];
+    var x = MONTHS.map(function (m, i) { return "0000-" + ("0" + (i + 1)).slice(-2); });
+    plot(box, { x: x, series: yrs.map(function (y, j) { return { name: y, color: cols[j], thin: j < yrs.length - 1, v: MONTHS.map(function (_, k) { var i = idxOf(M, y + "-" + ("0" + (k + 1)).slice(-2)); return i < 0 ? null : +(a[i] / 1000).toFixed(1); }) }; }),
+      mR: 96, hasKey: true, fmt: bn, xTick: function (m) { return MONTHS[+m.slice(5) - 1].slice(0, 3); }, tipTitle: function (m) { return MONTHS[+m.slice(5) - 1]; }, aria: what + " by calendar month, " + yrs.join(", ") });
+    return yrs;
+  }
+  function keyYears(id, yrs, color) { var cols = yrs.length === 2 ? [C.base, color] : [C.base, C.y25, color]; MM.key($(id), yrs.map(function (y, j) { return [cols[j], y, true]; })); }
+
+  function imports(D) {
+    var T = D.trade, M = T.months, L = M.length - 1, g = T.imp.tot.gen, k = +M[L].slice(5), Y = M[L].slice(0, 4), P = String(+Y - 1);
+    var yrs = overlay($("imp-chart"), M, g, C.now, "Goods imports"); keyYears("imp-key", yrs, C.now); txt("imp-h", "Goods imports by month: " + list(yrs));
+    var cur = ytd(M, g, Y, k), was = ytd(M, g, BASE, k), prev = ytd(M, g, P, k), q25 = ytd(M, g, "2025", 3), q24 = ytd(M, g, "2024", 3), rush = 100 * (q25 / q24 - 1);
+    var per = k === 1 ? "January" : "January to " + MONTHS[k - 1];
+    txt("imp-read", "In " + per + " " + Y + " the United States imported " + money(cur) + " of goods, " + spc(100 * (cur / was - 1), 1) + " against " + sm(k) + BASE + (P !== BASE ? " and " + spc(100 * (cur / prev - 1), 1) + " against " + P : "") + "." +
+      (rush > 8 ? " Imports in January to March 2025, the three months before the tariffs of April 2025 began, were " + pc(rush, 0) + " above the same months of 2024." : ""));
+    var mx = mix(T);
+    txt("imp-mix", mx.big ? "One group accounts for most of the change. " + mx.n + " went from " + money(mx.b) + " to " + money(mx.c) + " (" + spc(mx.ch, 1) + "), and from " + pc(mx.sb, 1) + " of all imports to " + pc(mx.sc, 1) + "." + (mx.subs.length ? " Within it, " + list(mx.subs.map(function (q) { return q.n.toLowerCase() + " went from " + money(q.b) + " to " + money(q.c); })) + "." : "") + " All other goods together went from " + money(mx.was - mx.b) + " to " + money(mx.cur - mx.c) + " (" + spc(mx.rest, 1) + ")." : "");
+    function row(x) { var c = ytd(M, x.gen, Y, k), b = ytd(M, x.gen, BASE, k); return { n: x.n, c: c, b: b, sc: 100 * c / cur, sb: 100 * b / was, v: r1(100 * c / cur) - r1(100 * b / was), ch: 100 * (c / b - 1) }; }      // v: the difference of the two shares as shown
+    var cs = T.imp.cty.filter(function (c) { return c.c !== "other"; }).map(row).sort(function (a, b) { return b.b + b.c - a.b - a.c; }).slice(0, 15).sort(function (a, b) { return b.v - a.v; });
+    cs.forEach(function (c) { c.sub = pc(c.sb, 1) + " → " + pc(c.sc, 1); c.tip = function () { return MM.tipBox(c.n, "Share of U.S. goods imports, " + per + " " + Y + ": " + pc(c.sc, 1), Sm(k) + BASE + ": " + pc(c.sb, 1), "Imports: " + money(c.c) + " against " + money(c.b) + " (" + spc(c.ch, 0) + ")"); }; });
+    divRows($("imp-cty"), cs, { color: C.now, fmt: pts });
+    txt("imp-cty-cap", "Each country’s share of all U.S. goods imports in " + per + " " + Y + ", minus its share in " + sm(k) + BASE + ", in percentage points. The " + cs.length + " largest sources. Bars to the right gained share; hatched bars to the left lost share.");
+    var up = cs[0], dn = cs[cs.length - 1];
+    txt("imp-cty-read", dn.n + " lost the most share: from " + pc(dn.sb, 1) + " of U.S. imports to " + pc(dn.sc, 1) + ". " + up.n + " gained the most: from " + pc(up.sb, 1) + " to " + pc(up.sc, 1) + ". Goods can be made in one country and shipped through another, and the import record shows only the country of origin declared at the border.");
+    var allc = T.imp.cty.map(row).concat([row(T.imp.eu)]);
+    fill("imp-cty-tbl", allc.slice(0, -1).sort(function (a, b) { return b.c - a.c; }).concat([{ n: "All countries", c: cur, b: was, sc: 100, sb: 100, ch: 100 * (cur / was - 1) }, allc[allc.length - 1]]).map(function (c) { return [c.n, money(c.c), money(c.b), spc(c.ch, 1), pc(c.sc, 1), pc(c.sb, 1)]; }));
+    var gs = T.imp.grp.map(row).sort(function (a, b) { return b.ch - a.ch; });
+    gs.forEach(function (c) { c.v = c.ch; c.sub = money(c.c, true); c.tip = function () { return MM.tipBox(c.n, per + " " + Y + ": " + money(c.c), Sm(k) + BASE + ": " + money(c.b), "Change: " + spc(c.ch, 1)); }; });
+    divRows($("imp-grp"), gs, { color: C.now, fmt: function (v) { return spc(v, 0); } });
+    txt("imp-grp-cap", "Imports by product group in " + per + " " + Y + ", percent change in dollar value against " + sm(k) + BASE + ". Not adjusted for prices.");
+    fill("imp-grp-tbl", gs.concat([{ n: "All goods", c: cur, b: was, ch: 100 * (cur / was - 1) }]).map(function (c) { return [c.n, money(c.c), money(c.b), spc(c.ch, 1)]; }));
+  }
+
+  function exportsSec(D) {
+    var T = D.trade, M = T.months, L = M.length - 1, e = T.exp.tot, k = +M[L].slice(5), Y = M[L].slice(0, 4), P = String(+Y - 1);
+    var yrs = overlay($("exp-chart"), M, e, C.exp, "Goods exports"); keyYears("exp-key", yrs, C.exp); txt("exp-h", "Goods exports by month: " + list(yrs));
+    var cur = ytd(M, e, Y, k), was = ytd(M, e, BASE, k), prev = ytd(M, e, P, k), per = k === 1 ? "January" : "January to " + MONTHS[k - 1];
+    txt("exp-read", "In " + per + " " + Y + " the United States exported " + money(cur) + " of goods, " + spc(100 * (cur / was - 1), 1) + " against " + sm(k) + BASE + (P !== BASE ? " and " + spc(100 * (cur / prev - 1), 1) + " against " + P : "") + ". Not adjusted for prices.");
+    function row(x) { var c = ytd(M, x.v, Y, k), b = ytd(M, x.v, BASE, k); return { n: x.n, c: c, b: b, v: 100 * (c / b - 1), d: c - b }; }
+    var cs = T.exp.cty.filter(function (c) { return c.c !== "other"; }).map(row).sort(function (a, b) { return b.b + b.c - a.b - a.c; }).slice(0, 15).sort(function (a, b) { return b.v - a.v; });
+    cs.forEach(function (c) { c.sub = money(c.c, true); c.tip = function () { return MM.tipBox(c.n, per + " " + Y + ": " + money(c.c), Sm(k) + BASE + ": " + money(c.b), "Change: " + spc(c.v, 1) + " (" + smoney(c.d) + ")"); }; });
+    divRows($("exp-cty"), cs, { color: C.exp, fmt: function (v) { return spc(v, 0); } });
+    txt("exp-cty-cap", "Exports to the " + cs.length + " largest buyers of U.S. goods in " + per + " " + Y + ", percent change in dollar value against " + sm(k) + BASE + ".");
+    var eg = T.exp.grp.map(row).sort(function (a, b) { return b.d - a.d; }).slice(0, 2);
+    txt("exp-cty-read", "By kind of product, the two largest rises were in " + list(eg.map(function (q) { return q.n.toLowerCase() + " (" + money(q.c) + " against " + money(q.b) + ")"; })) + ". Together they are " + pc(100 * (eg[0].d + eg[1].d) / (cur - was), 0) + " of the rise in all exports. The files used here do not show which countries bought which goods, except for China below.");
+    var allc = T.exp.cty.map(row).concat([row(T.exp.eu)]);
+    fill("exp-cty-tbl", allc.slice(0, -1).sort(function (a, b) { return b.c - a.c; }).concat([{ n: "All countries", c: cur, b: was, v: 100 * (cur / was - 1) }, allc[allc.length - 1]]).map(function (c) { return [c.n, money(c.c), money(c.b), spc(c.v, 1)]; }));
+    // exports to China, by single good
+    var X = T.exp.china, XM = X.months, xl = XM.length - 1, xk = +XM[xl].slice(5), xY = XM[xl].slice(0, 4), xper = (xk === 1 ? "January" : "January to " + MONTHS[xk - 1]);
+    var goods = T.exp.goods.map(function (gd) { var c = ytd(XM, gd.china, xY, xk), b = ytd(XM, gd.china, BASE, xk), p = ytd(XM, gd.china, String(+xY - 1), xk); return { n: gd.n, c: c, b: b, p: p, d: c - b }; }).filter(function (gd) { return gd.b >= 200 || gd.c >= 200; }).sort(function (a, b) { return b.b - a.b; });
+    var el = $("exp-china"); el.textContent = ""; var max = 0; goods.forEach(function (gd) { max = Math.max(max, gd.b, gd.c, gd.p || 0); });
+    goods.forEach(function (gd) {
+      var cell = h("div", { cls: "tf-pair", tabindex: 0 }, h("span", { cls: "nm", text: gd.n }), h("span", { cls: "tf-pairbars" }));
+      tipRow(cell, function () { return MM.tipBox(gd.n + ", U.S. exports to China", xper + " " + xY + ": " + money(gd.c), String(+xY - 1) !== BASE ? xper + " " + (+xY - 1) + ": " + money(gd.p) : null, xper + " " + BASE + ": " + money(gd.b), gd.b ? "Change against " + BASE + ": " + spc(100 * (gd.c / gd.b - 1), 0) + " (" + smoney(gd.d) + ")" : null); });
+      [[BASE, gd.b, C.base], [String(+xY - 1), gd.p, C.y25], [xY, gd.c, C.exp]].forEach(function (p, j, arr) { if (j === 1 && arr[0][0] === p[0]) return; cell.lastChild.appendChild(h("span", { cls: "tf-pb" }, h("small", { text: p[0] }), h("span", { cls: "tf-track" }, h("i", { style: "width:" + (100 * p[1] / max).toFixed(2) + "%;background:" + p[2] })), h("b", { text: money(p[1], true) }))); });
+      el.appendChild(cell);
+    });
+    var ct = row({ n: "China", v: T.exp.cty.filter(function (c) { return c.n === "China"; })[0].v }), soy = goods.filter(function (gd) { return gd.n === "Soybeans"; })[0];
+    txt("exp-china-cap", "Exports to China of goods followed here, " + xper + " of each year, in dollars. Goods with under $200 million in both years are left out.");
+    txt("exp-china-read", "All U.S. goods exports to China came to " + money(ct.c) + " in " + xper + " " + xY + ", against " + money(ct.b) + " in " + sm(xk) + BASE + " (" + spc(ct.v, 0) + ")." + (soy ? " Soybeans: " + money(soy.c) + " against " + money(soy.b) + ". Most soybeans ship from October to February, so the early months of the year carry most of the weight." : ""));
+    fill("exp-china-tbl", goods.map(function (gd) { return [gd.n, money(gd.c), money(gd.p), money(gd.b), gd.b ? spc(100 * (gd.c / gd.b - 1), 0) : "n/a"]; }));
+  }
+
+  /* ================= the goods gap ================= */
+  function gap(D) {
+    var b = D.bop, M = b.months, L = M.length - 1, v = b.bal.map(function (x) { return +(-x / 1000).toFixed(1); });
+    plot($("gap-chart"), { x: M, series: [{ name: "Goods gap", color: C.gap, kind: "bar", v: v }], pad: 0, zero: 0, marks: marks(M[0], M[L]), fmt: bn, xTick: yearTick(M.length > 100 ? 2 : 1),
+      tipExtra: function (i) { return [[C.now, "Imports", money(b.imp[i])], [C.exp, "Exports", money(b.exp[i])]]; }, aria: "The U.S. goods trade gap each month, billions of dollars, seasonally adjusted" });
+    markKey("gap-marks", M[0], M[L]);
+    var a24 = 0, n24 = 0, pk = 0; M.forEach(function (m, i) { if (m.slice(0, 4) === BASE) { a24 += v[i]; n24++; } if (v[i] > v[pk]) pk = i; });
+    var l3 = (v[L] + v[L - 1] + v[L - 2]) / 3;
+    txt("gap-read", "In " + mon(M[L]) + " the United States bought " + money(b.imp[L]) + " of goods from abroad and sold " + money(b.exp[L]) + ", a gap of " + money(-b.bal[L]) + ". The average of the last three months was $" + MM.num(l3, 1) + " billion; the " + BASE + " monthly average was $" + MM.num(a24 / n24, 1) + " billion. The widest month on record here was " + mon(M[pk]) + ", at $" + MM.num(v[pk], 1) + " billion.");
+    var out = []; for (var i = L; i > L - 14 && i >= 0; i--) out.push([mon(M[i]), money(b.exp[i]), money(b.imp[i]), money(-b.bal[i])]);
+    fill("gap-tbl", out);
+  }
+
+  /* ================= prices ================= */
+  function rebase(a, i0) { return a.map(function (v) { return v == null || a[i0] == null ? null : +(100 * v / a[i0]).toFixed(2); }); }
+  function lastIdx(a) { for (var i = a.length - 1; i >= 0; i--) if (a[i] != null) return i; return -1; }
+  function prices(D) {
+    var B = D.bls, M = B.months, S = B.series, i0 = idxOf(M, "2024-12"), idx = function (v, d) { return MM.num(v, d == null ? 1 : d); };
+    var imp = [["imp_all", "All imports", C.now], ["imp_exfuel", "Without fuels", C.duty], ["imp_china", "From China", C.refund]].map(function (p) { return { name: p[1], color: p[2], v: rebase(S[p[0]], i0) }; });
+    plot($("ip-chart"), { x: M, series: imp, mR: 150, pad: 100, zero: 100, marks: marks(M[0], M[M.length - 1]), fmt: idx, xTick: monthTick, aria: "Import price indexes, December 2024 = 100" });
+    var li = lastIdx(S.imp_exfuel), lc = lastIdx(S.imp_china);
+    var holes = M.filter(function (m, i) { return S.imp_all[i] == null && i > 0 && i < lastIdx(S.imp_all); });
+    txt("ip-read", "These are the prices importers are billed, before any tariff is added, so the tariff itself is not in them. From December 2024 to " + mon(M[li]) + ", import prices without fuels changed by " + spc(imp[1].v[li] - 100, 1) + ". Prices of goods from China changed by " + spc(imp[2].v[lc] - 100, 1) + " to " + mon(M[lc]) + ". The dollar’s value against other currencies also moves these prices." + (holes.length ? " The lines break at " + list(holes.map(mon)) + ": no import price index was published for " + (holes.length === 1 ? "that month." : "those months.") : ""));
+    var cats = [["cpi_all", "All consumer prices"], ["cpi_goods", "Goods without food and energy"], ["cpi_furniture", "Furniture and bedding"], ["cpi_appliances", "Appliances"], ["cpi_apparel", "Clothing"], ["cpi_toys", "Toys"], ["cpi_newcars", "New cars and trucks"]];
+    var lcpi = lastIdx(S.cpi_all), items = cats.map(function (c) { var a = S[c[0]], l = lastIdx(a); return { n: c[1], v: 100 * (a[l] / a[i0] - 1), l: l, k: c[0], a: a }; });
+    var all = items[0], sorted = items.slice(1).sort(function (a, b) { return b.v - a.v; });
+    var lst = [all].concat(sorted); lst.forEach(function (c) { c.sub = c.l !== lcpi ? "to " + monS(M[c.l]) : ""; c.tip = function () { return MM.tipBox(c.n, "December 2024 to " + mon(M[c.l]) + ": " + spc(c.v, 1), "Index: " + MM.num(c.a[i0], 1) + " to " + MM.num(c.a[c.l], 1)); }; });
+    divRows($("cpi-rows"), lst, { color: C.now, fmt: function (v) { return spc(v, 1); } });
+    $("cpi-rows").firstChild.classList.add("tf-lead");
+    txt("cpi-cap", "Change in consumer prices from December 2024 to " + mon(M[lcpi]) + ", seasonally adjusted. The first row is the price of everything households buy; the rest are goods that are largely imported.");
+    plot($("cpi-chart"), { x: M, series: [{ name: "All prices", color: C.base, v: rebase(S.cpi_all, i0) }, { name: "Goods", color: C.now, v: rebase(S.cpi_goods, i0) }], mR: 130, pad: 100, zero: 100, marks: marks(M[0], M[M.length - 1]), fmt: idx, xTick: monthTick, aria: "Consumer price indexes, December 2024 = 100" });
+    var gd = items[1], G = S.cpi_goods, g12 = gd.l >= 24 && G[gd.l - 12] != null && G[gd.l - 24] != null ? [100 * (G[gd.l] / G[gd.l - 12] - 1), 100 * (G[gd.l - 12] / G[gd.l - 24] - 1)] : null;
+    txt("cpi-read", "From December 2024 to " + mon(M[gd.l]) + ", prices of goods other than food and energy changed by " + spc(gd.v, 1) + ", and all consumer prices by " + spc(all.v, 1) + "." + (g12 ? " Year against year: goods prices changed by " + spc(g12[0], 1) + " in the 12 months to " + mon(M[gd.l]) + " and by " + spc(g12[1], 1) + " in the 12 months before that." : "") + (S.cpi_all[idxOf(M, "2025-10")] == null ? " The line breaks at October 2025: no consumer price index was published for that month." : ""));
+    markKey("price-marks", M[0], M[M.length - 1]);
+    var out = [], order = ["imp_all", "imp_exfuel", "imp_china", "cpi_all", "cpi_goods", "cpi_furniture", "cpi_appliances", "cpi_apparel", "cpi_toys", "cpi_newcars"];
+    for (var i = M.length - 1; i >= Math.max(0, M.length - 14); i--) out.push([monS(M[i])].concat(order.map(function (kk) { return S[kk][i] == null ? "n/a" : MM.num(S[kk][i], 1); })));
+    fill("price-tbl", out);
+  }
+
+  /* ================= factories ================= */
+  function factories(D) {
+    var B = D.bls, M = B.months, J = B.series.mfg_jobs, lj = lastIdx(J), i0 = idxOf(M, "2024-12");
+    plot($("job-chart"), { x: M, series: [{ name: "Jobs", color: C.now, v: J.map(function (v) { return v == null ? null : +(v / 1000).toFixed(3); }) }], noEnd: true, marks: marks(M[0], M[M.length - 1]), fmt: function (v, d) { return MM.num(v, d == null ? 2 : d) + "M"; }, xTick: monthTick, aria: "Manufacturing jobs, millions" });
+    txt("job-read", "Factories employed " + MM.num(J[lj] / 1000, 2) + " million people in " + mon(M[lj]) + ", " + (J[lj] >= J[i0] ? MM.num(J[lj] - J[i0], 0) + ",000 more" : MM.num(J[i0] - J[lj], 0) + ",000 fewer") + " than in December 2024 (" + MM.num(J[i0] / 1000, 2) + " million). Seasonally adjusted.");
+    var ip = D.bop.ip, IM = ip.months, lp = IM.length - 1, p0 = idxOf(IM, "2024-12");
+    plot($("ip2-chart"), { x: IM, series: [{ name: "Output", color: C.exp, v: ip.v }], noEnd: true, marks: marks(IM[0], IM[lp]), fmt: function (v, d) { return MM.num(v, d == null ? 1 : d); }, xTick: monthTick, aria: "Factory output index, 2017 = 100" });
+    txt("ip2-read", "Factory output stood at " + MM.num(ip.v[lp], 1) + " in " + mon(IM[lp]) + " on the Federal Reserve’s index (2017 = 100), " + spc(100 * (ip.v[lp] / ip.v[p0] - 1), 1) + " against December 2024. Seasonally adjusted.");
+  }
+
+  (function () {
+    var nav = $("tf-nav"), top = $("tf-top"); if (!nav) return; var strip = nav.querySelector(".tf-nav-in") || nav;
+    var links = [].slice.call(nav.querySelectorAll("a")), secs = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); }), cur = null, wait = 0, lastY = window.scrollY, upShown = false;
+    function upd() {
+      wait = 0; var y = nav.getBoundingClientRect().bottom + 70, now = null;
+      secs.forEach(function (sc, i) { if (sc && sc.offsetParent !== null && sc.getBoundingClientRect().top <= y) now = links[i]; });      // a hidden section has no place yet
+      // the Top button: on a wide screen whenever the reader is far down; on a phone only while scrolling back up,
+      // so it never sits over the text being read
+      if (top) { var sy = window.scrollY, far = sy > 1400; if (window.innerWidth > 680) upShown = far; else if (!far || sy > lastY + 6) upShown = false; else if (sy < lastY - 6) upShown = true; lastY = sy; top.classList.toggle("on", upShown); }
+      if (now === cur) return; if (cur) { cur.classList.remove("on"); cur.removeAttribute("aria-current"); }
+      cur = now; if (cur) { cur.classList.add("on"); cur.setAttribute("aria-current", "true"); show(); }
+    }
+    /* bring the marked pill into view inside the strip (the strip scrolls sideways on a phone) */
+    function show() { if (!cur || strip.scrollWidth <= strip.clientWidth) return; var a = strip.getBoundingClientRect(), b = cur.getBoundingClientRect(); strip.scrollLeft = Math.max(0, strip.scrollLeft + b.left - a.left - (a.width - b.width) / 2); }
+    window.addEventListener("scroll", function () { if (!wait) wait = requestAnimationFrame(upd); }, { passive: true }); window.addEventListener("resize", function () { upd(); show(); }); upd(); navUpd = function () { upd(); show(); };
+    // a link into a folded panel opens it
+    function openHash() { var el = location.hash && document.getElementById(location.hash.slice(1)); for (; el; el = el.parentElement) if (el.tagName === "DETAILS") el.open = true; }
+    window.addEventListener("hashchange", openHash); openHash();
+  })();
+
+  MM.load("../data/tariffs.json", [glance, rateSec, rateBy, treasury, imports, exportsSec, gap, prices, factories, function () { if (navUpd) navUpd(); }]);
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,1197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>What Changed in the Fed’s Statement | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/fed-statement.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="What Changed in the Fed’s Statement | Market Moods Research">
+<meta property="og:description" content="After each interest-rate meeting the Federal Reserve publishes a short statement. See exactly which words were added and which were dropped since the meeting before, with the rate decision and the vote, for every statement since 1994. Built from the Fed’s own published text. Not investment advice.">
+<meta name="description" content="After each interest-rate meeting the Federal Reserve publishes a short statement. See exactly which words were added and which were dropped since the meeting before, with the rate decision and the vote, for every statement since 1994. Built from the Fed’s own published text. Not investment advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+
+  /* section rail */
+  nav.rail { position: sticky; top: 0; z-index: 20; margin-top: 22px; background: rgba(10, 6, 16, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  nav.rail ol { list-style: none; margin: 0 auto; padding: 0 12px; max-width: 76rem; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.rail ol::-webkit-scrollbar { display: none; }
+  nav.rail a { display: block; padding: 13px 10px 12px; font-size: 13px; color: var(--ink-2); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav.rail a:hover { color: var(--ink); }
+  nav.rail a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.rail a:focus-visible { outline-offset: -3px; }
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .col { max-width: 43rem; }
+  .hero { padding-top: clamp(36px, 8vh, 84px); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .title { margin: 18px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(38px, 6.6vw, 66px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  .deck { margin: 20px 0 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; color: var(--ink-2); text-wrap: balance; max-width: 40ch; }
+  .by { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-3); }
+  .by b { font-weight: 600; color: var(--ink); }
+  .lede { margin-top: 30px; font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.7; color: var(--read); }
+  .lede p { margin: 0 0 1.05em; text-wrap: pretty; }
+  .thesis { margin: 1.3em 0; padding: .1em 0 .1em 22px; border-left: 2px solid var(--flat); font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 1.34em; line-height: 1.28; letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .jump .btn { height: 42px; padding: 0 18px; font-size: 14px; }
+
+  .card { border: 1px solid var(--line); border-radius: 18px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .note { padding: 18px 20px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+  .note h3, .note h2 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .note p { margin: 0 0 .7em; } .note p:last-child { margin-bottom: 0; }
+  .heroGrid { display: grid; grid-template-columns: minmax(0, 43rem) minmax(0, 1fr); gap: 40px; align-items: end; }
+  @media (max-width: 1000px) { .heroGrid { grid-template-columns: 1fr; gap: 26px; } }
+
+  /* provenance key */
+  .k { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 7px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 11px/1.5 var(--sans); letter-spacing: .04em; color: var(--ink); white-space: nowrap; vertical-align: 1px; }
+  .k::before { content: ""; width: 9px; height: 9px; flex: none; }
+  .k-doc::before { background: var(--ink); }
+  .k-edit::before { border: 1.5px solid var(--ink); transform: rotate(45deg) scale(.85); }
+  .k-hyp::before { border: 1.5px solid var(--ink); border-radius: 50%; }
+  .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
+  .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+  .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st-verified { background: var(--ink); color: var(--bg); }
+  .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
+  .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
+  .st-not_found { border: 1px dotted var(--ink-3); color: var(--ink-2); }
+
+  section.sec { padding-top: clamp(56px, 10vh, 96px); }
+  .sec > .wrap > h2, .h2 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .no { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 600 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .no::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .intro { margin: 16px 0 0; max-width: 43rem; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  h3 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; letter-spacing: -.01em; }
+  .glyph { width: 12px; height: 12px; flex: none; display: inline-block; vertical-align: -1px; }
+  .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+
+  /* atlas */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 24px; }
+  .field { position: relative; flex: 1 1 260px; max-width: 420px; }
+  input[type="search"], input[type="number"], input[type="text"], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+  select { padding-right: 28px; }
+  input::placeholder { color: var(--ink-3); }
+  .count { font-size: 13px; color: var(--ink-2); min-height: 1.5em; }
+  .nojs .needs-js { display: none !important; }
+  .atlasGrid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 22px; margin-top: 18px; align-items: start; }
+  .graph { padding: 10px; }
+  .graph svg { display: block; width: 100%; height: auto; }
+  .graph text { font-family: var(--sans); fill: var(--ink); }
+  .graph .dl { paint-order: stroke; stroke: #0d0813; stroke-width: 7px; stroke-linejoin: round; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; fill: var(--ink-3); }
+  .graph .node > rect { fill: var(--panel); stroke: var(--line-2); stroke-width: 1; }
+  .graph .node text { font-size: 13.5px; }
+  .graph .node .tid { font-size: 9.5px; fill: var(--ink-3); letter-spacing: .08em; }
+  .graph a.node { cursor: pointer; text-decoration: none; }
+  .graph a.node:hover > rect { stroke: var(--ink); }
+  .graph a.node:focus-visible { outline: none; }
+  .graph a.node:focus-visible > rect { stroke: var(--ink); stroke-width: 2.5; }
+  .graph a.node[aria-current="true"] > rect { stroke: var(--ink); stroke-width: 2; fill: #21162b; }
+  .graph .edge { fill: none; stroke: var(--ink-3); stroke-width: 1.3; }
+  .graph .edge.association { stroke-dasharray: 5 5; }
+  .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
+  .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
+  .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph a.node.miss { opacity: .22; }
+  .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
+  .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 6px 6px; padding: 12px 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); list-style: none; }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend svg { width: 44px; height: 12px; flex: none; }
+  .legend svg.glyph { width: 12px; }
+  .panel { padding: 20px 20px 18px; position: sticky; top: 62px; max-height: calc(100vh - 78px); overflow: auto; }
+  .panel .empty { color: var(--ink-2); font-size: 14.5px; }
+  .panel h3 { margin: 6px 0 0; font-size: 24px; line-height: 1.12; }
+  .thBody h4, .panel h4 { margin: 18px 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .thBody p { margin: 8px 0 0; color: var(--read); }
+  .sub { margin: 0; padding: 0; list-style: none; }
+  .sub > li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .sub > li:first-child { border-top: 0; padding-top: 2px; }
+  .sub b { display: block; font-weight: 600; font-size: 14px; }
+  .sub ul { margin: 3px 0 0; padding-left: 1.1em; color: var(--ink-2); font-size: 14px; }
+  .rel { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+  .rel li { padding: 5px 0; }
+  .rel .ty { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .ev { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .ev li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 74ch; }
+  .ev li:first-child { border-top: 0; }
+  .ev .src { display: block; margin-bottom: 3px; color: var(--ink); }
+  .ev .q { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+  .domains { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; align-items: start; }
+  .domain { padding: 16px 16px 8px; border-top: 3px solid var(--d); }
+  .domain h3 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 9px; }
+  .domain h3 small { font: 600 11px/1 var(--sans); letter-spacing: .14em; color: var(--ink-3); }
+  .domain > p { margin: 6px 0 10px; font-size: 13.5px; color: var(--ink-2); }
+  details.th { border-top: 1px solid var(--line); }
+  details.th > summary, details.x > summary { list-style: none; cursor: pointer; padding: 11px 26px 11px 0; position: relative; font-weight: 600; font-size: 15px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.th > summary::after, details.x > summary::after { content: "+"; position: absolute; right: 4px; top: 50%; translate: 0 -50%; font-weight: 400; font-size: 20px; color: var(--ink-3); }
+  details[open].th > summary::after, details[open].x > summary::after { content: "–"; }
+  details.th > summary small { font-weight: 500; font-size: 11px; letter-spacing: .08em; color: var(--ink-3); margin-right: 8px; }
+  details.th .thBody { padding: 0 0 14px; }
+  details.th.sel > summary { text-decoration: underline; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
+
+  /* propositions */
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+  .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
+  .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
+  .cross div { padding: 16px 18px; }
+  .cross h4 { margin: 0 0 6px; font: 500 18px/1.2 var(--serif); }
+  .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
+
+  /* figures */
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
+  figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
+  figure.fig.wide { grid-column: 1 / -1; }
+  .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
+  .fig figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .fig svg.dg { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .fig svg text { font-family: var(--sans); fill: var(--ink); }
+  .fig.forces svg.dg { max-width: 760px; margin-inline: auto; }
+  .seg { display: inline-flex; margin-top: 12px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px; gap: 2px; flex-wrap: wrap; }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+  .vnote { margin: 10px 0 0; font-size: 13.5px; color: var(--read); }
+  .steps { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+  .steps li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .steps li + li { margin-top: 22px; position: relative; }
+  .steps li + li::before { content: "↓"; position: absolute; top: -22px; left: 14px; color: var(--ink-3); line-height: 22px; }
+  .steps li em { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .steps + .back { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+  details.x { margin-top: 10px; border-top: 1px solid var(--line); }
+  details.x > summary { font-size: 13.5px; font-weight: 500; color: var(--ink-2); padding-block: 9px; }
+  details.x .xb { padding: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  details.x .xb ul { margin: 6px 0; padding-left: 1.2em; }
+  .only-narrow { display: none; }
+  @media (max-width: 640px) { .only-narrow { display: block; } .only-wide { display: none !important; } }
+
+  /* timeline */
+  .axis { display: flex; margin-top: 22px; gap: 3px; }
+  .axis button { appearance: none; min-width: 0; border: 1px solid var(--line-2); background: var(--panel); color: var(--ink); font: inherit; padding: 8px 8px 9px; text-align: left; cursor: pointer; border-radius: 8px; overflow: hidden; }
+  .axis button b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .axis button span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .axis button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
+  @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
+  .eras { margin-top: 20px; display: grid; gap: 14px; }
+  .era { padding: 18px 20px 8px; }
+  .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
+  .entry { border-top: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 4px 14px; }
+  .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
+  .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
+  .entry .ev { grid-column: 2; }
+  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
+  .cases details.x { margin-top: 0; }
+  .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
+  .h3b { margin: 44px 0 0; font-size: 24px; }
+
+  /* lab */
+  .labs { display: grid; gap: 18px; margin-top: 28px; }
+  .lab { padding: 20px; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 8px 30px; }
+  .lab > * { min-width: 0; }
+  .lab > header { grid-column: 1 / -1; }
+  .lab h3 { margin: 6px 0 0; font-size: 24px; }
+  .eq { margin: 10px 0 0; padding: 10px 14px; border-left: 2px solid var(--line-2); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--read); overflow-x: auto; white-space: nowrap; }
+  .ctl { display: grid; gap: 14px; align-content: start; margin-top: 10px; }
+  .ctl label { display: grid; gap: 5px; font-size: 13.5px; color: var(--ink-2); }
+  .ctl label > span b { color: var(--ink); font-weight: 600; }
+  .ctl .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.2em; gap: 10px; align-items: center; }
+  .ctl .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  input[type="range"] { width: 100%; accent-color: var(--ink); height: 28px; margin: 0; }
+  input[aria-invalid="true"] { border-color: var(--down); }
+  .err { min-height: 1.4em; font-size: 13px; color: var(--ink); }
+  .err:not(:empty)::before { content: "⚠ "; color: var(--down); }
+  .out { min-width: 0; margin-top: 10px; }
+  .out svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
+  .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
+  .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
+  .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 8px 10px 8px 0; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; font: 600 11px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 10px; }
+  td.n { white-space: nowrap; }
+  .res th[scope="row"] { font-weight: 500; }
+  .res { margin-top: 10px; }
+  .res caption { text-align: left; font-size: 12.5px; color: var(--ink-3); padding-bottom: 4px; }
+  .res i.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: 4px; }
+  .lab .x { grid-column: 1 / -1; }
+  .lab .acts { display: flex; gap: 8px; }
+  @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+
+  /* tensions */
+  .tens { display: grid; gap: 12px; margin-top: 28px; }
+  .ten { padding: 16px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8px 30px; }
+  .ten h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .ten h3 em { display: block; font: 600 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); font-style: normal; margin: 4px 0; }
+  .ten p { margin: 0; color: var(--read); }
+  .ten .x { grid-column: 1 / -1; }
+  @media (max-width: 700px) { .ten { grid-template-columns: 1fr; } }
+
+  /* essay */
+  .essayGrid { display: grid; grid-template-columns: 16rem minmax(0, 43rem); gap: 48px; margin-top: 30px; align-items: start; }
+  .toc { position: sticky; top: 66px; max-height: calc(100vh - 84px); overflow: auto; padding: 16px 16px 12px; font-size: 13.5px; }
+  .toc h3 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
+  .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
+  .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+  article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
+  article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
+  .es { padding-top: 44px; }
+  .es:first-of-type { padding-top: 18px; }
+  .es h3 { margin: 0 0 .5em; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.12; color: var(--ink); }
+  .es h3 .n { display: block; font: 600 12px/1 var(--sans); letter-spacing: .24em; color: var(--ink-3); margin-bottom: 10px; }
+  .es p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .take { margin: 0 0 1.2em; padding: 12px 16px; border-left: 2px solid var(--flat); font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink); background: rgba(244, 236, 247, .04); border-radius: 0 10px 10px 0; }
+  .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .es .meta, .es details.x { font-family: var(--sans); }
+  .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  .mx th[scope="row"], .mx thead th { white-space: normal; }
+  .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
+  .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
+
+  /* hypotheses */
+  .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; counter-reset: l; }
+  .layers div { padding: 14px 16px; counter-increment: l; }
+  .layers h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--sans); }
+  .layers h4::before { content: counter(l) "  "; color: var(--ink-3); }
+  .layers p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .hyps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .hyp { padding: 16px 18px; }
+  .hyp h4 { margin: 0 0 8px; display: flex; gap: 10px; align-items: center; font: 500 22px/1 var(--serif); }
+  .hyp p { margin: 0 0 8px; color: var(--read); }
+  .hyp p.ag { font-size: 13.5px; color: var(--ink-2); } .hyp p.ag b { color: var(--ink); font-weight: 600; }
+  .safe { margin: 12px 0 0; padding-left: 1.2em; color: var(--read); max-width: 60ch; } .safe li { padding: 3px 0; }
+
+  /* library */
+  .libGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 26px; }
+  .tw { margin-top: 14px; overflow-x: auto; padding: 4px 16px 10px; }
+  .tw table { min-width: 720px; }
+  .tw td { font-size: 13.5px; color: var(--ink-2); } .tw td:first-child { color: var(--ink); white-space: nowrap; }
+  .tw td .q { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 22px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); flex: 1 1 160px; max-width: 260px; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] nav.rail { background: rgba(247, 243, 238, .9); }
+  :root[data-theme="light"] .graph .dl { stroke: #fbf8f4; }
+  :root[data-theme="light"] .graph a.node[aria-current="true"] > rect { fill: #efe7f3; }
+  :root[data-theme="light"] .axis button[aria-pressed="true"] span { color: rgba(247, 243, 238, .8); }
+  :root[data-theme="light"] .take { background: rgba(27, 19, 32, .045); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  /* drawings carry dark-mode colours as attributes; light mode re-inks them here */
+  :root[data-theme="light"] svg [stroke="#f4ecf7"] { stroke: var(--ink); }
+  :root[data-theme="light"] svg [fill="#f4ecf7"] { fill: var(--ink); }
+  :root[data-theme="light"] svg [stroke^="rgba(244"] { stroke: rgba(27, 19, 32, .34); }
+  :root[data-theme="light"] svg [fill^="rgba(244"] { fill: rgba(27, 19, 32, .76); }
+  :root[data-theme="light"] svg [fill="#130c19"] { fill: #ffffff; }
+  :root[data-theme="light"] svg [fill="#21162b"] { fill: #efe7f3; }
+  :root[data-theme="light"] svg [fill="#0a0610"] { fill: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#0a0610"] { stroke: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#338ced"] { stroke: var(--s1); } :root[data-theme="light"] svg [fill="#338ced"] { fill: var(--s1); }
+  :root[data-theme="light"] svg [stroke="#d28e05"] { stroke: var(--s2); } :root[data-theme="light"] svg [fill="#d28e05"] { fill: var(--s2); }
+  :root[data-theme="light"] svg [stroke="#e24d8b"] { stroke: var(--s3); } :root[data-theme="light"] svg [fill="#e24d8b"] { fill: var(--s3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  @media (forced-colors: active) { .btn[aria-pressed="true"], .seg button[aria-pressed="true"], .axis button[aria-pressed="true"] { outline: 2px solid; } }
+  @media print { .glow, .bar, nav.rail, .tools, .toolbar, .seg, .ctl, .axis, .filters, .jump, .end .go { display: none !important; } body { background: #fff; color: #000; } .panel, .toc { position: static; max-height: none; } }
+
+  /* smart-money page: layout and charts. Tokens come from buffett/styles.css. */
+  :root { --c-hedge: #e24d8b; --c-small: #338ced; --c-funds: #00a888; --c-foreign: #9887ef; --c-pens: #d28e05; --c-rest: #6f6678; --c-bar: #338ced; --track: rgba(244, 236, 247, .08); --tip-bg: #1d1326; }
+  :root[data-theme="light"] { --c-hedge: #c2306f; --c-small: #1f6fd0; --c-funds: #007f69; --c-foreign: #6a54d6; --c-pens: #a36a00; --c-rest: #8d8593; --c-bar: #1f6fd0; --track: rgba(27, 19, 32, .07); --tip-bg: #ffffff; }
+  .sm-hero { padding-top: clamp(30px, 6vh, 64px); }
+  .sm-hero h1 { margin: 16px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(36px, 6vw, 62px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .sm-hero .deck { max-width: 46ch; }
+  .sm-stamp { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .sm-stamp li { font-size: 12.5px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .sm-stamp b { color: var(--ink); font-weight: 600; }
+  .sm-glance { margin-top: 30px; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .sm-glance { grid-template-columns: 1fr; } }
+  .sm-tile { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .sm-tile .sm-lab { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-tile .sm-num { margin-top: 10px; font: 600 44px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .sm-tile.lead .sm-num { font-size: clamp(60px, 9vw, 84px); }
+  .sm-tile .sm-num small { font-size: .42em; font-weight: 500; color: var(--ink-2); letter-spacing: 0; margin-left: 6px; }
+  .sm-tile .say { margin: 12px 0 0; font-size: 16px; line-height: 1.45; color: var(--read); text-wrap: pretty; }
+  .sm-tile .delta { margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .sm-tile .go { margin-top: auto; padding-top: 16px; font-size: 13.5px; font-weight: 600; }
+  .sm-sec { margin-top: clamp(54px, 9vh, 92px); scroll-margin-top: 20px; }
+  .sm-sec .q { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-sec h2 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sm-sec .lede { margin-top: 14px; max-width: 44rem; font-family: var(--text); font-size: 17.5px; line-height: 1.65; color: var(--read); }
+  .sm-panel { margin-top: 24px; padding: 22px; }
+  @media (max-width: 560px) { .sm-panel { padding: 16px 14px; } }
+  .sm-panel h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .sm-panel .cap { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+  .sm-two { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .sm-two { grid-template-columns: 1fr; } }
+  .sm-stack { display: grid; gap: 0; }
+  .sm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .sm-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .sm-key i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .sm-key i.ln { height: 3px; width: 16px; border-radius: 2px; }
+
+  /* skyline: one column per fund, one cell per top-ten spot */
+  .sm-sky { margin-top: 18px; display: grid; grid-template-columns: repeat(var(--n, 80), minmax(0, 1fr)); gap: 14px 2px; align-items: end; }
+  @media (max-width: 700px) { .sm-sky { grid-template-columns: repeat(var(--n2, 40), minmax(0, 1fr)); } }
+  .sm-sky button { all: unset; box-sizing: border-box; display: grid; gap: 2px; cursor: pointer; border-radius: 3px; }
+  .sm-sky button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-sky span { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--track); transition: background-color .5s ease; }
+  .sm-sky span.on { background: var(--c-bar); }
+  .sm-sky button:hover span, .sm-sky button.hot span { filter: brightness(1.35); }
+  .sm-sky button:hover span:not(.on), .sm-sky button.hot span:not(.on) { background: var(--line-2); filter: none; }
+
+  /* trend columns */
+  .sm-trend { margin-top: 18px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); position: relative; }
+  .sm-trend button { all: unset; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .sm-trend i { display: block; width: min(44px, 62%); border-radius: 4px 4px 0 0; background: var(--c-rest); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-trend button.now i { background: var(--c-bar); }
+  .sm-trend button:hover i, .sm-trend button:focus-visible i { filter: brightness(1.3); }
+  .sm-trend b { font: 600 12.5px/1 var(--sans); color: var(--ink); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .sm-trendx { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+  @keyframes smGrow { from { transform: scaleY(0); } }
+  @keyframes smGrowX { from { transform: scaleX(0); } }
+
+  /* ranked rows (board + moves) */
+  .sm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .sm-rows > li { border-top: 1px solid var(--line); }
+  .sm-rows > li:first-child { border-top: 0; }
+  .sm-row { all: unset; box-sizing: border-box; width: 100%; display: grid; align-items: center; gap: 12px; padding: 9px 6px; cursor: pointer; border-radius: 8px; }
+  .sm-row:hover { background: var(--track); }
+  .sm-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .sm-row .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .sm-row .nm { min-width: 0; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
+  .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+  .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
+  .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
+  .sm-board .sm-row { grid-template-columns: 22px minmax(0, 15rem) minmax(0, 1fr) 14px; }
+  @media (max-width: 640px) { .sm-board .sm-row { grid-template-columns: 20px minmax(0, 1fr) 14px; row-gap: 5px; } .sm-board .sm-row .sm-bar { grid-column: 2 / 3; grid-row: 2; } .sm-board .sm-row .chev { grid-row: 1; grid-column: 3; } }
+  .sm-more { padding: 2px 6px 14px 40px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .sm-more p { margin: 0 0 6px; } .sm-more b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .sm-more { padding-left: 32px; } }
+  .sm-all { margin-top: 14px; }
+
+  /* moves: sellers grow left, buyers grow right, from a shared centre line */
+  .sm-moves .sm-row { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; }
+  .sm-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .sm-div > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .sm-div .l { justify-content: flex-end; border-right: 1px solid var(--line-2); }
+  .sm-div i { display: block; height: 14px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-div .l i { background: var(--down); border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .sm-div .r i { background: var(--up); border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .sm-div b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sm-divhead { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; gap: 12px; padding: 0 6px; margin-top: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-divhead div { display: grid; grid-template-columns: 1fr 1fr; } .sm-divhead div span:first-child { text-align: right; padding-right: 8px; } .sm-divhead div span:last-child { padding-left: 8px; }
+  .sm-divhead + .sm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .sm-moves .sm-row, .sm-divhead { grid-template-columns: minmax(0, 1fr) 14px; row-gap: 5px; } .sm-moves .sm-row .sm-div { grid-column: 1 / 2; grid-row: 2; } .sm-moves .sm-row .chev { grid-row: 1; grid-column: 2; } .sm-divhead > span:first-child { display: none; } }
+
+  /* who owns the market: one whole, split */
+  .sm-own { margin-top: 20px; display: flex; gap: 2px; height: 28px; }
+  .sm-own button { all: unset; box-sizing: border-box; height: 100%; border-radius: 4px; min-width: 3px; cursor: pointer; display: flex; align-items: center; padding-left: 8px; font: 600 12.5px/1 var(--sans); color: #fff; overflow: visible; white-space: nowrap; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-own button.dk { color: #14101a; }
+  .sm-own button:hover, .sm-own button:focus-visible { filter: brightness(1.15); outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-ownkey { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px 22px; font-size: 14px; color: var(--ink-2); }
+  .sm-ownkey li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .sm-ownkey i { width: 11px; height: 11px; border-radius: 3px; }
+  .sm-ownkey b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .sm-ownkey span.v { font-variant-numeric: tabular-nums; }
+  .sm-ls { margin-top: 16px; display: grid; gap: 10px; }
+  .sm-ls div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .sm-ls .sm-bar { display: flex; align-items: center; gap: 8px; } .sm-ls i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-hedge); min-width: 2px; }
+  .sm-ls .sh i { background: var(--c-rest); } .sm-ls b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; }
+  @media (max-width: 560px) { .sm-ls div { grid-template-columns: 1fr; gap: 4px; } }
+
+  /* futures lines */
+  .sm-chart { margin-top: 14px; position: relative; }
+  .sm-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .sm-chart .grid { stroke: var(--line); stroke-width: 1; } .sm-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .sm-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .sm-chart text.end { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+  .sm-chart path.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .sm-chart .dot { stroke: var(--bg); stroke-width: 2; }
+  .sm-chart .cross { stroke: var(--line-2); stroke-width: 1; }
+  .sm-tip { position: fixed; z-index: 50; pointer-events: none; max-width: 280px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--tip-bg); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); opacity: 0; transition: opacity .12s ease; }
+  .sm-tip.on { opacity: 1; } .sm-tip b { color: var(--ink); font-weight: 600; } .sm-tip .r { display: flex; align-items: center; gap: 7px; } .sm-tip .r i { width: 14px; height: 3px; border-radius: 2px; flex: none; } .sm-tip .r b { margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
+  .sm-tip .t { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+
+  details.sm-d { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.sm-d summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .sm-tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+  .sm-tbl th { text-align: left; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line-2); }
+  .sm-tbl td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+  .sm-tbl td.n, .sm-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-tbl td:first-child { color: var(--ink); font-weight: 600; }
+  .sm-scroll { overflow-x: auto; }
+  .sm-notes { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .sm-notes .note ul { margin: 0; padding-left: 18px; } .sm-notes .note li { margin: 0 0 .55em; }
+  .sm-load { margin-top: 30px; padding: 22px; font-size: 15px; color: var(--ink-2); }
+  .sm-load .scan { height: 3px; margin-top: 14px; border-radius: 3px; background: var(--track); overflow: hidden; } .sm-load .scan i { display: block; width: 35%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); animation: smScan 1.1s ease-in-out infinite alternate; }
+  @keyframes smScan { from { transform: translateX(-20%); } to { transform: translateX(205%); } }
+  @media (prefers-reduced-motion: reduce) { .sm-trend i, .sm-row .sm-bar i, .sm-div i, .sm-own button, .sm-load .scan i { animation: none; } }
+
+  /* fed-statement page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css. */
+  :root { --fs-add-bg: rgba(95, 227, 158, .16); --fs-add-ln: #5fe39e; --fs-del-bg: rgba(255, 107, 122, .14); --fs-del-ln: #ff8b97; --fs-del-ink: rgba(244, 236, 247, .66); }
+  :root[data-theme="light"] { --fs-add-bg: rgba(12, 122, 69, .13); --fs-add-ln: #0c7a45; --fs-del-bg: rgba(194, 35, 56, .09); --fs-del-ln: #c22338; --fs-del-ink: rgba(27, 19, 32, .7); }
+  .sm-hero .deck { max-width: 48ch; }
+  .fs-intro { margin-top: 18px; max-width: 44rem; font-family: var(--text); font-size: 17px; line-height: 1.65; color: var(--read); }
+
+  /* which statement */
+  .fs-bar { margin-top: 26px; padding: 16px 18px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.1fr) auto; gap: 14px 18px; align-items: end; }
+  .fs-bar label { display: grid; gap: 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); min-width: 0; }
+  .fs-bar select { letter-spacing: 0; text-transform: none; font-weight: 500; min-width: 0; text-overflow: ellipsis; }
+  .fs-step { display: flex; gap: 8px; flex-wrap: wrap; }
+  .fs-step .btn { height: 40px; padding: 0 14px; font-size: 13.5px; }
+  .fs-step .btn:disabled { opacity: .4; cursor: default; }
+  @media (max-width: 860px) { .fs-bar { grid-template-columns: 1fr; } }
+  .fs-when { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+  .fs-when h3 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(26px, 3.6vw, 36px); line-height: 1.1; letter-spacing: -.015em; }
+  .fs-when span { font-size: 14px; color: var(--ink-2); }
+  .fs-glance { margin-top: 16px; grid-template-columns: 1.2fr 1fr 1fr; }
+  .fs-glance .sm-num { font-size: clamp(40px, 5vw, 54px); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .fs-glance .sm-num.fs-range { font-size: clamp(30px, 3.6vw, 44px); }
+  .fs-glance .sm-num.fs-small { font-size: 28px; letter-spacing: -.01em; }
+  .fs-glance .sm-tile .say { font-size: 15.5px; }
+  @media (max-width: 900px) { .fs-glance { grid-template-columns: 1fr; } }
+
+  /* the marked-up text */
+  .fs-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin-top: 14px; }
+  .fs-key { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0; padding: 0; list-style: none; font-size: 13.5px; color: var(--ink-2); align-items: center; }
+  .fs-key ins, .fs-key del { font-size: 14px; }
+  .fs-seg { display: inline-flex; gap: 4px; padding: 4px; border: 1px solid var(--line-2); border-radius: 999px; }
+  .fs-seg button { all: unset; cursor: pointer; padding: 7px 14px; border-radius: 999px; font: 600 13.5px/1 var(--sans); color: var(--ink-2); white-space: nowrap; }
+  .fs-seg button:hover { color: var(--ink); } .fs-seg button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .fs-seg button[aria-pressed="true"] { background: var(--track); color: var(--ink); }
+  ins.fs-add { text-decoration: underline; text-decoration-color: var(--fs-add-ln); text-decoration-thickness: 2px; text-underline-offset: 3px; background: var(--fs-add-bg); color: var(--ink); border-radius: 3px; padding: 1px 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  del.fs-del { text-decoration: line-through; text-decoration-color: var(--fs-del-ln); text-decoration-thickness: 1.5px; background: var(--fs-del-bg); color: var(--fs-del-ink); border-radius: 3px; padding: 1px 2px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .fs-sum { margin: 14px 0 0; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); max-width: 52rem; }
+  .fs-head { display: grid; grid-template-columns: 1fr 1fr; gap: 0 34px; margin-top: 18px; padding-bottom: 8px; border-bottom: 1px solid var(--line-2); font: 600 11px/1.3 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); }
+  .fs-diff { margin-top: 6px; font-family: var(--text); font-size: 17px; line-height: 1.75; color: var(--read); }
+  .fs-diff p { margin: 0; }
+  .fs-one { max-width: 46rem; } .fs-one > p { padding: 12px 0; border-bottom: 1px solid var(--line); } .fs-one > p:last-child { border-bottom: 0; }
+  .fs-two { font-size: 16px; line-height: 1.7; }
+  .fs-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 34px; border-bottom: 1px solid var(--line); }
+  .fs-row:last-child { border-bottom: 0; }
+  .fs-cell { padding: 13px 0; min-width: 0; } .fs-cell.fs-a { color: var(--ink-2); }
+  .fs-gap { font: 500 12.5px/1.6 var(--sans); letter-spacing: .04em; color: var(--ink-3); font-style: italic; }
+  @media (max-width: 700px) { .fs-diff { font-size: 16px; line-height: 1.7; } .fs-head, .fs-row { gap: 0 16px; } .fs-two { font-size: 14.5px; line-height: 1.6; } }
+  .fs-vote { margin-top: 18px; padding: 14px 16px; border-left: 3px solid var(--line-2); background: var(--track); border-radius: 0 10px 10px 0; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); max-width: 52rem; }
+  .fs-vote h4 { margin: 0 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); }
+  .fs-vote p { margin: 0 0 .5em; } .fs-vote p:last-child { margin: 0; } .fs-vote b { color: var(--ink); font-weight: 600; }
+  .fs-src { margin: 14px 0 0; font-size: 13.5px; color: var(--ink-2); } .fs-src a, .fs-sum a { color: var(--ink); }
+
+  /* through time */
+  .fs-tl svg .fs-pt { font: 600 12px var(--sans); fill: var(--ink); }
+  .fs-tl svg .fs-sl { font: 11.5px var(--sans); fill: var(--ink-2); }
+  .fs-tl svg .fs-band { fill: var(--c-small); fill-opacity: .28; }
+  .fs-tl svg .fs-b1 { fill: var(--c-pens); } .fs-tl svg .fs-b2 { fill: var(--c-rest); } .fs-tl svg .fs-b3 { fill: var(--c-hedge); }
+  .fs-tl svg .fs-heat { fill: var(--c-foreign); } .fs-tl svg .fs-track { fill: var(--track); }
+  .fs-tl svg .fs-un { fill: var(--ink-2); }
+  .fs-tl svg .fs-yr { stroke: var(--line); stroke-width: 1; stroke-dasharray: 2 3; }
+  .fs-tl svg .fs-na { fill: var(--track); } .fs-tl svg .fs-nat { font-size: 11px; fill: var(--ink-3); }
+  .fs-tl svg .fs-cross { fill: var(--ink); fill-opacity: .16; pointer-events: none; }
+  .fs-tl svg .fs-sel { fill: none; stroke: var(--ink); stroke-width: 1.5; pointer-events: none; }
+  .fs-tl svg .fs-hit { cursor: pointer; outline: none; } .fs-tl svg .fs-hit:focus-visible { stroke: var(--ink); stroke-width: 1.5; stroke-dasharray: 4 3; }
+  .fs-read { margin: 12px 0 0; padding: 12px 14px; border-radius: 10px; background: var(--track); font-size: 14px; line-height: 1.5; color: var(--ink-2); min-height: 3em; }
+  .fs-read b { color: var(--ink); font-weight: 600; }
+  .fs-link { all: unset; cursor: pointer; color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-2); }
+  .fs-link:hover { text-decoration-color: var(--ink); } .fs-link:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 3px; }
+  .fs-key2 i.fs-tri { width: 0; height: 0; border-radius: 0; background: none !important; border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 8px solid var(--ink-2); }
+  .fs-all td:nth-child(2) { font-size: 12.5px; } .fs-all a { color: var(--ink); }
+  @media print { .fs-bar, .fs-seg { display: none !important; } }
+  .fs-read .fs-open { height: 32px; padding: 0 12px; font-size: 13px; margin-left: 6px; vertical-align: middle; }
+  .fs-all { min-width: 600px; } .fs-all th, .fs-all td { padding-right: 8px; } .fs-all td:first-child { white-space: nowrap; }
+  .fs-swipe { display: none; margin: 10px 0 0; font-size: 12.5px; color: var(--ink-3); }
+  @media (max-width: 760px) { .fs-swipe { display: block; } }
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the statement</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complimentary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>What Changed in the Fed&rsquo;s Statement</h1>
+  <p class="deck">The exact words the Federal Reserve added and dropped after each interest-rate meeting, next to the rate decision and the vote.</p>
+  <p class="fs-intro">The Federal Open Market Committee, or FOMC, is the group inside the Federal Reserve that sets U.S. interest rates. It meets eight times a year on a set schedule, and now and then in between. After a meeting it publishes a short statement. Most of the wording is carried over from the meeting before, so the few words that change are what people look for. This page lines the statements up and marks those words.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the statements are"></ul>
+  <noscript><p class="sm-load card">This page compares the statements in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card" id="load">Reading the statements<div class="scan" aria-hidden="true"><i></i></div></div>
+</div></section>
+
+<div id="live" hidden>
+<section class="sm-sec" id="latest" aria-labelledby="h-latest" style="margin-top:34px"><div class="wrap">
+  <p class="q">Statement by statement</p>
+  <h2 id="h-latest">What was added and what was dropped</h2>
+  <p class="lede">The page opens on the latest statement, compared with the one before it. Pick any other statement to see its changes, or choose two statements of your own to compare.</p>
+  <div class="card fs-bar">
+    <label>Statement<select id="pick" aria-label="Choose a statement"></select></label>
+    <label>Compared with<select id="pick-vs" aria-label="Choose the earlier statement to compare with"></select></label>
+    <div class="fs-step"><button class="btn" type="button" id="prev">&lsaquo; Earlier</button><button class="btn" type="button" id="next">Later &rsaquo;</button><button class="btn" type="button" id="latest-btn">Latest</button></div>
+  </div>
+  <div class="fs-when"><h3 id="m-date"></h3><span id="m-kind"></span></div>
+  <div class="sm-glance fs-glance">
+    <div class="card sm-tile"><span class="sm-lab">Rate decision</span><span class="sm-num" id="g-rate"></span><p class="say" id="g-rate-say"></p><p class="delta" id="g-rate-delta"></p></div>
+    <div class="card sm-tile"><span class="sm-lab">Vote, for and against</span><span class="sm-num" id="g-vote"></span><p class="say" id="g-vote-say"></p></div>
+    <div class="card sm-tile"><span class="sm-lab">New wording</span><span class="sm-num" id="g-new"></span><p class="say" id="g-new-say"></p></div>
+  </div>
+  <div class="card sm-panel">
+    <h3>The statement, with its changes marked</h3>
+    <p class="cap">The rate in question is the federal funds rate: what banks charge each other for overnight loans. The Fed sets a target for it, and other borrowing costs tend to follow.</p>
+    <div class="fs-tools">
+      <ul class="fs-key" aria-label="How changes are marked"><li><ins class="fs-add">Underlined</ins>&nbsp;= added in the later statement</li><li><del class="fs-del">Struck through</del>&nbsp;= dropped from the earlier one</li></ul>
+      <div class="fs-seg" id="view" role="group" aria-label="Choose a layout"><button type="button" data-v="two">Side by side</button><button type="button" data-v="one">One text</button></div>
+    </div>
+    <div class="fs-head" id="diff-head"><span id="dh-a"></span><span id="dh-b"></span></div>
+    <div class="fs-diff" id="diff"></div>
+    <p class="fs-sum"><span id="vs-note"></span><span id="diff-sum"></span></p>
+    <div class="fs-vote" id="vote-wrap"><h4>The vote, in the Fed&rsquo;s words</h4><div id="vote"></div></div>
+    <p class="fs-src" id="src"></p>
+  </div>
+</div></section>
+
+<section class="sm-sec" id="time" aria-labelledby="h-time"><div class="wrap">
+  <p class="q">Through time</p>
+  <h2 id="h-time">How the statement has changed over the years</h2>
+  <p class="lede">Each column is one statement, so a year with more statements takes more room. Move across the charts to read a statement&rsquo;s numbers. Click a column to jump to its changes above. On a phone, tap a column, then press &ldquo;Show its changes&rdquo; under the charts.</p>
+  <div class="card sm-panel">
+    <h3>Rate, new wording, length, votes against and subjects, statement by statement</h3>
+    <p class="cap">New wording is measured against the statement before. The subject strips count a short list of plain words, given under Method below.</p>
+    <div class="fs-tools">
+      <ul class="sm-key fs-key2" style="margin:0"><li><i class="ln" style="background:var(--c-small)"></i>Rate target (a band since December 2008)</li><li><i class="fs-tri"></i>Unscheduled meeting</li><li><i style="background:var(--c-pens)"></i>New words</li><li><i style="background:var(--c-rest)"></i>Length</li><li><i style="background:var(--c-hedge)"></i>Votes against</li><li><i style="background:var(--c-foreign)"></i>Mentions</li></ul>
+      <div class="fs-seg" id="tl-range" role="group" aria-label="Choose how many years to show"><button type="button" data-r="all">All years</button><button type="button" data-r="20">20 years</button><button type="button" data-r="10">10 years</button></div>
+    </div>
+    <div class="sm-chart fs-tl" id="tl"></div>
+    <p class="fs-read" id="tl-read" aria-live="polite"></p>
+    <p class="cap" id="tl-say" style="margin-top:14px"></p>
+    <p class="cap" style="margin-top:8px">The share of new words counts every word that is not carried over in place from the statement before. A statement that only swaps a date or a name scores low. One that is rewritten from the top scores high. The count says how much changed, not what the change means.</p>
+    <details class="sm-d"><summary>See every statement as a table</summary><p class="fs-swipe">Swipe sideways to see every column.</p><div class="sm-scroll"><table class="sm-tbl fs-all"><thead><tr><th>Released</th><th>Meeting</th><th class="n">Rate target</th><th class="n">Change, points</th><th class="n">Vote</th><th class="n">New words</th><th class="n">Words</th><th>Source</th></tr></thead><tbody id="all-tbl"></tbody></table></div></details>
+  </div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">This page shows which words changed. It does not say what the Fed meant by a change, and it does not rate a statement in any way. For that, read the statement itself. Every one is linked.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What is here</h3><ul>
+      <li>All <span id="n-all"></span> statements the Fed lists with its meetings, from <span id="first-day"></span> on. Before 2000 the Fed&rsquo;s site lists a statement for only some meetings. From 2000 on there is one for every scheduled meeting that was held.</li>
+      <li>Unscheduled meetings are marked. A statement from one is compared like any other when it sets the rate, as on March 3, March 15 and March 23, 2020.</li>
+      <li><span id="n-other"></span> unscheduled announcements were narrow notices, not policy statements: cash for markets and a short note on market strains in August 2007, joint notices with other central banks in March 2008 and May 2010, and Treasury bill purchases in October 2019. You can open them from the list, but they are left out of the charts and are skipped when choosing the statement to compare with.</li>
+      <li>Not included: the separate &ldquo;implementation note&rdquo;, the statement on longer-run goals, meeting minutes, and other press releases.</li></ul></div>
+    <div class="card note"><h3>How the comparison is made</h3><ul>
+      <li>Each statement is split into sentences. A sentence is matched with a sentence in the other statement when at least half of their words line up in the same order. Inside a matched pair, the words that differ are marked. A sentence with no match is marked whole.</li>
+      <li>A sentence that moved to a new place can show as dropped in one spot and added in another.</li>
+      <li>The list of who voted is kept apart from the comparison, since the voting members change each year. It is shown in full under the text.</li>
+      <li>The rate target and the vote count are read from the statement&rsquo;s own words. The change in the rate is the target minus the target in the statement before. Where the target is a range, the top of the range is used, so the move in December 2008 from 1.00% to a range of 0% to 0.25% counts as 0.75.</li>
+      <li>Seven statements from 1995 to 1998 give the rate only roughly (&ldquo;from about 6 percent to about 5-3/4 percent&rdquo;). Those words are quoted, and no number is charted.</li>
+      <li>Plain typing differences are evened out so they do not show as changes: curly and straight quote marks, and the special hyphen the Fed uses in &ldquo;3&#8209;1/2&rdquo;.</li>
+      <li>Subject words counted, in any letter case. Inflation and prices: inflation, inflationary, disinflation, deflation, prices, and price (but not in &ldquo;price stability&rdquo;, the name of the goal). Jobs: employment, unemployment, labor, job, jobs, payroll, payrolls, hiring, workforce. Growth: growth, economic activity, economic expansion, recovery, output. Risks and uncertainty: risk, risks, uncertain, uncertainty, uncertainties. Balance sheet: balance sheet, securities, purchases, holdings, and words starting with reinvest.</li></ul></div>
+    <div class="card note"><h3>Source</h3><ul>
+      <li><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Board of Governors of the Federal Reserve System, FOMC meeting calendars and statements</a>, and its <a href="https://www.federalreserve.gov/monetarypolicy/fomc_historical_year.htm" target="_blank" rel="noopener">historical materials by year</a>. Each statement on this page links to its original.</li>
+      <li>The Federal Reserve Board states that information on its website is in the public domain unless marked otherwise, and asks that it be cited as the source (<a href="https://www.federalreserve.gov/disclaimer.htm" target="_blank" rel="noopener">its notice</a>).</li>
+      <li>Statements come out at 2:00 p.m. Eastern time on the last day of a meeting. This page checks for a new one that afternoon and again in the evening, reads the latest three again on each check in case of a correction, and reads everything again once a week.</li></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="days-that-matter.html">See the days that matter &rsaquo;</a><a class="btn" href="around-the-clock.html">See the market around the clock &rsaquo;</a></div></div></div>
+</main>
+<footer>Educational analysis, not investment advice. A record of the Federal Reserve&rsquo;s published words, not a reading of what they mean. Independent research by Market Moods, not affiliated with or endorsed by the Federal Reserve.</footer>
+<script>
+/* Shared by the research tools (around-the-clock, who-trades): small DOM helpers, one tooltip, one line chart.
+   Text from data goes in with textContent only. Styles for .sm-chart and .sm-tip live in smart-money/page.css. */
+var MM = (function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg", MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), i, k, c;
+    for (k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else if (k === "cls") e.className = attrs[k]; else if (k === "style") e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (i = 2; i < arguments.length; i++) { c = arguments[i]; if (c == null) continue; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return e;
+  }
+  function s(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function day(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayShort(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]); }
+  function month(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function num(v, dec) { return Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function signed(v, dec) { dec = dec == null ? 1 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + num(r, dec) + "%"; }
+  function pct(v, dec) { return num(v, dec == null ? 1 : dec) + "%"; }
+
+  var tip = h("div", { cls: "sm-tip", role: "status" }); document.body.appendChild(tip);
+  function showTip(node, x, y) {
+    tip.textContent = ""; tip.appendChild(node); tip.classList.add("on");
+    var w = tip.offsetWidth, ht = tip.offsetHeight, L = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)), T = y - ht - 14; if (T < 8) T = y + 18;
+    tip.style.left = L + "px"; tip.style.top = T + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  function tipOn(el, make) {
+    el.addEventListener("pointermove", function (e) { showTip(make(), e.clientX, e.clientY); });
+    el.addEventListener("pointerleave", hideTip);
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); showTip(make(), r.left + r.width / 2, r.top); });
+    el.addEventListener("blur", hideTip);
+  }
+  function tipBox(title) { var d = h("div"); d.appendChild(h("div", { cls: "t", text: title })); for (var i = 1; i < arguments.length; i++) if (arguments[i] != null) d.appendChild(h("div", { text: arguments[i] })); return d; }
+  function tipRows(title, rows) {   // rows: [[css colour, label, value text]]
+    var d = h("div"); d.appendChild(h("div", { cls: "t", text: title }));
+    rows.forEach(function (r) { d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + r[0] }), r[1], h("b", { text: r[2] }))); });
+    return d;
+  }
+
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, raw = span / (want || 5), mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), step = mag, out = [], v;
+    [1, 2, 2.5, 5, 10].some(function (m) { step = m * mag; return span / step <= (want || 5) + 1; });
+    for (v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* line(box, o): o.series = [{name, color, v:[numbers]}], o.x = labels (one per point), o.fmt(v) for axis and tooltip,
+     o.xTick(label, i) -> text or null, o.tipTitle(label, i), o.aria, o.log (values are multiples, drawn on a ratio scale),
+     o.zero (draw a baseline at this value), o.pad (include this value in the range). Redraws when the box changes width. */
+  function line(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var T, f = o.log ? Math.log : function (v) { return v; };
+      if (o.log) { T = [0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter(function (t) { return t >= lo * 0.999 && t <= hi * 1.001; }); if (T.length < 2) T = [lo, hi]; lo = Math.min(lo, T[0]); hi = Math.max(hi, T[T.length - 1]) * 1.04; }
+      else { T = ticks(lo, hi, small ? 4 : 6); var st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; }
+      var X = function (i) { return mL + pw * i / (n - 1); }, Y = function (v) { return mT + ph * (f(hi) - f(v)) / (f(hi) - f(lo)); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = o.fmt(v, true); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < 44) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": i === 0 ? "start" : "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      var ends = o.series.map(function (q) { return { q: q, y: Y(q.v[n - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+      for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 17) ends[k].y = ends[k - 1].y + 17;
+      o.series.forEach(function (q) {
+        var d = q.v.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); }).join("");
+        svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + q.color }));
+        svg.appendChild(s("circle", { cx: X(n - 1), cy: Y(q.v[n - 1]), r: 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (!small) ends.forEach(function (e) { var t = s("text", { x: mL + pw + 12, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[n - 1]); svg.appendChild(t); });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), i = Math.round((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (n - 1)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        showTip(tipRows(o.tipTitle(o.x[i], i), o.series.map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; })), e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._mmObs) { var lastW = box.clientWidth; box._mmObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._mmDraw(); } }); box._mmObs.observe(box); }
+    box._mmDraw = draw;
+  }
+
+  function key(el, items) { el.textContent = ""; items.forEach(function (q) { el.appendChild(h("li", null, h("i", { cls: q[2] ? "ln" : "", style: "background:" + q[0] }), q[1])); }); }
+  function load(url, fns, after) {
+    fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
+      $("load").hidden = true; $("live").hidden = false;   // charts need their real width, known only once the page is shown
+      fns.forEach(function (fn) { fn(D); }); if (after) after(D);
+    }).catch(function (e) { var L = $("load"); L.textContent = "The numbers could not be loaded just now. Please reload the page in a minute."; if (window.console) console.error(e); });
+  }
+  return { $: $, h: h, s: s, day: day, dayShort: dayShort, month: month, num: num, signed: signed, pct: pct, showTip: showTip, hideTip: hideTip, tipOn: tipOn, tipBox: tipBox, tipRows: tipRows, ticks: ticks, line: line, key: key, load: load };
+})();
+
+/* fed-statement page: reads ../data/fed-statement.json and draws everything. Uses MM from tools-shared/kit.js.
+   The word changes between two statements are worked out here, in the browser, so any two can be compared.
+   Nothing on this page rates or scores a statement: it shows which words were added and which were dropped. */
+var FS = (function () {
+  "use strict";
+
+  /* ---------- text: sentences, words, differences ---------- */
+  var NOSPLIT = /(?:^|[\s(])(?:U\.S|Mr|Ms|Mrs|Dr|St|Jr|No|vs|[A-Z])\.$/;
+  function sentences(par) {
+    var out = [], re = /[.!?]["')]?\s+(?=["(]?[A-Z0-9])/g, last = 0, m, end;
+    while ((m = re.exec(par))) {
+      end = m.index + m[0].replace(/\s+$/, "").length;
+      if (NOSPLIT.test(par.slice(Math.max(0, end - 6), end))) continue;
+      out.push(par.slice(last, end)); last = m.index + m[0].length;
+    }
+    if (last < par.length) out.push(par.slice(last));
+    return out;
+  }
+  /* a token is a word (letters, digits, with inner - / . ' kept, so "3-1/2" and "longer-run" are one word) or one mark */
+  function tokens(text) {
+    var re = /[A-Za-z0-9]+(?:[-\/.'][A-Za-z0-9]+)*|[^\sA-Za-z0-9]/g, out = [], m;
+    while ((m = re.exec(text))) out.push({ t: m[0], w: /[A-Za-z0-9]/.test(m[0]), sp: m.index > 0 && /\s/.test(text.charAt(m.index - 1)) });
+    return out;
+  }
+  function prep(st) {
+    if (st._s) return st._s;
+    var S = [];
+    st.p.forEach(function (par, pi) { sentences(par).forEach(function (sn) { var tk = tokens(sn); S.push({ text: sn, par: pi, tk: tk, words: tk.filter(function (x) { return x.w; }).map(function (x) { return x.t; }) }); }); });
+    st._s = S; st._words = S.reduce(function (a, s) { return a + s.words.length; }, 0);
+    return S;
+  }
+  function lcsLen(a, b) {
+    var n = a.length, m = b.length, prev = new Uint16Array(m + 1), cur = new Uint16Array(m + 1), i, j, t;
+    for (i = 1; i <= n; i++) { for (j = 1; j <= m; j++) cur[j] = a[i - 1] === b[j - 1] ? prev[j - 1] + 1 : (prev[j] > cur[j - 1] ? prev[j] : cur[j - 1]); t = prev; prev = cur; cur = t; cur[0] = 0; }
+    return prev[m];
+  }
+  function sim(a, b) {
+    if (a.text === b.text) return 1;
+    var n = a.words.length, m = b.words.length; if (!n || !m) return 0;
+    if (2 * Math.min(n, m) / (n + m) < MATCH) return 0;
+    return 2 * lcsLen(a.words, b.words) / (n + m);
+  }
+  var MATCH = 0.5;   // two sentences are treated as the same sentence, reworded, when at least half their words line up in order
+  /* word-level difference of two token lists -> [[kind, token]] with kind "=", "-", "+" */
+  function wordDiff(a, b) {
+    var n = a.length, m = b.length, L = [], i, j, out = [];
+    for (i = 0; i <= n; i++) L.push(new Uint16Array(m + 1));
+    for (i = n - 1; i >= 0; i--) for (j = m - 1; j >= 0; j--) L[i][j] = a[i].t === b[j].t ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    i = 0; j = 0;
+    while (i < n && j < m) {
+      if (a[i].t === b[j].t) { out.push(["=", b[j], a[i]]); i++; j++; }
+      else if (L[i + 1][j] >= L[i][j + 1]) out.push(["-", a[i++]]);
+      else out.push(["+", b[j++]]);
+    }
+    while (i < n) out.push(["-", a[i++]]); while (j < m) out.push(["+", b[j++]]);
+    return out;
+  }
+  /* compare(A, B): A is the earlier statement, B the later one. -> { ops, added, dropped, wordsA, wordsB }
+     ops in reading order: {k:"same"|"pair"|"add"|"del", a: sentence of A, b: sentence of B, d: word difference (pair)} */
+  function compare(A, B) {
+    var SA = prep(A), SB = prep(B), n = SA.length, m = SB.length, i, j, s, W = [], sc = [], ops = [], added = 0, dropped = 0;
+    for (i = 0; i <= n; i++) { sc.push(new Float64Array(m + 1)); W.push(new Float64Array(m + 1)); }
+    for (i = n - 1; i >= 0; i--) for (j = m - 1; j >= 0; j--) {
+      s = sim(SA[i], SB[j]); W[i][j] = s;
+      sc[i][j] = Math.max(sc[i + 1][j], sc[i][j + 1], s >= MATCH ? sc[i + 1][j + 1] + s : 0);
+    }
+    i = 0; j = 0;
+    while (i < n && j < m) {
+      s = W[i][j];
+      if (s >= MATCH && sc[i][j] === sc[i + 1][j + 1] + s) {
+        if (SA[i].text === SB[j].text) ops.push({ k: "same", a: SA[i], b: SB[j] });
+        else { var d = wordDiff(SA[i].tk, SB[j].tk); d.forEach(function (x) { if (x[1].w) { if (x[0] === "+") added++; else if (x[0] === "-") dropped++; } }); ops.push({ k: "pair", a: SA[i], b: SB[j], d: d }); }
+        i++; j++;
+      } else if (sc[i][j] === sc[i + 1][j]) { ops.push({ k: "del", a: SA[i] }); dropped += SA[i].words.length; i++; }
+      else { ops.push({ k: "add", b: SB[j] }); added += SB[j].words.length; j++; }
+    }
+    while (i < n) { ops.push({ k: "del", a: SA[i] }); dropped += SA[i].words.length; i++; }
+    while (j < m) { ops.push({ k: "add", b: SB[j] }); added += SB[j].words.length; j++; }
+    return { ops: ops, added: added, dropped: dropped, wordsA: A._words, wordsB: B._words };
+  }
+  /* rows for the page: one row per paragraph of the later statement. A dropped sentence goes in the row where the
+     rest of its own paragraph went; a paragraph dropped whole gets a row to itself. */
+  function rows(cmp) {
+    var ops = cmp.ops, home = {}, out = [], by = {};
+    ops.forEach(function (o) { if ((o.k === "same" || o.k === "pair") && !home[o.a.par]) home[o.a.par] = []; if (o.k === "same" || o.k === "pair") home[o.a.par].push(o); });
+    ops.forEach(function (o, n) {
+      var key, k, near = null;
+      if (o.k !== "del") key = "b" + o.b.par;
+      else if (!home[o.a.par]) key = "a" + o.a.par;
+      else {
+        for (k = n + 1; k < ops.length && !near; k++) if (ops[k].k !== "add" && ops[k].k !== "del" && ops[k].a.par === o.a.par) near = ops[k];
+        for (k = n - 1; k >= 0 && !near; k--) if (ops[k].k !== "add" && ops[k].k !== "del" && ops[k].a.par === o.a.par) near = ops[k];
+        key = "b" + near.b.par;
+      }
+      if (!by[key]) { by[key] = { ops: [], gone: key.charAt(0) === "a" }; out.push(by[key]); }
+      by[key].ops.push(o);
+    });
+    return out;
+  }
+
+  /* ---------- subjects: how often a few plain words appear ---------- */
+  var SUBJECTS = [
+    { id: "inf", name: "Inflation and prices", re: /\b(?:inflation(?:ary)?|disinflation|deflation|prices|price (?!stability))\b/gi },
+    { id: "job", name: "Jobs", re: /\b(?:employment|unemployment|labor|jobs?|payrolls?|hiring|workforce)\b/gi },
+    { id: "gro", name: "Growth", re: /\b(?:growth|economic activity|economic expansion|recovery|output)\b/gi },
+    { id: "rsk", name: "Risks and uncertainty", re: /\b(?:risks?|uncertain|uncertainty|uncertainties)\b/gi },
+    { id: "bal", name: "Balance sheet", re: /\b(?:balance sheet|securities|purchases|holdings|reinvest\w*)\b/gi }];
+  function mentions(st) {
+    var t = st.p.join(" "), o = {};
+    SUBJECTS.forEach(function (s) { var m = t.match(s.re); o[s.id] = m ? m.length : 0; });
+    return o;
+  }
+
+  if (typeof module !== "undefined" && module.exports) module.exports = { sentences: sentences, tokens: tokens, compare: compare, rows: rows, mentions: mentions, prep: prep, SUBJECTS: SUBJECTS };
+  if (typeof document === "undefined") return {};
+
+  /* ---------- page ---------- */
+  var $ = MM.$, h = MM.h, s = MM.s, S, cur, base, view = null, range = null, TL = null;
+
+  function pct2(v) { return v.toFixed(2) + "%"; }
+  function rateText(st) { if (!st.rate) return null; return st.rate[0] === st.rate[1] ? pct2(st.rate[0]) : pct2(st.rate[0]) + " to " + pct2(st.rate[1]); }
+  function prevRate(i) { for (var k = i - 1; k >= 0; k--) if (S[k].rate) return S[k]; return null; }
+  /* change against the statement before, in hundredths of a point; falls back to the change the statement itself states */
+  function moved(i) { var st = S[i], p = prevRate(i); if (!st.rate) return null; if (p) return Math.round((st.rate[1] - p.rate[1]) * 100); return st.moved; }
+  function movedText(c) { if (c == null) return ""; if (c === 0) return "No change"; return (c > 0 ? "Raised by " : "Lowered by ") + (Math.abs(c) / 100).toFixed(2) + " percentage point"; }
+  function movedShort(c) { if (c == null) return ""; if (c === 0) return "no change"; return (c > 0 ? "+" : "−") + (Math.abs(c) / 100).toFixed(2); }
+  function voteCount(st) { if (st.tally) return st.tally; if (st["for"].length) return [st["for"].length, st.against.length]; return null; }
+  function defBase(i) { for (var k = i - 1; k >= 0; k--) if (!S[k].other) return k; return -1; }
+  function label(st) { return MM.day(st.d); }
+  function kind(st) { return st.other ? "Unscheduled meeting, other announcement (" + (typeof st.other === "string" ? st.other : "sets no rate") + ")" : st.unsched ? "Unscheduled meeting" : "Scheduled meeting"; }
+
+  function span(tag, cls, toks) {
+    var e = h(tag, { cls: cls }), txt = "";
+    toks.forEach(function (t, i) { txt += (i && t.sp ? " " : "") + t.t; });
+    e.textContent = txt; return e;
+  }
+  /* draw a run of [kind, token] into el; want: which side to show ("a" earlier text, "b" later text, "ab" both) */
+  function run(el, d, want) {
+    var i = 0, k, grp, first = true;
+    while (i < d.length) {
+      k = d[i][0]; grp = [];
+      while (i < d.length && d[i][0] === k) { grp.push(d[i][1]); i++; }
+      if ((k === "+" && want === "a") || (k === "-" && want === "b")) continue;
+      if (!first && grp[0].sp) el.appendChild(document.createTextNode(" "));
+      if (k === "=") el.appendChild(document.createTextNode(grp.map(function (t, j) { return (j && t.sp ? " " : "") + t.t; }).join("")));
+      else el.appendChild(span(k === "+" ? "ins" : "del", k === "+" ? "fs-add" : "fs-del", grp));
+      first = false;
+    }
+  }
+  function sentenceNode(o, want) {
+    var e = h("span", { cls: "fs-s" });
+    if (o.k === "same") e.textContent = (want === "a" ? o.a : o.b).text;
+    else if (o.k === "pair") run(e, o.d, want);
+    else if (o.k === "add") e.appendChild(h("ins", { cls: "fs-add", text: o.b.text }));
+    else e.appendChild(h("del", { cls: "fs-del", text: o.a.text }));
+    return e;
+  }
+  function para(ops, want) {
+    var p = h("p"), n = 0;
+    ops.forEach(function (o) {
+      if ((want === "a" && o.k === "add") || (want === "b" && o.k === "del")) return;
+      if (n++) p.appendChild(document.createTextNode(" "));
+      p.appendChild(sentenceNode(o, want));
+    });
+    return n ? p : null;
+  }
+
+  function drawDiff() {
+    var A = S[base], B = S[cur], box = $("diff"), cmp, R;
+    box.textContent = ""; box.className = "fs-diff " + (view === "two" ? "fs-two" : "fs-one");
+    if (base < 0 || !A) { $("diff-sum").textContent = cur === 0 ? "This is the first statement on record here, so there is nothing earlier to compare it with." : "No earlier statement is chosen."; B.p.forEach(function (t) { box.appendChild(h("p", { text: t })); }); $("diff-head").hidden = true; return; }
+    cmp = compare(A, B); R = rows(cmp);
+    $("diff-head").hidden = view !== "two";
+    $("dh-a").textContent = label(A) + ", the earlier statement"; $("dh-b").textContent = label(B);
+    R.forEach(function (r) {
+      if (view === "two") {
+        var L = para(r.ops, "a"), Rt = para(r.ops, "b");
+        box.appendChild(h("div", { cls: "fs-row" }, h("div", { cls: "fs-cell fs-a" + (L ? "" : " fs-none") }, L || h("p", { cls: "fs-gap", text: "Not in the earlier statement" })), h("div", { cls: "fs-cell fs-b" + (Rt ? "" : " fs-none") }, Rt || h("p", { cls: "fs-gap", text: "Dropped" }))));
+      } else box.appendChild(para(r.ops, "ab"));
+    });
+    var share = cmp.wordsB ? 100 * cmp.added / cmp.wordsB : 0, same = !cmp.added && !cmp.dropped;
+    $("diff-sum").textContent = same ? "The two statements use the same words." :
+      MM.num(cmp.added, 0) + (cmp.added === 1 ? " word" : " words") + " added and " + MM.num(cmp.dropped, 0) + " dropped, going from the " + label(A) + " statement (" + MM.num(cmp.wordsA, 0) + " words) to the " + label(B) + " statement (" + MM.num(cmp.wordsB, 0) + " words). " + MM.pct(share, 0) + " of the later statement is new wording.";
+    return cmp;
+  }
+
+  function drawHead() {
+    var st = S[cur], c = moved(cur), v = voteCount(st), cmp, A = S[base];
+    $("m-date").textContent = label(st);
+    $("m-kind").textContent = kind(st) + (st.meeting ? ": " + st.meeting.replace(/ Conference Call.*$/, " (conference call)").replace(/\s*\(notation vote\)/, " (vote taken in writing)") : "");
+    /* rate */
+    $("g-rate").textContent = st.rate ? rateText(st) : "No exact target";
+    $("g-rate").className = "sm-num" + (st.rate ? (st.rate[0] !== st.rate[1] ? " fs-range" : "") : " fs-small");
+    $("g-rate-say").textContent = st.rate ? (c && prevRate(cur).rate[0] === prevRate(cur).rate[1] && st.rate[0] !== st.rate[1] ?
+        (c > 0 ? "Raised" : "Lowered") + " from " + rateText(prevRate(cur)) + " to a range of " + rateText(st) + ". Measured to the top of the range, that is " + (Math.abs(c) / 100).toFixed(2) + " percentage point." :
+        movedText(c) + (c ? " from " + rateText(prevRate(cur)) + "." : c === 0 ? " from the statement before." : "")) :
+      (st.rate_quote ? "The statement gives the rate only roughly. The Fed’s statements name an exact target from June 1999 on." : st.other ? "This announcement came between regular meetings and did not set the rate." : "This statement names no number for the federal funds rate. The Fed’s statements name an exact target from June 1999 on.");
+    $("g-rate-delta").textContent = st.rate ? (st.carried ? "The statement says the target was left unchanged and names no number. The number shown is from the statement before." :
+      "In the statement’s words: “" + st.rate_text + ".”" + (st.rate[0] !== st.rate[1] ? " The Fed has set a range, not one number, since December 2008." : "")) : (st.rate_quote ? "In the statement’s words: “" + st.rate_quote + "”" : "");
+    /* vote */
+    $("g-vote").textContent = v ? v[0] + " to " + v[1] : "Not given";
+    $("g-vote").className = "sm-num" + (v ? "" : " fs-small");
+    $("g-vote-say").textContent = v ? (v[1] === 0 ? (st.other ? "Every voting member voted for it." : "Every voting member voted for the decision.") : v[1] + (v[1] === 1 ? " member" : " members") + " voted against: " + st.against.join(", ") + ".") :
+      (st.other ? "This announcement lists no vote." : "The Fed’s statements list the vote from March 2002 on.");
+    var vb = $("vote"); vb.textContent = "";
+    $("vote-wrap").hidden = !st.vote.length;
+    st.vote.forEach(function (t) {
+      var p = h("p"), i = t.indexOf("Voting against");
+      if (i > 0) { p.appendChild(document.createTextNode(t.slice(0, i))); p.appendChild(h("b", { text: t.slice(i) })); } else if (i === 0) p.appendChild(h("b", { text: t })); else p.textContent = t;
+      vb.appendChild(p);
+    });
+    /* words */
+    cmp = drawDiff();
+    if (cmp) {
+      $("g-new").textContent = MM.pct(cmp.wordsB ? 100 * cmp.added / cmp.wordsB : 0, 0);
+      $("g-new-say").textContent = "of the words are new, compared with the " + label(A) + " statement: " + MM.num(cmp.added, 0) + " added, " + MM.num(cmp.dropped, 0) + " dropped.";
+    } else { $("g-new").textContent = "n/a"; $("g-new-say").textContent = "There is no earlier statement to compare with."; }
+    /* sources */
+    var src = $("src"); src.textContent = "";
+    src.appendChild(document.createTextNode("Read the originals on federalreserve.gov: "));
+    src.appendChild(h("a", { href: st.url, target: "_blank", rel: "noopener", text: label(st) + " statement" }));
+    if (A) { src.appendChild(document.createTextNode(" and ")); src.appendChild(h("a", { href: A.url, target: "_blank", rel: "noopener", text: label(A) + " statement" })); }
+    src.appendChild(document.createTextNode("."));
+    $("prev").disabled = cur <= 0; $("next").disabled = cur >= S.length - 1;
+    $("vs-none").hidden = $("vs-none").disabled = cur !== 0;      // only the first statement has nothing before it
+    $("pick").value = String(cur); $("pick-vs").value = String(base);
+    $("vs-note").textContent = base >= 0 && base !== defBase(cur) ? "You chose the statement to compare with. " : (base >= 0 && base !== cur - 1 ? "The statement just before this one was an announcement of another kind, so the comparison skips it. " : "");
+    if (TL) TL.mark();
+    try { history.replaceState(null, "", "#d=" + st.d + (base >= 0 && base !== defBase(cur) ? "&vs=" + S[base].d : "")); } catch (e) { /* file:// */ }
+  }
+  function open(k) { go(k); $("latest").scrollIntoView({ behavior: window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); }
+  function go(i, b) { cur = Math.max(0, Math.min(S.length - 1, i)); base = b == null ? defBase(cur) : b; drawHead(); }
+
+  function fillPick(sel, withNone) {
+    sel.textContent = ""; var grp = null, y = null;
+    for (var i = S.length - 1; i >= 0; i--) {
+      if (S[i].d.slice(0, 4) !== y) { y = S[i].d.slice(0, 4); grp = h("optgroup", { label: y }); sel.appendChild(grp); }
+      grp.appendChild(h("option", { value: String(i), text: MM.day(S[i].d) + (S[i].rate ? " · " + rateText(S[i]) : "") + (S[i].other ? " · other announcement" : S[i].unsched ? " · unscheduled" : "") }));
+    }
+    if (withNone) sel.appendChild(h("option", { value: "-1", id: "vs-none", text: "Nothing earlier: this is the first statement" }));
+  }
+  function setView(v) { view = v; Array.prototype.forEach.call($("view").children, function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-v") === v ? "true" : "false"); }); }
+
+  /* ---------- through time ---------- */
+  function timeline() {
+    var idx = [], M = [], i, c;
+    for (i = 0; i < S.length; i++) if (!S[i].other) idx.push(i);
+    idx.forEach(function (k) {
+      var b = defBase(k), cm = b >= 0 ? compare(S[b], S[k]) : null; prep(S[k]);
+      M.push({ k: k, st: S[k], share: cm ? 100 * cm.added / cm.wordsB : null, added: cm ? cm.added : null, dropped: cm ? cm.dropped : null, words: S[k]._words, against: voteCount(S[k]) ? voteCount(S[k])[1] : null, men: mentions(S[k]) });
+    });
+    var box = $("tl"), hover = -1;
+    function shown() { var y0 = range === "all" ? "0" : String(+S[S.length - 1].d.slice(0, 4) - (+range) + 1); return M.filter(function (m) { return m.st.d.slice(0, 4) >= y0; }); }
+    function readout(m) {
+      var r = $("tl-read"), c = moved(m.k), v = voteCount(m.st), b; r.textContent = "";
+      r.appendChild(h("b", { text: label(m.st) + (m.st.unsched ? " (unscheduled)" : "") + ". " }));
+      r.appendChild(document.createTextNode((m.st.rate ? "Target " + rateText(m.st) + (c != null ? ", " + movedText(c).toLowerCase() : "") + ". " : "No exact target named. ") +
+        (m.share != null ? MM.pct(m.share, 0) + " of its words were new. " : "") + MM.num(m.words, 0) + " words. " + (v ? (v[1] ? v[1] + (v[1] === 1 ? " vote" : " votes") + " against. " : "No votes against. ") : "")));
+      b = h("button", { type: "button", cls: "btn fs-open", text: "Show its changes ↑" }); b.addEventListener("click", function () { open(m.k); });
+      r.appendChild(b);
+    }
+    function draw() {
+      var D = shown(), n = D.length, w = Math.max(300, box.clientWidth), small = w < 560, mL = 40, mR = small ? 6 : 14, pw = w - mL - mR, cw = pw / n, bw = Math.max(1, Math.min(14, cw - (cw > 4 ? 1.5 : cw > 2 ? 0.6 : 0)));
+      var P = [{ id: "rate", t: "Target for the federal funds rate", ht: small ? 110 : 140, lane: 16 }, { id: "share", t: small ? "Share of words that were new" : "Share of each statement’s words that were new", ht: 74 }, { id: "words", t: "Length of the statement, in words", ht: 64 }, { id: "against", t: "Votes against the decision", ht: 40 }];
+      var y = 0, gap = 34; P.forEach(function (p) { p.y = y + 20 + (p.lane || 0); y = p.y + p.ht + gap - 20; });
+      var my = y + 4, strip = 12, mgap = 22, ht = my + 18 + SUBJECTS.length * (strip + mgap) + 22;
+      box.textContent = "";
+      var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": "Five charts sharing one time line, one column per statement: the rate target, the share of new words, the length, the votes against, and how often five subjects are mentioned. The table below has every number." });
+      box.appendChild(svg);
+      function X(i) { return mL + cw * (i + 0.5); }
+      function txt(x, yy, str, cls, anchor) { var t = s("text", { x: x, y: yy, "class": cls || "", "text-anchor": anchor || "start" }); t.textContent = str; svg.appendChild(t); return t; }
+      function axis(p, max, fmt, T) { T.forEach(function (v) { var yy = p.y + p.ht * (1 - v / max); svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: yy, y2: yy, "class": v === 0 ? "zero" : "grid" })); txt(mL - 6, yy + 4, fmt(v), "", "end"); }); }
+      P.forEach(function (p) { txt(mL, p.y - 8 - (p.lane || 0), p.t, "fs-pt"); });
+      /* rate: a band from the low to the high end of the range, a line along the top */
+      var p = P[0], rmax = Math.max.apply(null, D.map(function (m) { return m.st.rate ? m.st.rate[1] : 0; })); rmax = Math.max(2, Math.ceil(rmax));
+      axis(p, rmax, function (v) { return v + "%"; }, MM.ticks(0, rmax, 4).filter(function (v) { return v <= rmax; }));
+      var line = "", band = "", run = false, lastT = -99, up = false;
+      D.forEach(function (m, i) {
+        /* unscheduled meetings: a small triangle in its own lane above the rate; neighbours step up so they stay apart */
+        if (m.st.unsched) { up = X(i) - lastT < 9 ? !up : false; lastT = X(i); svg.appendChild(s("path", { d: "M" + (X(i) - 3.5).toFixed(1) + " " + (p.y - (up ? 16 : 8)) + "h7l-3.5 6z", "class": "fs-un" })); }
+        if (!m.st.rate) { run = false; return; }
+        var x0 = mL + cw * i, x1 = x0 + cw, yh = p.y + p.ht * (1 - m.st.rate[1] / rmax), yl = p.y + p.ht * (1 - m.st.rate[0] / rmax);
+        line += (run ? "L" : "M") + x0.toFixed(1) + " " + yh.toFixed(1) + "L" + x1.toFixed(1) + " " + yh.toFixed(1); run = true;
+        if (m.st.rate[0] !== m.st.rate[1]) band += "M" + x0.toFixed(1) + " " + yh.toFixed(1) + "H" + x1.toFixed(1) + "V" + yl.toFixed(1) + "H" + x0.toFixed(1) + "Z";
+      });
+      svg.appendChild(s("path", { d: band, "class": "fs-band" })); svg.appendChild(s("path", { d: line, "class": "ln", style: "stroke:var(--c-small)" }));
+      /* bars */
+      function bars(p, get, max, cls, T, fmt) {
+        axis(p, max, fmt, T);
+        D.forEach(function (m, i) { var v = get(m); if (v == null || v <= 0) return; var bh = Math.max(1.5, p.ht * v / max); svg.appendChild(s("rect", { x: (X(i) - bw / 2).toFixed(1), y: (p.y + p.ht - bh).toFixed(1), width: bw.toFixed(1), height: bh.toFixed(1), "class": cls })); });
+      }
+      bars(P[1], function (m) { return m.share; }, 100, "fs-b1", [0, 50, 100], function (v) { return v + "%"; });
+      var wmax = Math.ceil(Math.max.apply(null, D.map(function (m) { return m.words; })) / 200) * 200;
+      bars(P[2], function (m) { return m.words; }, wmax, "fs-b2", [0, wmax / 2, wmax], function (v) { return MM.num(v, 0); });
+      var amax = Math.max(2, Math.max.apply(null, D.map(function (m) { return m.against || 0; })));
+      bars(P[3], function (m) { return m.against; }, amax, "fs-b3", [0, amax], function (v) { return String(v); });
+      var firstVote = -1; D.some(function (m, i) { if (m.against != null) { firstVote = i; return true; } return false; });
+      if (firstVote > 0) { svg.appendChild(s("rect", { x: mL, y: P[3].y, width: (cw * firstVote).toFixed(1), height: P[3].ht, "class": "fs-na" })); if (cw * firstVote > 150) txt(mL + 6, P[3].y + P[3].ht / 2 + 4, "Vote not listed before March 2002", "fs-nat"); }
+      /* subjects: one strip each, darker = more mentions in that statement */
+      txt(mL, my + 4, small ? "Mentions of each subject (darker = more)" : "How often each subject is mentioned (darker = more often)", "fs-pt");
+      SUBJECTS.forEach(function (sb, r) {
+        var yy = my + 18 + r * (strip + mgap) + 14, mx = Math.max.apply(null, D.map(function (m) { return m.men[sb.id]; })) || 1;
+        txt(mL, yy - 5, sb.name + ", up to " + mx + (small ? " a statement" : " in one statement"), "fs-sl");
+        svg.appendChild(s("rect", { x: mL, y: yy, width: pw, height: strip, "class": "fs-track" }));
+        D.forEach(function (m, i) { var v = m.men[sb.id]; if (!v) return; svg.appendChild(s("rect", { x: (mL + cw * i).toFixed(1), y: yy, width: (cw + 0.3).toFixed(1), height: strip, "class": "fs-heat", "fill-opacity": (0.12 + 0.88 * v / mx).toFixed(2) })); });
+      });
+      /* years */
+      var lastX = -99, yb = ht - 6;
+      D.forEach(function (m, i) { if (i && m.st.d.slice(0, 4) === D[i - 1].st.d.slice(0, 4)) return; var x = mL + cw * i; if (x - lastX < (small ? 38 : 44)) return; lastX = x; svg.appendChild(s("line", { x1: x, x2: x, y1: P[0].y, y2: yb - 14, "class": "fs-yr" })); txt(x + 3, yb, m.st.d.slice(0, 4)); });
+      /* pointer */
+      var cross = s("rect", { y: P[0].y, height: yb - 14 - P[0].y, width: Math.max(2, cw).toFixed(1), "class": "fs-cross", visibility: "hidden" }), sel = s("rect", { y: P[0].y - 2, height: yb - 12 - P[0].y, width: Math.max(2, cw).toFixed(1), "class": "fs-sel", visibility: "hidden" });
+      svg.appendChild(sel); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: 0, width: pw, height: ht - 20, fill: "transparent", tabindex: 0, "class": "fs-hit", "aria-label": "Move across the charts with the left and right arrow keys; press Enter to show that statement’s changes." }); svg.appendChild(hit);
+      function at(i, e) {
+        i = Math.max(0, Math.min(n - 1, i)); hover = i; var m = D[i], r = svg.getBoundingClientRect(), c = moved(m.k);
+        cross.setAttribute("x", (mL + cw * i).toFixed(1)); cross.setAttribute("visibility", "visible"); readout(m);
+        var rowsT = [["var(--c-small)", "Target", m.st.rate ? rateText(m.st) + (c ? " (" + movedShort(c) + ")" : "") : "no exact target"], ["var(--c-pens)", "New words", m.share != null ? MM.pct(m.share, 0) : "n/a"], ["var(--c-rest)", "Length", MM.num(m.words, 0) + " words"], ["var(--c-hedge)", "Votes against", m.against != null ? String(m.against) : "not listed"]];
+        SUBJECTS.forEach(function (sb) { rowsT.push(["var(--c-foreign)", sb.name, String(m.men[sb.id])]); });
+        if (e && e.pointerType === "touch") { MM.hideTip(); return; }      // on a phone the readout under the charts carries the numbers
+        MM.showTip(MM.tipRows(label(m.st) + (m.st.unsched ? " · unscheduled" : ""), rowsT), e ? e.clientX : r.left + (mL + cw * i) * r.width / w, e ? e.clientY : r.top + 60);
+      }
+      function iAt(e) { var r = svg.getBoundingClientRect(); return Math.floor(((e.clientX - r.left) * w / r.width - mL) / cw); }
+      hit.addEventListener("pointermove", function (e) { at(iAt(e), e); });
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); MM.hideTip(); });
+      /* a mouse click opens the statement above; a tap on a phone only reads it out, and the button below opens it */
+      hit.addEventListener("click", function (e) { var i = Math.max(0, Math.min(n - 1, iAt(e))); at(i, e); MM.hideTip(); if (e.pointerType === "touch" || e.pointerType === "pen") return; open(D[i].k); });
+      hit.addEventListener("keydown", function (e) {
+        if (e.key === "ArrowLeft" || e.key === "ArrowRight") { e.preventDefault(); at((hover < 0 ? n - 1 : hover) + (e.key === "ArrowLeft" ? -1 : 1)); }
+        else if (e.key === "Enter" && hover >= 0) open(D[hover].k);
+      });
+      hit.addEventListener("blur", function () { cross.setAttribute("visibility", "hidden"); MM.hideTip(); });
+      TL.mark = function () { var i = -1; D.forEach(function (m, j) { if (m.k === cur) i = j; }); if (i < 0) { sel.setAttribute("visibility", "hidden"); return; } sel.setAttribute("x", (mL + cw * i).toFixed(1)); sel.setAttribute("visibility", "visible"); };
+      TL.mark();
+    }
+    TL = { mark: function () {}, draw: draw };
+    function setRange(r) { range = r; Array.prototype.forEach.call($("tl-range").children, function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-r") === r ? "true" : "false"); }); draw(); var L = M[M.length - 1]; readout(L); }
+    Array.prototype.forEach.call($("tl-range").children, function (b) { b.addEventListener("click", function () { setRange(b.getAttribute("data-r")); }); });
+    setRange(box.clientWidth < 560 ? "10" : "all");
+    if (window.ResizeObserver) { var lw = box.clientWidth; new ResizeObserver(function () { if (Math.abs(box.clientWidth - lw) > 2) { lw = box.clientWidth; draw(); } }).observe(box); }
+
+    /* what the charts say, in plain numbers */
+    var withShare = M.filter(function (m) { return m.share != null && m.st.d >= "2000"; }), big = withShare.slice().sort(function (a, b) { return b.share - a.share; }), longest = M.slice().sort(function (a, b) { return b.words - a.words; })[0];
+    var ten = withShare.slice(-80), same = ten.filter(function (m) { return m.share < 10; }).length, votes = S.filter(function (x) { return voteCount(x); }).map(function (x) { return { st: x, against: voteCount(x)[1] }; }), dis = votes.filter(function (m) { return m.against > 0; }).length, most = votes.slice().sort(function (a, b) { return b.against - a.against; })[0];
+    $("tl-say").textContent = "Most statements repeat most of the one before. In " + same + " of the last " + ten.length + " statements, fewer than 10% of the words were new. In " + big.filter(function (m) { return m.share > 50; }).length + " of the " + withShare.length + " statements since 2000, more than half of the words were new. The longest statement was " + label(longest.st) + ", at " + MM.num(longest.words, 0) + " words; the latest has " + MM.num(M[M.length - 1].words, 0) + ". " +
+      "Of the " + votes.length + " statements that list a vote, " + dis + " record at least one vote against; the most in one statement was " + most.against + ".";
+    /* table */
+    var tb = $("all-tbl"); tb.textContent = "";
+    for (i = S.length - 1; i >= 0; i--) (function (k) {
+      var st = S[k], m = null, v = voteCount(st), b; M.forEach(function (x) { if (x.k === k) m = x; }); c = moved(k);
+      b = h("button", { type: "button", cls: "fs-link", text: MM.day(st.d) }); b.addEventListener("click", function () { open(k); });
+      tb.appendChild(h("tr", null, h("td", null, b), h("td", { text: st.other ? "Unscheduled, other" : st.unsched ? "Unscheduled" : "Scheduled" }), h("td", { cls: "n", text: st.rate ? rateText(st) : "" }), h("td", { cls: "n", text: st.rate && c != null ? movedShort(c) : "" }),
+        h("td", { cls: "n", text: v ? v[0] + " to " + v[1] : "" }), h("td", { cls: "n", text: m && m.share != null ? MM.pct(m.share, 0) : "" }), h("td", { cls: "n", text: MM.num(prep(st) && st._words, 0) }), h("td", null, h("a", { href: st.url, target: "_blank", rel: "noopener", text: "Original" }))));
+    })(i);
+  }
+
+  function start(D) {
+    S = D.statements;
+    var L = S[S.length - 1], st = $("stamp"), yrs = {}; S.forEach(function (x) { yrs[x.d.slice(0, 4)] = 1; });
+    st.textContent = "";
+    [["Latest statement: ", MM.day(L.d)], [S.length + " statements since ", MM.day(S[0].d).replace(/^.*, /, "")], ["Source: ", "federalreserve.gov"]].forEach(function (p) { st.appendChild(h("li", null, p[0], h("b", { text: p[1] }))); });
+    $("n-all").textContent = String(S.length); $("n-other").textContent = ["No", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine"][S.filter(function (x) { return x.other; }).length] || String(S.filter(function (x) { return x.other; }).length); $("first-day").textContent = MM.day(S[0].d);
+    fillPick($("pick")); fillPick($("pick-vs"), true);
+    $("pick").addEventListener("change", function () { go(+this.value); });
+    $("pick-vs").addEventListener("change", function () { var b = +this.value; if (b === cur || (b < 0 && cur !== 0)) { this.value = String(base); return; } if (b > cur) { var t = cur; cur = b; b = t; } go(cur, b); });
+    $("prev").addEventListener("click", function () { go(cur - 1); }); $("next").addEventListener("click", function () { go(cur + 1); });
+    $("latest-btn").addEventListener("click", function () { go(S.length - 1); });
+    Array.prototype.forEach.call($("view").children, function (b) { b.addEventListener("click", function () { setView(b.getAttribute("data-v")); drawDiff(); }); });
+    setView(window.innerWidth >= 900 ? "two" : "one");
+    var m = /d=(\d{4}-\d\d-\d\d)(?:&vs=(\d{4}-\d\d-\d\d))?/.exec(location.hash), i0 = S.length - 1, b0 = null;
+    if (m) S.forEach(function (x, i) { if (x.d === m[1]) i0 = i; });
+    if (m && m[2]) S.forEach(function (x, i) { if (x.d === m[2] && i < i0) b0 = i; });
+    go(i0, b0);
+    setTimeout(function () { timeline(); }, 30);   // about 240 comparisons; after the first paint so the page shows at once
+  }
+  MM.load("../data/fed-statement.json", [start]);
+  return {};
+})();
+
+</script>
+</body>
+</html>

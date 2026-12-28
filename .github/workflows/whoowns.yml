@@ -1,0 +1,30 @@
+# Refresh data/who-owns.json for research/who-owns.html (who holds U.S. stocks, from the Fed's quarterly Z.1 accounts).
+# The Fed publishes Z.1 about the second week of March, June, September and December, at noon Eastern. So: the 13th,
+# 20th and 27th of those months (the later runs catch a late release or a corrected file).
+# A run that finds nothing new commits nothing. If the download or a check fails, fetch.py keeps the last published
+# numbers and the run stays green with the reason in the log.
+name: fetch who owns data
+on:
+  schedule:
+    - cron: "40 18 13,20,27 3,6,9,12 *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: whoowns, cancel-in-progress: false }
+jobs:
+  whoowns:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 research-src/who-owns/fetch.py --selfcheck && python3 research-src/who-owns/fetch.py
+      - run: 'tools/commit_data.sh "data: who owns" data/who-owns.json'
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods

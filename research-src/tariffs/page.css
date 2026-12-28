@@ -1,0 +1,166 @@
+  /* tariffs page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css. All classes here start with tf-. */
+  :root { --tf-inforce: #5fe39e; --tf-ended: #ff8f9a; --tf-wait: #ffb13b; }
+  :root[data-theme="light"] { --tf-inforce: #0c7a45; --tf-ended: #b3202f; --tf-wait: #8a5200; }
+  .sm-hero .deck { max-width: 52ch; }
+
+  /* working state: a chart line drawing itself */
+  .tf-load span { display: block; }
+  .tf-load svg { display: block; width: 100%; height: 64px; margin-top: 14px; overflow: visible; }
+  .tf-ld-grid { fill: none; stroke: var(--line); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .tf-ld-line { fill: none; stroke: var(--c-small); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 1; animation: tfDraw 1.6s cubic-bezier(.4, 0, .2, 1) infinite; }
+  @keyframes tfDraw { 0% { stroke-dashoffset: 1; opacity: 1; } 70% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+
+  .tf-glance { grid-template-columns: 1.3fr 1fr 1fr 1fr; }
+  .tf-glance .sm-tile .sm-num { font-size: clamp(34px, 3.4vw, 44px); font-variant-numeric: tabular-nums; }
+  .tf-glance .sm-tile.lead .sm-num { font-size: clamp(60px, 7vw, 84px); }
+  .tf-glance .sm-tile .say { font-size: 15px; }
+  .tf-glance .sm-tile.lead .say { font-size: 16.5px; }
+  @media (max-width: 1100px) { .tf-glance { grid-template-columns: 1fr 1fr 1fr; } .tf-glance .lead { grid-column: 1 / -1; } }
+  @media (max-width: 760px) { .tf-glance { grid-template-columns: 1fr; } }
+  .tf-stale { margin: 24px 0 0; padding: 14px 16px; border-left: 3px solid var(--flat); font-size: 14.5px; line-height: 1.5; color: var(--read); }
+  .tf-fair { margin: 22px 0 0; max-width: 60rem; padding: 14px 16px; border-left: 3px solid var(--line-2); background: var(--track); border-radius: 0 10px 10px 0; font-size: 15px; line-height: 1.55; color: var(--read); }
+  .tf-glance .sm-tile .delta { font-size: 13px; line-height: 1.45; }
+  /* the section bar: stays at the top of the screen, scrolls sideways on a phone, marks the section in view */
+  .tf-nav { position: sticky; top: 0; z-index: 20; margin-top: 26px; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  .tf-nav[hidden] { display: none; }
+  .tf-nav-in { max-width: 76rem; margin: 0 auto; padding: 8px 22px; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .tf-nav-in::-webkit-scrollbar { display: none; }
+  .tf-nav a { flex: none; font: 600 13px/1 var(--sans); color: var(--ink-2); text-decoration: none; padding: 8px 12px; border: 1px solid transparent; border-radius: 999px; white-space: nowrap; }
+  .tf-nav a:hover, .tf-nav a:focus-visible { color: var(--ink); border-color: var(--line-2); }
+  .tf-nav a.on { color: var(--bg); background: var(--ink); }
+  @media (max-width: 560px) { .tf-nav-in { padding: 7px 14px; } }
+  .tf-top { position: fixed; right: max(14px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); z-index: 25; font: 600 13px/1 var(--sans); color: var(--ink); text-decoration: none; padding: 11px 14px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--panel); box-shadow: 0 6px 20px rgba(0, 0, 0, .25); opacity: 0; pointer-events: none; transform: translateY(8px); transition: opacity .2s, transform .2s; }
+  .tf-top.on { opacity: 1; pointer-events: auto; transform: none; }
+  /* on a phone the button is small and see-through until touched, so it does not hide the end of a line; the page ends with room for it */
+  @media (max-width: 680px) { .tf-top { padding: 8px 10px; font-size: 12px; right: max(8px, env(safe-area-inset-right)); bottom: max(10px, env(safe-area-inset-bottom)); box-shadow: none; background: color-mix(in srgb, var(--panel) 55%, transparent); border-color: var(--line); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+    .tf-top.on { opacity: .5; } .tf-top.on:hover, .tf-top.on:focus-visible, .tf-top.on:active { opacity: 1; background: var(--panel); } }
+  .sm-sec, #top-now { scroll-margin-top: 54px; }
+  /* what applies now: the short list near the top */
+  .tf-now { margin-top: 16px; padding: 20px 22px; }
+  .tf-now h2 { margin: 0; font: 600 12px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2); }
+  .tf-now ul { margin: 12px 0 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 28px; }
+  .tf-now li { padding-left: 14px; border-left: 3px solid var(--tf-inforce); font-size: 15.5px; line-height: 1.45; }
+  .tf-now li:nth-child(3) { border-left-color: var(--tf-ended); } .tf-now li:nth-child(4) { border-left-color: var(--tf-wait); }
+  .tf-now li a { color: var(--ink); text-decoration: none; } .tf-now li a:hover, .tf-now li a:focus-visible { text-decoration: underline; }
+  .tf-now p { margin: 14px 0 0; font-size: 13.5px; color: var(--ink-2); } .tf-now p a { color: var(--ink); font-weight: 600; }
+  @media (max-width: 760px) { .tf-now ul { grid-template-columns: 1fr; } .tf-now { padding: 16px 14px; } }
+  /* a panel that starts folded: the title is the handle */
+  .tf-fold > summary { cursor: pointer; list-style: none; display: grid; grid-template-columns: 1fr auto; gap: 2px 14px; align-items: center; }
+  .tf-fold > summary::-webkit-details-marker { display: none; }
+  .tf-fold > summary::after { content: "Show"; grid-column: 2; grid-row: 1 / span 2; font: 600 12.5px/1 var(--sans); color: var(--ink); padding: 8px 12px; border: 1px solid var(--line-2); border-radius: 999px; }
+  .tf-fold[open] > summary::after { content: "Hide"; }
+  .tf-fold-t { font: 600 15px/1.35 var(--sans); color: var(--ink); } .tf-fold-s { grid-column: 1; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+  .tf-fold[open] > summary { margin-bottom: 6px; }
+  .tf-fold > summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; border-radius: 6px; }
+  .sm-key.tf-autokey { margin: 12px 0 2px; } .sm-key.tf-autokey[hidden] { display: none; }
+  .sm-notes { grid-template-columns: repeat(2, minmax(0, 1fr)); } @media (max-width: 760px) { .sm-notes { grid-template-columns: 1fr; } }
+
+  .sm-panel .tf-read { margin-top: 14px; font-size: 15px; line-height: 1.55; color: var(--read); }
+  .sm-chart .tf-mark { stroke: var(--ink-3); stroke-width: 1; stroke-dasharray: 3 3; }
+  .sm-chart .tf-markn circle { fill: var(--panel); stroke: var(--ink-3); stroke-width: 1; }
+  .sm-chart .tf-markn text { font: 600 10.5px var(--sans); fill: var(--ink); }
+  .sm-chart .tf-markn:focus-visible { outline: none; } .sm-chart .tf-markn:focus-visible circle { stroke: var(--ink); stroke-width: 2; }
+  .sm-chart .tf-col { fill: var(--tfc); }
+  .sm-chart .tf-hatch { fill: color-mix(in srgb, var(--tfc) 28%, transparent); stroke: var(--tfc); stroke-width: 1.2; }
+  .sm-chart path.tf-thin { stroke-width: 1.6; }
+  .tf-marks { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr)); gap: 6px 22px; font-size: 13px; line-height: 1.4; color: var(--ink-2); }
+  .tf-marks li { display: grid; grid-template-columns: 20px 1fr; gap: 8px; align-items: start; }
+  .tf-marks b { width: 18px; height: 18px; border-radius: 50%; border: 1px solid var(--ink-3); font: 600 10.5px/17px var(--sans); text-align: center; color: var(--ink); }
+  .tf-marks em { font-style: normal; font-weight: 600; color: var(--ink); }
+  .sm-key i.tf-tick { width: 3px; height: 14px; border-radius: 1px; background: var(--ink); }
+  .sm-key i.tf-hatchkey { background: color-mix(in srgb, var(--c-hedge) 28%, transparent); box-shadow: inset 0 0 0 1.2px var(--c-hedge); }
+
+  /* ranked rows */
+  .tf-list { margin-top: 14px; display: grid; gap: 1px; }
+  .tf-row { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 9.5rem; gap: 12px; align-items: center; padding: 6px; border-radius: 8px; font-size: 14.5px; color: var(--ink); }
+  .tf-row:hover { background: var(--track); } .tf-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .tf-row .nm { font-weight: 600; min-width: 0; }
+  .tf-row.tf-rest .nm { font-weight: 500; color: var(--ink-2); }
+  .tf-track { display: block; min-width: 0; }
+  .tf-bar { position: relative; display: block; height: 16px; }
+  .tf-bar i { display: block; height: 16px; border-radius: 0 4px 4px 0; min-width: 2px; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .tf-bar u { position: absolute; top: -3px; bottom: -3px; width: 3px; margin-left: -1.5px; border-radius: 1px; background: var(--ink); box-shadow: 0 0 0 1.5px var(--panel); text-decoration: none; }
+  .tf-row .val { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .tf-row .val b { font: 600 14px/1 var(--sans); } .tf-row .val small { font: 500 12px/1 var(--sans); color: var(--ink-3); }
+  .tf-drow { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 8.5rem; }
+  .tf-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .tf-div .l { display: flex; justify-content: flex-end; border-right: 1px solid var(--line-2); height: 24px; align-items: center; }
+  .tf-div .r { display: flex; height: 24px; align-items: center; }
+  .tf-div i { display: block; height: 16px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .tf-div .r i { border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .tf-div .l i { border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .tf-div i.tf-neg { background: repeating-linear-gradient(135deg, var(--tfc) 0 5px, transparent 5px 8px); box-shadow: inset 0 0 0 1.5px var(--tfc); }
+  .tf-row.tf-lead { margin-bottom: 6px; padding-bottom: 12px; border-bottom: 1px solid var(--line); border-radius: 8px 8px 0 0; }
+  .tf-pairs { margin-top: 16px; display: grid; gap: 14px; }
+  .tf-pair { border-radius: 8px; outline-offset: 4px; display: grid; grid-template-columns: minmax(0, 11rem) minmax(0, 1fr); gap: 12px; align-items: center; font-size: 14.5px; }
+  .tf-pair .nm { font-weight: 600; color: var(--ink); }
+  .tf-pairbars { display: grid; gap: 3px; }
+  .tf-pb { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr) 4.6rem; gap: 8px; align-items: center; }
+  .tf-pb small { font: 500 12px/1 var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .tf-pb i { display: block; height: 11px; border-radius: 0 3px 3px 0; min-width: 2px; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .tf-pb b { font: 600 13px/1 var(--sans); color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .tf-two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; } .tf-two .sm-panel { min-width: 0; }
+  @media (max-width: 900px) { .tf-two { grid-template-columns: 1fr; gap: 0; } }
+  @media (max-width: 640px) {
+    .tf-row, .tf-drow { grid-template-columns: minmax(0, 1fr) auto; row-gap: 6px; padding: 8px 4px; }
+    .tf-row .tf-track, .tf-row .tf-div { grid-column: 1 / -1; grid-row: 2; }
+    .tf-row .val { flex-direction: row; align-items: baseline; gap: 8px; }
+    .tf-pair { grid-template-columns: 1fr; gap: 6px; }
+  }
+
+  /* the hand-kept list */
+  .tf-checked { margin: 22px 0 0; padding: 16px 18px; border-left: 3px solid var(--flat); font-size: 14.5px; line-height: 1.55; color: var(--ink-2); max-width: 60rem; }
+  .tf-checked b { display: block; font: 600 17px/1.3 var(--sans); color: var(--ink); margin-bottom: 4px; }
+  .tf-gh { margin: 34px 0 0; display: flex; align-items: center; gap: 10px; font: 600 12px/1 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--ink-2); }
+  .tf-gh span { font: 600 11.5px/1 var(--sans); letter-spacing: 0; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--line-2); color: var(--ink); }
+  /* cards in a row share one height; the sources line sits at the bottom of each */
+  .tf-acts { margin-top: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+  .tf-acts.tf-acts-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 1040px) { .tf-acts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 680px) { .tf-acts, .tf-acts.tf-acts-2 { grid-template-columns: minmax(0, 1fr); } }
+  .tf-act { padding: 18px 18px 14px; border-top: 3px solid var(--tf-inforce); scroll-margin-top: 64px; display: flex; flex-direction: column; }
+  .tf-act .tf-act-b { flex: 1; }
+  .tf-act.tf-wide { grid-column: 1 / -1; }
+  @media (min-width: 900px) { .tf-act.tf-wide { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 32px; } .tf-act.tf-wide .tf-src { grid-column: 1 / -1; } .tf-act.tf-wide .tf-act-b .tf-covers { margin-top: 0; } }
+  .tf-act.tf-s-struck_down, .tf-act.tf-s-expired { border-top-color: var(--tf-ended); }
+  .tf-act.tf-s-paused, .tf-act.tf-s-proposed, .tf-act.tf-s-scheduled, .tf-act.tf-s-refunds { border-top-color: var(--tf-wait); }
+  .tf-act header { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  .tf-act h4 { margin: 0; font: 600 16px/1.3 var(--sans); color: var(--ink); text-wrap: balance; }
+  .tf-chip { flex: none; font: 600 10.5px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; padding: 5px 8px; border-radius: 999px; border: 1px solid currentColor; color: var(--tf-inforce); white-space: nowrap; }
+  .tf-s-struck_down .tf-chip, .tf-s-expired .tf-chip { color: var(--tf-ended); }
+  .tf-s-paused .tf-chip, .tf-s-proposed .tf-chip, .tf-s-scheduled .tf-chip, .tf-s-refunds .tf-chip { color: var(--tf-wait); }
+  .tf-rate { margin: 12px 0 0; font: 600 24px/1.15 var(--sans); letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .tf-s-struck_down .tf-rate, .tf-s-expired .tf-rate { text-decoration: line-through; text-decoration-thickness: 1.5px; color: var(--ink-2); }
+  .tf-note { margin: 6px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+  .tf-covers { margin: 12px 0 0; font-size: 14px; line-height: 1.5; color: var(--read); }
+  .tf-status { margin: 10px 0 0; padding-left: 10px; border-left: 2px solid var(--line-2); font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+  .tf-meta { margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; color: var(--read); }
+  .tf-meta b { font: 600 10.5px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); margin-right: 5px; }
+  .tf-src { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 13px; }
+  .tf-src summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+  .tf-src p { margin: 8px 0 0; color: var(--ink-2); line-height: 1.5; }
+  .tf-src ul { margin: 8px 0 0; padding-left: 18px; color: var(--ink-2); } .tf-src li { margin: 0 0 .4em; } .tf-src a { color: var(--ink); }
+  .tf-abroad ul { margin: 12px 0 0; padding-left: 18px; font-size: 14.5px; line-height: 1.6; color: var(--read); max-width: 52rem; }
+  .tf-abroad li { margin: 0 0 .7em; } .tf-abroad b { color: var(--ink); } .tf-abroad li i { font-style: normal; color: var(--ink-2); }
+  .tf-inl { display: block; font-size: 13px; color: var(--ink-3); } .tf-inl a { color: var(--ink-2); }
+  .tf-sum-n, .tf-next-m { display: none; }
+  /* on a phone a card shows its name, status and rate; a tap on the last line opens the rest */
+  @supports selector(:has(*)) { @media (max-width: 680px) {
+    .tf-act .tf-note:not(.tf-next), .tf-act .tf-act-b { display: none; } .tf-act:has(.tf-src[open]) .tf-note, .tf-act:has(.tf-src[open]) .tf-act-b { display: block; }
+    .tf-act .tf-next-m { display: block; } .tf-act:has(.tf-src[open]) .tf-next-m { display: none; }      /* the open card shows the start date in its own line */
+    .tf-sum-w { display: none; } .tf-sum-n { display: inline; }
+  } }
+  @media (min-width: 1100px) { .tf-lists .tf-row { grid-template-columns: minmax(0, 10.5rem) minmax(0, 1fr) 6.2rem; } }
+  @media (max-width: 1099px) { .tf-two.tf-lists { grid-template-columns: 1fr; gap: 0; } }
+  .tf-two .sm-panel { display: flex; flex-direction: column; } .tf-two .sm-panel > details.sm-d { margin-top: auto; } .tf-two .sm-panel > .tf-read { margin-bottom: 16px; }
+  .tf-notefold > summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .tf-notefold > summary::-webkit-details-marker { display: none; }
+  .tf-notefold > summary h3 { margin: 0; }
+  .tf-notefold > summary::after { content: "Show"; font: 600 12.5px/1 var(--sans); color: var(--ink); padding: 7px 11px; border: 1px solid var(--line-2); border-radius: 999px; }
+  .tf-notefold[open] > summary::after { content: "Hide"; } .tf-notefold[open] > summary { margin-bottom: 12px; }
+  .sm-notes { align-items: start; }
+  /* the shared site header is a few pixels too wide for the narrowest phones; on this page it may wrap */
+  @media (max-width: 360px) { header.site .tools { flex-wrap: wrap; row-gap: 6px; max-width: 100%; } }
+  @media (max-width: 380px) { .end .btn { white-space: normal; max-width: 100%; } }
+  @media (prefers-reduced-motion: reduce) { .tf-bar i, .tf-div i, .tf-pb i { animation: none; } .tf-ld-line { animation: none; stroke-dashoffset: 0; } }
+  @media print { .tf-nav, .tf-top, .tf-load { display: none !important; } }

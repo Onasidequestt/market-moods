@@ -1,0 +1,52 @@
+# Refresh data/tariffs.json for research/tariffs.html (the tariff rate charged at entry, trade by country and product,
+# Treasury customs receipts and refunds, import and consumer prices, factory jobs and output).
+# The Census Bureau posts each month's trade files in the first or second week, about five weeks after month end; the
+# Monthly Treasury Statement comes on about the 8th business day; price indexes mid-month; the Daily Treasury Statement
+# every business day. So: Tuesday and Friday mornings. On the 16th a deeper run also checks every month's file date
+# and re-reads any month the Census Bureau has revised (it revises the whole prior year each June).
+# fetch.py reads the quick sources first and saves each trade month as it is read. It stops starting new months after
+# --budget minutes and leaves the rest on a to-do list inside the file, which the next run (deep or not) picks up;
+# so the commit step runs even if the fetch step is cut short. A run that finds nothing new commits nothing. A source that fails keeps its last published numbers (fetch.py), the
+# reason is shown on the page, and the run stays green with the reason in the log.
+# The list of tariff actions (research-src/tariffs/actions.json) is hand-kept and is NOT touched by this workflow.
+name: fetch tariffs data
+on:
+  schedule:
+    - cron: "40 14 * * 2,5"
+    - cron: "40 15 16 * *"
+  workflow_dispatch:
+    inputs:
+      deep:
+        description: "Re-check every month's file date (slow)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: { group: tariffs, cancel-in-progress: false }
+jobs:
+  tariffs:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      # The size and date of each Census file already read. Kept in the runner cache, not in the repository, so a file
+      # reposted with the same numbers is remembered without a commit or a deploy. A lost cache costs one re-read.
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/market-moods/tariffs-stamps.json
+          key: tariffs-stamps-${{ github.run_id }}
+          restore-keys: tariffs-stamps-
+      - run: python3 research-src/tariffs/fetch.py --selfcheck
+      - run: python3 research-src/tariffs/fetch.py --budget 35 ${{ (github.event.schedule == '40 15 16 * *' || inputs.deep) && '--deep' || '' }}
+        timeout-minutes: 50
+      - run: 'tools/commit_data.sh "data: tariffs" data/tariffs.json'
+        if: ${{ always() }}
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods

@@ -312,6 +312,54 @@
       "updated": "2026-12-18"
     },
     {
+      "id": "tariffs",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "tariffs.html",
+      "title": "Tariffs: What Is Being Charged, and What Has Changed",
+      "subtitle": "The rate charged at entry, the tariffs in force today, and trade, prices and factories since",
+      "summary": "Census Bureau, Treasury and Labor Department records of the tariff rate charged on U.S. imports by country and by product, the duties and refunds reaching the Treasury, and what has happened to imports, exports, prices and factories since. The list of tariffs in force is kept by hand, each item with its official source and the date it was last checked.",
+      "facts": [
+        "6.3% charged on imports in October 2026, against 2.4% in 2024",
+        "$150 billion in customs refunds paid from March to November 2026",
+        "Refreshes twice a week"
+      ],
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "fed-statement",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "fed-statement.html",
+      "title": "What Changed in the Fed's Statement",
+      "subtitle": "The words added and dropped after each interest-rate meeting",
+      "summary": "Each Federal Reserve policy statement set beside the one before it, with the added and dropped words marked, the rate decision and the vote. Any two statements can be compared, back to 1994.",
+      "facts": [
+        "248 statements since 1994",
+        "Latest: December 9, 2026",
+        "Checks for a new statement on meeting afternoons"
+      ],
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "who-owns",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "who-owns.html",
+      "title": "Who Owns the U.S. Stock Market",
+      "subtitle": "Households, funds, pensions, insurers and foreign investors since 1945",
+      "summary": "Federal Reserve records of who holds U.S. stocks, in dollars and as a share of the total, every year since 1945 and every quarter since 1952, with households counted both directly and through funds and retirement accounts.",
+      "facts": [
+        "Households and nonprofits held 42.4% directly at the end of September 2026",
+        "94.8% in 1945",
+        "Refreshes each quarter"
+      ],
+      "updated": "2026-12-28"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

@@ -1,0 +1,720 @@
+{
+  "checked": "2026-12-28",
+  "note": "Hand-kept. Every entry was read in the linked primary source on the 'checked' date. See README.md for how to re-check. 'q' is a short quote (or a list of quotes) from the source that the re-check script looks for. 'laws' explains each law once; an action points to it with 'law_id' and may add a 'law_note'. 'summary' is the short list shown near the top of the page.",
+  "marks": [
+    {
+      "m": "2018-03",
+      "t": "Steel and aluminum tariffs start",
+      "s": "Steel, aluminum"
+    },
+    {
+      "m": "2018-07",
+      "t": "First tariffs on Chinese goods under Section 301",
+      "s": "China list 1"
+    },
+    {
+      "m": "2025-02",
+      "t": "Emergency-powers tariffs on Canada, Mexico and China are ordered",
+      "s": "Emergency tariffs"
+    },
+    {
+      "m": "2025-04",
+      "t": "Emergency-powers tariffs on nearly all countries are ordered; car tariffs start",
+      "s": "All countries"
+    },
+    {
+      "m": "2026-02",
+      "t": "Supreme Court rules against the emergency-powers tariffs; a 10% surcharge replaces them for 150 days",
+      "s": "Court ruling"
+    },
+    {
+      "m": "2026-07",
+      "t": "The 10% surcharge lapses; Section 301 tariffs on 60 economies start",
+      "s": "Section 301"
+    }
+  ],
+  "actions": [
+    {
+      "id": "s301-60",
+      "group": "now",
+      "status": "in_force",
+      "name": "Tariffs on most goods from 60 economies",
+      "covers": "Most goods from 60 economies, among them China, the European Union, Japan, South Korea, Canada, Mexico, India, Vietnam, the United Kingdom and Brazil. Goods already under a national-security tariff are exempt, with other listed exemptions. Goods from Canada and Mexico that enter free of duty under the U.S.-Mexico-Canada trade agreement are also exempt.",
+      "rate": "10% or 12.5%, by country",
+      "rate_note": "10% for 17 named economies, among them Canada, Mexico, India and the United Kingdom. For the European Union and Taiwan the normal duty is topped up to 10%. For Japan, South Korea and Switzerland it is topped up to 12.5%. Every other economy on the list: 12.5%.",
+      "started": "2026-07-24",
+      "status_text": "In force since July 24, 2026. Some importers have sued in the Court of International Trade to cancel these tariffs; we found no ruling.",
+      "sources": [
+        {
+          "label": "U.S. Trade Representative notice, Federal Register, July 28, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/07/28/2026-15181/notice-of-actions-in-section-301-investigations-of-acts-policies-and-practices-of-various-economies",
+          "q": [
+            "the Trade Representative has determined 12.5 percent is the appropriate rate of Section 301 duty",
+            "shall not apply to any products of Canada entered free of duty under the United States-Mexico-Canada Agreement",
+            "shall not apply to any products of Mexico entered free of duty under the United States-Mexico-Canada Agreement"
+          ]
+        },
+        {
+          "label": "Congressional Research Service, report R48435, updated December 9, 2026",
+          "url": "https://www.congress.gov/crs-product/R48435",
+          "q": "Some importers have filed a putative class-action lawsuit seeking to nullify and obtain refunds of these forced labor tariffs"
+        }
+      ],
+      "law_id": "s301",
+      "law_note": "These investigations concern imports made with forced labor."
+    },
+    {
+      "id": "s232-metals",
+      "group": "now",
+      "status": "in_force",
+      "name": "Steel, aluminum and copper, and products made from them",
+      "covers": "Steel, aluminum, most copper articles and listed products made from them, from all countries.",
+      "rate": "50% or 25%",
+      "rate_note": "50% on the main list and 25% on a second list of products, charged on the full value of the product since April 6, 2026. Lower rates apply for some partners, such as 15% in all for certain goods from Japan, South Korea, the European Union and others.",
+      "started": "2018-03",
+      "status_text": "In force. First set in March 2018; the copper tariff began August 1, 2025; the rates were reorganized on April 6 and June 8, 2026.",
+      "sources": [
+        {
+          "label": "Proclamation of April 2, 2026, Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/04/09/2026-06960/strengthening-actions-taken-to-adjust-imports-of-aluminum-steel-and-copper-into-the-united-states",
+          "q": "shall apply to the full customs value of the imported product, regardless of metal content"
+        },
+        {
+          "label": "Proclamation of June 1, 2026, Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/06/04/2026-11314/further-adjusting-the-tariff-regimes-for-imports-of-aluminum-steel-and-copper-into-the-united-states",
+          "q": "shall be 15 percent"
+        },
+        {
+          "label": "Copper proclamation, Federal Register, August 5, 2025",
+          "url": "https://www.federalregister.gov/documents/2025/08/05/2025-14893/adjusting-imports-of-copper-into-the-united-states",
+          "q": "shall be subject to a 50 percent tariff"
+        }
+      ],
+      "law_id": "s232"
+    },
+    {
+      "id": "s232-autos",
+      "group": "now",
+      "status": "in_force",
+      "name": "Cars, light trucks and car parts",
+      "covers": "Passenger vehicles, light trucks and listed parts. Vehicles that qualify under the U.S.-Mexico-Canada trade agreement pay only on their non-U.S. content.",
+      "rate": "25%",
+      "rate_note": "15% in all, normal duty included, for Japan and the European Union. For the United Kingdom, 10% on up to 100,000 cars a year.",
+      "started": "2025-04-03",
+      "status_text": "In force since April 3, 2025. We found no later change to the rate.",
+      "sources": [
+        {
+          "label": "Proclamation 10908, Federal Register, April 3, 2025",
+          "url": "https://www.federalregister.gov/documents/2025/04/03/2025-05930/adjusting-imports-of-automobiles-and-automobile-parts-into-the-united-states",
+          "q": "on or after 12:01 a.m. eastern daylight time on April 3, 2025"
+        },
+        {
+          "label": "Notice carrying out the U.S.-Japan agreement, Federal Register, September 16, 2025",
+          "url": "https://www.federalregister.gov/documents/2025/09/16/2025-17908/implementing-certain-tariff-related-elements-of-the-united-states-japan-agreement",
+          "q": "are 15 percent"
+        },
+        {
+          "label": "Notice carrying out the U.S.-EU framework, Federal Register, September 25, 2025",
+          "url": "https://www.federalregister.gov/documents/2025/09/25/2025-18660/implementing-certain-tariff-related-elements-of-the-us-eu-framework-on-an-agreement-on-reciprocal",
+          "q": "combined tariff rate of fifteen percent ad valorem"
+        },
+        {
+          "label": "Order carrying out the U.S.-U.K. deal, Federal Register, June 23, 2025",
+          "url": "https://www.federalregister.gov/documents/2025/06/23/2025-11473/implementing-the-general-terms-of-the-united-states-of-america-united-kingdom-economic-prosperity",
+          "q": "an annual quota of 100,000 vehicles for United Kingdom automotive imports at a 10 percent tariff rate"
+        }
+      ],
+      "law_id": "s232"
+    },
+    {
+      "id": "s232-wood",
+      "group": "now",
+      "status": "in_force",
+      "name": "Lumber, upholstered furniture, kitchen cabinets and vanities",
+      "covers": "Softwood timber and lumber; upholstered wooden furniture; kitchen cabinets and vanities.",
+      "rate": "10% lumber, 25% furniture and cabinets",
+      "rate_note": "Scheduled to rise on January 1, 2027, to 30% on upholstered furniture and 50% on cabinets and vanities.",
+      "started": "2025-10-14",
+      "status_text": "In force since October 14, 2025. An increase is scheduled for January 1, 2027.",
+      "sources": [
+        {
+          "label": "Proclamation 10976, Federal Register, October 6, 2025",
+          "url": "https://www.federalregister.gov/documents/2025/10/06/2025-19482/adjusting-imports-of-timber-lumber-and-their-derivative-products-into-the-united-states",
+          "q": "shall be subject to a 10 percent ad valorem duty rate"
+        },
+        {
+          "label": "Amendment of December 31, 2025, Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/01/09/2026-00327/amendments-to-adjusting-imports-of-timber-lumber-and-their-derivative-products-into-the-united",
+          "q": "Effective January 1, 2027, the duty rate in clause 2 shall increase to 30 percent and the duty rate in clause 3 shall increase to 50 percent"
+        }
+      ],
+      "law_id": "s232"
+    },
+    {
+      "id": "s232-pharma",
+      "group": "now",
+      "status": "in_force",
+      "name": "Patented medicines",
+      "covers": "Patented medicines and their ingredients. Generic medicines are not covered.",
+      "rate": "100%",
+      "rate_note": "Lower rates apply to companies with approved plans to make medicines in the United States, and to listed partners.",
+      "started": "2026-07-31",
+      "status_text": "In force: from July 31, 2026, for a first list of companies and from September 29, 2026, for the rest.",
+      "sources": [
+        {
+          "label": "Proclamation of April 2, 2026, Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/04/09/2026-06956/adjusting-imports-of-pharmaceuticals-and-pharmaceutical-ingredients-into-the-united-states",
+          "q": "July 31, 2026, for the companies listed in Annex III to this proclamation and September 29, 2026, for other companies"
+        }
+      ],
+      "law_id": "s232"
+    },
+    {
+      "id": "s232-drones",
+      "group": "now",
+      "status": "in_force",
+      "name": "Drones",
+      "covers": "Drones, their docking stations and key components.",
+      "rate": "100% or 25%",
+      "started": "2026-09-03",
+      "status_text": "In force since September 3, 2026. A further list starts February 9, 2027.",
+      "sources": [
+        {
+          "label": "Proclamation of August 13, 2026, Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/08/19/2026-16979/adjusting-imports-of-unmanned-aircraft-systems-and-unmanned-aircraft-systems-components-into-the",
+          "q": [
+            "100 percent for the UAS and UAS docking stations and critical components listed in Annex I",
+            "on or after 12:01 a.m. eastern time on February 9, 2027, for the UAS components listed in Annex III"
+          ]
+        }
+      ],
+      "law_id": "s232",
+      "rate_note": "100% on drones, docking stations and critical components on the main list; 25% on a second list of drones. A third list, of components, is scheduled to start at 25% on February 9, 2027."
+    },
+    {
+      "id": "s301-china",
+      "group": "now",
+      "status": "in_force",
+      "name": "Older tariffs on Chinese goods",
+      "covers": "Four lists of Chinese goods set in 2018 and 2019, with higher rates added from 2024 on goods such as electric vehicles, solar cells and computer chips.",
+      "rate": "25% on the first two lists; 100% on electric vehicles",
+      "rate_note": "The first two lists (2018) carry 25%. The 2024 changes raised electric vehicles to 100%.",
+      "started": "2018-07-06",
+      "status_text": "In force. On October 7, 2026, the Trade Representative said the tariffs continue while a second four-year review runs.",
+      "sources": [
+        {
+          "label": "U.S. Trade Representative, continuation notice, Federal Register, October 7, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/10/07/2026-20510/continuation-of-actions-chinas-acts-policies-and-practices-related-to-technology-transfer",
+          "q": "the actions have not terminated and will remain in effect"
+        },
+        {
+          "label": "Second four-year review notice, Federal Register, May 6, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/05/06/2026-08806/initiation-of-second-four-year-review-process-chinas-acts-policies-and-practices-related-to",
+          "q": "effective July 6, 2018 (List 1)"
+        },
+        {
+          "label": "2024 changes, Federal Register, September 18, 2024",
+          "url": "https://www.federalregister.gov/documents/2024/09/18/2024-21217/notice-of-modification-chinas-acts-policies-and-practices-related-to-technology-transfer",
+          "q": "Increase rate to 100% in 2024"
+        }
+      ],
+      "law_id": "s301"
+    },
+    {
+      "id": "s338-canada",
+      "group": "now",
+      "status": "in_force",
+      "name": "Listed Canadian goods",
+      "covers": "Listed Canadian goods, among them alcoholic drinks, dairy products, paper and wood products, sports equipment and household items. The three proclamations of July 20, 2026, cite Canada's treatment of U.S. alcoholic drinks, dairy products and motor vehicles. Some listed goods have been barred from import altogether since September 29, 2026.",
+      "rate": "50%",
+      "started": "2026-08-22",
+      "status_text": "In force since August 22, 2026. The list of goods was changed on September 15 and October 30, 2026. An importer has asked the Court of International Trade to cancel these tariffs; we found no ruling.",
+      "sources": [
+        {
+          "label": "Proclamation of July 20, 2026 (finding on motor vehicles), Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/07/23/2026-14997/imposing-additional-duties-to-offset-canadian-discrimination-against-the-commerce-of-the-united",
+          "q": "shall be subject to an additional ad valorem duty of 50 percent"
+        },
+        {
+          "label": "Proclamation of July 20, 2026 (finding on dairy), Federal Register",
+          "url": "https://www.federalregister.gov/d/2026-14992",
+          "q": "an additional ad valorem duty of 50 percent on certain products of Canada"
+        },
+        {
+          "label": "Proclamation of July 20, 2026 (finding on alcoholic drinks), Federal Register",
+          "url": "https://www.federalregister.gov/d/2026-14991",
+          "q": "an additional ad valorem duty of 50 percent on certain products of Canada"
+        },
+        {
+          "label": "Start date, Federal Register, August 24, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/08/24/2026-17294/temporary-suspension-of-additional-duties-to-offset-canadian-discrimination-against-the-commerce-of",
+          "q": "shall be 12:01 a.m. eastern time on August 22, 2026"
+        },
+        {
+          "label": "Import ban, Federal Register, September 14, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/09/14/2026-18837/excluding-certain-canadian-products-from-importation-into-the-united-states-in-response-to-continued",
+          "q": "on or after 12:01 a.m. eastern time on September 29, 2026"
+        },
+        {
+          "label": "First change to the list, Federal Register, September 14, 2026",
+          "url": "https://www.federalregister.gov/d/2026-18838",
+          "q": "on or after 12:01 a.m. eastern time on September 15, 2026"
+        },
+        {
+          "label": "Latest change to the list, Federal Register, October 30, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22292/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset",
+          "q": "on or after 12:01 a.m. eastern time on October 30, 2026"
+        },
+        {
+          "label": "Congressional Research Service, report R48435, updated December 9, 2026",
+          "url": "https://www.congress.gov/crs-product/R48435",
+          "q": [
+            "including alcoholic beverages, dairy products, paper and wood products, sports equipment, and household items",
+            "asking the CIT to invalidate and order refunds of the Section 338 tariffs"
+          ]
+        }
+      ],
+      "law_id": "s338"
+    },
+    {
+      "id": "de-minimis",
+      "group": "now",
+      "status": "in_force",
+      "name": "No more duty-free entry for small packages",
+      "covers": "Shipments worth $800 or less, from every country, which used to enter free of duty. They now pay the normal duty, which is the rate in the regular U.S. tariff schedule, plus any added tariff that applies.",
+      "rate": "Normal duties apply",
+      "started": "2025-08-29",
+      "status_text": "In force since August 29, 2025. It was not ended by the Supreme Court ruling, and the Court of International Trade upheld it on August 13, 2026.",
+      "sources": [
+        {
+          "label": "Executive Order 14324, Federal Register, August 5, 2025",
+          "url": "https://www.federalregister.gov/documents/2025/08/05/2025-14897/suspending-duty-free-de-minimis-treatment-for-all-countries",
+          "q": "on or after 12:01 a.m. eastern daylight time on August 29, 2025"
+        },
+        {
+          "label": "Customs rule, Federal Register, June 24, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other",
+          "q": "indefinite suspension of the de minimis administrative exemption"
+        },
+        {
+          "label": "Court of International Trade, Slip Opinion 26-94, August 13, 2026",
+          "url": "https://www.cit.uscourts.gov/sites/cit/files/26-94.pdf",
+          "q": "we hold that IEEPA authorizes the President’s rescission of the de minimis exemption"
+        }
+      ],
+      "law_id": "customs"
+    },
+    {
+      "id": "s232-polysilicon",
+      "group": "now",
+      "status": "in_force",
+      "name": "Polysilicon, solar cells and panels",
+      "covers": "Polysilicon and the wafers, solar cells and panels made from it.",
+      "rate": "15%, plus minimum import prices",
+      "started": "2026-12-04",
+      "status_text": "In force since December 4, 2026.",
+      "sources": [
+        {
+          "label": "Proclamation of August 6, 2026, Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/08/11/2026-16400/adjusting-imports-of-polysilicon-and-its-derivatives-into-the-united-states",
+          "q": [
+            "shall be subject to an additional 15 percent ad valorem rate of duty",
+            "(i) $21 per kilogram for polysilicon"
+          ]
+        }
+      ],
+      "law_id": "s232",
+      "rate_note": "Imports must also be priced at or above set minimums, starting at $21 per kilogram for polysilicon."
+    },
+    {
+      "id": "s232-trucks",
+      "group": "now",
+      "status": "in_force",
+      "name": "Medium and heavy trucks, truck parts and buses",
+      "covers": "Medium- and heavy-duty vehicles, their main parts, and buses.",
+      "rate": "25% (buses 10%)",
+      "started": "2025-11-01",
+      "status_text": "In force since November 1, 2025. We found no later change.",
+      "sources": [
+        {
+          "label": "Proclamation of October 17, 2025, Federal Register",
+          "url": "https://www.federalregister.gov/documents/2025/10/22/2025-19639/adjusting-imports-of-medium--and-heavy-duty-vehicles-medium--and-heavy-duty-vehicle-parts-and-buses",
+          "q": "shall be subject to a 25 percent ad valorem duty rate, except for buses"
+        }
+      ],
+      "law_id": "s232"
+    },
+    {
+      "id": "s232-semis",
+      "group": "now",
+      "status": "in_force",
+      "name": "Certain computer chips",
+      "covers": "A defined list of semiconductor products, with exemptions for several uses.",
+      "rate": "25%",
+      "started": "2026-01-15",
+      "status_text": "In force since January 15, 2026. We found no later change.",
+      "sources": [
+        {
+          "label": "Proclamation of January 14, 2026, Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/01/20/2026-01052/adjusting-imports-of-semiconductors-semiconductor-manufacturing-equipment-and-their-derivative",
+          "q": "will be subject to a 25 percent ad valorem duty rate"
+        }
+      ],
+      "law_id": "s232"
+    },
+    {
+      "id": "s301-brazil",
+      "group": "now",
+      "status": "in_force",
+      "name": "Brazil",
+      "covers": "All imports from Brazil, with listed exemptions.",
+      "rate": "25%",
+      "started": "2026-07-22",
+      "status_text": "In force since July 22, 2026. A change for some sugar products and aircraft was proposed on November 30, 2026, and is not decided.",
+      "sources": [
+        {
+          "label": "U.S. Trade Representative notice, Federal Register, July 20, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/07/20/2026-14542/notice-of-action-brazils-acts-policies-and-practices-related-to-digital-trade-and-electronic-payment",
+          "q": "imposing 25 percent tariffs on all imports of Brazil, with certain exemptions"
+        }
+      ],
+      "law_id": "s301"
+    },
+    {
+      "id": "ieepa",
+      "group": "ended",
+      "status": "struck_down",
+      "name": "Emergency-powers tariffs of 2025",
+      "covers": "The 2025 tariffs on most goods from Canada, Mexico and China, and the tariff of at least 10% on imports from nearly every country, with higher rates for dozens of them.",
+      "rate": "10% to 25% and higher, by country",
+      "started": "2025-02",
+      "ended": "2026-02-24",
+      "status_text": "Struck down. On February 20, 2026, the Supreme Court held that this law does not let the president set tariffs. Customs stopped collecting them on February 24, 2026.",
+      "sources": [
+        {
+          "label": "Supreme Court, Learning Resources v. Trump, February 20, 2026",
+          "url": "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf",
+          "q": "Held: IEEPA does not authorize the President to impose tariffs."
+        },
+        {
+          "label": "Executive order ending the tariffs, Federal Register, February 25, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03832/ending-certain-tariff-actions",
+          "q": "shall no longer be in effect and, as soon as practicable, shall no longer be collected"
+        },
+        {
+          "label": "Customs message on the end of collection",
+          "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9",
+          "q": "on or after 12:00 a.m. eastern time on February 24, 2026"
+        }
+      ],
+      "law_id": "ieepa"
+    },
+    {
+      "id": "s122",
+      "group": "ended",
+      "status": "expired",
+      "name": "Temporary 10% surcharge on most imports",
+      "covers": "Most imports, with exceptions such as goods under national-security tariffs and qualifying goods from Canada and Mexico.",
+      "rate": "10%",
+      "started": "2026-02-24",
+      "ended": "2026-07-24",
+      "status_text": "Expired. It ran its 150 days and lapsed on July 24, 2026. On May 7, 2026, the Court of International Trade ruled it invalid for three importers that had sued, the State of Washington and two companies, and declined a wider order. An appeals court paused that ruling on June 11, and the appeal is pending.",
+      "sources": [
+        {
+          "label": "Proclamation 11012, Federal Register, February 25, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03824/imposing-a-temporary-import-surcharge-to-address-fundamental-international-payments-problems",
+          "q": "a temporary import surcharge of 10 percent ad valorem"
+        },
+        {
+          "label": "Congressional Research Service, report R48435",
+          "url": "https://www.congress.gov/crs-product/R48435",
+          "q": "lapsed on July 24, 2026"
+        },
+        {
+          "label": "Court of International Trade, Slip Opinion 26-47, May 7, 2026",
+          "url": "https://www.cit.uscourts.gov/sites/cit/files/26-47.pdf",
+          "q": [
+            "Proclamation No. 11012 is invalid",
+            "Accordingly, the court declines to enter a universal injunction."
+          ]
+        }
+      ],
+      "law_id": "s122"
+    },
+    {
+      "id": "refunds",
+      "group": "refunds",
+      "status": "refunds",
+      "name": "Refunds of the emergency-powers tariffs",
+      "covers": "Duties paid under the struck-down tariffs, returned with interest. Customs pays the importer of record (the company that brought the goods in) or a party the importer names.",
+      "rate": "About $138.73 billion accepted so far",
+      "started": "2026-04-20",
+      "status_text": "Being paid. Customs told the court it had collected about $166 billion as of March 4, 2026, and that about $138.73 billion in refunds had been accepted for processing as of November 24, 2026. On December 18, 2026, the court extended the same relief to a class of importers.",
+      "sources": [
+        {
+          "label": "Customs declaration to the court, March 2026",
+          "url": "https://www.cit.uscourts.gov/sites/cit/files/1st%20CBP%20Decl.pdf",
+          "q": "collected pursuant to IEEPA is approximately $166 billion"
+        },
+        {
+          "label": "Customs declaration to the court, December 1, 2026",
+          "url": "https://www.cit.uscourts.gov/sites/cit/files/17th%20CBP%20Decl.pdf",
+          "q": "approximately $138.73 billion in both potential and certified refunds have been accepted for processing in CAPE"
+        },
+        {
+          "label": "Customs and Border Protection, refund page",
+          "url": "https://www.cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds",
+          "q": [
+            "valid IEEPA refunds are generally issued within 60 - 90 days",
+            "CBP is only able to refund IEEPA duties to the Importer of Record or the Notify Party"
+          ]
+        },
+        {
+          "label": "Court of International Trade, Slip Opinion 26-156, December 18, 2026",
+          "url": "https://www.cit.uscourts.gov/sites/cit/files/26-156.pdf",
+          "q": "the Court is extending the same relief to Class Members with CAPE Phase 3 claims"
+        }
+      ],
+      "law_id": "court",
+      "rate_note": "Refund claims accepted for processing as of November 24, 2026, by Customs' own count to the court."
+    },
+    {
+      "id": "china-ships",
+      "group": "waiting",
+      "status": "paused",
+      "name": "Port fees on Chinese ships and duties on Chinese cranes",
+      "covers": "Fees on certain shipping services and duties on ship-to-shore cranes from China.",
+      "rate": "Suspended",
+      "started": "2025-04",
+      "status_text": "Paused through January 9, 2027.",
+      "sources": [
+        {
+          "label": "U.S. Trade Representative notice, Federal Register, November 10, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22867/notice-of-modification-of-section-301-action-chinas-targeting-of-the-maritime-logistics-and",
+          "q": "further suspended through 11:59 p.m. Eastern Time on January 9, 2027"
+        }
+      ],
+      "law_id": "s301"
+    },
+    {
+      "id": "s301-nicaragua",
+      "group": "waiting",
+      "status": "scheduled",
+      "name": "Nicaragua",
+      "covers": "Goods from Nicaragua that do not count as originating there under the Central America free trade agreement (CAFTA-DR).",
+      "rate": "0% now; 10% from January 1, 2027",
+      "rate_note": "Scheduled to rise again, to 15%, on January 1, 2028.",
+      "law_id": "s301",
+      "started": "2026-01-01",
+      "status_text": "Set at 0% for 2026 and scheduled to rise to 10% on January 1, 2027. We found no later change.",
+      "sources": [
+        {
+          "label": "U.S. Trade Representative notice of action, Federal Register, December 12, 2025",
+          "url": "https://www.federalregister.gov/documents/2025/12/12/2025-22690/notice-of-action-nicaraguas-acts-policies-and-practices-related-to-labor-rights-human-rights-and",
+          "q": "The tariff will be set at zero percent on January 1, 2026 and will increase to 10 percent on January 1, 2027, and to 15 percent on January 1, 2028."
+        },
+        {
+          "label": "Notice putting it into the tariff schedule, Federal Register, December 29, 2025",
+          "url": "https://www.federalregister.gov/documents/2025/12/29/2025-23892/notice-of-implementation-of-action-nicaraguas-acts-policies-and-practices-related-to-labor-rights",
+          "q": "The additional duties do not apply to originating goods of Nicaragua under the Dominican Republic-Central America-United States Free Trade Agreement"
+        }
+      ]
+    },
+    {
+      "id": "s301-capacity",
+      "group": "waiting",
+      "status": "proposed",
+      "name": "Proposed tariffs after 'excess capacity' investigations",
+      "covers": "Investigations of 16 economies. In notices published December 3, 2026, added duties were proposed on goods from 14 of them: Bangladesh, Cambodia, China, the European Union, India, Indonesia, Japan, Malaysia, Singapore, South Korea, Switzerland, Taiwan, Thailand and Vietnam. Mexico's practices were found actionable on December 11, with any action left for later. We found no notice for Norway.",
+      "rate": "Proposed, none in force",
+      "started": "",
+      "status_text": "Proposed, not in force. Written comments are due January 5, 2027, and public hearings begin January 25, 2027.",
+      "sources": [
+        {
+          "label": "U.S. Trade Representative notice on China, Federal Register, December 3, 2026",
+          "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24549/notice-of-determination-and-request-for-comments-concerning-proposed-action-in-the-section-301",
+          "q": [
+            "proposes that appropriate action include additional duties on all products of China",
+            "tariffs of up to 20 percent, net of the rate of duty applied to the good under the Section 301 investigation",
+            "up to 10 percent tariffs on goods identified in Annex A to this Notice",
+            "you must submit written comments on the proposed actions by January 5, 2027",
+            "The Section 301 Committee will convene public hearings beginning on January 25, 2027"
+          ]
+        },
+        {
+          "label": "U.S. Trade Representative determination on Mexico, Federal Register, December 16, 2026",
+          "url": "https://www.federalregister.gov/d/2026-25558",
+          "q": [
+            "The sixteen economies are: China, the European Union, Singapore, Switzerland, Norway, Indonesia, Malaysia, Cambodia, Thailand, Korea, Vietnam, Taiwan, Bangladesh, Mexico, Japan, and India.",
+            "These matters will be addressed in subsequent proceedings."
+          ]
+        },
+        {
+          "label": "Congressional Research Service, report R48435, updated December 9, 2026",
+          "url": "https://www.congress.gov/crs-product/R48435",
+          "q": "USTR proposed tariffs on most imports from 14 trading partners at issue in the excess capacity investigation"
+        }
+      ],
+      "law_id": "s301",
+      "rate_note": "The proposed rates differ by economy. For China: up to 20% on most goods, less the forced-labor tariff already charged, and up to 10% on a listed set of goods."
+    },
+    {
+      "id": "s232-anthracite",
+      "group": "waiting",
+      "status": "scheduled",
+      "name": "Anthracite coal",
+      "covers": "Imports of anthracite coal.",
+      "rate": "100%",
+      "rate_note": "Lower for listed partners: 15% in all, normal duty included, for Japan, South Korea, Taiwan, Switzerland, Liechtenstein and the European Union, and 10% for the United Kingdom.",
+      "started": "2027-01-11",
+      "status_text": "Ordered on December 21, 2026, to start January 11, 2027. Not yet in force.",
+      "sources": [
+        {
+          "label": "White House proclamation, December 21, 2026",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/adjusting-imports-of-anthracite-coal-into-the-united-states/",
+          "q": [
+            "anthracite coal shall be 100 percent",
+            "shall be equal to 15 percent",
+            "For products of the UK subject to tariffs under this proclamation, the applicable rate of duty under this proclamation shall be 10 percent"
+          ]
+        }
+      ],
+      "law_id": "s232"
+    }
+  ],
+  "abroad": [
+    {
+      "id": "canada",
+      "name": "Canada",
+      "text": "Canada's finance department announced tariffs of 15%, 25% and 50% on a list of U.S. products from September 8, 2026, in answer to the U.S. tariffs on Canadian goods. Its page warns that the list may have changed since.",
+      "sources": [
+        {
+          "label": "Department of Finance Canada, list of products",
+          "url": "https://www.canada.ca/en/department-finance/news/2026/08/list-of-products-from-the-united-states-subject-to-counter-tariffs-effective-september-8-2026.html",
+          "q": "Effective September 8, 2026, Canada will impose 15, 25, and 50 per cent tariffs"
+        }
+      ]
+    },
+    {
+      "id": "china",
+      "name": "China",
+      "text": "A U.S. Department of Agriculture staff report dated November 4, 2026, says U.S. soybeans sold to China still face a 10% tariff, and that certain other U.S. farm goods are still subject to answering tariffs.",
+      "sources": [
+        {
+          "label": "USDA Foreign Agricultural Service, report CH2026-0139",
+          "url": "https://www.fas.usda.gov/data/gain-report/2026/11/Oilseeds%20and%20Products%20Update_Beijing_China%20-%20People%27s%20Republic%20of_CH2026-0139.pdf",
+          "q": [
+            "continue to face a 10 percent tariff",
+            "certain U.S. agricultural products are still subject to Section 301 retaliatory tariffs"
+          ]
+        }
+      ]
+    }
+  ],
+  "estimates": [
+    {
+      "who": "Federal Reserve Board staff",
+      "date": "2026-04-08",
+      "text": "Estimated that the tariffs put in place through November 2025 had raised the prices of core goods (goods other than food and energy, in the Fed's preferred price measure) by 3.1% through February 2026.",
+      "label": "FEDS Notes, \"Detecting Tariff Effects on Consumer Prices in Real Time, Part II\"",
+      "url": "https://www.federalreserve.gov/econres/notes/feds-notes/detecting-tariff-effects-on-consumer-prices-in-real-time-part-ii-20260408.html",
+      "q": [
+        "have raised core goods PCE prices by 3.1 percent through February 2026",
+        "Board staff offer their own views"
+      ],
+      "note": "FEDS Notes carry the views of Board staff, not of the Board. The estimate is for consumer prices only."
+    },
+    {
+      "who": "Federal Reserve Board",
+      "date": "2026-07",
+      "text": "Wrote in its July 2026 report to Congress that the pattern of price changes in 2025 \"suggests that tariff increases contributed in part to the upturn in consumer goods price increases.\"",
+      "label": "Monetary Policy Report, July 2026",
+      "url": "https://www.federalreserve.gov/monetarypolicy/2026-07-mpr-part1.htm",
+      "q": "suggests that tariff increases contributed in part to the upturn in consumer goods price increases",
+      "note": "This is the Board's own report. The sentence is about consumer prices only."
+    },
+    {
+      "who": "Economists at the Federal Reserve Bank of St. Louis",
+      "date": "2026-08-18",
+      "text": "Estimated that the effect of tariffs on inflation \"appears to have leveled off in the last few months or even declined slightly.\" Written before the July 24, 2026, tariffs.",
+      "label": "\"Tariff Effects on Inflation Stabilize in Recent Months\"",
+      "url": "https://www.stlouisfed.org/on-the-economy/2026/aug/tariff-effects-inflation-stabilize-recent-months",
+      "q": [
+        "appears to have leveled off in the last few months or even declined slightly",
+        "Views expressed are not necessarily those of the St. Louis Fed or Federal Reserve System."
+      ],
+      "note": "The post says its views are not necessarily those of the St. Louis Fed or the Federal Reserve System. It is about consumer prices only."
+    }
+  ],
+  "laws": {
+    "s232": {
+      "short": "Section 232 (national security)",
+      "plain": "Section 232 of the Trade Expansion Act of 1962 lets the president tax or limit imports that the Commerce Department finds are a threat to national security."
+    },
+    "s301": {
+      "short": "Section 301 (unfair foreign practices)",
+      "plain": "Section 301 of the Trade Act of 1974 lets the U.S. Trade Representative put tariffs on a country's goods after an investigation finds that its practices are unfair to U.S. business."
+    },
+    "s122": {
+      "short": "Section 122 (temporary surcharge)",
+      "plain": "Section 122 of the Trade Act of 1974 lets the president add a surcharge on imports for up to 150 days to deal with balance-of-payments problems, which are large imbalances in the money flowing in and out of the country."
+    },
+    "s338": {
+      "short": "Section 338 (discrimination against U.S. trade)",
+      "plain": "Section 338 of the Tariff Act of 1930 lets the president add duties on goods from a country found to discriminate against U.S. commerce, and bar its goods if that continues."
+    },
+    "ieepa": {
+      "short": "Emergency powers law (IEEPA)",
+      "plain": "The International Emergency Economic Powers Act, known as IEEPA, gives the president powers over trade and finance in a declared national emergency. In February 2026 the Supreme Court held that those powers do not include setting tariffs."
+    },
+    "customs": {
+      "short": "Executive order and customs rules",
+      "plain": "The Tariff Act lets Customs wave through shipments of low value without duty. That allowance was suspended, first by an emergency-powers order and, since June 24, 2026, also by a Customs rule under the Tariff Act (19 U.S.C. 1321)."
+    },
+    "court": {
+      "short": "Court orders",
+      "plain": "Orders of the Court of International Trade, the federal court for customs disputes, carried out by Customs through a claims process it set up for these refunds."
+    }
+  },
+  "summary": [
+    {
+      "text": "Most goods from 60 economies pay an added tariff of up to 10% or 12.5%, since July 24, 2026.",
+      "href": "#act-s301-60",
+      "needs": [
+        "s301-60"
+      ]
+    },
+    {
+      "text": "Steel, aluminum and copper pay 50% or 25%, cars 25% and patented medicines 100%. Five more product tariffs stand under the same national-security law.",
+      "href": "#act-s232-metals",
+      "needs": [
+        "s232-metals",
+        "s232-autos",
+        "s232-pharma"
+      ],
+      "count": {
+        "law_id": "s232",
+        "status": "in_force",
+        "n": 8
+      }
+    },
+    {
+      "text": "The 2025 emergency-powers tariffs were struck down on February 20, 2026. The money is being refunded.",
+      "href": "#act-ieepa",
+      "needs": [
+        "ieepa",
+        "refunds"
+      ]
+    },
+    {
+      "text": "Next dated changes: January 1, 2027 (furniture and cabinets rise; Nicaragua starts at 10%), January 9 (the pause on Chinese ship fees ends) and January 11 (anthracite coal starts).",
+      "href": "#law-waiting",
+      "needs": [
+        "s232-wood",
+        "s301-nicaragua",
+        "china-ships",
+        "s232-anthracite"
+      ]
+    }
+  ]
+}

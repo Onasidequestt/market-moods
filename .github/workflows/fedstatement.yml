@@ -1,0 +1,42 @@
+# Refresh data/fed-statement.json for research/fed-statement.html (what changed in the Fed's statement after each
+# interest-rate meeting). The Fed publishes a statement at 2:00 pm Eastern on the last day of a meeting: 18:00 UTC in
+# summer (daylight time), 19:00 UTC in winter. So: weekdays at 18:06, 19:06 and 19:36 UTC, plus two catch-up runs
+# every day (evening and next morning), which also cover a late-started run and a statement from an unscheduled
+# meeting (March 15, 2020 was a Sunday). A normal run reads the meeting calendar, downloads any statement it does
+# not have yet, and reads the latest three again in case the Fed corrected one. Once a week (Sunday) everything is
+# read again from scratch. The 19:36 run gives winter a second try near the release.
+# About 130 runs a month: 66 weekday, 60 catch-up, 4 full.
+# A run that finds nothing new commits nothing. If the Fed's site fails, fetch.py keeps the last published statements
+# and the run stays green with the reason in the log.
+name: fetch fed statement data
+on:
+  schedule:
+    - cron: "6 18 * * 1-5"
+    - cron: "6 19 * * 1-5"
+    - cron: "36 19 * * 1-5"
+    - cron: "40 22 * * *"
+    - cron: "10 11 * * *"
+    - cron: "20 9 * * 0"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: fedstatement, cancel-in-progress: false }
+jobs:
+  fedstatement:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 research-src/fed-statement/fetch.py --selfcheck
+      - if: github.event.schedule != '20 9 * * 0'
+        run: python3 research-src/fed-statement/fetch.py
+      - if: github.event.schedule == '20 9 * * 0'
+        run: python3 research-src/fed-statement/fetch.py --full
+      - run: 'tools/commit_data.sh "data: fed statement" data/fed-statement.json'
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods
