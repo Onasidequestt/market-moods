@@ -1,0 +1,41 @@
+# Refresh data/fed-forecasts.json for research/fed-forecasts.html (the Fed's economic projections beside what happened).
+# The Fed publishes a new Summary of Economic Projections four times a year, at 2:00 pm Eastern on the last day of its
+# March, June, September and December meetings (a Wednesday, now and then a Thursday): 18:00 UTC in summer, 19:00 UTC
+# in winter. So: Wednesdays and Thursdays of those four months at 18:11 and 19:11 UTC, and once more at 20:41.
+# The results come from elsewhere and move on their own calendar: unemployment on the first Friday of a month,
+# GDP and PCE prices near the end of a month (both at 8:30 am Eastern), and both are revised later. So: every Friday
+# at 14:23 UTC, which also catches a round the runs above missed.
+# On the 2nd of each month every round is read again from scratch, in case the Fed corrected an old table.
+# About 20 runs in a quarter-end month, 5 in other months.
+# A run that finds nothing new commits nothing. If a source fails, fetch.py keeps the last published numbers for it
+# and the run stays green with the reason in the log.
+name: fetch fed forecasts data
+on:
+  schedule:
+    - cron: "11 18,19 * 3,6,9,12 3,4"
+    - cron: "41 20 * 3,6,9,12 3,4"
+    - cron: "23 14 * * 5"
+    - cron: "33 9 2 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: fedforecasts, cancel-in-progress: false }
+jobs:
+  fedforecasts:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 research-src/fed-forecasts/fetch.py --selfcheck
+      - if: github.event.schedule != '33 9 2 * *'
+        run: python3 research-src/fed-forecasts/fetch.py
+      - if: github.event.schedule == '33 9 2 * *'
+        run: python3 research-src/fed-forecasts/fetch.py --full
+      - run: 'tools/commit_data.sh "data: fed forecasts" data/fed-forecasts.json'
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods

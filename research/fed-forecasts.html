@@ -1,0 +1,1341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>The Fed’s Forecasts, and What Happened | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/fed-forecasts.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="The Fed’s Forecasts, and What Happened | Market Moods Research">
+<meta property="og:description" content="Four times a year Federal Reserve officials publish where they expect interest rates, inflation, unemployment and growth to be. See every forecast since 2007 beside the result: how the forecast for any year changed as the year came closer, and how wide the gap was one and two years ahead. Built from the Fed’s own tables and official U.S. statistics. Not investment advice.">
+<meta name="description" content="Four times a year Federal Reserve officials publish where they expect interest rates, inflation, unemployment and growth to be. See every forecast since 2007 beside the result: how the forecast for any year changed as the year came closer, and how wide the gap was one and two years ahead. Built from the Fed’s own tables and official U.S. statistics. Not investment advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+  @media (max-width: 360px) { header.site .tools { flex-wrap: wrap; row-gap: 6px; max-width: 100%; } }   /* 320 px phones: the nav was 20 px wider than the screen */
+
+  /* section rail */
+  nav.rail { position: sticky; top: 0; z-index: 20; margin-top: 22px; background: rgba(10, 6, 16, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  nav.rail ol { list-style: none; margin: 0 auto; padding: 0 12px; max-width: 76rem; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.rail ol::-webkit-scrollbar { display: none; }
+  nav.rail a { display: block; padding: 13px 10px 12px; font-size: 13px; color: var(--ink-2); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav.rail a:hover { color: var(--ink); }
+  nav.rail a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.rail a:focus-visible { outline-offset: -3px; }
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .col { max-width: 43rem; }
+  .hero { padding-top: clamp(36px, 8vh, 84px); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .title { margin: 18px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(38px, 6.6vw, 66px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  .deck { margin: 20px 0 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; color: var(--ink-2); text-wrap: balance; max-width: 40ch; }
+  .by { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-3); }
+  .by b { font-weight: 600; color: var(--ink); }
+  .lede { margin-top: 30px; font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.7; color: var(--read); }
+  .lede p { margin: 0 0 1.05em; text-wrap: pretty; }
+  .thesis { margin: 1.3em 0; padding: .1em 0 .1em 22px; border-left: 2px solid var(--flat); font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 1.34em; line-height: 1.28; letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .jump .btn { height: 42px; padding: 0 18px; font-size: 14px; }
+
+  .card { border: 1px solid var(--line); border-radius: 18px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .note { padding: 18px 20px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+  .note h3, .note h2 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .note p { margin: 0 0 .7em; } .note p:last-child { margin-bottom: 0; }
+  .heroGrid { display: grid; grid-template-columns: minmax(0, 43rem) minmax(0, 1fr); gap: 40px; align-items: end; }
+  @media (max-width: 1000px) { .heroGrid { grid-template-columns: 1fr; gap: 26px; } }
+
+  /* provenance key */
+  .k { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 7px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 11px/1.5 var(--sans); letter-spacing: .04em; color: var(--ink); white-space: nowrap; vertical-align: 1px; }
+  .k::before { content: ""; width: 9px; height: 9px; flex: none; }
+  .k-doc::before { background: var(--ink); }
+  .k-edit::before { border: 1.5px solid var(--ink); transform: rotate(45deg) scale(.85); }
+  .k-hyp::before { border: 1.5px solid var(--ink); border-radius: 50%; }
+  .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
+  .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+  .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st-verified { background: var(--ink); color: var(--bg); }
+  .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
+  .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
+  .st-not_found { border: 1px dotted var(--ink-3); color: var(--ink-2); }
+
+  section.sec { padding-top: clamp(56px, 10vh, 96px); }
+  .sec > .wrap > h2, .h2 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .no { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 600 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .no::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .intro { margin: 16px 0 0; max-width: 43rem; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  h3 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; letter-spacing: -.01em; }
+  .glyph { width: 12px; height: 12px; flex: none; display: inline-block; vertical-align: -1px; }
+  .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+
+  /* atlas */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 24px; }
+  .field { position: relative; flex: 1 1 260px; max-width: 420px; }
+  input[type="search"], input[type="number"], input[type="text"], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+  select { padding-right: 28px; }
+  input::placeholder { color: var(--ink-3); }
+  .count { font-size: 13px; color: var(--ink-2); min-height: 1.5em; }
+  .nojs .needs-js { display: none !important; }
+  .atlasGrid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 22px; margin-top: 18px; align-items: start; }
+  .graph { padding: 10px; }
+  .graph svg { display: block; width: 100%; height: auto; }
+  .graph text { font-family: var(--sans); fill: var(--ink); }
+  .graph .dl { paint-order: stroke; stroke: #0d0813; stroke-width: 7px; stroke-linejoin: round; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; fill: var(--ink-3); }
+  .graph .node > rect { fill: var(--panel); stroke: var(--line-2); stroke-width: 1; }
+  .graph .node text { font-size: 13.5px; }
+  .graph .node .tid { font-size: 9.5px; fill: var(--ink-3); letter-spacing: .08em; }
+  .graph a.node { cursor: pointer; text-decoration: none; }
+  .graph a.node:hover > rect { stroke: var(--ink); }
+  .graph a.node:focus-visible { outline: none; }
+  .graph a.node:focus-visible > rect { stroke: var(--ink); stroke-width: 2.5; }
+  .graph a.node[aria-current="true"] > rect { stroke: var(--ink); stroke-width: 2; fill: #21162b; }
+  .graph .edge { fill: none; stroke: var(--ink-3); stroke-width: 1.3; }
+  .graph .edge.association { stroke-dasharray: 5 5; }
+  .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
+  .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
+  .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph a.node.miss { opacity: .22; }
+  .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
+  .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 6px 6px; padding: 12px 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); list-style: none; }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend svg { width: 44px; height: 12px; flex: none; }
+  .legend svg.glyph { width: 12px; }
+  .panel { padding: 20px 20px 18px; position: sticky; top: 62px; max-height: calc(100vh - 78px); overflow: auto; }
+  .panel .empty { color: var(--ink-2); font-size: 14.5px; }
+  .panel h3 { margin: 6px 0 0; font-size: 24px; line-height: 1.12; }
+  .thBody h4, .panel h4 { margin: 18px 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .thBody p { margin: 8px 0 0; color: var(--read); }
+  .sub { margin: 0; padding: 0; list-style: none; }
+  .sub > li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .sub > li:first-child { border-top: 0; padding-top: 2px; }
+  .sub b { display: block; font-weight: 600; font-size: 14px; }
+  .sub ul { margin: 3px 0 0; padding-left: 1.1em; color: var(--ink-2); font-size: 14px; }
+  .rel { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+  .rel li { padding: 5px 0; }
+  .rel .ty { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .ev { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .ev li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 74ch; }
+  .ev li:first-child { border-top: 0; }
+  .ev .src { display: block; margin-bottom: 3px; color: var(--ink); }
+  .ev .q { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+  .domains { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; align-items: start; }
+  .domain { padding: 16px 16px 8px; border-top: 3px solid var(--d); }
+  .domain h3 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 9px; }
+  .domain h3 small { font: 600 11px/1 var(--sans); letter-spacing: .14em; color: var(--ink-3); }
+  .domain > p { margin: 6px 0 10px; font-size: 13.5px; color: var(--ink-2); }
+  details.th { border-top: 1px solid var(--line); }
+  details.th > summary, details.x > summary { list-style: none; cursor: pointer; padding: 11px 26px 11px 0; position: relative; font-weight: 600; font-size: 15px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.th > summary::after, details.x > summary::after { content: "+"; position: absolute; right: 4px; top: 50%; translate: 0 -50%; font-weight: 400; font-size: 20px; color: var(--ink-3); }
+  details[open].th > summary::after, details[open].x > summary::after { content: "–"; }
+  details.th > summary small { font-weight: 500; font-size: 11px; letter-spacing: .08em; color: var(--ink-3); margin-right: 8px; }
+  details.th .thBody { padding: 0 0 14px; }
+  details.th.sel > summary { text-decoration: underline; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
+
+  /* propositions */
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+  .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
+  .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
+  .cross div { padding: 16px 18px; }
+  .cross h4 { margin: 0 0 6px; font: 500 18px/1.2 var(--serif); }
+  .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
+
+  /* figures */
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
+  figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
+  figure.fig.wide { grid-column: 1 / -1; }
+  .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
+  .fig figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .fig svg.dg { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .fig svg text { font-family: var(--sans); fill: var(--ink); }
+  .fig.forces svg.dg { max-width: 760px; margin-inline: auto; }
+  .seg { display: inline-flex; margin-top: 12px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px; gap: 2px; flex-wrap: wrap; }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+  .vnote { margin: 10px 0 0; font-size: 13.5px; color: var(--read); }
+  .steps { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+  .steps li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .steps li + li { margin-top: 22px; position: relative; }
+  .steps li + li::before { content: "↓"; position: absolute; top: -22px; left: 14px; color: var(--ink-3); line-height: 22px; }
+  .steps li em { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .steps + .back { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+  details.x { margin-top: 10px; border-top: 1px solid var(--line); }
+  details.x > summary { font-size: 13.5px; font-weight: 500; color: var(--ink-2); padding-block: 9px; }
+  details.x .xb { padding: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  details.x .xb ul { margin: 6px 0; padding-left: 1.2em; }
+  .only-narrow { display: none; }
+  @media (max-width: 640px) { .only-narrow { display: block; } .only-wide { display: none !important; } }
+
+  /* timeline */
+  .axis { display: flex; margin-top: 22px; gap: 3px; }
+  .axis button { appearance: none; min-width: 0; border: 1px solid var(--line-2); background: var(--panel); color: var(--ink); font: inherit; padding: 8px 8px 9px; text-align: left; cursor: pointer; border-radius: 8px; overflow: hidden; }
+  .axis button b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .axis button span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .axis button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
+  @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
+  .eras { margin-top: 20px; display: grid; gap: 14px; }
+  .era { padding: 18px 20px 8px; }
+  .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
+  .entry { border-top: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 4px 14px; }
+  .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
+  .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
+  .entry .ev { grid-column: 2; }
+  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
+  .cases details.x { margin-top: 0; }
+  .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
+  .h3b { margin: 44px 0 0; font-size: 24px; }
+
+  /* lab */
+  .labs { display: grid; gap: 18px; margin-top: 28px; }
+  .lab { padding: 20px; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 8px 30px; }
+  .lab > * { min-width: 0; }
+  .lab > header { grid-column: 1 / -1; }
+  .lab h3 { margin: 6px 0 0; font-size: 24px; }
+  .eq { margin: 10px 0 0; padding: 10px 14px; border-left: 2px solid var(--line-2); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--read); overflow-x: auto; white-space: nowrap; }
+  .ctl { display: grid; gap: 14px; align-content: start; margin-top: 10px; }
+  .ctl label { display: grid; gap: 5px; font-size: 13.5px; color: var(--ink-2); }
+  .ctl label > span b { color: var(--ink); font-weight: 600; }
+  .ctl .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.2em; gap: 10px; align-items: center; }
+  .ctl .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  input[type="range"] { width: 100%; accent-color: var(--ink); height: 28px; margin: 0; }
+  input[aria-invalid="true"] { border-color: var(--down); }
+  .err { min-height: 1.4em; font-size: 13px; color: var(--ink); }
+  .err:not(:empty)::before { content: "⚠ "; color: var(--down); }
+  .out { min-width: 0; margin-top: 10px; }
+  .out svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
+  .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
+  .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
+  .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 8px 10px 8px 0; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; font: 600 11px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 10px; }
+  td.n { white-space: nowrap; }
+  .res th[scope="row"] { font-weight: 500; }
+  .res { margin-top: 10px; }
+  .res caption { text-align: left; font-size: 12.5px; color: var(--ink-3); padding-bottom: 4px; }
+  .res i.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: 4px; }
+  .lab .x { grid-column: 1 / -1; }
+  .lab .acts { display: flex; gap: 8px; }
+  @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+
+  /* tensions */
+  .tens { display: grid; gap: 12px; margin-top: 28px; }
+  .ten { padding: 16px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8px 30px; }
+  .ten h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .ten h3 em { display: block; font: 600 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); font-style: normal; margin: 4px 0; }
+  .ten p { margin: 0; color: var(--read); }
+  .ten .x { grid-column: 1 / -1; }
+  @media (max-width: 700px) { .ten { grid-template-columns: 1fr; } }
+
+  /* essay */
+  .essayGrid { display: grid; grid-template-columns: 16rem minmax(0, 43rem); gap: 48px; margin-top: 30px; align-items: start; }
+  .toc { position: sticky; top: 66px; max-height: calc(100vh - 84px); overflow: auto; padding: 16px 16px 12px; font-size: 13.5px; }
+  .toc h3 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
+  .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
+  .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+  article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
+  article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
+  .es { padding-top: 44px; }
+  .es:first-of-type { padding-top: 18px; }
+  .es h3 { margin: 0 0 .5em; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.12; color: var(--ink); }
+  .es h3 .n { display: block; font: 600 12px/1 var(--sans); letter-spacing: .24em; color: var(--ink-3); margin-bottom: 10px; }
+  .es p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .take { margin: 0 0 1.2em; padding: 12px 16px; border-left: 2px solid var(--flat); font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink); background: rgba(244, 236, 247, .04); border-radius: 0 10px 10px 0; }
+  .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .es .meta, .es details.x { font-family: var(--sans); }
+  .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  .mx th[scope="row"], .mx thead th { white-space: normal; }
+  .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
+  .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
+
+  /* hypotheses */
+  .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; counter-reset: l; }
+  .layers div { padding: 14px 16px; counter-increment: l; }
+  .layers h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--sans); }
+  .layers h4::before { content: counter(l) "  "; color: var(--ink-3); }
+  .layers p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .hyps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .hyp { padding: 16px 18px; }
+  .hyp h4 { margin: 0 0 8px; display: flex; gap: 10px; align-items: center; font: 500 22px/1 var(--serif); }
+  .hyp p { margin: 0 0 8px; color: var(--read); }
+  .hyp p.ag { font-size: 13.5px; color: var(--ink-2); } .hyp p.ag b { color: var(--ink); font-weight: 600; }
+  .safe { margin: 12px 0 0; padding-left: 1.2em; color: var(--read); max-width: 60ch; } .safe li { padding: 3px 0; }
+
+  /* library */
+  .libGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 26px; }
+  .tw { margin-top: 14px; overflow-x: auto; padding: 4px 16px 10px; }
+  .tw table { min-width: 720px; }
+  .tw td { font-size: 13.5px; color: var(--ink-2); } .tw td:first-child { color: var(--ink); white-space: nowrap; }
+  .tw td .q { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 22px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); flex: 1 1 160px; max-width: 260px; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] nav.rail { background: rgba(247, 243, 238, .9); }
+  :root[data-theme="light"] .graph .dl { stroke: #fbf8f4; }
+  :root[data-theme="light"] .graph a.node[aria-current="true"] > rect { fill: #efe7f3; }
+  :root[data-theme="light"] .axis button[aria-pressed="true"] span { color: rgba(247, 243, 238, .8); }
+  :root[data-theme="light"] .take { background: rgba(27, 19, 32, .045); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  /* drawings carry dark-mode colours as attributes; light mode re-inks them here */
+  :root[data-theme="light"] svg [stroke="#f4ecf7"] { stroke: var(--ink); }
+  :root[data-theme="light"] svg [fill="#f4ecf7"] { fill: var(--ink); }
+  :root[data-theme="light"] svg [stroke^="rgba(244"] { stroke: rgba(27, 19, 32, .34); }
+  :root[data-theme="light"] svg [fill^="rgba(244"] { fill: rgba(27, 19, 32, .76); }
+  :root[data-theme="light"] svg [fill="#130c19"] { fill: #ffffff; }
+  :root[data-theme="light"] svg [fill="#21162b"] { fill: #efe7f3; }
+  :root[data-theme="light"] svg [fill="#0a0610"] { fill: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#0a0610"] { stroke: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#338ced"] { stroke: var(--s1); } :root[data-theme="light"] svg [fill="#338ced"] { fill: var(--s1); }
+  :root[data-theme="light"] svg [stroke="#d28e05"] { stroke: var(--s2); } :root[data-theme="light"] svg [fill="#d28e05"] { fill: var(--s2); }
+  :root[data-theme="light"] svg [stroke="#e24d8b"] { stroke: var(--s3); } :root[data-theme="light"] svg [fill="#e24d8b"] { fill: var(--s3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  @media (forced-colors: active) { .btn[aria-pressed="true"], .seg button[aria-pressed="true"], .axis button[aria-pressed="true"] { outline: 2px solid; } }
+  @media print { .glow, .bar, nav.rail, .tools, .toolbar, .seg, .ctl, .axis, .filters, .jump, .end .go { display: none !important; } body { background: #fff; color: #000; } .panel, .toc { position: static; max-height: none; } }
+
+  /* smart-money page: layout and charts. Tokens come from buffett/styles.css. */
+  :root { --c-hedge: #e24d8b; --c-small: #338ced; --c-funds: #00a888; --c-foreign: #9887ef; --c-pens: #d28e05; --c-rest: #6f6678; --c-bar: #338ced; --track: rgba(244, 236, 247, .08); --tip-bg: #1d1326; }
+  :root[data-theme="light"] { --c-hedge: #c2306f; --c-small: #1f6fd0; --c-funds: #007f69; --c-foreign: #6a54d6; --c-pens: #a36a00; --c-rest: #8d8593; --c-bar: #1f6fd0; --track: rgba(27, 19, 32, .07); --tip-bg: #ffffff; }
+  .sm-hero { padding-top: clamp(30px, 6vh, 64px); }
+  .sm-hero h1 { margin: 16px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(36px, 6vw, 62px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .sm-hero .deck { max-width: 46ch; }
+  .sm-stamp { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .sm-stamp li { font-size: 12.5px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .sm-stamp b { color: var(--ink); font-weight: 600; }
+  .sm-glance { margin-top: 30px; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .sm-glance { grid-template-columns: 1fr; } }
+  .sm-tile { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .sm-tile .sm-lab { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-tile .sm-num { margin-top: 10px; font: 600 44px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .sm-tile.lead .sm-num { font-size: clamp(60px, 9vw, 84px); }
+  .sm-tile .sm-num small { font-size: .42em; font-weight: 500; color: var(--ink-2); letter-spacing: 0; margin-left: 6px; }
+  .sm-tile .say { margin: 12px 0 0; font-size: 16px; line-height: 1.45; color: var(--read); text-wrap: pretty; }
+  .sm-tile .delta { margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .sm-tile .go { margin-top: auto; padding-top: 16px; font-size: 13.5px; font-weight: 600; }
+  .sm-sec { margin-top: clamp(54px, 9vh, 92px); scroll-margin-top: 20px; }
+  .sm-sec .q { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-sec h2 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sm-sec .lede { margin-top: 14px; max-width: 44rem; font-family: var(--text); font-size: 17.5px; line-height: 1.65; color: var(--read); }
+  .sm-panel { margin-top: 24px; padding: 22px; }
+  @media (max-width: 560px) { .sm-panel { padding: 16px 14px; } }
+  .sm-panel h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .sm-panel .cap { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+  .sm-two { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .sm-two { grid-template-columns: 1fr; } }
+  .sm-stack { display: grid; gap: 0; }
+  .sm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .sm-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .sm-key i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .sm-key i.ln { height: 3px; width: 16px; border-radius: 2px; }
+
+  /* skyline: one column per fund, one cell per top-ten spot */
+  .sm-sky { margin-top: 18px; display: grid; grid-template-columns: repeat(var(--n, 80), minmax(0, 1fr)); gap: 14px 2px; align-items: end; }
+  @media (max-width: 700px) { .sm-sky { grid-template-columns: repeat(var(--n2, 40), minmax(0, 1fr)); } }
+  .sm-sky button { all: unset; box-sizing: border-box; display: grid; gap: 2px; cursor: pointer; border-radius: 3px; }
+  .sm-sky button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-sky span { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--track); transition: background-color .5s ease; }
+  .sm-sky span.on { background: var(--c-bar); }
+  .sm-sky button:hover span, .sm-sky button.hot span { filter: brightness(1.35); }
+  .sm-sky button:hover span:not(.on), .sm-sky button.hot span:not(.on) { background: var(--line-2); filter: none; }
+
+  /* trend columns */
+  .sm-trend { margin-top: 18px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); position: relative; }
+  .sm-trend button { all: unset; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .sm-trend i { display: block; width: min(44px, 62%); border-radius: 4px 4px 0 0; background: var(--c-rest); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-trend button.now i { background: var(--c-bar); }
+  .sm-trend button:hover i, .sm-trend button:focus-visible i { filter: brightness(1.3); }
+  .sm-trend b { font: 600 12.5px/1 var(--sans); color: var(--ink); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .sm-trendx { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+  @keyframes smGrow { from { transform: scaleY(0); } }
+  @keyframes smGrowX { from { transform: scaleX(0); } }
+
+  /* ranked rows (board + moves) */
+  .sm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .sm-rows > li { border-top: 1px solid var(--line); }
+  .sm-rows > li:first-child { border-top: 0; }
+  .sm-row { all: unset; box-sizing: border-box; width: 100%; display: grid; align-items: center; gap: 12px; padding: 9px 6px; cursor: pointer; border-radius: 8px; }
+  .sm-row:hover { background: var(--track); }
+  .sm-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .sm-row .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .sm-row .nm { min-width: 0; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
+  .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+  .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
+  .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
+  .sm-board .sm-row { grid-template-columns: 22px minmax(0, 15rem) minmax(0, 1fr) 14px; }
+  @media (max-width: 640px) { .sm-board .sm-row { grid-template-columns: 20px minmax(0, 1fr) 14px; row-gap: 5px; } .sm-board .sm-row .sm-bar { grid-column: 2 / 3; grid-row: 2; } .sm-board .sm-row .chev { grid-row: 1; grid-column: 3; } }
+  .sm-more { padding: 2px 6px 14px 40px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .sm-more p { margin: 0 0 6px; } .sm-more b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .sm-more { padding-left: 32px; } }
+  .sm-all { margin-top: 14px; }
+
+  /* moves: sellers grow left, buyers grow right, from a shared centre line */
+  .sm-moves .sm-row { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; }
+  .sm-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .sm-div > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .sm-div .l { justify-content: flex-end; border-right: 1px solid var(--line-2); }
+  .sm-div i { display: block; height: 14px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-div .l i { background: var(--down); border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .sm-div .r i { background: var(--up); border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .sm-div b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sm-divhead { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; gap: 12px; padding: 0 6px; margin-top: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-divhead div { display: grid; grid-template-columns: 1fr 1fr; } .sm-divhead div span:first-child { text-align: right; padding-right: 8px; } .sm-divhead div span:last-child { padding-left: 8px; }
+  .sm-divhead + .sm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .sm-moves .sm-row, .sm-divhead { grid-template-columns: minmax(0, 1fr) 14px; row-gap: 5px; } .sm-moves .sm-row .sm-div { grid-column: 1 / 2; grid-row: 2; } .sm-moves .sm-row .chev { grid-row: 1; grid-column: 2; } .sm-divhead > span:first-child { display: none; } }
+
+  /* who owns the market: one whole, split */
+  .sm-own { margin-top: 20px; display: flex; gap: 2px; height: 28px; }
+  .sm-own button { all: unset; box-sizing: border-box; height: 100%; border-radius: 4px; min-width: 3px; cursor: pointer; display: flex; align-items: center; padding-left: 8px; font: 600 12.5px/1 var(--sans); color: #fff; overflow: visible; white-space: nowrap; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-own button.dk { color: #14101a; }
+  .sm-own button:hover, .sm-own button:focus-visible { filter: brightness(1.15); outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-ownkey { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px 22px; font-size: 14px; color: var(--ink-2); }
+  .sm-ownkey li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .sm-ownkey i { width: 11px; height: 11px; border-radius: 3px; }
+  .sm-ownkey b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .sm-ownkey span.v { font-variant-numeric: tabular-nums; }
+  .sm-ls { margin-top: 16px; display: grid; gap: 10px; }
+  .sm-ls div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .sm-ls .sm-bar { display: flex; align-items: center; gap: 8px; } .sm-ls i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-hedge); min-width: 2px; }
+  .sm-ls .sh i { background: var(--c-rest); } .sm-ls b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; }
+  @media (max-width: 560px) { .sm-ls div { grid-template-columns: 1fr; gap: 4px; } }
+
+  /* futures lines */
+  .sm-chart { margin-top: 14px; position: relative; }
+  .sm-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .sm-chart .grid { stroke: var(--line); stroke-width: 1; } .sm-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .sm-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .sm-chart text.end { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+  .sm-chart path.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .sm-chart .dot { stroke: var(--bg); stroke-width: 2; }
+  .sm-chart .cross { stroke: var(--line-2); stroke-width: 1; }
+  .sm-tip { position: fixed; z-index: 50; pointer-events: none; max-width: 280px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--tip-bg); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); opacity: 0; transition: opacity .12s ease; }
+  .sm-tip.on { opacity: 1; } .sm-tip b { color: var(--ink); font-weight: 600; } .sm-tip .r { display: flex; align-items: center; gap: 7px; } .sm-tip .r i { width: 14px; height: 3px; border-radius: 2px; flex: none; } .sm-tip .r b { margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
+  .sm-tip .t { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+
+  details.sm-d { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.sm-d summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .sm-tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+  .sm-tbl th { text-align: left; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line-2); }
+  .sm-tbl td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+  .sm-tbl td.n, .sm-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-tbl td:first-child { color: var(--ink); font-weight: 600; }
+  .sm-scroll { overflow-x: auto; }
+  .sm-notes { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .sm-notes .note ul { margin: 0; padding-left: 18px; } .sm-notes .note li { margin: 0 0 .55em; }
+  .sm-load { margin-top: 30px; padding: 22px; font-size: 15px; color: var(--ink-2); }
+  .sm-load .scan { height: 3px; margin-top: 14px; border-radius: 3px; background: var(--track); overflow: hidden; } .sm-load .scan i { display: block; width: 35%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); animation: smScan 1.1s ease-in-out infinite alternate; }
+  @keyframes smScan { from { transform: translateX(-20%); } to { transform: translateX(205%); } }
+  @media (prefers-reduced-motion: reduce) { .sm-trend i, .sm-row .sm-bar i, .sm-div i, .sm-own button, .sm-load .scan i { animation: none; } }
+
+  /* fed-forecasts page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css.
+     Forecast marks are blue, results amber; the two forecast distances in the gap chart are blue and violet.
+     No red or green: a gap is a distance, not a grade. */
+  :root { --ff-fc: #4c9cf2; --ff-act: #f0a81c; --ff-b1: #3f8ef0; --ff-b2: #f4a6dc; --ff-ct: rgba(76, 156, 242, .5); --ff-rng: rgba(244, 236, 247, .3); }
+  :root[data-theme="light"] { --ff-fc: #1f6fd0; --ff-act: #7d5200; --ff-b1: #123f91; --ff-b2: #d9499f; --ff-ct: rgba(31, 111, 208, .42); --ff-rng: rgba(27, 19, 32, .3); }
+
+  .ff-stale { margin-top: 16px; padding: 12px 16px; border-left: 3px solid var(--flat); background: var(--track); border-radius: 0 10px 10px 0; font-size: 14px; color: var(--ink-2); }
+  .ff-know { margin-top: 16px; padding: 18px 22px 20px; border-left: 3px solid var(--line-2); border-radius: 6px 18px 18px 6px; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); }
+  .ff-know b { color: var(--ink); font-weight: 600; }
+  .ff-know p { margin: 0; max-width: 60rem; } .ff-know p + p { margin-top: 8px; }
+
+  /* the year picker */
+  .ff-pick { margin-top: 24px; padding: 16px 18px 18px; }
+  .ff-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+  .ff-ctl label { font: 600 11px/1.3 var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--ink-3); margin-right: 4px; }
+  .ff-ctl button, .ff-vars button { all: unset; box-sizing: border-box; cursor: pointer; display: inline-grid; place-items: center; min-width: 44px; height: 44px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 14px/1 var(--sans); color: var(--ink); }
+  .ff-ctl button:hover:not(:disabled), .ff-vars button:hover { background: var(--track); }
+  .ff-ctl button:disabled { opacity: .35; cursor: default; }
+  .ff-ctl button:focus-visible, .ff-vars button:focus-visible, .ff-ctl select:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .ff-ctl select { box-sizing: border-box; flex: 0 1 auto; width: auto; height: 44px; min-width: 0; max-width: 100%; padding: 0 14px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--panel); color: var(--ink); font: 600 16px/1 var(--sans); cursor: pointer; }
+  .ff-pick h3 { margin: 16px 0 0; font: 600 19px/1.25 var(--sans); color: var(--ink); }
+  .ff-pick .ff-lead { margin: 8px 0 0; max-width: 56rem; font-size: 15.5px; line-height: 1.55; color: var(--read); }
+
+  /* five small charts and the how-to-read card */
+  .ff-grid { margin-top: 16px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 1020px) { .ff-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) { .ff-grid { grid-template-columns: minmax(0, 1fr); } }
+  .ff-cell { padding: 18px 18px 16px; min-width: 0; display: flex; flex-direction: column; }
+  .ff-ch { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; }
+  .ff-ch h3 { margin: 0; font: 600 15.5px/1.3 var(--sans); color: var(--ink); }
+  .ff-out { font: 600 12.5px/1.3 var(--sans); color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .ff-out.in { color: var(--ff-act); }
+  .ff-sub { margin: 3px 0 0; min-height: 2.8em; font-size: 12.5px; line-height: 1.4; color: var(--ink-3); }
+  .ff-chart { margin-top: 10px; border-radius: 8px; min-height: 60px; }
+  .ff-chart:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+  .ff-chart svg { cursor: crosshair; touch-action: pan-y; }
+  .ff-say { margin: auto 0 0; padding-top: 10px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+  .ff-none { margin: 0; padding: 26px 0; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
+  .sm-chart .ff-yr { fill: var(--track); }
+  .sm-chart .ff-join { fill: none; stroke: var(--ff-fc); stroke-width: 1.25; opacity: .55; stroke-linejoin: round; }
+  .sm-chart .ff-rng { stroke: var(--ff-rng); stroke-width: 1.5; stroke-linecap: round; }
+  .sm-chart .ff-ct { stroke: var(--ff-ct); stroke-width: 6; stroke-linecap: butt; }
+  .sm-chart .ff-pt { fill: var(--ff-fc); stroke: var(--bg); stroke-width: 1.25; }
+  .sm-chart .ff-pt.ff-hollow { fill: var(--bg); stroke: var(--ff-fc); stroke-width: 1.75; }
+  .sm-chart .ff-act { stroke: var(--ff-act); stroke-width: 1.75; stroke-dasharray: 5 4; }
+  .sm-chart .ff-actpt { fill: var(--ff-act); stroke: var(--bg); stroke-width: 1.25; }
+  .sm-chart .ff-firstpt { fill: var(--bg); stroke: var(--ff-act); stroke-width: 1.5; }
+  .sm-chart .ff-ring { fill: none; stroke: var(--ink); stroke-width: 1.5; pointer-events: none; }
+  .ff-read h3 { margin: 0; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .ff-read ul { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 11px; font-size: 13.5px; line-height: 1.45; color: var(--ink-2); }
+  .ff-read li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; align-items: start; }
+  .ff-read svg { display: block; width: 26px; height: 20px; overflow: visible; }
+  .ff-read b { color: var(--ink); font-weight: 600; }
+  .ff-read p { margin: 14px 0 0; font-size: 13px; line-height: 1.5; color: var(--ink-3); }
+  @media (max-width: 560px) { .ff-ctl label { flex-basis: 100%; } .ff-pick { padding: 14px 14px 16px; } .ff-cell { padding: 16px 14px 14px; } }
+  .ff-wide td:first-child { white-space: nowrap; }
+  .ff-res td { color: var(--ink) !important; font-weight: 600; border-bottom: 0; }
+  .ff-res2 td { font-weight: 400; }
+  .ff-rev, .ff-src { margin-top: 14px; max-width: 60rem; }
+  .ff-foot a { color: inherit; }
+  .ff-foot { margin: 10px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--ink-3); max-width: 52rem; }
+
+  /* the gap chart */
+  .ff-vars { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .ff-vars button { font-size: 13.5px; font-weight: 500; padding: 0 16px; color: var(--ink-2); border-color: var(--line); }
+  .ff-vars button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); font-weight: 600; }
+  .sm-chart .ff-zero { stroke: var(--ink-2); stroke-width: 1.25; }
+  .sm-chart .ff-b1 { fill: var(--ff-b1); stroke: var(--ff-b1); stroke-width: 1.5; }
+  .sm-chart .ff-b2 { fill: var(--ff-b2); stroke: var(--ff-b2); stroke-width: 1.5; }
+  .sm-chart .ff-b1.ff-hollow, .sm-chart .ff-b2.ff-hollow { fill: transparent; }
+  .sm-chart .ff-band { fill: var(--track); pointer-events: none; }
+  .ff-says { margin: 14px 0 0; display: grid; gap: 8px; max-width: 56rem; }
+  .ff-says p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--read); }
+  .ff-says p:empty { display: none; }
+  .ff-says p.ff-small { font-size: 13px; color: var(--ink-3); }
+  .sm-scroll:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 6px; }
+  .ff-first td { border-top: 1px solid var(--line-2); }
+  .ff-wide { min-width: 760px; } .ff-wide th.n { white-space: normal; min-width: 4.2rem; vertical-align: bottom; } .ff-wide td:nth-child(2) { white-space: nowrap; }
+
+  /* the outlook table */
+  .ff-now { min-width: 620px; }
+  .ff-now td { padding-top: 12px; padding-bottom: 12px; }
+  .ff-now td:first-child { font-weight: 600; min-width: 11rem; }
+  .ff-now td small { display: block; margin-top: 3px; font-size: 12px; font-weight: 400; line-height: 1.35; color: var(--ink-3); white-space: normal; max-width: 15rem; }
+  .ff-now td.n b { display: block; font: 600 21px/1.1 var(--sans); color: var(--ink); letter-spacing: -.01em; }
+  .ff-now td.n span { display: block; margin-top: 4px; font-size: 12.5px; color: var(--ink-2); }
+  .ff-now td.n em { display: block; margin-top: 2px; font-size: 12px; font-style: normal; color: var(--ink-3); }
+
+  details.sm-d { padding-top: 0; } details.sm-d summary { min-height: 44px; padding: 12px 0; box-sizing: border-box; }
+  .sm-tip .r i { height: 9px; width: 9px; border-radius: 2px; }
+  .ff-swipe { display: none; margin: 10px 0 0; font-size: 12.5px; color: var(--ink-3); }
+  @media (max-width: 720px) { .ff-swipe { display: block; } .ff-now { min-width: 500px; } .ff-now td:first-child { min-width: 6.4rem; white-space: normal; } .ff-now td small { display: none; } .ff-now td.n b { font-size: 18px; } }
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the charts</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complimentary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>The Fed&rsquo;s Forecasts, and What Happened</h1>
+  <p class="deck">Four times a year Federal Reserve officials write down where they expect interest rates, inflation, unemployment and growth to be. Here is every forecast since 2007, beside the result.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
+</div></section>
+
+<div id="live" hidden>
+<div class="wrap">
+  <p class="ff-stale" id="ff-stale" hidden>One of the sources could not be read at the last update. The numbers from that source are the last ones we read successfully; the rest are current.</p>
+  <div class="sm-glance" id="ff-glance">
+    <a class="card sm-tile lead" href="#year" style="text-decoration:none"><span class="sm-lab" id="g-a-lab"></span><span class="sm-num" id="g-a"></span><p class="say" id="g-a-say"></p><p class="delta" id="g-a-delta"></p><span class="go" data-y0="See how the {y} forecast changed &rsaquo;"></span></a>
+    <a class="card sm-tile" href="#year" style="text-decoration:none"><span class="sm-lab" id="g-b-lab"></span><span class="sm-num" id="g-b"></span><p class="say" id="g-b-say"></p><p class="delta" id="g-b-delta"></p><span class="go">See every round &rsaquo;</span></a>
+    <a class="card sm-tile" href="#gaps" style="text-decoration:none"><span class="sm-lab" id="g-c-lab"></span><span class="sm-num" id="g-c"></span><p class="say" id="g-c-say"></p><p class="delta" id="g-c-delta"></p><span class="go">See the gaps year by year &rsaquo;</span></a>
+  </div>
+  <p class="ff-foot ff-rev">Results on this page are today&rsquo;s revised figures, not what was known at the time. Growth and inflation figures are revised, sometimes by a lot; where the Fed&rsquo;s own tables printed a first figure, the page shows it beside today&rsquo;s.</p>
+  <aside class="card ff-know" aria-label="What these forecasts are">
+    <p><b>What these forecasts are.</b> At four of its eight meetings a year, each of the Fed&rsquo;s top officials (up to 19 people) writes down what he or she expects for the next few years. The Fed publishes the results as the Summary of Economic Projections. They are each person&rsquo;s own view, assuming the Fed sets interest rates the way that person thinks best. They are not a plan, and the Fed does not vote on them.</p>
+    <p><b>The number this page follows</b> is the median, the one in the middle when the forecasts are lined up from lowest to highest. A &ldquo;gap&rdquo; here is simply the result minus that forecast, in percentage points. It is a distance, not a grade. Before September 2015 the Fed printed no median. For those rounds the page uses the midpoint of the central tendency, which is our arithmetic and not the same thing, and marks it every time.</p>
+  </aside>
+</div>
+
+<section class="sm-sec" id="year" aria-labelledby="h-year"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-year">How did the forecast for one year change as the year came closer?</h2>
+  <p class="lede">The Fed starts forecasting a year about three years before it ends, then revises the forecast every three months. Pick a year to follow its forecast from the first round to the last, and see where the real number landed.</p>
+  <div class="card ff-pick">
+    <div class="ff-ctl" role="group" aria-label="Choose a year">
+      <label for="ff-year">Year</label>
+      <button type="button" id="ff-prev" aria-label="One year earlier">&lsaquo;</button>
+      <select id="ff-year"></select>
+      <button type="button" id="ff-next" aria-label="One year later">&rsaquo;</button>
+    </div>
+    <h3 id="ff-year-h" aria-live="polite"></h3>
+    <p class="ff-lead" id="ff-year-say"></p>
+  </div>
+  <div class="ff-grid" id="ff-grid"></div>
+  <div class="card ff-cell ff-read" id="ff-read">
+    <h3>How to read these charts</h3>
+    <ul>
+      <li><svg viewBox="0 0 26 20" aria-hidden="true" class="sm-chart"><circle cx="13" cy="10" r="4" class="ff-pt"/></svg><span><b>Dot:</b> the median forecast at one round, placed at the date of that meeting.</span></li>
+      <li><svg viewBox="0 0 26 20" aria-hidden="true" class="sm-chart"><circle cx="13" cy="10" r="4" class="ff-pt ff-hollow"/></svg><span><b>Hollow dot:</b> no median was published (before September 2015). The dot is the midpoint of the central tendency, our arithmetic. For the funds rate in 2012 to mid-2014 it is the middle dot of a chart drawn to the nearest quarter point. In those charts a dot at 0.25 stood for a target range of 0 to 0.25, so 0.25 beside a result of 0.125 is not a gap. The Fed&rsquo;s page for the December 2012 round is no longer online, so it has no dots here.</span></li>
+      <li><svg viewBox="0 0 26 20" aria-hidden="true" class="sm-chart"><line x1="13" x2="13" y1="1" y2="19" class="ff-rng"/><line x1="13" x2="13" y1="6" y2="14" class="ff-ct"/></svg><span><b>Thick bar:</b> the central tendency, the span left when the three highest and three lowest forecasts are set aside. <b>Thin line:</b> the full range, lowest to highest.</span></li>
+      <li><svg viewBox="0 0 26 20" aria-hidden="true" class="sm-chart"><line x1="0" x2="26" y1="10" y2="10" class="ff-act"/></svg><span><b>Dashed line:</b> the result for the year, today&rsquo;s figure. No dashed line means the result is not in yet.</span></li>
+      <li><svg viewBox="0 0 26 20" aria-hidden="true" class="sm-chart"><rect x="9.5" y="6.5" width="7" height="7" class="ff-firstpt" transform="rotate(45 13 10)"/></svg><span><b>Hollow diamond:</b> the result as the Fed first printed it, in its first projection table after the year ended. Shown only where it differs from today&rsquo;s figure.</span></li>
+    </ul>
+    <p>The shaded strip is the year itself. The thin line joining the dots only guides the eye; the Fed gives no forecast between rounds. Each chart has its own scale. Tap or point at a chart to read a round, or use the arrow keys.</p>
+  </div>
+  <p class="ff-foot ff-src">Sources: forecasts, <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve Board, Summary of Economic Projections</a>; growth and inflation results, <a href="https://www.bea.gov/data/gdp/gross-domestic-product" target="_blank" rel="noopener">Bureau of Economic Analysis</a>; unemployment, <a href="https://www.bls.gov/cps/" target="_blank" rel="noopener">Bureau of Labor Statistics</a>; funds rate, <a href="fed-statement.html">the Fed&rsquo;s statements</a>. <span id="ff-year-thru"></span> Results are today&rsquo;s revised figures.</p>
+  <div class="card sm-panel">
+    <h3>Every round for this year, as a table</h3><p class="cap">Median forecast at each round, or the midpoint of the central tendency where marked * (rounds before September 2015, which have no median). Percent. The date links to the Fed&rsquo;s own table.</p>
+    <details class="sm-d"><summary>See the table</summary><p class="ff-swipe">Swipe the table sideways to see every column.</p><div class="sm-scroll" tabindex="0" role="region" aria-label="Every round for this year, table"><table class="sm-tbl ff-wide"><thead><tr><th>Round</th><th class="n">Inflation</th><th class="n">Without food, energy</th><th class="n">Unemployment</th><th class="n">Growth</th><th class="n">Funds rate</th></tr></thead><tbody id="ff-year-tbl"></tbody></table></div>
+    <p class="ff-foot">* Midpoint of the central tendency (our arithmetic); the Fed published no median for that round. &dagger; Middle dot of a chart drawn to the nearest quarter point. Sources: Federal Reserve Board, Summary of Economic Projections; results from the Bureau of Economic Analysis, the Bureau of Labor Statistics and the Fed&rsquo;s statements. Results are today&rsquo;s revised figures unless the row says otherwise. <span id="ff-year-foot"></span></p></details>
+  </div>
+</div></section>
+
+<section class="sm-sec" id="gaps" aria-labelledby="h-gaps"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-gaps">How far from the result were the forecasts made one and two years ahead?</h2>
+  <p class="lede">Take the last forecast the Fed made in one year for the year after, and the one it made for the year after that. Then compare each with what happened. The gap is the result minus the forecast.</p>
+  <div class="card sm-panel">
+    <div class="ff-vars" id="ff-vars" role="group" aria-label="Choose what to compare"></div>
+    <h3 id="ff-gap-h" style="margin-top:18px" aria-live="polite"></h3><p class="cap" id="ff-gap-cap"></p>
+    <ul class="sm-key" id="ff-gap-key"></ul>
+    <div class="sm-chart ff-chart" id="ff-gap" role="group"></div>
+    <div class="ff-says"><p id="ff-gap-rev"></p><p id="ff-gap-say1"></p><p id="ff-gap-say2"></p><p class="ff-small" id="ff-gap-note"></p></div>
+    <p class="ff-foot">Sources: forecasts, <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve Board, Summary of Economic Projections</a>; results, Bureau of Economic Analysis, Bureau of Labor Statistics and the Fed&rsquo;s statements. <span id="ff-gap-thru"></span></p>
+    <details class="sm-d"><summary>See every year as a table</summary><p class="ff-swipe">Swipe the table sideways to see every column.</p><div class="sm-scroll" tabindex="0" role="region" aria-label="Gap for every year, table"><table class="sm-tbl ff-wide"><thead><tr><th>Year</th><th class="n">Result today</th><th class="n">Result as first printed by the Fed</th><th class="n">Forecast, one year ahead</th><th class="n">Made in</th><th class="n">Gap</th><th class="n">Gap from first printed</th><th class="n">Forecast, two years ahead</th><th class="n">Made in</th><th class="n">Gap</th><th class="n">Gap from first printed</th></tr></thead><tbody id="ff-gap-tbl"></tbody></table></div>
+    <p class="ff-foot">Percent; gaps in percentage points. &ldquo;Result today&rdquo; is today&rsquo;s revised figure, not what was known at the time. &ldquo;First printed&rdquo; is the Actual row of the Fed&rsquo;s first projection table after the year ended; the Fed&rsquo;s tables carry it from 2012 on, so earlier years are blank. * Midpoint of the central tendency (our arithmetic). <span id="ff-gap-foot"></span></p></details>
+  </div>
+  <div class="card sm-panel">
+    <h3>All five, side by side</h3><p class="cap">For each kind of forecast: how many years the result came in higher or lower, and the size of the gap in percentage points. The figures describe the past. They are not a guide to the next forecast.</p>
+    <p class="ff-swipe">Swipe the table sideways to see every column.</p><div class="sm-scroll" tabindex="0" role="region" aria-label="All five forecasts, table"><table class="sm-tbl ff-wide"><thead><tr><th>Forecast of</th><th>Made ahead</th><th class="n">Years counted</th><th class="n">Result higher</th><th class="n">Result lower</th><th class="n">Same</th><th class="n">Average gap, ignoring direction</th><th class="n">Same, median years only</th><th class="n">Average gap, with direction</th><th class="n">Widest gap</th></tr></thead><tbody id="ff-all"></tbody></table></div>
+    <p class="ff-foot">&ldquo;With direction&rdquo;: gaps above and below zero offset each other; a plus sign means results were higher than forecasts on average. Results are today&rsquo;s revised figures, not what was known at the time. <span id="ff-all-mid"></span> Funds-rate rows begin with the forecast of December 2014.</p>
+  </div>
+</div></section>
+
+<section class="sm-sec" id="now" aria-labelledby="h-now"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-now">What does the Fed expect now?</h2>
+  <p class="lede">The latest round, as published. These years have no result yet, so there is nothing to compare them with: this is the forecast only.</p>
+  <div class="card sm-panel">
+    <h3 id="ff-now-h"></h3><p class="cap" id="ff-now-cap"></p>
+    <p class="ff-swipe">Swipe the table sideways to see every year.</p><div class="sm-scroll" tabindex="0" role="region" aria-label="The latest projections, table"><table class="sm-tbl ff-now"><thead><tr id="ff-now-head"></tr></thead><tbody id="ff-now"></tbody></table></div>
+    <p class="cap" id="ff-now-say" style="margin-top:14px"></p>
+    <p class="ff-foot">Source: <a id="ff-now-src" href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve Board, Summary of Economic Projections</a>. Funds-rate figures are the middle dot of the Fed&rsquo;s chart, which the Fed prints rounded to one decimal place. To read the words the Fed published at the same meeting, see <a href="fed-statement.html">What Changed in the Fed&rsquo;s Statement</a>.</p>
+  </div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">This page lines up what Fed officials expected with what the official statistics later recorded. It shows the size and direction of each gap. It does not say why a gap opened, whether a forecast was reasonable when it was made, or what the next gap will be.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What to keep in mind</h3><ul>
+      <li>These are forecasts by individuals, not by the Fed as a body. The median belongs to no one person, and the officials change from year to year.</li>
+      <li>Each official assumes the Fed will set interest rates the way he or she thinks best. So the funds-rate numbers are closer to a view of what should happen than to a prediction of what will.</li>
+      <li>The world changes after a forecast is made. A wide gap for 2020 or 2022 records a pandemic and a burst of inflation that came after the forecasts were written. The page does not sort gaps into avoidable and unavoidable.</li>
+      <li id="n-med"></li>
+      <li id="n-rev"></li>
+      <li>&ldquo;One year ahead&rdquo; means the last round of the year before: December since 2012, and October or November from 2007 to 2011. &ldquo;Two years ahead&rdquo; is the last round of the year before that.</li>
+      <li>There were no projections in March 2020. The Fed cancelled that round when the pandemic began.</li></ul></div>
+    <div class="card note"><h3>How the numbers are made</h3><ul>
+      <li>Forecasts are copied from table 1 of each Summary of Economic Projections: median, central tendency and range, as printed.</li>
+      <li>Results are measured the way the Fed defines each forecast. Growth: real gross domestic product (GDP, the total output of the economy after inflation) in the fourth quarter, against the fourth quarter a year before. Inflation: the same comparison for the price index for personal consumption expenditures (PCE), the measure of consumer prices the Fed targets, and for that index without food and energy.</li>
+      <li id="n-un"></li>
+      <li>Federal funds rate: the rate banks charge each other overnight, which the Fed steers by setting a target range a quarter point wide. The result is the midpoint of the range in force on December 31, read from the Fed&rsquo;s statements. A range of 3.50% to 3.75% has a midpoint of 3.625%.</li>
+      <li>For the funds rate we read the Fed&rsquo;s dot chart, where each official is one dot, and take the middle dot. With an even number of officials there is no single middle dot, so the figure is the average of the two in the middle, as the Fed does; that can fall between two eighths (3.4375, shown here as 3.44, where the Fed prints 3.4). This gives the exact figure (4.125) where table 1 prints a rounded one (4.1). Where the Fed prints a median, we check that the middle dot agrees with it. The dot chart began in January 2012.</li>
+      <li>A gap is the result minus the forecast. For growth, inflation and unemployment the result is taken to one decimal place, and so is a printed median. A midpoint of the central tendency can carry two decimals (1.95), so a gap from a midpoint can too (0.75).</li>
+      <li>&ldquo;Average gap, ignoring direction&rdquo; adds up the sizes of the gaps and divides by the number of years.</li></ul></div>
+    <div class="card note"><h3>Sources</h3><ul>
+      <li><a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve Board, meeting calendars</a>: the projection materials for each round since 2021. Earlier rounds are in the <a href="https://www.federalreserve.gov/monetarypolicy/fomc_historical_year.htm" target="_blank" rel="noopener">historical materials</a>, in the minutes of each meeting through 2012. The Fed&rsquo;s <a href="https://www.federalreserve.gov/monetarypolicy/fomc_projectionsfaqs.htm" target="_blank" rel="noopener">questions and answers on the projections</a>.</li>
+      <li><a href="https://www.bea.gov/data/gdp/gross-domestic-product" target="_blank" rel="noopener">Bureau of Economic Analysis</a>, national income and product accounts: real GDP (table 1.1.6) and the PCE price indexes (table 2.3.4).</li>
+      <li><a href="https://www.bls.gov/cps/" target="_blank" rel="noopener">Bureau of Labor Statistics</a>, Current Population Survey: the unemployment rate, seasonally adjusted (series LNS14000000). BLS.gov cannot vouch for the data or analyses derived from these data after the data have been retrieved from BLS.gov.</li>
+      <li>Source for the forecasts and the funds rate: Board of Governors of the Federal Reserve System. The page refreshes itself after each round and each week.</li></ul>
+      <h3 style="margin-top:18px">Related pages</h3><ul>
+      <li><a href="fed-statement.html">What Changed in the Fed&rsquo;s Statement</a>: the words the Fed publishes after each meeting, compared with the meeting before, with the rate decision and the vote.</li>
+      <li><a href="days-that-matter.html">Announcement Days</a>: how the U.S. stock market moved on the days of the Fed&rsquo;s rate decision, the jobs report and the inflation report.</li></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="fed-statement.html">See what changed in the Fed&rsquo;s statement &rsaquo;</a></div></div></div>
+</main>
+<footer>Educational analysis, not investment advice. A record of forecasts and results, not a prediction. Independent research by Market Moods, not affiliated with or endorsed by the Federal Reserve.</footer>
+<script>
+/* Shared by the research tools (around-the-clock, who-trades): small DOM helpers, one tooltip, one line chart.
+   Text from data goes in with textContent only. Styles for .sm-chart and .sm-tip live in smart-money/page.css. */
+var MM = (function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg", MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), i, k, c;
+    for (k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else if (k === "cls") e.className = attrs[k]; else if (k === "style") e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (i = 2; i < arguments.length; i++) { c = arguments[i]; if (c == null) continue; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return e;
+  }
+  function s(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function day(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayShort(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]); }
+  function month(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function num(v, dec) { return Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function signed(v, dec) { dec = dec == null ? 1 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + num(r, dec) + "%"; }
+  function pct(v, dec) { return num(v, dec == null ? 1 : dec) + "%"; }
+
+  var tip = h("div", { cls: "sm-tip", role: "status" }); document.body.appendChild(tip);
+  function showTip(node, x, y) {
+    tip.textContent = ""; tip.appendChild(node); tip.classList.add("on");
+    var w = tip.offsetWidth, ht = tip.offsetHeight, L = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)), T = y - ht - 14; if (T < 8) T = y + 18;
+    tip.style.left = L + "px"; tip.style.top = T + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  function tipOn(el, make) {
+    el.addEventListener("pointermove", function (e) { showTip(make(), e.clientX, e.clientY); });
+    el.addEventListener("pointerleave", hideTip);
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); showTip(make(), r.left + r.width / 2, r.top); });
+    el.addEventListener("blur", hideTip);
+  }
+  function tipBox(title) { var d = h("div"); d.appendChild(h("div", { cls: "t", text: title })); for (var i = 1; i < arguments.length; i++) if (arguments[i] != null) d.appendChild(h("div", { text: arguments[i] })); return d; }
+  function tipRows(title, rows) {   // rows: [[css colour, label, value text]]
+    var d = h("div"); d.appendChild(h("div", { cls: "t", text: title }));
+    rows.forEach(function (r) { d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + r[0] }), r[1], h("b", { text: r[2] }))); });
+    return d;
+  }
+
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, raw = span / (want || 5), mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), step = mag, out = [], v;
+    [1, 2, 2.5, 5, 10].some(function (m) { step = m * mag; return span / step <= (want || 5) + 1; });
+    for (v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* line(box, o): o.series = [{name, color, v:[numbers]}], o.x = labels (one per point), o.fmt(v) for axis and tooltip,
+     o.xTick(label, i) -> text or null, o.tipTitle(label, i), o.aria, o.log (values are multiples, drawn on a ratio scale),
+     o.zero (draw a baseline at this value), o.pad (include this value in the range). Redraws when the box changes width. */
+  function line(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var T, f = o.log ? Math.log : function (v) { return v; };
+      if (o.log) { T = [0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter(function (t) { return t >= lo * 0.999 && t <= hi * 1.001; }); if (T.length < 2) T = [lo, hi]; lo = Math.min(lo, T[0]); hi = Math.max(hi, T[T.length - 1]) * 1.04; }
+      else { T = ticks(lo, hi, small ? 4 : 6); var st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; }
+      var X = function (i) { return mL + pw * i / (n - 1); }, Y = function (v) { return mT + ph * (f(hi) - f(v)) / (f(hi) - f(lo)); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = o.fmt(v, true); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < 44) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": i === 0 ? "start" : "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      var ends = o.series.map(function (q) { return { q: q, y: Y(q.v[n - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+      for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 17) ends[k].y = ends[k - 1].y + 17;
+      o.series.forEach(function (q) {
+        var d = q.v.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); }).join("");
+        svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + q.color }));
+        svg.appendChild(s("circle", { cx: X(n - 1), cy: Y(q.v[n - 1]), r: 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (!small) ends.forEach(function (e) { var t = s("text", { x: mL + pw + 12, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[n - 1]); svg.appendChild(t); });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), i = Math.round((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (n - 1)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        showTip(tipRows(o.tipTitle(o.x[i], i), o.series.map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; })), e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._mmObs) { var lastW = box.clientWidth; box._mmObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._mmDraw(); } }); box._mmObs.observe(box); }
+    box._mmDraw = draw;
+  }
+
+  function key(el, items) { el.textContent = ""; items.forEach(function (q) { el.appendChild(h("li", null, h("i", { cls: q[2] ? "ln" : "", style: "background:" + q[0] }), q[1])); }); }
+  function load(url, fns, after) {
+    fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
+      $("load").hidden = true; $("live").hidden = false;   // charts need their real width, known only once the page is shown
+      fns.forEach(function (fn) { fn(D); }); if (after) after(D);
+    }).catch(function (e) { var L = $("load"); L.textContent = "The numbers could not be loaded just now. Please reload the page in a minute."; if (window.console) console.error(e); });
+  }
+  return { $: $, h: h, s: s, day: day, dayShort: dayShort, month: month, num: num, signed: signed, pct: pct, showTip: showTip, hideTip: hideTip, tipOn: tipOn, tipBox: tipBox, tipRows: tipRows, ticks: ticks, line: line, key: key, load: load };
+})();
+
+/* fed-forecasts page: reads ../data/fed-forecasts.json and draws everything. Uses MM from tools-shared/kit.js.
+   Every mark is one published number: a forecast as the Fed printed it, or an outcome worked out from BEA, BLS or the
+   Fed's own statements in fetch.py. The only arithmetic done here is the midpoint of a central tendency (shown hollow
+   and named as such) and the gap between an outcome and a forecast. */
+(function () {
+  "use strict";
+  var $ = MM.$, h = MM.h, s = MM.s;
+  var V = [{ k: "pce", name: "Inflation", sub: "PCE price index, fourth quarter over fourth quarter", it: "inflation" },
+           { k: "core", name: "Inflation without food and energy", sub: "Core PCE price index, fourth quarter over fourth quarter", it: "inflation without food and energy" },
+           { k: "un", name: "Unemployment rate", sub: "Average of October, November and December", it: "the unemployment rate" },
+           { k: "gdp", name: "Economic growth", sub: "Real GDP, fourth quarter over fourth quarter", it: "economic growth" },
+           { k: "ffr", name: "Federal funds rate", sub: "Midpoint of the target range on the last day of the year", it: "the federal funds rate" }];
+  var VK = {}; V.forEach(function (v) { VK[v.k] = v; });
+  var MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  var D, R, YEARS = [], Y0, YSOME, CUR = { year: null, v: "pce" };
+
+  /* ---------- numbers ---------- */
+  function fmt(v, min, max) {
+    var t = Math.abs(v).toFixed(max == null ? 3 : max);
+    while (t.indexOf(".") >= 0 && t.length - t.indexOf(".") - 1 > min && t.charAt(t.length - 1) === "0") t = t.slice(0, -1);
+    if (t.charAt(t.length - 1) === ".") t = t.slice(0, -1);
+    return (v < 0 && +t !== 0 ? "−" : "") + t;
+  }
+  /* Funds-rate figures are eighths of a point (3.625) and are shown exactly. The middle of an even number of dots can
+     fall between two eighths (3.4375); that one is shown to two decimals. */
+  function eighth(v) { return Math.abs(v * 8 - Math.round(v * 8)) < 1e-6; }
+  function num(k, v) { return k === "ffr" ? fmt(v, 2, eighth(v) ? 3 : 2) : fmt(v, 1, 2); }
+  function pc(k, v) { return num(k, v) + "%"; }
+  function r3(x) { return Math.round(x * 1000) / 1000; }
+  function pts(g) { var a = Math.abs(g); return a === 1 ? "point" : "points"; }
+  function gapNum(k, g) { return k === "ffr" ? fmt(Math.abs(g), 2, eighth(g) ? 3 : 2) : fmt(Math.abs(g), 1, 3); }
+  function gapSigned(k, g) { return (g > 0 ? "+" : g < 0 ? "−" : "") + gapNum(k, g); }
+  function gapSay(k, g) { return g === 0 ? "the same as the forecast" : gapNum(k, g) + " " + pts(g) + (g > 0 ? " higher" : " lower") + " than the forecast"; }
+  function monthOf(d) { return MONTH[+d.slice(5, 7) - 1] + " " + d.slice(0, 4); }
+  function dayOf(d) { return MONTH[+d.slice(5, 7) - 1] + " " + (+d.slice(8, 10)) + ", " + d.slice(0, 4); }
+  function T(d) { return Date.UTC(+d.slice(0, 4), +d.slice(5, 7) - 1, +d.slice(8, 10)); }
+  function span(a, b, k) { return a === b ? num(k, a) : num(k, a) + " to " + num(k, b); }
+
+  /* ---------- data access ---------- */
+  /* One forecast: {v, kind, ct:[lo,hi]|null, rng:[lo,hi]|null, printed}. kind: "median" as printed; "mid" = our midpoint
+     of the central tendency (no median was published); "dot" = the middle dot of the Fed's chart; "dotq" = the same when
+     the dots were drawn to the nearest quarter point (January 2012 to June 2014). */
+  function fc(r, k, y) {
+    var row = r.v[k] && r.v[k][y], m;
+    if (k === "ffr") {
+      m = r.dots && r.dots.mid[y];
+      if (m) return { v: m[0], kind: r.dots.step === 0.125 ? "dot" : "dotq", ct: row ? [row[1], row[2]] : null, rng: [m[2], m[3]], printed: row ? row[0] : null, n: m[1] };
+      if (row && row[0] != null) return { v: row[0], kind: "median", ct: [row[1], row[2]], rng: [row[3], row[4]] };
+      return null;
+    }
+    if (!row) return null;
+    if (row[0] != null) return { v: row[0], kind: "median", ct: [row[1], row[2]], rng: [row[3], row[4]] };
+    return { v: r3((row[1] + row[2]) / 2), kind: "mid", ct: [row[1], row[2]], rng: [row[3], row[4]] };
+  }
+  /* The outcome for a year, or null when it is not published yet. */
+  function actual(k, y) {
+    var a;
+    if (k === "ffr") { a = D.ffr.ffr[y]; return a ? { v: a[0], lo: a[1], hi: a[2] } : null; }
+    if (k === "un") { a = D.bls.un[y]; return a ? { v: a[0], months: a[2] } : null; }
+    a = D.bea[k][y]; return a ? { v: a[0] } : null;
+  }
+  function gap(k, f, a) { return r3(a.v - f.v); }
+  /* The result for a year as the Fed first printed it: the "Actual" row of the first projection table published in
+     the year after. Null when that table carries none (before 2012, and the funds rate, which is never revised). */
+  function firstRep(k, y) {
+    if (k === "ffr") return null;
+    var r = null, n = String(+y + 1);
+    R.some(function (x) { if (x.d.slice(0, 4) === n) { r = x; return true; } return false; });
+    var v = r && r.act && r.act[k] ? r.act[k][y] : null;
+    return v == null ? null : { v: v, r: r };
+  }
+  /* Unemployment for a year with a month the Bureau never published: says which months the average uses. */
+  function unNote(y) {
+    var a = actual("un", y), used = [], miss = [];
+    if (!a || a.months >= 3) return "";
+    [10, 11, 12].forEach(function (m) { ((D.bls.gaps || []).indexOf(y + "-" + m) >= 0 ? miss : used).push(MONTH[m - 1]); });
+    return miss.length ? "average of " + used.join(" and ") + "; no " + miss.join(" or ") + " " + y + " rate was published" : "average of the " + a.months + " months published";
+  }
+  function cap1(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
+  function lastResult(k) { var out = null; YEARS.forEach(function (y) { if (actual(k, y)) out = y; }); return out; }
+  /* "Results run through 2025." or, when a source is behind, one year per variable. */
+  function throughText() {
+    var by = {}, order = [];
+    V.forEach(function (v) { var y = lastResult(v.k) || "none"; if (!by[y]) { by[y] = []; order.push(y); } by[y].push(v.it); });
+    if (order.length === 1) return order[0] === "none" ? "No results are in yet." : "Results run through " + order[0] + ".";
+    return "Results run through " + order.map(function (y) { return (y === "none" ? "no year yet" : y) + " for " + by[y].join(", "); }).join("; through ") + ".";
+  }
+  function lastRoundOf(year) { var out = null; R.forEach(function (r) { if (r.d.slice(0, 4) === String(year)) out = r; }); return out; }
+  /* The forecast for year y made at the last round of the year `back` years before, or null. Quarter-point dots are not used for gaps. */
+  function ahead(k, y, back) {
+    var r = lastRoundOf(+y - back), f = r && fc(r, k, String(y));
+    return f && f.kind !== "dotq" ? { r: r, f: f } : null;
+  }
+  function kindWord(f) { return f.kind === "median" ? "Median" : f.kind === "mid" ? "Middle of the central tendency" : "Middle dot"; }
+  function fcShort(k, f) { return pc(k, f.v) + (f.kind === "mid" ? " (midpoint)" : f.kind === "dotq" ? " (nearest quarter point)" : ""); }
+
+  function prep(d) {
+    D = d; R = D.sep.slice().sort(function (a, b) { return a.d < b.d ? -1 : 1; });
+    var seen = {};
+    R.forEach(function (r) { V.forEach(function (v) { Object.keys(r.v[v.k] || {}).forEach(function (y) { if (y !== "lr") seen[y] = 1; }); }); });
+    YEARS = Object.keys(seen).sort();
+    Y0 = null;
+    YEARS.forEach(function (y) { if (V.every(function (v) { return actual(v.k, y); })) Y0 = y; });
+    var some = null; YEARS.forEach(function (y) { if (V.some(function (v) { return actual(v.k, y); })) some = y; });
+    YSOME = some; CUR.year = Y0 || some || R[R.length - 1].d.slice(0, 4);
+  }
+
+  /* ---------- tooltip that also works by touch and by keyboard ---------- */
+  var held = null;
+  function hold(box, node, x, y) { MM.showTip(node, x, y); held = box; }
+  function release() { if (held) { MM.hideTip(); if (held._ffClear) held._ffClear(); held = null; } }
+  document.addEventListener("pointerdown", function (e) { if (held && !held.contains(e.target)) release(); });
+  window.addEventListener("scroll", function () { if (held) release(); }, { passive: true });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") release(); });
+  function observe(box, draw) {
+    if (window.ResizeObserver && !box._ffObs) { var lw = box.clientWidth; box._ffObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lw) > 2) { lw = box.clientWidth; release(); box._ffDraw(); } }); box._ffObs.observe(box); }
+    box._ffDraw = draw;
+  }
+  /* Wires a chart: n items, at(i) -> {x, y} in svg units, tip(i) -> node, mark(i|null). Pointer, tap and arrow keys. */
+  function wire(box, svg, w, ht, hit, n, at, tip, mark, pick, clear) {
+    var cur = -1;
+    function show(i, cx, cy) {
+      cur = i; mark(i);
+      var r = svg.getBoundingClientRect(), p = at(i);
+      hold(box, tip(i), cx != null ? cx : r.left + p.x * r.width / w, cy != null ? cy : r.top + p.y * r.height / ht);
+      if (clear && window.innerWidth < 640) {              /* narrow screen: keep the note off the bars and the key */
+        var t = document.querySelector(".sm-tip.on"); if (!t) return;
+        var th = t.offsetHeight, top = r.bottom + 6;
+        if (top + th > window.innerHeight - 8) top = r.top - th - 6;
+        if (top < 8) return;
+        t.style.top = top + "px"; t.style.left = Math.max(8, Math.min(window.innerWidth - t.offsetWidth - 8, r.left + p.x * r.width / w - t.offsetWidth / 2)) + "px";
+      }
+    }
+    function near(e) { var r = svg.getBoundingClientRect(); return pick((e.clientX - r.left) * w / r.width); }
+    hit.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse") show(near(e), e.clientX, e.clientY); });
+    hit.addEventListener("pointerdown", function (e) { show(near(e), e.clientX, e.clientY - 8); });
+    hit.addEventListener("pointerleave", function (e) { if (e.pointerType === "mouse") release(); });
+    box._ffClear = function () { cur = -1; mark(null); };
+    box.onkeydown = function (e) {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight" && e.key !== "Home" && e.key !== "End") return;
+      e.preventDefault();
+      show(e.key === "Home" ? 0 : e.key === "End" ? n - 1 : Math.max(0, Math.min(n - 1, cur < 0 ? (e.key === "ArrowLeft" ? n - 1 : 0) : cur + (e.key === "ArrowLeft" ? -1 : 1))));
+    };
+    box.onfocus = function () { if (cur < 0 && box.matches(":focus-visible")) show(n - 1); };
+    box.onblur = function () { if (held === box) release(); };
+  }
+
+  /* ---------- the headline numbers ---------- */
+  function glance() {
+    var st = $("stamp"), L = R[R.length - 1]; st.textContent = "";
+    [["Latest projections: ", dayOf(L.d)], Y0 ? ["Results in through ", Y0] : YSOME ? ["Results partly in for ", YSOME] : ["Results: ", "none in yet"], [R.length + " rounds of projections since ", monthOf(R[0].d)]].forEach(function (p) { st.appendChild(h("li", null, p[0], h("b", { text: p[1] }))); });
+    if (D.stale && Object.keys(D.stale).length) $("ff-stale").hidden = false;
+    if (!Y0) { $("ff-glance").hidden = true; return; }
+    [["pce", "g-a"], ["un", "g-b"], ["ffr", "g-c"]].forEach(function (p) {
+      var k = p[0], id = p[1], a = actual(k, Y0), one = ahead(k, Y0, 1), two = ahead(k, Y0, 2);
+      $(id + "-lab").textContent = (k === "ffr" ? "Federal funds rate at the end of " : k === "un" ? "Unemployment rate, end of " : "Inflation in ") + Y0;
+      $(id).textContent = pc(k, a.v);
+      $(id).textContent += k === "un" && a.months < 3 ? " ‡" : "";
+      $(id + "-say").textContent = one ? "A year earlier, in " + monthOf(one.r.d) + ", the Fed’s middle forecast was " + pc(k, one.f.v) + ". The result was " + gapSay(k, gap(k, one.f, a)) + "." : "The Fed made no forecast of this a year earlier.";
+      $(id + "-delta").textContent = (two ? "Two years earlier, in " + monthOf(two.r.d) + ", the forecast was " + pc(k, two.f.v) + ". " : "") + (k === "ffr" ? "The target range was " + fmt(a.lo, 2, 2) + "% to " + fmt(a.hi, 2, 2) + "%." : k === "un" && a.months < 3 ? "‡ " + cap1(unNote(Y0)) + "." : "");
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-y0]"), function (e) { e.textContent = e.getAttribute("data-y0").replace("{y}", Y0); });
+  }
+
+  /* ---------- Q1: one year, round by round ---------- */
+  function rowsFor(k, y) { var out = []; R.forEach(function (r) { var f = fc(r, k, y); if (f) out.push({ r: r, f: f }); }); return out; }
+
+  function drawYear(box, k, y) {
+    var P = rowsFor(k, y), A = actual(k, y), n = P.length;
+    box.textContent = "";
+    if (!n) { box.appendChild(h("p", { cls: "ff-none", text: k === "ffr" && +y < 2012 ? "The Fed began publishing funds-rate projections in January 2012. There is none for " + y + "." : "The Fed published no projection of this for " + y + "." })); box.removeAttribute("tabindex"); return; }
+    var w = Math.max(240, box.clientWidth), ht = 216, mL = 36, mR = 10, mT = 10, mB = 24, pw = w - mL - mR, ph = ht - mT - mB;
+    var t0 = Date.UTC(+P[0].r.d.slice(0, 4), 0, 1), t1 = Date.UTC(+y + 1, 0, 1), lo = Infinity, hi = -Infinity;
+    P.forEach(function (p) { [p.f.v, p.f.rng && p.f.rng[0], p.f.rng && p.f.rng[1]].forEach(function (v) { if (v == null) return; if (v < lo) lo = v; if (v > hi) hi = v; }); });
+    var F = A ? firstRep(k, y) : null; if (F && F.v === A.v) F = null;
+    if (A) { lo = Math.min(lo, A.v); hi = Math.max(hi, A.v); }
+    if (F) { lo = Math.min(lo, F.v); hi = Math.max(hi, F.v); }
+    if (hi - lo < 0.4) { lo -= 0.2; hi += 0.2; }
+    var tk = MM.ticks(lo, hi, 4), st = tk.length > 1 ? tk[1] - tk[0] : 1;
+    if (tk[0] > lo) tk.unshift(+(tk[0] - st).toFixed(6)); if (tk[tk.length - 1] < hi) tk.push(+(tk[tk.length - 1] + st).toFixed(6));
+    lo = tk[0]; hi = tk[tk.length - 1];
+    var X = function (t) { return mL + pw * (t - t0) / (t1 - t0); }, Y = function (v) { return mT + ph * (hi - v) / (hi - lo); };
+    var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, "aria-hidden": "true" }); box.appendChild(svg);
+    svg.appendChild(s("rect", { x: X(Date.UTC(+y, 0, 1)), y: mT, width: X(t1) - X(Date.UTC(+y, 0, 1)), height: ph, "class": "ff-yr" }));
+    tk.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === 0 ? "zero" : "grid" })); var t = s("text", { x: mL - 6, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = fmt(v, 0, 2); svg.appendChild(t); });
+    for (var yy = +P[0].r.d.slice(0, 4); yy <= +y; yy++) {
+      var xa = X(Date.UTC(yy, 0, 1)), xb = X(Date.UTC(yy + 1, 0, 1));
+      svg.appendChild(s("line", { x1: xa, x2: xa, y1: mT + ph, y2: mT + ph + 4, "class": "zero" }));
+      var tx = s("text", { x: (xa + xb) / 2, y: ht - 6, "text-anchor": "middle" }); tx.textContent = xb - xa < 40 ? "’" + String(yy).slice(2) : String(yy); svg.appendChild(tx);
+    }
+    P.forEach(function (p) { p.x = X(T(p.r.d)); p.y = Y(p.f.v); });
+    if (A) svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(A.v), y2: Y(A.v), "class": "ff-act" }));
+    svg.appendChild(s("path", { d: P.map(function (p, i) { return (i ? "L" : "M") + p.x.toFixed(1) + " " + p.y.toFixed(1); }).join(""), "class": "ff-join" }));
+    P.forEach(function (p) {
+      if (p.f.rng) svg.appendChild(s("line", { x1: p.x, x2: p.x, y1: Y(p.f.rng[1]), y2: Y(p.f.rng[0]), "class": "ff-rng" }));
+      if (p.f.ct) svg.appendChild(s("line", { x1: p.x, x2: p.x, y1: Y(p.f.ct[1]) - 0.5, y2: Y(p.f.ct[0]) + 0.5, "class": "ff-ct" }));
+    });
+    P.forEach(function (p) { svg.appendChild(s("circle", { cx: p.x, cy: p.y, r: 3.6, "class": p.f.kind === "mid" || p.f.kind === "dotq" ? "ff-pt ff-hollow" : "ff-pt" })); });
+    if (F) svg.appendChild(s("rect", { x: mL + pw - 3.5, y: Y(F.v) - 3.5, width: 7, height: 7, "class": "ff-firstpt", transform: "rotate(45 " + (mL + pw) + " " + Y(F.v) + ")" }));
+    if (A) svg.appendChild(s("rect", { x: mL + pw - 4, y: Y(A.v) - 4, width: 8, height: 8, "class": "ff-actpt", transform: "rotate(45 " + (mL + pw) + " " + Y(A.v) + ")" }));
+    var ring = s("circle", { r: 7, "class": "ff-ring", visibility: "hidden" }); svg.appendChild(ring);
+    var hit = s("rect", { x: 0, y: 0, width: w, height: ht, fill: "transparent" }); svg.appendChild(hit);
+    box.setAttribute("tabindex", "0");
+    wire(box, svg, w, ht, hit, n, function (i) { return P[i]; }, function (i) {
+      var p = P[i], f = p.f, lines = [];
+      lines.push(kindWord(f) + ": " + pc(k, f.v) + (f.kind === "mid" ? " (no median was published)" : f.kind === "dot" && f.printed != null && num(k, f.v) !== num(k, f.printed) ? " (the Fed prints " + fmt(f.printed, 1, 1) + ")" : f.kind === "dotq" ? " (dots were drawn to the nearest quarter point; a dot at 0.25 stood for a target range of 0 to 0.25)" : f.kind === "dot" && !eighth(f.v) ? " (the average of the two middle dots)" : ""));
+      if (f.ct) lines.push("Central tendency: " + span(f.ct[0], f.ct[1], k === "ffr" ? "x" : k));
+      if (f.rng) lines.push("Range: " + span(f.rng[0], f.rng[1], k));
+      lines.push(A ? "Result: " + pc(k, A.v) + (f.kind === "dotq" ? "" : ", " + gapSay(k, gap(k, f, A))) : "Result not in yet");
+      if (A && k === "un" && A.months < 3) lines.push(cap1(unNote(y)));
+      if (F) lines.push("First printed by the Fed, " + monthOf(F.r.d) + ": " + pc(k, F.v));
+      return MM.tipBox.apply(null, ["Projections of " + dayOf(p.r.d)].concat(lines));
+    }, function (i) { if (i == null) ring.setAttribute("visibility", "hidden"); else { ring.setAttribute("cx", P[i].x); ring.setAttribute("cy", P[i].y); ring.setAttribute("visibility", "visible"); } },
+    function (x) { var b = 0; P.forEach(function (p, i) { if (Math.abs(p.x - x) < Math.abs(P[b].x - x)) b = i; }); return b; });
+  }
+
+  function yearView() {
+    var y = CUR.year, grid = $("ff-grid"), sel = $("ff-year"), i = YEARS.indexOf(y);
+    sel.value = y; $("ff-prev").disabled = i <= 0; $("ff-next").disabled = i >= YEARS.length - 1;
+    $("ff-year-h").textContent = "The forecast for " + y + ", round by round";
+    release();
+    V.forEach(function (v) {
+      var P = rowsFor(v.k, y), A = actual(v.k, y), box = $("ff-c-" + v.k), first = P[0], last = P[P.length - 1], say;
+      $("ff-o-" + v.k).textContent = !P.length ? "" : A ? "Result " + pc(v.k, A.v) + (v.k === "un" && A.months < 3 ? " ‡" : "") : "Result not in yet";
+      $("ff-o-" + v.k).className = "ff-out" + (A ? " in" : "");
+      box.setAttribute("aria-label", v.name + ", forecasts for " + y + ". " + (P.length ? P.length + " rounds. Use the left and right arrow keys to read each one." : "No projections."));
+      (function (k) { var draw = function () { drawYear(box, k, CUR.year); }; draw(); observe(box, draw); })(v.k);
+      if (!P.length) say = "";
+      else {
+        say = "First forecast, " + monthOf(first.r.d) + ": " + fcShort(v.k, first.f) + ". " + (P.length > 1 ? "Last, " + monthOf(last.r.d) + ": " + fcShort(v.k, last.f) + ". " : "");
+        say += A ? "Result: " + pc(v.k, A.v) + (v.k === "ffr" ? " (target range " + fmt(A.lo, 2, 2) + "% to " + fmt(A.hi, 2, 2) + "%)." : v.k === "un" && A.months < 3 ? " (" + unNote(y) + ")." : ".") : "The result is not in yet.";
+        var F = A ? firstRep(v.k, y) : null;
+        if (F) say += F.v === A.v ? " The Fed’s first table after the year ended (" + monthOf(F.r.d) + ") printed the same figure." : " That is today’s figure. The Fed’s first table after the year ended (" + monthOf(F.r.d) + ") printed " + pc(v.k, F.v) + "; the figure was revised later.";
+        if (P.some(function (p) { return p.f.kind === "dotq"; })) say += " Through June 2014 the Fed drew its dots to the nearest quarter point, and a dot at 0.25 stood for a target range of 0 to 0.25. So 0.25 beside a result of 0.125 is not a gap.";
+      }
+      $("ff-sub-" + v.k).textContent = (v.k === "un" && A && A.months < 3 ? cap1(unNote(y)) : v.sub) + ". Percent.";
+      $("ff-s-" + v.k).textContent = say;
+    });
+    /* what this shows, for the year */
+    var G = [], out = $("ff-year-say"), none = V.every(function (v) { return !actual(v.k, y); });
+    V.forEach(function (v) { var a = actual(v.k, y), o = ahead(v.k, y, 1); if (a && o) G.push({ v: v, a: a, o: o, g: gap(v.k, o.f, a) }); });
+    if (none) {
+      var bits = []; V.forEach(function (v) { var P = rowsFor(v.k, y); if (P.length > 1 && bits.length < 2 && (v.k === "pce" || v.k === "ffr")) bits.push("the middle forecast of " + v.it + (P[0].f.v === P[P.length - 1].f.v ? " was " + pc(v.k, P[0].f.v) + " in both " + monthOf(P[0].r.d) + " and " + monthOf(P[P.length - 1].r.d) : " has gone from " + pc(v.k, P[0].f.v) + " (" + monthOf(P[0].r.d) + ") to " + pc(v.k, P[P.length - 1].f.v) + " (" + monthOf(P[P.length - 1].r.d) + ")")); });
+      out.textContent = "No result is in for " + y + " yet, so these charts show only how the forecast has moved." + (bits.length ? " So far, " + bits.join(", and ") + "." : "");
+    } else if (G.length > 1) {
+      G.sort(function (a, b) { return Math.abs(a.g) - Math.abs(b.g); });
+      var c = G[0], f = G[G.length - 1];
+      out.textContent = "For " + y + ", the forecasts made about a year ahead (" + monthOf(f.o.r.d) + ") were furthest from the result for " + f.v.it + ": forecast " + fcShort(f.v.k, f.o.f) + ", result " + pc(f.v.k, f.a.v) + ", a gap of " + gapNum(f.v.k, f.g) + " " + pts(f.g) + ". They were nearest for " + c.v.it + ": forecast " + fcShort(c.v.k, c.o.f) + ", result " + pc(c.v.k, c.a.v) + (c.g === 0 ? ", no gap." : ", a gap of " + gapNum(c.v.k, c.g) + " " + pts(c.g) + ".") + (V.some(function (v) { return !actual(v.k, y); }) ? " Some results for " + y + " are not in yet." : "");
+    } else out.textContent = G.length ? "For " + y + ", only " + G[0].v.it + " has both a forecast made a year ahead and a result: forecast " + fcShort(G[0].v.k, G[0].o.f) + ", result " + pc(G[0].v.k, G[0].a.v) + "." : "For " + y + ", the Fed had not yet begun publishing these projections a year ahead.";
+    /* every round, as a table */
+    var tb = $("ff-year-tbl"); tb.textContent = "";
+    R.forEach(function (r) {
+      var cells = V.map(function (v) { return fc(r, v.k, y); });
+      if (!cells.some(Boolean)) return;
+      var tr = h("tr", null, h("td", null, h("a", { href: r.url, target: "_blank", rel: "noopener", text: MM.day(r.d) })));
+      cells.forEach(function (f, j) { tr.appendChild(h("td", { cls: "n", text: f ? num(V[j].k, f.v) + (f.kind === "mid" ? " *" : f.kind === "dotq" ? " †" : "") : "" })); });
+      tb.appendChild(tr);
+    });
+    var tr = h("tr", { cls: "ff-res" }, h("td", { text: "Result, today’s figures" })), anyF = false, mark = "";
+    V.forEach(function (v) { var a = actual(v.k, y); if (v.k === "un" && a && a.months < 3) mark = "‡ " + y + " unemployment: " + unNote(y) + "."; tr.appendChild(h("td", { cls: "n", text: a ? num(v.k, a.v) + (v.k === "un" && a.months < 3 ? " ‡" : "") : "not in" })); });
+    tb.appendChild(tr);
+    var tf = h("tr", { cls: "ff-res ff-res2" }, h("td", { text: "Result as first printed by the Fed" }));
+    V.forEach(function (v) { var f = actual(v.k, y) ? firstRep(v.k, y) : null; if (f) anyF = f; tf.appendChild(h("td", { cls: "n", text: f ? num(v.k, f.v) : "" })); });
+    if (anyF) tb.appendChild(tf);
+    $("ff-year-foot").textContent = (anyF ? "“First printed” is the Actual row of the Fed’s projection table of " + monthOf(anyF.r.d) + ", the first one after " + y + " ended. " : actual("pce", y) ? "The Fed’s tables carry no first-printed result for " + y + ". " : "") + mark;
+    $("ff-year-thru").textContent = throughText();
+  }
+
+  function yearControls() {
+    var sel = $("ff-year"); sel.textContent = "";
+    YEARS.forEach(function (y) { sel.appendChild(h("option", { value: y, text: y + (V.every(function (v) { return !actual(v.k, y); }) ? " (no result yet)" : "") })); });
+    function go(y) { if (YEARS.indexOf(y) < 0) return; CUR.year = y; yearView(); }
+    sel.addEventListener("change", function () { go(sel.value); });
+    $("ff-prev").addEventListener("click", function () { go(YEARS[YEARS.indexOf(CUR.year) - 1]); });
+    $("ff-next").addEventListener("click", function () { go(YEARS[YEARS.indexOf(CUR.year) + 1]); });
+    var cells = $("ff-grid");
+    V.forEach(function (v) {
+      cells.appendChild(h("div", { cls: "card ff-cell" },
+        h("div", { cls: "ff-ch" }, h("h3", { text: v.name }), h("span", { cls: "ff-out", id: "ff-o-" + v.k })),
+        h("p", { cls: "ff-sub", id: "ff-sub-" + v.k, text: v.sub + ". Percent." }),
+        h("div", { cls: "sm-chart ff-chart", id: "ff-c-" + v.k, role: "group" }),
+        h("p", { cls: "ff-say", id: "ff-s-" + v.k })));
+    });
+    cells.appendChild($("ff-read"));
+    yearView();
+  }
+
+  /* ---------- Q2: the gaps ---------- */
+  function gapRows(k) {
+    var out = [];
+    YEARS.forEach(function (y) {
+      var a = actual(k, y); if (!a) return;
+      var o = ahead(k, y, 1), t = ahead(k, y, 2); if (!o && !t) return;
+      var F = firstRep(k, y);
+      out.push({ y: y, a: a, one: o, two: t, g1: o ? gap(k, o.f, a) : null, g2: t ? gap(k, t.f, a) : null, F: F, h1: o && F ? gap(k, o.f, F) : null, h2: t && F ? gap(k, t.f, F) : null });
+    });
+    return out;
+  }
+  function stats(rows, key, fk) {
+    var S = { n: 0, up: 0, down: 0, same: 0, abs: 0, sum: 0, max: null, mids: 0, first: null, last: null, midFirst: null, midLast: null, nm: 0, absm: 0, mFirst: null, mLast: null };
+    rows.forEach(function (r) {
+      var g = r[key]; if (g == null) return;
+      S.n++; S.abs += Math.abs(g); S.sum += g; if (g > 0) S.up++; else if (g < 0) S.down++; else S.same++;
+      if (!S.max || Math.abs(g) > Math.abs(S.max.g)) S.max = { g: g, y: r.y };
+      if (r[fk].f.kind === "mid") { S.mids++; if (!S.midFirst) S.midFirst = r.y; S.midLast = r.y; }
+      else { S.nm++; S.absm += Math.abs(g); if (!S.mFirst) S.mFirst = r.y; S.mLast = r.y; }
+      if (!S.first) S.first = r.y; S.last = r.y;
+    });
+    if (S.n) { S.mae = S.abs / S.n; S.mean = S.sum / S.n; }
+    if (S.nm) S.maem = S.absm / S.nm;
+    return S;
+  }
+  function avg(k, x) { return Math.abs(x).toFixed(2); }
+  function yrs(a, b) { return a === b ? a : a + " to " + b; }
+  /* The same gaps measured against the result as the Fed first printed it, for the years that have one. */
+  function bothWays(rows, key, hkey) {
+    var B = { n: 0, now: 0, then: 0, first: null, last: null };
+    rows.forEach(function (r) { if (r[key] == null || r[hkey] == null) return; B.n++; B.now += Math.abs(r[key]); B.then += Math.abs(r[hkey]); if (!B.first) B.first = r.y; B.last = r.y; });
+    return B;
+  }
+
+  function drawGap(box, k) {
+    var Rw = gapRows(k), n = Rw.length;
+    box.textContent = "";
+    if (!n) { box.appendChild(h("p", { cls: "ff-none", text: "No year has both a forecast and a result yet." })); return; }
+    var w = Math.max(280, box.clientWidth), small = w < 560, ht = small ? 250 : 320, mL = 40, mR = 8, mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB, lo = 0, hi = 0;
+    Rw.forEach(function (r) { [r.g1, r.g2].forEach(function (g) { if (g == null) return; if (g < lo) lo = g; if (g > hi) hi = g; }); });
+    if (hi - lo < 0.5) { hi += 0.25; lo -= 0.25; }
+    var tk = MM.ticks(lo, hi, small ? 4 : 6), st = tk.length > 1 ? tk[1] - tk[0] : 1;
+    if (tk[0] > lo) tk.unshift(+(tk[0] - st).toFixed(6)); if (tk[tk.length - 1] < hi) tk.push(+(tk[tk.length - 1] + st).toFixed(6));
+    lo = tk[0]; hi = tk[tk.length - 1];
+    var bw = pw / n, X = function (i) { return mL + bw * i; }, Y = function (v) { return mT + ph * (hi - v) / (hi - lo); };
+    var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, "aria-hidden": "true" }); box.appendChild(svg);
+    tk.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === 0 ? "ff-zero" : "grid" })); var t = s("text", { x: mL - 6, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = (v > 0 ? "+" : "") + fmt(v, 0, 2); svg.appendChild(t); });
+    var band = s("rect", { y: mT, width: bw, height: ph, "class": "ff-band", visibility: "hidden" }); svg.appendChild(band);
+    var every = bw < 26 ? 2 : 1, b = Math.max(3, Math.min(16, bw * 0.4)), g = Math.min(3, bw * 0.06);
+    Rw.forEach(function (r, i) {
+      var cx = X(i) + bw / 2;
+      [[r.g2, r.two, "ff-b2", cx - g / 2 - b], [r.g1, r.one, "ff-b1", cx + g / 2]].forEach(function (q) {
+        if (q[0] == null) return;
+        var y0 = Y(0), y1 = Y(q[0]), top = Math.min(y0, y1), hh = Math.max(1.5, Math.abs(y1 - y0));
+        if (q[0] === 0) top = y0 - 0.75;
+        svg.appendChild(s("rect", { x: q[3] + 0.75, y: top, width: b - 1.5, height: hh, rx: 1, "class": q[2] + (q[1].f.kind === "mid" ? " ff-hollow" : "") }));
+      });
+      if ((n - 1 - i) % every === 0) { var t = s("text", { x: cx, y: ht - 7, "text-anchor": "middle" }); t.textContent = bw < 40 ? "’" + r.y.slice(2) : r.y; svg.appendChild(t); }
+    });
+    var hit = s("rect", { x: mL, y: 0, width: pw, height: ht, fill: "transparent" }); svg.appendChild(hit);
+    box.setAttribute("tabindex", "0");
+    wire(box, svg, w, ht, hit, n, function (i) { var r = Rw[i], gg = r.g1 != null ? r.g1 : r.g2; return { x: X(i) + bw / 2, y: Y(Math.max(0, gg)) }; }, function (i) {
+      var r = Rw[i], d = h("div"); d.appendChild(h("div", { cls: "t", text: VK[k].name + ", " + r.y }));
+      d.appendChild(h("div", { text: "Result: " + pc(k, r.a.v) + (k === "un" && r.a.months < 3 ? " (" + unNote(r.y) + ")" : k === "ffr" ? "" : ", today’s figure") }));
+      if (r.F) d.appendChild(h("div", { text: "First printed by the Fed, " + monthOf(r.F.r.d) + ": " + pc(k, r.F.v) }));
+      [[r.one, r.g1, "var(--ff-b1)"], [r.two, r.g2, "var(--ff-b2)"]].forEach(function (q) {
+        if (!q[0]) return;
+        d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + q[2] }), "Forecast of " + monthOf(q[0].r.d) + ": " + fcShort(k, q[0].f), h("b", { text: gapSigned(k, q[1]) })));
+      });
+      return d;
+    }, function (i) { if (i == null) band.setAttribute("visibility", "hidden"); else { band.setAttribute("x", X(i)); band.setAttribute("visibility", "visible"); } },
+    function (x) { return Math.max(0, Math.min(n - 1, Math.floor((x - mL) / bw))); }, true);
+  }
+
+  function sayStats(k, S, label) {
+    if (!S.n) return "";
+    var t = label + ": in the " + S.n + " years from " + S.first + " to " + S.last + ", the result was higher than the forecast in " + S.up + ", lower in " + S.down + (S.same ? " and the same in " + S.same : "") + ". ";
+    t += "The average gap, ignoring direction, was " + avg(k, S.mae) + " " + pts(+avg(k, S.mae)) + ". The widest was " + gapNum(k, S.max.g) + " " + pts(S.max.g) + ", for " + S.max.y + " (the result was " + (S.max.g > 0 ? "higher" : "lower") + ").";
+    if (S.mids) t += " " + S.mids + " of these " + S.n + " forecasts (for " + yrs(S.midFirst, S.midLast) + ") are midpoints of the central tendency, not medians." + (S.nm ? " For the " + S.nm + " years with a published median (" + yrs(S.mFirst, S.mLast) + "), the average gap was " + avg(k, S.maem) + " " + pts(+avg(k, S.maem)) + "." : "");
+    return t;
+  }
+
+  function gapView() {
+    var k = CUR.v, v = VK[k], box = $("ff-gap"), Rw = gapRows(k), S1 = stats(Rw, "g1", "one"), S2 = stats(Rw, "g2", "two");
+    Array.prototype.forEach.call($("ff-vars").children, function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-k") === k ? "true" : "false"); });
+    $("ff-gap-h").textContent = v.name + ": result minus forecast, year by year";
+    $("ff-gap-cap").textContent = v.sub + (k === "un" && Rw.some(function (r) { return r.a.months < 3; }) ? " (see the note marked ‡ for " + Rw.filter(function (r) { return r.a.months < 3; }).map(function (r) { return r.y; }).join(", ") + ")" : "") + ". Each bar is one year’s result minus the Fed’s forecast for that year, in percentage points. Above zero: the result was higher than the forecast. Below zero: it was lower.";
+    box.setAttribute("aria-label", v.name + ": gap between result and forecast for each year. Use the left and right arrow keys to read each year.");
+    release();
+    var draw = function () { drawGap(box, CUR.v); }; draw(); observe(box, draw);
+    $("ff-gap-say1").textContent = sayStats(k, S1, "Forecasts made about one year ahead");
+    $("ff-gap-say2").textContent = sayStats(k, S2, "Forecasts made about two years ahead");
+    var B1 = bothWays(Rw, "g1", "h1"), B2 = bothWays(Rw, "g2", "h2"), rev = k === "ffr" ? "The funds-rate result is the target range the Fed set. It is not revised." : "Results are today’s revised figures, not what was known at the time.";
+    if (B1.n || B2.n) {
+      rev += " The Fed’s own tables print each year’s result soon after the year ends, for " + (B1.first || B2.first) + " and later. Measured against that first printed figure instead: ";
+      rev += [[B1, "one year ahead"], [B2, "two years ahead"]].filter(function (q) { return q[0].n; }).map(function (q) { return q[1] + ", the average gap for " + yrs(q[0].first, q[0].last) + " (" + q[0].n + " years) was " + avg(k, q[0].then / q[0].n) + " " + pts(+avg(k, q[0].then / q[0].n)) + ", against " + avg(k, q[0].now / q[0].n) + " with today’s figures for the same years"; }).join("; ") + ".";
+    }
+    $("ff-gap-rev").textContent = rev;
+    var note = [], un3 = Rw.filter(function (r) { return k === "un" && r.a.months < 3; });
+    if (S1.mids || S2.mids) note.push("Hollow bars use the midpoint of the central tendency, because the Fed published no median before September 2015.");
+    if (k === "ffr") note.push("Funds-rate gaps start with the forecast made in December 2014. Earlier dot charts were drawn to the nearest quarter point, so those rounds are left out here. The Fed’s page for the December 2012 round is no longer online, so it has no dots here.");
+    un3.forEach(function (r) { note.push("‡ The " + r.y + " result is the " + unNote(r.y) + "."); });
+    $("ff-gap-note").textContent = note.join(" ");
+    $("ff-gap-thru").textContent = lastResult(k) ? "Results for " + v.it + " run through " + lastResult(k) + "." : "";
+    $("ff-gap-foot").textContent = un3.map(function (r) { return "‡ " + r.y + ": " + unNote(r.y) + "."; }).join(" ");
+    var tb = $("ff-gap-tbl"); tb.textContent = "";
+    Rw.forEach(function (r) {
+      tb.appendChild(h("tr", null, h("td", { text: r.y }), h("td", { cls: "n", text: num(k, r.a.v) + (k === "un" && r.a.months < 3 ? " ‡" : "") }), h("td", { cls: "n", text: r.F ? num(k, r.F.v) : "" }),
+        h("td", { cls: "n", text: r.one ? num(k, r.one.f.v) + (r.one.f.kind === "mid" ? " *" : "") : "" }), h("td", { cls: "n", text: r.one ? monthOf(r.one.r.d) : "" }), h("td", { cls: "n", text: r.g1 == null ? "" : gapSigned(k, r.g1) }), h("td", { cls: "n", text: r.h1 == null ? "" : gapSigned(k, r.h1) }),
+        h("td", { cls: "n", text: r.two ? num(k, r.two.f.v) + (r.two.f.kind === "mid" ? " *" : "") : "" }), h("td", { cls: "n", text: r.two ? monthOf(r.two.r.d) : "" }), h("td", { cls: "n", text: r.g2 == null ? "" : gapSigned(k, r.g2) }), h("td", { cls: "n", text: r.h2 == null ? "" : gapSigned(k, r.h2) })));
+    });
+  }
+
+  function gapControls() {
+    var bar = $("ff-vars");
+    V.forEach(function (v) { var b = h("button", { type: "button", "data-k": v.k, "aria-pressed": "false", text: v.name }); b.addEventListener("click", function () { CUR.v = v.k; gapView(); }); bar.appendChild(b); });
+    MM.key($("ff-gap-key"), [["var(--ff-b1)", "Forecast made about one year ahead (the last round of the year before)"], ["var(--ff-b2)", "Forecast made about two years ahead"]]);
+    gapView();
+    /* all five, side by side */
+    var tb = $("ff-all"), midThru = { g1: null, g2: null }; tb.textContent = "";
+    V.forEach(function (v) {
+      var Rw = gapRows(v.k);
+      [["g1", "one", "One year"], ["g2", "two", "Two years"]].forEach(function (q, j) {
+        var S = stats(Rw, q[0], q[1]); if (!S.n) return;
+        if (S.midLast && (!midThru[q[0]] || S.midLast > midThru[q[0]])) midThru[q[0]] = S.midLast;
+        tb.appendChild(h("tr", { cls: j ? "" : "ff-first" }, h("td", { text: j ? "" : v.name }), h("td", { text: q[2] }), h("td", { cls: "n", text: S.first + " to " + S.last + " (" + S.n + ")" }),
+          h("td", { cls: "n", text: String(S.up) }), h("td", { cls: "n", text: String(S.down) }), h("td", { cls: "n", text: String(S.same) }),
+          h("td", { cls: "n", text: avg(v.k, S.mae) }), h("td", { cls: "n", text: !S.mids ? "same" : S.nm ? avg(v.k, S.maem) + " (" + yrs(S.mFirst, S.mLast) + ")" : "none" }), h("td", { cls: "n", text: (S.mean > 0 ? "+" : S.mean < 0 ? "−" : "") + avg(v.k, S.mean) }), h("td", { cls: "n", text: gapSigned(v.k, S.max.g) + " (" + S.max.y + ")" })));
+      });
+    });
+    $("ff-all-mid").textContent = midThru.g1 || midThru.g2 ? [midThru.g1 ? "One-year rows through " + midThru.g1 : "", midThru.g2 ? (midThru.g1 ? "two-year" : "Two-year") + " rows through " + midThru.g2 : ""].filter(Boolean).join(" and ") + " use the midpoint of the central tendency for the four economic forecasts, because the Fed published no median then. “Median years only” leaves those years out; “same” means every year counted has a median or a middle dot." : "";
+    if (!tb.firstChild) tb.appendChild(h("tr", null, h("td", { colspan: "10", text: "No year has both a forecast and a result yet." })));
+  }
+
+  /* ---------- Q3: the outlook now ---------- */
+  function outlook() {
+    var L = R[R.length - 1], P = R[R.length - 2], cols = Object.keys(L.v.gdp).filter(function (y) { return y !== "lr"; }).sort().concat(["lr"]);
+    $("ff-now-h").textContent = "The projections of " + dayOf(L.d);
+    $("ff-now-cap").textContent = "The large number is the median: half of the officials were at or above it, half at or below. Under it, the central tendency (the span left when the three highest and three lowest are set aside), and the median from the round before, " + monthOf(P.d) + ". Percent.";
+    var hd = $("ff-now-head"); hd.textContent = ""; hd.appendChild(h("th", { text: "" }));
+    cols.forEach(function (y) { hd.appendChild(h("th", { cls: "n", text: y === "lr" ? "Longer run" : y })); });
+    var tb = $("ff-now"); tb.textContent = "";
+    V.forEach(function (v) {
+      var tr = h("tr", null, h("td", null, v.name, h("small", { text: v.sub })));
+      cols.forEach(function (y) {
+        var f = fc(L, v.k, y), p = fc(P, v.k, y), td = h("td", { cls: "n" });
+        if (f) {
+          td.appendChild(h("b", { text: num(v.k, f.v) }));
+          if (f.ct) td.appendChild(h("span", { text: span(f.ct[0], f.ct[1], v.k === "ffr" ? "x" : v.k) }));
+          td.appendChild(h("em", { text: p ? (p.v === f.v ? "unchanged" : "was " + num(v.k, p.v)) : "new this round" }));
+        } else td.appendChild(h("span", { text: y === "lr" && v.k === "core" ? "not collected" : "" }));
+        tr.appendChild(td);
+      });
+      tb.appendChild(tr);
+    });
+    var open = cols.filter(function (y) { return y !== "lr" && V.some(function (v) { return !actual(v.k, y); }); });
+    $("ff-now-say").textContent = open.length ? "No result is in yet for " + (open.length > 1 ? open.slice(0, -1).join(", ") + " or " + open[open.length - 1] : open[0]) + ". A year’s result is known only after the year ends: the funds rate on the last day of December, unemployment in early January, and growth and inflation at the end of January, when the Bureau of Economic Analysis first reports the fourth quarter. The longer-run column is not a forecast for any year, so it never has a result." : "";
+    var link = $("ff-now-src"); link.href = L.url;
+  }
+
+  function notes() {
+    var gaps = (D.bls.gaps || []).filter(function (m) { return +m.slice(5) >= 10; }), firstMed = null, ms = [];
+    R.forEach(function (r) { if (!firstMed && r.v.gdp[r.d.slice(0, 4)] && r.v.gdp[r.d.slice(0, 4)][0] != null) firstMed = r; });
+    gaps.forEach(function (m) { ms.push(MONTH[+m.slice(5) - 1] + " " + m.slice(0, 4)); });
+    $("n-un").textContent = "Unemployment: the average of the monthly rates for October, November and December, from the Bureau of Labor Statistics, rounded to one decimal place." + (ms.length ? " The Bureau published no rate for " + ms.join(" or ") + ", so that year’s figure is the average of the months it did publish, and it is marked ‡." : "");
+    $("n-med").textContent = "The Fed has printed a median for every variable since " + (firstMed ? monthOf(firstMed.d) : "September 2015") + ". For earlier rounds it printed only the central tendency and the range. There, this page marks the midpoint of the central tendency with a hollow dot or bar and an asterisk. That midpoint is our arithmetic, not a number the Fed published, and it is not the same thing as a median.";
+    var rv = [["gdp", "growth"], ["pce", "inflation"]].map(function (q) {
+      var n = 0, dif = 0, mx = null, first = null, last = null;
+      YEARS.forEach(function (y) { var a = actual(q[0], y), f = a && firstRep(q[0], y); if (!f) return; n++; if (!first) first = y; last = y; var d = r3(a.v - f.v); if (d !== 0) dif++; if (!mx || Math.abs(d) > Math.abs(mx.d)) mx = { d: d, y: y, a: a.v, f: f.v }; });
+      return n ? "Of the " + n + " " + q[1] + " results the Fed’s own tables printed just after the year ended (" + yrs(first, last) + "), " + dif + " are different today" + (dif ? ", by as much as " + fmt(Math.abs(mx.d), 1, 2) + " " + pts(mx.d) + " (" + mx.y + ": first printed " + pc(q[0], mx.f) + ", now " + pc(q[0], mx.a) + ")" : "") + "." : "";
+    }).filter(Boolean);
+    $("n-rev").textContent = "Growth and inflation results are the current figures from the Bureau of Economic Analysis, with data through " + D.bea.through + ". The Bureau revises them, sometimes years later. " + rv.join(" ") + " They can change again. “First printed” figures come only from the Actual row of the Fed’s own projection tables, which begins in January 2012; this page does not rebuild older first figures from anywhere else.";
+  }
+
+  MM.load("../data/fed-forecasts.json", [prep, glance, yearControls, gapControls, outlook, notes]);
+})();
+
+</script>
+</body>
+</html>

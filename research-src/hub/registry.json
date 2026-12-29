@@ -392,6 +392,22 @@
       "updated": "2026-12-28"
     },
     {
+      "id": "fed-forecasts",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "fed-forecasts.html",
+      "title": "The Fed’s Forecasts, and What Happened",
+      "subtitle": "Every Federal Reserve forecast since 2007, beside the result",
+      "summary": "Every Federal Reserve forecast of interest rates, inflation, unemployment and growth since October 2007, set beside what happened, with the gap one and two years ahead and each result shown both as the Fed first printed it and as it stands today.",
+      "facts": [
+        "77 rounds of projections from October 2007 to December 2026",
+        "Inflation in 2025: 2.7%, against a forecast of 2.5% a year earlier",
+        "Refreshes after each Fed projection"
+      ],
+      "updated": "2026-12-28"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",
