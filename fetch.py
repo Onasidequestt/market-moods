@@ -39,13 +39,13 @@ def get(sym, iv, rng):
         return json.load(r)["chart"]["result"][0]
 
 def pairs(res):
-    ts, cl = res.get("timestamp") or [], res["indicators"]["quote"][0]["close"]
+    ts, cl = res.get("timestamp") or [], res["indicators"]["quote"][0].get("close") or []   # a delisted symbol comes back with no closes: no bars, not a crash
     return [(t, c) for t, c in zip(ts, cl) if c is not None]
 
 def _volumes(res):
     """{unix: volume} for the same bars pairs() keeps (a close present) — volume heartbeat reuses
     the SAME chart response already fetched for prices (rule 4: no new source, no new call)."""
-    ts, cl = res.get("timestamp") or [], res["indicators"]["quote"][0]["close"]
+    ts, cl = res.get("timestamp") or [], res["indicators"]["quote"][0].get("close") or []   # a delisted symbol comes back with no closes: no bars, not a crash
     vol = res["indicators"]["quote"][0].get("volume") or [None] * len(ts)
     return {t: v for t, c, v in zip(ts, cl, vol) if c is not None and v is not None}
 
@@ -316,8 +316,11 @@ def build_companies(market, index="sp500", prev=None):
     ix = next(i for i in market["indexes"] if i["key"] == index)
     roster_at = int(time.time())
     try: members, precap = ROSTERS[index]()
-    except urllib.error.HTTPError as e:
-        # the member list changes rarely and prices come from Yahoo: a refused roster must not freeze the prices too
+    except (OSError, ValueError) as e:
+        # the member list changes rarely and prices come from Yahoo: a refused roster must not freeze the prices too.
+        # OSError covers a refusal (HTTPError), a dead connection and a timeout: nasdaq.com stopped answering at all
+        # on 12-17 and every nasdaq round failed for 11 days because only HTTPError was caught. ValueError = a reply
+        # that is not the list (bad JSON, too few members).
         if not prev or not prev.get("companies"): raise
         print(f"{index}: roster refused ({e}), reusing the member list from the last good file", file=sys.stderr)
         members, precap = cached_roster(prev)

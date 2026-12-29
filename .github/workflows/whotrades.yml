@@ -25,7 +25,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: "20" }
       - run: python3 research-src/who-trades/fetch.py --selfcheck && python3 research-src/who-trades/fetch.py
-      - run: tools/commit_data.sh "data: who trades" data/who-trades.json
+      - run: 'tools/commit_data.sh "data: who trades" data/who-trades.json'
         env:
           CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
           CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
