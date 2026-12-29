@@ -626,7 +626,11 @@
   details.sm-d { padding-top: 0; } details.sm-d summary { min-height: 44px; padding: 12px 0; box-sizing: border-box; }
   .sm-tip .r i { height: 9px; width: 9px; border-radius: 2px; }
   .ff-swipe { display: none; margin: 10px 0 0; font-size: 12.5px; color: var(--ink-3); }
-  @media (max-width: 720px) { .ff-swipe { display: block; } .ff-now { min-width: 500px; } .ff-now td:first-child { min-width: 6.4rem; white-space: normal; } .ff-now td small { display: none; } .ff-now td.n b { font-size: 18px; } }
+  .ff-swipe.on { display: block; }
+  .ff-gapt th:first-child, .ff-gapt td:first-child { position: sticky; left: 0; z-index: 1; background: var(--panel); box-shadow: 1px 0 0 var(--line); }
+  .ff-read { grid-column: 1 / -1; }
+  .ff-read ul { grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 12px 32px; }
+  @media (max-width: 720px) { .ff-now { min-width: 500px; } .ff-now td:first-child { min-width: 6.4rem; white-space: normal; } .ff-now td small { display: none; } .ff-now td.n b { font-size: 18px; } }
 
 </style>
 </head>
@@ -717,7 +721,7 @@
     <div class="sm-chart ff-chart" id="ff-gap" role="group"></div>
     <div class="ff-says"><p id="ff-gap-rev"></p><p id="ff-gap-say1"></p><p id="ff-gap-say2"></p><p class="ff-small" id="ff-gap-note"></p></div>
     <p class="ff-foot">Sources: forecasts, <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve Board, Summary of Economic Projections</a>; results, Bureau of Economic Analysis, Bureau of Labor Statistics and the Fed&rsquo;s statements. <span id="ff-gap-thru"></span></p>
-    <details class="sm-d"><summary>See every year as a table</summary><p class="ff-swipe">Swipe the table sideways to see every column.</p><div class="sm-scroll" tabindex="0" role="region" aria-label="Gap for every year, table"><table class="sm-tbl ff-wide"><thead><tr><th>Year</th><th class="n">Result today</th><th class="n">Result as first printed by the Fed</th><th class="n">Forecast, one year ahead</th><th class="n">Made in</th><th class="n">Gap</th><th class="n">Gap from first printed</th><th class="n">Forecast, two years ahead</th><th class="n">Made in</th><th class="n">Gap</th><th class="n">Gap from first printed</th></tr></thead><tbody id="ff-gap-tbl"></tbody></table></div>
+    <details class="sm-d"><summary>See every year as a table</summary><p class="ff-swipe">Swipe the table sideways to see every column.</p><div class="sm-scroll" tabindex="0" role="region" aria-label="Gap for every year, table"><table class="sm-tbl ff-wide ff-gapt"><thead><tr><th>Year</th><th class="n">Result today</th><th class="n">Result as first printed by the Fed</th><th class="n">Forecast, one year ahead</th><th class="n">Made in</th><th class="n">Gap</th><th class="n">Gap from first printed</th><th class="n">Forecast, two years ahead</th><th class="n">Made in</th><th class="n">Gap</th><th class="n">Gap from first printed</th></tr></thead><tbody id="ff-gap-tbl"></tbody></table></div>
     <p class="ff-foot">Percent; gaps in percentage points. &ldquo;Result today&rdquo; is today&rsquo;s revised figure, not what was known at the time. &ldquo;First printed&rdquo; is the Actual row of the Fed&rsquo;s first projection table after the year ended; the Fed&rsquo;s tables carry it from 2012 on, so earlier years are blank. * Midpoint of the central tendency (our arithmetic). <span id="ff-gap-foot"></span></p></details>
   </div>
   <div class="card sm-panel">
@@ -1325,15 +1329,28 @@ var MM = (function () {
     gaps.forEach(function (m) { ms.push(MONTH[+m.slice(5) - 1] + " " + m.slice(0, 4)); });
     $("n-un").textContent = "Unemployment: the average of the monthly rates for October, November and December, from the Bureau of Labor Statistics, rounded to one decimal place." + (ms.length ? " The Bureau published no rate for " + ms.join(" or ") + ", so that year’s figure is the average of the months it did publish, and it is marked ‡." : "");
     $("n-med").textContent = "The Fed has printed a median for every variable since " + (firstMed ? monthOf(firstMed.d) : "September 2015") + ". For earlier rounds it printed only the central tendency and the range. There, this page marks the midpoint of the central tendency with a hollow dot or bar and an asterisk. That midpoint is our arithmetic, not a number the Fed published, and it is not the same thing as a median.";
-    var rv = [["gdp", "growth"], ["pce", "inflation"]].map(function (q) {
+    var rv = [["gdp", "growth"], ["pce", "inflation"], ["un", "unemployment"]].map(function (q) {
       var n = 0, dif = 0, mx = null, first = null, last = null;
       YEARS.forEach(function (y) { var a = actual(q[0], y), f = a && firstRep(q[0], y); if (!f) return; n++; if (!first) first = y; last = y; var d = r3(a.v - f.v); if (d !== 0) dif++; if (!mx || Math.abs(d) > Math.abs(mx.d)) mx = { d: d, y: y, a: a.v, f: f.v }; });
       return n ? "Of the " + n + " " + q[1] + " results the Fed’s own tables printed just after the year ended (" + yrs(first, last) + "), " + dif + " are different today" + (dif ? ", by as much as " + fmt(Math.abs(mx.d), 1, 2) + " " + pts(mx.d) + " (" + mx.y + ": first printed " + pc(q[0], mx.f) + ", now " + pc(q[0], mx.a) + ")" : "") + "." : "";
     }).filter(Boolean);
-    $("n-rev").textContent = "Growth and inflation results are the current figures from the Bureau of Economic Analysis, with data through " + D.bea.through + ". The Bureau revises them, sometimes years later. " + rv.join(" ") + " They can change again. “First printed” figures come only from the Actual row of the Fed’s own projection tables, which begins in January 2012; this page does not rebuild older first figures from anywhere else.";
+    $("n-rev").textContent = "Growth and inflation results are the current figures from the Bureau of Economic Analysis, with data through " + D.bea.through + ". The Bureau revises them, sometimes years later. " + rv.join(" ") + " (The Bureau of Labor Statistics revises the unemployment rate each year too.) They can change again. “First printed” figures come only from the Actual row of the Fed’s own projection tables, which begins in January 2012; this page does not rebuild older first figures from anywhere else.";
   }
 
-  MM.load("../data/fed-forecasts.json", [prep, glance, yearControls, gapControls, outlook, notes]);
+  /* The "swipe sideways" hint shows only while its table is wider than its box. */
+  function swipeHints() {
+    Array.prototype.forEach.call(document.querySelectorAll(".ff-swipe"), function (p) {
+      var sc = p.nextElementSibling; p.className = "ff-swipe" + (sc && sc.scrollWidth > sc.clientWidth + 1 ? " on" : "");
+    });
+  }
+  function hints() {
+    swipeHints();
+    window.addEventListener("resize", swipeHints);
+    Array.prototype.forEach.call(document.querySelectorAll("details.sm-d"), function (d) { d.addEventListener("toggle", swipeHints); });
+    $("ff-year").addEventListener("change", swipeHints);
+    ["ff-prev", "ff-next", "ff-vars"].forEach(function (id) { $(id).addEventListener("click", swipeHints); });
+  }
+  MM.load("../data/fed-forecasts.json", [prep, glance, yearControls, gapControls, outlook, notes, hints]);
 })();
 
 </script>

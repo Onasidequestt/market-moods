@@ -89,4 +89,8 @@
   details.sm-d { padding-top: 0; } details.sm-d summary { min-height: 44px; padding: 12px 0; box-sizing: border-box; }
   .sm-tip .r i { height: 9px; width: 9px; border-radius: 2px; }
   .ff-swipe { display: none; margin: 10px 0 0; font-size: 12.5px; color: var(--ink-3); }
-  @media (max-width: 720px) { .ff-swipe { display: block; } .ff-now { min-width: 500px; } .ff-now td:first-child { min-width: 6.4rem; white-space: normal; } .ff-now td small { display: none; } .ff-now td.n b { font-size: 18px; } }
+  .ff-swipe.on { display: block; }
+  .ff-gapt th:first-child, .ff-gapt td:first-child { position: sticky; left: 0; z-index: 1; background: var(--panel); box-shadow: 1px 0 0 var(--line); }
+  .ff-read { grid-column: 1 / -1; }
+  .ff-read ul { grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: 12px 32px; }
+  @media (max-width: 720px) { .ff-now { min-width: 500px; } .ff-now td:first-child { min-width: 6.4rem; white-space: normal; } .ff-now td small { display: none; } .ff-now td.n b { font-size: 18px; } }

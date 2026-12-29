@@ -451,13 +451,26 @@
     gaps.forEach(function (m) { ms.push(MONTH[+m.slice(5) - 1] + " " + m.slice(0, 4)); });
     $("n-un").textContent = "Unemployment: the average of the monthly rates for October, November and December, from the Bureau of Labor Statistics, rounded to one decimal place." + (ms.length ? " The Bureau published no rate for " + ms.join(" or ") + ", so that year’s figure is the average of the months it did publish, and it is marked ‡." : "");
     $("n-med").textContent = "The Fed has printed a median for every variable since " + (firstMed ? monthOf(firstMed.d) : "September 2015") + ". For earlier rounds it printed only the central tendency and the range. There, this page marks the midpoint of the central tendency with a hollow dot or bar and an asterisk. That midpoint is our arithmetic, not a number the Fed published, and it is not the same thing as a median.";
-    var rv = [["gdp", "growth"], ["pce", "inflation"]].map(function (q) {
+    var rv = [["gdp", "growth"], ["pce", "inflation"], ["un", "unemployment"]].map(function (q) {
       var n = 0, dif = 0, mx = null, first = null, last = null;
       YEARS.forEach(function (y) { var a = actual(q[0], y), f = a && firstRep(q[0], y); if (!f) return; n++; if (!first) first = y; last = y; var d = r3(a.v - f.v); if (d !== 0) dif++; if (!mx || Math.abs(d) > Math.abs(mx.d)) mx = { d: d, y: y, a: a.v, f: f.v }; });
       return n ? "Of the " + n + " " + q[1] + " results the Fed’s own tables printed just after the year ended (" + yrs(first, last) + "), " + dif + " are different today" + (dif ? ", by as much as " + fmt(Math.abs(mx.d), 1, 2) + " " + pts(mx.d) + " (" + mx.y + ": first printed " + pc(q[0], mx.f) + ", now " + pc(q[0], mx.a) + ")" : "") + "." : "";
     }).filter(Boolean);
-    $("n-rev").textContent = "Growth and inflation results are the current figures from the Bureau of Economic Analysis, with data through " + D.bea.through + ". The Bureau revises them, sometimes years later. " + rv.join(" ") + " They can change again. “First printed” figures come only from the Actual row of the Fed’s own projection tables, which begins in January 2012; this page does not rebuild older first figures from anywhere else.";
+    $("n-rev").textContent = "Growth and inflation results are the current figures from the Bureau of Economic Analysis, with data through " + D.bea.through + ". The Bureau revises them, sometimes years later. " + rv.join(" ") + " (The Bureau of Labor Statistics revises the unemployment rate each year too.) They can change again. “First printed” figures come only from the Actual row of the Fed’s own projection tables, which begins in January 2012; this page does not rebuild older first figures from anywhere else.";
   }
 
-  MM.load("../data/fed-forecasts.json", [prep, glance, yearControls, gapControls, outlook, notes]);
+  /* The "swipe sideways" hint shows only while its table is wider than its box. */
+  function swipeHints() {
+    Array.prototype.forEach.call(document.querySelectorAll(".ff-swipe"), function (p) {
+      var sc = p.nextElementSibling; p.className = "ff-swipe" + (sc && sc.scrollWidth > sc.clientWidth + 1 ? " on" : "");
+    });
+  }
+  function hints() {
+    swipeHints();
+    window.addEventListener("resize", swipeHints);
+    Array.prototype.forEach.call(document.querySelectorAll("details.sm-d"), function (d) { d.addEventListener("toggle", swipeHints); });
+    $("ff-year").addEventListener("change", swipeHints);
+    ["ff-prev", "ff-next", "ff-vars"].forEach(function (id) { $(id).addEventListener("click", swipeHints); });
+  }
+  MM.load("../data/fed-forecasts.json", [prep, glance, yearControls, gapControls, outlook, notes, hints]);
 })();
