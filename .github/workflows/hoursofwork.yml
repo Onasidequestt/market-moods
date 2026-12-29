@@ -1,0 +1,42 @@
+# Refresh data/hours-of-work.json for research/hours-of-work.html (what things cost in hours of work at the average wage).
+# Sources and when they publish: the Bureau of Labor Statistics posts the wage on the first Friday of the month and
+# average store prices with the consumer price report around the 10th to the 15th; the Census Bureau posts new house
+# prices around the 25th and the rent table on about the 28th of January, April, July and October; the college price
+# table changes about once a year. So: the 9th, 17th and 29th of each month (in a February without a 29th the
+# run on the 9th of March picks up the rest). On the 21st a --full run asks for every
+# decade again (five requests instead of one), which picks up any revision to older months.
+# The Bureau of Labor Statistics allows 25 requests a day without a key; a normal run sends one.
+# A run that finds nothing new commits nothing. If a source fails, fetch.py keeps its last published numbers, the
+# page says which source is behind, and the run stays green with the reason in the log.
+# The federal minimum wage (research-src/hours-of-work/minwage.json) is hand-kept and is NOT touched by this workflow.
+name: fetch hours of work data
+on:
+  schedule:
+    - cron: "23 15 9,17,29 * *"
+    - cron: "47 15 21 * *"
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Ask for every decade again (five requests)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: { group: hoursofwork, cancel-in-progress: false }
+jobs:
+  hoursofwork:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 research-src/hours-of-work/fetch.py --selfcheck && python3 research-src/hours-of-work/fetch.py ${{ (github.event.schedule == '47 15 21 * *' || inputs.full) && '--full' || '' }}
+      - run: 'tools/commit_data.sh "data: hours of work" data/hours-of-work.json'
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods

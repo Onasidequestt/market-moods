@@ -360,6 +360,22 @@
       "updated": "2026-12-28"
     },
     {
+      "id": "hours-of-work",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "hours-of-work.html",
+      "title": "Prices in Hours of Work",
+      "subtitle": "Gasoline, groceries, rent, a new house and college, measured in work time since 1980",
+      "summary": "What gasoline, groceries, electricity, rent, a new house and a year of college cost in hours of work at the average U.S. hourly wage or the federal minimum wage, from 1980 to now, using Bureau of Labor Statistics, Census Bureau and Education Department figures.",
+      "facts": [
+        "A dozen eggs: 7.4 minutes of work in 1980, 4.3 minutes now",
+        "A year of public college tuition: 112 hours in 1980-81, 334 hours in 2023-24",
+        "Refreshes three times a month"
+      ],
+      "updated": "2026-12-28"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

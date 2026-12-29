@@ -1,0 +1,1134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>Prices in Hours of Work | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/hours-of-work.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="Prices in Hours of Work | Market Moods Research">
+<meta property="og:description" content="What everyday things cost in hours of work at the average U.S. wage, from 1980 to now: gasoline, eggs, milk, ground beef, bread, electricity, rent, a new house and a year of college. Built from official U.S. government price and wage figures. Not investment advice.">
+<meta name="description" content="What everyday things cost in hours of work at the average U.S. wage, from 1980 to now: gasoline, eggs, milk, ground beef, bread, electricity, rent, a new house and a year of college. Built from official U.S. government price and wage figures. Not investment advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+  @media (max-width: 360px) { header.site .tools { flex-wrap: wrap; row-gap: 6px; max-width: 100%; } }   /* 320 px phones: the nav was 20 px wider than the screen */
+
+  /* section rail */
+  nav.rail { position: sticky; top: 0; z-index: 20; margin-top: 22px; background: rgba(10, 6, 16, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  nav.rail ol { list-style: none; margin: 0 auto; padding: 0 12px; max-width: 76rem; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.rail ol::-webkit-scrollbar { display: none; }
+  nav.rail a { display: block; padding: 13px 10px 12px; font-size: 13px; color: var(--ink-2); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav.rail a:hover { color: var(--ink); }
+  nav.rail a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.rail a:focus-visible { outline-offset: -3px; }
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .col { max-width: 43rem; }
+  .hero { padding-top: clamp(36px, 8vh, 84px); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .title { margin: 18px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(38px, 6.6vw, 66px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  .deck { margin: 20px 0 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; color: var(--ink-2); text-wrap: balance; max-width: 40ch; }
+  .by { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-3); }
+  .by b { font-weight: 600; color: var(--ink); }
+  .lede { margin-top: 30px; font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.7; color: var(--read); }
+  .lede p { margin: 0 0 1.05em; text-wrap: pretty; }
+  .thesis { margin: 1.3em 0; padding: .1em 0 .1em 22px; border-left: 2px solid var(--flat); font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 1.34em; line-height: 1.28; letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .jump .btn { height: 42px; padding: 0 18px; font-size: 14px; }
+
+  .card { border: 1px solid var(--line); border-radius: 18px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .note { padding: 18px 20px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+  .note h3, .note h2 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .note p { margin: 0 0 .7em; } .note p:last-child { margin-bottom: 0; }
+  .heroGrid { display: grid; grid-template-columns: minmax(0, 43rem) minmax(0, 1fr); gap: 40px; align-items: end; }
+  @media (max-width: 1000px) { .heroGrid { grid-template-columns: 1fr; gap: 26px; } }
+
+  /* provenance key */
+  .k { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 7px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 11px/1.5 var(--sans); letter-spacing: .04em; color: var(--ink); white-space: nowrap; vertical-align: 1px; }
+  .k::before { content: ""; width: 9px; height: 9px; flex: none; }
+  .k-doc::before { background: var(--ink); }
+  .k-edit::before { border: 1.5px solid var(--ink); transform: rotate(45deg) scale(.85); }
+  .k-hyp::before { border: 1.5px solid var(--ink); border-radius: 50%; }
+  .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
+  .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+  .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st-verified { background: var(--ink); color: var(--bg); }
+  .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
+  .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
+  .st-not_found { border: 1px dotted var(--ink-3); color: var(--ink-2); }
+
+  section.sec { padding-top: clamp(56px, 10vh, 96px); }
+  .sec > .wrap > h2, .h2 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .no { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 600 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .no::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .intro { margin: 16px 0 0; max-width: 43rem; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  h3 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; letter-spacing: -.01em; }
+  .glyph { width: 12px; height: 12px; flex: none; display: inline-block; vertical-align: -1px; }
+  .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+
+  /* atlas */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 24px; }
+  .field { position: relative; flex: 1 1 260px; max-width: 420px; }
+  input[type="search"], input[type="number"], input[type="text"], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+  select { padding-right: 28px; }
+  input::placeholder { color: var(--ink-3); }
+  .count { font-size: 13px; color: var(--ink-2); min-height: 1.5em; }
+  .nojs .needs-js { display: none !important; }
+  .atlasGrid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 22px; margin-top: 18px; align-items: start; }
+  .graph { padding: 10px; }
+  .graph svg { display: block; width: 100%; height: auto; }
+  .graph text { font-family: var(--sans); fill: var(--ink); }
+  .graph .dl { paint-order: stroke; stroke: #0d0813; stroke-width: 7px; stroke-linejoin: round; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; fill: var(--ink-3); }
+  .graph .node > rect { fill: var(--panel); stroke: var(--line-2); stroke-width: 1; }
+  .graph .node text { font-size: 13.5px; }
+  .graph .node .tid { font-size: 9.5px; fill: var(--ink-3); letter-spacing: .08em; }
+  .graph a.node { cursor: pointer; text-decoration: none; }
+  .graph a.node:hover > rect { stroke: var(--ink); }
+  .graph a.node:focus-visible { outline: none; }
+  .graph a.node:focus-visible > rect { stroke: var(--ink); stroke-width: 2.5; }
+  .graph a.node[aria-current="true"] > rect { stroke: var(--ink); stroke-width: 2; fill: #21162b; }
+  .graph .edge { fill: none; stroke: var(--ink-3); stroke-width: 1.3; }
+  .graph .edge.association { stroke-dasharray: 5 5; }
+  .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
+  .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
+  .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph a.node.miss { opacity: .22; }
+  .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
+  .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 6px 6px; padding: 12px 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); list-style: none; }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend svg { width: 44px; height: 12px; flex: none; }
+  .legend svg.glyph { width: 12px; }
+  .panel { padding: 20px 20px 18px; position: sticky; top: 62px; max-height: calc(100vh - 78px); overflow: auto; }
+  .panel .empty { color: var(--ink-2); font-size: 14.5px; }
+  .panel h3 { margin: 6px 0 0; font-size: 24px; line-height: 1.12; }
+  .thBody h4, .panel h4 { margin: 18px 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .thBody p { margin: 8px 0 0; color: var(--read); }
+  .sub { margin: 0; padding: 0; list-style: none; }
+  .sub > li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .sub > li:first-child { border-top: 0; padding-top: 2px; }
+  .sub b { display: block; font-weight: 600; font-size: 14px; }
+  .sub ul { margin: 3px 0 0; padding-left: 1.1em; color: var(--ink-2); font-size: 14px; }
+  .rel { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+  .rel li { padding: 5px 0; }
+  .rel .ty { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .ev { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .ev li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 74ch; }
+  .ev li:first-child { border-top: 0; }
+  .ev .src { display: block; margin-bottom: 3px; color: var(--ink); }
+  .ev .q { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+  .domains { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; align-items: start; }
+  .domain { padding: 16px 16px 8px; border-top: 3px solid var(--d); }
+  .domain h3 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 9px; }
+  .domain h3 small { font: 600 11px/1 var(--sans); letter-spacing: .14em; color: var(--ink-3); }
+  .domain > p { margin: 6px 0 10px; font-size: 13.5px; color: var(--ink-2); }
+  details.th { border-top: 1px solid var(--line); }
+  details.th > summary, details.x > summary { list-style: none; cursor: pointer; padding: 11px 26px 11px 0; position: relative; font-weight: 600; font-size: 15px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.th > summary::after, details.x > summary::after { content: "+"; position: absolute; right: 4px; top: 50%; translate: 0 -50%; font-weight: 400; font-size: 20px; color: var(--ink-3); }
+  details[open].th > summary::after, details[open].x > summary::after { content: "–"; }
+  details.th > summary small { font-weight: 500; font-size: 11px; letter-spacing: .08em; color: var(--ink-3); margin-right: 8px; }
+  details.th .thBody { padding: 0 0 14px; }
+  details.th.sel > summary { text-decoration: underline; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
+
+  /* propositions */
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+  .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
+  .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
+  .cross div { padding: 16px 18px; }
+  .cross h4 { margin: 0 0 6px; font: 500 18px/1.2 var(--serif); }
+  .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
+
+  /* figures */
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
+  figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
+  figure.fig.wide { grid-column: 1 / -1; }
+  .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
+  .fig figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .fig svg.dg { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .fig svg text { font-family: var(--sans); fill: var(--ink); }
+  .fig.forces svg.dg { max-width: 760px; margin-inline: auto; }
+  .seg { display: inline-flex; margin-top: 12px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px; gap: 2px; flex-wrap: wrap; }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+  .vnote { margin: 10px 0 0; font-size: 13.5px; color: var(--read); }
+  .steps { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+  .steps li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .steps li + li { margin-top: 22px; position: relative; }
+  .steps li + li::before { content: "↓"; position: absolute; top: -22px; left: 14px; color: var(--ink-3); line-height: 22px; }
+  .steps li em { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .steps + .back { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+  details.x { margin-top: 10px; border-top: 1px solid var(--line); }
+  details.x > summary { font-size: 13.5px; font-weight: 500; color: var(--ink-2); padding-block: 9px; }
+  details.x .xb { padding: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  details.x .xb ul { margin: 6px 0; padding-left: 1.2em; }
+  .only-narrow { display: none; }
+  @media (max-width: 640px) { .only-narrow { display: block; } .only-wide { display: none !important; } }
+
+  /* timeline */
+  .axis { display: flex; margin-top: 22px; gap: 3px; }
+  .axis button { appearance: none; min-width: 0; border: 1px solid var(--line-2); background: var(--panel); color: var(--ink); font: inherit; padding: 8px 8px 9px; text-align: left; cursor: pointer; border-radius: 8px; overflow: hidden; }
+  .axis button b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .axis button span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .axis button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
+  @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
+  .eras { margin-top: 20px; display: grid; gap: 14px; }
+  .era { padding: 18px 20px 8px; }
+  .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
+  .entry { border-top: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 4px 14px; }
+  .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
+  .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
+  .entry .ev { grid-column: 2; }
+  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
+  .cases details.x { margin-top: 0; }
+  .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
+  .h3b { margin: 44px 0 0; font-size: 24px; }
+
+  /* lab */
+  .labs { display: grid; gap: 18px; margin-top: 28px; }
+  .lab { padding: 20px; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 8px 30px; }
+  .lab > * { min-width: 0; }
+  .lab > header { grid-column: 1 / -1; }
+  .lab h3 { margin: 6px 0 0; font-size: 24px; }
+  .eq { margin: 10px 0 0; padding: 10px 14px; border-left: 2px solid var(--line-2); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--read); overflow-x: auto; white-space: nowrap; }
+  .ctl { display: grid; gap: 14px; align-content: start; margin-top: 10px; }
+  .ctl label { display: grid; gap: 5px; font-size: 13.5px; color: var(--ink-2); }
+  .ctl label > span b { color: var(--ink); font-weight: 600; }
+  .ctl .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.2em; gap: 10px; align-items: center; }
+  .ctl .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  input[type="range"] { width: 100%; accent-color: var(--ink); height: 28px; margin: 0; }
+  input[aria-invalid="true"] { border-color: var(--down); }
+  .err { min-height: 1.4em; font-size: 13px; color: var(--ink); }
+  .err:not(:empty)::before { content: "⚠ "; color: var(--down); }
+  .out { min-width: 0; margin-top: 10px; }
+  .out svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
+  .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
+  .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
+  .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 8px 10px 8px 0; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; font: 600 11px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 10px; }
+  td.n { white-space: nowrap; }
+  .res th[scope="row"] { font-weight: 500; }
+  .res { margin-top: 10px; }
+  .res caption { text-align: left; font-size: 12.5px; color: var(--ink-3); padding-bottom: 4px; }
+  .res i.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: 4px; }
+  .lab .x { grid-column: 1 / -1; }
+  .lab .acts { display: flex; gap: 8px; }
+  @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+
+  /* tensions */
+  .tens { display: grid; gap: 12px; margin-top: 28px; }
+  .ten { padding: 16px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8px 30px; }
+  .ten h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .ten h3 em { display: block; font: 600 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); font-style: normal; margin: 4px 0; }
+  .ten p { margin: 0; color: var(--read); }
+  .ten .x { grid-column: 1 / -1; }
+  @media (max-width: 700px) { .ten { grid-template-columns: 1fr; } }
+
+  /* essay */
+  .essayGrid { display: grid; grid-template-columns: 16rem minmax(0, 43rem); gap: 48px; margin-top: 30px; align-items: start; }
+  .toc { position: sticky; top: 66px; max-height: calc(100vh - 84px); overflow: auto; padding: 16px 16px 12px; font-size: 13.5px; }
+  .toc h3 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
+  .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
+  .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+  article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
+  article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
+  .es { padding-top: 44px; }
+  .es:first-of-type { padding-top: 18px; }
+  .es h3 { margin: 0 0 .5em; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.12; color: var(--ink); }
+  .es h3 .n { display: block; font: 600 12px/1 var(--sans); letter-spacing: .24em; color: var(--ink-3); margin-bottom: 10px; }
+  .es p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .take { margin: 0 0 1.2em; padding: 12px 16px; border-left: 2px solid var(--flat); font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink); background: rgba(244, 236, 247, .04); border-radius: 0 10px 10px 0; }
+  .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .es .meta, .es details.x { font-family: var(--sans); }
+  .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  .mx th[scope="row"], .mx thead th { white-space: normal; }
+  .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
+  .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
+
+  /* hypotheses */
+  .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; counter-reset: l; }
+  .layers div { padding: 14px 16px; counter-increment: l; }
+  .layers h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--sans); }
+  .layers h4::before { content: counter(l) "  "; color: var(--ink-3); }
+  .layers p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .hyps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .hyp { padding: 16px 18px; }
+  .hyp h4 { margin: 0 0 8px; display: flex; gap: 10px; align-items: center; font: 500 22px/1 var(--serif); }
+  .hyp p { margin: 0 0 8px; color: var(--read); }
+  .hyp p.ag { font-size: 13.5px; color: var(--ink-2); } .hyp p.ag b { color: var(--ink); font-weight: 600; }
+  .safe { margin: 12px 0 0; padding-left: 1.2em; color: var(--read); max-width: 60ch; } .safe li { padding: 3px 0; }
+
+  /* library */
+  .libGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 26px; }
+  .tw { margin-top: 14px; overflow-x: auto; padding: 4px 16px 10px; }
+  .tw table { min-width: 720px; }
+  .tw td { font-size: 13.5px; color: var(--ink-2); } .tw td:first-child { color: var(--ink); white-space: nowrap; }
+  .tw td .q { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 22px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); flex: 1 1 160px; max-width: 260px; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] nav.rail { background: rgba(247, 243, 238, .9); }
+  :root[data-theme="light"] .graph .dl { stroke: #fbf8f4; }
+  :root[data-theme="light"] .graph a.node[aria-current="true"] > rect { fill: #efe7f3; }
+  :root[data-theme="light"] .axis button[aria-pressed="true"] span { color: rgba(247, 243, 238, .8); }
+  :root[data-theme="light"] .take { background: rgba(27, 19, 32, .045); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  /* drawings carry dark-mode colours as attributes; light mode re-inks them here */
+  :root[data-theme="light"] svg [stroke="#f4ecf7"] { stroke: var(--ink); }
+  :root[data-theme="light"] svg [fill="#f4ecf7"] { fill: var(--ink); }
+  :root[data-theme="light"] svg [stroke^="rgba(244"] { stroke: rgba(27, 19, 32, .34); }
+  :root[data-theme="light"] svg [fill^="rgba(244"] { fill: rgba(27, 19, 32, .76); }
+  :root[data-theme="light"] svg [fill="#130c19"] { fill: #ffffff; }
+  :root[data-theme="light"] svg [fill="#21162b"] { fill: #efe7f3; }
+  :root[data-theme="light"] svg [fill="#0a0610"] { fill: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#0a0610"] { stroke: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#338ced"] { stroke: var(--s1); } :root[data-theme="light"] svg [fill="#338ced"] { fill: var(--s1); }
+  :root[data-theme="light"] svg [stroke="#d28e05"] { stroke: var(--s2); } :root[data-theme="light"] svg [fill="#d28e05"] { fill: var(--s2); }
+  :root[data-theme="light"] svg [stroke="#e24d8b"] { stroke: var(--s3); } :root[data-theme="light"] svg [fill="#e24d8b"] { fill: var(--s3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  @media (forced-colors: active) { .btn[aria-pressed="true"], .seg button[aria-pressed="true"], .axis button[aria-pressed="true"] { outline: 2px solid; } }
+  @media print { .glow, .bar, nav.rail, .tools, .toolbar, .seg, .ctl, .axis, .filters, .jump, .end .go { display: none !important; } body { background: #fff; color: #000; } .panel, .toc { position: static; max-height: none; } }
+
+  /* smart-money page: layout and charts. Tokens come from buffett/styles.css. */
+  :root { --c-hedge: #e24d8b; --c-small: #338ced; --c-funds: #00a888; --c-foreign: #9887ef; --c-pens: #d28e05; --c-rest: #6f6678; --c-bar: #338ced; --track: rgba(244, 236, 247, .08); --tip-bg: #1d1326; }
+  :root[data-theme="light"] { --c-hedge: #c2306f; --c-small: #1f6fd0; --c-funds: #007f69; --c-foreign: #6a54d6; --c-pens: #a36a00; --c-rest: #8d8593; --c-bar: #1f6fd0; --track: rgba(27, 19, 32, .07); --tip-bg: #ffffff; }
+  .sm-hero { padding-top: clamp(30px, 6vh, 64px); }
+  .sm-hero h1 { margin: 16px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(36px, 6vw, 62px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .sm-hero .deck { max-width: 46ch; }
+  .sm-stamp { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .sm-stamp li { font-size: 12.5px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .sm-stamp b { color: var(--ink); font-weight: 600; }
+  .sm-glance { margin-top: 30px; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .sm-glance { grid-template-columns: 1fr; } }
+  .sm-tile { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .sm-tile .sm-lab { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-tile .sm-num { margin-top: 10px; font: 600 44px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .sm-tile.lead .sm-num { font-size: clamp(60px, 9vw, 84px); }
+  .sm-tile .sm-num small { font-size: .42em; font-weight: 500; color: var(--ink-2); letter-spacing: 0; margin-left: 6px; }
+  .sm-tile .say { margin: 12px 0 0; font-size: 16px; line-height: 1.45; color: var(--read); text-wrap: pretty; }
+  .sm-tile .delta { margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .sm-tile .go { margin-top: auto; padding-top: 16px; font-size: 13.5px; font-weight: 600; }
+  .sm-sec { margin-top: clamp(54px, 9vh, 92px); scroll-margin-top: 20px; }
+  .sm-sec .q { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-sec h2 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sm-sec .lede { margin-top: 14px; max-width: 44rem; font-family: var(--text); font-size: 17.5px; line-height: 1.65; color: var(--read); }
+  .sm-panel { margin-top: 24px; padding: 22px; }
+  @media (max-width: 560px) { .sm-panel { padding: 16px 14px; } }
+  .sm-panel h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .sm-panel .cap { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+  .sm-two { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .sm-two { grid-template-columns: 1fr; } }
+  .sm-stack { display: grid; gap: 0; }
+  .sm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .sm-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .sm-key i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .sm-key i.ln { height: 3px; width: 16px; border-radius: 2px; }
+
+  /* skyline: one column per fund, one cell per top-ten spot */
+  .sm-sky { margin-top: 18px; display: grid; grid-template-columns: repeat(var(--n, 80), minmax(0, 1fr)); gap: 14px 2px; align-items: end; }
+  @media (max-width: 700px) { .sm-sky { grid-template-columns: repeat(var(--n2, 40), minmax(0, 1fr)); } }
+  .sm-sky button { all: unset; box-sizing: border-box; display: grid; gap: 2px; cursor: pointer; border-radius: 3px; }
+  .sm-sky button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-sky span { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--track); transition: background-color .5s ease; }
+  .sm-sky span.on { background: var(--c-bar); }
+  .sm-sky button:hover span, .sm-sky button.hot span { filter: brightness(1.35); }
+  .sm-sky button:hover span:not(.on), .sm-sky button.hot span:not(.on) { background: var(--line-2); filter: none; }
+
+  /* trend columns */
+  .sm-trend { margin-top: 18px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); position: relative; }
+  .sm-trend button { all: unset; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .sm-trend i { display: block; width: min(44px, 62%); border-radius: 4px 4px 0 0; background: var(--c-rest); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-trend button.now i { background: var(--c-bar); }
+  .sm-trend button:hover i, .sm-trend button:focus-visible i { filter: brightness(1.3); }
+  .sm-trend b { font: 600 12.5px/1 var(--sans); color: var(--ink); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .sm-trendx { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+  @keyframes smGrow { from { transform: scaleY(0); } }
+  @keyframes smGrowX { from { transform: scaleX(0); } }
+
+  /* ranked rows (board + moves) */
+  .sm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .sm-rows > li { border-top: 1px solid var(--line); }
+  .sm-rows > li:first-child { border-top: 0; }
+  .sm-row { all: unset; box-sizing: border-box; width: 100%; display: grid; align-items: center; gap: 12px; padding: 9px 6px; cursor: pointer; border-radius: 8px; }
+  .sm-row:hover { background: var(--track); }
+  .sm-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .sm-row .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .sm-row .nm { min-width: 0; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
+  .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+  .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
+  .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
+  .sm-board .sm-row { grid-template-columns: 22px minmax(0, 15rem) minmax(0, 1fr) 14px; }
+  @media (max-width: 640px) { .sm-board .sm-row { grid-template-columns: 20px minmax(0, 1fr) 14px; row-gap: 5px; } .sm-board .sm-row .sm-bar { grid-column: 2 / 3; grid-row: 2; } .sm-board .sm-row .chev { grid-row: 1; grid-column: 3; } }
+  .sm-more { padding: 2px 6px 14px 40px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .sm-more p { margin: 0 0 6px; } .sm-more b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .sm-more { padding-left: 32px; } }
+  .sm-all { margin-top: 14px; }
+
+  /* moves: sellers grow left, buyers grow right, from a shared centre line */
+  .sm-moves .sm-row { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; }
+  .sm-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .sm-div > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .sm-div .l { justify-content: flex-end; border-right: 1px solid var(--line-2); }
+  .sm-div i { display: block; height: 14px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-div .l i { background: var(--down); border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .sm-div .r i { background: var(--up); border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .sm-div b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sm-divhead { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; gap: 12px; padding: 0 6px; margin-top: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-divhead div { display: grid; grid-template-columns: 1fr 1fr; } .sm-divhead div span:first-child { text-align: right; padding-right: 8px; } .sm-divhead div span:last-child { padding-left: 8px; }
+  .sm-divhead + .sm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .sm-moves .sm-row, .sm-divhead { grid-template-columns: minmax(0, 1fr) 14px; row-gap: 5px; } .sm-moves .sm-row .sm-div { grid-column: 1 / 2; grid-row: 2; } .sm-moves .sm-row .chev { grid-row: 1; grid-column: 2; } .sm-divhead > span:first-child { display: none; } }
+
+  /* who owns the market: one whole, split */
+  .sm-own { margin-top: 20px; display: flex; gap: 2px; height: 28px; }
+  .sm-own button { all: unset; box-sizing: border-box; height: 100%; border-radius: 4px; min-width: 3px; cursor: pointer; display: flex; align-items: center; padding-left: 8px; font: 600 12.5px/1 var(--sans); color: #fff; overflow: visible; white-space: nowrap; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-own button.dk { color: #14101a; }
+  .sm-own button:hover, .sm-own button:focus-visible { filter: brightness(1.15); outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-ownkey { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px 22px; font-size: 14px; color: var(--ink-2); }
+  .sm-ownkey li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .sm-ownkey i { width: 11px; height: 11px; border-radius: 3px; }
+  .sm-ownkey b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .sm-ownkey span.v { font-variant-numeric: tabular-nums; }
+  .sm-ls { margin-top: 16px; display: grid; gap: 10px; }
+  .sm-ls div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .sm-ls .sm-bar { display: flex; align-items: center; gap: 8px; } .sm-ls i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-hedge); min-width: 2px; }
+  .sm-ls .sh i { background: var(--c-rest); } .sm-ls b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; }
+  @media (max-width: 560px) { .sm-ls div { grid-template-columns: 1fr; gap: 4px; } }
+
+  /* futures lines */
+  .sm-chart { margin-top: 14px; position: relative; }
+  .sm-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .sm-chart .grid { stroke: var(--line); stroke-width: 1; } .sm-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .sm-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .sm-chart text.end { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+  .sm-chart path.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .sm-chart .dot { stroke: var(--bg); stroke-width: 2; }
+  .sm-chart .cross { stroke: var(--line-2); stroke-width: 1; }
+  .sm-tip { position: fixed; z-index: 50; pointer-events: none; max-width: 280px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--tip-bg); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); opacity: 0; transition: opacity .12s ease; }
+  .sm-tip.on { opacity: 1; } .sm-tip b { color: var(--ink); font-weight: 600; } .sm-tip .r { display: flex; align-items: center; gap: 7px; } .sm-tip .r i { width: 14px; height: 3px; border-radius: 2px; flex: none; } .sm-tip .r b { margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
+  .sm-tip .t { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+
+  details.sm-d { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.sm-d summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .sm-tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+  .sm-tbl th { text-align: left; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line-2); }
+  .sm-tbl td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+  .sm-tbl td.n, .sm-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-tbl td:first-child { color: var(--ink); font-weight: 600; }
+  .sm-scroll { overflow-x: auto; }
+  .sm-notes { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .sm-notes .note ul { margin: 0; padding-left: 18px; } .sm-notes .note li { margin: 0 0 .55em; }
+  .sm-load { margin-top: 30px; padding: 22px; font-size: 15px; color: var(--ink-2); }
+  .sm-load .scan { height: 3px; margin-top: 14px; border-radius: 3px; background: var(--track); overflow: hidden; } .sm-load .scan i { display: block; width: 35%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); animation: smScan 1.1s ease-in-out infinite alternate; }
+  @keyframes smScan { from { transform: translateX(-20%); } to { transform: translateX(205%); } }
+  @media (prefers-reduced-motion: reduce) { .sm-trend i, .sm-row .sm-bar i, .sm-div i, .sm-own button, .sm-load .scan i { animation: none; } }
+
+  /* hours-of-work page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css.
+     Two meanings, two colors: less work time than at the start of the record (blue) and more (orange). The pair is
+     color-blind safe in both themes and is never used for anything else on the page. */
+  :root { --hw-less: #338ced; --hw-more: #e8703f; --hw-avg: #f4ecf7; --hw-min: #9887ef; }
+  :root[data-theme="light"] { --hw-less: #1f6fd0; --hw-more: #c0501f; --hw-avg: #1b1320; --hw-min: #6a54d6; }
+
+  .hw-stale { margin: 24px 0 0; padding: 14px 16px; border-left: 3px solid var(--flat); font-size: 14.5px; line-height: 1.5; color: var(--read); }
+
+  /* the yardstick switch */
+  .hw-yardbox { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+  .hw-yardbox > span { font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .hw-yard, .hw-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .hw-yard button, .hw-chips button { all: unset; box-sizing: border-box; cursor: pointer; display: inline-grid; place-items: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 14px/1.2 var(--sans); color: var(--ink-2); text-align: center; }
+  .hw-chips button { padding: 0 15px; font-size: 13.5px; font-weight: 500; border-color: var(--line); }
+  .hw-yard button:hover, .hw-chips button:hover { background: var(--track); color: var(--ink); }
+  .hw-yard button:focus-visible, .hw-chips button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .hw-yard button[aria-pressed="true"], .hw-chips button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+  .hw-chips { margin-top: 16px; }
+  .sm-tile .sm-num.hw-num { font-variant-numeric: tabular-nums; }
+
+  /* the wage caveat under the headline numbers */
+  .hw-know { margin-top: 16px; padding: 18px 22px 20px; border-left: 3px solid var(--flat); border-radius: 6px 18px 18px 6px; }
+  .hw-know h2 { margin: 0; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .hw-know p { margin: 10px 0 0; max-width: 62rem; font-size: 15px; line-height: 1.6; color: var(--ink-2); }
+  .hw-know b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 560px) { .hw-know { padding: 16px 16px 18px; } }
+
+  /* the list: one row per item */
+  .hw-rows { margin-top: 14px; display: grid; }
+  .hw-row { display: grid; grid-template-columns: minmax(0, 16rem) 132px minmax(0, 1fr) 4.6rem; gap: 4px 18px; align-items: center; padding: 14px 8px; border-top: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+  .hw-row:first-child { border-top: 0; }
+  .hw-row:hover { background: var(--track); } .hw-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .hw-nm { display: grid; gap: 3px; min-width: 0; }
+  .hw-nm b { font: 600 15.5px/1.3 var(--sans); color: var(--ink); }
+  .hw-nm em { font: 400 12.5px/1.4 var(--sans); font-style: normal; color: var(--ink-3); }
+  .hw-spark { display: block; width: 132px; height: 34px; overflow: visible; }
+  .hw-spark path { fill: none; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+  .hw-bars { display: grid; gap: 5px; min-width: 0; }
+  .hw-bar { display: flex; align-items: center; gap: 9px; min-width: 0; }
+  .hw-bar i { display: block; flex: none; width: calc((100% - 14.5rem) * var(--hw-w, 0)); min-width: 2px; border-radius: 0 4px 4px 0; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .hw-bar.then i { height: 7px; background: var(--ink-3); opacity: .7; }
+  .hw-bar.now i { height: 14px; }
+  .hw-bar em { font: 500 12.5px/1.2 var(--sans); font-style: normal; color: var(--ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .hw-bar em b { font-weight: 600; font-size: 14px; color: var(--ink); }
+  .hw-chg { justify-self: end; font: 600 17px/1 var(--sans); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .hw-sub { grid-column: 1 / -1; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
+  .hw-legend { margin-top: 14px; }
+  .hw-legend i.then { height: 7px; width: 22px; background: var(--ink-3); opacity: .7; border-radius: 0 3px 3px 0; }
+  .hw-legend i.less { width: 22px; height: 12px; background: var(--hw-less); border-radius: 0 3px 3px 0; }
+  .hw-legend i.more { width: 22px; height: 12px; background: var(--hw-more); border-radius: 0 3px 3px 0; }
+  @media (max-width: 1180px) { .hw-row { grid-template-columns: minmax(0, 13rem) 100px minmax(0, 1fr) 4.4rem; gap: 4px 14px; } .hw-spark { width: 100px; } }
+  @media (max-width: 1020px) {
+    .hw-row { grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; padding: 14px 4px; }
+    .hw-nm { grid-column: 1; grid-row: 1; } .hw-chg { grid-column: 2; grid-row: 1; align-self: start; }
+    .hw-bars { grid-column: 1 / -1; grid-row: 2; } .hw-sp { grid-column: 1 / -1; grid-row: 3; } .hw-spark { width: 100%; height: 30px; }
+    .hw-bar i { width: calc((100% - 13.2rem) * var(--hw-w, 0)); }
+  }
+  @media (max-width: 560px) { .hw-bars { gap: 8px; } .hw-bar { flex-wrap: wrap; gap: 4px 9px; } .hw-bar i { width: calc(100% * var(--hw-w, 0)); } .hw-bar em { flex: 1 1 100%; order: -1; white-space: normal; } }
+
+  /* the path chart */
+  .sm-chart text.hw-unit { font-size: 11px; fill: var(--ink-3); }
+  .hw-src { margin: 12px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--ink-3); }
+  .hw-src a { color: var(--ink-2); }
+  .hw-note { margin-top: 16px; padding: 14px 16px; border-left: 3px solid var(--line-2); background: var(--track); border-radius: 0 10px 10px 0; font-size: 14.5px; color: var(--ink-2); line-height: 1.5; }
+  .hw-note:empty { display: none; }
+  details.sm-d { padding-top: 0; } details.sm-d summary { min-height: 44px; padding: 12px 0; box-sizing: border-box; }
+  @media (prefers-reduced-motion: reduce) { .hw-bar i { animation: none; } }
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the charts</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complimentary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>Prices in Hours of Work</h1>
+  <p class="deck">A dollar in 1980 is not a dollar today, so dollar prices are hard to compare across years. An hour of work is easier. This page divides each price by an hourly wage, then and now.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
+</div></section>
+
+<div id="live" hidden>
+<div class="wrap">
+  <p class="hw-stale card" id="stale" hidden></p>
+  <div class="hw-yardbox" role="group" aria-label="Choose the wage to measure against">
+    <span>Measure against</span>
+    <div class="hw-yard"><button type="button" data-y="avg" aria-pressed="true">The average hourly wage</button><button type="button" data-y="min" aria-pressed="false">The federal minimum wage</button></div>
+  </div>
+  <div class="sm-glance">
+    <a class="card sm-tile lead" href="#list" style="text-decoration:none"><span class="sm-lab">Less work time than at the start</span><span class="sm-num hw-num" id="g-n"></span><p class="say" id="g-n-say"></p><p class="delta" id="g-n-delta"></p><span class="go">See every item &rsaquo;</span></a>
+    <a class="card sm-tile" href="#path" style="text-decoration:none"><span class="sm-lab" id="g-lo-lab"></span><span class="sm-num hw-num" id="g-lo"></span><p class="say" id="g-lo-say"></p><span class="go">See the path in between &rsaquo;</span></a>
+    <a class="card sm-tile" href="#path" style="text-decoration:none"><span class="sm-lab" id="g-hi-lab"></span><span class="sm-num hw-num" id="g-hi"></span><p class="say" id="g-hi-say"></p><span class="go">See the path in between &rsaquo;</span></a>
+  </div>
+</div>
+
+<section class="sm-sec" id="list" aria-labelledby="h-list"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-list">What takes less work time than it used to, and what takes more?</h2>
+  <p class="lede">Each row is one thing with an official dollar price. The price is divided by the hourly wage of the same months, which gives the time a worker at that wage would need to earn it. &ldquo;Then&rdquo; is the first year of the record, 1980 where the record goes back that far. &ldquo;Now&rdquo; is the latest year of figures.</p>
+  <div class="card sm-panel"><h3 id="rows-h">Work time then and now</h3><p class="cap">Sorted from the largest fall to the largest rise, each measured over the item&rsquo;s own record. Select a row to see its path year by year.</p>
+    <ul class="sm-key hw-legend" aria-label="Key">
+      <li><i class="then"></i>Work time then. Drawn the same length in every row.</li>
+      <li><i class="less"></i>Now, less than then</li>
+      <li><i class="more"></i>Now, more than then</li>
+      <li>The thin line is the path in between, each on its own scale.</li>
+    </ul>
+    <div class="hw-rows" id="rows"></div>
+    <p class="cap" id="rows-read" style="margin-top:14px"></p>
+    <p class="hw-src">Bar lengths compare each item with its own start; they do not compare one item with another. Sources: <a href="https://www.bls.gov/ces/" target="_blank" rel="noopener">Bureau of Labor Statistics, Current Employment Statistics</a> (wage) and <a href="https://www.bls.gov/cpi/factsheets/average-prices.htm" target="_blank" rel="noopener">Average Price Data</a> (store prices and electricity); <a href="https://www.census.gov/housing/hvs/data/histtabs.html" target="_blank" rel="noopener">Census Bureau, Housing Vacancy Survey</a> (rent); <a href="https://www.census.gov/construction/nrs/data/series.html" target="_blank" rel="noopener">Census Bureau and HUD, New Residential Sales</a> (new houses); <a href="https://nces.ed.gov/programs/digest/" target="_blank" rel="noopener">National Center for Education Statistics, Digest of Education Statistics</a> (college); <a href="https://www.dol.gov/agencies/whd/minimum-wage/history/chart" target="_blank" rel="noopener">Department of Labor</a> (minimum wage). <span id="rows-thru"></span></p>
+    <details class="sm-d"><summary>See the figures as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Item</th><th>Then</th><th class="n">Price</th><th class="n">Wage</th><th class="n">Work time</th><th>Now</th><th class="n">Price</th><th class="n">Wage</th><th class="n">Work time</th><th class="n">Change</th></tr></thead><tbody id="rows-tbl"></tbody></table></div></details></div>
+  <aside class="card hw-know" aria-labelledby="h-know">
+    <h2 id="h-know">Whose hour is this?</h2>
+    <p><b>The wage here is an average, before taxes.</b> It is the average hourly pay of production and nonsupervisory employees at private employers, about four in five private-sector workers, as measured by the Bureau of Labor Statistics. It leaves out managers, benefits such as health insurance, and tips in some jobs. <b>No single wage stands for everyone.</b> Someone paid less needs more hours than shown, someone paid more needs fewer, and pay in each trade and each town has moved at its own speed. The switch at the top of the page swaps in the federal minimum wage as a second yardstick.</p>
+  </aside>
+</div></section>
+
+<section class="sm-sec" id="path" aria-labelledby="h-path"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-path">What happened in between?</h2>
+  <p class="lede">Two end points hide the road between them. Pick an item to see its work time for every month, quarter or school year the source has published.</p>
+  <div class="card sm-panel"><h3 id="path-h">Work time</h3><p class="cap" id="path-cap"></p>
+    <div class="hw-chips" id="chips" role="group" aria-label="Choose an item"></div>
+    <ul class="sm-key" id="path-key"></ul>
+    <div class="sm-chart" id="chart"></div>
+    <p class="cap" id="path-read" style="margin-top:14px" aria-live="polite"></p>
+    <p class="hw-note" id="path-note"></p>
+    <p class="hw-src" id="path-src"></p>
+    <details class="sm-d"><summary>See every fifth year as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Period</th><th class="n">Price</th><th class="n">Wage, an hour</th><th class="n">Work time</th></tr></thead><tbody id="path-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="wages" aria-labelledby="h-wages"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-wages">What happened to the yardstick itself?</h2>
+  <p class="lede">Every figure above depends on the wage it is divided by. Here are the two wages on their own, in the dollars of each month.</p>
+  <div class="card sm-panel"><h3>Average hourly wage and federal minimum wage, dollars an hour</h3><p class="cap">The average is for production and nonsupervisory employees at private employers, before taxes, adjusted for the time of year. The minimum wage is the federal rate in force on the first day of each month; many states set a higher one.</p>
+    <ul class="sm-key" id="wage-key"></ul>
+    <div class="sm-chart" id="wage"></div>
+    <p class="cap" id="wage-read" style="margin-top:14px"></p>
+    <p class="hw-src">Sources: <a href="https://www.bls.gov/ces/" target="_blank" rel="noopener">Bureau of Labor Statistics, Current Employment Statistics</a> (series CES0500000008); <a href="https://www.dol.gov/agencies/whd/minimum-wage/history/chart" target="_blank" rel="noopener">Department of Labor, history of federal minimum wage rates</a>. <span id="wage-thru"></span></p></div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">This page shows how many hours of pay, at one stated wage, equal one stated price. It does not show how well off any person or household is, and it says nothing about where prices or wages will go.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What to keep in mind</h3><ul>
+      <li>The wage is before taxes. Income and payroll taxes have changed since 1980, so take-home pay for an hour has not moved exactly in step with the figure used here.</li>
+      <li>The wage is an average for about four in five private-sector workers. It leaves out supervisors and managers, government workers, the self-employed, and benefits such as health insurance and retirement contributions, which are a larger part of pay than in 1980.</li>
+      <li>An average moves when the mix of jobs changes, even if nobody gets a raise. In spring 2020 many lower-paid jobs were lost and the average jumped; it eased back as those jobs returned.</li>
+      <li>Things change. A new house sold today is larger on average and built to different standards than one sold in 1980. Gasoline, eggs and electricity are close to the same thing they were; a house or a year of college is not. The page compares prices, not what you get for them.</li>
+      <li>The prices are national averages or medians. Rent, houses and electricity cost very different amounts from one place to another.</li>
+      <li>Rent here is what landlords ask for empty homes, not what current tenants pay. College prices are published prices before financial aid. House prices leave out the interest on a mortgage.</li>
+      <li>Not every record starts in 1980. Milk starts in 1995, rent in 1988 and ground beef in 1984, so each item is compared with its own start.</li>
+      <li>Ten items are not a cost of living. Health care, child care, cars, phones, clothes and much else are not here, because no official dollar price series was found for them that could be used on this page.</li></ul></div>
+    <div class="card note"><h3>How the numbers are made</h3><ul>
+      <li>Work time is a price divided by an hourly wage. A $3.00 item at a $30.00 wage is 0.1 hours, or 6 minutes.</li>
+      <li>Store prices and electricity are monthly; each is divided by the wage of the same month. Rent and house prices are quarterly; each is divided by the plain average of the wage in the quarter&rsquo;s three months. College prices are for a school year; each is divided by the average wage from July of the first year to June of the second.</li>
+      <li>&ldquo;Then&rdquo; is the first 12 months (or four quarters, or school year) of the record. &ldquo;Now&rdquo; is the latest 12 months (or four quarters, or school year). Each is the average price over that stretch divided by the average wage over the same stretch. At least 9 of the 12 months must have a price.</li>
+      <li>Nothing is estimated. Where the source published no price for a month, the month is left out and the line shows a gap. The federal shutdown of October 2025 left such a gap in several store prices.</li>
+      <li>With the minimum wage, each month uses the federal rate in force on its first day.</li>
+      <li>&ldquo;40-hour weeks&rdquo; and &ldquo;years of 40-hour weeks&rdquo; are the same hours divided by 40 or by 2,080 (52 weeks of 40 hours).</li>
+      <li>The agencies revise their figures, so numbers here can change after a refresh.</li></ul></div>
+    <div class="card note"><h3>Sources</h3><ul>
+      <li><a href="https://www.bls.gov/ces/" target="_blank" rel="noopener">Bureau of Labor Statistics, Current Employment Statistics</a>: average hourly earnings of production and nonsupervisory employees, total private (CES0500000008).</li>
+      <li><a href="https://www.bls.gov/cpi/factsheets/average-prices.htm" target="_blank" rel="noopener">Bureau of Labor Statistics, Average Price Data</a>, U.S. city average: gasoline (APU000074714), eggs (APU0000708111), milk (APU0000709112), ground beef (APU0000703112), white bread (APU0000702111), electricity (APU000072610).</li>
+      <li><a href="https://www.census.gov/housing/hvs/data/histtabs.html" target="_blank" rel="noopener">Census Bureau, Housing Vacancy Survey</a>, historical table 11A: median asking rent, United States.</li>
+      <li><a href="https://www.census.gov/construction/nrs/data/series.html" target="_blank" rel="noopener">Census Bureau and Department of Housing and Urban Development, New Residential Sales</a>, table Q6: median sales price of new houses sold, United States.</li>
+      <li><a href="https://nces.ed.gov/programs/digest/" target="_blank" rel="noopener">National Center for Education Statistics, Digest of Education Statistics</a>, table 330.10: public four-year institutions, current dollars.</li>
+      <li><a href="https://www.dol.gov/agencies/whd/minimum-wage/history/chart" target="_blank" rel="noopener">Department of Labor, Wage and Hour Division</a>: history of federal minimum wage rates.</li>
+      <li>All are works of the U.S. government. The page refreshes itself after each release.</li></ul>
+      <h3 style="margin-top:18px">Related pages</h3><ul>
+      <li><a href="tariffs.html">Tariffs: What Is Charged and What Has Changed</a>: import prices and consumer prices for goods that tariffs touch.</li>
+      <li><a href="market-cycle.html">Market Cycles Since 1928</a>: where today sits in the long record of the stock market.</li></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="tariffs.html">See tariffs and prices &rsaquo;</a><a class="btn" href="who-owns.html">See who owns the stock market &rsaquo;</a></div></div></div>
+</main>
+<footer>Educational analysis, not investment or financial advice. A record of published prices and wages, not a forecast. Independent research by Market Moods, not affiliated with or endorsed by the Bureau of Labor Statistics, the Census Bureau, the Department of Education or the Department of Labor.</footer>
+<script>
+/* Shared by the research tools (around-the-clock, who-trades): small DOM helpers, one tooltip, one line chart.
+   Text from data goes in with textContent only. Styles for .sm-chart and .sm-tip live in smart-money/page.css. */
+var MM = (function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg", MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), i, k, c;
+    for (k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else if (k === "cls") e.className = attrs[k]; else if (k === "style") e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (i = 2; i < arguments.length; i++) { c = arguments[i]; if (c == null) continue; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return e;
+  }
+  function s(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function day(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayShort(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]); }
+  function month(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function num(v, dec) { return Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function signed(v, dec) { dec = dec == null ? 1 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + num(r, dec) + "%"; }
+  function pct(v, dec) { return num(v, dec == null ? 1 : dec) + "%"; }
+
+  var tip = h("div", { cls: "sm-tip", role: "status" }); document.body.appendChild(tip);
+  function showTip(node, x, y) {
+    tip.textContent = ""; tip.appendChild(node); tip.classList.add("on");
+    var w = tip.offsetWidth, ht = tip.offsetHeight, L = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)), T = y - ht - 14; if (T < 8) T = y + 18;
+    tip.style.left = L + "px"; tip.style.top = T + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  function tipOn(el, make) {
+    el.addEventListener("pointermove", function (e) { showTip(make(), e.clientX, e.clientY); });
+    el.addEventListener("pointerleave", hideTip);
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); showTip(make(), r.left + r.width / 2, r.top); });
+    el.addEventListener("blur", hideTip);
+  }
+  function tipBox(title) { var d = h("div"); d.appendChild(h("div", { cls: "t", text: title })); for (var i = 1; i < arguments.length; i++) if (arguments[i] != null) d.appendChild(h("div", { text: arguments[i] })); return d; }
+  function tipRows(title, rows) {   // rows: [[css colour, label, value text]]
+    var d = h("div"); d.appendChild(h("div", { cls: "t", text: title }));
+    rows.forEach(function (r) { d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + r[0] }), r[1], h("b", { text: r[2] }))); });
+    return d;
+  }
+
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, raw = span / (want || 5), mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), step = mag, out = [], v;
+    [1, 2, 2.5, 5, 10].some(function (m) { step = m * mag; return span / step <= (want || 5) + 1; });
+    for (v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* line(box, o): o.series = [{name, color, v:[numbers]}], o.x = labels (one per point), o.fmt(v) for axis and tooltip,
+     o.xTick(label, i) -> text or null, o.tipTitle(label, i), o.aria, o.log (values are multiples, drawn on a ratio scale),
+     o.zero (draw a baseline at this value), o.pad (include this value in the range). Redraws when the box changes width. */
+  function line(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var T, f = o.log ? Math.log : function (v) { return v; };
+      if (o.log) { T = [0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter(function (t) { return t >= lo * 0.999 && t <= hi * 1.001; }); if (T.length < 2) T = [lo, hi]; lo = Math.min(lo, T[0]); hi = Math.max(hi, T[T.length - 1]) * 1.04; }
+      else { T = ticks(lo, hi, small ? 4 : 6); var st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; }
+      var X = function (i) { return mL + pw * i / (n - 1); }, Y = function (v) { return mT + ph * (f(hi) - f(v)) / (f(hi) - f(lo)); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = o.fmt(v, true); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < 44) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": i === 0 ? "start" : "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      var ends = o.series.map(function (q) { return { q: q, y: Y(q.v[n - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+      for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 17) ends[k].y = ends[k - 1].y + 17;
+      o.series.forEach(function (q) {
+        var d = q.v.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); }).join("");
+        svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + q.color }));
+        svg.appendChild(s("circle", { cx: X(n - 1), cy: Y(q.v[n - 1]), r: 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (!small) ends.forEach(function (e) { var t = s("text", { x: mL + pw + 12, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[n - 1]); svg.appendChild(t); });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), i = Math.round((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (n - 1)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        showTip(tipRows(o.tipTitle(o.x[i], i), o.series.map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; })), e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._mmObs) { var lastW = box.clientWidth; box._mmObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._mmDraw(); } }); box._mmObs.observe(box); }
+    box._mmDraw = draw;
+  }
+
+  function key(el, items) { el.textContent = ""; items.forEach(function (q) { el.appendChild(h("li", null, h("i", { cls: q[2] ? "ln" : "", style: "background:" + q[0] }), q[1])); }); }
+  function load(url, fns, after) {
+    fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
+      $("load").hidden = true; $("live").hidden = false;   // charts need their real width, known only once the page is shown
+      fns.forEach(function (fn) { fn(D); }); if (after) after(D);
+    }).catch(function (e) { var L = $("load"); L.textContent = "The numbers could not be loaded just now. Please reload the page in a minute."; if (window.console) console.error(e); });
+  }
+  return { $: $, h: h, s: s, day: day, dayShort: dayShort, month: month, num: num, signed: signed, pct: pct, showTip: showTip, hideTip: hideTip, tipOn: tipOn, tipBox: tipBox, tipRows: tipRows, ticks: ticks, line: line, key: key, load: load };
+})();
+
+/* hours-of-work page: reads ../data/hours-of-work.json and draws everything. Uses MM from tools-shared/kit.js.
+   Work time = a dollar price divided by an hourly wage. Nothing is smoothed or filled in: a period the source did
+   not publish is a gap. Two colors only: less work time than at the start of the record, and more. */
+(function () {
+  "use strict";
+  var $ = MM.$, h = MM.h, s = MM.s;
+  var LESS = "var(--hw-less)", MORE = "var(--hw-more)", SAME = "var(--ink-3)";
+  /* the items, in the order of the picker */
+  var ITEMS = [
+    { k: "gas", word: "gasoline", name: "A gallon of gasoline", short: "Gasoline", sub: "Unleaded regular, average of U.S. cities", src: "bls" },
+    { k: "eggs", word: "eggs", name: "A dozen eggs", short: "Eggs", sub: "Grade A, large, average of U.S. cities", src: "bls" },
+    { k: "milk", word: "milk", name: "A gallon of milk", short: "Milk", sub: "Fresh, whole, average of U.S. cities", src: "bls" },
+    { k: "beef", word: "ground beef", name: "A pound of ground beef", short: "Ground beef", sub: "100% ground beef, average of U.S. cities", src: "bls" },
+    { k: "bread", word: "bread", name: "A pound of white bread", short: "Bread", sub: "White pan bread, average of U.S. cities", src: "bls" },
+    { k: "elec", word: "electricity", name: "A kilowatt-hour of electricity", short: "Electricity", sub: "Home electricity, average of U.S. cities", src: "bls" },
+    { k: "rent", word: "rent", name: "A month of rent", short: "Rent", sub: "Median asking rent of homes that are vacant and for rent", src: "hvs" },
+    { k: "home", word: "a new house", name: "A new house", short: "New house", sub: "Median sales price of new houses sold, land included", src: "nrs" },
+    { k: "tuition", word: "college tuition", name: "A year of tuition at a public four-year college", short: "College tuition", sub: "Average tuition and required fees, before any financial aid", src: "nces" },
+    { k: "college", word: "college with room and board", name: "A year at a public four-year college, with room and board", short: "College with room and board", sub: "Average tuition, fees, room and board, before any financial aid", src: "nces" }];
+  var SRC = {
+    bls: ["Bureau of Labor Statistics, Average Price Data", "https://www.bls.gov/cpi/factsheets/average-prices.htm"],
+    hvs: ["Census Bureau, Housing Vacancy Survey, table 11A", "https://www.census.gov/housing/hvs/data/histtabs.html"],
+    nrs: ["Census Bureau and HUD, New Residential Sales, table Q6", "https://www.census.gov/construction/nrs/data/series.html"],
+    nces: ["National Center for Education Statistics, Digest of Education Statistics, table 330.10", null] };
+  var YARD = { avg: { name: "the average hourly wage", Name: "The average hourly wage", short: "Average hourly wage" }, min: { name: "the federal minimum wage", Name: "The federal minimum wage", short: "Federal minimum wage" } };
+  var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var D, W = {}, MN = {}, months = [], yard = "avg", sel = "gas", R = {}, T0 = 1980, T1 = 2027;
+
+  /* ---- periods ---- */
+  function ym(y, m) { return y + "-" + (m < 10 ? "0" : "") + m; }
+  function nextLab(lab, f) {
+    if (f === "A") return lab + 1;
+    var y = +lab.slice(0, 4);
+    if (f === "Q") { var q = +lab.slice(6); return q < 4 ? y + "-Q" + (q + 1) : (y + 1) + "-Q1"; }
+    var m = +lab.slice(5); return m < 12 ? ym(y, m + 1) : ym(y + 1, 1);
+  }
+  /* the months a period covers: a month, the three months of a quarter, or July to June of a school year */
+  function monthsOf(lab, f) {
+    var y, out = [], i;
+    if (f === "M") return [lab];
+    if (f === "Q") { y = +lab.slice(0, 4); var q = +lab.slice(6); for (i = 1; i <= 3; i++) out.push(ym(y, (q - 1) * 3 + i)); return out; }
+    for (i = 7; i <= 12; i++) out.push(ym(lab, i));
+    for (i = 1; i <= 6; i++) out.push(ym(lab + 1, i));
+    return out;
+  }
+  function tOf(lab, f) { return f === "A" ? lab + 1 : f === "Q" ? +lab.slice(0, 4) + (+lab.slice(6) - 0.5) / 4 : +lab.slice(0, 4) + (+lab.slice(5) - 0.5) / 12; }
+  function school(y) { var e = (y + 1) % 100; return y + "-" + (e < 10 ? "0" : "") + e; }
+  function perName(lab, f) { return f === "A" ? "School year " + school(lab) : f === "Q" ? "Q" + lab.slice(6) + " " + lab.slice(0, 4) : MON[+lab.slice(5) - 1] + " " + lab.slice(0, 4); }
+  function perIn(lab, f) { return f === "A" ? "the " + school(lab) + " school year" : perName(lab, f); }
+  /* a run of periods in words: "1980", "Dec 2025 to Nov 2026", "Q4 2025 to Q3 2026", "the 2023-24 school year" */
+  function span(a, b, f) {
+    if (f === "A") return "the " + school(a) + " school year";
+    if (f === "Q") return a.slice(6) === "1" && b.slice(6) === "4" && a.slice(0, 4) === b.slice(0, 4) ? a.slice(0, 4) : perName(a, f) + " to " + perName(b, f);
+    return a.slice(5) === "01" && b.slice(5) === "12" && a.slice(0, 4) === b.slice(0, 4) ? a.slice(0, 4) : perName(a, f) + " to " + perName(b, f);
+  }
+  /* the wage for a period: the month's wage, or the plain average of the months the period covers (null if one is missing) */
+  function wageOf(lab, f, which) {
+    var src = which === "min" ? MN : W, ms = monthsOf(lab, f), sum = 0, i;
+    for (i = 0; i < ms.length; i++) { if (src[ms[i]] == null) return null; sum += src[ms[i]]; }
+    return sum / ms.length;
+  }
+
+  /* ---- words and numbers ---- */
+  function money(v) { return "$" + MM.num(v, v < 1 ? 3 : v < 100 ? 2 : 0); }
+  /* hours -> "29 seconds" / "10.3 minutes" / "45.2 hours" / "11,968 hours" */
+  function work(hr, tight) {
+    if (hr == null) return "no figure";
+    var sec = hr * 3600, min = hr * 60;
+    if (min < 0.9995) return MM.num(sec, 0) + (tight ? " sec" : " seconds");
+    if (hr < 0.99995) return MM.num(min, 1) + (tight ? " min" : " minutes");
+    return MM.num(hr, hr < 99.95 ? 1 : 0) + (tight ? " hr" : " hours");
+  }
+  /* long stretches also in 40-hour weeks or years (2,080 hours = 52 weeks of 40 hours) */
+  function also(hr) { return hr >= 2080 ? MM.num(hr / 2080, 1) + " years of 40-hour weeks" : hr >= 40 ? MM.num(hr / 40, 1) + " weeks of 40 hours" : ""; }
+  function chg(r) {   // r = now / then
+    var p = (r - 1) * 100;
+    if (Math.abs(p) < 0.5) return "about the same";
+    return r >= 2 ? MM.num(r, 1) + " times the work time" : MM.num(Math.abs(p), 0) + "% " + (p < 0 ? "less" : "more") + " work time";
+  }
+  function chgShort(r) { var p = (r - 1) * 100; return Math.abs(p) < 0.5 ? "0%" : r >= 2 ? "×" + MM.num(r, 1) : (p < 0 ? "−" : "+") + MM.num(Math.abs(p), 0) + "%"; }
+  function col(r) { return Math.abs(r - 1) < 0.005 ? SAME : r < 1 ? LESS : MORE; }
+  /* decimals a tick label needs so that it shows the tick's true value (a 0.25 step needs two) */
+  function stepDec(T) { var st = T.length > 1 ? Math.abs(T[1] - T[0]) : 1, d = 0; while (d < 4 && Math.abs(st * Math.pow(10, d) - Math.round(st * Math.pow(10, d))) > 1e-6) d++; return d; }
+  var MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  /* the wage behind a then/now figure, in words. With the minimum wage, a window that spans a change is an average: say so and give the rates. */
+  function wageWords(win, f, inner) {
+    if (yard !== "min") return "a wage of " + money(win.wage) + " an hour";
+    var seq = [], lab = win.a, guard = 0;
+    for (;;) { monthsOf(lab, f).forEach(function (m) { var r = MN[m]; if (r != null && (!seq.length || seq[seq.length - 1][0] !== r)) seq.push([r, m]); }); if (lab === win.b || ++guard > 40) break; lab = nextLab(lab, f); }
+    if (seq.length < 2) return "a minimum wage of " + money(win.wage) + " an hour";
+    var parts = seq.map(function (q, i) { return i ? "then " + money(q[0]) + " from " + MONTH[+q[1].slice(5) - 1] + " " + q[1].slice(0, 4) : money(q[0]); }).join(", ");
+    return "an average minimum wage of " + money(win.wage) + " an hour" + (inner ? ": " + parts : " (" + parts + ")");
+  }
+  function lower(str) { return str.charAt(0).toLowerCase() + str.slice(1); }
+  function list(a) { return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]; }
+
+  /* ---- everything computed for one yardstick ---- */
+  function window_(pts, from, n, need) {   // n periods starting at index `from` of the label run
+    var ps = pts.slice(from, from + n).filter(function (p) { return p.p != null && p.w != null; });
+    if (ps.length < need) return null;
+    var sp = 0, sw = 0; ps.forEach(function (p) { sp += p.p; sw += p.w; });
+    return { a: pts[from].lab, b: pts[Math.min(pts.length, from + n) - 1].lab, n: ps.length, price: sp / ps.length, wage: sw / ps.length, hr: sp / sw };
+  }
+  function compute(which) {
+    var out = {};
+    ITEMS.forEach(function (it) {
+      var raw = D.items[it.k]; if (!raw || !raw.v || !raw.v.length) return;
+      var f = raw.f, lab = raw.start, pts = [], n = f === "M" ? 12 : f === "Q" ? 4 : 1, need = f === "M" ? 9 : f === "Q" ? 3 : 1;
+      raw.v.forEach(function (p) { var w = wageOf(lab, f, which); pts.push({ lab: lab, t: tOf(lab, f), p: p, w: w, h: p != null && w != null ? p / w : null }); lab = nextLab(lab, f); });
+      while (pts.length && pts[pts.length - 1].h == null) pts.pop();
+      if (pts.length < n * 2) return;
+      var then = window_(pts, 0, n, need), now = window_(pts, pts.length - n, n, need); if (!then || !now) return;
+      var good = pts.filter(function (p) { return p.h != null; }), lo = good[0], hi = good[0];
+      good.forEach(function (p) { if (p.h < lo.h) lo = p; if (p.h > hi.h) hi = p; });
+      out[it.k] = { it: it, f: f, pts: pts, good: good, then: then, now: now, r: now.hr / then.hr, lo: lo, hi: hi, last: good[good.length - 1] };
+    });
+    return out;
+  }
+  /* tuition is inside "tuition with room and board": when both rows are shown, college is in the tally twice. Say so. */
+  function twice(res) { return res.tuition && res.college ? "College is in that count twice: tuition alone, and tuition with room and board (" + chgShort(res.tuition.r) + " and " + chgShort(res.college.r) + ")." : ""; }
+  function have(res) { return ITEMS.filter(function (it) { return res[it.k]; }).map(function (it) { return res[it.k]; }); }
+  function tally(res) { var a = have(res); return { all: a, less: a.filter(function (x) { return x.r < 0.995; }), more: a.filter(function (x) { return x.r > 1.005; }) }; }
+
+  function prep(d) {
+    D = d; var lab = d.wage.start;
+    d.wage.v.forEach(function (v) { if (v != null) W[lab] = v; months.push(lab); lab = nextLab(lab, "M"); });
+    months.forEach(function (m) { var day = m + "-01", cur = null; d.min.forEach(function (r) { if (r[0] <= day) cur = r[1]; }); if (cur != null) MN[m] = cur; });
+    T0 = +months[0].slice(0, 4); T1 = tOf(months[months.length - 1], "M") + 1 / 24;
+    R = { avg: compute("avg"), min: compute("min") };
+    if (!R.avg[sel]) sel = (have(R.avg)[0] || { it: { k: sel } }).it.k;
+  }
+
+  function stamp() {
+    var st = $("stamp"), it = D.items, lastM = months[months.length - 1]; st.textContent = "";
+    function end(k) { var r = R.avg[k]; return r ? perIn(r.last.lab, r.f) : null; }
+    var store = ITEMS.filter(function (i) { return i.src === "bls" && R.avg[i.k]; }).map(function (i) { return R.avg[i.k]; }), behind = store.filter(function (x) { return x.last.lab < lastM; });
+    var newest = store.reduce(function (m, x) { return x.last.lab > m ? x.last.lab : m; }, "");
+    var pills = behind.length || !store.length ? [["Wages through ", perName(lastM, "M")]].concat(store.length ? [["Store prices through ", perName(newest, "M") + (behind.filter(function (x) { return x.last.lab < newest; }).length ? " (" + list(behind.filter(function (x) { return x.last.lab < newest; }).map(function (x) { return x.it.word + " through " + perName(x.last.lab, "M"); })) + ")" : "")]] : []) : [["Wages and store prices through ", perName(lastM, "M")]];
+    var thru = pills.map(function (p) { return lower(p[0]) + p[1]; }).concat([end("rent") ? "rent through " + end("rent") : null, end("home") ? "new houses through " + end("home") : null, end("tuition") ? "college through " + end("tuition") : null].filter(Boolean));
+    $("rows-thru").textContent = "Data: " + list(thru) + "."; $("wage-thru").textContent = "Data through " + perName(lastM, "M") + ".";
+    pills.concat([["Rent through ", end("rent")], ["New houses through ", end("home")], ["College through ", end("tuition")]]).forEach(function (p) { if (p[1]) st.appendChild(h("li", null, p[0], h("b", { text: p[1] }))); });
+    var keys = Object.keys(D.stale || {}), NAMES = { bls: "the Bureau of Labor Statistics wage and price series", rent: "the Census Bureau rent table", home: "the Census Bureau new house prices", nces: "the college price table" };
+    if (keys.length) { var box = $("stale"); box.hidden = false; box.textContent = "On the last refresh we could not read " + list(keys.map(function (k) { return (NAMES[k] || k) + " (since " + MM.day(D.stale[k].since) + ")"; })) + ". Those numbers are the last ones published and may be behind. The other figures are current."; }
+  }
+
+  /* ---- the three headline tiles ---- */
+  function glance() {
+    var res = R[yard], t = tally(res), a = t.all.slice().sort(function (x, y) { return x.r - y.r; });
+    if (!a.length) return;
+    $("g-n").textContent = t.less.length + " of " + a.length;
+    $("g-n-say").textContent = "things on this page take less work time now than at the start of their record, measured against " + YARD[yard].name + ". " + (t.more.length ? t.more.length + " take" + (t.more.length === 1 ? "s" : "") + " more." : "None takes more.") + (twice(res) ? " " + twice(res) : "");
+    var o = tally(R[yard === "avg" ? "min" : "avg"]);
+    $("g-n-delta").textContent = "Measured against " + YARD[yard === "avg" ? "min" : "avg"].name + " instead: " + o.less.length + (o.less.length === 1 ? " takes" : " take") + " less, " + o.more.length + (o.more.length === 1 ? " takes" : " take") + " more.";
+    function tile(id, x, lab) {
+      $(id + "-lab").textContent = lab; $(id).textContent = chgShort(x.r); $(id).style.color = col(x.r);
+      $(id + "-say").textContent = x.it.name + ": " + work(x.then.hr) + " of work in " + span(x.then.a, x.then.b, x.f) + ", " + work(x.now.hr) + " in " + span(x.now.a, x.now.b, x.f) + ".";
+    }
+    tile("g-lo", a[0], (a[0].r < 1 ? "Largest fall in work time" : "Smallest rise in work time") + ", over each item’s own record");
+    tile("g-hi", a[a.length - 1], (a[a.length - 1].r > 1 ? "Largest rise in work time" : "Smallest fall in work time") + ", over each item’s own record");
+  }
+
+  /* ---- the list: then against now ---- */
+  function spark(x) {
+    var w = 132, ht = 34, lo = x.lo.h, hi = x.hi.h, X = function (t) { return 2 + (w - 4) * (t - T0) / (T1 - T0); }, Y = function (v) { return 4 + (ht - 8) * (hi - v) / ((hi - lo) || 1); };
+    var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, "class": "hw-spark", "aria-hidden": "true", preserveAspectRatio: "none" }), d = "", pen = false;
+    x.pts.forEach(function (p) { if (p.h == null) { pen = false; return; } d += (pen ? "L" : "M") + X(p.t).toFixed(1) + " " + Y(p.h).toFixed(1); pen = true; });
+    svg.appendChild(s("path", { d: d, style: "stroke:" + col(x.r) }));
+    return svg;
+  }
+  function rows() {
+    var res = R[yard], a = have(res).sort(function (x, y) { return x.r - y.r; }), box = $("rows"), max = 1; box.textContent = "";
+    a.forEach(function (x) { if (x.r > max) max = x.r; });
+    $("rows-h").textContent = "Work time then and now, at " + YARD[yard].name;
+    a.forEach(function (x) {
+      var c = col(x.r), al = also(x.now.hr);
+      var row = h("div", { cls: "hw-row", tabindex: 0, role: "button", "aria-label": x.it.name + ": " + work(x.then.hr) + " of work in " + span(x.then.a, x.then.b, x.f) + ", " + work(x.now.hr) + " in " + span(x.now.a, x.now.b, x.f) + ", " + chg(x.r) + ". Show the path in between." },
+        h("span", { cls: "hw-nm" }, h("b", { text: x.it.name }), h("em", { text: x.it.sub })),
+        h("span", { cls: "hw-sp" }, spark(x)),
+        h("span", { cls: "hw-bars" },
+          h("span", { cls: "hw-bar then" }, h("i", { style: "--hw-w:" + (1 / max).toFixed(4) }), h("em", { text: work(x.then.hr, true) + " · " + span(x.then.a, x.then.b, x.f).replace(/^the /, "") })),
+          h("span", { cls: "hw-bar now" }, h("i", { style: "--hw-w:" + (x.r / max).toFixed(4) + ";background:" + c }), h("em", null, h("b", { text: work(x.now.hr, true) }), " · " + span(x.now.a, x.now.b, x.f).replace(/^the /, "")))),
+        h("span", { cls: "hw-chg", style: "color:" + c, text: chgShort(x.r) }),
+        h("span", { cls: "hw-sub", text: "Then: " + money(x.then.price) + " at " + wageWords(x.then, x.f) + ". Now: " + money(x.now.price) + " at " + wageWords(x.now, x.f).replace(/^a (minimum )?wage of /, "").replace(/ an hour$/, "") + "." + (al ? " Now equal to " + al + "." : "") }));
+      function go() { pick(x.it.k); var t = $("path"); if (t.scrollIntoView) t.scrollIntoView({ behavior: window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); }
+      row.addEventListener("click", go);
+      row.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
+      box.appendChild(row);
+    });
+    var t = tally(res), txt = "Measured against " + YARD[yard].name + ", ";
+    txt += t.less.length ? list(t.less.map(function (x) { return x.it.word; })) + " take" + (t.less.length === 1 ? "s" : "") + " less work time than at the start of " + (t.less.length === 1 ? "its" : "their") + " record" : "nothing here takes less work time than at the start of its record";
+    txt += t.more.length ? ". " + list(t.more.map(function (x) { return x.it.word; })).replace(/^./, function (ch) { return ch.toUpperCase(); }) + " take" + (t.more.length === 1 ? "s" : "") + " more." : ".";
+    if (twice(res)) txt += " " + twice(res);
+    var late = a.filter(function (x) { return x.f !== "A" && +String(x.then.a).slice(0, 4) > T0; }).sort(function (x, y) { return String(x.then.a) < String(y.then.a) ? -1 : 1; });
+    if (late.length) txt += " Not every record starts in " + T0 + ": " + list(late.map(function (x) { return x.it.word.replace(/^a /, "") + " starts in " + String(x.then.a).slice(0, 4); })) + ", so compare each item with its own start, not with the others.";
+    $("rows-read").textContent = txt;
+    /* the same figures as a table */
+    var tb = $("rows-tbl"); tb.textContent = "";
+    a.forEach(function (x) {
+      tb.appendChild(h("tr", null, h("td", { text: x.it.name }),
+        h("td", { text: span(x.then.a, x.then.b, x.f).replace(/^the /, "") }), h("td", { cls: "n", text: money(x.then.price) }), h("td", { cls: "n", text: money(x.then.wage) }), h("td", { cls: "n", text: work(x.then.hr, true) }),
+        h("td", { text: span(x.now.a, x.now.b, x.f).replace(/^the /, "") }), h("td", { cls: "n", text: money(x.now.price) }), h("td", { cls: "n", text: money(x.now.wage) }), h("td", { cls: "n", text: work(x.now.hr, true) }),
+        h("td", { cls: "n", text: chgShort(x.r) })));
+    });
+  }
+
+  /* ---- one item's path ---- */
+  function chips() {
+    var box = $("chips"); box.textContent = "";
+    have(R[yard]).forEach(function (x) { var b = h("button", { type: "button", "data-k": x.it.k, "aria-pressed": x.it.k === sel ? "true" : "false", text: x.it.short }); b.addEventListener("click", function () { pick(x.it.k); }); box.appendChild(b); });
+  }
+  function unit(x) {   // one unit for a whole chart, from its largest value
+    var m = x.hi.h;
+    return m * 60 < 1.5 ? { k: 3600, name: "seconds", dec: 0 } : m < 1.5 ? { k: 60, name: "minutes", dec: 1 } : { k: 1, name: "hours", dec: m < 100 ? 1 : 0 };
+  }
+  function path() {
+    var x = R[yard][sel]; if (!x) return;
+    var box = $("chart"), u = unit(x), c = col(x.r), src = SRC[x.it.src], url = x.it.src === "nces" ? D.digest.url : src[1];
+    $("path-h").textContent = x.it.name + ": work time at " + YARD[yard].name;
+    $("path-cap").textContent = x.it.sub + ". Each point is the price in one " + (x.f === "M" ? "month" : x.f === "Q" ? "quarter (three months)" : "school year") + " divided by " + YARD[yard].name + (x.f === "M" ? " in that month" : " averaged over the same months") + ", in " + u.name + " of work.";
+    MM.key($("path-key"), [[c, "Work time for " + lower(x.it.name) + ", in " + u.name + (x.r < 0.995 ? " (less than at the start)" : x.r > 1.005 ? " (more than at the start)" : ""), 1]]);
+    function draw() {
+      var w = Math.max(280, box.clientWidth), small = w < 560, ht = small ? 260 : 360, mL = 52, mR = small ? 14 : 28, mT = 30, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var top = x.hi.h * u.k, T = MM.ticks(0, top, small ? 4 : 6); if (T[T.length - 1] < top) T.push(+(T[T.length - 1] + (T[1] - T[0])).toFixed(6)); var hi = T[T.length - 1], td = stepDec(T);
+      var X = function (t) { return mL + pw * (t - T0) / (T1 - T0); }, Y = function (v) { return mT + ph * (1 - v * u.k / hi); };
+      box.textContent = "";
+      var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": x.it.name + ", work time at " + YARD[yard].name + ", " + perName(x.good[0].lab, x.f) + " to " + perName(x.last.lab, x.f) + ". " + work(x.then.hr) + " at the start, " + work(x.now.hr) + " now. The table below has figures for every fifth year." }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v / u.k), y2: Y(v / u.k), "class": v === 0 ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v / u.k) + 4, "text-anchor": "end", "data-v": v }); t.textContent = MM.num(v, td); svg.appendChild(t); });
+      var ut = s("text", { x: 4, y: 12, "class": "hw-unit" }); ut.textContent = u.name.charAt(0).toUpperCase() + u.name.slice(1) + " of work"; svg.appendChild(ut);
+      for (var y = T0; y <= T1; y += small ? 10 : 5) { var xx = X(y); svg.appendChild(s("line", { x1: xx, x2: xx, y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); var tx = s("text", { x: xx, y: ht - 6, "text-anchor": "middle" }); tx.textContent = y; svg.appendChild(tx); }
+      var d = "", pen = false; x.pts.forEach(function (p) { if (p.h == null) { pen = false; return; } d += (pen ? "L" : "M") + X(p.t).toFixed(1) + " " + Y(p.h).toFixed(1); pen = true; });
+      svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + c }));
+      svg.appendChild(s("circle", { cx: X(x.last.t), cy: Y(x.last.h), r: 4.5, "class": "dot", style: "fill:" + c }));
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }), mark = s("circle", { r: 4, "class": "dot", style: "fill:" + c, visibility: "hidden" }); svg.appendChild(cross); svg.appendChild(mark);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), t = T0 + (e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (T1 - T0), best = x.good[0], bd = 1e9;
+        x.good.forEach(function (p) { var dd = Math.abs(p.t - t); if (dd < bd) { bd = dd; best = p; } });
+        cross.setAttribute("x1", X(best.t)); cross.setAttribute("x2", X(best.t)); cross.setAttribute("visibility", "visible");
+        mark.setAttribute("cx", X(best.t)); mark.setAttribute("cy", Y(best.h)); mark.setAttribute("visibility", "visible");
+        MM.showTip(MM.tipBox(perName(best.lab, x.f), work(best.h) + " of work", "Price " + money(best.p), YARD[yard].short + " " + money(best.w) + " an hour"), e.clientX, r.top + mT * r.height / ht + 46);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); mark.setAttribute("visibility", "hidden"); MM.hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._hwObs) { var lw = box.clientWidth; box._hwObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lw) > 2) { lw = box.clientWidth; box._hwDraw(); } }); box._hwObs.observe(box); }
+    box._hwDraw = draw;
+    var gaps = x.pts.filter(function (p) { return p.p == null; }).map(function (p) { return perName(p.lab, x.f); });
+    $("path-read").textContent = work(x.then.hr).replace(/^./, function (ch) { return ch.toUpperCase(); }) + " of work in " + span(x.then.a, x.then.b, x.f) + " (" + money(x.then.price) + " at " + wageWords(x.then, x.f, true) + ") and " + work(x.now.hr) + " in " + span(x.now.a, x.now.b, x.f) + " (" + money(x.now.price) + " at " + wageWords(x.now, x.f, true) + "): " + chg(x.r) + ". The most in the record was " + work(x.hi.h) + " in " + perIn(x.hi.lab, x.f) + "; the least was " + work(x.lo.h) + " in " + perIn(x.lo.lab, x.f) + "." + (gaps.length ? " The source published no price for " + (gaps.length > 4 ? list(gaps.slice(0, 3).concat([(gaps.length - 3) + " other " + (x.f === "M" ? "months" : "periods")])) : list(gaps)) + "; the line has a gap there." : "");
+    $("path-note").textContent = NOTE[x.it.k] || "";
+    var sl = $("path-src"); sl.textContent = ""; sl.appendChild(document.createTextNode("Sources: price from "));
+    sl.appendChild(url ? h("a", { href: url, target: "_blank", rel: "noopener", text: src[0] + (x.it.src === "nces" ? ", " + D.digest.year + " edition" : "") }) : document.createTextNode(src[0]));
+    sl.appendChild(document.createTextNode(D.items[x.it.k].id ? " (series " + D.items[x.it.k].id + ")" : ""));
+    sl.appendChild(document.createTextNode("; " + (yard === "avg" ? "wage from the Bureau of Labor Statistics (series " + D.wage.id + ")" : "minimum wage from the Department of Labor") + ". Data through " + perIn(x.last.lab, x.f) + "."));
+    /* every fifth year as a table */
+    var tb = $("path-tbl"); tb.textContent = "";
+    x.good.forEach(function (p, i) {
+      var y = +String(p.lab).slice(0, 4), first = x.f === "A" || (x.f === "Q" ? p.lab.slice(6) === "1" : p.lab.slice(5) === "01");
+      if (!((first && y % 5 === 0) || i === 0 || i === x.good.length - 1)) return;
+      tb.appendChild(h("tr", null, h("td", { text: perName(p.lab, x.f) }), h("td", { cls: "n", text: money(p.p) }), h("td", { cls: "n", text: money(p.w) }), h("td", { cls: "n", text: work(p.h, true) })));
+    });
+    Array.prototype.forEach.call($("chips").children, function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-k") === sel ? "true" : "false"); });
+  }
+  var NOTE = {
+    gas: "The price is for regular unleaded at the pump, taxes included. How much gasoline a household needs has changed too: cars now go farther on a gallon than they did in 1980.",
+    eggs: "Egg prices jump when flocks are lost to bird flu, so single months can sit far from the long-run level.",
+    milk: "The Bureau of Labor Statistics has published this gallon price only since July 1995.",
+    beef: "The Bureau of Labor Statistics has published this price only since January 1984.",
+    bread: "The price is per pound. A store loaf is often a little more than a pound.",
+    elec: "This is the price of one unit of electricity, not a monthly bill. A bill also depends on how much a home uses.",
+    rent: "This is the rent asked for homes that are empty and on the market, half asking more and half less. It is not what sitting tenants pay, and the mix of homes on offer changes over time. The record starts in 1988. The Census Bureau changed how it counts in 1989, 1993 and 2002, so the years on either side of those dates are not exactly comparable. The survey was not taken in October 2025, so the last quarter of 2025 rests on two months.",
+    home: "This is the price of the middle new house actually sold in each quarter, not of one fixed house. New houses today are larger on average and built to different standards than in 1980, and the price includes the land. Most buyers borrow, so the monthly cost also depends on interest rates, which this page does not show.",
+    tuition: "These are average published prices for a full-time student paying the in-state or in-district rate, before grants and scholarships. Many students pay less than the published price. The table runs about two years behind.",
+    college: "These are average published prices for a full-time student living on campus and paying the in-state or in-district rate, before grants and scholarships. Many students pay less. Meal plans were counted differently before 1986-87, so earlier years are not fully comparable." };
+
+  function pick(k) { if (!R[yard][k]) return; sel = k; path(); }
+
+  /* ---- the yardstick itself ---- */
+  function wages() {
+    var av = months.map(function (m) { return W[m]; }), mn = months.map(function (m) { return MN[m]; }), L = months.length - 1;
+    if (av.some(function (v) { return v == null; }) || mn.some(function (v) { return v == null; })) { $("wage-read").textContent = "The wage series has a gap, so this chart is not drawn."; return; }
+    MM.line($("wage"), { x: months, series: [{ name: "Average hourly wage", color: "var(--hw-avg)", v: av }, { name: "Federal minimum wage", color: "var(--hw-min)", v: mn }], pad: 0, mR: 230,
+      fmt: function (v, axis) { return "$" + MM.num(v, axis ? (Math.abs(v - Math.round(v)) < 1e-6 ? 0 : Math.abs(v * 10 - Math.round(v * 10)) < 1e-6 ? 1 : 2) : 2); }, xTick: function (lab) { var y = +lab.slice(0, 4); return lab.slice(5) === "01" && y % 5 === 0 ? String(y) : null; }, tipTitle: function (lab) { return perName(lab, "M"); },
+      aria: "Average hourly wage and federal minimum wage, dollars an hour, monthly from " + perName(months[0], "M") + " to " + perName(months[L], "M") + "." });
+    MM.key($("wage-key"), [["var(--hw-avg)", "Average hourly wage, production and nonsupervisory workers: " + money(av[L]) + " an hour", 1], ["var(--hw-min)", "Federal minimum wage: " + money(mn[L]) + " an hour", 1]]);
+    var lastChange = D.min[D.min.length - 1], p = lastChange[0].split("-");
+    $("wage-read").textContent = "The average hourly wage was " + money(av[0]) + " in " + perName(months[0], "M") + " and " + money(av[L]) + " in " + perName(months[L], "M") + ", " + MM.num(av[L] / av[0], 1) + " times as many dollars. The federal minimum wage went from " + money(mn[0]) + " to " + money(mn[L]) + ", " + MM.num(mn[L] / mn[0], 1) + " times. It was " + MM.pct(100 * mn[0] / av[0], 0) + " of the average wage at the start and is " + MM.pct(100 * mn[L] / av[L], 0) + " of it now. It last changed on " + MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0] + ". These are dollars of the day, not adjusted for prices; the rest of this page is what does that, one item at a time.";
+  }
+
+  function toggle() {
+    Array.prototype.forEach.call(document.querySelectorAll(".hw-yard button"), function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-y") === yard ? "true" : "false");
+      if (b._hw) return; b._hw = true;
+      b.addEventListener("click", function () { var y = b.getAttribute("data-y"); if (y === yard) return; yard = y; toggle(); glance(); rows(); chips(); if (!R[yard][sel]) sel = have(R[yard])[0].it.k; path(); });
+    });
+  }
+
+  MM.load("../data/hours-of-work.json", [prep, stamp, toggle, glance, rows, chips, path, wages]);
+})();
+
+</script>
+</body>
+</html>
