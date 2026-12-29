@@ -376,6 +376,22 @@
       "updated": "2026-12-28"
     },
     {
+      "id": "daily-checkbook",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "daily-checkbook.html",
+      "title": "The Government’s Daily Checkbook",
+      "subtitle": "What came into and went out of the U.S. Treasury’s main account, day by day",
+      "summary": "The Daily Treasury Statement sorted into plain groups: where the money came from, where it went, the gap between the two, how it was covered, and the cash balance day by day, with interest on the debt beside Social Security, Medicare, Medicaid and the Defense Department.",
+      "facts": [
+        "$648.2 billion more went out than came in from October 1 to December 24, 2026",
+        "Interest on the debt: $247.9 billion over the same days, counting Treasury bills",
+        "Refreshes each business day"
+      ],
+      "updated": "2026-12-28"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

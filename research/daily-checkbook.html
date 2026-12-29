@@ -1,0 +1,1381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>The Government’s Daily Checkbook | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/daily-checkbook.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="The Government’s Daily Checkbook | Market Moods Research">
+<meta property="og:description" content="What came into the U.S. government’s main bank account and what went out, from the Treasury’s daily statement: taxes, tariffs, Social Security, Medicare, defense, interest on the debt, the gap between the two, the cash balance day by day and how much was borrowed. Not investment advice.">
+<meta name="description" content="What came into the U.S. government’s main bank account and what went out, from the Treasury’s daily statement: taxes, tariffs, Social Security, Medicare, defense, interest on the debt, the gap between the two, the cash balance day by day and how much was borrowed. Not investment advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+  @media (max-width: 360px) { header.site .tools { flex-wrap: wrap; row-gap: 6px; max-width: 100%; } }   /* 320 px phones: the nav was 20 px wider than the screen */
+
+  /* section rail */
+  nav.rail { position: sticky; top: 0; z-index: 20; margin-top: 22px; background: rgba(10, 6, 16, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  nav.rail ol { list-style: none; margin: 0 auto; padding: 0 12px; max-width: 76rem; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.rail ol::-webkit-scrollbar { display: none; }
+  nav.rail a { display: block; padding: 13px 10px 12px; font-size: 13px; color: var(--ink-2); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav.rail a:hover { color: var(--ink); }
+  nav.rail a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.rail a:focus-visible { outline-offset: -3px; }
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .col { max-width: 43rem; }
+  .hero { padding-top: clamp(36px, 8vh, 84px); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .title { margin: 18px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(38px, 6.6vw, 66px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  .deck { margin: 20px 0 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; color: var(--ink-2); text-wrap: balance; max-width: 40ch; }
+  .by { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-3); }
+  .by b { font-weight: 600; color: var(--ink); }
+  .lede { margin-top: 30px; font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.7; color: var(--read); }
+  .lede p { margin: 0 0 1.05em; text-wrap: pretty; }
+  .thesis { margin: 1.3em 0; padding: .1em 0 .1em 22px; border-left: 2px solid var(--flat); font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 1.34em; line-height: 1.28; letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .jump .btn { height: 42px; padding: 0 18px; font-size: 14px; }
+
+  .card { border: 1px solid var(--line); border-radius: 18px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .note { padding: 18px 20px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+  .note h3, .note h2 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .note p { margin: 0 0 .7em; } .note p:last-child { margin-bottom: 0; }
+  .heroGrid { display: grid; grid-template-columns: minmax(0, 43rem) minmax(0, 1fr); gap: 40px; align-items: end; }
+  @media (max-width: 1000px) { .heroGrid { grid-template-columns: 1fr; gap: 26px; } }
+
+  /* provenance key */
+  .k { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 7px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 11px/1.5 var(--sans); letter-spacing: .04em; color: var(--ink); white-space: nowrap; vertical-align: 1px; }
+  .k::before { content: ""; width: 9px; height: 9px; flex: none; }
+  .k-doc::before { background: var(--ink); }
+  .k-edit::before { border: 1.5px solid var(--ink); transform: rotate(45deg) scale(.85); }
+  .k-hyp::before { border: 1.5px solid var(--ink); border-radius: 50%; }
+  .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
+  .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+  .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st-verified { background: var(--ink); color: var(--bg); }
+  .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
+  .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
+  .st-not_found { border: 1px dotted var(--ink-3); color: var(--ink-2); }
+
+  section.sec { padding-top: clamp(56px, 10vh, 96px); }
+  .sec > .wrap > h2, .h2 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .no { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 600 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .no::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .intro { margin: 16px 0 0; max-width: 43rem; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  h3 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; letter-spacing: -.01em; }
+  .glyph { width: 12px; height: 12px; flex: none; display: inline-block; vertical-align: -1px; }
+  .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+
+  /* atlas */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 24px; }
+  .field { position: relative; flex: 1 1 260px; max-width: 420px; }
+  input[type="search"], input[type="number"], input[type="text"], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+  select { padding-right: 28px; }
+  input::placeholder { color: var(--ink-3); }
+  .count { font-size: 13px; color: var(--ink-2); min-height: 1.5em; }
+  .nojs .needs-js { display: none !important; }
+  .atlasGrid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 22px; margin-top: 18px; align-items: start; }
+  .graph { padding: 10px; }
+  .graph svg { display: block; width: 100%; height: auto; }
+  .graph text { font-family: var(--sans); fill: var(--ink); }
+  .graph .dl { paint-order: stroke; stroke: #0d0813; stroke-width: 7px; stroke-linejoin: round; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; fill: var(--ink-3); }
+  .graph .node > rect { fill: var(--panel); stroke: var(--line-2); stroke-width: 1; }
+  .graph .node text { font-size: 13.5px; }
+  .graph .node .tid { font-size: 9.5px; fill: var(--ink-3); letter-spacing: .08em; }
+  .graph a.node { cursor: pointer; text-decoration: none; }
+  .graph a.node:hover > rect { stroke: var(--ink); }
+  .graph a.node:focus-visible { outline: none; }
+  .graph a.node:focus-visible > rect { stroke: var(--ink); stroke-width: 2.5; }
+  .graph a.node[aria-current="true"] > rect { stroke: var(--ink); stroke-width: 2; fill: #21162b; }
+  .graph .edge { fill: none; stroke: var(--ink-3); stroke-width: 1.3; }
+  .graph .edge.association { stroke-dasharray: 5 5; }
+  .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
+  .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
+  .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph a.node.miss { opacity: .22; }
+  .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
+  .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 6px 6px; padding: 12px 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); list-style: none; }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend svg { width: 44px; height: 12px; flex: none; }
+  .legend svg.glyph { width: 12px; }
+  .panel { padding: 20px 20px 18px; position: sticky; top: 62px; max-height: calc(100vh - 78px); overflow: auto; }
+  .panel .empty { color: var(--ink-2); font-size: 14.5px; }
+  .panel h3 { margin: 6px 0 0; font-size: 24px; line-height: 1.12; }
+  .thBody h4, .panel h4 { margin: 18px 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .thBody p { margin: 8px 0 0; color: var(--read); }
+  .sub { margin: 0; padding: 0; list-style: none; }
+  .sub > li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .sub > li:first-child { border-top: 0; padding-top: 2px; }
+  .sub b { display: block; font-weight: 600; font-size: 14px; }
+  .sub ul { margin: 3px 0 0; padding-left: 1.1em; color: var(--ink-2); font-size: 14px; }
+  .rel { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+  .rel li { padding: 5px 0; }
+  .rel .ty { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .ev { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .ev li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 74ch; }
+  .ev li:first-child { border-top: 0; }
+  .ev .src { display: block; margin-bottom: 3px; color: var(--ink); }
+  .ev .q { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+  .domains { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; align-items: start; }
+  .domain { padding: 16px 16px 8px; border-top: 3px solid var(--d); }
+  .domain h3 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 9px; }
+  .domain h3 small { font: 600 11px/1 var(--sans); letter-spacing: .14em; color: var(--ink-3); }
+  .domain > p { margin: 6px 0 10px; font-size: 13.5px; color: var(--ink-2); }
+  details.th { border-top: 1px solid var(--line); }
+  details.th > summary, details.x > summary { list-style: none; cursor: pointer; padding: 11px 26px 11px 0; position: relative; font-weight: 600; font-size: 15px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.th > summary::after, details.x > summary::after { content: "+"; position: absolute; right: 4px; top: 50%; translate: 0 -50%; font-weight: 400; font-size: 20px; color: var(--ink-3); }
+  details[open].th > summary::after, details[open].x > summary::after { content: "–"; }
+  details.th > summary small { font-weight: 500; font-size: 11px; letter-spacing: .08em; color: var(--ink-3); margin-right: 8px; }
+  details.th .thBody { padding: 0 0 14px; }
+  details.th.sel > summary { text-decoration: underline; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
+
+  /* propositions */
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+  .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
+  .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
+  .cross div { padding: 16px 18px; }
+  .cross h4 { margin: 0 0 6px; font: 500 18px/1.2 var(--serif); }
+  .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
+
+  /* figures */
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
+  figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
+  figure.fig.wide { grid-column: 1 / -1; }
+  .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
+  .fig figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .fig svg.dg { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .fig svg text { font-family: var(--sans); fill: var(--ink); }
+  .fig.forces svg.dg { max-width: 760px; margin-inline: auto; }
+  .seg { display: inline-flex; margin-top: 12px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px; gap: 2px; flex-wrap: wrap; }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+  .vnote { margin: 10px 0 0; font-size: 13.5px; color: var(--read); }
+  .steps { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+  .steps li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .steps li + li { margin-top: 22px; position: relative; }
+  .steps li + li::before { content: "↓"; position: absolute; top: -22px; left: 14px; color: var(--ink-3); line-height: 22px; }
+  .steps li em { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .steps + .back { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+  details.x { margin-top: 10px; border-top: 1px solid var(--line); }
+  details.x > summary { font-size: 13.5px; font-weight: 500; color: var(--ink-2); padding-block: 9px; }
+  details.x .xb { padding: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  details.x .xb ul { margin: 6px 0; padding-left: 1.2em; }
+  .only-narrow { display: none; }
+  @media (max-width: 640px) { .only-narrow { display: block; } .only-wide { display: none !important; } }
+
+  /* timeline */
+  .axis { display: flex; margin-top: 22px; gap: 3px; }
+  .axis button { appearance: none; min-width: 0; border: 1px solid var(--line-2); background: var(--panel); color: var(--ink); font: inherit; padding: 8px 8px 9px; text-align: left; cursor: pointer; border-radius: 8px; overflow: hidden; }
+  .axis button b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .axis button span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .axis button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
+  @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
+  .eras { margin-top: 20px; display: grid; gap: 14px; }
+  .era { padding: 18px 20px 8px; }
+  .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
+  .entry { border-top: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 4px 14px; }
+  .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
+  .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
+  .entry .ev { grid-column: 2; }
+  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
+  .cases details.x { margin-top: 0; }
+  .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
+  .h3b { margin: 44px 0 0; font-size: 24px; }
+
+  /* lab */
+  .labs { display: grid; gap: 18px; margin-top: 28px; }
+  .lab { padding: 20px; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 8px 30px; }
+  .lab > * { min-width: 0; }
+  .lab > header { grid-column: 1 / -1; }
+  .lab h3 { margin: 6px 0 0; font-size: 24px; }
+  .eq { margin: 10px 0 0; padding: 10px 14px; border-left: 2px solid var(--line-2); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--read); overflow-x: auto; white-space: nowrap; }
+  .ctl { display: grid; gap: 14px; align-content: start; margin-top: 10px; }
+  .ctl label { display: grid; gap: 5px; font-size: 13.5px; color: var(--ink-2); }
+  .ctl label > span b { color: var(--ink); font-weight: 600; }
+  .ctl .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.2em; gap: 10px; align-items: center; }
+  .ctl .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  input[type="range"] { width: 100%; accent-color: var(--ink); height: 28px; margin: 0; }
+  input[aria-invalid="true"] { border-color: var(--down); }
+  .err { min-height: 1.4em; font-size: 13px; color: var(--ink); }
+  .err:not(:empty)::before { content: "⚠ "; color: var(--down); }
+  .out { min-width: 0; margin-top: 10px; }
+  .out svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
+  .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
+  .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
+  .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 8px 10px 8px 0; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; font: 600 11px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 10px; }
+  td.n { white-space: nowrap; }
+  .res th[scope="row"] { font-weight: 500; }
+  .res { margin-top: 10px; }
+  .res caption { text-align: left; font-size: 12.5px; color: var(--ink-3); padding-bottom: 4px; }
+  .res i.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: 4px; }
+  .lab .x { grid-column: 1 / -1; }
+  .lab .acts { display: flex; gap: 8px; }
+  @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+
+  /* tensions */
+  .tens { display: grid; gap: 12px; margin-top: 28px; }
+  .ten { padding: 16px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8px 30px; }
+  .ten h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .ten h3 em { display: block; font: 600 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); font-style: normal; margin: 4px 0; }
+  .ten p { margin: 0; color: var(--read); }
+  .ten .x { grid-column: 1 / -1; }
+  @media (max-width: 700px) { .ten { grid-template-columns: 1fr; } }
+
+  /* essay */
+  .essayGrid { display: grid; grid-template-columns: 16rem minmax(0, 43rem); gap: 48px; margin-top: 30px; align-items: start; }
+  .toc { position: sticky; top: 66px; max-height: calc(100vh - 84px); overflow: auto; padding: 16px 16px 12px; font-size: 13.5px; }
+  .toc h3 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
+  .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
+  .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+  article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
+  article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
+  .es { padding-top: 44px; }
+  .es:first-of-type { padding-top: 18px; }
+  .es h3 { margin: 0 0 .5em; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.12; color: var(--ink); }
+  .es h3 .n { display: block; font: 600 12px/1 var(--sans); letter-spacing: .24em; color: var(--ink-3); margin-bottom: 10px; }
+  .es p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .take { margin: 0 0 1.2em; padding: 12px 16px; border-left: 2px solid var(--flat); font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink); background: rgba(244, 236, 247, .04); border-radius: 0 10px 10px 0; }
+  .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .es .meta, .es details.x { font-family: var(--sans); }
+  .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  .mx th[scope="row"], .mx thead th { white-space: normal; }
+  .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
+  .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
+
+  /* hypotheses */
+  .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; counter-reset: l; }
+  .layers div { padding: 14px 16px; counter-increment: l; }
+  .layers h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--sans); }
+  .layers h4::before { content: counter(l) "  "; color: var(--ink-3); }
+  .layers p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .hyps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .hyp { padding: 16px 18px; }
+  .hyp h4 { margin: 0 0 8px; display: flex; gap: 10px; align-items: center; font: 500 22px/1 var(--serif); }
+  .hyp p { margin: 0 0 8px; color: var(--read); }
+  .hyp p.ag { font-size: 13.5px; color: var(--ink-2); } .hyp p.ag b { color: var(--ink); font-weight: 600; }
+  .safe { margin: 12px 0 0; padding-left: 1.2em; color: var(--read); max-width: 60ch; } .safe li { padding: 3px 0; }
+
+  /* library */
+  .libGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 26px; }
+  .tw { margin-top: 14px; overflow-x: auto; padding: 4px 16px 10px; }
+  .tw table { min-width: 720px; }
+  .tw td { font-size: 13.5px; color: var(--ink-2); } .tw td:first-child { color: var(--ink); white-space: nowrap; }
+  .tw td .q { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 22px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); flex: 1 1 160px; max-width: 260px; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] nav.rail { background: rgba(247, 243, 238, .9); }
+  :root[data-theme="light"] .graph .dl { stroke: #fbf8f4; }
+  :root[data-theme="light"] .graph a.node[aria-current="true"] > rect { fill: #efe7f3; }
+  :root[data-theme="light"] .axis button[aria-pressed="true"] span { color: rgba(247, 243, 238, .8); }
+  :root[data-theme="light"] .take { background: rgba(27, 19, 32, .045); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  /* drawings carry dark-mode colours as attributes; light mode re-inks them here */
+  :root[data-theme="light"] svg [stroke="#f4ecf7"] { stroke: var(--ink); }
+  :root[data-theme="light"] svg [fill="#f4ecf7"] { fill: var(--ink); }
+  :root[data-theme="light"] svg [stroke^="rgba(244"] { stroke: rgba(27, 19, 32, .34); }
+  :root[data-theme="light"] svg [fill^="rgba(244"] { fill: rgba(27, 19, 32, .76); }
+  :root[data-theme="light"] svg [fill="#130c19"] { fill: #ffffff; }
+  :root[data-theme="light"] svg [fill="#21162b"] { fill: #efe7f3; }
+  :root[data-theme="light"] svg [fill="#0a0610"] { fill: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#0a0610"] { stroke: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#338ced"] { stroke: var(--s1); } :root[data-theme="light"] svg [fill="#338ced"] { fill: var(--s1); }
+  :root[data-theme="light"] svg [stroke="#d28e05"] { stroke: var(--s2); } :root[data-theme="light"] svg [fill="#d28e05"] { fill: var(--s2); }
+  :root[data-theme="light"] svg [stroke="#e24d8b"] { stroke: var(--s3); } :root[data-theme="light"] svg [fill="#e24d8b"] { fill: var(--s3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  @media (forced-colors: active) { .btn[aria-pressed="true"], .seg button[aria-pressed="true"], .axis button[aria-pressed="true"] { outline: 2px solid; } }
+  @media print { .glow, .bar, nav.rail, .tools, .toolbar, .seg, .ctl, .axis, .filters, .jump, .end .go { display: none !important; } body { background: #fff; color: #000; } .panel, .toc { position: static; max-height: none; } }
+
+  /* smart-money page: layout and charts. Tokens come from buffett/styles.css. */
+  :root { --c-hedge: #e24d8b; --c-small: #338ced; --c-funds: #00a888; --c-foreign: #9887ef; --c-pens: #d28e05; --c-rest: #6f6678; --c-bar: #338ced; --track: rgba(244, 236, 247, .08); --tip-bg: #1d1326; }
+  :root[data-theme="light"] { --c-hedge: #c2306f; --c-small: #1f6fd0; --c-funds: #007f69; --c-foreign: #6a54d6; --c-pens: #a36a00; --c-rest: #8d8593; --c-bar: #1f6fd0; --track: rgba(27, 19, 32, .07); --tip-bg: #ffffff; }
+  .sm-hero { padding-top: clamp(30px, 6vh, 64px); }
+  .sm-hero h1 { margin: 16px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(36px, 6vw, 62px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .sm-hero .deck { max-width: 46ch; }
+  .sm-stamp { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .sm-stamp li { font-size: 12.5px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .sm-stamp b { color: var(--ink); font-weight: 600; }
+  .sm-glance { margin-top: 30px; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .sm-glance { grid-template-columns: 1fr; } }
+  .sm-tile { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .sm-tile .sm-lab { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-tile .sm-num { margin-top: 10px; font: 600 44px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .sm-tile.lead .sm-num { font-size: clamp(60px, 9vw, 84px); }
+  .sm-tile .sm-num small { font-size: .42em; font-weight: 500; color: var(--ink-2); letter-spacing: 0; margin-left: 6px; }
+  .sm-tile .say { margin: 12px 0 0; font-size: 16px; line-height: 1.45; color: var(--read); text-wrap: pretty; }
+  .sm-tile .delta { margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .sm-tile .go { margin-top: auto; padding-top: 16px; font-size: 13.5px; font-weight: 600; }
+  .sm-sec { margin-top: clamp(54px, 9vh, 92px); scroll-margin-top: 20px; }
+  .sm-sec .q { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-sec h2 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sm-sec .lede { margin-top: 14px; max-width: 44rem; font-family: var(--text); font-size: 17.5px; line-height: 1.65; color: var(--read); }
+  .sm-panel { margin-top: 24px; padding: 22px; }
+  @media (max-width: 560px) { .sm-panel { padding: 16px 14px; } }
+  .sm-panel h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .sm-panel .cap { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+  .sm-two { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .sm-two { grid-template-columns: 1fr; } }
+  .sm-stack { display: grid; gap: 0; }
+  .sm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .sm-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .sm-key i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .sm-key i.ln { height: 3px; width: 16px; border-radius: 2px; }
+
+  /* skyline: one column per fund, one cell per top-ten spot */
+  .sm-sky { margin-top: 18px; display: grid; grid-template-columns: repeat(var(--n, 80), minmax(0, 1fr)); gap: 14px 2px; align-items: end; }
+  @media (max-width: 700px) { .sm-sky { grid-template-columns: repeat(var(--n2, 40), minmax(0, 1fr)); } }
+  .sm-sky button { all: unset; box-sizing: border-box; display: grid; gap: 2px; cursor: pointer; border-radius: 3px; }
+  .sm-sky button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-sky span { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--track); transition: background-color .5s ease; }
+  .sm-sky span.on { background: var(--c-bar); }
+  .sm-sky button:hover span, .sm-sky button.hot span { filter: brightness(1.35); }
+  .sm-sky button:hover span:not(.on), .sm-sky button.hot span:not(.on) { background: var(--line-2); filter: none; }
+
+  /* trend columns */
+  .sm-trend { margin-top: 18px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); position: relative; }
+  .sm-trend button { all: unset; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .sm-trend i { display: block; width: min(44px, 62%); border-radius: 4px 4px 0 0; background: var(--c-rest); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-trend button.now i { background: var(--c-bar); }
+  .sm-trend button:hover i, .sm-trend button:focus-visible i { filter: brightness(1.3); }
+  .sm-trend b { font: 600 12.5px/1 var(--sans); color: var(--ink); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .sm-trendx { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+  @keyframes smGrow { from { transform: scaleY(0); } }
+  @keyframes smGrowX { from { transform: scaleX(0); } }
+
+  /* ranked rows (board + moves) */
+  .sm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .sm-rows > li { border-top: 1px solid var(--line); }
+  .sm-rows > li:first-child { border-top: 0; }
+  .sm-row { all: unset; box-sizing: border-box; width: 100%; display: grid; align-items: center; gap: 12px; padding: 9px 6px; cursor: pointer; border-radius: 8px; }
+  .sm-row:hover { background: var(--track); }
+  .sm-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .sm-row .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .sm-row .nm { min-width: 0; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
+  .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+  .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
+  .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
+  .sm-board .sm-row { grid-template-columns: 22px minmax(0, 15rem) minmax(0, 1fr) 14px; }
+  @media (max-width: 640px) { .sm-board .sm-row { grid-template-columns: 20px minmax(0, 1fr) 14px; row-gap: 5px; } .sm-board .sm-row .sm-bar { grid-column: 2 / 3; grid-row: 2; } .sm-board .sm-row .chev { grid-row: 1; grid-column: 3; } }
+  .sm-more { padding: 2px 6px 14px 40px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .sm-more p { margin: 0 0 6px; } .sm-more b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .sm-more { padding-left: 32px; } }
+  .sm-all { margin-top: 14px; }
+
+  /* moves: sellers grow left, buyers grow right, from a shared centre line */
+  .sm-moves .sm-row { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; }
+  .sm-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .sm-div > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .sm-div .l { justify-content: flex-end; border-right: 1px solid var(--line-2); }
+  .sm-div i { display: block; height: 14px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-div .l i { background: var(--down); border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .sm-div .r i { background: var(--up); border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .sm-div b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sm-divhead { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; gap: 12px; padding: 0 6px; margin-top: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-divhead div { display: grid; grid-template-columns: 1fr 1fr; } .sm-divhead div span:first-child { text-align: right; padding-right: 8px; } .sm-divhead div span:last-child { padding-left: 8px; }
+  .sm-divhead + .sm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .sm-moves .sm-row, .sm-divhead { grid-template-columns: minmax(0, 1fr) 14px; row-gap: 5px; } .sm-moves .sm-row .sm-div { grid-column: 1 / 2; grid-row: 2; } .sm-moves .sm-row .chev { grid-row: 1; grid-column: 2; } .sm-divhead > span:first-child { display: none; } }
+
+  /* who owns the market: one whole, split */
+  .sm-own { margin-top: 20px; display: flex; gap: 2px; height: 28px; }
+  .sm-own button { all: unset; box-sizing: border-box; height: 100%; border-radius: 4px; min-width: 3px; cursor: pointer; display: flex; align-items: center; padding-left: 8px; font: 600 12.5px/1 var(--sans); color: #fff; overflow: visible; white-space: nowrap; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-own button.dk { color: #14101a; }
+  .sm-own button:hover, .sm-own button:focus-visible { filter: brightness(1.15); outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-ownkey { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px 22px; font-size: 14px; color: var(--ink-2); }
+  .sm-ownkey li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .sm-ownkey i { width: 11px; height: 11px; border-radius: 3px; }
+  .sm-ownkey b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .sm-ownkey span.v { font-variant-numeric: tabular-nums; }
+  .sm-ls { margin-top: 16px; display: grid; gap: 10px; }
+  .sm-ls div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .sm-ls .sm-bar { display: flex; align-items: center; gap: 8px; } .sm-ls i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-hedge); min-width: 2px; }
+  .sm-ls .sh i { background: var(--c-rest); } .sm-ls b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; }
+  @media (max-width: 560px) { .sm-ls div { grid-template-columns: 1fr; gap: 4px; } }
+
+  /* futures lines */
+  .sm-chart { margin-top: 14px; position: relative; }
+  .sm-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .sm-chart .grid { stroke: var(--line); stroke-width: 1; } .sm-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .sm-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .sm-chart text.end { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+  .sm-chart path.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .sm-chart .dot { stroke: var(--bg); stroke-width: 2; }
+  .sm-chart .cross { stroke: var(--line-2); stroke-width: 1; }
+  .sm-tip { position: fixed; z-index: 50; pointer-events: none; max-width: 280px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--tip-bg); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); opacity: 0; transition: opacity .12s ease; }
+  .sm-tip.on { opacity: 1; } .sm-tip b { color: var(--ink); font-weight: 600; } .sm-tip .r { display: flex; align-items: center; gap: 7px; } .sm-tip .r i { width: 14px; height: 3px; border-radius: 2px; flex: none; } .sm-tip .r b { margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
+  .sm-tip .t { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+
+  details.sm-d { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.sm-d summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .sm-tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+  .sm-tbl th { text-align: left; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line-2); }
+  .sm-tbl td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+  .sm-tbl td.n, .sm-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-tbl td:first-child { color: var(--ink); font-weight: 600; }
+  .sm-scroll { overflow-x: auto; }
+  .sm-notes { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .sm-notes .note ul { margin: 0; padding-left: 18px; } .sm-notes .note li { margin: 0 0 .55em; }
+  .sm-load { margin-top: 30px; padding: 22px; font-size: 15px; color: var(--ink-2); }
+  .sm-load .scan { height: 3px; margin-top: 14px; border-radius: 3px; background: var(--track); overflow: hidden; } .sm-load .scan i { display: block; width: 35%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); animation: smScan 1.1s ease-in-out infinite alternate; }
+  @keyframes smScan { from { transform: translateX(-20%); } to { transform: translateX(205%); } }
+  @media (prefers-reduced-motion: reduce) { .sm-trend i, .sm-row .sm-bar i, .sm-div i, .sm-own button, .sm-load .scan i { animation: none; } }
+
+  /* daily-checkbook page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css.
+     All classes here start with dc-. One color for money in, one for money out, everywhere on the page. */
+  :root { --dc-in: #338ced; --dc-out: #d28e05; --dc-debt: #9887ef; --dc-int: #e24d8b; --dc-cus: #00a888; --dc-was: rgba(244, 236, 247, .34); --dc-intfull: #f6a9c9; --dc-discbg: repeating-linear-gradient(135deg, #e24d8b 0 2px, rgba(226, 77, 139, .28) 2px 6px); }
+  :root[data-theme="light"] { --dc-in: #1f6fd0; --dc-out: #a36a00; --dc-debt: #6a54d6; --dc-int: #c2306f; --dc-cus: #007f69; --dc-was: rgba(27, 19, 32, .32); --dc-intfull: #7d1b47; --dc-discbg: repeating-linear-gradient(135deg, #c2306f 0 2px, rgba(194, 48, 111, .22) 2px 6px); }
+  .sm-hero .deck { max-width: 54ch; }
+
+  /* working state: two running totals drawing themselves */
+  .dc-load span { display: block; }
+  .dc-load svg { display: block; width: 100%; height: 64px; margin-top: 14px; overflow: visible; }
+  .dc-ld-grid { fill: none; stroke: var(--line); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .dc-ld-a, .dc-ld-b { fill: none; stroke: var(--dc-in); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; stroke-dasharray: 1; stroke-dashoffset: 1; animation: dcDraw 1.6s cubic-bezier(.4, 0, .2, 1) infinite; }
+  .dc-ld-b { stroke: var(--dc-out); }
+  @keyframes dcDraw { 0% { stroke-dashoffset: 1; opacity: 1; } 70% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+
+  .sm-glance .sm-tile .sm-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-glance .sm-tile.lead .sm-num { font-size: clamp(52px, 7.4vw, 84px); }
+  @media (max-width: 380px) { .sm-glance .sm-tile.lead .sm-num { font-size: 46px; } .sm-glance .sm-tile .sm-num { font-size: 38px; } }
+  .dc-stale { margin: 24px 0 0; padding: 14px 16px; border-left: 3px solid var(--flat); font-size: 14.5px; line-height: 1.5; color: var(--read); }
+  .dc-stale[hidden] { display: none; }
+  .dc-duo { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; font-size: 14px; line-height: 1.4; color: var(--ink-2); }
+  .dc-duo li { display: grid; grid-template-columns: 12px 4.6rem minmax(0, 1fr); gap: 8px; align-items: baseline; }
+  .dc-duo i { width: 12px; height: 12px; border-radius: 3px; background: var(--dc-int); align-self: center; } .dc-duo li + li i { background: var(--dc-discbg); box-shadow: inset 0 0 0 1px var(--dc-int); }
+  .dc-duo b { font: 600 15px/1.2 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+  /* the three notes under the headline numbers */
+  .dc-know { margin-top: 16px; padding: 20px 22px 22px; border-left: 3px solid var(--flat); border-radius: 6px 18px 18px 6px; }
+  .dc-know h2 { margin: 0; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .dc-know ol { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; counter-reset: dc; }
+  .dc-know li { counter-increment: dc; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); }
+  .dc-know li b { display: block; margin-bottom: 5px; font: 600 15.5px/1.3 var(--sans); color: var(--ink); }
+  .dc-know li b::before { content: counter(dc); display: inline-grid; place-items: center; width: 22px; height: 22px; margin-right: 9px; border: 1px solid var(--line-2); border-radius: 50%; font-size: 12px; vertical-align: 1px; }
+  .dc-know p { margin: 16px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+  @media (max-width: 900px) { .dc-know ol { grid-template-columns: 1fr; gap: 16px; } .dc-know { padding: 16px 16px 18px; } }
+
+  /* period buttons */
+  .dc-seg { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .dc-seg button, .dc-ctl button { all: unset; box-sizing: border-box; cursor: pointer; display: inline-grid; place-items: center; min-width: 44px; height: 44px; padding: 0 16px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 13.5px/1 var(--sans); color: var(--ink); white-space: nowrap; }
+  .dc-seg button:hover, .dc-ctl button:hover { background: var(--track); }
+  .dc-seg button:focus-visible, .dc-ctl button:focus-visible, .dc-sel select:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .dc-seg button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+  .dc-ctl button:disabled { opacity: .38; cursor: default; background: none; }
+  .dc-span { margin: 10px 0 0; font-size: 14px; color: var(--ink-2); }
+
+  .dc-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+  .dc-two > .sm-panel { min-width: 0; }
+  @media (max-width: 1000px) { .dc-two { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+  .sm-panel .dc-read { margin-top: 14px; font-size: 15px; line-height: 1.55; color: var(--read); }
+  .sm-panel .dc-src, .dc-src { margin: 14px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--ink-3); }
+  .dc-note { margin: 18px 0 0; max-width: 60rem; padding: 14px 16px; border-left: 3px solid var(--line-2); background: var(--track); border-radius: 0 10px 10px 0; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); }
+  .dc-note:empty { display: none; }
+  .sm-key i.dc-tick { width: 3px; height: 14px; border-radius: 1px; background: var(--ink); }
+
+  /* ranked bars: name, then a bar with its dollar figure and share; the mark is the comparison period */
+  .dc-rows { margin-top: 12px; display: grid; }
+  .dc-row { display: grid; grid-template-columns: minmax(0, 12.5rem) minmax(0, 1fr) 7.9rem; gap: 2px 12px; align-items: center; padding: 8px 6px; border-top: 1px solid var(--line); border-radius: 8px; }
+  .dc-row.dc-noshare { grid-template-columns: minmax(0, 12.5rem) minmax(0, 1fr) 4.4rem; }
+  .dc-row:first-child { border-top: 0; }
+  .dc-row:hover, .dc-pair:hover { background: var(--track); } .dc-row:focus-visible, .dc-pair:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .dc-nm { min-width: 0; font: 600 14.5px/1.3 var(--sans); color: var(--ink); }
+  .dc-bar { position: relative; display: flex; min-width: 0; height: 14px; margin-right: 6px; }
+  .dc-bar i.dc-first { border-radius: 0; } .dc-bar i.dc-x { background: var(--dc-discbg); box-shadow: inset 0 0 0 1px var(--dc-int); }
+  .dc-bar i { display: block; flex: none; height: 14px; width: calc(100% * var(--dc-w, 0)); min-width: 2px; border-radius: 0 4px 4px 0; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .dc-bar u { position: absolute; left: calc(100% * var(--dc-t, 0)); top: -4px; bottom: -4px; width: 3px; margin-left: -1.5px; border-radius: 1px; background: var(--ink); box-shadow: 0 0 0 1.5px var(--panel); text-decoration: none; }
+  .dc-val { display: flex; justify-content: flex-end; align-items: baseline; gap: 8px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .dc-val b { font: 600 14px/1 var(--sans); color: var(--ink); }
+  .dc-val em { font: 500 13px/1 var(--sans); font-style: normal; color: var(--ink-2); min-width: 2.9rem; text-align: right; }
+  .dc-sub { grid-column: 1 / -1; font-size: 12.5px; line-height: 1.45; color: var(--ink-3); }
+  @media (max-width: 560px) { .dc-row, .dc-row.dc-noshare { grid-template-columns: minmax(0, 1fr) auto; gap: 7px 12px; padding: 10px 6px; } .dc-row .dc-nm { grid-column: 1 / -1; } .dc-row .dc-sub { margin-top: -2px; } }
+
+  /* this year against last year: two bars a group */
+  .dc-pairs { margin-top: 12px; display: grid; } details.dc-more .dc-pairs { margin-top: 0; } details.dc-more .dc-pair:first-child { border-top: 1px solid var(--line); }
+  .dc-pair { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 3px 12px; align-items: baseline; padding: 9px 6px; border-top: 1px solid var(--line); border-radius: 8px; }
+  .dc-pair:first-child { border-top: 0; }
+  .dc-ch { display: flex; gap: 8px; align-items: baseline; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .dc-ch b { font: 600 14px/1.3 var(--sans); color: var(--ink); } .dc-ch em { font: 500 13px/1.3 var(--sans); font-style: normal; color: var(--ink-2); min-width: 3.6rem; text-align: right; }
+  .dc-pb { grid-column: 1 / -1; display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .dc-pb i { display: block; flex: none; height: 10px; width: calc((100% - 4.6rem) * var(--dc-w, 0)); min-width: 2px; border-radius: 0 3px 3px 0; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .dc-pb b { font: 500 12.5px/1 var(--sans); color: var(--ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .dc-was i { background: var(--dc-was); } .dc-was b { color: var(--ink-3); }
+
+  /* how the gap was covered */
+  .dc-eq { margin-top: 16px; display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr); gap: 10px; align-items: stretch; }
+  .dc-t { display: grid; gap: 6px; align-content: start; padding: 16px 16px 15px; border: 1px solid var(--line); border-top: 3px solid var(--ink-3); border-radius: 4px 4px 12px 12px; background: var(--track); min-width: 0; }
+  .dc-t span { font: 600 11px/1.35 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .dc-t b { font: 600 clamp(26px, 3.2vw, 36px)/1.05 var(--sans); letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .dc-t em { font: 500 13px/1.45 var(--sans); font-style: normal; color: var(--ink-2); }
+  .dc-t-gap { border-top-color: var(--dc-out); } .dc-t-debt { border-top-color: var(--dc-debt); } .dc-t-cash { border-top-color: var(--dc-in); }
+  .dc-op { align-self: center; font: 500 24px/1 var(--sans); color: var(--ink-3); }
+  @media (max-width: 760px) { .dc-eq { grid-template-columns: minmax(0, 1fr); gap: 6px; } .dc-op { justify-self: center; } }
+
+  /* one day */
+  .sm-chart .dc-hl { fill: var(--track); stroke: var(--line-2); stroke-width: 1; }
+  .dc-pick { margin-top: 16px; padding: 16px 18px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--track); }
+  .dc-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .dc-ctl button { padding: 0 12px; font-size: 16px; } .dc-ctl #day-last { font-size: 13.5px; padding: 0 16px; }
+  .dc-sel { flex: 1 1 13rem; min-width: 0; max-width: 22rem; }
+  .dc-sel select { box-sizing: border-box; width: 100%; height: 44px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--panel); color: var(--ink); font: 600 14px/1 var(--sans); }
+  .dc-vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .dc-pick h4 { margin: 16px 0 0; font: 600 19px/1.25 var(--sans); color: var(--ink); }
+  .dc-say { margin: 8px 0 0; max-width: 46rem; font-size: 15.5px; line-height: 1.55; color: var(--read); }
+  .dc-tops { margin-top: 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .dc-tops > div { padding: 12px 14px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); min-width: 0; }
+  .dc-tops h5 { margin: 0; font: 600 11px/1.3 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .dc-tops ol { margin: 6px 0 0; padding: 0; list-style: none; counter-reset: dct; }
+  .dc-tops li { counter-increment: dct; display: grid; grid-template-columns: 1.3rem minmax(0, 1fr) auto; gap: 8px; align-items: baseline; padding: 6px 0; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--ink); }
+  .dc-tops li:first-child { border-top: 0; }
+  .dc-tops li::before { content: counter(dct); font: 500 12.5px/1 var(--sans); color: var(--ink-3); }
+  .dc-tops li b { font: 600 14.5px/1.2 var(--sans); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  @media (max-width: 640px) { .dc-tops { grid-template-columns: minmax(0, 1fr); } .dc-pick { padding: 14px 12px; } .dc-sel { order: -1; flex: 1 1 100%; max-width: none; } }
+
+  /* tables */
+  details.sm-d { padding-top: 0; } details.sm-d summary { min-height: 44px; padding: 12px 0; box-sizing: border-box; }
+  .dc-tot td { color: var(--ink) !important; font-weight: 600; }
+  .dc-yr { margin-top: 12px; } .dc-yr td.n { color: var(--ink); }
+  .sm-tbl td:first-child { overflow-wrap: anywhere; }
+  .sm-notes { grid-template-columns: repeat(3, minmax(0, 1fr)); } @media (max-width: 1000px) { .sm-notes { grid-template-columns: minmax(0, 1fr); } }
+  @media (prefers-reduced-motion: reduce) { .dc-bar i, .dc-pb i { animation: none; } .dc-ld-a, .dc-ld-b { animation: none; stroke-dashoffset: 0; } }
+  @media print { .dc-load, .dc-seg, .dc-ctl { display: none !important; } }
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the charts</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complimentary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>The Government&rsquo;s Daily Checkbook</h1>
+  <p class="deck">Every business day the U.S. Treasury publishes what came into the government&rsquo;s main bank account and what went out, line by line. This page adds it up: where the money came from, where it went, and how the gap between the two was covered.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card dc-load" id="load"><span>Reading the latest statement</span>
+    <svg viewBox="0 0 600 64" preserveAspectRatio="none" aria-hidden="true"><path class="dc-ld-grid" d="M0 63.5H600M0 42.5H600M0 21.5H600"/><path class="dc-ld-a" pathLength="1" d="M0 60 L60 57 L120 52 L180 50 L240 44 L300 41 L360 35 L420 33 L480 27 L540 24 L600 19"/><path class="dc-ld-b" pathLength="1" d="M0 59 L60 53 L120 49 L180 41 L240 37 L300 29 L360 26 L420 18 L480 15 L540 8 L600 4"/></svg>
+  </div>
+</div></section>
+
+<div id="live" hidden>
+<div class="wrap">
+  <p class="dc-stale card" id="stale" hidden></p>
+  <div class="sm-glance">
+    <a class="card sm-tile lead" href="#gap" style="text-decoration:none"><span class="sm-lab" id="g-gap-lab">Paid out beyond what came in</span><span class="sm-num" id="g-gap"></span><p class="say" id="g-gap-say"></p><p class="delta" id="g-gap-delta"></p><span class="go">See how the gap was covered &rsaquo;</span></a>
+    <a class="card sm-tile" href="#interest" style="text-decoration:none"><span class="sm-lab" id="g-int-lab">Interest on the debt</span><span class="sm-num" id="g-int"></span><ul class="dc-duo"><li><i></i><b id="g-int-a"></b><span>paid in cash, mostly on notes and bonds</span></li><li><i></i><b id="g-int-b"></b><span>discount on Treasury bills sold</span></li></ul><p class="say" id="g-int-say"></p><span class="go">See interest beside other payments &rsaquo;</span></a>
+    <a class="card sm-tile" href="#balance" style="text-decoration:none"><span class="sm-lab">Cash in the account</span><span class="sm-num" id="g-bal"></span><p class="say" id="g-bal-say"></p><span class="go">See the balance day by day &rsaquo;</span></a>
+  </div>
+  <aside class="card dc-know" aria-labelledby="h-know">
+    <h2 id="h-know">Three things to know before reading the numbers</h2>
+    <ol>
+      <li><b>One bank account.</b>The Treasury General Account is the federal government&rsquo;s main bank account, kept at the Federal Reserve, and nearly all of its receipts and payments pass through it.</li>
+      <li><b>Refunds count as money going out.</b>A tax refund is cash the Treasury sends back to a taxpayer, so the statement lists it with the payments instead of taking it off the taxes that came in.</li>
+      <li><b>This is cash, not the budget deficit.</b>The daily statement counts cash on the day it moves; the official budget deficit comes from the Monthly Treasury Statement, which follows different accounting rules, so the gap on this page is not the deficit.</li>
+    </ol>
+    <p>The government&rsquo;s fiscal year runs from October 1 to September 30 and is named for the year in which it ends. <a href="#method">More on what this can and cannot show &rsaquo;</a></p>
+  </aside>
+</div>
+
+<section class="sm-sec" id="flows" aria-labelledby="h-flows"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-flows">Where did the money come from, and where did it go?</h2>
+  <p class="lede">The statement has about 180 lines, most of them named for the agency that received or paid the money. We sort them into plain groups. Money raised by selling Treasury debt, and money paid to holders of debt that came due, is left out here and shown <a href="#gap">further down</a>.</p>
+  <div class="dc-seg" id="per" role="group" aria-label="Choose a period"></div>
+  <p class="dc-span" id="per-span" aria-live="polite"></p>
+  <div class="dc-two">
+    <div class="card sm-panel"><h3 id="in-h">Money that came in</h3><p class="cap" id="in-cap"></p>
+      <ul class="sm-key" id="in-key"></ul>
+      <div class="dc-rows" id="in-rows"></div>
+      <p class="cap dc-read" id="in-read"></p>
+      <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="in-src"></span></p></div>
+    <div class="card sm-panel"><h3 id="out-h">Money that went out</h3><p class="cap" id="out-cap"></p>
+      <ul class="sm-key" id="out-key"></ul>
+      <div class="dc-rows" id="out-rows"></div>
+      <p class="cap dc-read" id="out-read"></p>
+      <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="out-src"></span></p></div>
+  </div>
+  <p class="dc-note">The customs line is what Customs and Border Protection deposits: tariffs, plus certain excise taxes and fees it collects, so it is not tariffs alone. Our <a href="tariffs.html">tariffs page</a> follows tariffs alone, month by month, with the rate charged by country and by product.</p>
+</div></section>
+
+<section class="sm-sec" id="interest" aria-labelledby="h-interest"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-interest">How does interest on the debt compare with other payments?</h2>
+  <p class="lede">The statement&rsquo;s interest line counts interest paid in cash, mostly on notes and bonds. Treasury bills work differently: they are sold for less than they pay back, and the difference is the interest. Here both are shown, side by side, next to Social Security, Medicare, Medicaid and the Defense Department, and next to what customs brought in.</p>
+  <div class="dc-two">
+    <div class="card sm-panel"><h3 id="cmp-h">Interest beside Social Security, Medicare, Medicaid and defense</h3><p class="cap" id="cmp-cap"></p>
+      <ul class="sm-key" id="cmp-key"></ul>
+      <div class="dc-rows" id="cmp-rows"></div>
+      <p class="cap dc-read" id="cmp-read"></p>
+      <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="cmp-src"></span></p></div>
+    <div class="card sm-panel"><h3 id="cus-h">Customs deposits beside interest</h3><p class="cap" id="cus-cap"></p>
+      <ul class="sm-key" id="cus-key"></ul>
+      <div class="dc-rows" id="cus-rows"></div>
+      <p class="cap dc-read" id="cus-read"></p>
+      <p class="cap">The customs line is customs duties plus certain excise taxes and fees. For tariffs alone, the rate charged and refunds, see the <a href="tariffs.html">tariffs page</a>.</p>
+      <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="cus-src"></span></p></div>
+  </div>
+  <div class="card sm-panel" id="run-panel"><h3 id="run-h">Interest and customs deposits, added up day by day</h3><p class="cap">Billions of dollars since the fiscal year began on October 1. Each line is a running total published by the Treasury; the upper interest line adds the discount on Treasury bills sold to the cash interest line.</p>
+    <ul class="sm-key" id="run-key"></ul>
+    <div class="sm-chart" id="run-chart"></div>
+    <p class="cap dc-read" id="run-read"></p>
+    <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="run-src"></span></p></div>
+  <div class="card sm-panel"><h3>The same lines, fiscal year by fiscal year</h3><p class="cap" id="yr-cap"></p>
+    <div class="sm-scroll"><table class="sm-tbl dc-yr"><thead id="yr-head"></thead><tbody id="yr-tbl"></tbody></table></div>
+    <p class="cap dc-read" id="yr-read"></p>
+    <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="yr-src"></span></p></div>
+  <p class="dc-note" id="int-note"></p>
+</div></section>
+
+<section class="sm-sec" id="versus" aria-labelledby="h-versus"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-versus">How does this year compare with the same point last year?</h2>
+  <p class="lede" id="vs-lede"></p>
+  <div class="dc-two">
+    <div class="card sm-panel"><h3>Money that came in</h3><p class="cap" id="vs-in-cap"></p>
+      <ul class="sm-key" id="vs-in-key"></ul>
+      <div class="dc-pairs" id="vs-in"></div>
+      <p class="cap dc-read" id="vs-in-read"></p>
+      <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="vs-in-src"></span></p></div>
+    <div class="card sm-panel"><h3>Money that went out</h3><p class="cap" id="vs-out-cap"></p>
+      <ul class="sm-key" id="vs-out-key"></ul>
+      <div class="dc-pairs" id="vs-out"></div>
+      <p class="cap dc-read" id="vs-out-read"></p>
+      <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="vs-out-src"></span></p></div>
+  </div>
+  <p class="dc-note">A date can fall differently in two years. Benefits due on the first of a month are paid early when the first is a weekend, and a large tax deadline can land a day before or after the cut-off. One such shift can move a group by tens of billions of dollars, so read small differences with care.</p>
+</div></section>
+
+<section class="sm-sec" id="gap" aria-labelledby="h-gap"><div class="wrap">
+  <p class="q">Question 4</p>
+  <h2 id="h-gap">How large is the gap, and how was it covered?</h2>
+  <p class="lede">When more goes out than comes in, the difference is covered in two ways: the Treasury borrows by selling debt, or it runs down the cash it already has in the account. When more comes in than goes out, the reverse happens.</p>
+  <div class="card sm-panel" id="cum-panel"><h3 id="cum-h">Money in and money out, added up day by day</h3><p class="cap">Billions of dollars since the fiscal year began on October 1, not counting debt sold or repaid. The space between the two lines is the gap.</p>
+    <ul class="sm-key" id="cum-key"></ul>
+    <div class="sm-chart" id="cum-chart"></div>
+    <p class="cap dc-read" id="cum-read"></p>
+    <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="cum-src"></span></p></div>
+  <div class="card sm-panel"><h3 id="eq-h">How the gap was covered</h3><p class="cap" id="eq-cap"></p>
+    <div class="dc-eq" id="eq"></div>
+    <p class="cap dc-read" id="eq-read"></p>
+    <p class="cap dc-read" id="eq-roll"></p>
+    <p class="cap" id="eq-last"></p>
+    <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="eq-src"></span></p></div>
+</div></section>
+
+<section class="sm-sec" id="balance" aria-labelledby="h-balance"><div class="wrap">
+  <p class="q">Question 5</p>
+  <h2 id="h-balance">How much cash is in the account?</h2>
+  <p class="lede">The balance of the Treasury General Account at the close of each business day. It rises on days when taxes arrive or debt is sold, and falls on days when benefits, interest or maturing debt are paid.</p>
+  <div class="card sm-panel"><h3 id="bal-h">Closing balance of the Treasury General Account, day by day</h3><p class="cap">Billions of dollars at the close of each business day.</p>
+    <div class="sm-chart" id="bal-chart"></div>
+    <p class="cap dc-read" id="bal-read"></p>
+    <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="bal-src"></span></p></div>
+</div></section>
+
+<section class="sm-sec" id="day" aria-labelledby="h-day"><div class="wrap">
+  <p class="q">Question 6</p>
+  <h2 id="h-day">What happened on a single day?</h2>
+  <p class="lede">One statement, read line by line. Pick any of the latest 30 business days.</p>
+  <div class="card sm-panel"><h3>Money in and money out, day by day</h3><p class="cap">Billions of dollars each business day, not counting debt sold or repaid. Tap or click a day to read it below.</p>
+    <ul class="sm-key" id="cols-key"></ul>
+    <div class="sm-chart" id="cols"></div>
+    <div class="dc-pick" role="group" aria-label="Choose a day">
+      <div class="dc-ctl"><button type="button" id="day-prev" aria-label="One business day earlier">&lsaquo;</button><label class="dc-sel"><span class="dc-vh">Statement date</span><select id="day-sel"></select></label><button type="button" id="day-next" aria-label="One business day later">&rsaquo;</button><button type="button" id="day-last">Latest</button></div>
+      <h4 id="day-h" aria-live="polite"></h4>
+      <p class="dc-say" id="day-say"></p>
+      <div class="dc-tops"><div><h5>Largest payments, by group</h5><ol id="day-out"></ol></div><div><h5>Largest sources, by group</h5><ol id="day-in"></ol></div></div>
+      <p class="dc-say" id="day-debt"></p>
+      <p class="dc-say" id="day-bal"></p>
+    </div>
+    <details class="sm-d"><summary>See every line of this day&rsquo;s statement</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>The Treasury&rsquo;s line</th><th class="n">Group on this page</th><th class="n">Came in</th><th class="n">Went out</th></tr></thead><tbody id="day-tbl"></tbody></table></div></details>
+    <p class="dc-src">Source: <a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Daily Treasury Statement</a>. <span id="day-src"></span></p></div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">These are the Treasury&rsquo;s own daily counts of cash moving through one account. They show what was received and what was paid, and when. They are not the federal budget, and they say nothing about what should be collected or spent.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What to keep in mind</h3><ul>
+      <li>Cash, not the budget. The official deficit and the official totals for receipts and spending come from the <a href="https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/" target="_blank" rel="noopener">Monthly Treasury Statement</a>. The two differ in timing and in what they count, and the gap on this page should not be quoted as the deficit.</li>
+      <li>Lines are named for who paid, not for what was bought. &ldquo;Defense Department&rdquo; here means the four Defense lines of the statement: the department&rsquo;s general line, military pay, military retirement and military health. The statement has a separate line for federal salaries that is not split by department.</li>
+      <li>Medicare here is three lines: the hospital insurance trust fund, the supplementary medical insurance trust fund and prescription drugs. Premiums that people pay for Medicare come in on the other side, under Medicare premiums.</li>
+      <li id="n-int"></li>
+      <li id="n-ref"></li>
+      <li>Some money is not sorted yet. The Treasury has its own &ldquo;Unclassified&rdquo; lines for deposits and payments it has not yet put on an agency&rsquo;s line. This page shows them as their own group, under the Treasury&rsquo;s name for them.</li>
+      <li>The Thrift Savings Plan is the retirement savings plan of federal workers. Their savings pass through the account on the way into the plan and on the way out, so it appears on both sides.</li>
+      <li>&ldquo;Income and self-employment taxes people pay directly&rdquo; are the payments people send in themselves, such as quarterly estimated tax. They include self-employment tax, the Social Security and Medicare tax of people who work for themselves.</li>
+      <li>The Agriculture Department group leaves out food assistance (SNAP, WIC and child nutrition), which has its own group.</li>
+      <li>Payments between parts of the government, such as interest credited to the Social Security trust funds, do not pass through the account as cash and are not here.</li>
+      <li>Weekends and holidays. The Treasury counts what happens on a weekend or a federal holiday in the next business day&rsquo;s statement.</li></ul></div>
+    <div class="card note"><h3>How the numbers are made</h3><ul>
+      <li>Every figure is a line of the Daily Treasury Statement or a sum of lines. Table I gives the account balance. Table II gives deposits and withdrawals.</li>
+      <li>Groups: each line of Table II is sorted into one group by its exact name. The full list, line by line, is in the table below. A line the Treasury adds or renames goes in with the other lines until we have looked at it.<span id="n-new"></span></li>
+      <li>The last row, the other lines, is the Treasury&rsquo;s published total, minus debt sold or repaid, minus the named groups. So the groups always add up to the published total. The Treasury rounds every line to the nearest million dollars, and the rounding left over, a few million dollars a day, is in this row.</li>
+      <li>Fiscal-year figures are the Treasury&rsquo;s own running totals for the fiscal year, read from the latest statement. The Treasury sometimes corrects an earlier day through the running total, so adding up the daily figures can give a slightly different sum.</li>
+      <li>The same point last year: the last statement on or before the same calendar date one year earlier.</li>
+      <li>Debt sold and debt repaid are the two public debt lines of Table II, on a cash basis. Money the government owes to its own trust funds is not in them.</li>
+      <li>The page checks on every refresh that the groups add up to the published total for every day, and that each day&rsquo;s opening balance, deposits and withdrawals lead to its closing balance.</li>
+      <li>History starts with fiscal 2024. Before October 2023 the statement used different lines, and some of today&rsquo;s groups cannot be rebuilt from them.</li></ul></div>
+    <div class="card note"><h3>Sources</h3><ul>
+      <li><a href="https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/" target="_blank" rel="noopener">U.S. Treasury, Bureau of the Fiscal Service: Daily Treasury Statement</a>, read through the Treasury&rsquo;s Fiscal Data service. Published each business day by 4:00 p.m. Eastern for the business day before.</li>
+      <li>Tables used: Operating Cash Balance (Table I), Deposits and Withdrawals of Operating Cash (Table II), Adjustment of Public Debt Transactions to Cash Basis (Table III-B) and Income Tax Refunds Issued (Table V).</li>
+      <li>The Treasury offers this data free and without restriction. The page refreshes itself each business day.</li></ul>
+      <h3 style="margin-top:18px">Related pages</h3><ul>
+      <li><a href="tariffs.html">Tariffs: What Is Being Charged, and What Has Changed</a>: customs duties month by month, the rate charged by country and product, and refunds.</li>
+      <li><a href="foreign-holders.html">Foreign Investors in U.S. Stocks and Treasuries</a>: which countries hold Treasury debt.</li></ul></div>
+  </div>
+  <div class="card sm-panel"><h3>Every line of the statement and the group it is in</h3><p class="cap" id="map-cap"></p>
+    <details class="sm-d"><summary>See all lines</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>The Treasury&rsquo;s line</th><th class="n">Group on this page</th><th class="n">This fiscal year so far</th></tr></thead><tbody id="map-tbl"></tbody></table></div></details></div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="tariffs.html">See the tariffs page &rsaquo;</a></div></div></div>
+</main>
+<footer>Educational analysis, not investment advice. A record of cash received and paid, not a recommendation. Independent research by Market Moods, not affiliated with or endorsed by the U.S. Department of the Treasury.</footer>
+<script>
+/* Shared by the research tools (around-the-clock, who-trades): small DOM helpers, one tooltip, one line chart.
+   Text from data goes in with textContent only. Styles for .sm-chart and .sm-tip live in smart-money/page.css. */
+var MM = (function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg", MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), i, k, c;
+    for (k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else if (k === "cls") e.className = attrs[k]; else if (k === "style") e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (i = 2; i < arguments.length; i++) { c = arguments[i]; if (c == null) continue; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return e;
+  }
+  function s(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function day(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayShort(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]); }
+  function month(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function num(v, dec) { return Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function signed(v, dec) { dec = dec == null ? 1 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + num(r, dec) + "%"; }
+  function pct(v, dec) { return num(v, dec == null ? 1 : dec) + "%"; }
+
+  var tip = h("div", { cls: "sm-tip", role: "status" }); document.body.appendChild(tip);
+  function showTip(node, x, y) {
+    tip.textContent = ""; tip.appendChild(node); tip.classList.add("on");
+    var w = tip.offsetWidth, ht = tip.offsetHeight, L = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)), T = y - ht - 14; if (T < 8) T = y + 18;
+    tip.style.left = L + "px"; tip.style.top = T + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  function tipOn(el, make) {
+    el.addEventListener("pointermove", function (e) { showTip(make(), e.clientX, e.clientY); });
+    el.addEventListener("pointerleave", hideTip);
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); showTip(make(), r.left + r.width / 2, r.top); });
+    el.addEventListener("blur", hideTip);
+  }
+  function tipBox(title) { var d = h("div"); d.appendChild(h("div", { cls: "t", text: title })); for (var i = 1; i < arguments.length; i++) if (arguments[i] != null) d.appendChild(h("div", { text: arguments[i] })); return d; }
+  function tipRows(title, rows) {   // rows: [[css colour, label, value text]]
+    var d = h("div"); d.appendChild(h("div", { cls: "t", text: title }));
+    rows.forEach(function (r) { d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + r[0] }), r[1], h("b", { text: r[2] }))); });
+    return d;
+  }
+
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, raw = span / (want || 5), mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), step = mag, out = [], v;
+    [1, 2, 2.5, 5, 10].some(function (m) { step = m * mag; return span / step <= (want || 5) + 1; });
+    for (v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* line(box, o): o.series = [{name, color, v:[numbers]}], o.x = labels (one per point), o.fmt(v) for axis and tooltip,
+     o.xTick(label, i) -> text or null, o.tipTitle(label, i), o.aria, o.log (values are multiples, drawn on a ratio scale),
+     o.zero (draw a baseline at this value), o.pad (include this value in the range). Redraws when the box changes width. */
+  function line(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var T, f = o.log ? Math.log : function (v) { return v; };
+      if (o.log) { T = [0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter(function (t) { return t >= lo * 0.999 && t <= hi * 1.001; }); if (T.length < 2) T = [lo, hi]; lo = Math.min(lo, T[0]); hi = Math.max(hi, T[T.length - 1]) * 1.04; }
+      else { T = ticks(lo, hi, small ? 4 : 6); var st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; }
+      var X = function (i) { return mL + pw * i / (n - 1); }, Y = function (v) { return mT + ph * (f(hi) - f(v)) / (f(hi) - f(lo)); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = o.fmt(v, true); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < 44) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": i === 0 ? "start" : "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      var ends = o.series.map(function (q) { return { q: q, y: Y(q.v[n - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+      for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 17) ends[k].y = ends[k - 1].y + 17;
+      o.series.forEach(function (q) {
+        var d = q.v.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); }).join("");
+        svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + q.color }));
+        svg.appendChild(s("circle", { cx: X(n - 1), cy: Y(q.v[n - 1]), r: 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (!small) ends.forEach(function (e) { var t = s("text", { x: mL + pw + 12, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[n - 1]); svg.appendChild(t); });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), i = Math.round((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (n - 1)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        showTip(tipRows(o.tipTitle(o.x[i], i), o.series.map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; })), e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._mmObs) { var lastW = box.clientWidth; box._mmObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._mmDraw(); } }); box._mmObs.observe(box); }
+    box._mmDraw = draw;
+  }
+
+  function key(el, items) { el.textContent = ""; items.forEach(function (q) { el.appendChild(h("li", null, h("i", { cls: q[2] ? "ln" : "", style: "background:" + q[0] }), q[1])); }); }
+  function load(url, fns, after) {
+    fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
+      $("load").hidden = true; $("live").hidden = false;   // charts need their real width, known only once the page is shown
+      fns.forEach(function (fn) { fn(D); }); if (after) after(D);
+    }).catch(function (e) { var L = $("load"); L.textContent = "The numbers could not be loaded just now. Please reload the page in a minute."; if (window.console) console.error(e); });
+  }
+  return { $: $, h: h, s: s, day: day, dayShort: dayShort, month: month, num: num, signed: signed, pct: pct, showTip: showTip, hideTip: hideTip, tipOn: tipOn, tipBox: tipBox, tipRows: tipRows, ticks: ticks, line: line, key: key, load: load };
+})();
+
+/* daily-checkbook page: reads ../data/daily-checkbook.json and draws everything. Uses MM from tools-shared/kit.js.
+   All values arrive in millions of dollars, as the Treasury publishes them. Group names and the line-to-group
+   mapping come from the data file (research-src/daily-checkbook/fetch.py holds them); this file adds no numbers. */
+/*eq-start*/
+/* How a gap (or a surplus) was covered. g = money out - money in, net = debt sold - debt repaid, ch = change in the
+   cash balance. The identity is g = net - ch. Returns the two terms in an order that reads as a true sum, for
+   every mix of signs: |g| = first (+ or -) second. build.mjs tests this with made-up numbers on every build. */
+function dcCover(g, net, ch) {
+  var sg = g >= 0 ? 1 : -1, a = sg * net, b = -sg * ch;
+  var A = { k: "debt", v: Math.abs(net), sign: a >= 0 ? 1 : -1, lab: net >= 0 ? "Borrowed, after repayments" : "Debt paid down, after new sales" };
+  var B = { k: "cash", v: Math.abs(ch), sign: b >= 0 ? 1 : -1, lab: ch === 0 ? "No change in the cash balance" : ch < 0 ? "Taken from the cash balance" : "Added to the cash balance" };
+  var t = A.sign >= B.sign ? [A, B] : [B, A];
+  return { head: g >= 0 ? "gap" : "surplus", total: Math.abs(g), terms: t, lead: t[0].sign < 0 ? "−" : "", op: t[1].sign >= 0 ? "+" : "−", off: Math.abs(g) - (t[0].sign * t[0].v + t[1].sign * t[1].v) };
+}
+/*eq-end*/
+(function () {
+  "use strict";
+  var $ = MM.$, h = MM.h, s = MM.s;
+  var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  var WDAY = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  var C = { cin: "var(--dc-in)", cout: "var(--dc-out)", debt: "var(--dc-debt)", int: "var(--dc-int)", cus: "var(--dc-cus)", rest: "var(--c-rest)", disc: "var(--dc-discbg)", full: "var(--dc-intfull)" };
+  var D, dd, Y, N, L, S, FY, F0, GN = { dep: {}, wd: {} }, PER = [], per = 0;
+
+  /* millions of dollars -> "$1.36 trillion" / "$166.4 billion" / "$316 million" (short: T / B / M) */
+  function money(m, short) {
+    var a = Math.abs(m), neg = m < 0 ? "−" : "";
+    if (a >= 999950) return neg + "$" + MM.num(a / 1e6, 2) + (short ? "T" : " trillion");
+    if (a >= 999.5) return neg + "$" + MM.num(a / 1e3, 1) + (short ? "B" : " billion");
+    return neg + "$" + MM.num(a, 0) + (short ? "M" : " million");
+  }
+  function bn(m, dec) { return (m < 0 ? "−" : "") + "$" + MM.num(m / 1e3, dec == null ? 0 : dec) + "B"; }
+  /* axis labels: "$0", "$500B", "$1.5T"; anything else: money() */
+  function axis(q) { var a = Math.abs(q); return q === 0 ? "$0" : (q < 0 ? "−" : "") + "$" + (a >= 1e6 ? String(+(a / 1e6).toFixed(2)) + "T" : String(+(a / 1e3).toFixed(1)) + "B"); }
+  function fmt(q, ax) { return ax ? axis(q) : money(q, true); }
+  function pct(v) { return MM.pct(v, 1); }
+  function fyOf(d) { return +d.slice(0, 4) + (d.slice(5, 7) >= "10" ? 1 : 0); }
+  function longDay(d) { var p = d.split("-"); return MONTHS[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function weekDay(d) { var p = d.split("-"); return WDAY[new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay()] + ", " + longDay(d); }
+  function lower(t) { return /^(Medica|Social|Supplemental|Defense|Veterans|Federal Reserve|Postal|Education|Transportation|Homeland|Thrift|State|Agriculture|Energy|Housing)/.test(t) ? t : t.charAt(0).toLowerCase() + t.slice(1); }
+  function the(t) { return /^(Defense|Education|Transportation|State|Agriculture|Energy|Housing and Urban Development) Department|^Postal Service|^Thrift/.test(t) ? "the " + t : lower(t); }
+  /* a group's name inside a sentence */
+  function say(side, k) {
+    if (k === "defense") return "the Defense Department lines";
+    if (k === "unclass") return (side === "dep" ? "deposits" : "payments") + " the Treasury has not yet sorted (“Unclassified”)";
+    if (k === "tsp") return "the Thrift Savings Plan";
+    if (k === "interest") return "interest paid in cash";
+    return the(GN[side][k]);
+  }
+  /* interest counted with the discount on Treasury bills sold (Table III-B). The discount is never part of money out. */
+  function full(o) { return o.wd.interest + o.disc; }
+  /* tooltips: MM.tipOn covers the mouse and the keyboard; a tap or click pins the tip until the next tap elsewhere */
+  var pinned = null;
+  function tipOn(el, make) {
+    MM.tipOn(el, make);
+    el.addEventListener("click", function () { var r = el.getBoundingClientRect(); MM.showTip(make(), r.left + Math.min(r.width / 2, 160), r.top); pinned = el; });
+  }
+  document.addEventListener("pointerdown", function (e) { if (pinned && !pinned.contains(e.target)) { pinned = null; MM.hideTip(); } }, true);
+  /* one tab stop for a list of rows; the arrow keys, Home and End move inside it */
+  function rove(box, label) {
+    var rows = Array.prototype.slice.call(box.children).filter(function (r) { return r.hasAttribute("tabindex"); });
+    box.setAttribute("role", "list"); if (label) box.setAttribute("aria-label", label + " Use the arrow keys to move through the rows.");
+    rows.forEach(function (r, i) { r.setAttribute("tabindex", i ? "-1" : "0"); r.setAttribute("role", "listitem"); });
+    if (box._dcRove) return; box._dcRove = true;
+    box.addEventListener("keydown", function (e) {
+      var rs = Array.prototype.slice.call(box.children).filter(function (r) { return r.hasAttribute("tabindex"); }), i = rs.indexOf(document.activeElement), j = i;
+      if (i < 0) return;
+      if (e.key === "ArrowDown" || e.key === "ArrowRight") j = Math.min(rs.length - 1, i + 1); else if (e.key === "ArrowUp" || e.key === "ArrowLeft") j = Math.max(0, i - 1);
+      else if (e.key === "Home") j = 0; else if (e.key === "End") j = rs.length - 1; else return;
+      e.preventDefault(); rs.forEach(function (r, q) { r.setAttribute("tabindex", q === j ? "0" : "-1"); }); rs[j].focus();
+    });
+  }
+  function list(a) { return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]; }
+  /* "48 cents" or "$1.05" for each dollar of b */
+  function perDollar(a, b) { var c = Math.round(100 * a / b); return c < 100 ? c + " cents" : "$" + (c / 100).toFixed(2); }
+  function observe(box, draw) {
+    if (window.ResizeObserver && !box._dcObs) { var lw = box.clientWidth; box._dcObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lw) > 2) { lw = box.clientWidth; box._dcDraw(); } }); box._dcObs.observe(box); }
+    box._dcDraw = draw;
+  }
+  function srcLine(id, through) { $(id).textContent = "Data through " + longDay(through || D.through) + "."; }
+  function keys(side) { return D.groups[side].map(function (g) { return g[0]; }); }
+
+  /* one period's figures: cin / cout leave out debt sold and repaid */
+  function snap(i) {
+    var o = { cin: Y["in"][i] - Y.debtIn[i], cout: Y.out[i] - Y.debtOut[i], debtIn: Y.debtIn[i], debtOut: Y.debtOut[i], close: dd.close[i], open: D.fyOpen[String(fyOf(dd.d[i]))], disc: Y.billDisc[i], checks: Y.refundChecks[i], dep: {}, wd: {} };
+    keys("dep").forEach(function (k) { o.dep[k] = Y.dep[k][i]; }); keys("wd").forEach(function (k) { o.wd[k] = Y.wd[k][i]; });
+    return o;
+  }
+  function year(f) { var v = D.years[f]; return v ? { cin: v["in"] - v.debtIn, cout: v.out - v.debtOut, debtIn: v.debtIn, debtOut: v.debtOut, open: v.open, close: v.close, disc: v.billDisc, checks: v.refundChecks, dep: v.dep, wd: v.wd } : null; }
+
+  function prep(X) {
+    D = X; dd = D.days; Y = dd.ytd; N = dd.d.length; L = N - 1; FY = D.fy;
+    D.groups.dep.forEach(function (g) { GN.dep[g[0]] = g[1]; }); D.groups.wd.forEach(function (g) { GN.wd[g[0]] = g[1]; });
+    F0 = 0; while (F0 < L && fyOf(dd.d[F0]) !== FY) F0++;      // first statement day of the current fiscal year
+    /* the same point last year: the last statement on or before the same calendar date one year earlier */
+    var p = D.through.split("-"), tgt = (+p[0] - 1) + "-" + p[1] + "-" + (p[1] === "02" && p[2] === "29" ? "28" : p[2]); S = null;
+    for (var i = 0; i < F0; i++) if (dd.d[i] <= tgt && fyOf(dd.d[i]) === FY - 1) S = i;
+    PER = [{ id: "cur", label: "Fiscal " + FY + " so far", span: "October 1, " + (FY - 1) + " to " + longDay(D.through), v: snap(L), cmp: S == null ? null : snap(S),
+      cmpName: S == null ? "" : "the same point a year earlier (October 1, " + (FY - 2) + " to " + longDay(dd.d[S]) + ")", cmpKey: "Same point a year earlier", through: D.through }];
+    Object.keys(D.years).sort().reverse().forEach(function (f) {
+      PER.push({ id: f, label: "Fiscal " + f, span: "October 1, " + (+f - 1) + " to September 30, " + f + ", the whole fiscal year", v: year(f), cmp: year(String(+f - 1)), cmpName: "fiscal " + (+f - 1), cmpKey: "Fiscal " + (+f - 1), through: D.years[f].end });
+    });
+  }
+
+  function glance() {
+    var st = $("stamp"), v = PER[0].v, c = PER[0].cmp, gap = v.cout - v.cin; st.textContent = "";
+    [["Latest statement: ", longDay(D.through)], ["Fiscal " + FY + " began ", "October 1, " + (FY - 1)], ["A new statement each business day, about 4 p.m. Eastern", ""]].forEach(function (q) { st.appendChild(h("li", null, q[0], q[1] ? h("b", { text: q[1] }) : null)); });
+    var days = Math.round((Date.now() - Date.parse(D.through + "T21:00:00Z")) / 864e5);
+    if (days > 7) { $("stale").hidden = false; $("stale").textContent = "The latest statement on this page is for " + longDay(D.through) + ", " + days + " days ago. Newer statements have not been read yet, so the figures below stop at that date."; }
+    $("g-gap-lab").textContent = (gap >= 0 ? "Paid out beyond what came in" : "Came in beyond what was paid out") + ", fiscal " + FY + " so far";
+    $("g-gap").textContent = money(Math.abs(gap), true);
+    $("g-gap-say").textContent = money(v.cout) + " went out and " + money(v.cin) + " came in between October 1, " + (FY - 1) + " and " + longDay(D.through) + ", not counting debt sold or repaid.";
+    if (c) { var g2 = c.cout - c.cin; $("g-gap-delta").textContent = "At the same point a year earlier, " + (g2 >= 0 ? money(g2) + " more had gone out than had come in." : money(-g2) + " more had come in than had gone out."); }
+    $("g-int-lab").textContent = "Interest on the debt, fiscal " + FY + " so far";
+    $("g-int").textContent = money(full(v), true);
+    $("g-int-a").textContent = money(v.wd.interest, true); $("g-int-b").textContent = money(v.disc, true);
+    $("g-int-say").textContent = "Interest paid in cash, mostly on notes and bonds: " + money(v.wd.interest) + ". Counting the discount on Treasury bills as well: " + money(full(v)) + ". Bills are sold for less than they pay back, and the difference is the interest. Over the same days the Defense Department lines came to " + money(v.wd.defense) + " and Medicare to " + money(v.wd.medicare) + ".";
+    var ch = v.close - v.open;
+    $("g-bal").textContent = money(v.close, true);
+    $("g-bal-say").textContent = "in the Treasury General Account at the close of " + longDay(D.through) + ", " + (ch === 0 ? "the same as" : money(Math.abs(ch)) + (ch > 0 ? " more than" : " less than")) + " when the fiscal year began.";
+  }
+
+  /* ---- ranked bars: rows = [{name, v, extra, extraName, cmp, color, sub}]; extra is a second, hatched part stacked on the bar ---- */
+  function barRows(box, rows, total, P, what, label) {
+    var max = 0; rows.forEach(function (r) { max = Math.max(max, r.v + (r.extra || 0), r.cmp || 0); }); box.textContent = "";
+    rows.forEach(function (r) {
+      var bar = h("span", { cls: "dc-bar" }, h("i", { cls: r.extra ? "dc-first" : "", style: "--dc-w:" + Math.max(0, r.v / max).toFixed(4) + ";background:" + r.color }));
+      if (r.extra) bar.appendChild(h("i", { cls: "dc-x", style: "--dc-w:" + Math.max(0, r.extra / max).toFixed(4) }));
+      if (r.cmp != null) bar.appendChild(h("u", { style: "--dc-t:" + Math.max(0, r.cmp / max).toFixed(4) }));
+      var all = r.v + (r.extra || 0);
+      var row = h("div", { cls: "dc-row" + (total ? "" : " dc-noshare"), tabindex: 0 }, h("span", { cls: "dc-nm", text: r.name }), bar, h("span", { cls: "dc-val" }, h("b", { text: money(all, true) }), total ? h("em", { text: pct(100 * r.v / total) }) : null));
+      if (r.sub) row.appendChild(h("span", { cls: "dc-sub", text: r.sub }));
+      tipOn(row, function () {
+        return MM.tipBox(r.name, money(all) + ", " + P.label.replace(/^F/, "f") + (total ? ": " + pct(100 * r.v / total) + " of " + what + "." : "."),
+          r.extra ? money(r.v) + " paid in cash and " + money(r.extra) + " " + r.extraName + "." : null,
+          r.cmp != null ? money(r.cmp) + " in " + P.cmpName + (r.cmp > 0 ? ": " + MM.signed(100 * (all / r.cmp - 1)) + "." : ".") : null, r.tip || null);
+      });
+      box.appendChild(row);
+    });
+    rove(box, label);
+  }
+  function sideRows(side, P, color) {
+    var oth = D.recent[side].filter(function (x) { return x[1] === "other"; }), big = oth.slice().sort(function (p, q) { return (q[2] || 0) - (p[2] || 0); })[0];
+    var rows = keys(side).filter(function (k) { return k !== "other"; }).map(function (k) { return { k: k, name: GN[side][k], v: P.v[side][k], cmp: P.cmp ? P.cmp[side][k] : null, color: color }; });
+    rows.sort(function (a, b) { return b.v - a.v; });
+    rows.forEach(function (r) {
+      if (r.k === "unclass") r.sub = "The Treasury’s own line for " + (side === "dep" ? "deposits" : "payments") + " it has not yet sorted onto an agency’s line.";
+      if (r.k === "tsp") r.sub = side === "dep" ? "Federal workers’ retirement savings going into the plan." : "Federal workers’ retirement savings coming out of the plan, to be invested or paid to savers.";
+      if (side === "wd" && r.k === "refunds") r.sub = "Direct deposit only. Refunds sent as paper checks: " + money(P.v.checks, true) + " issued, reported in another table (Table V) and not added to this row or to the total.";
+      if (side === "wd" && r.k === "interest") r.sub = "Cash interest only. The discount on Treasury bills sold, " + money(P.v.disc, true) + ", is interest too. It is not a line of this table and is not in the total: see Question 2.";
+      if (side === "dep" && r.k === "direct") r.sub = "Estimated and final payments people send in themselves. Includes self-employment tax.";
+    });
+    rows.push({ k: "other", name: (P.id === "cur" ? oth.length + " other lines" : "All other lines"), v: P.v[side].other, cmp: P.cmp ? P.cmp[side].other : null, color: C.rest,
+      sub: (P.id === "cur" && big ? "The largest is “" + big[0] + "”, " + money(big[2], true) + ". " : "") + "Every line is listed at the end of this page." });
+    return rows;
+  }
+  function flows() {
+    var P = PER[per], inR = sideRows("dep", P, C.cin), outR = sideRows("wd", P, C.cout);
+    Array.prototype.forEach.call($("per").children, function (b, i) { b.setAttribute("aria-pressed", i === per ? "true" : "false"); });
+    $("per-span").textContent = P.label + ": " + P.span + ".";
+    $("in-cap").textContent = money(P.v.cin) + " in all, not counting debt sold. Each bar is one group and its share of that total.";
+    $("out-cap").textContent = money(P.v.cout) + " in all, not counting debt repaid. Each bar is one group and its share of that total.";
+    ["in-key", "out-key"].forEach(function (id, i) {
+      var k = $(id); k.textContent = ""; k.appendChild(h("li", null, h("i", { style: "background:" + (i ? C.cout : C.cin) }), P.label));
+      if (P.cmp) k.appendChild(h("li", null, h("i", { cls: "dc-tick" }), P.cmpKey));
+    });
+    barRows($("in-rows"), inR, P.v.cin, P, "the money that came in", "Money that came in, by group, largest first."); barRows($("out-rows"), outR, P.v.cout, P, "the money that went out", "Money that went out, by group, largest first.");
+    function top(rows, tot, sd) { return list(rows.slice(0, 3).map(function (r) { return say(sd, r.k) + " (" + pct(100 * r.v / tot) + ")"; })); }
+    var wh = inR.filter(function (r) { return r.k === "withheld" || r.k === "direct" || r.k === "corporate"; }).reduce(function (a, r) { return a + r.v; }, 0);
+    $("in-read").textContent = "The three largest sources were " + top(inR, P.v.cin, "dep") + ". Income and payroll taxes of all three kinds, withheld, paid directly and corporate, made up " + pct(100 * wh / P.v.cin) + " of the money that came in.";
+    var big = outR.filter(function (r) { return r.k === "ss" || r.k === "medicare" || r.k === "medicaid"; }).reduce(function (a, r) { return a + r.v; }, 0);
+    $("out-read").textContent = "The three largest groups of payments were " + top(outR, P.v.cout, "wd") + ". Social Security, Medicare and Medicaid together made up " + pct(100 * big / P.v.cout) + " of the money that went out, and interest paid in cash " + pct(100 * P.v.wd.interest / P.v.cout) + ".";
+    srcLine("in-src", P.through); srcLine("out-src", P.through);
+  }
+  function periods() {
+    var box = $("per"); box.textContent = "";
+    PER.forEach(function (P, i) { var b = h("button", { type: "button", text: P.label }); b.addEventListener("click", function () { per = i; flows(); }); box.appendChild(b); });
+    flows();
+  }
+
+  /* ---- Q2: interest beside other payments, and beside customs ---- */
+  function interest() {
+    var P = PER[0], v = P.v, c = P.cmp, ks = ["interest", "ss", "medicare", "medicaid", "defense"], F = full(v);
+    function intRow(nm) { return { k: "interest", name: nm, v: v.wd.interest, extra: v.disc, extraName: "of discount on Treasury bills sold", cmp: c ? full(c) : null, color: C.int, sub: money(v.wd.interest, true) + " paid in cash + " + money(v.disc, true) + " discount on Treasury bills sold" }; }
+    var rows = ks.map(function (k) { return k === "interest" ? intRow("Interest on the debt") : { k: k, name: GN.wd[k], v: v.wd[k], cmp: c ? c.wd[k] : null, color: C.rest }; }).sort(function (a, b) { return (b.v + (b.extra || 0)) - (a.v + (a.extra || 0)); });
+    var cap = P.label + ", " + P.span + "." + (c ? " The mark on each bar is the same point a year earlier." : "");
+    $("cmp-cap").textContent = cap; $("cus-cap").textContent = cap;
+    var keyI = [[C.int, "Interest paid in cash, mostly on notes and bonds"], [C.disc, "Discount on Treasury bills sold (Table III-B; not a payment line, not in money out)"]];
+    MM.key($("cmp-key"), keyI.concat([[C.rest, "Other payments"]])); MM.key($("cus-key"), [[C.cus, "Customs deposits"]].concat(keyI));
+    if (c) [$("cmp-key"), $("cus-key")].forEach(function (k) { k.appendChild(h("li", null, h("i", { cls: "dc-tick" }), "Same point a year earlier")); });
+    barRows($("cmp-rows"), rows, 0, P, "", "Interest beside four other payments, largest first.");
+    var rank = rows.map(function (r) { return r.k; }).indexOf("interest"), ord = ["largest", "second largest", "third largest", "fourth largest", "smallest"];
+    var cashRank = ks.map(function (k) { return v.wd[k]; }).sort(function (a, b) { return b - a; }).indexOf(v.wd.interest);
+    $("cmp-read").textContent = "Interest paid in cash came to " + money(v.wd.interest) + ". The discount on Treasury bills sold came to " + money(v.disc) + ": bills are sold for less than they pay back, and the difference is the interest. Together that is " + money(F) + ", the " + ord[rank] + " of these five" + (cashRank !== rank ? " (cash interest alone would be the " + ord[cashRank] + ")" : "") + ". " +
+      "For each dollar of Social Security benefits, " + perDollar(F, v.wd.ss) + " went to interest counted this way (" + perDollar(v.wd.interest, v.wd.ss) + " on cash interest alone). For each dollar on the Defense Department lines, " + perDollar(F, v.wd.defense) + " (" + perDollar(v.wd.interest, v.wd.defense) + "). For each dollar of Medicare, " + perDollar(F, v.wd.medicare) + " (" + perDollar(v.wd.interest, v.wd.medicare) + ")." +
+      (c ? " At the same point a year earlier: " + money(c.wd.interest) + " in cash and " + money(c.disc) + " of bill discount, " + money(full(c)) + " together." : "");
+    barRows($("cus-rows"), [{ name: GN.dep.customs + " (came in)", v: v.dep.customs, cmp: c ? c.dep.customs : null, color: C.cus }, intRow("Interest on the debt (cost)")], 0, P, "", "Customs deposits beside interest.");
+    $("cus-read").textContent = "Customs deposits came to " + money(v.dep.customs) + ": " + perDollar(v.dep.customs, F) + " for each dollar of interest with the bill discount, or " + perDollar(v.dep.customs, v.wd.interest) + " for each dollar of cash interest alone." +
+      (c ? " At the same point a year earlier customs deposits were " + money(c.dep.customs) + ": " + perDollar(c.dep.customs, full(c)) + " and " + perDollar(c.dep.customs, c.wd.interest) + "." : "");
+    ["cmp-src", "cus-src", "run-src", "yr-src"].forEach(function (id) { srcLine(id); });
+    /* running totals through the fiscal year */
+    var x = dd.d.slice(F0), a = Y.wd.interest.slice(F0), b = Y.dep.customs.slice(F0), af = a.map(function (q, i) { return q + Y.billDisc[F0 + i]; });
+    if (x.length < 2) $("run-panel").hidden = true;
+    else {
+      MM.key($("run-key"), [[C.full, "Interest with the bill discount: " + money(af[af.length - 1], true), 1], [C.int, "Interest paid in cash: " + money(a[a.length - 1], true), 1], [C.cus, "Customs deposits: " + money(b[b.length - 1], true), 1]]);
+      MM.line($("run-chart"), { x: x, series: [{ name: "With bills", color: C.full, v: af }, { name: "Cash interest", color: C.int, v: a }, { name: "Customs", color: C.cus, v: b }], pad: 0, zero: 0, mR: 170, fmt: fmt, xTick: monthTick(x, $("run-chart"), 170), tipTitle: function (lab) { return "October 1 to " + MM.day(lab); },
+        aria: "Running totals of interest and customs deposits since October 1, " + (FY - 1) + ". Interest paid in cash reaches " + money(a[a.length - 1]) + ", interest with the discount on Treasury bills " + money(af[af.length - 1]) + " and customs " + money(b[b.length - 1]) + " by " + longDay(D.through) + "." });
+      var best = 0, bi = 1; for (var i = 1; i < a.length; i++) if (a[i] - a[i - 1] > best) { best = a[i] - a[i - 1]; bi = i; }
+      $("run-read").textContent = "Customs deposits arrive a little every day. Cash interest is paid in lumps, because most Treasury notes and bonds pay interest on the 15th or the last day of a month. The largest single step so far this fiscal year was " + money(best) + " in the statement for " + longDay(x[bi]) + ". The bill discount is counted on the day a bill is sold, so the upper line climbs between those steps.";
+    }
+    /* fiscal year by fiscal year */
+    var fys = Object.keys(D.years).sort(), head = h("tr", null, h("th", { text: "Line" }));
+    fys.forEach(function (f) { head.appendChild(h("th", { cls: "n", text: "Fiscal " + f })); });
+    if (c) head.appendChild(h("th", { cls: "n", text: "Fiscal " + (FY - 1) + " to " + MM.dayShort(dd.d[S]) })); head.appendChild(h("th", { cls: "n", text: "Fiscal " + FY + " to " + MM.dayShort(D.through) }));
+    $("yr-head").textContent = ""; $("yr-head").appendChild(head);
+    var tb = $("yr-tbl"); tb.textContent = "";
+    function cell(o, q) { return q[0] === "x" ? (q[1] === "disc" ? o.disc : full(o)) : o[q[0]][q[1]]; }
+    [["wd", "interest", "Interest paid in cash"], ["x", "disc", "Discount on Treasury bills sold (Table III-B)"], ["x", "full", "Interest with the bill discount"], ["wd", "ss"], ["wd", "medicare"], ["wd", "medicaid"], ["wd", "defense"], ["dep", "customs"]].forEach(function (q) {
+      var tr = h("tr", { cls: q[1] === "full" ? "dc-tot" : "" }, h("td", { text: q[2] || GN[q[0]][q[1]] + (q[0] === "dep" ? " (came in)" : "") }));
+      fys.forEach(function (f) { tr.appendChild(h("td", { cls: "n", text: money(cell(year(f), q), true) })); });
+      if (c) tr.appendChild(h("td", { cls: "n", text: money(cell(c, q), true) })); tr.appendChild(h("td", { cls: "n", text: money(cell(v, q), true) }));
+      tb.appendChild(tr);
+    });
+    $("yr-cap").textContent = "Whole fiscal years from fiscal " + fys[0] + ", then this fiscal year so far" + (c ? " beside the same point a year earlier" : "") + ". The last " + (c ? "two columns cover" : "column covers") + " part of a year only. The bill discount is not a payment line and is in no money-out total.";
+    if (fys.length > 1) {
+      var f0 = fys[0], f1 = fys[fys.length - 1], y0 = year(f0), y1 = year(f1);
+      $("yr-read").textContent = "Interest with the bill discount was " + money(full(y0)) + " in fiscal " + f0 + " and " + money(full(y1)) + " in fiscal " + f1 + " (cash interest alone: " + money(y0.wd.interest) + " and " + money(y1.wd.interest) + "). The Defense Department lines were " + money(y0.wd.defense) + " and " + money(y1.wd.defense) + ". Customs deposits were " + money(y0.dep.customs) + " and " + money(y1.dep.customs) + ".";
+    }
+    var note = "What counts as interest here. The statement’s interest line, “Interest on Treasury Securities”, is interest paid in cash, mostly the twice-yearly payments on notes and bonds. Treasury bills pay no separate interest: they are sold for less than they pay back, and the difference is the interest. The Treasury reports that discount in Table III-B of the statement, counted on the day a bill is sold. It is not a withdrawal line of Table II, so it is in no money-out total on this page. We show it beside the interest line so that the comparisons do not leave out the cost of bills.";
+    $("int-note").textContent = note; $("n-int").textContent = note.replace("What counts as interest here. ", "");
+  }
+  /* month labels for a daily axis. Works out, from the measured width of the labels, how many months to skip so that
+     no two labels touch; the first label of each calendar year carries the year. */
+  function monthTick(x, box, mR) {
+    var keep = {};
+    function plan() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, mL = 52, pw = w - mL - (small ? 14 : mR), n = x.length, c = [], i, out = {};
+      var t = box.querySelector("svg text"), cv = monthTick.cv || (monthTick.cv = document.createElement("canvas").getContext("2d")), fs = t ? getComputedStyle(t) : null;
+      if (cv && fs) cv.font = fs.fontWeight + " " + fs.fontSize + " " + fs.fontFamily;
+      function width(lab) { var m = cv && fs ? cv.measureText(lab).width : 0; return Math.max(m, lab.length * 6.4) + 2; }
+      for (i = 0; i < n; i++) if (!i || x[i - 1].slice(0, 7) !== x[i].slice(0, 7)) c.push(i);
+      [1, 2, 3, 4, 6, 12, 24].some(function (k) {
+        var right = -1e9, lastPx = -1e9, yr = "", ok = true; out = {};
+        for (var j = 0; j < c.length && ok; j += k) {
+          i = c[j]; var lab = MONTHS[+x[i].slice(5, 7) - 1].slice(0, 3), withYr = x[i].slice(0, 4) !== yr; if (withYr) lab += " " + x[i].slice(0, 4);
+          var px = mL + pw * i / (n - 1), tw = width(lab), l = i === 0 ? px : px - tw / 2;
+          if (l + tw > w - 2) continue;                                   // would run off the right edge: leave this one out
+          if (l < right + 10 || px - lastPx < 44) { ok = false; break; }   // 44 px is the chart kit's own minimum
+          out[i] = lab; right = l + tw; lastPx = px; if (withYr) yr = x[i].slice(0, 4);
+        }
+        return ok;
+      });
+      return out;
+    }
+    return function (lab, i) { if (i === 0) keep = plan(); return keep[i] == null ? null : keep[i]; };
+  }
+
+  /* ---- Q3: this year against the same point last year ---- */
+  function versus() {
+    var P = PER[0], v = P.v, c = P.cmp;
+    if (!c) { $("versus").hidden = true; return; }
+    $("vs-lede").textContent = "Fiscal " + FY + " through " + longDay(D.through) + ", beside fiscal " + (FY - 1) + " through " + longDay(dd.d[S]) + ". Groups are in order of the size of the change in dollars, with the row of other lines last.";
+    function side(sd, boxId, color, capId, keyId, readId, tot, tot0, word) {
+      var rows = keys(sd).map(function (k) { return { k: k, name: GN[sd][k], v: v[sd][k], c: c[sd][k] }; }).sort(function (a, b) { return (a.k === "other") - (b.k === "other") || Math.abs(b.v - b.c) - Math.abs(a.v - a.c); });
+      var max = 0, box = $(boxId), SHOW = 8, more = null; rows.forEach(function (r) { max = Math.max(max, r.v, r.c); }); box.textContent = "";
+      if (rows.length > SHOW + 2) { more = h("div", { cls: "dc-pairs" }); }
+      rows.forEach(function (r, ri) {
+        var ch = r.v - r.c, row = h("div", { cls: "dc-pair", tabindex: 0 }, h("span", { cls: "dc-nm", text: r.name }),
+          h("span", { cls: "dc-ch" }, h("b", { text: (ch > 0 ? "+" : ch < 0 ? "−" : "") + money(Math.abs(ch), true).replace("−", "") }), r.c > 0 ? h("em", { text: MM.signed(100 * (r.v / r.c - 1)) }) : null),
+          h("span", { cls: "dc-pb" }, h("i", { style: "--dc-w:" + Math.max(0, r.v / max).toFixed(4) + ";background:" + (r.k === "other" ? C.rest : color) }), h("b", { text: money(r.v, true) })),
+          h("span", { cls: "dc-pb dc-was" }, h("i", { style: "--dc-w:" + Math.max(0, r.c / max).toFixed(4) }), h("b", { text: money(r.c, true) })));
+        tipOn(row, function () { return MM.tipBox(r.name, "Fiscal " + FY + " to " + MM.day(D.through) + ": " + money(r.v) + ".", "Fiscal " + (FY - 1) + " to " + MM.day(dd.d[S]) + ": " + money(r.c) + ".", "Change: " + (ch >= 0 ? "+" : "−") + money(Math.abs(ch)).replace("−", "") + (r.c > 0 ? " (" + MM.signed(100 * (r.v / r.c - 1)) + ")." : ".")); });
+        (more && ri >= SHOW ? more : box).appendChild(row);
+      });
+      var old = box.parentNode.querySelector("details.dc-more"); if (old) old.parentNode.removeChild(old);
+      if (more) { var det = h("details", { cls: "sm-d dc-more" }, h("summary", { text: "See the other " + (rows.length - SHOW) + " groups" }), more); box.parentNode.insertBefore(det, box.nextSibling); rove(more, "The other groups."); }
+      rove(box, "Money that " + word + ", this fiscal year beside the same point a year earlier.");
+      $(capId).textContent = money(tot) + " " + word + " so far this fiscal year, against " + money(tot0) + " at the same point a year earlier: " + MM.signed(100 * (tot / tot0 - 1)) + ".";
+      MM.key($(keyId), [[color, "Fiscal " + FY + " to " + MM.dayShort(D.through)], ["var(--dc-was)", "Fiscal " + (FY - 1) + " to " + MM.dayShort(dd.d[S])]]);
+      var named = rows.filter(function (r) { return r.k !== "other"; }), up = named.filter(function (r) { return r.v > r.c; }), dn = named.filter(function (r) { return r.v < r.c; }).sort(function (a, b) { return (a.v - a.c) - (b.v - b.c); });
+      var t = "";
+      up.sort(function (a, b) { return (b.v - b.c) - (a.v - a.c); });
+      if (up.length) t += "The largest rise was in " + say(sd, up[0].k) + ", up " + money(up[0].v - up[0].c) + (up[0].c > 0 ? " (" + MM.signed(100 * (up[0].v / up[0].c - 1)) + ")" : "") + ". ";
+      if (dn.length) t += "The largest fall was in " + say(sd, dn[0].k) + ", down " + money(dn[0].c - dn[0].v) + (dn[0].c > 0 ? " (" + MM.signed(100 * (dn[0].v / dn[0].c - 1)) + ")" : "") + ". ";
+      $(readId).textContent = t + up.length + " of the " + named.length + " named groups are higher than a year earlier and " + dn.length + " are lower." +
+        (sd === "wd" ? " Two figures from other tables of the statement are not in this list or in the totals. The discount on Treasury bills sold, which is interest: " + money(v.disc) + ", against " + money(c.disc) + " a year earlier. Tax refunds sent as paper checks: " + money(v.checks) + ", against " + money(c.checks) + "." : "");
+    }
+    side("dep", "vs-in", C.cin, "vs-in-cap", "vs-in-key", "vs-in-read", v.cin, c.cin, "came in");
+    side("wd", "vs-out", C.cout, "vs-out-cap", "vs-out-key", "vs-out-read", v.cout, c.cout, "went out");
+    srcLine("vs-in-src"); srcLine("vs-out-src");
+  }
+
+  /* ---- Q4: the gap and how it was covered ---- */
+  function gap() {
+    var P = PER[0], v = P.v, x = dd.d.slice(F0), a = [], b = [], i;
+    for (i = F0; i <= L; i++) { a.push(Y["in"][i] - Y.debtIn[i]); b.push(Y.out[i] - Y.debtOut[i]); }
+    if (x.length < 2) $("cum-panel").hidden = true;
+    else {
+      MM.key($("cum-key"), [[C.cout, "Went out: " + money(v.cout, true), 1], [C.cin, "Came in: " + money(v.cin, true), 1]]);
+      MM.line($("cum-chart"), { x: x, series: [{ name: "Went out", color: C.cout, v: b }, { name: "Came in", color: C.cin, v: a }], pad: 0, zero: 0, mR: 150, fmt: fmt, xTick: monthTick(x, $("cum-chart"), 150), tipTitle: function (lab) { return "October 1 to " + MM.day(lab); },
+        aria: "Running totals of money that came in and money that went out since October 1, " + (FY - 1) + ", not counting debt. By " + longDay(D.through) + ", " + money(v.cout) + " had gone out and " + money(v.cin) + " had come in." });
+      var g = v.cout - v.cin;
+      $("cum-read").textContent = "By " + longDay(D.through) + ", " + money(v.cout) + " had gone out and " + money(v.cin) + " had come in. " + (g >= 0 ? "For each dollar that came in, $" + (v.cout / v.cin).toFixed(2) + " went out." : "For each dollar that went out, $" + (v.cin / v.cout).toFixed(2) + " came in.");
+    }
+    function cover(o) { return dcCover(o.cout - o.cin, o.debtIn - o.debtOut, o.close - o.open); }
+    function coverSay(o) {
+      var g = o.cout - o.cin, net = o.debtIn - o.debtOut, ch = o.close - o.open;
+      return (g >= 0 ? money(g) + " more went out than came in. " : money(-g) + " more came in than went out. ") +
+        (net >= 0 ? "The Treasury borrowed " + money(net) + " more than it repaid" : "The Treasury repaid " + money(-net) + " more debt than it sold") + ", and the cash balance " + (ch === 0 ? "did not change" : (ch < 0 ? "fell" : "rose") + " by " + money(Math.abs(ch))) + ".";
+    }
+    var k = cover(v), eq = $("eq"); eq.textContent = "";
+    function tile(lab, val, sub, cls) { return h("div", { cls: "dc-t" + (cls ? " " + cls : "") }, h("span", { text: lab }), h("b", { text: val }), h("em", { text: sub })); }
+    function op(t) { return h("span", { cls: "dc-op", "aria-hidden": "true", text: t }); }
+    var subs = { debt: money(v.debtIn, true) + " of debt sold, " + money(v.debtOut, true) + " repaid", cash: money(v.open, true) + " on October 1, " + money(v.close, true) + " now" };
+    eq.appendChild(tile(k.head === "gap" ? "The gap" : "The surplus of cash", money(k.total, true), k.head === "gap" ? money(v.cout, true) + " out, " + money(v.cin, true) + " in" : money(v.cin, true) + " in, " + money(v.cout, true) + " out", "dc-t-gap"));
+    eq.appendChild(op("="));
+    eq.appendChild(tile(k.terms[0].lab, k.lead + money(k.terms[0].v, true), subs[k.terms[0].k], "dc-t-" + k.terms[0].k));
+    eq.appendChild(op(k.op));
+    eq.appendChild(tile(k.terms[1].lab, money(k.terms[1].v, true), subs[k.terms[1].k], "dc-t-" + k.terms[1].k));
+    $("eq-h").textContent = (k.head === "gap" ? "How the gap was covered, " : "Where the extra cash went, ") + P.label.replace(/^F/, "f");
+    $("eq-cap").textContent = P.span.replace(/^O/, "From O").replace(" to ", " through ") + ". Money out minus money in equals net borrowing minus the change in the cash balance." + (k.off ? " The three figures here differ by " + money(Math.abs(k.off)) + " because the Treasury rounds each to the nearest million." : "");
+    $("eq-read").textContent = coverSay(v);
+    $("eq-roll").textContent = "Most debt sold replaces debt that comes due. Of the " + money(v.debtIn) + " raised by selling debt, " + money(Math.min(v.debtIn, v.debtOut)) + " (" + pct(100 * Math.min(v.debtIn, v.debtOut) / v.debtIn) + ") went to repay holders of maturing debt.";
+    var fl = String(FY - 1), yv = year(fl);
+    if (yv) $("eq-last").textContent = "In fiscal " + fl + " as a whole, " + money(yv.cout) + " went out and " + money(yv.cin) + " came in. " + coverSay(yv);
+    srcLine("cum-src"); srcLine("eq-src");
+  }
+
+  /* ---- Q5: the cash balance ---- */
+  function balance() {
+    var x = dd.d, v = dd.close, hi = 0, lo = 0, i;
+    for (i = 1; i < N; i++) { if (v[i] > v[hi]) hi = i; if (v[i] < v[lo]) lo = i; }
+    MM.line($("bal-chart"), { x: x, series: [{ name: "Balance", color: C.cin, v: v }], pad: 0, zero: 0, mR: 130, fmt: fmt, xTick: monthTick(x, $("bal-chart"), 130), tipTitle: function (lab) { return "Close of " + MM.day(lab); },
+      aria: "Closing balance of the Treasury General Account each business day from " + longDay(x[0]) + " to " + longDay(x[L]) + ". The latest balance is " + money(v[L]) + "." });
+    $("bal-h").textContent = "Closing balance of the Treasury General Account, " + MONTHS[+x[0].slice(5, 7) - 1] + " " + x[0].slice(0, 4) + " to " + MONTHS[+x[L].slice(5, 7) - 1] + " " + x[L].slice(0, 4);
+    var ch = v[L] - dd.open[L];
+    $("bal-read").textContent = "The account held " + money(v[L]) + " at the close of " + longDay(x[L]) + ", " + (ch === 0 ? "unchanged from" : money(Math.abs(ch)) + (ch > 0 ? " more than" : " less than")) + " the day before. Since " + longDay(x[0]) + " the highest close was " + money(v[hi]) + " on " + longDay(x[hi]) + " and the lowest was " + money(v[lo]) + " on " + longDay(x[lo]) + ".";
+    srcLine("bal-src");
+  }
+
+  /* ---- Q6: one day ---- */
+  var sel = 0, R, off, drawCols;
+  function dayFig(j) { var i = off + j; return { d: R.d[j], cin: dd["in"][i] - dd.debtIn[i], cout: dd.out[i] - dd.debtOut[i], debtIn: dd.debtIn[i], debtOut: dd.debtOut[i], open: dd.open[i], close: dd.close[i] }; }
+  function oneDay() {
+    R = D.recent; off = N - R.d.length; sel = R.d.length - 1;
+    var box = $("cols"), n = R.d.length, F = []; for (var j = 0; j < n; j++) F.push(dayFig(j));
+    MM.key($("cols-key"), [[C.cin, "Came in"], [C.cout, "Went out"]]);
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 220 : 260, mL = 46, mR = 6, mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB, max = 0, lo = 0;
+      F.forEach(function (f) { max = Math.max(max, f.cin, f.cout); lo = Math.min(lo, f.cin, f.cout); });
+      var T = MM.ticks(lo, max, small ? 3 : 5), st = T.length > 1 ? T[1] - T[0] : 1; if (T[T.length - 1] < max) T.push(T[T.length - 1] + st); if (T[0] > lo) T.unshift(T[0] - st); max = T[T.length - 1]; lo = T[0];
+      var Yp = function (q) { return mT + ph * (max - q) / (max - lo); }, slot = pw / n, bw = Math.max(2, Math.min(14, slot * 0.36));
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": "Money that came in and money that went out on each of the latest " + n + " business days, not counting debt. The text below reads the chosen day." }); box.appendChild(svg);
+      T.forEach(function (q) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Yp(q), y2: Yp(q), "class": q === 0 ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Yp(q) + 4, "text-anchor": "end" }); t.textContent = axis(q); svg.appendChild(t); });
+      var hl = s("rect", { y: mT - 4, width: slot, height: ph + 8, rx: 4, "class": "dc-hl" }); svg.appendChild(hl);
+      var lastX = -99;
+      F.forEach(function (f, j) {
+        var cx = mL + slot * (j + 0.5);
+        [[f.cin, C.cin, -bw - 0.5], [f.cout, C.cout, 0.5]].forEach(function (q) { var y0 = Yp(Math.max(0, q[0])), y1 = Yp(Math.min(0, q[0])); svg.appendChild(s("rect", { x: cx + q[2], y: y0, width: bw, height: Math.max(1, y1 - y0), rx: Math.min(2, bw / 2), style: "fill:" + q[1] })); });
+        if (cx - lastX >= 46 && (j === 0 || j === n - 1 || (j % 5 === 0 && mL + slot * (n - 0.5) - cx >= 46))) { lastX = cx; var edge = j === n - 1 && cx + 24 > w - 2, t = s("text", { x: edge ? w - 2 : cx, y: ht - 7, "text-anchor": edge ? "end" : "middle" }); t.textContent = MM.dayShort(f.d); svg.appendChild(t); }
+        var hit = s("rect", { x: mL + slot * j, y: mT - 4, width: slot, height: ph + 8, fill: "transparent", style: "cursor:pointer" }); svg.appendChild(hit);
+        hit.addEventListener("pointermove", function (e) { MM.showTip(MM.tipRows(MM.day(f.d), [[C.cin, "Came in", money(f.cin, true)], [C.cout, "Went out", money(f.cout, true)]]), e.clientX, e.clientY); });
+        hit.addEventListener("pointerleave", MM.hideTip);
+        hit.addEventListener("click", function () { pick(j); });
+      });
+      draw.place = function () { hl.setAttribute("x", mL + slot * sel); }; draw.place();
+    }
+    drawCols = draw; draw(); observe(box, draw);
+    var sl = $("day-sel"); sl.textContent = "";
+    R.d.forEach(function (d, j) { sl.appendChild(h("option", { value: j, text: weekDay(d) })); });
+    sl.addEventListener("change", function () { pick(+sl.value); });
+    $("day-prev").addEventListener("click", function () { pick(Math.max(0, sel - 1)); });
+    $("day-next").addEventListener("click", function () { pick(Math.min(n - 1, sel + 1)); });
+    $("day-last").addEventListener("click", function () { pick(n - 1); });
+    pick(sel); srcLine("day-src");
+  }
+  function pick(j) {
+    sel = j; var n = R.d.length, f = dayFig(j); $("day-sel").value = j; if (drawCols && drawCols.place) drawCols.place();
+    $("day-prev").disabled = j === 0; $("day-next").disabled = j === n - 1; $("day-last").disabled = j === n - 1;
+    $("day-h").textContent = weekDay(f.d);
+    var g = f.cout - f.cin;
+    $("day-say").textContent = money(f.cin) + " came in and " + money(f.cout) + " went out, not counting debt: " + (g === 0 ? "the same amount each way." : money(Math.abs(g)) + (g > 0 ? " more out than in." : " more in than out."));
+    function tops(side, olId) {
+      var sum = {}, ol = $(olId); R[side].forEach(function (ln) { if (ln[1] !== "other") sum[ln[1]] = (sum[ln[1]] || 0) + ln[3][j]; });
+      var a = Object.keys(sum).map(function (k) { return [k, sum[k]]; }).filter(function (q) { return q[1] > 0; }).sort(function (p, q) { return q[1] - p[1]; }).slice(0, 3); ol.textContent = "";
+      a.forEach(function (q) { ol.appendChild(h("li", null, h("span", { text: GN[side][q[0]] }), h("b", { text: money(q[1], true) }))); });
+      if (!a.length) ol.appendChild(h("li", null, h("span", { text: "No named group had a payment this day." })));
+    }
+    tops("wd", "day-out"); tops("dep", "day-in");
+    var net = f.debtIn - f.debtOut;
+    $("day-debt").textContent = "The Treasury also raised " + money(f.debtIn) + " by selling debt and paid " + money(f.debtOut) + " to holders of debt that came due: " + (net === 0 ? "no change in borrowing." : money(Math.abs(net)) + (net > 0 ? " of new borrowing, after repayments." : " of debt paid down, after new sales."));
+    $("day-bal").textContent = "The account opened the day with " + money(f.open) + " and closed with " + money(f.close) + ".";
+    /* every line of the day, largest first; three columns kept narrow enough for a phone */
+    var tb = $("day-tbl"), rows = []; tb.textContent = "";
+    R.dep.forEach(function (ln) { if (ln[3][j]) rows.push([ln[0], GN.dep[ln[1]], ln[3][j], null]); }); R.wd.forEach(function (ln) { if (ln[3][j]) rows.push([ln[0], GN.wd[ln[1]], null, ln[3][j]]); });
+    rows.sort(function (p, q) { return Math.abs(q[2] || q[3]) - Math.abs(p[2] || p[3]); });
+    rows.unshift(["Public Debt Cash Issues (Table IIIB)", "Debt sold", f.debtIn, null], ["Public Debt Cash Redemp. (Table IIIB)", "Debt repaid", null, f.debtOut]);
+    rows.forEach(function (r) { tb.appendChild(h("tr", null, h("td", { text: r[0] }), h("td", { text: r[1] }), h("td", { cls: "n", text: r[2] == null ? "" : money(r[2], true) }), h("td", { cls: "n", text: r[3] == null ? "" : money(r[3], true) }))); });
+    tb.appendChild(h("tr", { cls: "dc-tot" }, h("td", { text: "Treasury General Account total" }), h("td", null), h("td", { cls: "n", text: money(f.cin + f.debtIn, true) }), h("td", { cls: "n", text: money(f.cout + f.debtOut, true) })));
+  }
+
+  /* ---- method: the mapping, line by line ---- */
+  function method() {
+    var tb = $("map-tbl"), n = 0; tb.textContent = "";
+    [["dep", "came in"], ["wd", "went out"]].forEach(function (q) {
+      var order = keys(q[0]), lines = D.recent[q[0]].slice().sort(function (a, b) { return order.indexOf(a[1]) - order.indexOf(b[1]) || (b[2] || 0) - (a[2] || 0); });
+      tb.appendChild(h("tr", { cls: "dc-tot" }, h("td", { text: "Money that " + q[1] }), h("td", null), h("td", { cls: "n", text: money(PER[0].v[q[0] === "dep" ? "cin" : "cout"], true) })));
+      lines.forEach(function (ln) { n++; tb.appendChild(h("tr", null, h("td", { text: ln[0] }), h("td", { text: GN[q[0]][ln[1]] }), h("td", { cls: "n", text: ln[2] == null ? "not in the latest statement" : money(ln[2], true) }))); });
+    });
+    $("map-cap").textContent = n + " lines appeared in the latest " + D.recent.d.length + " statements. Names are the Treasury’s own. Amounts are the Treasury’s running totals for fiscal " + FY + " through " + longDay(D.through) + ". The two debt lines are not in this list.";
+    var u = D.unmapped || [];
+    $("n-new").textContent = u.length ? " Waiting for a look now: " + u.join("; ") + "." : "";
+    var v = PER[0].v;
+    $("n-ref").textContent = "Tax refunds. The refund group holds the two direct-deposit lines of Table II, " + money(v.wd.refunds) + " so far this fiscal year. Table II has no separate line for refunds mailed as paper checks. Table V of the statement reports refund checks issued: " + money(v.checks) + " over the same days, which is " + pct(100 * v.checks / (v.checks + v.wd.refunds)) + " of the two together. We show that figure next to the refund group and do not add it to any total, because Table II does not show on which line a check is counted when it is cashed.";
+  }
+
+  MM.load("../data/daily-checkbook.json", [prep, glance, periods, interest, versus, gap, balance, oneDay, method]);
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+# Refresh data/daily-checkbook.json for research/daily-checkbook.html (the Daily Treasury Statement, in plain groups).
+# The Treasury publishes each statement by 4:00 p.m. Eastern on the next business day. 4 p.m. Eastern is 20:00 UTC
+# in summer and 21:00 UTC in winter. So: Monday to Friday at 20:17 and 21:17 UTC, once more at 22:47 UTC for a late
+# statement, and the next morning at 11:17 UTC (Tuesday to Saturday) as a catch-up.
+# A run that finds nothing new commits nothing. If the download or a check fails, fetch.py keeps the last published
+# numbers and the run stays green with the reason in the log.
+name: fetch daily checkbook data
+on:
+  schedule:
+    - cron: "17 20,21 * * 1-5"
+    - cron: "47 22 * * 1-5"
+    - cron: "17 11 * * 2-6"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: dailycheckbook, cancel-in-progress: false }
+jobs:
+  dailycheckbook:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 research-src/daily-checkbook/fetch.py --selfcheck && python3 research-src/daily-checkbook/fetch.py
+      - run: 'tools/commit_data.sh "data: daily checkbook" data/daily-checkbook.json'
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods
