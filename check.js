@@ -275,9 +275,9 @@ ok(M.econSlow({ freq: "monthly" }) && M.econSlow({ freq: "weekly" }) && !M.econS
         const age = (today - Date.parse(m.asof + "T12:00:00Z") / 1000) / day;
         // quarterly is dated by its quarter's first day and lands ~3 months after it ends; yearly (IMF WEO) is the last
         // full year, so 2025-01-01 stays the newest until the April 2027 WEO: ~820 days at worst
-        // ponytail: monthly 100 -> 125 (10-10). A monthly number is dated the 1st of its month; Case-Shiller (homes) lands the last Tuesday
-        // of the month after next, so July (2026-07-01) stays the newest until 2026-10-27 = 118 days old; BTS/AAR freight (rail, TSI, truck
-        // tonnage) and IMF gold USA sit on July the same way. FRED's own newest row for all of them was 2026-07-01 on 10-10, so the
+        // ponytail: monthly 100 -> 125 (10-10). A monthly number is dated the 1st of its month; the FHFA house price index (homes) lands the last
+        // Tuesday of the month after next, so July (2026-07-01) stays the newest until 2026-10-27 = 118 days old; BTS/AAR freight (rail, TSI, truck
+        // tonnage) and IMF gold USA sit on July the same way. The publishers' newest row for all of them was 2026-07-01 on 10-10, so the
         // source was current, the limit too tight. Ceiling: a series stalled for under 125 days is not caught. Upgrade: a per-series lag.
         const limit = { "5min": 10, daily: 10, weekly: 21, monthly: 125, quarterly: 300, yearly: 850 }[m.freq];
         // staleness is REPORTED, never a failure (11-10): one old series (goldUSA, 126 days, on 11-03) failed this check, which
@@ -294,9 +294,20 @@ ok(M.econSlow({ freq: "monthly" }) && M.econSlow({ freq: "weekly" }) && !M.econS
         if (m.freq === "5min") ok(m.bars.length >= 1 && m.bars[m.bars.length - 1][0] === m.last_time && m.bars[m.bars.length - 1][1] === m.last, `${m.key}: the newest bar IS the last price`);
       }
     }
+    // FRED's terms forbid storing its data (12-30): no member names it as a source, and the series whose only origin is a private company are gone
+    ok(all.every(m => !/\bFRED\b/.test(m.src)) && !/FRED/.test(e.source), "economy: no member or source line names FRED");
+    for (const k of ["bojAssets", "sentiment", "cassShip", "cassSpend", "igSpread", "hySpread"]) ok(!seen.has(k), `economy: ${k} (a private company's series) is not shown`);
+    {
+      const h = all.find(x => x.key === "homes"), c = all.find(x => x.key === "claims");
+      // claims are shown only while the Labor Department's file is within 21 days of now; the band is the reader's own (50,000 to 10 million)
+      ok(!c || (c.last > 50000 && c.last < 10000000 && c.prev > 50000 && c.prev < 10000000), `economy: claims ${c && c.last} sit in the reader's band`);
+      ok(c || e.missing.some(x => x.name === "Jobless claims" && /behind/.test(x.why)), "economy: claims are shown, or listed as not shown because the file is behind");
+      ok(!h || (/Federal Housing Finance Agency/.test(h.src) && /FHFA/.test(h.name)), "economy: home values are the FHFA index, labeled so");
+      ok(!c || /Department of Labor/.test(c.src), "economy: jobless claims come from the Department of Labor");
+    }
     // everything the client named is either live or listed as missing WITH a reason: nothing silently dropped
     const asked = { brent: "Brent", wti: "WTI", natgas: "gas", gold: "Gold", silver: "Silver", copper: "Copper", steel: "steel", cobalt: "Cobalt",
-      corn: "Corn", soy: "Soybeans", cotton: "Cotton", coffee: "Coffee", wheat: "Wheat", t10y: "10-year", mortgage: "mortgage", sentiment: "sentiment",
+      corn: "Corn", soy: "Soybeans", cotton: "Cotton", coffee: "Coffee", wheat: "Wheat", t10y: "10-year", mortgage: "mortgage", sentiment: "sentiment", claims: "Jobless",
       payrolls: "Jobs", spending: "spending", cpi: "Consumer prices", unemp: "Unemployment", retail: "Retail" };
     for (const [key, word] of Object.entries(asked)) {
       const live = seen.has(key), miss = e.missing.find(x => x.name.toLowerCase().includes(word.toLowerCase()));
@@ -306,10 +317,10 @@ ok(M.econSlow({ freq: "monthly" }) && M.econSlow({ freq: "weekly" }) && !M.econS
     // central-bank numbers come from a CSV with unit scales (ounces vs tonnes, USD vs local, trillions): a wrong scale is
     // off by 1000x, so pin each to its real-world band (gold: US ~8,133 t, Germany ~3,350 t, China ~2,300 t; COFER ~$13 tn, USD ~57%; Fed/ECB in $/€ trillion, BoJ ¥ trillion)
     const band = { goldUSA: [7500, 8800], goldDEU: [3000, 3700], goldITA: [2200, 2700], goldFRA: [2200, 2700], goldCHN: [1800, 3500], goldIND: [600, 1200],
-      goldPOL: [300, 1200], goldTUR: [300, 1300], fxReserves: [8, 20], usdShare: [40, 75], fedAssets: [5, 9], ecbAssets: [4, 9], bojAssets: [450, 950],
+      goldPOL: [300, 1200], goldTUR: [300, 1300], fxReserves: [8, 20], usdShare: [40, 75], fedAssets: [5, 9], ecbAssets: [4, 9],
       boeAssets: [500, 1500], pbocAssets: [30000, 90000], snbAssets: [500, 1500],
       // Clark 10-19 bonds + crypto: futures quote in % of face, yields and spreads in %, coins in $ (a satoshi or cents slip is 1e2..1e8 off)
-      zt: [90, 115], zn: [90, 140], zb: [80, 180], t2y: [0, 10], tips10: [-2, 6], igSpread: [0.3, 5], hySpread: [1.5, 25],
+      zt: [90, 115], zn: [90, 140], zb: [80, 180], t2y: [0, 10], tips10: [-2, 6], gzSpread: [0.3, 6], homes: [150, 1200],
       de10: [-1, 8], uk10: [0, 10], jp10: [-1, 6], btc: [5000, 500000], eth: [200, 30000], sol: [10, 2000], xrp: [0.2, 20], bnb: [100, 5000], doge: [0.005, 2] };
     for (const [key, [lo, hi]] of Object.entries(band)) {
       const m = all.find(x => x.key === key);
@@ -326,6 +337,7 @@ ok(M.econSlow({ freq: "monthly" }) && M.econSlow({ freq: "weekly" }) && !M.econS
   const page = fs.readFileSync(path.join(__dirname, "economy.html"), "utf8");
   ok(page.includes('DATA_URL = "data/economy.json"') && !/Math\.random/.test(page), "economy.html: reads data/economy.json only, no random numbers");
   ok(/<dt>Dates<\/dt>/.test(page) && /never called live/.test(page), "economy.html: help says slow numbers carry their own date");
+  ok(!/FRED/.test(page) && !/Bank of Japan/.test(page), "economy.html: no FRED credit and no Bank of Japan credit line (the member is not shown)");
 }
 
 // brand (Clark 10-08): six-cell hex mark + serif wordmark in both headers, and the exact Humble credit line as one link

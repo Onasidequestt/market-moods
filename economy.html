@@ -235,10 +235,10 @@
     <dt>Size</dt><dd>A bigger move is a bigger blob. There is no market value to size a price by.</dd>
     <dt>Motion</dt><dd>Restless when the last hour's prints were choppy. Weekly and monthly numbers have no last hour, so they drift slowly.</dd>
     <dt>Move</dt><dd id="helpUnits">Prices: percent change on the previous close. Rates, yields and bond spreads: change in basis points (10 bp counts as 1%). Bond futures and coins: percent change; crypto trades around the clock, so its move is since midnight UTC. Unemployment: change in points (0.1 pt counts as 1%). Jobs: thousands added (150k counts as 1%). Trade balance: change in dollars ($20 bn counts as 1%); the US runs a deficit, so a wider gap is a fall. World government debt: change in points of world GDP (1 pt counts as 1%), an IMF estimate. Prices, sales, spending, debts and freight: percent change on the previous reading.</dd>
-    <dt>Dates</dt><dd>Prices are delayed by about 10 minutes while their market is open, and say "closed" with the time of the last print when it is not. Weekly, monthly, quarterly and yearly numbers carry the period of the reading itself (federal debt: its quarter, with the quarter-end figure appearing a few days after the quarter ends; world debt: the last full year), and are never called live. Daily bond numbers (the 2-year, the real 10-year and the spreads) are the last business day's close.</dd>
+    <dt>Dates</dt><dd>Prices are delayed by about 10 minutes while their market is open, and say "closed" with the time of the last print when it is not. Weekly, monthly, quarterly and yearly numbers carry the period of the reading itself (federal debt: its quarter, with the quarter-end figure appearing a few days after the quarter ends; world debt: the last full year), and are never called live. Daily bond numbers (the 2-year and the real 10-year) are the last business day's close. The corporate bond spread is a monthly figure from the Federal Reserve.</dd>
     <dt>A group's move</dt><dd>The plain average of its members' moves. A group with market prices averages only those; the economy blob averages its slow numbers, each at its own date.</dd>
   </dl>
-  <p class="src" id="src">Data: Yahoo Finance; the Federal Reserve, U.S. Treasury, Bureau of Labor Statistics, Census Bureau, Bureau of Economic Analysis, Bureau of Transportation Statistics, ECB, OECD, Freddie Mac, the IMF and BIS; FRED for a few series.</p>
+  <p class="src" id="src">Data: Yahoo Finance; the Federal Reserve, U.S. Treasury, Bureau of Labor Statistics, Census Bureau, Bureau of Economic Analysis, Bureau of Transportation Statistics, Department of Labor, Federal Housing Finance Agency, ECB, OECD, Freddie Mac, the IMF and BIS.</p>
   <p class="src" id="srcMissing" hidden></p>
   <p class="themeRow"><button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button><span>Easier reading in daylight. Applies to every Market Moods page.</span></p>
   <button class="btn close" id="helpClose" type="button">Close</button>
@@ -644,8 +644,10 @@
     const up = g.members.filter(m => m.mv.pct > 0).length, n = g.members.length;
     // when the group's sign disagrees with most of its members, one big mover is doing it: name it, so a red ring
     // over mostly-green blobs reads as "Cotton pulled it down", not as a broken page
-    const against = (g.pct < 0 && up > n / 2) || (g.pct > 0 && up < n / 2);
-    const drv = against ? g.members.slice().sort((a, b) => (g.pct < 0 ? a.mv.pct - b.mv.pct : b.mv.pct - a.mv.pct))[0] : null;
+    // the driver comes only from the members the group's percent actually averages (Mood.econGroupPct: the fast ones when there are any)
+    const fastM = g.members.filter(m => !Mood.econSlow(m)), pool = fastM.length ? fastM : g.members, upP = pool.filter(m => m.mv.pct > 0).length;
+    const against = (g.pct < 0 && upP > pool.length / 2) || (g.pct > 0 && upP < pool.length / 2);
+    const drv = against ? pool.slice().sort((a, b) => (g.pct < 0 ? a.mv.pct - b.mv.pct : b.mv.pct - a.mv.pct))[0] : null;
     $("cellSub").textContent = `${g.name} ${fmtPct(g.pct)} · ${up} of ${n} rising` + (drv ? ` · ${drv.short || drv.name} ${drv.mv.text} pulls it ${g.pct < 0 ? "down" : "up"}` : "") + ` · ${groupWhenLabel(g, now)}`;
     const ul = $("members"), sig = g.key + "|" + g.members.map(m => m.key + m.mv.text + Mood.econAsOf(m, now).label).join("|");
     if (ul.dataset.sig !== sig) { ul.dataset.sig = sig; ul.textContent = "";

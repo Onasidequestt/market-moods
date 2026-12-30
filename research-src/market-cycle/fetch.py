@@ -15,7 +15,11 @@ Sources (all public, no key):
             PERMIT (new private housing units authorized, seasonally adjusted): Census permits_cust.xlsx
             UNRATE (unemployment rate): BLS API v1, one request a run (the latest 10 years laid over the stored history)
             USREC (recession months): derived from the NBER turning-point list kept in NBER below
-            BAA (Moody's Baa corporate bond yield): still FRED's public CSV, until the owner rules on it
+            GZ (credit spread): the Federal Reserve Board's own monthly file, the Gilchrist-Zakrajsek spread: the average extra
+            yield, over a Treasury with the same cash flows, of senior bonds of a large sample of U.S. non-financial companies,
+            in percentage points, monthly since January 1973. It replaces Moody's Baa yield minus the 10-year Treasury yield, which
+            came through FRED and is a private company's series.
+              https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv  (public domain, cite the Board)
   margin  FINRA margin debt, read from data/borrowed-and-cash.json, already published on this site (since 1997).
 
 A block that fails keeps its last published numbers and the reason goes to stderr. The file is written only when a
@@ -32,8 +36,8 @@ OUT = os.path.join(ROOT, "data", "market-cycle.json")
 MARGIN = os.path.join(ROOT, "data", "borrowed-and-cash.json")
 YAHOO = "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&period1=-1325635200&period2={end}"
 SHILLER_PAGE = "https://shillerdata.com/"
-FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={id}"
-FRED_IDS = ["BAA"]       # the one series still read from FRED (Moody's Baa; waiting on the owner's ruling)
+GZ_URL = "https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv"
+GZ_RISE = 0.45           # points: the credit-spread rule's bar, re-based from the old 0.5 on Baa minus GS10 (see README, "Credit spread rule")
 BEAR, CORR = 0.20, 0.10          # the two round rules: a fall of 20% (bear market) and of 10% (correction)
 
 def log(*a): print(*a, file=sys.stderr, flush=True)
@@ -394,7 +398,7 @@ def parse_permits(rows):
     return out
 
 SOURCE_OF = {"GS10": "Federal Reserve H.15, " + H15M, "TB3MS": "Federal Reserve H.15, " + H15M, "FEDFUNDS": "Federal Reserve H.15, " + H15M,
-             "PERMIT": "Census Bureau, " + PERMITS, "UNRATE": "BLS, " + BLS, "USREC": "NBER turning points (hand-kept list)", "BAA": "FRED (not moved yet)"}
+             "PERMIT": "Census Bureau, " + PERMITS, "UNRATE": "BLS, " + BLS, "USREC": "NBER turning points (hand-kept list)", "GZ": "Federal Reserve Board, " + GZ_URL}
 
 def parse_bls(doc):
     """{YYYY-MM: value}. A refusal (daily quota) says so in `message`: raise, never return an empty series."""
@@ -466,21 +470,29 @@ def build_fred(old):
         last = mnext(out["GS10"]["s"], len(out["GS10"]["v"]) - 1)
         d = usrec(last); out["USREC"] = {"s": NBER_FIRST, "v": [d[m] for m in mrange(NBER_FIRST, last)]}
     except Exception as e: keep("USREC", e)
-    if "BAA" in FRED_IDS:      # not moved yet (Moody's has no free file; waiting on the owner's ruling): still FRED's CSV
-        try:
-            d = parse_fred(get(FRED.format(id="BAA"), timeout=60, ua=None).decode())     # FRED refuses made-up User-Agents
-            if len(d) < 400: raise ValueError("BAA: too few months")
-            ms = sorted(d); out["BAA"] = {"s": ms[0], "v": [d.get(m) for m in mrange(ms[0], ms[-1])]}
-        except Exception as e: keep("BAA", e)
+    try:
+        d = parse_gz(get(GZ_URL, timeout=60).decode("utf-8-sig"))
+        if len(d) < 600: raise ValueError("GZ: too few months")
+        out["GZ"] = not_shorter("GZ", _block(d, start("GZ")), old.get("GZ"))
+    except Exception as e: keep("GZ", e)
     return out
 
-def parse_fred(text):
-    out = {}
-    for line in text.splitlines()[1:]:
-        p = line.split(",")
-        if len(p) == 2 and re.match(r"\d{4}-\d\d", p[0]):
-            try: out[p[0][:7]] = float(p[1])
-            except ValueError: pass
+def parse_gz(text):
+    """{YYYY-MM: spread in percentage points} from the Board's ebp_csv.csv. The header is checked by name (the file also carries the
+    excess bond premium and a recession-probability column, which are not read), every month must be a first-of-month date, the
+    months must run without a gap and the values must be plausible: a changed layout raises rather than reading the wrong column."""
+    lines = text.strip().splitlines()
+    head = [h.strip() for h in lines[0].split(",")]
+    if "date" not in head or "gz_spread" not in head: raise ValueError("GZ: header has no date and gz_spread: " + lines[0][:80])
+    ci, cv = head.index("date"), head.index("gz_spread"); out = {}
+    for ln in lines[1:]:
+        p = ln.split(",")
+        if len(p) <= max(ci, cv) or not p[cv].strip(): continue
+        if not re.fullmatch(r"\d{4}-\d\d-01", p[ci].strip()): raise ValueError("GZ: unexpected date " + p[ci][:20])
+        v = float(p[cv])
+        if not -1 < v < 15: raise ValueError(f"GZ: implausible spread {v} in {p[ci]}")
+        out[p[ci].strip()[:7]] = v
+    if out and sorted(out) != mrange(min(out), max(out)): raise ValueError("GZ: the monthly series has a gap")
     return out
 
 def build_margin(old):
@@ -632,9 +644,9 @@ def analyse(src):
     v["curve"], f["curve"] = cond_curve(S("GS10"), S("TB3MS"))
     v["jobs"], f["jobs"] = cond_jobs(S("UNRATE"))
     v["fed"], f["fed"] = cond_change(S("FEDFUNDS"), 1.0)
-    baa, g10 = S("BAA"), S("GS10")
-    v["spread"], f["spread"] = cond_change([None if a is None or b is None else round(a - b, 2) for a, b in zip(baa, g10)], 0.5)
-    v["spreadLvl"] = [None if a is None or b is None else round(a - b, 2) for a, b in zip(baa, g10)]
+    gz = S("GZ")
+    v["spread"], f["spread"] = cond_change([None if a is None else round(a, 2) for a in gz], GZ_RISE)
+    v["spreadLvl"] = [None if a is None else round(a, 2) for a in gz]
     v["cape"], f["cape"] = cond_cape(months, src["shiller"])
     v["trend"], f["trend"] = cond_trend(close)
     v["permits"], f["permits"] = cond_change([avg(x) for x in [S("PERMIT")[max(0, i - 2):i + 1] if i >= 2 else [None] for i in range(len(months))]], -20, pct=True)
@@ -691,7 +703,14 @@ def selfcheck():
     fw = fwd([100.0 + i for i in range(60)], st)
     assert fw["all"]["n"] == 48 and fw["r"]["n"] == 30 and fw["f"] is None and fw["s"] is None   # 18 falling months: under 24
     assert fw["r"]["mean"] == round(sum(100 * (112 + i) / (100 + i) - 100 for i in range(30)) / 30, 1) and fw["r"]["up"] == 100.0
-    assert parse_fred("date,X\n2026-09-01,3.5\n2026-10-01,.\n") == {"2026-09": 3.5}            # BAA, still FRED's
+    gzt = "date,gz_spread,ebp,est_prob\n2026-09-01,0.9268,-0.38,0.09\n2026-10-01,1.0178,-0.26,0.12\n2026-11-01,1.0847,-0.07,0.17\n"
+    assert parse_gz(gzt) == {"2026-09": 0.9268, "2026-10": 1.0178, "2026-11": 1.0847}
+    assert parse_gz("est_prob,ebp,gz_spread,date\n0.1,-0.3,0.9,2026-09-01\n") == {"2026-09": 0.9}      # columns are found by name, not by position
+    for bad_gz in ("date,spread,ebp\n2026-09-01,1,2\n", "date,gz_spread\n2026-09-15,1.0\n", "date,gz_spread\n2026-09-01,1.0\n2026-11-01,1.1\n", "date,gz_spread\n2026-09-01,250\n"):
+        try: parse_gz(bad_gz); raise AssertionError("a bad Board file was accepted: %r" % bad_gz)
+        except ValueError: pass
+    gzv, gzf = cond_change([1.0] * 12 + [1.44, 1.45], GZ_RISE)
+    assert gzv[12] == 0.44 and gzf[12] == 0 and gzv[13] == 0.45 and gzf[13] == 1     # the bar is 0.45 point or more, inclusive
     h15 = "Series Description,a,b\nUnit:,x,x\nMultiplier:,1,1\nCurrency:,NA,NA\nUnique Identifier:,H15/H15/RIFLGFCY10_N.M,H15/H15/RIFSGFSM03_N.M\nTime Period,RIFLGFCY10_N.M,RIFSGFSM03_N.M\n2026-10,4.99,4.05\n2026-11,4.97,ND\n"
     assert parse_fed(h15, "RIFLGFCY10_N.M") == {"2026-10": 4.99, "2026-11": 4.97} and parse_fed(h15, "RIFSGFSM03_N.M") == {"2026-10": 4.05}
     assert parse_permits([(5, {"A": "Month"}), (7, {"A": "21916", "B": "1092"}), (8, {"A": "21947", "B": "1088"}), (9, {"A": "note"})]) == {"1960-01": 1092.0, "1960-02": 1088.0}

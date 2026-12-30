@@ -344,12 +344,11 @@ def build_companies(market, index="sp500", prev=None):
 # ---------- economy: grouped blobs for commodities, rates and the slow macro numbers ----------
 # One blob per group, its members inside (same shape as an index and its companies). Sources,
 # all keyless: Yahoo Finance futures/yields (the same chart endpoint as the indexes, delayed) and
-# FRED's public CSV download (a few series still), and the publishers' own files for the rest (each series at its own release rhythm: daily / weekly / monthly). A member's
+# the publishers' own files (each series at its own release rhythm: daily / weekly / monthly; nothing reads FRED). A member's
 # raw prev/last are stored; the page turns them into a move with mood.js's econMove (one rule).
 # ponytail: Yahoo's futures are unofficial and delayed ~10 min.
 # Ceiling: fine for a prototype; monthly numbers can only be as fresh as their release. Upgrade path:
 # the publishers' keyed APIs (vintages, release calendar) and a licensed commodities feed on the client's host.
-FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={id}&cosd={since}"   # cosd: the whole history is slow (5 s); 3 years is instant
 # member: (key, name, source, symbol, kind, unit, freq). kind = how a move is measured (mood.js econMove):
 # pct = percent change of the level, bp = change of a rate in basis points, pt = change in points
 # of a rate (unemployment), jobs = change in thousands of jobs.
@@ -395,10 +394,9 @@ ECON = [
         ("unemp", "Unemployment rate", "f", "UNRATE", "pt", "% of workers", "monthly"),
         ("payrolls", "Jobs on payrolls", "f", "PAYEMS", "jobs", "thousand jobs", "monthly"),
         ("claims", "Jobless claims", "f", "ICSA", "pct", "claims / week", "weekly"),
-        ("sentiment", "Consumer sentiment", "f", "UMCSENT", "pct", "index", "monthly"),
         ("retail", "Retail sales", "f", "RSAFS", "pct", "$ million / month", "monthly"),
         ("spending", "Consumer spending (PCE)", "f", "PCE", "pct", "$ billion / year", "monthly"),
-        ("homes", "Home values (Case-Shiller)", "f", "CSUSHPINSA", "pct", "index", "monthly")]),
+        ("homes", "Home values (FHFA index)", "f", "FHFA", "pct", "index (Jan 1991 = 100)", "monthly")]),
     ("debt", "Debt & money", "Debt", [
         ("credit", "Consumer credit", "f", "TOTALSL", "pct", "$ million owed", "monthly"),
         ("cards", "Card & revolving debt", "f", "REVOLSL", "pct", "$ million owed", "monthly"),
@@ -407,8 +405,6 @@ ECON = [
         ("worldDebt", "World government debt", "i", "GGXWDG_NGDP/WEOWORLD", "gdp", "% of world GDP (IMF estimate)", "yearly")]),
     ("shipping", "Shipping & trade", "Shipping", [
         ("trade", "Trade balance", "f", "BOPGSTB", "bn", "$ million / month", "monthly"),
-        ("cassShip", "Freight shipments (Cass)", "f", "FRGSHPUSM649NCIS", "pct", "index", "monthly"),
-        ("cassSpend", "Freight spending (Cass)", "f", "FRGEXPUSM649NCIS", "pct", "index", "monthly"),
         ("trucking", "Trucking prices (PPI)", "f", "PCU484121484121", "pct", "index", "monthly"),
         ("railCars", "Rail freight carloads", "f", "RAILFRTCARLOADSD11", "pct", "carloads / month", "monthly"),
         ("railBox", "Rail intermodal (containers on trains)", "f", "RAILFRTINTERMODAL", "pct", "units / month", "monthly"),
@@ -427,7 +423,6 @@ ECON = [
     ("cbanks", "Central banks", "Central banks", [
         ("fedAssets", "Fed holdings (balance sheet)", "f", "WALCL", "pct", "$ trillion held", "weekly"),
         ("ecbAssets", "ECB holdings (balance sheet)", "f", "ECBASSETSW", "pct", "\u20ac trillion held", "weekly"),
-        ("bojAssets", "Bank of Japan holdings (balance sheet)", "f", "JPNASSETS", "pct", "\u00a5 trillion held", "monthly"),
         ("boeAssets", "Bank of England holdings (balance sheet)", "m", "bis:GB", "pct", "\u00a3 billion held", "quarterly"),
         ("pbocAssets", "People's Bank of China holdings (balance sheet)", "m", "bis:CN", "pct", "\u00a5 billion held", "quarterly"),
         ("snbAssets", "Swiss National Bank holdings (balance sheet)", "m", "bis:CH", "pct", "CHF billion held", "quarterly"),
@@ -449,8 +444,7 @@ ECON = [
         ("zb", "30-year Treasury bond futures", "y", "ZB=F", "pct", "price, % of face", "5min"),
         ("t2y", "2-year note yield", "f", "DGS2", "bp", "% yield", "daily"),
         ("tips10", "10-year real yield (TIPS)", "f", "DFII10", "bp", "% yield after inflation", "daily"),
-        ("igSpread", "Corporate bond spread (investment grade)", "f", "BAMLC0A0CM", "bp", "% over Treasuries", "daily"),
-        ("hySpread", "Junk bond spread (high yield)", "f", "BAMLH0A0HYM2", "bp", "% over Treasuries", "daily"),
+        ("gzSpread", "Corporate bond spread (Federal Reserve)", "f", "GZ", "bp", "% over Treasuries", "monthly"),
         ("de10", "Germany 10-year yield", "f", "IRLTLT01DEM156N", "bp", "% yield (monthly average)", "monthly"),
         ("uk10", "UK 10-year yield", "f", "IRLTLT01GBM156N", "bp", "% yield (monthly average)", "monthly"),
         ("jp10", "Japan 10-year yield", "f", "IRLTLT01JPM156N", "bp", "% yield (monthly average)", "monthly")]),
@@ -462,34 +456,29 @@ ECON = [
         ("bnb", "BNB", "y", "BNB-USD", "pct", "$ / coin", "5min"),
         ("doge", "Dogecoin", "y", "DOGE-USD", "pct", "$ / coin", "5min")]),
 ]
-# a feed's raw unit divided into the unit the page names (WALCL/ECBASSETSW in millions, JPNASSETS in 100 millions)
-ECON_SCALE = {"fedAssets": 1e6, "ecbAssets": 1e6, "bojAssets": 1e4}
+# a feed's raw unit divided into the unit the page names (WALCL/ECBASSETSW in millions)
+ECON_SCALE = {"fedAssets": 1e6, "ecbAssets": 1e6}
 # a blob's label per series (the full name rides in the tooltip)
 ECON_SHORT = {"mortgage": "Mortgage", "cpi": "CPI", "unemp": "Unemp.", "payrolls": "Payrolls", "claims": "Claims",
-              "sentiment": "Sentiment", "retail": "Retail", "spending": "Spending", "homes": "Homes", "dollar": "Dollar", "t3m": "3-month", "t5y": "5-year",
+              "retail": "Retail", "spending": "Spending", "homes": "Homes", "dollar": "Dollar", "t3m": "3-month", "t5y": "5-year",
               "t10y": "10-year", "t30y": "30-year", "natgas": "Nat. gas", "heatoil": "Heating oil", "steel": "Steel",
               "aluminium": "Aluminium", "brent": "Brent", "wti": "WTI", "credit": "Credit", "cards": "Cards", "fedDebt": "Fed. debt",
-              "m1": "M1", "railCars": "Rail cars", "railBox": "Intermodal", "tsi": "Freight idx", "truckTons": "Tonnage", "imports": "Import prices", "exports": "Export prices", "tradeCH": "China trade", "tradeCA": "Canada trade", "tradeMX": "Mexico trade", "tradeJP": "Japan trade", "tradeKR": "Korea trade", "tradeUK": "UK trade", "tradeGE": "Germany trade", "tradeFR": "France trade", "goldUSA": "US gold", "goldDEU": "German gold", "goldITA": "Italian gold", "goldFRA": "French gold", "goldCHN": "China gold", "goldIND": "India gold", "goldPOL": "Polish gold", "goldTUR": "Turkish gold", "boeAssets": "BoE", "pbocAssets": "PBoC", "snbAssets": "SNB", "fxReserves": "FX reserves", "usdShare": "USD share",  "fedAssets": "Fed", "ecbAssets": "ECB", "bojAssets": "BoJ", "worldDebt": "World debt", "trade": "Trade", "cassShip": "Shipments", "cassSpend": "Freight $",
+              "m1": "M1", "railCars": "Rail cars", "railBox": "Intermodal", "tsi": "Freight idx", "truckTons": "Tonnage", "imports": "Import prices", "exports": "Export prices", "tradeCH": "China trade", "tradeCA": "Canada trade", "tradeMX": "Mexico trade", "tradeJP": "Japan trade", "tradeKR": "Korea trade", "tradeUK": "UK trade", "tradeGE": "Germany trade", "tradeFR": "France trade", "goldUSA": "US gold", "goldDEU": "German gold", "goldITA": "Italian gold", "goldFRA": "French gold", "goldCHN": "China gold", "goldIND": "India gold", "goldPOL": "Polish gold", "goldTUR": "Turkish gold", "boeAssets": "BoE", "pbocAssets": "PBoC", "snbAssets": "SNB", "fxReserves": "FX reserves", "usdShare": "USD share",  "fedAssets": "Fed", "ecbAssets": "ECB", "worldDebt": "World debt", "trade": "Trade",
               "trucking": "Trucking", "zt": "2-yr futures", "zn": "10-yr futures", "zb": "30-yr futures", "t2y": "2-year", "tips10": "Real 10-yr",
-              "igSpread": "IG spread", "hySpread": "Junk spread", "de10": "German 10-yr", "uk10": "UK 10-yr", "jp10": "Japan 10-yr", "btc": "Bitcoin", "eth": "Ether", "doge": "Doge", "feeder": "Feeder", "oj": "OJ", "cattle": "Cattle", "rice": "Rice", "hogs": "Hogs"}     # a blob's label; the full name rides in the tooltip
+              "gzSpread": "Credit spread", "de10": "German 10-yr", "uk10": "UK 10-yr", "jp10": "Japan 10-yr", "btc": "Bitcoin", "eth": "Ether", "doge": "Doge", "feeder": "Feeder", "oj": "OJ", "cattle": "Cattle", "rice": "Rice", "hogs": "Hogs"}     # a blob's label; the full name rides in the tooltip
 # things the client asked for that no free keyless source carries: listed on the page, never faked
 ECON_MISSING = [("metals", "Cobalt", "no free public price series (LME and Fastmarkets are paid)"),
                 ("energy", "Propane", "Yahoo lists Mont Belvieu propane (B0=F) but it printed once in 5 days: too thin for a move"),
                 ("energy", "Ethanol", "Yahoo's ethanol future (EH=F) returns no prices; no other free keyless feed"),
-                ("shipping", "Baltic Dry Index", "licensed by the Baltic Exchange; no free feed (Cass freight indexes stand in)"),
+                ("shipping", "Baltic Dry Index", "licensed by the Baltic Exchange; no free feed"),
+                ("shipping", "Cass freight shipments and freight expenditures", "Cass Information Systems is a private company and its freight indexes are not free to republish"),
+                ("cbanks", "Bank of Japan holdings (balance sheet)", "the Bank of Japan asks to be told before its figures are republished"),
+                ("macro", "Consumer sentiment", "the University of Michigan survey is not free to republish and no government agency publishes an original"),
+                ("bonds", "Investment-grade and junk bond spreads", "the ICE BofA indexes are a private company's and not free to republish; the Federal Reserve's credit spread stands in"),
                 ("shipping", "UPS / FedEx rates", "published as rate cards, not a data feed"),
                 ("shipping", "Trade between other country pairs", "only pairs with the US come free (from the Census); other pairs need a Census/UN key or are over a year old"),
                 ("cbanks", "Russia's reserves", "Russia reports its gold and reserves to the IMF months late, so its figure is left out rather than shown as this month's"),
                 ("cbanks", "Central-bank crypto holdings", "no central bank publishes a crypto reserve series; the only figures are one-off third-party estimates of government wallets, with no history to measure a move from")]
-
-def parse_fred(text):
-    """[(date 'YYYY-MM-DD', value)] from a fredgraph.csv; FRED's '.' (no reading) rows are dropped."""
-    rows = []
-    for ln in text.strip().splitlines()[1:]:
-        d, _, v = ln.partition(",")
-        try: rows.append((d.strip(), float(v)))
-        except ValueError: pass
-    return rows
 
 def econ_yahoo(spec, daily, intraday):
     """Pure. A market-traded member: newest price vs the close before it. The basis is the DAILY
@@ -525,27 +514,19 @@ def _px(v):
     """4 decimals, 6 under $1: Dogecoin at $0.0797 rounded to 4 moves in 0.13% steps."""
     return round(v, 4 if abs(v) >= 1 else 6)
 
-def econ_fred(spec, rows, src=None):
+def econ_slow(spec, rows, src=None):
     """Pure. A slow member: its latest reading vs the one before, dated by the reading's own date."""
     key, name, _, sid, kind, unit, freq = spec
     if len(rows) < 2: raise ValueError(f"{sid}: fewer than two readings")
     (pd_, prev), (ld, last) = rows[-2], rows[-1]
     m = {"key": key, "name": name, "sym": sid, "kind": kind, "unit": unit, "freq": freq,
-         "src": src or (f"IMF World Economic Outlook ({sid}, estimate)" if spec[2] == "i" else f"FRED ({sid})"), "prev": prev, "last": last, "asof": ld, "prev_asof": pd_}
+         "src": src or (f"IMF World Economic Outlook ({sid}, estimate)" if spec[2] == "i" else sid), "prev": prev, "last": last, "asof": ld, "prev_asof": pd_}
     if freq == "daily":   # a daily Treasury close counts as its day's close, 5 pm ET (the page reads it "daily close · Oct 16")
         # ponytail: Treasury dates the reading, not the minute; 5 pm ET is the bond market's close.
         m["last_time"] = int(datetime.fromisoformat(ld).replace(hour=17, tzinfo=ET).timestamp())
     if freq == "monthly" and kind == "pct" and len(rows) > 12:
         m["yoy"] = round((last / rows[-13][1] - 1) * 100, 2)      # against the same month a year before
     return m
-
-def get_fred(sid):
-    since = (datetime.now(timezone.utc) - timedelta(days=3 * 365)).date().isoformat()
-    def call():
-        req = urllib.request.Request(FRED.format(id=sid, since=since))   # no custom User-Agent: FRED drops browser-like and made-up ones, and answers urllib's own
-        with urllib.request.urlopen(req, timeout=25) as r:
-            return parse_fred(r.read().decode())
-    return _retry(call)
 
 # IMF DataMapper (keyless JSON, World Economic Outlook): one value per year, and the WEO carries
 # projections years ahead, so only years before this one count as readings (2025 vs 2024 in 2026).
@@ -633,11 +614,14 @@ def get_sdmx(code):
     rows = get_csv(f"https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBTA/1.0/Q.{arg}?lastNObservations=6&format=csv")
     return parse_bis_assets(rows, arg), "BIS central bank total assets (own currency)"
 
-# ---------- the publishers' own doors (they replaced FRED's copy of these series; FRED's terms forbid storing its data) ----------
+# ---------- the publishers' own doors (nothing reads FRED: its terms forbid storing its data) ----------
 # Every door is a plain keyless file or API of the series' own publisher. One request per file per run (a failure is cached
 # too), a second between requests to the same host. get_primary(sid) is the one door the economy builder calls.
 _raw, _host_at = {}, {}
-def http_bytes(url, data=None, ctype=None, timeout=90, tries=3):
+UA_HOUSE = "Mozilla/5.0 market-moods"
+def http_bytes(url, data=None, ctype=None, timeout=90, tries=3, ua=UA_HOUSE):
+    """ua=None sends no User-Agent of ours: urllib then declares itself ("Python-urllib/3.x"), which is what the Department of Labor's
+    edge accepts (it refuses every other script-like string we tried, and we do not pretend to be a browser)."""
     key = (url, data)
     if key in _raw:
         if isinstance(_raw[key], Exception): raise _raw[key]
@@ -647,7 +631,7 @@ def http_bytes(url, data=None, ctype=None, timeout=90, tries=3):
         wait = 1.0 - (time.time() - _host_at.get(host, 0))
         if wait > 0: time.sleep(wait)
         _host_at[host] = time.time()
-        req = urllib.request.Request(url, data=data, headers={"User-Agent": "Mozilla/5.0 market-moods", **({"Content-Type": ctype} if ctype else {})})
+        req = urllib.request.Request(url, data=data, headers={**({"User-Agent": ua} if ua else {}), **({"Content-Type": ctype} if ctype else {})})
         with urllib.request.urlopen(req, timeout=timeout) as r: return r.read()
     try: _raw[key] = _retry(call, tries=tries)
     except Exception as e:
@@ -874,7 +858,83 @@ BTS = ("https://data.bts.gov/resource/bw6n-ddqk.json?$select=obs_date,rail_frt_c
 def parse_bts(recs, field):
     return sorted((r["obs_date"][:10], float(r[field])) for r in recs if r.get(field) not in (None, ""))
 
-# series -> (publisher label, reader). Anything not here still reads FRED (see get_fred) until the owner rules on it.
+
+def _mi(d): return int(d[:4]) * 12 + int(d[5:7])      # 'YYYY-MM...' -> a running month number (the gap check)
+
+# ---- U.S. Department of Labor: weekly unemployment insurance claims (national, seasonally adjusted initial claims; FRED called it ICSA) ----
+# The ETA's own report page (oui.doleta.gov, robots.txt is empty = everything allowed). The form posts level=us, filetype=xml and answers
+# the newest ~3 years of weeks. The newest few weeks can be blank while the Department's database catches up: blanks are skipped, never filled.
+DOL_URL = "https://oui.doleta.gov/unemploy/wkclaims/report.asp"
+def parse_dol_claims(text):
+    """Pure. [(YYYY-MM-DD week ending, seasonally adjusted initial claims)] from the ETA 539 national XML. Checked by tag name (a changed
+    layout raises rather than reading another column); a blank <SA> (not published yet) is skipped."""
+    import xml.etree.ElementTree as XT
+    root = XT.fromstring(text.lstrip("\ufeff").strip())
+    if root.tag != "r539cyNational": raise ValueError("DOL claims: unexpected document " + root.tag)
+    weeks, out = root.findall("week"), []
+    if len(weeks) < 50: raise ValueError(f"DOL claims: only {len(weeks)} weeks")
+    for w in weeks:
+        ic = w.find("InitialClaims")
+        if ic is None or ic.find("SA") is None or ic.find("NSA") is None: raise ValueError("DOL claims: a week has no InitialClaims NSA/SA")
+        m = re.fullmatch(r"(\d\d)/(\d\d)/(\d{4})", (w.findtext("weekEnded") or "").strip())
+        if not m: raise ValueError("DOL claims: unexpected week date " + repr(w.findtext("weekEnded")))
+        v = _num(ic.findtext("SA"))
+        if v is None: continue
+        if not 50_000 < v < 10_000_000: raise ValueError(f"DOL claims: implausible {v} for {m.group(0)}")
+        out.append((f"{m.group(3)}-{m.group(1)}-{m.group(2)}", v))
+    out.sort()
+    if len(out) < 40: raise ValueError(f"DOL claims: only {len(out)} published weeks")
+    if any((datetime.fromisoformat(b) - datetime.fromisoformat(a)).days != 7 for (a, _), (b, _) in zip(out[-8:], out[-7:])):
+        raise ValueError("DOL claims: the newest weeks are not seven days apart")
+    return out
+
+def dol_claims():
+    body = urllib.parse.urlencode({"level": "us", "filetype": "xml", "submit": "Submit"}).encode()
+    return parse_dol_claims(http_bytes(DOL_URL, body, "application/x-www-form-urlencoded", ua=None).decode("utf-8", "replace"))
+
+# ---- Federal Housing Finance Agency: House Price Index, U.S., purchase-only, seasonally adjusted (monthly since January 1991) ----
+FHFA_URL = "https://www.fhfa.gov/hpi/download/monthly/hpi_po_monthly_hist.xlsx"
+def parse_fhfa(sheets):
+    """Pure. [(YYYY-MM-01, index)] from the 'USA (SA)' column of FHFA's monthly purchase-only workbook (_xml_sheets output). The column is found by
+    its header text, the workbook must say it is the purchase-only index, and the months must run without a gap."""
+    rows = next(iter(sheets.values()))
+    title = " ".join(r.get("A", "") for _, r in rows[:4])
+    if "Purchase-Only" not in title or "Seasonally Adjusted" not in title: raise ValueError("FHFA: the workbook is not the purchase-only SA/NSA file")
+    head = next((r for _, r in rows if r.get("A", "").strip() == "Month"), None)
+    if head is None: raise ValueError("FHFA: no Month header row")
+    col = next((c for c, t in head.items() if " ".join(t.split()) == "USA (SA)"), None)
+    if col is None: raise ValueError("FHFA: no 'USA (SA)' column")
+    out = []
+    for _, r in rows:
+        a, v = _num(r.get("A")), _num(r.get(col))
+        if a is None or v is None: continue
+        d = (datetime(1899, 12, 30) + timedelta(days=int(a))).date()
+        if d.day != 1: raise ValueError(f"FHFA: {d} is not a first of the month")
+        if not 50 < v < 2000: raise ValueError(f"FHFA: implausible index {v} for {d}")
+        out.append((d.isoformat(), v))
+    if len(out) < 300 or any(_mi(b) - _mi(a) != 1 for (a, _), (b, _) in zip(out, out[1:])):
+        raise ValueError("FHFA: too few months or a gap in the months")
+    return out
+
+# ---- Federal Reserve Board: the Gilchrist-Zakrajsek (GZ) credit spread, monthly since 1973 ----
+GZ_URL = "https://www.federalreserve.gov/econres/notes/feds-notes/ebp_csv.csv"
+def parse_gz_spread(text):
+    """Pure. [(YYYY-MM-01, spread in percentage points)] from the Board's ebp_csv.csv, columns found by header name (the file also holds the
+    excess bond premium and a recession probability: not read). Months must run without a gap."""
+    rd = csv.DictReader(io.StringIO(text.lstrip("\ufeff")))
+    if not rd.fieldnames or "date" not in rd.fieldnames or "gz_spread" not in rd.fieldnames: raise ValueError("GZ spread: no date/gz_spread columns")
+    out = []
+    for r in rd:
+        v = _num(r["gz_spread"])
+        if v is None: continue
+        if not re.fullmatch(r"\d{4}-\d\d-01", r["date"].strip()): raise ValueError("GZ spread: unexpected date " + r["date"][:20])
+        if not -1 < v < 15: raise ValueError(f"GZ spread: implausible {v} for {r['date']}")
+        out.append((r["date"].strip(), v))
+    if len(out) < 600 or any(_mi(b) - _mi(a) != 1 for (a, _), (b, _) in zip(out, out[1:])):
+        raise ValueError("GZ spread: too few months or a gap in the months")
+    return out
+
+# series -> (publisher label, reader). Every "f" member must be here: nothing reads FRED.
 def _bls(sid):
     def read():
         rows = bls_all().get(BLS_IDS[sid])
@@ -900,14 +960,17 @@ PRIMARY = {
     "ECBASSETSW": ("European Central Bank, weekly financial statement, total assets", lambda: parse_ecb(http_bytes("https://data-api.ecb.europa.eu/service/data/ILM/W.U2.C.T000000.Z5.Z01?format=csvdata&startPeriod=" + str(datetime.now(timezone.utc).year - 2) + "-01-01").decode("utf-8"))),
     "DGS2": ("U.S. Treasury, daily par yield curve, 2-year", lambda: treasury_rate("daily_treasury_yield_curve", "2 Yr")),
     "DFII10": ("U.S. Treasury, daily real yield curve, 10-year", lambda: treasury_rate("daily_treasury_real_yield_curve", "10 YR")),
+    "ICSA": ("U.S. Department of Labor, Employment and Training Administration, weekly claims data (initial claims, seasonally adjusted)", dol_claims),
+    "FHFA": ("Federal Housing Finance Agency, House Price Index, U.S., purchase-only, seasonally adjusted", lambda: parse_fhfa(_xml_sheets(http_bytes(FHFA_URL)))),
+    "GZ": ("Federal Reserve Board, GZ credit spread (Gilchrist and Zakrajsek)", lambda: parse_gz_spread(http_bytes(GZ_URL).decode("utf-8", "replace"))),
 }
 OECD_URL = "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_KEI@DF_KEI/DEU+GBR+JPN.M.IRLT.PA.....?startPeriod={y}-01&format=csv"
 for _sid, _area, _nm in (("IRLTLT01DEM156N", "DEU", "Germany"), ("IRLTLT01GBM156N", "GBR", "United Kingdom"), ("IRLTLT01JPM156N", "JPN", "Japan")):
     PRIMARY[_sid] = ("OECD, long-term interest rate, " + _nm, (lambda a: lambda: parse_oecd(http_bytes(OECD_URL.format(y=datetime.now(timezone.utc).year - 2)).decode("utf-8"), a))(_area))
 
 def get_primary(sid):
-    """(rows, src label) for a series whose publisher's own door is wired in; None when it still reads FRED."""
-    if sid not in PRIMARY: return None
+    """(rows, src label) for a series from its publisher's own door; a series with no door is an error, never a fallback."""
+    if sid not in PRIMARY: raise ValueError(f"{sid}: no publisher door is wired in")
     who, read = PRIMARY[sid]
     return _retry(read, tries=1), who
 
@@ -915,53 +978,82 @@ RETRY_AFTER = 1800        # a monthly source that failed is asked again after th
 MONTHLY_EVERY = 6 * 3600   # monthly and quarterly numbers move once a month: asked every 6 hours (BLS allows 25 calls a day per IP)
 SLOW_EVERY = 840   # seconds: just under 15 minutes, the rhythm the slow sources were asked at before the rounds sped up
 
+# a member shown only while its newest reading is at most this many days old (sid -> days): the Department of Labor's claims file can run
+# weeks behind the Department's own weekly release, and an old week must not stand in for the latest one. It returns by itself when the file catches up.
+HIDE_IF_BEHIND = {"ICSA": 21}
+BEHIND_WHY = "the Labor Department's data file is running behind its weekly release, so its newest week here is more than three weeks old; it returns when the file catches up"
+def is_behind(sid, asof):
+    """Pure. True when a series that must be recent is older than its limit (days) at the clock's now."""
+    lim = HIDE_IF_BEHIND.get(sid)
+    return bool(lim) and (time.time() - datetime.fromisoformat(asof + "T12:00:00+00:00").timestamp()) / 86400 > lim
+
 def build_economy(prev=None):
     old = {m["key"]: m for g in (prev or {}).get("groups", []) for m in g["members"]}   # last good file, for a series that fails right now
+    # a stored member counts only if it is the SAME series from a publisher's own door: a member whose series changed (homes moved from
+    # Case-Shiller to the FHFA index) or whose stored copy came from FRED is never carried forward under the new label
+    sym_now = {sp[0]: sp[3] for _, _, _, sps in ECON for sp in sps}
+    old = {k: m for k, m in old.items() if sym_now.get(k) == m.get("sym") and not str(m.get("src", "")).startswith("FRED")}
     groups, missing = [], [{"group": g, "name": n, "why": w} for g, n, w in ECON_MISSING]
     # the rounds come every 3 minutes for the prices (11-10); the publishers' files, the IMF and the BIS publish daily at best, so their
     # numbers are re-asked only every SLOW_EVERY and reused from the last file in between (a carried one stays carried)
     slow_at = (prev or {}).get("slow_at", 0); reuse = 0 <= time.time() - slow_at < SLOW_EVERY
-    asked = dict((prev or {}).get("asked") or {})   # {member key: unix time its monthly/quarterly source was last asked}; a BLS refusal counts as asked
+    asked = {k: t for k, t in ((prev or {}).get("asked") or {}).items() if k in sym_now}   # {member key: unix time its monthly/quarterly source was last asked}; a BLS refusal counts as asked; a removed member's stamp goes
+    asked0 = dict(asked)                              # the stamps as the run began: BLS stamps move together below
+    bls_keys = [sp[0] for _, _, _, sps in ECON for sp in sps if sp[3] in BLS_IDS]
+    bls_fresh = all(0 <= time.time() - asked0.get(k, 0) < MONTHLY_EVERY for k in bls_keys)      # ONE BLS request serves all six keys: due together or not at all
+    behind0, behind = set((prev or {}).get("behind") or []), set()      # keys hidden last time / this time for running behind
+    bls_at = None                                     # the one time stamped on every BLS key when the request is made
     for gkey, gname, gshort, specs in ECON:
         mem = []
         for spec in specs:
             try:
-                slowmo = spec[2] != "y" and spec[6] in ("monthly", "quarterly")
-                fresh = slowmo and 0 <= time.time() - asked.get(spec[0], 0) < MONTHLY_EVERY      # asked within the last 6 hours
+                slowmo = spec[2] != "y" and (spec[6] in ("monthly", "quarterly") or spec[3] in HIDE_IF_BEHIND)     # the claims file rides the 6-hour clock too
+                fresh = slowmo and (bls_fresh if spec[3] in BLS_IDS else 0 <= time.time() - asked.get(spec[0], 0) < MONTHLY_EVERY)      # asked within the last 6 hours
+                if fresh and spec[0] in behind0 and spec[0] not in old:      # asked within 6 hours and found behind: not asked again, still not shown
+                    behind.add(spec[0]); missing.append({"group": gkey, "name": spec[1], "why": BEHIND_WHY}); continue
+                if fresh and spec[0] not in old and spec[3] not in BLS_IDS and time.time() - asked.get(spec[0], 0) >= MONTHLY_EVERY - RETRY_AFTER:      # its stamp is a failed read's (back-dated to leave 30 minutes): it did not answer, not asked again yet. A member with a younger stamp and no stored reading was relabelled: ask now
+                    missing.append({"group": gkey, "name": spec[1], "why": "its source did not answer; it is tried again every half hour"}); continue
                 if spec[2] != "y" and spec[0] in old and (fresh if slowmo else reuse):   # a monthly number follows its own 6-hour clock, the rest the slow round
                     mem.append(old[spec[0]]); continue          # reused untouched: NOT asked, so its asked time stays what it was
                 if fresh and spec[3] in BLS_IDS: raise ValueError("BLS was asked within the last 6 hours and gave nothing (the keyless quota is 25 calls a day per IP)")
-                if slowmo and spec[3] in BLS_IDS: asked[spec[0]] = int(time.time())     # a BLS refusal counts as asked: no retry every round
+                if slowmo and spec[3] in BLS_IDS:           # a BLS refusal counts as asked: no retry every round
+                    bls_at = bls_at or int(time.time())
+                    for k_ in bls_keys: asked[k_] = bls_at  # the six BLS keys share one stamp, so they fall due together and BLS is asked 4 times a day, not 8
                 if spec[2] == "y":
                     try: intr = get(spec[3], "5m", "5d")
                     except Exception: intr = None
                     m_ = econ_yahoo(spec, get(spec[3], "1d", "1mo"), intr); time.sleep(0.3)
                 elif spec[2] == "i":
-                    m_ = econ_fred(spec, get_imf(spec[3]))
+                    m_ = econ_slow(spec, get_imf(spec[3]))
                 elif spec[2] == "m":
-                    rows_, src_ = get_sdmx(spec[3]); m_ = econ_fred(spec, rows_, src_)
+                    rows_, src_ = get_sdmx(spec[3]); m_ = econ_slow(spec, rows_, src_)
                 elif spec[2] == "t":
-                    m_ = econ_fred(spec, get_trade(spec[3]), "U.S. Census Bureau, trade in goods with " + TRADE_NAME[spec[3].split(":")[0][3:]])
+                    m_ = econ_slow(spec, get_trade(spec[3]), "U.S. Census Bureau, trade in goods with " + TRADE_NAME[spec[3].split(":")[0][3:]])
                 else:
-                    got_ = get_primary(spec[3])
-                    rows_, src_ = got_ if got_ else (get_fred(spec[3]), None)    # the few series still waiting on a ruling read FRED as before
+                    rows_, src_ = get_primary(spec[3])
                     d_ = ECON_SCALE.get(spec[0])
-                    m_ = econ_fred(spec, [(t, v / d_) for t, v in rows_] if d_ else rows_, src_)
+                    m_ = econ_slow(spec, [(t, v / d_) for t, v in rows_] if d_ else rows_, src_)
                 if spec[2] != "y" and spec[0] in old and m_["asof"] < old[spec[0]]["asof"]:     # a source never steps a number back in time
                     raise ValueError(f"newest reading {m_['asof']} is older than the stored {old[spec[0]]['asof']}")
                 if slowmo and spec[3] not in BLS_IDS: asked[spec[0]] = int(time.time())
+                if is_behind(spec[3], m_["asof"]):
+                    behind.add(spec[0]); missing.append({"group": gkey, "name": spec[1], "why": BEHIND_WHY}); continue
                 mem.append(m_)
             except Exception as e:      # one dead series never blocks the rest, and is never faked
                 if slowmo and spec[3] not in BLS_IDS: asked[spec[0]] = int(time.time()) - (MONTHLY_EVERY - RETRY_AFTER)      # a failed read is tried again in 30 minutes, not every round
                 print(f"economy {spec[1]} ({spec[3]}) failed: {type(e).__name__}: {e}", file=sys.stderr)
-                if spec[0] in old:      # keep its last real reading: it still carries its own as-of date, so the page
+                if spec[0] in behind0 and spec[0] not in old:      # hidden for running behind and now the door refuses: still hidden for the same reason, retried in 30 minutes
+                    behind.add(spec[0]); missing.append({"group": gkey, "name": spec[1], "why": BEHIND_WHY})
+                elif spec[0] in old and is_behind(spec[3], old[spec[0]]["asof"]):
+                    behind.add(spec[0]); missing.append({"group": gkey, "name": spec[1], "why": BEHIND_WHY})
+                elif spec[0] in old:      # keep its last real reading: it still carries its own as-of date, so the page
                     mem.append(dict(old[spec[0]], carried=True))   # says "closed / monthly Aug" and never passes it off as fresh
                 else: missing.append({"group": gkey, "name": spec[1], "why": f"fetch failed: {type(e).__name__}: {e}"})
         groups.append({"key": gkey, "name": gname, "short": gshort, "members": mem})
     for g in groups:
         for m in g["members"]: m["short"] = ECON_SHORT.get(m["key"], m["name"])
-    return {"generated_at": int(time.time()), "source": "Yahoo Finance (delayed futures and yields); the Federal Reserve, U.S. Treasury, Bureau of Labor Statistics, Census Bureau, Bureau of Economic Analysis, Bureau of Transportation Statistics, ECB, OECD and Freddie Mac for the slow numbers; the IMF and BIS; FRED for a few series still being moved to their publishers (each series at its own release rhythm)",
-            "slow_at": slow_at if reuse else int(time.time()), "asked": asked, "groups": groups, "missing": missing}
+    return {"generated_at": int(time.time()), "source": "Yahoo Finance (delayed futures and yields); the Federal Reserve, U.S. Treasury, Bureau of Labor Statistics, Census Bureau, Bureau of Economic Analysis, Bureau of Transportation Statistics, Department of Labor, Federal Housing Finance Agency, ECB, OECD and Freddie Mac for the slow numbers; the IMF and BIS (each series at its own release rhythm)",
+            "slow_at": slow_at if reuse else int(time.time()), "asked": asked, "behind": sorted(behind), "groups": groups, "missing": missing}
 
 def selfcheck():
     # two ET days: 09-24 (daily close 100) then 09-25 session 101 -> 103, one null bar
@@ -1046,23 +1138,22 @@ def selfcheck():
     # IMF: projections (this year and later) are not readings; a missing year is dropped
     imf = {"values": {"D": {"W": {"2023": 90.8, "2024": 92, "2025": 93.9, "2026": 95.3, "2027": 97.2}}}}
     assert parse_imf(imf, "D", "W", 2026) == [("2023-01-01", 90.8), ("2024-01-01", 92.0), ("2025-01-01", 93.9)]
-    # every ECON spec has a known source and rhythm (a typo'd "q" would silently land in the FRED branch)
+    # every ECON spec has a known source and rhythm (a typo'd "q" would silently land in a branch with no door)
     specs = {s[0]: s for _, _, _, sp in ECON for s in sp}
     assert all(k in specs and "trillion" in specs[k][5] for k in ECON_SCALE), "every scaled series names its scaled unit"
     assert urllib.parse.urlparse(IMF_SDMX).hostname in UNVERIFIED_OK and "stats.bis.org" not in UNVERIFIED_OK
     assert all(s[2] in "yfimt" and s[6] in ("5min", "daily", "weekly", "monthly", "quarterly", "yearly") for _, _, _, sp in ECON for s in sp)
-    assert all(s[2] == "f" for _, _, _, sp in ECON for s in sp if s[6] == "daily")   # only FRED gets the 5 pm stamp below
+    assert all(s[2] == "f" for _, _, _, sp in ECON for s in sp if s[6] == "daily")   # only the publishers' daily closes get the 5 pm stamp below
     assert _px(0.07968912) == 0.079689 and _px(81969.90625) == 81969.9062   # small prices keep their digits; big ones are unchanged
-    dm = econ_fred(("t2y", "2-year", "f", "DGS2", "bp", "%", "daily"), [("2026-10-15", 4.77), ("2026-10-16", 4.74)])
+    dm = econ_slow(("t2y", "2-year", "f", "DGS2", "bp", "%", "daily"), [("2026-10-15", 4.77), ("2026-10-16", 4.74)])
     assert dm["last_time"] == int(datetime(2026, 10, 16, 17, tzinfo=ET).timestamp()), dm   # its own day's close, never now
-    assert "last_time" not in econ_fred(("m", "M", "f", "X", "pct", "u", "monthly"), [("2026-08-01", 1.0), ("2026-09-01", 2.0)])
-    # economy: parse_fred drops '.' rows; a member is last-vs-the-close-before, dated by its own reading
-    rows = parse_fred("observation_date,X\n2026-06-01,10\n2026-07-01,.\n2026-08-01,12.5\n")
-    assert rows == [("2026-06-01", 10.0), ("2026-08-01", 12.5)], rows
-    f = econ_fred(("x", "X", "f", "X", "pct", "u", "monthly"), rows)
+    assert "last_time" not in econ_slow(("m", "M", "f", "X", "pct", "u", "monthly"), [("2026-08-01", 1.0), ("2026-09-01", 2.0)])
+    # economy: a member is last-vs-the-reading-before, dated by its own reading
+    rows = [("2026-06-01", 10.0), ("2026-08-01", 12.5)]
+    f = econ_slow(("x", "X", "f", "X", "pct", "u", "monthly"), rows)
     assert (f["prev"], f["last"], f["asof"], f["prev_asof"]) == (10.0, 12.5, "2026-08-01", "2026-06-01"), f
     yr = [(f"2025-{m:02d}-01", 100.0 + m) for m in range(1, 13)] + [("2026-01-01", 120.0), ("2026-02-01", 121.0)]
-    assert econ_fred(("x", "X", "f", "X", "pct", "u", "monthly"), yr)["yoy"] == round((121 / 102 - 1) * 100, 2)   # Feb 26 vs Feb 25
+    assert econ_slow(("x", "X", "f", "X", "pct", "u", "monthly"), yr)["yoy"] == round((121 / 102 - 1) * 100, 2)   # Feb 26 vs Feb 25
     daily_e = {"timestamp": [d24, t0], "indicators": {"quote": [{"close": [100.0, 103.0]}]}}
     intr_e = {"timestamp": [t0 + 60, t0 + 360], "indicators": {"quote": [{"close": [104.0, 105.0]}]}}
     y = econ_yahoo(("g", "G", "y", "G=F", "pct", "u", "5min"), daily_e, intr_e)
@@ -1078,27 +1169,27 @@ def selfcheck():
     except ValueError: pass                                                                       # frozen and nothing else: no move invented
     try: econ_yahoo(("g", "G", "y", "G=F", "pct", "u", "5min"), {"timestamp": [t0], "indicators": {"quote": [{"close": [1.0]}]}}, None); assert False
     except ValueError: pass                                                                       # one close is not a move
-    try: econ_fred(("x", "X", "f", "X", "pct", "u", "monthly"), [("2026-08-01", 1.0)]); assert False
+    try: econ_slow(("x", "X", "f", "X", "pct", "u", "monthly"), [("2026-08-01", 1.0)]); assert False
     except ValueError: pass                                                                       # nor is one reading
     # a source that is down: the series keeps its last REAL reading (marked carried, its own date intact);
     # one with no earlier reading is listed as missing with the reason; nothing is invented either way
-    g = globals(); real = (g["get"], g["get_fred"], g["get_primary"], g["get_trade"])
+    g = globals(); real = (g["get"], g["get_primary"], g["get_trade"])
     def down(*a, **k): raise OSError("down")
-    g["get"], g["get_fred"], g["get_primary"], g["get_trade"] = down, down, down, down
+    g["get"], g["get_primary"], g["get_trade"] = down, down, down
     try:
-        prev_e = {"groups": [{"members": [{"key": "brent", "name": "Brent crude", "last": 98.6, "asof": "2026-09-28", "freq": "5min"}]}]}
+        prev_e = {"groups": [{"members": [{"key": "brent", "sym": "BZ=F", "name": "Brent crude", "last": 98.6, "asof": "2026-09-28", "freq": "5min"}]}]}
         out = build_economy(prev_e)
     finally:
-        g["get"], g["get_fred"], g["get_primary"], g["get_trade"] = real
+        g["get"], g["get_primary"], g["get_trade"] = real
     energy = out["groups"][0]["members"]
     assert [m["key"] for m in energy] == ["brent"] and energy[0]["carried"] and energy[0]["last"] == 98.6, energy
     assert any(x["name"] == "WTI crude" and "down" in x["why"] for x in out["missing"]) and not any(x["name"] == "Brent crude" for x in out["missing"]), out["missing"]
     # between slow fetches a slow number is reused untouched and the slow sources are not asked; a price is always asked
     slow_spec = next(s for _, _, _, sp in ECON for s in sp if s[2] != "y")
-    kept = {"key": slow_spec[0], "name": slow_spec[1], "last": 1.5, "asof": "2026-09-01", "freq": "monthly"}
+    kept = {"key": slow_spec[0], "sym": slow_spec[3], "name": slow_spec[1], "last": 1.5, "asof": "2026-09-01", "freq": "monthly"}
     asked = []
     def spy(*a, **k): asked.append(a); raise OSError("down")
-    doors = ("get_fred", "get_primary", "get_trade", "get_imf", "get_sdmx", "get_csv"); real_d = [g[d] for d in doors]
+    doors = ("get_primary", "get_trade", "get_imf", "get_sdmx", "get_csv"); real_d = [g[d] for d in doors]
     g["get"] = spy; g.update({d: down for d in doors})
     try:
         out = build_economy({"slow_at": int(time.time()) - 60, "groups": [{"members": [kept, prev_e["groups"][0]["members"][0]]}]})
@@ -1142,6 +1233,39 @@ def selfcheck():
     mj = [(5, {"C": "Jan. 2026", "D": "Feb. 2026(p)"}), (6, {"B": "ADJUSTED(2)"}), (7, {"B": "Retail and food services sales, total", "C": "1", "D": "2", "E": "3"})]
     assert parse_mrts_year([(4, {"B": "NOT ADJUSTED"}), (5, {"C": "Jan. 2026", "D": "Feb. 2026(p)", "E": "May 2026"}), (6, {"B": "Retail and food services sales, total", "C": "9"})] + mj[1:]) == [("2026-01-01", 1.0), ("2026-02-01", 2.0), ("2026-05-01", 3.0)]
     assert set(PRIMARY) <= {s[3] for _, _, _, sp in ECON for s in sp if s[2] == "f"} and BLS_IDS.keys() <= PRIMARY.keys()
+    assert {s[3] for _, _, _, sp in ECON for s in sp if s[2] == "f"} == set(PRIMARY), "every f member has a publisher door and every door has a member: no FRED fallback"
+    assert not [k for k in ("FRED", "get_fred", "parse_fred") if k in globals()], "nothing in this file reads FRED"
+    # Department of Labor weekly claims: found by tag, blanks (not published yet) skipped, a changed layout raises
+    wk = lambda i, sa: "<week><weekEnded>%s</weekEnded><InitialClaims><NSA>1,000</NSA><SF>100.0</SF><SA>%s</SA><SA4WK>1</SA4WK></InitialClaims></week>" % ((datetime(2025, 1, 4) + timedelta(days=7 * i)).strftime("%m/%d/%Y"), sa)
+    dxml = lambda n, blank=2: '<r539cyNational rundate="12/30/2026">' + "".join(wk(i, "&#160;" if i >= n - blank else f"{200000 + 1000 * i:,}") for i in range(n)) + "</r539cyNational>"
+    dc = parse_dol_claims(dxml(60))
+    assert len(dc) == 58 and dc[-1] == ((datetime(2025, 1, 4) + timedelta(days=7 * 57)).strftime("%Y-%m-%d"), 257000.0) and dc[-2][1] == 256000.0, dc[-2:]     # the two blank newest weeks are skipped, not filled
+    for bad_dol in (dxml(60).replace("r539cyNational", "other"), dxml(60).replace("<SA>", "<SAx>").replace("</SA>", "</SAx>"), dxml(30), dxml(60).replace("<SA>200,000", "<SA>2,000"), dxml(60).replace("01/04/2025", "2025-01-04")):
+        try: parse_dol_claims(bad_dol); raise AssertionError("a bad Department of Labor file was accepted")
+        except ValueError: pass
+    # FHFA workbook: the 'USA (SA)' column is found by its header, the NSA column beside it is not used
+    def fhfa_rows(n, title="Monthly FHFA House Price Index for Census Divisions and U.S.\nPurchase-Only Index\n\nNSA=Not Seasonally Adjusted; SA=Seasonally Adjusted", skip=None):
+        rs = [(2, {"A": title}), (4, {"A": "Month", "B": "Pacific\n(NSA)", "T": "USA\n\n(NSA)", "U": "USA\n\n(SA)"})]
+        for i in range(n):
+            if i == skip: continue
+            y, m = 1991 + i // 12, i % 12 + 1
+            rs.append((5 + i, {"A": str((datetime(y, m, 1) - datetime(1899, 12, 30)).days), "T": str(100 + i), "U": str(200 + i)}))
+        return rs
+    fh = parse_fhfa({"S": fhfa_rows(400)})
+    assert fh[0] == ("1991-01-01", 200.0) and fh[-1] == ("2024-04-01", 599.0) and len(fh) == 400, (fh[0], fh[-1])     # the SA values (200+), not the NSA ones (100+)
+    for bad_fh in ({"S": fhfa_rows(400, title="All-Transactions Index")}, {"S": fhfa_rows(400, skip=100)}, {"S": fhfa_rows(100)}, {"S": [(r, {k: v.replace("USA\n\n(SA)", "USA (X)") for k, v in c.items()}) for r, c in fhfa_rows(400)]}):
+        try: parse_fhfa(bad_fh); raise AssertionError("a bad FHFA workbook was accepted")
+        except ValueError: pass
+    # Federal Reserve GZ spread: columns by name, in any order; gaps, odd dates and unit slips raise
+    gzt = lambda n, extra="": "date,gz_spread,ebp,est_prob\n" + "".join("%d-%02d-01,%.4f,-0.1,0.2\n" % (1973 + i // 12, i % 12 + 1, 1 + i / 1000) for i in range(n)) + extra
+    gs = parse_gz_spread(gzt(650))
+    assert gs[0] == ("1973-01-01", 1.0) and gs[-1][0] == "2027-02-01" and len(gs) == 650
+    assert parse_gz_spread("ebp,est_prob,gz_spread,date\n" + "".join("0,0,%.4f,%d-%02d-01\n" % (1 + i / 1000, 1973 + i // 12, i % 12 + 1) for i in range(650)))[0][1] == 1.0
+    for bad_gz in (gzt(650).replace("gz_spread", "spread"), gzt(650, "2027-04-01,1.0,0,0\n"), gzt(650).replace("1973-02-01", "1973-02-15"), gzt(650, "2027-03-01,150,0,0\n"), gzt(100)):
+        try: parse_gz_spread(bad_gz); raise AssertionError("a bad GZ file was accepted")
+        except ValueError: pass
+    try: get_primary("NOSUCH"); raise AssertionError("a series with no door fell back to something")
+    except ValueError: pass
     # M1: a new year's Treasury file answers 404 until its first business day: fall back to the year before; raise only when both fail
     head = 'Date,"1 Mo","2 Yr"\n'; old_y = head + "12/30/2026,4.4,4.8\n12/31/2026,4.4,4.85\n"
     def tsy_case(new_year):
@@ -1179,21 +1303,25 @@ def selfcheck():
     # H1 + M2: a monthly number is re-asked every MONTHLY_EVERY (not pushed forward by the rounds that reuse it), and a source never steps a number back
     mspec = [sp_ for _, _, _, sp in ECON for sp_ in sp if sp_[2] != "y"]
     t_now = [1_800_000_000.0]; real_time = time.time; real_sleep = time.sleep
-    calls_ = {}; stale_rows = {"on": False}
+    calls_ = {}; stale_rows = {"on": False}; claims_lag = {"days": 14, "fixed": None}
     def rows_fake(spec):
         return [("2026-06-01", 1.0), ("2026-07-01", 2.0)] if not stale_rows["on"] else [("2026-05-01", 1.0), ("2026-06-01", 2.0)]
     by_sid = {sp_[3]: sp_ for sp_ in mspec}
     def f_primary(sid):
-        if sid not in PRIMARY: return None       # the FRED stub counts that ask
+        assert sid in PRIMARY, sid               # every "f" member has a publisher door: there is no fallback to count
         calls_[sid] = calls_.get(sid, 0) + 1
+        t_now[0] += 1.0                          # every ask takes a second, so stamps taken one by one would all differ
+        if sid == "ICSA":                        # claims: weeks ending 21 and 14 days ago, or (claims_lag) 47 and 40 days ago
+            lag = claims_lag["days"]; d_ = lambda n: datetime.fromtimestamp(t_now[0] - 86400 * n, timezone.utc).date().isoformat()
+            if claims_lag["fixed"]: return [((datetime.fromisoformat(claims_lag["fixed"]) - timedelta(days=7)).date().isoformat(), 200000.0), (claims_lag["fixed"], 210000.0)], "x"
+            return [(d_(lag + 7), 200000.0), (d_(lag), 210000.0)], "x"
         return rows_fake(by_sid[sid]), "x"
-    def f_fred(sid): calls_[sid] = calls_.get(sid, 0) + 1; return rows_fake(by_sid[sid])
     def f_trade(code): calls_[code] = calls_.get(code, 0) + 1; return rows_fake(None)
     def f_imf(code): calls_[code] = calls_.get(code, 0) + 1; return rows_fake(None)
     def f_sdmx(code): calls_[code] = calls_.get(code, 0) + 1; return rows_fake(None), "x"
     def no_yahoo(*a, **k): raise OSError("off")
-    keep_ = {n_: g[n_] for n_ in ("get_primary", "get_fred", "get_trade", "get_imf", "get_sdmx", "get")}
-    g.update(get_primary=f_primary, get_fred=f_fred, get_trade=f_trade, get_imf=f_imf, get_sdmx=f_sdmx, get=no_yahoo)
+    keep_ = {n_: g[n_] for n_ in ("get_primary", "get_trade", "get_imf", "get_sdmx", "get")}
+    g.update(get_primary=f_primary, get_trade=f_trade, get_imf=f_imf, get_sdmx=f_sdmx, get=no_yahoo)
     time.time = lambda: t_now[0]; time.sleep = lambda s_: None
     import contextlib
     try:
@@ -1201,8 +1329,10 @@ def selfcheck():
             first = build_economy(None)
             slow_keys = [sp_[0] for sp_ in mspec if sp_[6] in ("monthly", "quarterly")]
             assert slow_keys and all(k in first["asked"] for k in slow_keys if k not in ()), "monthly numbers get an asked time"
+            bk_ = [sp_[0] for sp_ in mspec if sp_[3] in BLS_IDS]
+            assert len(bk_) == 6 and len({first["asked"][k] for k in bk_}) == 1, "the six BLS keys share one asked time"
             # asked 5h57m ago, rounds 3 minutes apart: the first round reuses (the slow round is fresh), the second must ask
-            prev_ = json.loads(json.dumps(first)); prev_["asked"] = {k: int(t_now[0]) - (5 * 3600 + 57 * 60) for k in slow_keys}; prev_["slow_at"] = int(t_now[0]) - 900
+            prev_ = json.loads(json.dumps(first)); prev_["asked"] = {k: int(t_now[0]) - (5 * 3600 + 57 * 60) for k in slow_keys + ["claims"]}; prev_["slow_at"] = int(t_now[0]) - 900
             calls_.clear(); r1 = build_economy(prev_)
             assert not any(calls_.get(sp_[3]) for sp_ in mspec if sp_[0] in slow_keys), "asked 5h57m ago: not asked yet"
             assert r1["asked"] == prev_["asked"], "a reused number keeps its old asked time (the stamp is not pushed forward)"
@@ -1215,15 +1345,34 @@ def selfcheck():
             mult_ = {}
             for sp_ in mspec:
                 if sp_[0] in slow_keys: mult_[sp_[3]] = mult_.get(sp_[3], 0) + 1      # two members may read the same series: each asks once per 6 hours
+            assert all(len({cur_["asked"][k] for k in bk_}) == 1 for _ in [0]), "after 30 hours of rounds the BLS stamps still agree"
             counts = [calls_.get(k_, 0) / m_ for k_, m_ in mult_.items()]
             assert all(5 <= c <= 6 for c in counts), {k_: calls_.get(k_) for k_, m_ in mult_.items() if calls_.get(k_, 0) / m_ > 6}
             # M2: a source whose newest reading is older than the stored one is kept (carried), never stepped back
             stale_rows["on"] = True; t_now[0] += 7 * 3600
             back = build_economy(json.loads(json.dumps(cur_)))
             assert all(m["asof"] == "2026-07-01" for gr in back["groups"] for m in gr["members"] if m["key"] in slow_keys) and all(m.get("carried") for gr in back["groups"] for m in gr["members"] if m["key"] in slow_keys)
+            # claims: shown while the newest week is 21 days old or less; behind -> "not shown" with a reason, asked only every 6 hours; back by itself
+            cl = lambda o: [m for gr in o["groups"] for m in gr["members"] if m["key"] == "claims"]
+            claims_lag["days"] = 14; stale_rows["on"] = False; t_now[0] += 7 * 3600
+            c0 = build_economy(json.loads(json.dumps(cur_))); assert len(cl(c0)) == 1 and "claims" not in c0["behind"], "14 days old: shown"
+            frozen = cl(c0)[0]["asof"]; claims_lag["fixed"] = frozen        # the file stops moving while the clock does
+            t_now[0] += 5 * 86400                                           # about 19 days old
+            c1 = build_economy(json.loads(json.dumps(c0)))
+            assert len(cl(c1)) == 1 and not c1["behind"], "19 days old: still shown"
+            t_now[0] += 4 * 86400; calls_.pop("ICSA", None)                 # about 23 days old
+            c2 = build_economy(json.loads(json.dumps(c1)))
+            assert not cl(c2) and c2["behind"] == ["claims"] and any(x["name"] == "Jobless claims" and "behind" in x["why"] for x in c2["missing"]), ("over 21 days old: not shown, said why", cl(c2), c2["behind"])
+            calls_.pop("ICSA", None); t_now[0] += 180
+            c3 = build_economy(json.loads(json.dumps(c2)))
+            assert not cl(c3) and "claims" in c3["behind"] and not calls_.get("ICSA") and any(x["name"] == "Jobless claims" for x in c3["missing"]), "hidden, and not asked again inside 6 hours"
+            claims_lag["fixed"] = None; claims_lag["days"] = 3; t_now[0] += 6 * 3600
+            c4 = build_economy(json.loads(json.dumps(c3)))
+            assert len(cl(c4)) == 1 and c4["behind"] == [] and not any(x["name"] == "Jobless claims" for x in c4["missing"]), "the file caught up: shown again by itself"
+            assert is_behind("ICSA", "2020-01-01") and not is_behind("CPIAUCSL", "2020-01-01"), "only the claims series has a lag rule"
     finally:
         time.time = real_time; time.sleep = real_sleep; g.update(keep_)
-    print("✓ fetch selfcheck: 71 asserts")
+    import inspect; print(f"✓ fetch selfcheck: {len(re.findall(r'\bassert\b', inspect.getsource(selfcheck)))} assert statements, all passed")
 
 if __name__ == "__main__":
     if "--selfcheck" in sys.argv: selfcheck(); sys.exit(0)

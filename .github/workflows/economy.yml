@@ -1,6 +1,6 @@
 # Refresh data/economy.json (commodities, Treasury rates, macro numbers) on its own clock, so it never
 # queues behind the index fetch or the companies fetch. Prices come from Yahoo (futures trade almost
-# around the clock, Sunday evening to Friday evening), the slow numbers from each publisher's own free file (Federal Reserve, Treasury, BLS, Census, BEA, ECB, OECD and others; FRED's public CSV for a few still being moved); a
+# around the clock, Sunday evening to Friday evening), the slow numbers from each publisher's own free file (Federal Reserve, Treasury, BLS, Census, BEA, ECB, OECD, Department of Labor, FHFA, Bank of Japan and others; nothing reads FRED); a
 # series that fails keeps its last real reading with its own date (see build_economy), never a guess.
 # ponytail: every 15 minutes, Sunday to Friday, commits only when something changed (~16 KB a commit).
 # Ceiling: GitHub cron is best-effort (5-20 min late) and a publisher's door could start blocking
