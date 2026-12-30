@@ -377,9 +377,12 @@ def top_up(recs, years, sic):
             asked.add(c); done.update((c, y) for y in want[c])
             if b is None: continue
             facts = (json.loads(b).get("units") or {}).get("USD") or []
-            for y in want[c]:
-                v = match_fact(facts, recs[y][c]["start"], recs[y][c]["end"])
-                if v is not None and v > 0: recs[y][c]["i"][TOPUP] = v; recs[y][c]["via"] = 1; got += 1
+            for y in years:                                   # the file is read: match every year from TOPUP_FROM, not only the wanted ones
+                r = recs[y].get(c)
+                if r is None or y < TOPUP_FROM or r.get("via") or any(r["i"].get(t, 0) > 0 for t in TOTAL): continue
+                done.add((c, y))
+                v = match_fact(facts, r["start"], r["end"])
+                if v is not None and v > 0: r["i"][TOPUP] = v; r["via"] = 1; got += 1
             if n % 500 == 499: log("  company files read:", n + 1, "of", len(want))
     log("company-concept top-up:", len(asked), "companies asked,", got, "figures found")
     return len(asked), got
