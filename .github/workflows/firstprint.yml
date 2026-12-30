@@ -1,0 +1,32 @@
+# Refresh data/first-print.json for research/first-print.html (economic figures as first announced, beside the latest
+# figure in the source). The source is four small files from the Philadelphia Fed's Real-Time Data Set for
+# Macroeconomists. The bank says the files are updated at the end of each month; the dates stamped inside them have
+# also fallen mid-month (November 9, 18 and 25, 2026). The day is not fixed, so this reads the files once each
+# weekday evening (about 22 runs a month, four downloads of under 1 MB in total each), well inside ordinary use.
+# A run that finds nothing new commits nothing. If a download or a check fails, fetch.py keeps the last published
+# numbers for that series and the run stays green with the reason in the log.
+name: fetch first print data
+on:
+  schedule:
+    - cron: "47 21 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: firstprint, cancel-in-progress: false }
+jobs:
+  firstprint:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 research-src/first-print/fetch.py --selfcheck && python3 research-src/first-print/fetch.py
+      - run: 'tools/commit_data.sh "data: first print" data/first-print.json'
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods

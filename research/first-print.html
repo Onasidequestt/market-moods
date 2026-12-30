@@ -1,0 +1,1206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>First Number, Latest Number | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/first-print.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="First Number, Latest Number | Market Moods Research">
+<meta property="og:description" content="The monthly jobs number and quarterly GDP growth are announced, then revised for months and years. See the figure as first announced beside the latest figure on record, how large the changes usually are, and how often a gain became a loss. Built from the Philadelphia Fed’s record of every release. Not investment advice.">
+<meta name="description" content="The monthly jobs number and quarterly GDP growth are announced, then revised for months and years. See the figure as first announced beside the latest figure on record, how large the changes usually are, and how often a gain became a loss. Built from the Philadelphia Fed’s record of every release. Not investment advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+  @media (max-width: 360px) { header.site .tools { flex-wrap: wrap; row-gap: 6px; max-width: 100%; } }   /* 320 px phones: the nav was 20 px wider than the screen */
+
+  /* section rail */
+  nav.rail { position: sticky; top: 0; z-index: 20; margin-top: 22px; background: rgba(10, 6, 16, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  nav.rail ol { list-style: none; margin: 0 auto; padding: 0 12px; max-width: 76rem; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.rail ol::-webkit-scrollbar { display: none; }
+  nav.rail a { display: block; padding: 13px 10px 12px; font-size: 13px; color: var(--ink-2); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav.rail a:hover { color: var(--ink); }
+  nav.rail a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.rail a:focus-visible { outline-offset: -3px; }
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .col { max-width: 43rem; }
+  .hero { padding-top: clamp(36px, 8vh, 84px); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .title { margin: 18px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(38px, 6.6vw, 66px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  .deck { margin: 20px 0 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; color: var(--ink-2); text-wrap: balance; max-width: 40ch; }
+  .by { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-3); }
+  .by b { font-weight: 600; color: var(--ink); }
+  .lede { margin-top: 30px; font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.7; color: var(--read); }
+  .lede p { margin: 0 0 1.05em; text-wrap: pretty; }
+  .thesis { margin: 1.3em 0; padding: .1em 0 .1em 22px; border-left: 2px solid var(--flat); font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 1.34em; line-height: 1.28; letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .jump .btn { height: 42px; padding: 0 18px; font-size: 14px; }
+
+  .card { border: 1px solid var(--line); border-radius: 18px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .note { padding: 18px 20px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+  .note h3, .note h2 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .note p { margin: 0 0 .7em; } .note p:last-child { margin-bottom: 0; }
+  .heroGrid { display: grid; grid-template-columns: minmax(0, 43rem) minmax(0, 1fr); gap: 40px; align-items: end; }
+  @media (max-width: 1000px) { .heroGrid { grid-template-columns: 1fr; gap: 26px; } }
+
+  /* provenance key */
+  .k { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 7px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 11px/1.5 var(--sans); letter-spacing: .04em; color: var(--ink); white-space: nowrap; vertical-align: 1px; }
+  .k::before { content: ""; width: 9px; height: 9px; flex: none; }
+  .k-doc::before { background: var(--ink); }
+  .k-edit::before { border: 1.5px solid var(--ink); transform: rotate(45deg) scale(.85); }
+  .k-hyp::before { border: 1.5px solid var(--ink); border-radius: 50%; }
+  .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
+  .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+  .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st-verified { background: var(--ink); color: var(--bg); }
+  .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
+  .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
+  .st-not_found { border: 1px dotted var(--ink-3); color: var(--ink-2); }
+
+  section.sec { padding-top: clamp(56px, 10vh, 96px); }
+  .sec > .wrap > h2, .h2 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .no { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 600 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .no::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .intro { margin: 16px 0 0; max-width: 43rem; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  h3 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; letter-spacing: -.01em; }
+  .glyph { width: 12px; height: 12px; flex: none; display: inline-block; vertical-align: -1px; }
+  .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+
+  /* atlas */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 24px; }
+  .field { position: relative; flex: 1 1 260px; max-width: 420px; }
+  input[type="search"], input[type="number"], input[type="text"], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+  select { padding-right: 28px; }
+  input::placeholder { color: var(--ink-3); }
+  .count { font-size: 13px; color: var(--ink-2); min-height: 1.5em; }
+  .nojs .needs-js { display: none !important; }
+  .atlasGrid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 22px; margin-top: 18px; align-items: start; }
+  .graph { padding: 10px; }
+  .graph svg { display: block; width: 100%; height: auto; }
+  .graph text { font-family: var(--sans); fill: var(--ink); }
+  .graph .dl { paint-order: stroke; stroke: #0d0813; stroke-width: 7px; stroke-linejoin: round; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; fill: var(--ink-3); }
+  .graph .node > rect { fill: var(--panel); stroke: var(--line-2); stroke-width: 1; }
+  .graph .node text { font-size: 13.5px; }
+  .graph .node .tid { font-size: 9.5px; fill: var(--ink-3); letter-spacing: .08em; }
+  .graph a.node { cursor: pointer; text-decoration: none; }
+  .graph a.node:hover > rect { stroke: var(--ink); }
+  .graph a.node:focus-visible { outline: none; }
+  .graph a.node:focus-visible > rect { stroke: var(--ink); stroke-width: 2.5; }
+  .graph a.node[aria-current="true"] > rect { stroke: var(--ink); stroke-width: 2; fill: #21162b; }
+  .graph .edge { fill: none; stroke: var(--ink-3); stroke-width: 1.3; }
+  .graph .edge.association { stroke-dasharray: 5 5; }
+  .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
+  .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
+  .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph a.node.miss { opacity: .22; }
+  .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
+  .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 6px 6px; padding: 12px 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); list-style: none; }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend svg { width: 44px; height: 12px; flex: none; }
+  .legend svg.glyph { width: 12px; }
+  .panel { padding: 20px 20px 18px; position: sticky; top: 62px; max-height: calc(100vh - 78px); overflow: auto; }
+  .panel .empty { color: var(--ink-2); font-size: 14.5px; }
+  .panel h3 { margin: 6px 0 0; font-size: 24px; line-height: 1.12; }
+  .thBody h4, .panel h4 { margin: 18px 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .thBody p { margin: 8px 0 0; color: var(--read); }
+  .sub { margin: 0; padding: 0; list-style: none; }
+  .sub > li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .sub > li:first-child { border-top: 0; padding-top: 2px; }
+  .sub b { display: block; font-weight: 600; font-size: 14px; }
+  .sub ul { margin: 3px 0 0; padding-left: 1.1em; color: var(--ink-2); font-size: 14px; }
+  .rel { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+  .rel li { padding: 5px 0; }
+  .rel .ty { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .ev { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .ev li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 74ch; }
+  .ev li:first-child { border-top: 0; }
+  .ev .src { display: block; margin-bottom: 3px; color: var(--ink); }
+  .ev .q { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+  .domains { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; align-items: start; }
+  .domain { padding: 16px 16px 8px; border-top: 3px solid var(--d); }
+  .domain h3 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 9px; }
+  .domain h3 small { font: 600 11px/1 var(--sans); letter-spacing: .14em; color: var(--ink-3); }
+  .domain > p { margin: 6px 0 10px; font-size: 13.5px; color: var(--ink-2); }
+  details.th { border-top: 1px solid var(--line); }
+  details.th > summary, details.x > summary { list-style: none; cursor: pointer; padding: 11px 26px 11px 0; position: relative; font-weight: 600; font-size: 15px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.th > summary::after, details.x > summary::after { content: "+"; position: absolute; right: 4px; top: 50%; translate: 0 -50%; font-weight: 400; font-size: 20px; color: var(--ink-3); }
+  details[open].th > summary::after, details[open].x > summary::after { content: "–"; }
+  details.th > summary small { font-weight: 500; font-size: 11px; letter-spacing: .08em; color: var(--ink-3); margin-right: 8px; }
+  details.th .thBody { padding: 0 0 14px; }
+  details.th.sel > summary { text-decoration: underline; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
+
+  /* propositions */
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+  .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
+  .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
+  .cross div { padding: 16px 18px; }
+  .cross h4 { margin: 0 0 6px; font: 500 18px/1.2 var(--serif); }
+  .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
+
+  /* figures */
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
+  figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
+  figure.fig.wide { grid-column: 1 / -1; }
+  .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
+  .fig figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .fig svg.dg { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .fig svg text { font-family: var(--sans); fill: var(--ink); }
+  .fig.forces svg.dg { max-width: 760px; margin-inline: auto; }
+  .seg { display: inline-flex; margin-top: 12px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px; gap: 2px; flex-wrap: wrap; }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+  .vnote { margin: 10px 0 0; font-size: 13.5px; color: var(--read); }
+  .steps { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+  .steps li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .steps li + li { margin-top: 22px; position: relative; }
+  .steps li + li::before { content: "↓"; position: absolute; top: -22px; left: 14px; color: var(--ink-3); line-height: 22px; }
+  .steps li em { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .steps + .back { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+  details.x { margin-top: 10px; border-top: 1px solid var(--line); }
+  details.x > summary { font-size: 13.5px; font-weight: 500; color: var(--ink-2); padding-block: 9px; }
+  details.x .xb { padding: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  details.x .xb ul { margin: 6px 0; padding-left: 1.2em; }
+  .only-narrow { display: none; }
+  @media (max-width: 640px) { .only-narrow { display: block; } .only-wide { display: none !important; } }
+
+  /* timeline */
+  .axis { display: flex; margin-top: 22px; gap: 3px; }
+  .axis button { appearance: none; min-width: 0; border: 1px solid var(--line-2); background: var(--panel); color: var(--ink); font: inherit; padding: 8px 8px 9px; text-align: left; cursor: pointer; border-radius: 8px; overflow: hidden; }
+  .axis button b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .axis button span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .axis button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
+  @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
+  .eras { margin-top: 20px; display: grid; gap: 14px; }
+  .era { padding: 18px 20px 8px; }
+  .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
+  .entry { border-top: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 4px 14px; }
+  .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
+  .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
+  .entry .ev { grid-column: 2; }
+  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
+  .cases details.x { margin-top: 0; }
+  .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
+  .h3b { margin: 44px 0 0; font-size: 24px; }
+
+  /* lab */
+  .labs { display: grid; gap: 18px; margin-top: 28px; }
+  .lab { padding: 20px; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 8px 30px; }
+  .lab > * { min-width: 0; }
+  .lab > header { grid-column: 1 / -1; }
+  .lab h3 { margin: 6px 0 0; font-size: 24px; }
+  .eq { margin: 10px 0 0; padding: 10px 14px; border-left: 2px solid var(--line-2); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--read); overflow-x: auto; white-space: nowrap; }
+  .ctl { display: grid; gap: 14px; align-content: start; margin-top: 10px; }
+  .ctl label { display: grid; gap: 5px; font-size: 13.5px; color: var(--ink-2); }
+  .ctl label > span b { color: var(--ink); font-weight: 600; }
+  .ctl .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.2em; gap: 10px; align-items: center; }
+  .ctl .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  input[type="range"] { width: 100%; accent-color: var(--ink); height: 28px; margin: 0; }
+  input[aria-invalid="true"] { border-color: var(--down); }
+  .err { min-height: 1.4em; font-size: 13px; color: var(--ink); }
+  .err:not(:empty)::before { content: "⚠ "; color: var(--down); }
+  .out { min-width: 0; margin-top: 10px; }
+  .out svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
+  .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
+  .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
+  .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 8px 10px 8px 0; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; font: 600 11px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 10px; }
+  td.n { white-space: nowrap; }
+  .res th[scope="row"] { font-weight: 500; }
+  .res { margin-top: 10px; }
+  .res caption { text-align: left; font-size: 12.5px; color: var(--ink-3); padding-bottom: 4px; }
+  .res i.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: 4px; }
+  .lab .x { grid-column: 1 / -1; }
+  .lab .acts { display: flex; gap: 8px; }
+  @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+
+  /* tensions */
+  .tens { display: grid; gap: 12px; margin-top: 28px; }
+  .ten { padding: 16px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8px 30px; }
+  .ten h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .ten h3 em { display: block; font: 600 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); font-style: normal; margin: 4px 0; }
+  .ten p { margin: 0; color: var(--read); }
+  .ten .x { grid-column: 1 / -1; }
+  @media (max-width: 700px) { .ten { grid-template-columns: 1fr; } }
+
+  /* essay */
+  .essayGrid { display: grid; grid-template-columns: 16rem minmax(0, 43rem); gap: 48px; margin-top: 30px; align-items: start; }
+  .toc { position: sticky; top: 66px; max-height: calc(100vh - 84px); overflow: auto; padding: 16px 16px 12px; font-size: 13.5px; }
+  .toc h3 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
+  .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
+  .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+  article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
+  article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
+  .es { padding-top: 44px; }
+  .es:first-of-type { padding-top: 18px; }
+  .es h3 { margin: 0 0 .5em; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.12; color: var(--ink); }
+  .es h3 .n { display: block; font: 600 12px/1 var(--sans); letter-spacing: .24em; color: var(--ink-3); margin-bottom: 10px; }
+  .es p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .take { margin: 0 0 1.2em; padding: 12px 16px; border-left: 2px solid var(--flat); font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink); background: rgba(244, 236, 247, .04); border-radius: 0 10px 10px 0; }
+  .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .es .meta, .es details.x { font-family: var(--sans); }
+  .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  .mx th[scope="row"], .mx thead th { white-space: normal; }
+  .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
+  .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
+
+  /* hypotheses */
+  .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; counter-reset: l; }
+  .layers div { padding: 14px 16px; counter-increment: l; }
+  .layers h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--sans); }
+  .layers h4::before { content: counter(l) "  "; color: var(--ink-3); }
+  .layers p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .hyps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .hyp { padding: 16px 18px; }
+  .hyp h4 { margin: 0 0 8px; display: flex; gap: 10px; align-items: center; font: 500 22px/1 var(--serif); }
+  .hyp p { margin: 0 0 8px; color: var(--read); }
+  .hyp p.ag { font-size: 13.5px; color: var(--ink-2); } .hyp p.ag b { color: var(--ink); font-weight: 600; }
+  .safe { margin: 12px 0 0; padding-left: 1.2em; color: var(--read); max-width: 60ch; } .safe li { padding: 3px 0; }
+
+  /* library */
+  .libGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 26px; }
+  .tw { margin-top: 14px; overflow-x: auto; padding: 4px 16px 10px; }
+  .tw table { min-width: 720px; }
+  .tw td { font-size: 13.5px; color: var(--ink-2); } .tw td:first-child { color: var(--ink); white-space: nowrap; }
+  .tw td .q { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 22px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); flex: 1 1 160px; max-width: 260px; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] nav.rail { background: rgba(247, 243, 238, .9); }
+  :root[data-theme="light"] .graph .dl { stroke: #fbf8f4; }
+  :root[data-theme="light"] .graph a.node[aria-current="true"] > rect { fill: #efe7f3; }
+  :root[data-theme="light"] .axis button[aria-pressed="true"] span { color: rgba(247, 243, 238, .8); }
+  :root[data-theme="light"] .take { background: rgba(27, 19, 32, .045); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  /* drawings carry dark-mode colours as attributes; light mode re-inks them here */
+  :root[data-theme="light"] svg [stroke="#f4ecf7"] { stroke: var(--ink); }
+  :root[data-theme="light"] svg [fill="#f4ecf7"] { fill: var(--ink); }
+  :root[data-theme="light"] svg [stroke^="rgba(244"] { stroke: rgba(27, 19, 32, .34); }
+  :root[data-theme="light"] svg [fill^="rgba(244"] { fill: rgba(27, 19, 32, .76); }
+  :root[data-theme="light"] svg [fill="#130c19"] { fill: #ffffff; }
+  :root[data-theme="light"] svg [fill="#21162b"] { fill: #efe7f3; }
+  :root[data-theme="light"] svg [fill="#0a0610"] { fill: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#0a0610"] { stroke: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#338ced"] { stroke: var(--s1); } :root[data-theme="light"] svg [fill="#338ced"] { fill: var(--s1); }
+  :root[data-theme="light"] svg [stroke="#d28e05"] { stroke: var(--s2); } :root[data-theme="light"] svg [fill="#d28e05"] { fill: var(--s2); }
+  :root[data-theme="light"] svg [stroke="#e24d8b"] { stroke: var(--s3); } :root[data-theme="light"] svg [fill="#e24d8b"] { fill: var(--s3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  @media (forced-colors: active) { .btn[aria-pressed="true"], .seg button[aria-pressed="true"], .axis button[aria-pressed="true"] { outline: 2px solid; } }
+  @media print { .glow, .bar, nav.rail, .tools, .toolbar, .seg, .ctl, .axis, .filters, .jump, .end .go { display: none !important; } body { background: #fff; color: #000; } .panel, .toc { position: static; max-height: none; } }
+
+  /* smart-money page: layout and charts. Tokens come from buffett/styles.css. */
+  :root { --c-hedge: #e24d8b; --c-small: #338ced; --c-funds: #00a888; --c-foreign: #9887ef; --c-pens: #d28e05; --c-rest: #6f6678; --c-bar: #338ced; --track: rgba(244, 236, 247, .08); --tip-bg: #1d1326; }
+  :root[data-theme="light"] { --c-hedge: #c2306f; --c-small: #1f6fd0; --c-funds: #007f69; --c-foreign: #6a54d6; --c-pens: #a36a00; --c-rest: #8d8593; --c-bar: #1f6fd0; --track: rgba(27, 19, 32, .07); --tip-bg: #ffffff; }
+  .sm-hero { padding-top: clamp(30px, 6vh, 64px); }
+  .sm-hero h1 { margin: 16px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(36px, 6vw, 62px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .sm-hero .deck { max-width: 46ch; }
+  .sm-stamp { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .sm-stamp li { font-size: 12.5px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .sm-stamp b { color: var(--ink); font-weight: 600; }
+  .sm-glance { margin-top: 30px; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .sm-glance { grid-template-columns: 1fr; } }
+  .sm-tile { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .sm-tile .sm-lab { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-tile .sm-num { margin-top: 10px; font: 600 44px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .sm-tile.lead .sm-num { font-size: clamp(60px, 9vw, 84px); }
+  .sm-tile .sm-num small { font-size: .42em; font-weight: 500; color: var(--ink-2); letter-spacing: 0; margin-left: 6px; }
+  .sm-tile .say { margin: 12px 0 0; font-size: 16px; line-height: 1.45; color: var(--read); text-wrap: pretty; }
+  .sm-tile .delta { margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .sm-tile .go { margin-top: auto; padding-top: 16px; font-size: 13.5px; font-weight: 600; }
+  .sm-sec { margin-top: clamp(54px, 9vh, 92px); scroll-margin-top: 20px; }
+  .sm-sec .q { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-sec h2 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sm-sec .lede { margin-top: 14px; max-width: 44rem; font-family: var(--text); font-size: 17.5px; line-height: 1.65; color: var(--read); }
+  .sm-panel { margin-top: 24px; padding: 22px; }
+  @media (max-width: 560px) { .sm-panel { padding: 16px 14px; } }
+  .sm-panel h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .sm-panel .cap { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+  .sm-two { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .sm-two { grid-template-columns: 1fr; } }
+  .sm-stack { display: grid; gap: 0; }
+  .sm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .sm-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .sm-key i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .sm-key i.ln { height: 3px; width: 16px; border-radius: 2px; }
+
+  /* skyline: one column per fund, one cell per top-ten spot */
+  .sm-sky { margin-top: 18px; display: grid; grid-template-columns: repeat(var(--n, 80), minmax(0, 1fr)); gap: 14px 2px; align-items: end; }
+  @media (max-width: 700px) { .sm-sky { grid-template-columns: repeat(var(--n2, 40), minmax(0, 1fr)); } }
+  .sm-sky button { all: unset; box-sizing: border-box; display: grid; gap: 2px; cursor: pointer; border-radius: 3px; }
+  .sm-sky button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-sky span { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--track); transition: background-color .5s ease; }
+  .sm-sky span.on { background: var(--c-bar); }
+  .sm-sky button:hover span, .sm-sky button.hot span { filter: brightness(1.35); }
+  .sm-sky button:hover span:not(.on), .sm-sky button.hot span:not(.on) { background: var(--line-2); filter: none; }
+
+  /* trend columns */
+  .sm-trend { margin-top: 18px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); position: relative; }
+  .sm-trend button { all: unset; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .sm-trend i { display: block; width: min(44px, 62%); border-radius: 4px 4px 0 0; background: var(--c-rest); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-trend button.now i { background: var(--c-bar); }
+  .sm-trend button:hover i, .sm-trend button:focus-visible i { filter: brightness(1.3); }
+  .sm-trend b { font: 600 12.5px/1 var(--sans); color: var(--ink); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .sm-trendx { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+  @keyframes smGrow { from { transform: scaleY(0); } }
+  @keyframes smGrowX { from { transform: scaleX(0); } }
+
+  /* ranked rows (board + moves) */
+  .sm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .sm-rows > li { border-top: 1px solid var(--line); }
+  .sm-rows > li:first-child { border-top: 0; }
+  .sm-row { all: unset; box-sizing: border-box; width: 100%; display: grid; align-items: center; gap: 12px; padding: 9px 6px; cursor: pointer; border-radius: 8px; }
+  .sm-row:hover { background: var(--track); }
+  .sm-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .sm-row .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .sm-row .nm { min-width: 0; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
+  .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+  .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
+  .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
+  .sm-board .sm-row { grid-template-columns: 22px minmax(0, 15rem) minmax(0, 1fr) 14px; }
+  @media (max-width: 640px) { .sm-board .sm-row { grid-template-columns: 20px minmax(0, 1fr) 14px; row-gap: 5px; } .sm-board .sm-row .sm-bar { grid-column: 2 / 3; grid-row: 2; } .sm-board .sm-row .chev { grid-row: 1; grid-column: 3; } }
+  .sm-more { padding: 2px 6px 14px 40px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .sm-more p { margin: 0 0 6px; } .sm-more b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .sm-more { padding-left: 32px; } }
+  .sm-all { margin-top: 14px; }
+
+  /* moves: sellers grow left, buyers grow right, from a shared centre line */
+  .sm-moves .sm-row { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; }
+  .sm-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .sm-div > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .sm-div .l { justify-content: flex-end; border-right: 1px solid var(--line-2); }
+  .sm-div i { display: block; height: 14px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-div .l i { background: var(--down); border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .sm-div .r i { background: var(--up); border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .sm-div b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sm-divhead { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; gap: 12px; padding: 0 6px; margin-top: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-divhead div { display: grid; grid-template-columns: 1fr 1fr; } .sm-divhead div span:first-child { text-align: right; padding-right: 8px; } .sm-divhead div span:last-child { padding-left: 8px; }
+  .sm-divhead + .sm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .sm-moves .sm-row, .sm-divhead { grid-template-columns: minmax(0, 1fr) 14px; row-gap: 5px; } .sm-moves .sm-row .sm-div { grid-column: 1 / 2; grid-row: 2; } .sm-moves .sm-row .chev { grid-row: 1; grid-column: 2; } .sm-divhead > span:first-child { display: none; } }
+
+  /* who owns the market: one whole, split */
+  .sm-own { margin-top: 20px; display: flex; gap: 2px; height: 28px; }
+  .sm-own button { all: unset; box-sizing: border-box; height: 100%; border-radius: 4px; min-width: 3px; cursor: pointer; display: flex; align-items: center; padding-left: 8px; font: 600 12.5px/1 var(--sans); color: #fff; overflow: visible; white-space: nowrap; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-own button.dk { color: #14101a; }
+  .sm-own button:hover, .sm-own button:focus-visible { filter: brightness(1.15); outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-ownkey { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px 22px; font-size: 14px; color: var(--ink-2); }
+  .sm-ownkey li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .sm-ownkey i { width: 11px; height: 11px; border-radius: 3px; }
+  .sm-ownkey b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .sm-ownkey span.v { font-variant-numeric: tabular-nums; }
+  .sm-ls { margin-top: 16px; display: grid; gap: 10px; }
+  .sm-ls div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .sm-ls .sm-bar { display: flex; align-items: center; gap: 8px; } .sm-ls i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-hedge); min-width: 2px; }
+  .sm-ls .sh i { background: var(--c-rest); } .sm-ls b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; }
+  @media (max-width: 560px) { .sm-ls div { grid-template-columns: 1fr; gap: 4px; } }
+
+  /* futures lines */
+  .sm-chart { margin-top: 14px; position: relative; }
+  .sm-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .sm-chart .grid { stroke: var(--line); stroke-width: 1; } .sm-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .sm-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .sm-chart text.end { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+  .sm-chart path.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .sm-chart .dot { stroke: var(--bg); stroke-width: 2; }
+  .sm-chart .cross { stroke: var(--line-2); stroke-width: 1; }
+  .sm-tip { position: fixed; z-index: 50; pointer-events: none; max-width: 280px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--tip-bg); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); opacity: 0; transition: opacity .12s ease; }
+  .sm-tip.on { opacity: 1; } .sm-tip b { color: var(--ink); font-weight: 600; } .sm-tip .r { display: flex; align-items: center; gap: 7px; } .sm-tip .r i { width: 14px; height: 3px; border-radius: 2px; flex: none; } .sm-tip .r b { margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
+  .sm-tip .t { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+
+  details.sm-d { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.sm-d summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .sm-tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+  .sm-tbl th { text-align: left; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line-2); }
+  .sm-tbl td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+  .sm-tbl td.n, .sm-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-tbl td:first-child { color: var(--ink); font-weight: 600; }
+  .sm-scroll { overflow-x: auto; }
+  .sm-notes { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .sm-notes .note ul { margin: 0; padding-left: 18px; } .sm-notes .note li { margin: 0 0 .55em; }
+  .sm-load { margin-top: 30px; padding: 22px; font-size: 15px; color: var(--ink-2); }
+  .sm-load .scan { height: 3px; margin-top: 14px; border-radius: 3px; background: var(--track); overflow: hidden; } .sm-load .scan i { display: block; width: 35%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); animation: smScan 1.1s ease-in-out infinite alternate; }
+  @keyframes smScan { from { transform: translateX(-20%); } to { transform: translateX(205%); } }
+  @media (prefers-reduced-motion: reduce) { .sm-trend i, .sm-row .sm-bar i, .sm-div i, .sm-own button, .sm-load .scan i { animation: none; } }
+
+  /* first-print page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css.
+     Two colors carry direction and neither means good or bad: blue = the figure now is higher than the first number,
+     amber = lower. They are the same blue and amber the other tools use, checked for color-blind separation. */
+  :root { --fp-up: #338ced; --fp-dn: #d28e05; --fp-same: #8d8593; --fp-ring: #f4ecf7; }
+  :root[data-theme="light"] { --fp-up: #1f6fd0; --fp-dn: #a36a00; --fp-same: #7d7487; --fp-ring: #1b1320; }
+  .sm-hero .deck { max-width: 50ch; }
+  .sm-sec .lede.fp-how { margin-top: 10px; font-size: 16px; color: var(--ink-2); }
+  .fp-glance .sm-tile.lead .sm-num { font-size: clamp(52px, 8vw, 80px); font-variant-numeric: tabular-nums; }
+  .fp-glance .sm-num { font-variant-numeric: tabular-nums; }
+  .fp-glance .sm-num small { white-space: nowrap; }
+  .fp-glance .sm-tile .say { font-size: 15.5px; }
+
+  /* the pickers */
+  .fp-ctl { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; }
+  .fp-seg { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border: 1px solid var(--line-2); border-radius: 22px; max-width: 100%; }
+  .fp-seg button { all: unset; box-sizing: border-box; cursor: pointer; min-height: 40px; padding: 0 15px; display: inline-grid; place-items: center; border-radius: 999px; font: 600 13.5px/1 var(--sans); color: var(--ink-2); white-space: nowrap; }
+  .fp-seg button:hover { color: var(--ink); } .fp-seg button:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .fp-seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .fp-seg2 button { font-weight: 500; } .fp-seg2 button[aria-pressed="true"] { background: var(--track); color: var(--ink); font-weight: 600; }
+  .fp-solo { margin-top: 22px; }
+  @media (max-width: 420px) { .fp-seg button { padding: 0 11px; font-size: 13px; } }
+  .sm-panel h3.fp-h { margin-top: 20px; font-size: 16px; }
+  .fp-h + .cap { margin-top: 8px; }
+
+  /* the chart */
+  .fp-key { gap: 8px 18px; }
+  .fp-key i { background: none; }
+  .fp-key .fp-k1 { width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--fp-ring); box-sizing: border-box; background: var(--bg); }
+  .fp-key .fp-k2 { width: 11px; height: 11px; border-radius: 50%; background: var(--ink-2); }
+  .fp-key .fp-kl { width: 3px; height: 15px; border-radius: 2px; margin: 0 4px; }
+  .fp-key .fp-kup { background: var(--fp-up); } .fp-key .fp-kdn { background: var(--fp-dn); }
+  .fp-key .fp-ksame { background: var(--fp-same); } .fp-key .fp-kshort { height: 5px; }
+  .fp-key .fp-kun { border-style: dashed; border-width: 1.5px; } .fp-key .fp-kunl { background: var(--fp-ring); }
+  .fp-key .fp-k0 { width: 9px; height: 9px; border-radius: 1px; background: var(--ink-3); } .fp-key .fp-k0l { width: 3px; height: 5px; margin: 0 4px; }
+  .fp-key .fp-koff { width: 0; height: 0; border-radius: 0; border-left: 6px solid transparent; border-right: 6px solid transparent; border-top: 10px solid var(--ink); }
+  .sm-chart .fp-zero { stroke: var(--ink-3); }
+  .sm-chart .fp-ln { stroke-linecap: round; } .sm-chart .fp-dash { stroke-dasharray: 2 4; }
+  .sm-chart .fp-first { fill: none; stroke: var(--fp-ring); }
+  .sm-chart .fp-now { stroke: var(--bg); stroke-width: .6; }
+  .sm-chart .fp-none { fill: var(--ink-3); } .sm-chart .fp-nonel { stroke: var(--ink-3); stroke-width: 1.5; }
+  .sm-chart .fp-off { fill: var(--ink); stroke: var(--bg); stroke-width: 1.5; paint-order: stroke; }
+  .sm-chart text.fp-offt { font-size: 12px; font-weight: 600; fill: var(--ink); stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; paint-order: stroke; }
+  .sm-chart .fp-unrev { stroke-dasharray: 2.2 1.8; } .sm-chart .fp-unrevl { stroke: var(--fp-ring); stroke-width: 1.5; stroke-dasharray: 1 1; }
+  .fp-lag { margin: 12px 0 0; font-size: 14px; line-height: 1.5; color: var(--ink-2); max-width: 54rem; }
+  .fp-lag::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; border: 1.5px dashed var(--fp-ring); vertical-align: 0; }
+  details .fp-lag { margin: 4px 0 10px; }
+  .sm-chart .cross { stroke: var(--ink-3); }
+  .sm-tip .r i.fp-t1 { width: 9px; height: 9px; border-radius: 50%; box-sizing: border-box; border: 1.5px solid var(--fp-ring); background: transparent; }
+  .sm-tip .r i.fp-t2 { width: 9px; height: 9px; border-radius: 50%; background: var(--ink-2); }
+  .sm-tip .r i { width: 9px; }
+  .fp-note { margin: 14px 0 0; padding: 12px 15px; border-left: 3px solid var(--line-2); background: var(--track); border-radius: 0 10px 10px 0; font-size: 14px; line-height: 1.55; color: var(--ink-2); max-width: 54rem; }
+  .fp-read { margin-top: 16px; display: grid; gap: 8px; max-width: 52rem; }
+  .fp-read p { margin: 0; font-size: 15.5px; line-height: 1.6; color: var(--read); }
+  .fp-readone { margin: 20px 0 0; max-width: 52rem; font-size: 15.5px; line-height: 1.6; color: var(--read); }
+  .sm-panel .cap.fp-src { margin-top: 14px; font-size: 13px; color: var(--ink-3); } .fp-src a { color: var(--ink-2); }
+  details.sm-d { padding-top: 0; } details.sm-d summary { min-height: 44px; padding: 12px 0; box-sizing: border-box; }
+  .fp-tall { max-height: 460px; overflow-y: auto; } .fp-tall:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .fp-tall thead th { position: sticky; top: 0; background: var(--card, var(--bg)); z-index: 1; }
+  .fp-tbl td, .fp-tbl th { white-space: nowrap; } .fp-tbl td:last-child, .fp-tbl th:last-child { padding-right: 4px; }
+
+  /* the four comparison cards */
+  .fp-cards { margin-top: 16px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 1180px) { .fp-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 620px) { .fp-cards { grid-template-columns: 1fr; } }
+  .fp-card { padding: 20px 20px 18px; display: flex; flex-direction: column; min-width: 0; }
+  .fp-cl { font: 600 11px/1.3 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--ink-3); }
+  .fp-big { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; }
+  .fp-big b { font: 600 36px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .fp-big em { font: 500 14px/1.2 var(--sans); font-style: normal; color: var(--ink-2); }
+  .fp-cs { margin: 10px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+  .fp-split { margin-top: 16px; display: flex; gap: 2px; height: 14px; }
+  .fp-split i { display: block; min-width: 3px; border-radius: 3px; }
+  .fp-sup { background: var(--fp-up); } .fp-sdn { background: var(--fp-dn); } .fp-ssame { background: var(--fp-same); }
+  .fp-legend { list-style: none; margin: 9px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; color: var(--ink-2); }
+  .fp-legend li { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+  .fp-legend i { width: 10px; height: 10px; border-radius: 3px; flex: none; } .fp-legend b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .fp-facts { margin: 16px 0 0; padding-top: 4px; border-top: 1px solid var(--line); display: grid; gap: 0; }
+  .fp-facts dt { margin-top: 10px; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  .fp-facts dd { margin: 3px 0 0; font-size: 14px; line-height: 1.45; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+
+  /* the steps */
+  .fp-stages { margin-top: 6px; display: grid; }
+  .fp-stage { padding: 16px 0 6px; border-top: 1px solid var(--line); } .fp-stage:first-child { border-top: 0; }
+  .fp-sh { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; margin-bottom: 6px; }
+  .fp-sh b { font: 600 15px/1.3 var(--sans); color: var(--ink); } .fp-sh span { font-size: 13px; color: var(--ink-3); }
+  .fp-srow { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 3px 14px; align-items: center; padding: 6px 0; }
+  .fp-sn { font-size: 14px; color: var(--ink-2); }
+  .fp-sbar { display: flex; align-items: center; gap: 9px; min-width: 0; }
+  .fp-sbar i { display: block; flex: none; height: 14px; width: calc((100% - 12.5rem) * var(--fp-w, 0)); min-width: 2px; border-radius: 0 4px 4px 0; background: var(--ink); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .fp-sbar i.fp-s0 { opacity: .9; } .fp-sbar i.fp-s1 { opacity: .6; } .fp-sbar i.fp-s2 { opacity: .36; }
+  .fp-sbar b { font: 600 14px/1.2 var(--sans); color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  @media (max-width: 720px) { .fp-srow { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 420px) { .fp-sbar i { width: calc((100% - 10.5rem) * var(--fp-w, 0)); } .fp-sbar b { font-size: 13px; } }
+
+  /* the direction changes */
+  .fp-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+  @media (max-width: 900px) { .fp-two { grid-template-columns: 1fr; } }
+  .fp-two .sm-panel { min-width: 0; }
+  @media (prefers-reduced-motion: reduce) { .fp-sbar i { animation: none; } }
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the charts</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <span class="credit" aria-hidden="true"></span>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>First Number, Latest Number</h1>
+  <p class="deck">The big economic figures are announced once, then changed for months and years. Here is each one as first announced, beside the latest figure on record.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
+</div></section>
+
+<div id="live" hidden>
+<div class="wrap">
+  <div class="sm-glance fp-glance">
+    <a class="card sm-tile lead" href="#first" style="text-decoration:none"><span class="sm-lab">Monthly jobs: typical change after the first number</span><span class="sm-num" id="g-rev"></span><p class="say" id="g-rev-say"></p><p class="delta" id="g-rev-delta"></p><span class="go">See every month &rsaquo;</span></a>
+    <a class="card sm-tile" href="#flips" style="text-decoration:none"><span class="sm-lab">Jobs: gain became loss, or loss became gain</span><span class="sm-num" id="g-flip"></span><p class="say" id="g-flip-say"></p><p class="delta" id="g-flip-delta"></p><span class="go">See which months &rsaquo;</span></a>
+    <a class="card sm-tile" href="#size" style="text-decoration:none"><span class="sm-lab">GDP growth: typical change</span><span class="sm-num" id="g-gdp"></span><p class="say" id="g-gdp-say"></p><span class="go">Compare the figures &rsaquo;</span></a>
+  </div>
+</div>
+
+<section class="sm-sec" id="first" aria-labelledby="h-first"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-first">What was announced, and what is the figure now?</h2>
+  <p class="lede">Markets react on the day a figure such as the monthly jobs number comes out. That first number is an early estimate, made before all the records are in. The agency replaces it with a fuller count a month later, again a month after that, and again in yearly reviews. This is a normal part of measuring an economy. The chart shows what moved and by how much.</p>
+  <p class="lede fp-how">Each mark is one month or one quarter. The open circle is the number first announced. The filled circle is the figure for that same period now in the source. The line between them is the change.</p>
+  <div class="card sm-panel">
+    <div class="fp-ctl">
+      <div class="fp-seg" id="x-tabs" role="group"></div>
+      <div class="fp-seg fp-seg2" id="x-range" role="group"></div>
+    </div>
+    <h3 id="x-h" class="fp-h" aria-live="polite"></h3>
+    <p class="cap" id="x-what"></p>
+    <p class="cap" id="x-unit"></p>
+    <ul class="sm-key fp-key" id="x-key"></ul>
+    <div class="sm-chart" id="x-chart"></div>
+    <p class="fp-lag" id="x-lag"></p>
+    <p class="fp-note" id="x-lev" hidden>About these GDP rates: the source works out each growth rate from the dollar levels published at the time. Rounded to one decimal, a rate here can differ by 0.1 from the rate in the Bureau of Economic Analysis&rsquo;s own news release.</p>
+    <p class="fp-note" id="x-off" hidden></p>
+    <p class="fp-note" id="x-unemp" hidden>Why only four months a year: the source keeps one edition of the unemployment rate per quarter, collected in the middle of February, May, August and November. The newest month in each edition, which is January, April, July or October, is shown there as first published. For the other eight months the first number cannot be read from this source, so they are left out instead of being guessed.</p>
+    <p class="fp-note" id="x-gnp" hidden>Before 1992 the headline measure was GNP (gross national product), a close relative of GDP that counts output by U.S. residents wherever they are. The source uses GNP for those years and GDP after.</p>
+    <div class="fp-read" id="x-read"></div>
+    <p class="cap fp-src" id="x-src"></p>
+    <details class="sm-d"><summary id="x-sum">See every period as a table</summary><p class="fp-lag" id="x-lag2"></p><div class="sm-scroll fp-tall" tabindex="0" role="region" aria-label="Table of every period shown"><table class="sm-tbl fp-tbl"><thead><tr id="x-th"></tr></thead><tbody id="x-tbl"></tbody></table></div></details>
+  </div>
+</div></section>
+
+<section class="sm-sec" id="size" aria-labelledby="h-size"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-size">How big are the changes, and which way do they go?</h2>
+  <p class="lede">The same count for each figure: how far the figure now in the source sits from the first number, and how often it is higher, lower or the same. The newest 12 months are left out here, because they have not yet been through a yearly review.</p>
+  <div class="fp-seg fp-solo" id="c-span" role="group"></div>
+  <div class="fp-cards" id="c-cards"></div>
+  <p class="fp-readone" id="c-read"></p>
+</div></section>
+
+<section class="sm-sec" id="when" aria-labelledby="h-when"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-when">When does the change happen?</h2>
+  <p class="lede">A figure gets a second and a third release in the two months after the first. After that it is changed only in larger reviews, usually once a year. The bars show the typical size of each step, for the same span of years chosen above.</p>
+  <div class="card sm-panel"><h3>Typical size of each step</h3><p class="cap">The median change at each step, ignoring direction. The steps do not add up to the total, because later changes can undo earlier ones.</p>
+    <div class="fp-stages" id="s-rows"></div>
+    <p class="cap" id="s-read" style="margin-top:14px"></p>
+    <p class="fp-note">Why the last step is large for jobs: once a year the Bureau of Labor Statistics lines the survey-based job count up with a near-complete count taken from employers&rsquo; unemployment insurance tax records. This is called the benchmark revision. It moves the level of jobs for many months at once, which is why this page compares month-to-month changes and not the total number of jobs. GDP has a similar yearly review, and every five years or so a larger one that also updates the base year used to take out inflation.</p></div>
+</div></section>
+
+<section class="sm-sec" id="flips" aria-labelledby="h-flips"><div class="wrap">
+  <p class="q">Question 4</p>
+  <h2 id="h-flips">When did the direction change?</h2>
+  <p class="lede">Most changes leave the direction as it was. These are the periods where the first number showed a gain and the figure now in the source shows a loss, or the other way around. Many are months where the first number was close to zero.</p>
+  <div class="fp-two">
+    <div class="card sm-panel"><h3>Monthly job growth</h3><p class="cap" id="f-jobs-cap"></p><p class="fp-lag" id="f-jobs-lag"></p>
+    <div class="sm-scroll"><table class="sm-tbl fp-tbl"><thead><tr><th scope="col">Month</th><th class="n" scope="col">First number</th><th class="n" scope="col">Now in the source</th><th class="n" scope="col">Change</th></tr></thead><tbody id="f-jobs"></tbody></table></div>
+    <details class="sm-d" id="f-jobs-more"><summary id="f-jobs-sum">See the earlier ones</summary><div class="sm-scroll"><table class="sm-tbl fp-tbl"><thead><tr><th scope="col">Month</th><th class="n" scope="col">First number</th><th class="n" scope="col">Now in the source</th><th class="n" scope="col">Change</th></tr></thead><tbody id="f-jobs-all"></tbody></table></div></details></div>
+    <div class="card sm-panel"><h3>Quarterly GDP growth</h3><p class="cap" id="f-gdp-cap"></p><p class="fp-lag" id="f-gdp-lag"></p>
+    <div class="sm-scroll"><table class="sm-tbl fp-tbl"><thead><tr><th scope="col">Quarter</th><th class="n" scope="col">First number (from levels)</th><th class="n" scope="col">Now in the source</th><th class="n" scope="col">Change</th></tr></thead><tbody id="f-gdp"></tbody></table></div>
+    <details class="sm-d" id="f-gdp-more"><summary id="f-gdp-sum">See the earlier ones</summary><div class="sm-scroll"><table class="sm-tbl fp-tbl"><thead><tr><th scope="col">Quarter</th><th class="n" scope="col">First number (from levels)</th><th class="n" scope="col">Now in the source</th><th class="n" scope="col">Change</th></tr></thead><tbody id="f-gdp-all"></tbody></table></div></details></div>
+  </div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">This is a record of what was first published and what the figure is now in the source. It shows how far early estimates have moved in the past. It does not say which way the next figure will be changed, and it says nothing about where prices will go.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What to keep in mind</h3><ul>
+      <li>The figure now in the source is not final. Any figure on this page can still be changed in a later review. Recent periods have had less time to be changed than older ones, which is why the counts in Question 2 leave out the newest 12 months. Every count on the page also leaves out a period until the source has had two later editions of it, and a period with nothing later than its own first release is marked &ldquo;not yet revised&rdquo;, not &ldquo;no change&rdquo;.</li>
+      <li id="n-asof"></li>
+      <li>Some first numbers are blank. The source leaves a first, second or third release empty when a report came out late, was skipped, or was combined with a later one, as around the government shutdowns of 1995, 2013, 2018 and 2025. Those periods are marked &ldquo;not recorded&rdquo; and left out of every count. Nothing is filled in.</li>
+      <li>GDP growth is worked out from levels. The source computes each growth rate from the dollar levels published at the time, and this page shows it to one decimal place. Now and then that differs by 0.1 from the rate in the agency&rsquo;s own news release. Changes, counts and medians are worked out before rounding, so a change can differ by 0.1 from the gap between the two rounded figures beside it.</li>
+      <li>Old and new GDP are not measured the same way. Before 1992 the headline was GNP. Larger reviews change definitions and the base year, so part of the gap between a first number from decades ago and the figure now in the source reflects a change in method, not only new information.</li>
+      <li>The unemployment rate can be compared for only four months of each year, for the reason given under its chart.</li>
+      <li>A change in the figure is not an error in the usual sense. First numbers are built from the records that have arrived by the release date. Later ones add late records and yearly full counts.</li></ul></div>
+    <div class="card note"><h3>How the numbers are made</h3><ul>
+      <li>First, second and third numbers for jobs, GDP and housing starts are copied from the Philadelphia Fed&rsquo;s files of first-, second- and third-release values. It records every edition of each series as it was published, and reads the three releases from the three monthly editions that follow each period.</li>
+      <li>Jobs: the change in total nonfarm payroll employment from the month before, seasonally adjusted, as that month&rsquo;s report gave it. The first number is that report&rsquo;s figure for the newest month.</li>
+      <li>GDP: growth in real (inflation-adjusted) output from the quarter before, at an annual rate. The first number is the estimate the Bureau of Economic Analysis calls the advance estimate, published about a month after the quarter ends.</li>
+      <li>Change is our arithmetic: the figure now in the source minus the first number. &ldquo;Typical&rdquo; is the median of those changes with the sign ignored. &ldquo;Direction changed&rdquo; counts periods where one value is above zero and the other below.</li>
+      <li>We compared 16 first numbers for GDP with the Bureau of Economic Analysis&rsquo;s own advance-estimate news releases from 2019 to 2025, and they matched to one decimal place. We also compared 33 current monthly job changes with the Bureau of Labor Statistics&rsquo; published series: 31 matched, and the other two were months the Bureau had changed again after the source file was last updated.</li>
+      <li>The Philadelphia Fed says it updates these files at the end of each month. The page reads them again each weekday and updates itself when a file changes.</li></ul></div>
+    <div class="card note"><h3>Sources</h3><ul>
+      <li><a href="https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/real-time-data-set-for-macroeconomists" target="_blank" rel="noopener">Federal Reserve Bank of Philadelphia, Real-Time Data Set for Macroeconomists</a>, and its <a href="https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/first-second-third" target="_blank" rel="noopener">first-, second- and third-release values</a>.</li>
+      <li>Series used: <a href="https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/employ" target="_blank" rel="noopener">nonfarm payroll employment</a>, <a href="https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/routput" target="_blank" rel="noopener">real GNP/GDP</a>, <a href="https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/ruc" target="_blank" rel="noopener">unemployment rate</a> and <a href="https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/hstarts" target="_blank" rel="noopener">housing starts</a>.</li>
+      <li>Background on the data set: Dean Croushore and Tom Stark, &ldquo;A Real-Time Data Set for Macroeconomists,&rdquo; Journal of Econometrics 105 (November 2001), pp. 111&ndash;30.</li>
+      <li>The figures themselves are published by the <a href="https://www.bls.gov/ces/" target="_blank" rel="noopener">Bureau of Labor Statistics</a> (jobs, unemployment), the <a href="https://www.bea.gov/data/gdp/gross-domestic-product" target="_blank" rel="noopener">Bureau of Economic Analysis</a> (GDP) and the <a href="https://www.census.gov/construction/nrc/" target="_blank" rel="noopener">Census Bureau</a> (housing starts).</li>
+      <li>On the yearly review of the job count: <a href="https://www.bls.gov/web/empsit/cesbmart.htm" target="_blank" rel="noopener">Bureau of Labor Statistics, benchmark article</a>.</li></ul>
+      <h3 style="margin-top:18px">Related pages</h3><ul>
+      <li><a href="days-that-matter.html">Announcement Days</a>: how far stocks moved on the days the jobs and inflation reports came out.</li>
+      <li><a href="fed-statement.html">What Changed in the Fed&rsquo;s Statement</a>: the words the Federal Reserve added and dropped after each meeting.</li></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="days-that-matter.html">See announcement days &rsaquo;</a><a class="btn" href="fed-statement.html">See what changed in the Fed&rsquo;s statement &rsaquo;</a></div></div></div>
+</main>
+<footer>Educational analysis, not investment advice. A record of published figures, not a forecast. Independent research by Market Moods, not affiliated with or endorsed by the Federal Reserve Bank of Philadelphia or any government agency.</footer>
+<script>
+/* Shared by the research tools (around-the-clock, who-trades): small DOM helpers, one tooltip, one line chart.
+   Text from data goes in with textContent only. Styles for .sm-chart and .sm-tip live in smart-money/page.css. */
+var MM = (function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg", MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), i, k, c;
+    for (k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else if (k === "cls") e.className = attrs[k]; else if (k === "style") e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (i = 2; i < arguments.length; i++) { c = arguments[i]; if (c == null) continue; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return e;
+  }
+  function s(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function day(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayShort(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]); }
+  function month(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function num(v, dec) { return Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function signed(v, dec) { dec = dec == null ? 1 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + num(r, dec) + "%"; }
+  function pct(v, dec) { return num(v, dec == null ? 1 : dec) + "%"; }
+
+  var tip = h("div", { cls: "sm-tip", role: "status" }); document.body.appendChild(tip);
+  function showTip(node, x, y) {
+    tip.textContent = ""; tip.appendChild(node); tip.classList.add("on");
+    var w = tip.offsetWidth, ht = tip.offsetHeight, L = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)), T = y - ht - 14; if (T < 8) T = y + 18;
+    tip.style.left = L + "px"; tip.style.top = T + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  function tipOn(el, make) {
+    el.addEventListener("pointermove", function (e) { showTip(make(), e.clientX, e.clientY); });
+    el.addEventListener("pointerleave", hideTip);
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); showTip(make(), r.left + r.width / 2, r.top); });
+    el.addEventListener("blur", hideTip);
+  }
+  function tipBox(title) { var d = h("div"); d.appendChild(h("div", { cls: "t", text: title })); for (var i = 1; i < arguments.length; i++) if (arguments[i] != null) d.appendChild(h("div", { text: arguments[i] })); return d; }
+  function tipRows(title, rows) {   // rows: [[css colour, label, value text]]
+    var d = h("div"); d.appendChild(h("div", { cls: "t", text: title }));
+    rows.forEach(function (r) { d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + r[0] }), r[1], h("b", { text: r[2] }))); });
+    return d;
+  }
+
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, raw = span / (want || 5), mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), step = mag, out = [], v;
+    [1, 2, 2.5, 5, 10].some(function (m) { step = m * mag; return span / step <= (want || 5) + 1; });
+    for (v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* line(box, o): o.series = [{name, color, v:[numbers]}], o.x = labels (one per point), o.fmt(v) for axis and tooltip,
+     o.xTick(label, i) -> text or null, o.tipTitle(label, i), o.aria, o.log (values are multiples, drawn on a ratio scale),
+     o.zero (draw a baseline at this value), o.pad (include this value in the range). Redraws when the box changes width. */
+  function line(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var T, f = o.log ? Math.log : function (v) { return v; };
+      if (o.log) { T = [0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter(function (t) { return t >= lo * 0.999 && t <= hi * 1.001; }); if (T.length < 2) T = [lo, hi]; lo = Math.min(lo, T[0]); hi = Math.max(hi, T[T.length - 1]) * 1.04; }
+      else { T = ticks(lo, hi, small ? 4 : 6); var st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; }
+      var X = function (i) { return mL + pw * i / (n - 1); }, Y = function (v) { return mT + ph * (f(hi) - f(v)) / (f(hi) - f(lo)); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = o.fmt(v, true); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < 44) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": i === 0 ? "start" : "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      var ends = o.series.map(function (q) { return { q: q, y: Y(q.v[n - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+      for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 17) ends[k].y = ends[k - 1].y + 17;
+      o.series.forEach(function (q) {
+        var d = q.v.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); }).join("");
+        svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + q.color }));
+        svg.appendChild(s("circle", { cx: X(n - 1), cy: Y(q.v[n - 1]), r: 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (!small) ends.forEach(function (e) { var t = s("text", { x: mL + pw + 12, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[n - 1]); svg.appendChild(t); });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), i = Math.round((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (n - 1)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        showTip(tipRows(o.tipTitle(o.x[i], i), o.series.map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; })), e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._mmObs) { var lastW = box.clientWidth; box._mmObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._mmDraw(); } }); box._mmObs.observe(box); }
+    box._mmDraw = draw;
+  }
+
+  function key(el, items) { el.textContent = ""; items.forEach(function (q) { el.appendChild(h("li", null, h("i", { cls: q[2] ? "ln" : "", style: "background:" + q[0] }), q[1])); }); }
+  function load(url, fns, after) {
+    fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
+      $("load").hidden = true; $("live").hidden = false;   // charts need their real width, known only once the page is shown
+      fns.forEach(function (fn) { fn(D); }); if (after) after(D);
+    }).catch(function (e) { var L = $("load"); L.textContent = "The numbers could not be loaded just now. Please reload the page in a minute."; if (window.console) console.error(e); });
+  }
+  return { $: $, h: h, s: s, day: day, dayShort: dayShort, month: month, num: num, signed: signed, pct: pct, showTip: showTip, hideTip: hideTip, tipOn: tipOn, tipBox: tipBox, tipRows: tipRows, ticks: ticks, line: line, key: key, load: load };
+})();
+
+/* first-print page: reads ../data/first-print.json and draws everything. Uses MM from tools-shared/kit.js.
+   A row is [period, first, second, third, now]; a blank is null and is never filled in. Jobs and housing starts arrive
+   in thousands, GDP growth (three decimals) and the unemployment rate in percent, as fetch.py stores them. Every number
+   on the page is one of those values, or simple arithmetic on them that the page names (a difference, a count, a
+   median). Arithmetic is done on the stored values; rounding happens only when a number is shown.
+   "now" is the newest edition the source has loaded, which can trail the agency. Two sets of rows are kept apart:
+   unrev = the source holds nothing later than the period's own first release, so there is no change to speak of yet;
+   young = fewer than two later editions. Neither is counted in any total, median or sentence. */
+(function () {
+  "use strict";
+  var $ = MM.$, h = MM.h, s = MM.s;
+  var MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var UP = "var(--fp-up)", DN = "var(--fp-dn)", SAME = "var(--fp-same)";
+  function sg(v) { return v > 0 ? "+" : v < 0 ? "−" : ""; }
+  function trim(x, max) { for (var d = 0; d < max; d++) if (Math.abs(x * Math.pow(10, d) - Math.round(x * Math.pow(10, d))) < 1e-6) break; return MM.num(x, d); }   // as few decimals as the value needs
+  function big(k) { var a = Math.abs(k); return a >= 1000 ? trim(a / 1000, 2) + "M" : MM.num(a, 0) + "K"; }
+  function pc(v) { return MM.num(v, v !== 0 && Math.abs(v) < 0.05 ? 2 : 1) + "%"; }             // one decimal; two only when one would show a non-zero value as 0.0
+  function pts(d) { return d !== 0 && Math.abs(d) < 0.05 ? sg(d) + "under 0.1 pts" : sg(d) + MM.num(d, 1) + " pts"; }
+
+  /* one entry per series: how to say its values. chg = the figure is itself a change, so its sign can flip.
+     val = a value, dif = a signed change, num + uw = a size without sign ("55,000" + "jobs"), short = chart labels. */
+  var S = {
+    jobs: { tab: "Jobs", name: "Monthly job growth", low: "monthly job growth", agency: "Bureau of Labor Statistics", chg: true, per: "month", pers: "months",
+      what: "The change in the number of jobs on U.S. payrolls outside farming from one month to the next, after adjusting for the usual seasonal swings. This is the headline number of the monthly jobs report.",
+      unit: "Jobs added or lost in the month. On the scale, K means thousand and M means million.",
+      val: function (v) { return sg(v) + MM.num(v * 1000, 0); }, axis: function (v) { return v === 0 ? "0" : sg(v) + big(v); }, short: function (v) { return sg(v) + big(v); },
+      dif: function (d) { return sg(d) + MM.num(d * 1000, 0); }, num: function (d) { return MM.num(d * 1000, 0); }, uw: "jobs" },
+    gdp: { tab: "GDP growth", name: "Quarterly GDP growth", low: "quarterly GDP growth", agency: "Bureau of Economic Analysis", chg: true, per: "quarter", pers: "quarters",
+      what: "How fast the U.S. economy’s total output grew or shrank in a quarter (three months), after taking out inflation. It is stated as an annual rate: the growth a full year would show if every quarter matched this one. GDP means gross domestic product. Q1 is January through March, Q2 April through June, and so on.",
+      unit: "Percent, at an annual rate, shown to one decimal. Changes are worked out before rounding.",
+      val: function (v) { return sg(v) + pc(v); }, axis: function (v) { return v === 0 ? "0%" : sg(v) + trim(Math.abs(v), 1) + "%"; }, short: function (v) { return sg(v) + MM.num(v, 1) + "%"; },
+      dif: pts, num: function (d) { return MM.num(d, 2); }, uw: "percentage points" },
+    unemp: { tab: "Unemployment rate", name: "Unemployment rate", low: "the unemployment rate", agency: "Bureau of Labor Statistics", chg: false, per: "month", pers: "months",
+      what: "The share of people in the labor force who do not have a job and are looking for one. It comes from a survey of households, not from employers’ payroll records.",
+      unit: "Percent. Only January, April, July and October are shown: see the note under the chart.",
+      val: function (v) { return MM.num(v, 1) + "%"; }, axis: function (v) { return trim(v, 1) + "%"; }, short: function (v) { return MM.num(v, 1) + "%"; },
+      dif: pts, num: function (d) { return trim(d, 2); }, uw: "percentage points" },
+    starts: { tab: "Housing starts", name: "Housing starts", low: "housing starts", agency: "Census Bureau", chg: false, per: "month", pers: "months",
+      what: "The number of new homes on which building began in the month, stated as an annual rate: the count a full year would reach at that month’s pace, after seasonal adjustment.",
+      unit: "Homes started, at an annual rate. On the scale, K means thousand and M means million.",
+      val: function (v) { return MM.num(v * 1000, 0); }, axis: function (v) { return big(v); }, short: function (v) { return big(v); },
+      dif: function (d) { return sg(d) + MM.num(d * 1000, 0); }, num: function (d) { return MM.num(d * 1000, 0); }, uw: "homes" }
+  };
+  var ORDER = ["jobs", "gdp", "unemp", "starts"], D, have = [], YOUNG = {}, UNREV = {};
+  function mag(F, d) { return d === 0 ? "none" : F.num(d) + " " + F.uw; }
+
+  function tOf(p) { var y = +p.slice(0, 4), r = p.slice(5); return r.charAt(0) === "Q" ? y + (+r.charAt(1) - 1) / 4 : y + (+r - 1) / 12; }
+  function lab(p) { var r = p.slice(5); return r.charAt(0) === "Q" ? r + " " + p.slice(0, 4) : MONTH[+r - 1] + " " + p.slice(0, 4); }
+  function labS(p) { var r = p.slice(5); return r.charAt(0) === "Q" ? r + " " + p.slice(0, 4) : MON[+r - 1] + " " + p.slice(0, 4); }
+  function rd(x) { return Math.round(x * 1000) / 1000; }              // the stored precision; removes binary noise, not information
+  function median(a) { if (!a.length) return null; var b = a.slice().sort(function (x, y) { return x - y; }), m = b.length >> 1; return b.length % 2 ? b[m] : rd((b[m - 1] + b[m]) / 2); }
+  function rev(r) { return rd(r[4] - r[1]); }                        // now minus first, in the series' own unit
+  function flip(r) { return (r[1] > 0 && r[4] < 0) || (r[1] < 0 && r[4] > 0); }
+  function plural(n, one, many) { return MM.num(n, 0) + " " + (n === 1 ? one : many); }
+  function list(a) { return a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]; }
+  function rowsOf(id) { return D.series[id].rows; }
+  function endT(id) { var R = rowsOf(id); return tOf(R[R.length - 1][0]); }
+  function ok(id, r) { return r[1] != null && !YOUNG[id][r[0]]; }    // has a first number and at least two later editions
+  /* countable rows between two points in time (t0 exclusive, t1 inclusive) */
+  function pick(id, t0, t1) { return rowsOf(id).filter(function (r) { var t = tOf(r[0]); return ok(id, r) && t > t0 + 1e-6 && t <= t1 + 1e-6; }); }
+  /* the "settled" set: the newest 12 months are left out, because they have not yet been through a yearly revision */
+  function settled(id, years) { var e = endT(id) - 1; return pick(id, years ? e - years : -1, e); }
+  function stats(rows) {
+    var o = { n: rows.length, up: 0, dn: 0, same: 0, flips: [], maxUp: null, maxDn: null, nUp: 0, nDn: 0 };
+    rows.forEach(function (r) {
+      var d = rev(r); if (d > 0) o.up++; else if (d < 0) o.dn++; else o.same++;
+      if (flip(r)) o.flips.push(r);
+      if (d > 0) { if (!o.maxUp || d > rev(o.maxUp)) { o.maxUp = r; o.nUp = 1; } else if (d === rev(o.maxUp)) { o.maxUp = r; o.nUp++; } }   // on a tie the newest is kept and the tie is counted
+      if (d < 0) { if (!o.maxDn || d < rev(o.maxDn)) { o.maxDn = r; o.nDn = 1; } else if (d === rev(o.maxDn)) { o.maxDn = r; o.nDn++; } }
+    });
+    o.med = median(rows.map(function (r) { return Math.abs(rev(r)); }));
+    o.medFirst = median(rows.map(function (r) { return Math.abs(r[1]); }));
+    return o;
+  }
+  function observe(box, draw) {
+    if (window.ResizeObserver && !box._fpObs) { var lw = box.clientWidth; box._fpObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lw) > 2) { lw = box.clientWidth; box._fpDraw(); } }); box._fpObs.observe(box); }
+    box._fpDraw = draw;
+  }
+  function span(rows) { return !rows.length ? "no periods" : labS(rows[0][0]) + " to " + labS(rows[rows.length - 1][0]); }
+  function edName(e) { var m = /^RUC(\d\d)Q(\d)$/.exec(e || ""); if (!m) return "the latest quarter"; var y = +m[1]; return ["February", "May", "August", "November"][+m[2] - 1] + " " + (y >= 65 ? 1900 + y : 2000 + y); }
+  function fileDate(id) { var e = D.series[id]; return id === "unemp" ? "collected in the middle of " + edName(e.edition) : "last updated " + e.updated; }
+  /* the one sentence that goes under every chart and above every table */
+  function lag(id) { var F = S[id]; return "The newest " + F.pers + " lag the agency. This source file was " + fileDate(id) + ", and the " + F.agency + " may have published newer figures since."; }
+
+  function prep(data) {
+    D = data; have = ORDER.filter(function (id) { return D.series[id] && D.series[id].rows && D.series[id].rows.length; });
+    have.forEach(function (id) {
+      var R = rowsOf(id), y = {}, u = {}, i;
+      if (id === "unemp") { for (i = R.length - 1; i >= Math.max(0, R.length - 2); i--) y[R[i][0]] = 1; u[R[R.length - 1][0]] = 1; }   // one edition a quarter: the newest row is in the newest edition only
+      else for (i = R.length - 1; i >= 0 && R[i][3] == null; i--) { y[R[i][0]] = 1; if (R[i][2] == null && R[i][1] === R[i][4]) u[R[i][0]] = 1; }   // the newest rows, still waiting for a third release
+      YOUNG[id] = y; UNREV[id] = u;
+    });
+  }
+
+  /* ---- the stamp and the three headline tiles ---- */
+  function glance() {
+    var st = $("stamp"), jr = rowsOf("jobs"); st.textContent = "";
+    have.forEach(function (id) { st.appendChild(h("li", null, S[id].tab.replace(" growth", "") + (id === "unemp" ? " edition of mid-" : " file updated "), h("b", { text: id === "unemp" ? edName(D.series[id].edition) : D.series[id].updated }))); });
+    st.appendChild(h("li", null, "History from ", h("b", { text: jr[0][0].slice(0, 4) })));
+    var js = settled("jobs", 20), a = stats(js), gs = settled("gdp", 20), b = stats(gs);
+    if (!a.n || !b.n) { document.querySelector(".fp-glance").hidden = true; return; }   // no settled first numbers: show the charts without the headline tiles
+    $("g-rev").textContent = MM.num(a.med * 1000, 0);
+    $("g-rev-say").textContent = "jobs: the typical gap between the first number for a month and the figure now in the source. Half of the " + a.n + " months from " + span(js) + " changed by more than this, half by less.";
+    $("g-rev-delta").textContent = "For scale, the typical first number in those months was a change of " + MM.num(a.medFirst * 1000, 0) + " jobs, up or down. The figure now in the source is higher than the first number in " + a.up + " of the months and lower in " + a.dn + ".";
+    $("g-flip").textContent = a.flips.length; $("g-flip").appendChild(h("small", { text: "of " + a.n + " months" }));
+    $("g-flip-say").textContent = (a.flips.length ? "In " + plural(a.flips.length, "month", "months") + " of the same 20 years, a first number that showed jobs added now shows jobs lost, or the other way around. The most recent of them: " + lab(a.flips[a.flips.length - 1][0]) + ", first " + S.jobs.val(a.flips[a.flips.length - 1][1]) + ", now " + S.jobs.val(a.flips[a.flips.length - 1][4]) + "."
+      : "In none of the months of the same 20 years did a first number that showed jobs added turn into jobs lost, or the other way around.");
+    $("g-flip-delta").textContent = "The newest 12 months are left out of this count, because they have not yet been through a yearly review. The table this links to lists every month, including those.";
+    $("g-gdp").textContent = S.gdp.num(b.med); $("g-gdp").appendChild(h("small", { text: "points" }));
+    $("g-gdp-say").textContent = "The typical gap between the first estimate of a quarter’s GDP growth and the figure now in the source, in percentage points, over " + b.n + " quarters from " + span(gs) + " (Q1 is January through March, Q4 October through December). Growth changed between up and down in " + b.flips.length + " of them.";
+  }
+
+  /* ---- Question 1: the explorer ---- */
+  var cur = "jobs", yrs = 5, RANGES = [[5, "5 years"], [10, "10 years"], [25, "25 years"], [0, "All years"]];
+  function windowRows() { var R = rowsOf(cur), e = endT(cur); return yrs ? R.filter(function (r) { return tOf(r[0]) > e - yrs + 1e-6; }) : R; }
+  function tipFor(id, r) {
+    var F = S[id], d = h("div"), un = UNREV[id][r[0]]; d.appendChild(h("div", { cls: "t", text: lab(r[0]) }));
+    function line(k, v, c) { d.appendChild(h("div", { cls: "r" }, h("i", { cls: c || "", style: c ? "" : "background:transparent" }), k, h("b", { text: v }))); }
+    line("First number", r[1] == null ? "none recorded" : F.val(r[1]), "fp-t1");
+    if (id !== "unemp") { line("Second", r[2] == null ? "–" : F.val(r[2])); line("Third", r[3] == null ? "–" : F.val(r[3])); }
+    if (un) line("Now in the source", "not yet revised"); else { line("Now in the source", F.val(r[4]), "fp-t2"); if (r[1] != null) line("Change", rev(r) === 0 ? "none" : F.dif(rev(r))); }
+    return d;
+  }
+  var pinned = false;
+  document.addEventListener("pointerdown", function (e) { if (pinned && !(e.target.closest && e.target.closest("#x-chart"))) { pinned = false; MM.hideTip(); var c = document.querySelector("#x-chart .cross"); if (c) c.setAttribute("visibility", "hidden"); } });
+  function drawChart() {
+    var box = $("x-chart"), F = S[cur], id = cur, R = windowRows(), n = R.length, UN = UNREV[id];
+    function draw() {
+      var w = Math.max(280, box.clientWidth), small = w < 600, ht = small ? 310 : 420, mL = small ? 46 : 58, mR = small ? 8 : 16, mT = 16, mB = 30, pw = w - mL - mR, ph = ht - mT - mB;
+      var gap = pw / n, dots = gap >= 2.8, vals = [];
+      R.forEach(function (r) { if (r[1] != null) vals.push(r[1]); if (!UN[r[0]]) vals.push(r[4]); });
+      var srt = vals.slice().sort(function (a, b) { return a - b; }), lo = srt[0], hi = srt[srt.length - 1], q1 = srt[Math.floor(srt.length * 0.1)], q9 = srt[Math.ceil(srt.length * 0.9) - 1], sp = (q9 - q1) || 1;
+      var cLo = q1 - 2.5 * sp, cHi = q9 + 2.5 * sp, cutLo = srt.length >= 16 && lo < cLo, cutHi = srt.length >= 16 && hi > cHi;
+      if (cutLo) lo = srt.filter(function (v) { return v >= cLo; })[0]; if (cutHi) { var keep = srt.filter(function (v) { return v <= cHi; }); hi = keep[keep.length - 1]; }
+      var room = (hi - lo || 1) * 0.16; if (cutLo) lo -= room; if (cutHi) hi += room;     // air between the last value on the scale and the edge where the off-scale marks sit
+      if (F.chg) { lo = Math.min(lo, 0); hi = Math.max(hi, 0); }
+      var T = MM.ticks(lo, hi, small ? 4 : 6), stp = T.length > 1 ? T[1] - T[0] : 1;
+      if (T[0] > lo) T.unshift(+(T[0] - stp).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + stp).toFixed(6));
+      lo = T[0]; hi = T[T.length - 1];
+      /* a value the cut left out can still land inside the rounded scale, right at its edge, where its line would
+         run into the off-scale mark of the next period. Add a step until the edge with marks has clear air. */
+      for (var pass = 0; pass < 3; pass++) {
+        var inside = srt.filter(function (v) { return v >= lo && v <= hi; }), air = (hi - lo) * 0.12, grew = false;
+        if (cutLo && srt[0] < lo && inside[0] - lo < air) { lo = +(lo - stp).toFixed(6); T.unshift(lo); grew = true; }
+        if (cutHi && srt[srt.length - 1] > hi && hi - inside[inside.length - 1] < air) { hi = +(hi + stp).toFixed(6); T.push(hi); grew = true; }
+        if (!grew) break;
+      }
+      var X =function (i) { return mL + gap * (i + 0.5); }, Y = function (v) { return mT + ph * (hi - v) / (hi - lo); }, inY = function (v) { return v >= lo && v <= hi; };
+      var off = [], miss = R.filter(function (r) { return r[1] == null; });
+      R.forEach(function (r, i) { var v = UN[r[0]] ? r[1] : r[4], f = r[1] == null ? v : r[1]; if (!inY(f) || !inY(v)) off.push({ r: r, i: i, up: Math.max(f, v) > hi, ext: Math.max(f, v) > hi ? Math.max(f, v) : Math.min(f, v), first: inY(f) ? (Math.max(f, v) > hi ? Math.max(f, v) : Math.min(f, v)) : f }); });   // first = the value the label shows: the first number when that is the one off the scale
+      box.textContent = "";
+      var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": F.name + ": the first number announced and the figure now in the source for each of " + n + " " + F.pers + ", " + lab(R[0][0]) + " to " + lab(R[n - 1][0]) + ". The table below the chart has every value." }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === 0 && F.chg ? "zero fp-zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = F.axis(v); svg.appendChild(t); });
+      var lastX = -99, every = n <= 72 ? 1 : n <= 140 ? 2 : n <= 330 ? 5 : 10;
+      R.forEach(function (r, i) {
+        var p = r[0], first = p.slice(5) === "01" || p.slice(5) === "Q1"; if (!first || +p.slice(0, 4) % every || X(i) - lastX < 40) return; lastX = X(i);
+        var x = X(i) - gap / 2; svg.appendChild(s("line", { x1: x, x2: x, y1: mT + ph, y2: mT + ph + 5, "class": "zero" }));
+        var t = s("text", { x: x + 3, y: ht - 8, "text-anchor": "start" }); t.textContent = p.slice(0, 4); svg.appendChild(t);
+      });
+      var rad = Math.max(1.3, Math.min(4.6, gap * 0.3)), lw = dots ? Math.max(1.4, Math.min(3, gap * 0.22)) : Math.max(1, Math.min(2, gap * 0.8)), ringW = Math.max(1, Math.min(1.8, rad * 0.45));
+      var gLines = s("g", {}), gNow = s("g", {}), gFirst = s("g", {}), gOff = s("g", {}); svg.appendChild(gLines); svg.appendChild(gNow); svg.appendChild(gFirst); svg.appendChild(gOff);
+      var anySame = false, anyUn = false;
+      function ring(x, f, extra) { return s("circle", { cx: x, cy: Y(f), r: rad, "class": "fp-first" + (extra || ""), style: "stroke-width:" + ringW }); }
+      R.forEach(function (r, i) {
+        var x = X(i), f = r[1], v = r[4], c = f == null ? "var(--ink-3)" : v > f ? UP : v < f ? DN : SAME;
+        if (f == null) { if (inY(v) && dots) gNow.appendChild(s("rect", { x: x - rad, y: Y(v) - rad, width: rad * 2, height: rad * 2, "class": "fp-none" })); else if (inY(v)) gNow.appendChild(s("line", { x1: x, x2: x, y1: Y(v) - 1.5, y2: Y(v) + 1.5, "class": "fp-nonel" })); return; }
+        if (UN[r[0]]) { anyUn = true; if (!inY(f)) return; if (dots) gFirst.appendChild(ring(x, f, " fp-unrev")); else gNow.appendChild(s("line", { x1: x, x2: x, y1: Y(f) - 2, y2: Y(f) + 2, "class": "fp-unrevl" })); return; }
+        if (!inY(f) || !inY(v)) {            // one or both ends are beyond the scale: a dashed stub toward the edge, never a full line
+          if (inY(f) !== inY(v)) { var a = inY(f) ? f : v, e = Math.max(f, v) > hi ? hi : lo; gLines.appendChild(s("line", { x1: x, x2: x, y1: Y(a), y2: Y(e), style: "stroke:" + c + ";stroke-width:" + lw, "class": "fp-ln fp-dash" })); if (dots) { if (inY(f)) gFirst.appendChild(ring(x, f)); else gNow.appendChild(s("circle", { cx: x, cy: Y(v), r: rad, style: "fill:" + c, "class": "fp-now" })); } }
+          return;
+        }
+        if (f === v) anySame = true;
+        if (f !== v || !dots) gLines.appendChild(s("line", { x1: x, x2: x, y1: f === v ? Y(f) - 2 : Y(f), y2: f === v ? Y(v) + 2 : Y(v), style: "stroke:" + c + ";stroke-width:" + lw, "class": "fp-ln" }));
+        if (dots) { gNow.appendChild(s("circle", { cx: x, cy: Y(v), r: rad, style: "fill:" + c, "class": "fp-now" })); gFirst.appendChild(ring(x, f)); }
+      });
+      /* off-scale periods: neighbours on the same side share one mark and one label, written on the chart */
+      var groups = [];
+      off.forEach(function (o) { var g = groups[groups.length - 1]; if (g && g.up === o.up && X(o.i) - X(g.items[g.items.length - 1].i) <= 34) g.items.push(o); else groups.push({ up: o.up, items: [o] }); });
+      var lastEnd = { t: -1e9, b: -1e9 };
+      groups.forEach(function (g) {
+        var a = g.items[0], z = g.items[g.items.length - 1], x = (X(a.i) + X(z.i)) / 2, y = g.up ? mT + 1 : mT + ph - 1, k = g.up ? 1 : -1, ext = a.first;
+        g.items.forEach(function (o) { if (g.up ? o.first > ext : o.first < ext) ext = o.first; });
+        gOff.appendChild(s("path", { d: "M" + (x - 7) + " " + (y + 11 * k) + "L" + (x + 7) + " " + (y + 11 * k) + "L" + x + " " + y + "Z", "class": "fp-off" }));
+        var p0 = a.r[0], p1 = z.r[0], name = g.items.length === 1 ? labS(p0) : (p0.slice(0, 4) === p1.slice(0, 4) ? labS(p0).replace(" " + p0.slice(0, 4), "") : labS(p0)) + "–" + labS(p1);
+        var txt = name + ": " + (g.items.length === 1 ? "" : g.up ? "up to " : "down to ") + F.short(ext), tw = txt.length * 6.6 + 4, key = g.up ? "t" : "b";
+        if (g.items.length > 1 && x + 12 + tw > mL + pw && x - 12 - tw < mL + 4) {     // the grouped label fits on neither side: name only the farthest period
+          var far = g.items.filter(function (o) { return o.first === ext; })[0]; txt = labS(far.r[0]) + ": " + F.short(ext); tw = txt.length * 6.6 + 4;
+        }
+        var right = x + 12 + tw <= mL + pw, tx = right ? x + 12 : x - 12;
+        if (!right && tx - tw < mL + 4) return;                                      // still no room inside the plot: the note under the chart lists it
+        if ((right ? tx : tx - tw) < lastEnd[key] + 6) return;                       // no room beside the last label: the note under the chart still lists it
+        lastEnd[key] = right ? tx + tw : tx;
+        var t = s("text", { x: tx, y: g.up ? y + 11 : y - 2, "text-anchor": right ? "start" : "end", "class": "fp-offt" }); t.textContent = txt; gOff.appendChild(t);
+      });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: 0, width: pw, height: ht, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var b = svg.getBoundingClientRect(), i = Math.floor((e.clientX - b.left - mL * b.width / w) / (gap * b.width / w)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        MM.showTip(tipFor(id, R[i]), e.clientX, b.top + mT * b.height / ht + 46);
+        if (e.type === "pointerdown") pinned = e.pointerType !== "mouse";           // a tap keeps the box until the next tap somewhere else
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { if (pinned) return; cross.setAttribute("visibility", "hidden"); MM.hideTip(); });
+      /* the key says only what is on the chart */
+      var key = $("x-key"); key.textContent = "";
+      function k(cls, text) { key.appendChild(h("li", null, h("i", { cls: cls }), text)); }
+      if (dots) { k("fp-k1", "First number announced"); k("fp-k2", "Figure now in the source"); }
+      k("fp-kl fp-kup", dots ? "Now higher than the first number" : "Line from the first number up to the figure now"); k("fp-kl fp-kdn", dots ? "Now lower" : "Line from the first number down to the figure now");
+      if (anySame) k(dots ? "fp-k2 fp-ksame" : "fp-kl fp-ksame fp-kshort", "No change");
+      if (anyUn) k(dots ? "fp-k1 fp-kun" : "fp-kl fp-kunl fp-kshort", "First number only: not yet revised in the source");
+      if (miss.length) k(dots ? "fp-k0" : "fp-k0 fp-k0l", "Figure now, no first number recorded");
+      if (off.length) k("fp-koff", "Beyond the scale, labelled with its first number");
+      var note = $("x-off");
+      if (off.length) {
+        var show = off.slice(0, 6).map(function (o) { var r = o.r; return lab(r[0]) + " (first " + (r[1] == null ? "not recorded" : F.val(r[1])) + ", now " + (UN[r[0]] ? "not yet revised" : F.val(r[4])) + ")"; });
+        note.textContent = "Beyond the scale: " + show.join("; ") + (off.length > 6 ? "; and " + (off.length - 6) + " more, all in the table below" : "") + ". The scale is cut short so that the other " + F.pers + " stay readable. A triangle at the edge of the chart marks each of these.";
+        note.hidden = false;
+      } else note.hidden = true;
+    }
+    draw(); observe(box, draw);
+  }
+  function drawRead() {
+    var F = S[cur], id = cur, R = windowRows(), W = R.filter(function (r) { return ok(id, r); }), st = stats(W), miss = R.filter(function (r) { return r[1] == null; }), yg = R.filter(function (r) { return r[1] != null && YOUNG[id][r[0]]; }), out = [];
+    var ser = D.series[id];
+    $("x-h").textContent = F.name + ": first number and figure now in the source, " + lab(R[0][0]) + " to " + lab(R[R.length - 1][0]);
+    $("x-what").textContent = F.what;
+    $("x-unit").textContent = F.unit;
+    $("x-lag").textContent = lag(id); $("x-lag2").textContent = lag(id);
+    if (W.length) out.push("Of the " + plural(W.length, F.per, F.pers) + " counted here, the figure now in the source is higher than the first number in " + st.up + ", lower in " + st.dn + " and the same in " + st.same + ". " + (st.med === 0 ? "There is typically no gap: at least half of them are unchanged." : "The typical gap is " + mag(F, st.med) + "."));
+    var bigr = null, ties = 0; W.forEach(function (r) { var a = Math.abs(rev(r)); if (!bigr || a > Math.abs(rev(bigr))) { bigr = r; ties = 1; } else if (a === Math.abs(rev(bigr))) { bigr = r; ties++; } });
+    if (bigr && rev(bigr) !== 0) out.push(ties > 1 ? "The largest change in this span, " + mag(F, Math.abs(rev(bigr))) + " up or down, is shared by " + ties + " " + F.pers + ". The most recent is " + lab(bigr[0]) + ": first announced as " + F.val(bigr[1]) + ", now " + F.val(bigr[4]) + "."
+      : "The largest change in this span is " + lab(bigr[0]) + ": first announced as " + F.val(bigr[1]) + ", now " + F.val(bigr[4]) + ".");
+    if (F.chg && W.length) out.push(st.flips.length ? "In " + plural(st.flips.length, F.per, F.pers) + " the direction changed between the first number and now: " + list(st.flips.slice(-4).map(function (r) { return labS(r[0]) + " (" + F.val(r[1]) + " then, " + F.val(r[4]) + " now)"; })) + (st.flips.length > 4 ? ", and " + (st.flips.length - 4) + " earlier" : "") + "." : "In none of them did a gain become a loss or a loss become a gain.");
+    if (yg.length) out.push("Not counted: " + list(yg.map(function (r) { return labS(r[0]); })) + ". The source has had fewer than two later editions of " + (yg.length === 1 ? "it" : "them") + ", so there is little or no change to measure yet.");
+    if (miss.length) out.push("No first number is recorded for " + (miss.length <= 6 ? list(miss.map(function (r) { return labS(r[0]); })) : plural(miss.length, F.per, F.pers)) + ". The source leaves these blank when a report came out late or not at all, for example around a government shutdown.");
+    var box = $("x-read"); box.textContent = ""; out.forEach(function (t) { box.appendChild(h("p", { text: t })); });
+    $("x-unemp").hidden = id !== "unemp"; $("x-gnp").hidden = !(id === "gdp" && tOf(R[0][0]) < 1992); $("x-lev").hidden = id !== "gdp";
+    $("x-src").textContent = ""; $("x-src").appendChild(document.createTextNode("Source: " + F.agency + " figures as recorded in the Federal Reserve Bank of Philadelphia’s "));
+    $("x-src").appendChild(h("a", { href: ser.page, target: "_blank", rel: "noopener", text: "Real-Time Data Set for Macroeconomists" }));
+    $("x-src").appendChild(document.createTextNode(". First numbers through " + lab(R[R.length - 1][0]) + "; file " + fileDate(id) + "."));
+    /* the table: newest first */
+    var tb = $("x-tbl"), th = $("x-th"); tb.textContent = ""; th.textContent = "";
+    var lev = id === "gdp" ? " (from levels)" : "", cols = id === "unemp" ? ["Month", "First number", "Now in the source", "Change"] : [F.per === "quarter" ? "Quarter" : "Month", "First number" + lev, "Second" + lev, "Third" + lev, "Now in the source", "Change"];
+    cols.forEach(function (c, i) { th.appendChild(h("th", { cls: i ? "n" : "", scope: "col", text: c })); });
+    for (var i = R.length - 1; i >= 0; i--) {
+      var r = R[i], un = UNREV[id][r[0]], tr = h("tr", null, h("td", { text: labS(r[0]) }), h("td", { cls: "n", text: r[1] == null ? "not recorded" : F.val(r[1]) }));
+      if (id !== "unemp") { tr.appendChild(h("td", { cls: "n", text: r[2] == null ? "–" : F.val(r[2]) })); tr.appendChild(h("td", { cls: "n", text: r[3] == null ? "–" : F.val(r[3]) })); }
+      tr.appendChild(h("td", { cls: "n", text: un ? "–" : F.val(r[4]) })); tr.appendChild(h("td", { cls: "n", text: un ? "not yet revised" : r[1] == null ? "–" : rev(r) === 0 ? "none" : F.dif(rev(r)) }));
+      tb.appendChild(tr);
+    }
+    $("x-sum").textContent = "See all " + R.length + " " + F.pers + " as a table";
+  }
+  function seg(box, items, get, set, label) {
+    box.textContent = ""; box.setAttribute("aria-label", label);
+    items.forEach(function (it) { var b = h("button", { type: "button", "aria-pressed": String(get() === it[0]), text: it[1] }); b.addEventListener("click", function () { set(it[0]); Array.prototype.forEach.call(box.children, function (c) { c.setAttribute("aria-pressed", String(c === b)); }); }); box.appendChild(b); });
+  }
+  function explorer() {
+    function go() { pinned = false; MM.hideTip(); drawChart(); drawRead(); }
+    seg($("x-tabs"), have.map(function (id) { return [id, S[id].tab]; }), function () { return cur; }, function (v) { cur = v; go(); }, "Choose a figure");
+    seg($("x-range"), RANGES, function () { return yrs; }, function (v) { yrs = v; go(); }, "Choose how many years to show");
+    go();
+  }
+
+  /* ---- Question 2: how big, which way ---- */
+  var span2 = 20;
+  function cards() {
+    var box = $("c-cards"); box.textContent = "";
+    have.forEach(function (id) {
+      var F = S[id], R = settled(id, span2), st = stats(R), c = h("div", { cls: "card fp-card" });
+      if (!st.n) return;                                            // nothing settled to count for this figure
+      c.appendChild(h("span", { cls: "fp-cl", text: F.name }));
+      c.appendChild(h("div", { cls: "fp-big" }, h("b", { text: st.med === 0 ? "none" : F.num(st.med) }), h("em", { text: st.med === 0 ? "" : F.uw })));
+      c.appendChild(h("p", { cls: "fp-cs", text: "Typical gap between the first number and the figure now in the source (the median: half of the " + F.pers + " changed by more, half by less)." }));
+      var bar = h("div", { cls: "fp-split", role: "img", "aria-label": "Now higher in " + st.up + ", unchanged in " + st.same + ", lower in " + st.dn + " of " + st.n + " " + F.pers });
+      [[st.up, "fp-sup"], [st.same, "fp-ssame"], [st.dn, "fp-sdn"]].forEach(function (p) { if (p[0]) bar.appendChild(h("i", { cls: p[1], style: "flex:" + p[0] + " 1 0" })); });
+      c.appendChild(bar);
+      c.appendChild(h("ul", { cls: "fp-legend" }, h("li", null, h("i", { cls: "fp-sup" }), "Now higher ", h("b", { text: String(st.up) })), h("li", null, h("i", { cls: "fp-ssame" }), "Same ", h("b", { text: String(st.same) })), h("li", null, h("i", { cls: "fp-sdn" }), "Now lower ", h("b", { text: String(st.dn) }))));
+      var dl = h("dl", { cls: "fp-facts" });
+      function fact(k, v) { dl.appendChild(h("dt", { text: k })); dl.appendChild(h("dd", { text: v })); }
+      function most(r, n) { return n > 1 ? F.dif(rev(r)) + ", in " + n + " " + F.pers + ". The most recent: " + lab(r[0]) + ", " + F.val(r[1]) + " first, " + F.val(r[4]) + " now" : lab(r[0]) + ": " + F.val(r[1]) + " first, " + F.val(r[4]) + " now"; }
+      fact("Counted", st.n + " " + F.pers + ", " + span(R));
+      if (F.chg) fact("Direction changed", st.flips.length + " of " + st.n + " (a gain became a loss, or a loss a gain)");
+      if (st.maxUp) fact("Largest change upward", most(st.maxUp, st.nUp));
+      if (st.maxDn) fact("Largest change downward", most(st.maxDn, st.nDn));
+      c.appendChild(dl); box.appendChild(c);
+    });
+    var a = have.indexOf("jobs") >= 0 && stats(settled("jobs", span2)), u = have.indexOf("unemp") >= 0 && stats(settled("unemp", span2)), t = [];
+    if (a && !a.n) a = null; if (u && !u.n) u = null;
+    if (a) t.push("Over this span the monthly job figure now in the source differs from its first number in " + (a.n - a.same) + " of " + a.n + " months.");
+    if (u) t.push("The unemployment rate is the contrast: it is unchanged in " + u.same + " of the " + u.n + " months that can be compared" + (u.med === 0 ? ", so its typical change is none." : ", and its typical change is " + mag(S.unemp, u.med) + "."));
+    $("c-read").textContent = t.join(" ");
+  }
+  function compare() {
+    seg($("c-span"), [[20, "Last 20 years"], [0, "All years"]], function () { return span2; }, function (v) { span2 = v; cards(); stages(); }, "Choose the span of years to count");
+    cards();
+  }
+
+  /* ---- Question 3: when the change happens ---- */
+  function stages() {
+    var box = $("s-rows"), says = []; box.textContent = "";
+    have.filter(function (id) { return id !== "unemp"; }).forEach(function (id) {
+      var F = S[id], R = settled(id, span2).filter(function (r) { return r[2] != null && r[3] != null; });
+      if (!R.length) return;
+      var m = [median(R.map(function (r) { return Math.abs(rd(r[2] - r[1])); })), median(R.map(function (r) { return Math.abs(rd(r[3] - r[2])); })), median(R.map(function (r) { return Math.abs(rd(r[4] - r[3])); }))], mx = Math.max(m[0], m[1], m[2]) || 1;
+      var g = h("div", { cls: "fp-stage" }, h("div", { cls: "fp-sh" }, h("b", { text: F.name }), h("span", { text: R.length + " " + F.pers + " with all three releases, " + span(R) })));
+      [["First to second number", m[0]], ["Second to third", m[1]], ["Third number to the figure now", m[2]]].forEach(function (p, i) {
+        g.appendChild(h("div", { cls: "fp-srow" }, h("span", { cls: "fp-sn", text: p[0] }), h("span", { cls: "fp-sbar" }, h("i", { cls: "fp-s" + i, style: "--fp-w:" + (p[1] / mx).toFixed(4) }), h("b", { text: mag(F, p[1]) }))));
+      });
+      box.appendChild(g);
+      says.push("For " + F.low + ", the typical change from the first to the second number is " + mag(F, m[0]) + "; from the third number to the figure now in the source it is " + mag(F, m[2]) + ".");
+    });
+    $("s-read").textContent = says.slice(0, 2).join(" ");
+  }
+
+  /* ---- Question 4: when the direction changed ---- */
+  function flips() {
+    ["jobs", "gdp"].forEach(function (id) {
+      var F = S[id], all = rowsOf(id).filter(function (r) { return r[1] != null && flip(r); }).reverse(), n = rowsOf(id).filter(function (r) { return r[1] != null; }).length;
+      $("f-" + id + "-cap").textContent = all.length + " of " + MM.num(n, 0) + " " + F.pers + " since " + rowsOf(id)[0][0].slice(0, 4) + ". Newest first.";
+      $("f-" + id + "-lag").textContent = lag(id) + (id === "gdp" ? " GDP rates here are worked out from the published dollar levels and can differ by 0.1 from the rate in the agency’s news release. Changes are worked out before rounding." : "");
+      function fill(tb, rows) { tb.textContent = ""; rows.forEach(function (r) { tb.appendChild(h("tr", null, h("td", { text: labS(r[0]) }), h("td", { cls: "n", text: F.val(r[1]) }), h("td", { cls: "n", text: F.val(r[4]) }), h("td", { cls: "n", text: F.dif(rev(r)) }))); }); }
+      fill($("f-" + id), all.slice(0, 8)); fill($("f-" + id + "-all"), all.slice(8));
+      $("f-" + id + "-more").hidden = all.length <= 8; $("f-" + id + "-sum").textContent = "See the " + Math.max(0, all.length - 8) + " earlier ones";
+    });
+  }
+
+  function notes() {
+    var p = have.map(function (id) { return S[id].tab.toLowerCase().replace("gdp", "GDP") + ": " + fileDate(id); });
+    $("n-asof").textContent = "“Figure now in the source” means the value in the newest edition the Philadelphia Fed has loaded (" + p.join("; ") + "). The agencies publish first; the Philadelphia Fed adds each report afterward. So for the newest months, an agency may already have published a later figure than the one shown here.";
+  }
+
+  MM.load("../data/first-print.json", [prep, glance, explorer, compare, stages, flips, notes]);
+})();
+
+</script>
+</body>
+</html>

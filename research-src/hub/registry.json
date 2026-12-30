@@ -456,6 +456,22 @@
       "updated": "2026-12-29"
     },
     {
+      "id": "first-print",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "first-print.html",
+      "title": "First Number, Latest Number",
+      "subtitle": "How much the jobs and GDP figures change after they are announced",
+      "summary": "Each monthly jobs figure, quarterly GDP growth figure, unemployment rate and housing starts figure as it was first announced, set beside the figure for the same period on record today, back to 1964.",
+      "facts": [
+        "Typical change to a monthly jobs figure: 54,500 jobs",
+        "In 5 of 238 months a jobs gain became a loss, or a loss a gain",
+        "Refreshes each weekday"
+      ],
+      "updated": "2026-12-29"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",
