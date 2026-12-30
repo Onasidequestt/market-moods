@@ -440,6 +440,22 @@
       "updated": "2026-12-29"
     },
     {
+      "id": "interest-cover",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "interest-cover.html",
+      "title": "Companies That Earn Less Than Their Interest",
+      "subtitle": "How many companies had operating income below their interest expense, by count and by dollars, since 2011",
+      "summary": "Counts the companies whose business earned less in a year than the interest on their debt, from annual reports filed with the SEC. Shown three ways: by number of companies, by dollars of interest, and for one fixed set of companies. A company below 1 can still pay its interest; this is not a count of missed payments.",
+      "facts": [
+        "2025: 17.7% of the interest counted belongs to companies that earned less than their interest",
+        "By count 39.6% (625 of 1,578); 6.7% of the S&P 500 members counted",
+        "Refreshes once a month from SEC filings"
+      ],
+      "updated": "2026-12-29"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

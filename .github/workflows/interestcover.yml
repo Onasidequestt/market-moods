@@ -1,0 +1,37 @@
+# Refresh data/interest-cover.json for research/interest-cover.html (companies that earn less than their interest: operating income below
+# interest expense, from annual reports filed with the SEC, next to Treasury yields from the Fed's H.15).
+# Annual reports arrive all year (most between February and April), and the Fed adds a full calendar year of yields
+# each January. So: once a month, on the 6th, at 09:17 UTC (early morning in the U.S., when EDGAR is quiet).
+# About 370 small "frames" requests plus about 3,100 "company concept" requests to data.sec.gov, spaced 1 s apart
+# (one a second; the SEC's limit is ten). A full run takes 65 to 80 minutes. The SEC asks automated
+# readers to name themselves: fetch.py sends the site's declared User-Agent; a repo secret SEC_UA overrides it.
+# A run that finds nothing new commits nothing. If the SEC or the Fed fails, fetch.py keeps the last published
+# numbers and the run stays green with a ::warning:: line giving the reason. If the SEC answers 429 or 403, fetch.py
+# waits ten minutes once and tries again.
+name: fetch interest cover data
+on:
+  schedule:
+    - cron: "17 9 6 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: interestcover, cancel-in-progress: false }
+jobs:
+  interestcover:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 130
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 research-src/interest-cover/fetch.py --selfcheck && python3 research-src/interest-cover/fetch.py
+        env:
+          SEC_UA: "${{ secrets.SEC_UA }}"
+      - run: 'tools/commit_data.sh "data: interest cover" data/interest-cover.json'
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods
