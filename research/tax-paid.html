@@ -1,0 +1,1282 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>The Tax Rate Companies Pay | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/tax-paid.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="The Tax Rate Companies Pay | Market Moods Research">
+<meta property="og:description" content="The income tax large U.S. companies paid in cash, as a share of their profit before tax, next to the tax they booked in their accounts and the U.S. federal rate. Year by year, by sector and company by company, from their annual reports to the SEC. Not investment or tax advice.">
+<meta name="description" content="The income tax large U.S. companies paid in cash, as a share of their profit before tax, next to the tax they booked in their accounts and the U.S. federal rate. Year by year, by sector and company by company, from their annual reports to the SEC. Not investment or tax advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+  @media (max-width: 360px) { header.site .tools { flex-wrap: wrap; row-gap: 6px; max-width: 100%; } }   /* 320 px phones: the nav was 20 px wider than the screen */
+
+  /* section rail */
+  nav.rail { position: sticky; top: 0; z-index: 20; margin-top: 22px; background: rgba(10, 6, 16, .86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+  nav.rail ol { list-style: none; margin: 0 auto; padding: 0 12px; max-width: 76rem; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+  nav.rail ol::-webkit-scrollbar { display: none; }
+  nav.rail a { display: block; padding: 13px 10px 12px; font-size: 13px; color: var(--ink-2); text-decoration: none; white-space: nowrap; border-bottom: 2px solid transparent; }
+  nav.rail a:hover { color: var(--ink); }
+  nav.rail a[aria-current="true"] { color: var(--ink); border-bottom-color: var(--ink); }
+  nav.rail a:focus-visible { outline-offset: -3px; }
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .col { max-width: 43rem; }
+  .hero { padding-top: clamp(36px, 8vh, 84px); }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .title { margin: 18px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(38px, 6.6vw, 66px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+  .deck { margin: 20px 0 0; font-family: var(--serif); font-style: italic; font-weight: 400; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; color: var(--ink-2); text-wrap: balance; max-width: 40ch; }
+  .by { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--ink-3); }
+  .by b { font-weight: 600; color: var(--ink); }
+  .lede { margin-top: 30px; font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.7; color: var(--read); }
+  .lede p { margin: 0 0 1.05em; text-wrap: pretty; }
+  .thesis { margin: 1.3em 0; padding: .1em 0 .1em 22px; border-left: 2px solid var(--flat); font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: 1.34em; line-height: 1.28; letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .jump .btn { height: 42px; padding: 0 18px; font-size: 14px; }
+
+  .card { border: 1px solid var(--line); border-radius: 18px; background: var(--glass); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .note { padding: 18px 20px; font-size: 14px; line-height: 1.55; color: var(--ink-2); }
+  .note h3, .note h2 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .note p { margin: 0 0 .7em; } .note p:last-child { margin-bottom: 0; }
+  .heroGrid { display: grid; grid-template-columns: minmax(0, 43rem) minmax(0, 1fr); gap: 40px; align-items: end; }
+  @media (max-width: 1000px) { .heroGrid { grid-template-columns: 1fr; gap: 26px; } }
+
+  /* provenance key */
+  .k { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px 2px 7px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 11px/1.5 var(--sans); letter-spacing: .04em; color: var(--ink); white-space: nowrap; vertical-align: 1px; }
+  .k::before { content: ""; width: 9px; height: 9px; flex: none; }
+  .k-doc::before { background: var(--ink); }
+  .k-edit::before { border: 1.5px solid var(--ink); transform: rotate(45deg) scale(.85); }
+  .k-hyp::before { border: 1.5px solid var(--ink); border-radius: 50%; }
+  .k-ill::before { width: 0; height: 0; border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 9px solid var(--ink-2); }
+  .key { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 10px; }
+  .key li { display: grid; gap: 4px; justify-items: start; font-size: 13.5px; color: var(--ink-2); }
+  .st { display: inline-block; padding: 1px 7px; border-radius: 5px; font: 600 11px/1.6 var(--sans); letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .st-verified { background: var(--ink); color: var(--bg); }
+  .st-candidate { border: 1px dashed var(--ink-2); color: var(--ink); }
+  .st-contested { border: 1px solid var(--ink-2); color: var(--ink); }
+  .st-not_found { border: 1px dotted var(--ink-3); color: var(--ink-2); }
+
+  section.sec { padding-top: clamp(56px, 10vh, 96px); }
+  .sec > .wrap > h2, .h2 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4.2vw, 40px); line-height: 1.08; letter-spacing: -.015em; text-wrap: balance; }
+  .no { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; font: 600 12px/1 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .no::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+  .intro { margin: 16px 0 0; max-width: 43rem; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+  h3 { font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; letter-spacing: -.01em; }
+  .glyph { width: 12px; height: 12px; flex: none; display: inline-block; vertical-align: -1px; }
+  .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+
+  /* atlas */
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 24px; }
+  .field { position: relative; flex: 1 1 260px; max-width: 420px; }
+  input[type="search"], input[type="number"], input[type="text"], select { width: 100%; height: 40px; padding: 0 12px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); color: var(--ink); font: inherit; font-size: 15px; }
+  select { padding-right: 28px; }
+  input::placeholder { color: var(--ink-3); }
+  .count { font-size: 13px; color: var(--ink-2); min-height: 1.5em; }
+  .nojs .needs-js { display: none !important; }
+  .atlasGrid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(280px, 1fr); gap: 22px; margin-top: 18px; align-items: start; }
+  .graph { padding: 10px; }
+  .graph svg { display: block; width: 100%; height: auto; }
+  .graph text { font-family: var(--sans); fill: var(--ink); }
+  .graph .dl { paint-order: stroke; stroke: #0d0813; stroke-width: 7px; stroke-linejoin: round; font-size: 12px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; fill: var(--ink-3); }
+  .graph .node > rect { fill: var(--panel); stroke: var(--line-2); stroke-width: 1; }
+  .graph .node text { font-size: 13.5px; }
+  .graph .node .tid { font-size: 9.5px; fill: var(--ink-3); letter-spacing: .08em; }
+  .graph a.node { cursor: pointer; text-decoration: none; }
+  .graph a.node:hover > rect { stroke: var(--ink); }
+  .graph a.node:focus-visible { outline: none; }
+  .graph a.node:focus-visible > rect { stroke: var(--ink); stroke-width: 2.5; }
+  .graph a.node[aria-current="true"] > rect { stroke: var(--ink); stroke-width: 2; fill: #21162b; }
+  .graph .edge { fill: none; stroke: var(--ink-3); stroke-width: 1.3; }
+  .graph .edge.association { stroke-dasharray: 5 5; }
+  .graph .edge.mathematical { stroke-dasharray: 1.5 4; stroke-linecap: round; stroke-width: 2.2; }
+  .graph.has-sel .edge { opacity: .12; } .graph.has-sel .edge.on { opacity: 1; stroke: var(--ink); stroke-width: 1.8; }
+  .graph.has-sel .edge.mathematical.on { stroke-width: 2.6; }
+  .graph.has-sel a.node { opacity: .64; } .graph.has-sel a.node.on, .graph.has-sel a.node[aria-current="true"] { opacity: 1; }
+  .graph a.node.miss { opacity: .22; }
+  .graph .center ellipse { fill: none; stroke: var(--line-2); stroke-dasharray: 2 4; }
+  .graph .center text { font-family: var(--serif); font-size: 15px; font-style: italic; fill: var(--ink-2); }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 4px 6px 6px; padding: 12px 6px 0; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--ink-2); list-style: none; }
+  .legend li { display: inline-flex; align-items: center; gap: 8px; }
+  .legend svg { width: 44px; height: 12px; flex: none; }
+  .legend svg.glyph { width: 12px; }
+  .panel { padding: 20px 20px 18px; position: sticky; top: 62px; max-height: calc(100vh - 78px); overflow: auto; }
+  .panel .empty { color: var(--ink-2); font-size: 14.5px; }
+  .panel h3 { margin: 6px 0 0; font-size: 24px; line-height: 1.12; }
+  .thBody h4, .panel h4 { margin: 18px 0 6px; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .thBody p { margin: 8px 0 0; color: var(--read); }
+  .sub { margin: 0; padding: 0; list-style: none; }
+  .sub > li { padding: 9px 0; border-top: 1px solid var(--line); }
+  .sub > li:first-child { border-top: 0; padding-top: 2px; }
+  .sub b { display: block; font-weight: 600; font-size: 14px; }
+  .sub ul { margin: 3px 0 0; padding-left: 1.1em; color: var(--ink-2); font-size: 14px; }
+  .rel { margin: 0; padding: 0; list-style: none; font-size: 14px; color: var(--ink-2); }
+  .rel li { padding: 5px 0; }
+  .rel .ty { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+  .ev { margin: 0; padding: 0; list-style: none; font-size: 14px; }
+  .ev li { padding: 10px 0; border-top: 1px solid var(--line); color: var(--ink-2); max-width: 74ch; }
+  .ev li:first-child { border-top: 0; }
+  .ev .src { display: block; margin-bottom: 3px; color: var(--ink); }
+  .ev .q { display: block; margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+  .domains { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 30px; align-items: start; }
+  .domain { padding: 16px 16px 8px; border-top: 3px solid var(--d); }
+  .domain h3 { margin: 0; font-size: 20px; display: flex; align-items: center; gap: 9px; }
+  .domain h3 small { font: 600 11px/1 var(--sans); letter-spacing: .14em; color: var(--ink-3); }
+  .domain > p { margin: 6px 0 10px; font-size: 13.5px; color: var(--ink-2); }
+  details.th { border-top: 1px solid var(--line); }
+  details.th > summary, details.x > summary { list-style: none; cursor: pointer; padding: 11px 26px 11px 0; position: relative; font-weight: 600; font-size: 15px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details.th > summary::after, details.x > summary::after { content: "+"; position: absolute; right: 4px; top: 50%; translate: 0 -50%; font-weight: 400; font-size: 20px; color: var(--ink-3); }
+  details[open].th > summary::after, details[open].x > summary::after { content: "–"; }
+  details.th > summary small { font-weight: 500; font-size: 11px; letter-spacing: .08em; color: var(--ink-3); margin-right: 8px; }
+  details.th .thBody { padding: 0 0 14px; }
+  details.th.sel > summary { text-decoration: underline; text-underline-offset: 4px; }
+  [hidden] { display: none !important; }
+  @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
+
+  /* propositions */
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
+  .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
+  .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
+  .cross div { padding: 16px 18px; }
+  .cross h4 { margin: 0 0 6px; font: 500 18px/1.2 var(--serif); }
+  .cross p { margin: 0; font-size: 14px; color: var(--ink-2); }
+
+  /* figures */
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 540px), 1fr)); gap: 18px; margin-top: 28px; }
+  figure.fig { margin: 0; padding: 18px 18px 14px; min-width: 0; }
+  figure.fig.wide { grid-column: 1 / -1; }
+  .fig h3 { margin: 6px 0 0; font-size: 22px; line-height: 1.15; }
+  .fig figcaption { margin-top: 10px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .fig svg.dg { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .fig svg text { font-family: var(--sans); fill: var(--ink); }
+  .fig.forces svg.dg { max-width: 760px; margin-inline: auto; }
+  .seg { display: inline-flex; margin-top: 12px; border: 1px solid var(--line-2); border-radius: 999px; padding: 2px; gap: 2px; flex-wrap: wrap; }
+  .seg button { appearance: none; border: 0; background: transparent; color: var(--ink-2); font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 999px; cursor: pointer; min-height: 32px; }
+  .seg button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 600; }
+  .vnote { margin: 10px 0 0; font-size: 13.5px; color: var(--read); }
+  .steps { margin: 12px 0 0; padding: 0; list-style: none; font-size: 14px; }
+  .steps li { padding: 8px 12px; border: 1px solid var(--line); border-radius: 10px; }
+  .steps li + li { margin-top: 22px; position: relative; }
+  .steps li + li::before { content: "↓"; position: absolute; top: -22px; left: 14px; color: var(--ink-3); line-height: 22px; }
+  .steps li em { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .steps + .back { margin: 6px 0 0; font-size: 13px; color: var(--ink-3); }
+  details.x { margin-top: 10px; border-top: 1px solid var(--line); }
+  details.x > summary { font-size: 13.5px; font-weight: 500; color: var(--ink-2); padding-block: 9px; }
+  details.x .xb { padding: 0 0 8px; font-size: 13.5px; color: var(--ink-2); }
+  details.x .xb ul { margin: 6px 0; padding-left: 1.2em; }
+  .only-narrow { display: none; }
+  @media (max-width: 640px) { .only-narrow { display: block; } .only-wide { display: none !important; } }
+
+  /* timeline */
+  .axis { display: flex; margin-top: 22px; gap: 3px; }
+  .axis button { appearance: none; min-width: 0; border: 1px solid var(--line-2); background: var(--panel); color: var(--ink); font: inherit; padding: 8px 8px 9px; text-align: left; cursor: pointer; border-radius: 8px; overflow: hidden; }
+  .axis button b { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .axis button span { display: block; font-size: 11.5px; color: var(--ink-3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .axis button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+  .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
+  @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
+  .eras { margin-top: 20px; display: grid; gap: 14px; }
+  .era { padding: 18px 20px 8px; }
+  .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
+  .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
+  .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
+  .entry { border-top: 1px solid var(--line); padding: 12px 0; display: grid; grid-template-columns: 6.2em minmax(0, 1fr); gap: 4px 14px; }
+  .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
+  .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
+  .entry .ev { grid-column: 2; }
+  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
+  .cases details.x { margin-top: 0; }
+  .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
+  .h3b { margin: 44px 0 0; font-size: 24px; }
+
+  /* lab */
+  .labs { display: grid; gap: 18px; margin-top: 28px; }
+  .lab { padding: 20px; display: grid; grid-template-columns: minmax(240px, 320px) minmax(0, 1fr); gap: 8px 30px; }
+  .lab > * { min-width: 0; }
+  .lab > header { grid-column: 1 / -1; }
+  .lab h3 { margin: 6px 0 0; font-size: 24px; }
+  .eq { margin: 10px 0 0; padding: 10px 14px; border-left: 2px solid var(--line-2); font: 14px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--read); overflow-x: auto; white-space: nowrap; }
+  .ctl { display: grid; gap: 14px; align-content: start; margin-top: 10px; }
+  .ctl label { display: grid; gap: 5px; font-size: 13.5px; color: var(--ink-2); }
+  .ctl label > span b { color: var(--ink); font-weight: 600; }
+  .ctl .row { display: grid; grid-template-columns: minmax(0, 1fr) 7.2em; gap: 10px; align-items: center; }
+  .ctl .trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  input[type="range"] { width: 100%; accent-color: var(--ink); height: 28px; margin: 0; }
+  input[aria-invalid="true"] { border-color: var(--down); }
+  .err { min-height: 1.4em; font-size: 13px; color: var(--ink); }
+  .err:not(:empty)::before { content: "⚠ "; color: var(--down); }
+  .out { min-width: 0; margin-top: 10px; }
+  .out svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .out svg text { font-family: var(--sans); fill: var(--ink-2); font-size: 12px; }
+  .out svg .lbl { fill: var(--ink); font-size: 12.5px; }
+  .chart { position: relative; }
+  .sx { min-width: 0; }
+  @media (max-width: 640px) { .sx, .chart { overflow-x: auto; } .sx svg.dg, .chart svg { min-width: 600px; } }
+  .tip { position: absolute; z-index: 3; pointer-events: none; padding: 8px 10px; border: 1px solid var(--line-2); border-radius: 10px; background: var(--panel); font-size: 12.5px; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .tip b { font-weight: 600; } .tip i { display: inline-block; width: 14px; height: 0; border-top: 2px solid; margin-right: 6px; vertical-align: 3px; font-style: normal; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { padding: 8px 10px 8px 0; text-align: left; border-top: 1px solid var(--line); vertical-align: top; }
+  thead th { border-top: 0; font: 600 11px/1.4 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: 10px; }
+  td.n { white-space: nowrap; }
+  .res th[scope="row"] { font-weight: 500; }
+  .res { margin-top: 10px; }
+  .res caption { text-align: left; font-size: 12.5px; color: var(--ink-3); padding-bottom: 4px; }
+  .res i.sw { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: 8px; vertical-align: 4px; }
+  .lab .x { grid-column: 1 / -1; }
+  .lab .acts { display: flex; gap: 8px; }
+  @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+
+  /* tensions */
+  .tens { display: grid; gap: 12px; margin-top: 28px; }
+  .ten { padding: 16px 20px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 8px 30px; }
+  .ten h3 { margin: 0; font-size: 19px; line-height: 1.25; }
+  .ten h3 em { display: block; font: 600 11px/1.6 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); font-style: normal; margin: 4px 0; }
+  .ten p { margin: 0; color: var(--read); }
+  .ten .x { grid-column: 1 / -1; }
+  @media (max-width: 700px) { .ten { grid-template-columns: 1fr; } }
+
+  /* essay */
+  .essayGrid { display: grid; grid-template-columns: 16rem minmax(0, 43rem); gap: 48px; margin-top: 30px; align-items: start; }
+  .toc { position: sticky; top: 66px; max-height: calc(100vh - 84px); overflow: auto; padding: 16px 16px 12px; font-size: 13.5px; }
+  .toc h3 { margin: 0 0 8px; font: 600 11px/1.3 var(--sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); }
+  .toc ol { margin: 0; padding: 0; list-style: none; counter-reset: t; }
+  .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
+  .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
+  .toc a:hover { color: var(--ink); }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 560px) { .toc ol { columns: 1; } }
+  article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
+  article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
+  .es { padding-top: 44px; }
+  .es:first-of-type { padding-top: 18px; }
+  .es h3 { margin: 0 0 .5em; font-size: clamp(24px, 3.4vw, 30px); line-height: 1.12; color: var(--ink); }
+  .es h3 .n { display: block; font: 600 12px/1 var(--sans); letter-spacing: .24em; color: var(--ink-3); margin-bottom: 10px; }
+  .es p { margin: 0 0 1.1em; text-wrap: pretty; }
+  .take { margin: 0 0 1.2em; padding: 12px 16px; border-left: 2px solid var(--flat); font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--ink); background: rgba(244, 236, 247, .04); border-radius: 0 10px 10px 0; }
+  .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
+  .es .meta, .es details.x { font-family: var(--sans); }
+  .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  .mx th[scope="row"], .mx thead th { white-space: normal; }
+  .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
+  .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
+
+  /* hypotheses */
+  .layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 26px; counter-reset: l; }
+  .layers div { padding: 14px 16px; counter-increment: l; }
+  .layers h4 { margin: 0 0 4px; font: 600 15px/1.3 var(--sans); }
+  .layers h4::before { content: counter(l) "  "; color: var(--ink-3); }
+  .layers p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+  .hyps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px; margin-top: 22px; }
+  .hyp { padding: 16px 18px; }
+  .hyp h4 { margin: 0 0 8px; display: flex; gap: 10px; align-items: center; font: 500 22px/1 var(--serif); }
+  .hyp p { margin: 0 0 8px; color: var(--read); }
+  .hyp p.ag { font-size: 13.5px; color: var(--ink-2); } .hyp p.ag b { color: var(--ink); font-weight: 600; }
+  .safe { margin: 12px 0 0; padding-left: 1.2em; color: var(--read); max-width: 60ch; } .safe li { padding: 3px 0; }
+
+  /* library */
+  .libGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; margin-top: 26px; }
+  .tw { margin-top: 14px; overflow-x: auto; padding: 4px 16px 10px; }
+  .tw table { min-width: 720px; }
+  .tw td { font-size: 13.5px; color: var(--ink-2); } .tw td:first-child { color: var(--ink); white-space: nowrap; }
+  .tw td .q { display: block; font-size: 12.5px; color: var(--ink-3); }
+  .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; margin-top: 22px; }
+  .filters label { display: grid; gap: 4px; font-size: 12.5px; color: var(--ink-2); flex: 1 1 160px; max-width: 260px; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] nav.rail { background: rgba(247, 243, 238, .9); }
+  :root[data-theme="light"] .graph .dl { stroke: #fbf8f4; }
+  :root[data-theme="light"] .graph a.node[aria-current="true"] > rect { fill: #efe7f3; }
+  :root[data-theme="light"] .axis button[aria-pressed="true"] span { color: rgba(247, 243, 238, .8); }
+  :root[data-theme="light"] .take { background: rgba(27, 19, 32, .045); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+  /* drawings carry dark-mode colours as attributes; light mode re-inks them here */
+  :root[data-theme="light"] svg [stroke="#f4ecf7"] { stroke: var(--ink); }
+  :root[data-theme="light"] svg [fill="#f4ecf7"] { fill: var(--ink); }
+  :root[data-theme="light"] svg [stroke^="rgba(244"] { stroke: rgba(27, 19, 32, .34); }
+  :root[data-theme="light"] svg [fill^="rgba(244"] { fill: rgba(27, 19, 32, .76); }
+  :root[data-theme="light"] svg [fill="#130c19"] { fill: #ffffff; }
+  :root[data-theme="light"] svg [fill="#21162b"] { fill: #efe7f3; }
+  :root[data-theme="light"] svg [fill="#0a0610"] { fill: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#0a0610"] { stroke: var(--bg); }
+  :root[data-theme="light"] svg [stroke="#338ced"] { stroke: var(--s1); } :root[data-theme="light"] svg [fill="#338ced"] { fill: var(--s1); }
+  :root[data-theme="light"] svg [stroke="#d28e05"] { stroke: var(--s2); } :root[data-theme="light"] svg [fill="#d28e05"] { fill: var(--s2); }
+  :root[data-theme="light"] svg [stroke="#e24d8b"] { stroke: var(--s3); } :root[data-theme="light"] svg [fill="#e24d8b"] { fill: var(--s3); }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  @media (forced-colors: active) { .btn[aria-pressed="true"], .seg button[aria-pressed="true"], .axis button[aria-pressed="true"] { outline: 2px solid; } }
+  @media print { .glow, .bar, nav.rail, .tools, .toolbar, .seg, .ctl, .axis, .filters, .jump, .end .go { display: none !important; } body { background: #fff; color: #000; } .panel, .toc { position: static; max-height: none; } }
+
+  /* smart-money page: layout and charts. Tokens come from buffett/styles.css. */
+  :root { --c-hedge: #e24d8b; --c-small: #338ced; --c-funds: #00a888; --c-foreign: #9887ef; --c-pens: #d28e05; --c-rest: #6f6678; --c-bar: #338ced; --track: rgba(244, 236, 247, .08); --tip-bg: #1d1326; }
+  :root[data-theme="light"] { --c-hedge: #c2306f; --c-small: #1f6fd0; --c-funds: #007f69; --c-foreign: #6a54d6; --c-pens: #a36a00; --c-rest: #8d8593; --c-bar: #1f6fd0; --track: rgba(27, 19, 32, .07); --tip-bg: #ffffff; }
+  .sm-hero { padding-top: clamp(30px, 6vh, 64px); }
+  .sm-hero h1 { margin: 16px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(36px, 6vw, 62px); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+  .sm-hero .deck { max-width: 46ch; }
+  .sm-stamp { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+  .sm-stamp li { font-size: 12.5px; padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); }
+  .sm-stamp b { color: var(--ink); font-weight: 600; }
+  .sm-glance { margin-top: 30px; display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 16px; }
+  @media (max-width: 900px) { .sm-glance { grid-template-columns: 1fr; } }
+  .sm-tile { padding: 22px 22px 20px; display: flex; flex-direction: column; }
+  .sm-tile .sm-lab { font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-tile .sm-num { margin-top: 10px; font: 600 44px/1 var(--sans); letter-spacing: -.02em; color: var(--ink); }
+  .sm-tile.lead .sm-num { font-size: clamp(60px, 9vw, 84px); }
+  .sm-tile .sm-num small { font-size: .42em; font-weight: 500; color: var(--ink-2); letter-spacing: 0; margin-left: 6px; }
+  .sm-tile .say { margin: 12px 0 0; font-size: 16px; line-height: 1.45; color: var(--read); text-wrap: pretty; }
+  .sm-tile .delta { margin: 12px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .sm-tile .go { margin-top: auto; padding-top: 16px; font-size: 13.5px; font-weight: 600; }
+  .sm-sec { margin-top: clamp(54px, 9vh, 92px); scroll-margin-top: 20px; }
+  .sm-sec .q { font-size: 11px; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-sec h2 { margin: 10px 0 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-weight: 500; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+  .sm-sec .lede { margin-top: 14px; max-width: 44rem; font-family: var(--text); font-size: 17.5px; line-height: 1.65; color: var(--read); }
+  .sm-panel { margin-top: 24px; padding: 22px; }
+  @media (max-width: 560px) { .sm-panel { padding: 16px 14px; } }
+  .sm-panel h3 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .sm-panel .cap { margin: 4px 0 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 46rem; }
+  .sm-two { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: stretch; }
+  @media (max-width: 900px) { .sm-two { grid-template-columns: 1fr; } }
+  .sm-stack { display: grid; gap: 0; }
+  .sm-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--ink-2); }
+  .sm-key li { display: inline-flex; align-items: center; gap: 7px; }
+  .sm-key i { width: 11px; height: 11px; border-radius: 3px; flex: none; }
+  .sm-key i.ln { height: 3px; width: 16px; border-radius: 2px; }
+
+  /* skyline: one column per fund, one cell per top-ten spot */
+  .sm-sky { margin-top: 18px; display: grid; grid-template-columns: repeat(var(--n, 80), minmax(0, 1fr)); gap: 14px 2px; align-items: end; }
+  @media (max-width: 700px) { .sm-sky { grid-template-columns: repeat(var(--n2, 40), minmax(0, 1fr)); } }
+  .sm-sky button { all: unset; box-sizing: border-box; display: grid; gap: 2px; cursor: pointer; border-radius: 3px; }
+  .sm-sky button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-sky span { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--track); transition: background-color .5s ease; }
+  .sm-sky span.on { background: var(--c-bar); }
+  .sm-sky button:hover span, .sm-sky button.hot span { filter: brightness(1.35); }
+  .sm-sky button:hover span:not(.on), .sm-sky button.hot span:not(.on) { background: var(--line-2); filter: none; }
+
+  /* trend columns */
+  .sm-trend { margin-top: 18px; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; align-items: end; height: 190px; border-bottom: 1px solid var(--line-2); position: relative; }
+  .sm-trend button { all: unset; box-sizing: border-box; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; cursor: pointer; position: relative; }
+  .sm-trend i { display: block; width: min(44px, 62%); border-radius: 4px 4px 0 0; background: var(--c-rest); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-trend button.now i { background: var(--c-bar); }
+  .sm-trend button:hover i, .sm-trend button:focus-visible i { filter: brightness(1.3); }
+  .sm-trend b { font: 600 12.5px/1 var(--sans); color: var(--ink); margin-bottom: 6px; font-variant-numeric: tabular-nums; }
+  .sm-trendx { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; margin-top: 7px; font-size: 11.5px; color: var(--ink-3); text-align: center; font-variant-numeric: tabular-nums; }
+  @keyframes smGrow { from { transform: scaleY(0); } }
+  @keyframes smGrowX { from { transform: scaleX(0); } }
+
+  /* ranked rows (board + moves) */
+  .sm-rows { list-style: none; margin: 16px 0 0; padding: 0; }
+  .sm-rows > li { border-top: 1px solid var(--line); }
+  .sm-rows > li:first-child { border-top: 0; }
+  .sm-row { all: unset; box-sizing: border-box; width: 100%; display: grid; align-items: center; gap: 12px; padding: 9px 6px; cursor: pointer; border-radius: 8px; }
+  .sm-row:hover { background: var(--track); }
+  .sm-row:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .sm-row .rk { font-size: 12.5px; color: var(--ink-3); font-variant-numeric: tabular-nums; text-align: right; }
+  .sm-row .nm { min-width: 0; font-size: 15px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .sm-row .nm em { font-style: normal; font-weight: 500; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); margin-left: 7px; }
+  .sm-row .sm-bar { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .sm-row .sm-bar i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-bar); transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; min-width: 2px; }
+  .sm-bets .sm-bar small { font: 500 12.5px/1 var(--sans); color: var(--ink-3, var(--ink-2)); white-space: nowrap; }
+  .sm-row .sm-bar b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-row .chev { font-size: 12px; color: var(--ink-3); transition: transform .2s ease; }
+  .sm-row[aria-expanded="true"] .chev { transform: rotate(90deg); }
+  .sm-board .sm-row { grid-template-columns: 22px minmax(0, 15rem) minmax(0, 1fr) 14px; }
+  @media (max-width: 640px) { .sm-board .sm-row { grid-template-columns: 20px minmax(0, 1fr) 14px; row-gap: 5px; } .sm-board .sm-row .sm-bar { grid-column: 2 / 3; grid-row: 2; } .sm-board .sm-row .chev { grid-row: 1; grid-column: 3; } }
+  .sm-more { padding: 2px 6px 14px 40px; font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+  .sm-more p { margin: 0 0 6px; } .sm-more b { color: var(--ink); font-weight: 600; }
+  @media (max-width: 640px) { .sm-more { padding-left: 32px; } }
+  .sm-all { margin-top: 14px; }
+
+  /* moves: sellers grow left, buyers grow right, from a shared centre line */
+  .sm-moves .sm-row { grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; }
+  .sm-div { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-width: 0; }
+  .sm-div > span { display: flex; align-items: center; gap: 7px; min-width: 0; }
+  .sm-div .l { justify-content: flex-end; border-right: 1px solid var(--line-2); }
+  .sm-div i { display: block; height: 14px; min-width: 2px; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-div .l i { background: var(--down); border-radius: 4px 0 0 4px; transform-origin: 100% 50%; }
+  .sm-div .r i { background: var(--up); border-radius: 0 4px 4px 0; transform-origin: 0 50%; }
+  .sm-div b { font: 600 13px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .sm-divhead { display: grid; grid-template-columns: minmax(0, 13.5rem) minmax(0, 1fr) 14px; gap: 12px; padding: 0 6px; margin-top: 16px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  .sm-divhead div { display: grid; grid-template-columns: 1fr 1fr; } .sm-divhead div span:first-child { text-align: right; padding-right: 8px; } .sm-divhead div span:last-child { padding-left: 8px; }
+  .sm-divhead + .sm-rows { margin-top: 6px; }
+  @media (max-width: 640px) { .sm-moves .sm-row, .sm-divhead { grid-template-columns: minmax(0, 1fr) 14px; row-gap: 5px; } .sm-moves .sm-row .sm-div { grid-column: 1 / 2; grid-row: 2; } .sm-moves .sm-row .chev { grid-row: 1; grid-column: 2; } .sm-divhead > span:first-child { display: none; } }
+
+  /* who owns the market: one whole, split */
+  .sm-own { margin-top: 20px; display: flex; gap: 2px; height: 28px; }
+  .sm-own button { all: unset; box-sizing: border-box; height: 100%; border-radius: 4px; min-width: 3px; cursor: pointer; display: flex; align-items: center; padding-left: 8px; font: 600 12.5px/1 var(--sans); color: #fff; overflow: visible; white-space: nowrap; transform-origin: 0 50%; animation: smGrowX .8s cubic-bezier(.2, .7, .2, 1) both; }
+  .sm-own button.dk { color: #14101a; }
+  .sm-own button:hover, .sm-own button:focus-visible { filter: brightness(1.15); outline: 2px solid var(--ink); outline-offset: 2px; }
+  .sm-ownkey { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px 22px; font-size: 14px; color: var(--ink-2); }
+  .sm-ownkey li { display: grid; grid-template-columns: 12px 1fr auto; gap: 9px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--line); }
+  .sm-ownkey i { width: 11px; height: 11px; border-radius: 3px; }
+  .sm-ownkey b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+  .sm-ownkey span.v { font-variant-numeric: tabular-nums; }
+  .sm-ls { margin-top: 16px; display: grid; gap: 10px; }
+  .sm-ls div { display: grid; grid-template-columns: 9.5rem 1fr; gap: 12px; align-items: center; font-size: 14px; color: var(--ink-2); }
+  .sm-ls .sm-bar { display: flex; align-items: center; gap: 8px; } .sm-ls i { display: block; height: 14px; border-radius: 0 4px 4px 0; background: var(--c-hedge); min-width: 2px; }
+  .sm-ls .sh i { background: var(--c-rest); } .sm-ls b { color: var(--ink); font: 600 13.5px/1 var(--sans); white-space: nowrap; }
+  @media (max-width: 560px) { .sm-ls div { grid-template-columns: 1fr; gap: 4px; } }
+
+  /* futures lines */
+  .sm-chart { margin-top: 14px; position: relative; }
+  .sm-chart svg { display: block; width: 100%; height: auto; overflow: visible; touch-action: pan-y; }
+  .sm-chart .grid { stroke: var(--line); stroke-width: 1; } .sm-chart .zero { stroke: var(--line-2); stroke-width: 1; }
+  .sm-chart text { font: 11.5px var(--sans); fill: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .sm-chart text.end { font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+  .sm-chart path.ln { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .sm-chart .dot { stroke: var(--bg); stroke-width: 2; }
+  .sm-chart .cross { stroke: var(--line-2); stroke-width: 1; }
+  .sm-tip { position: fixed; z-index: 50; pointer-events: none; max-width: 280px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--tip-bg); color: var(--ink-2); font-size: 12.5px; line-height: 1.45; box-shadow: 0 10px 30px rgba(0, 0, 0, .35); opacity: 0; transition: opacity .12s ease; }
+  .sm-tip.on { opacity: 1; } .sm-tip b { color: var(--ink); font-weight: 600; } .sm-tip .r { display: flex; align-items: center; gap: 7px; } .sm-tip .r i { width: 14px; height: 3px; border-radius: 2px; flex: none; } .sm-tip .r b { margin-left: auto; padding-left: 14px; font-variant-numeric: tabular-nums; }
+  .sm-tip .t { color: var(--ink); font-weight: 600; margin-bottom: 3px; }
+
+  details.sm-d { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+  details.sm-d summary { cursor: pointer; font-size: 13.5px; font-weight: 600; color: var(--ink); }
+  .sm-tbl { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13.5px; }
+  .sm-tbl th { text-align: left; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line-2); }
+  .sm-tbl td { padding: 7px 10px 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+  .sm-tbl td.n, .sm-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sm-tbl td:first-child { color: var(--ink); font-weight: 600; }
+  .sm-scroll { overflow-x: auto; }
+  .sm-notes { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 16px; }
+  .sm-notes .note ul { margin: 0; padding-left: 18px; } .sm-notes .note li { margin: 0 0 .55em; }
+  .sm-load { margin-top: 30px; padding: 22px; font-size: 15px; color: var(--ink-2); }
+  .sm-load .scan { height: 3px; margin-top: 14px; border-radius: 3px; background: var(--track); overflow: hidden; } .sm-load .scan i { display: block; width: 35%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); animation: smScan 1.1s ease-in-out infinite alternate; }
+  @keyframes smScan { from { transform: translateX(-20%); } to { transform: translateX(205%); } }
+  @media (prefers-reduced-motion: reduce) { .sm-trend i, .sm-row .sm-bar i, .sm-div i, .sm-own button, .sm-load .scan i { animation: none; } }
+
+  /* tax-paid page. Tokens from buffett/styles.css, shared chart and layout classes from smart-money/page.css.
+     Three colors, used the same way everywhere on the page: cash paid (blue), booked (amber), pre-tax profit (gray).
+     The federal rate is always a dashed line in the ink color. */
+  :root { --tp-paid: #338ced; --tp-exp: #d28e05; --tp-pre: rgba(244, 236, 247, .2); --tp-stat: #f4ecf7; --tp-j1: #338ced; --tp-j2: #00a888; --tp-j3: #9887ef; }
+  :root[data-theme="light"] { --tp-paid: #1f6fd0; --tp-exp: #a36a00; --tp-pre: rgba(27, 19, 32, .16); --tp-stat: #1b1320; --tp-j1: #1f6fd0; --tp-j2: #007f69; --tp-j3: #6a54d6; }
+
+  /* the three notes under the headline numbers */
+  .tp-know { margin-top: 16px; padding: 20px 22px 22px; border-left: 3px solid var(--flat); border-radius: 6px 18px 18px 6px; }
+  .tp-know h2 { margin: 0; font: 600 11px/1.3 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); }
+  .tp-know ol { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; counter-reset: tp; }
+  .tp-know li { counter-increment: tp; font-size: 14.5px; line-height: 1.55; color: var(--ink-2); }
+  .tp-know li b { display: block; margin-bottom: 5px; font: 600 15.5px/1.3 var(--sans); color: var(--ink); }
+  .tp-know li b::before { content: counter(tp); display: inline-grid; place-items: center; width: 22px; height: 22px; margin-right: 9px; border: 1px solid var(--line-2); border-radius: 50%; font-size: 12px; vertical-align: 1px; }
+  .tp-know p { margin: 16px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  @media (max-width: 900px) { .tp-know ol { grid-template-columns: 1fr; gap: 16px; } .tp-know { padding: 16px 16px 18px; } }
+  .sm-tile .sm-num small { white-space: nowrap; }
+
+  /* source line under every chart, and the boxed notes */
+  .tp-src { margin: 12px 0 0; font-size: 12.5px; line-height: 1.5; color: var(--ink-3); }
+  .tp-src a { color: var(--ink-2); }
+  .tp-note { margin: 16px 0 0; padding: 14px 16px; border-left: 3px solid var(--line-2); background: var(--track); border-radius: 0 10px 10px 0; font-size: 14.5px; color: var(--ink-2); line-height: 1.5; max-width: 52rem; }
+  details.sm-d { padding-top: 0; } details.sm-d summary { min-height: 44px; padding: 12px 0; box-sizing: border-box; }
+
+  /* the rate chart */
+  .sm-chart .tp-stat { fill: none; stroke: var(--tp-stat); stroke-width: 1.5; stroke-dasharray: 5 4; }
+  .sm-chart .tp-law { stroke: var(--line-2); stroke-width: 1; stroke-dasharray: 2 3; }
+  .sm-chart text.tp-lab { font-size: 12px; fill: var(--ink-2); }
+  .sm-chart .tp-pt { stroke: var(--bg); stroke-width: 1.5; }
+  .sm-key i.tp-dash { height: 0; width: 16px; border-radius: 0; background: none !important; border-top: 2px dashed var(--tp-stat); }
+  .sm-key i.tp-tick { width: 0; height: 14px; border-radius: 0; background: none !important; border-left: 2px dashed var(--tp-stat); }
+
+  /* period switch */
+  .tp-seg { margin-top: 14px; display: inline-flex; flex-wrap: wrap; gap: 6px; }
+  .tp-seg button { all: unset; box-sizing: border-box; cursor: pointer; display: inline-grid; place-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line-2); border-radius: 999px; font: 600 13.5px/1.2 var(--sans); color: var(--ink-2); text-align: center; }
+  .tp-seg button:hover { color: var(--ink); background: var(--track); } .tp-seg button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .tp-seg button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+
+  /* the spread: one column per band */
+  .tp-hist { margin-top: 18px; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; align-items: end; }
+  .tp-col { all: unset; box-sizing: border-box; cursor: pointer; display: grid; grid-template-rows: 210px auto; gap: 8px; border-radius: 10px; padding: 6px 2px 8px; min-width: 0; }
+  .tp-col:hover { background: var(--track); } .tp-col:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .tp-col[aria-pressed="true"] { background: var(--track); box-shadow: inset 0 0 0 1px var(--line-2); }
+  .tp-col .tp-colb { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; min-height: 0; border-bottom: 1px solid var(--line-2); }
+  .tp-col .tp-colb b { font: 600 17px/1 var(--sans); color: var(--ink); margin-bottom: 7px; font-variant-numeric: tabular-nums; }
+  .tp-col .tp-colb i { display: block; width: min(72px, 74%); height: calc((100% - 28px) * var(--tp-h, 0)); min-height: 2px; border-radius: 5px 5px 0 0; background: var(--tp-paid); transform-origin: 50% 100%; animation: smGrow .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .tp-col.tp-ref .tp-colb i { background: var(--ink-3); }
+  .tp-col span { display: block; text-align: center; font: 600 13px/1.25 var(--sans); color: var(--ink); }
+  .tp-col em { display: block; margin-top: 3px; text-align: center; font: 500 12px/1.25 var(--sans); font-style: normal; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  @media (max-width: 560px) { .tp-hist { gap: 3px; } .tp-col { grid-template-rows: 170px auto; padding: 4px 0 6px; } .tp-col span { font-size: 11.5px; font-weight: 500; } .tp-col em { font-size: 11px; } .tp-col .tp-colb b { font-size: 14px; } }
+  .tp-band { margin-top: 16px; padding: 16px 18px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--track); }
+  .tp-band:empty { display: none; }
+  .tp-band h4 { margin: 0; font: 600 15px/1.35 var(--sans); color: var(--ink); }
+  .tp-band p { margin: 4px 0 0; font-size: 13.5px; color: var(--ink-2); }
+  .tp-chips { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tp-chips button { all: unset; box-sizing: border-box; cursor: pointer; min-height: 36px; padding: 0 11px; display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); font: 600 12.5px/1 var(--sans); color: var(--ink); }
+  .tp-chips button em { font-style: normal; font-weight: 500; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .tp-chips button:hover { border-color: var(--line-2); } .tp-chips button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  @media (max-width: 560px) { .tp-band { padding: 14px 12px; } .tp-chips button { min-height: 40px; } }
+
+  /* sector rows and the split by government: label, then bars on one shared scale */
+  .tp-secs { margin-top: 14px; display: grid; }
+  .tp-sec { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: 4px 14px; align-items: center; padding: 11px 6px; border-top: 1px solid var(--line); border-radius: 8px; }
+  .tp-sec:first-child { border-top: 0; }
+  .tp-sec[tabindex]:hover { background: var(--track); } .tp-sec:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .tp-snm { min-width: 0; font: 600 15px/1.3 var(--sans); color: var(--ink); }
+  .tp-snm em { display: block; margin-top: 2px; font: 500 12.5px/1.3 var(--sans); font-style: normal; color: var(--ink-3); }
+  .tp-sbars { position: relative; display: grid; gap: 5px; min-width: 0; padding: 3px 0; }
+  .tp-sbar { display: grid; grid-template-columns: minmax(0, 1fr) 6.8rem; gap: 8px; align-items: center; min-width: 0; }
+  .tp-trk { display: block; min-width: 0; }
+  .tp-trk i { display: block; height: 12px; width: calc(100% * var(--tp-w, 0)); min-width: 2px; border-radius: 0 4px 4px 0; transform-origin: 0 50%; animation: smGrowX .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .tp-val { display: flex; align-items: baseline; gap: 6px; min-width: 0; white-space: nowrap; }
+  .tp-val b { font: 600 13.5px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; }
+  .tp-val em { font: 500 12.5px/1 var(--sans); font-style: normal; color: var(--ink-3); }
+  .tp-sbars .tp-at { position: absolute; top: 0; bottom: 0; left: calc((100% - 6.8rem - 8px) * var(--tp-at, 0)); width: 0; border-left: 2px dashed var(--tp-stat); opacity: .7; pointer-events: none; }
+  .tp-jur .tp-sbar { grid-template-columns: minmax(0, 1fr) 11.5rem; } .tp-jur .tp-trk i { height: 16px; }
+  @media (max-width: 560px) { .tp-jur .tp-sbar { grid-template-columns: minmax(0, 1fr); gap: 6px; } }
+  @media (max-width: 720px) { .tp-sec { grid-template-columns: minmax(0, 1fr); } }
+
+  /* one company */
+  .tp-find { margin-top: 4px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; font-size: 13.5px; color: var(--ink-2); }
+  .tp-find input, .tp-find select { font: 500 15px/1.2 var(--sans); color: var(--ink); background: var(--bg); border: 1px solid var(--line-2); border-radius: 10px; padding: 0 12px; min-height: 44px; width: min(100%, 21rem); box-sizing: border-box; }
+  .tp-find input::placeholder { color: var(--ink-3); } .tp-find input:focus-visible, .tp-find select:focus-visible { outline: 2px solid var(--ink); outline-offset: 1px; }
+  .tp-coh { margin-top: 20px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
+  .tp-coh strong { font: 600 22px/1.2 var(--sans); color: var(--ink); letter-spacing: -.01em; } .tp-coh span { font-size: 13.5px; color: var(--ink-2); }
+  .tp-cells { margin-top: 14px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+  .tp-cell { display: grid; gap: 6px; align-content: start; padding: 14px 14px 15px; border-radius: 12px; background: var(--track); border: 1px solid var(--line); min-width: 0; }
+  .tp-cell span { display: flex; align-items: center; gap: 7px; font: 600 11px/1.3 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+  .tp-cell span i { flex: none; width: 10px; height: 10px; border-radius: 3px; }
+  .tp-cell b { font: 600 30px/1 var(--sans); color: var(--ink); font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+  .tp-cell b.tp-none { font-size: 17px; line-height: 1.3; font-weight: 500; letter-spacing: 0; color: var(--ink-2); }
+  .tp-cell em { font: 500 13px/1.4 var(--sans); font-style: normal; color: var(--ink-2); }
+  @media (max-width: 720px) { .tp-cells { grid-template-columns: 1fr; } }
+  .tp-cosay { margin: 14px 0 0; font-size: 15px; line-height: 1.55; color: var(--read); max-width: 50rem; }
+  .sm-chart .tp-b-pre { fill: var(--tp-pre); } .sm-chart .tp-b-exp { fill: var(--tp-exp); } .sm-chart .tp-b-paid { fill: var(--tp-paid); }
+  .sm-chart .tp-hot { fill: var(--ink); opacity: 0; } .sm-chart .tp-hot.on { opacity: .07; }
+  .tp-conotes { margin: 14px 0 0; padding-left: 18px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 52rem; } .tp-conotes li { margin: 0 0 .4em; }
+  .tp-conotes:empty { display: none; }
+  .tp-dash { color: var(--ink-3) !important; }
+
+  /* every company */
+  .tp-all th button { all: unset; cursor: pointer; font: inherit; letter-spacing: inherit; text-transform: inherit; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; padding: 8px 0; }
+  .tp-all th button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .tp-all th button[aria-pressed="true"] { color: var(--ink); text-decoration-color: var(--ink); }
+  .tp-all th button[aria-pressed="true"]::after { content: " ↓"; } .tp-all th button[aria-pressed="true"][data-dir="up"]::after { content: " ↑"; }
+  .tp-all td button { all: unset; cursor: pointer; color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .tp-all td button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .tp-all td small { display: block; font-size: 12px; font-weight: 500; color: var(--ink-3); }
+  .tp-nw { white-space: nowrap; }
+  @media (max-width: 900px) { .tp-all th button { display: inline-flex; align-items: center; min-height: 40px; } }
+  .tp-all { min-width: 640px; }
+  @media (max-width: 900px) { .tp-all td button { display: inline-flex; align-items: center; min-height: 40px; } }
+  .tp-alld .tp-find { margin-top: 6px; }
+  @media (prefers-reduced-motion: reduce) { .tp-col .tp-colb i, .tp-trk i { animation: none; } }
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the charts</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complimentary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<section class="sm-hero"><div class="wrap">
+  <p class="eyebrow">Research tool</p>
+  <h1>The Tax Rate Companies Pay</h1>
+  <p class="deck">The income tax large U.S. companies paid in cash, as a share of their profit before tax, next to the tax they booked in their accounts and the U.S. federal rate.</p>
+  <ul class="sm-stamp" id="stamp" aria-label="How current the numbers are"></ul>
+  <noscript><p class="sm-load card">This page draws its charts in the browser. Please turn on JavaScript to see them.</p></noscript>
+  <div class="sm-load card" id="load">Reading the latest numbers<div class="scan" aria-hidden="true"><i></i></div></div>
+</div></section>
+
+<div id="live" hidden>
+<div class="wrap">
+  <div class="sm-glance">
+    <a class="card sm-tile lead" href="#h-time" style="text-decoration:none"><span class="sm-lab" id="g-paid-lab">Income tax paid in cash</span><span class="sm-num" id="g-paid"></span><p class="say" id="g-paid-say"></p><p class="delta" id="g-paid-delta"></p><span class="go">See every year since 2012 &rsaquo;</span></a>
+    <a class="card sm-tile" href="#h-time" style="text-decoration:none"><span class="sm-lab">Income tax booked in the accounts</span><span class="sm-num" id="g-exp"></span><p class="say" id="g-exp-say"></p><span class="go">See the two side by side &rsaquo;</span></a>
+    <a class="card sm-tile" href="#method" style="text-decoration:none"><span class="sm-lab">U.S. federal rate set in law</span><span class="sm-num" id="g-stat"></span><p class="say" id="g-stat-say"></p><span class="go">Why this is only a reference line &rsaquo;</span></a>
+  </div>
+  <aside class="card tp-know" aria-labelledby="h-know">
+    <h2 id="h-know">Three things to know before reading the numbers</h2>
+    <ol>
+      <li><b>Cash paid covers every government.</b>It is income tax paid to the U.S. federal government, to U.S. states and cities, and to foreign countries, added together. The 21% federal rate is one part of that. It is drawn as a reference line, not as a test the other figures should pass.</li>
+      <li><b>Cash paid this year is not the tax on this year&rsquo;s profit.</b>Tax is often paid in a different year from the profit it relates to. Refunds, credits, losses from earlier years and payments spread over several years all move cash between years.</li>
+      <li><b>One year can swing a long way.</b>A refund or a weak year can push a single company&rsquo;s figure below zero or far above 100%. For any single company this page leads with five years added together.</li>
+    </ol>
+    <p>A low figure is not a sign that something is wrong, and a high one is not either. <a href="#method">More on what this can and cannot show &rsaquo;</a></p>
+  </aside>
+</div>
+
+<section class="sm-sec" id="time" aria-labelledby="h-time"><div class="wrap">
+  <p class="q">Question 1</p>
+  <h2 id="h-time">What share of their profit do large companies pay in income tax?</h2>
+  <p class="lede">Take the companies of the S&amp;P 500, a list of about 500 of the largest U.S. companies. Add up the income tax they paid in cash in a year, and divide by their combined profit before income tax. Do the same with the tax expense in their accounts. The law changed the federal rate from 35% to 21% at the start of 2018.</p>
+  <div class="card sm-panel"><h3 id="rate-h">Income tax as a share of pre-tax profit, all companies together</h3><p class="cap" id="rate-cap"></p>
+    <ul class="sm-key" id="rate-key"></ul>
+    <div class="sm-chart" id="rate"></div>
+    <p class="cap" id="rate-read" style="margin-top:14px"></p>
+    <p class="tp-src" id="rate-src"></p>
+    <details class="sm-d"><summary>See every year as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Year</th><th class="n">Pre-tax profit</th><th class="n">Tax booked</th><th class="n">Cash tax paid</th><th class="n">Booked, share of profit</th><th class="n">Paid, share of profit</th><th class="n">Federal rate</th></tr></thead><tbody id="rate-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="spread" aria-labelledby="h-spread"><div class="wrap">
+  <p class="q">Question 2</p>
+  <h2 id="h-spread">How far apart are the companies?</h2>
+  <p class="lede">The combined figure hides a wide spread. Here each company is counted once and placed in a band by the cash income tax it paid as a share of its own pre-tax profit.</p>
+  <div class="card sm-panel"><h3 id="sp-h">Companies by share of pre-tax profit paid in cash income tax</h3><p class="cap" id="sp-cap"></p>
+    <div class="tp-seg" role="group" aria-label="Choose the period"><button type="button" id="sp-5" aria-pressed="true"></button><button type="button" id="sp-1" aria-pressed="false"></button></div>
+    <div class="tp-hist" id="sp-bars"></div>
+    <p class="cap" id="sp-out" style="margin-top:14px"></p>
+    <p class="cap" id="sp-read"></p>
+    <div class="tp-band" id="sp-list" aria-live="polite"></div>
+    <p class="tp-src" id="sp-src"></p></div>
+</div></section>
+
+<section class="sm-sec" id="sector" aria-labelledby="h-sector"><div class="wrap">
+  <p class="q">Question 3</p>
+  <h2 id="h-sector">Does it differ by kind of business?</h2>
+  <p class="lede">The same sum, sector by sector, over five years: cash income tax paid by every company in the sector, divided by their combined pre-tax profit. Companies with a loss stay in the sum, so one large loss lowers the sector&rsquo;s profit.</p>
+  <div class="card sm-panel"><h3 id="sec-h">Income tax as a share of pre-tax profit, by sector</h3><p class="cap" id="sec-cap"></p>
+    <ul class="sm-key" id="sec-key"></ul>
+    <div class="tp-secs" id="sec-rows"></div>
+    <p class="cap" id="sec-read" style="margin-top:14px"></p>
+    <p class="tp-note">Two sectors work differently under the law. Most companies in Real Estate here are real estate investment trusts. A trust that pays out nearly all of its profit to shareholders pays little or no income tax itself; the shareholders pay tax on what they receive. Utilities build large plants and networks, and the tax rules for that spending, together with energy tax credits that can be sold for cash, show up in these filings as very low cash tax and, in some years, net refunds.</p>
+    <p class="tp-note" id="sec-hc">Health Care paid far more in cash than it booked, and the companies&rsquo; own annual reports give reasons that have to do with timing and one-off charges, not with a higher tax rate. The large drug makers were still paying installments of the 2017 one-time tax on profits held abroad, booked years ago: the last ones fell due in 2025 and 2026. From 2022 U.S. tax rules made companies deduct research costs over several years, while the accounts count them at once, so tax was paid sooner than it was booked. A 2025 law brought back the immediate deduction for research done in the U.S. And when a company buys a drug still in development, the cost can cut profit in the accounts with no matching tax deduction: one such charge at Bristol Myers Squibb in 2024 was $12.1 billion. One more thing lifts the figure: Johnson &amp; Johnson&rsquo;s pre-tax profit for 2021 and 2022 is restated to leave out Kenvue, the consumer business it split off in 2023, while the cash tax it paid in those years still includes Kenvue.</p>
+    <p class="tp-src" id="sec-src"></p>
+    <details class="sm-d"><summary>See the sectors as a table</summary><div class="sm-scroll"><table class="sm-tbl"><thead><tr><th>Sector</th><th class="n">Companies</th><th class="n">Pre-tax profit, 5 years</th><th class="n">Tax booked</th><th class="n">Cash tax paid</th><th class="n">Booked, share</th><th class="n">Paid, share</th><th class="n" id="sec-th1">Paid, latest year</th></tr></thead><tbody id="sec-tbl"></tbody></table></div></details></div>
+</div></section>
+
+<section class="sm-sec" id="company" aria-labelledby="h-company"><div class="wrap">
+  <p class="q">Question 4</p>
+  <h2 id="h-company">What did one company report?</h2>
+  <p class="lede">Pick a company to see three figures from each of its annual reports: profit before income tax, the income tax booked in its accounts, and the income tax it paid in cash. The five-year figure adds the years together, because single years swing with timing and refunds.</p>
+  <div class="card sm-panel">
+    <label class="tp-find">Find a company <input type="search" id="find" list="find-list" placeholder="Name or symbol" autocomplete="off" spellcheck="false"></label>
+    <datalist id="find-list"></datalist>
+    <div id="co" aria-live="polite"></div>
+  </div>
+  <div class="card sm-panel"><h3>Every company, five years together</h3><p class="cap" id="all-cap"></p>
+    <details class="sm-d tp-alld" id="all-d"><summary>Open the full list</summary>
+      <label class="tp-find">Sector <select id="all-sec"><option value="">All sectors</option></select></label>
+      <div class="sm-scroll"><table class="sm-tbl tp-all"><thead><tr>
+        <th><button type="button" data-k="n">Company</button></th><th>Sector</th>
+        <th class="n"><button type="button" data-k="pre" aria-pressed="true">Pre-tax profit</button></th>
+        <th class="n">Tax booked</th><th class="n">Cash tax paid</th>
+        <th class="n"><button type="button" data-k="re">Booked, share</button></th>
+        <th class="n"><button type="button" data-k="rp">Paid, share</button></th></tr></thead><tbody id="all-tbl"></tbody></table></div>
+      <p class="cap" id="all-note" style="margin-top:12px"></p></details></div>
+</div></section>
+
+<section class="sm-sec" id="where" aria-labelledby="h-where"><div class="wrap">
+  <p class="q">Question 5</p>
+  <h2 id="h-where">Which governments received the cash?</h2>
+  <p class="lede">Until recently an annual report gave one total for income tax paid. A new accounting rule asks companies to split it: U.S. federal, U.S. state and local, and foreign. The first annual reports under the rule are in.</p>
+  <div class="card sm-panel" id="jur-panel"><h3 id="jur-h">Cash income tax paid, by who received it</h3><p class="cap" id="jur-cap"></p>
+    <div class="tp-secs" id="jur-rows"></div>
+    <p class="cap" id="jur-read" style="margin-top:14px"></p>
+    <p class="tp-note" id="jur-note"></p>
+    <p class="tp-src" id="jur-src"></p></div>
+</div></section>
+
+<section class="sm-sec" id="method" aria-labelledby="h-method"><div class="wrap">
+  <p class="q">Method</p>
+  <h2 id="h-method">What this can and cannot show</h2>
+  <p class="lede">These are figures that companies report in their annual reports to the Securities and Exchange Commission (SEC). They show how much income tax was paid in cash and how much was booked. They do not show a company&rsquo;s tax return, which is private, and they cannot tell you why a figure is high or low. Low cash tax is usually the result of timing rules and credits written into the law.</p>
+  <div class="sm-notes">
+    <div class="card note"><h3>What to keep in mind</h3><ul>
+      <li>Cash paid covers all countries and all levels of government: U.S. federal, state and local, and foreign. Comparing it with the 21% federal rate is not a like-for-like test. A company that earns most of its profit abroad pays most of its tax abroad, at other countries&rsquo; rates.</li>
+      <li>Cash paid in a year often relates to profit from other years. Estimated payments, final payments for the year before, and refunds all cross year-ends.</li>
+      <li>Deferred taxes: tax rules and accounting rules count profit differently. Equipment, for example, can often be deducted faster for tax than it is written off in the accounts. The tax is booked now and paid later, or the other way around.</li>
+      <li>The 2017 law charged a one-time tax on profits that companies had held abroad. Companies booked it at once, mostly in 2017, and could pay it in installments over eight years. So tax booked jumps in 2017, and cash paid in the years after includes those installments.</li>
+      <li>When employees are paid in shares, the company&rsquo;s tax deduction depends on the share price on the day the shares are handed over. After a large rise in the share price the deduction can be much larger than the cost in the accounts.</li>
+      <li>Losses from earlier years can be set against later profit, so a company coming out of losing years can pay little tax for a time.</li>
+      <li>Why cash paid can run well above tax booked, as in Health Care: installments of the 2017 one-time tax were paid in cash years after they were booked; from 2022 research costs had to be deducted over several years for U.S. tax, so the tax came first and the deduction later (a 2025 law brought back the immediate deduction for U.S. research); the cost of buying an unfinished drug or other research can reduce profit in the accounts without reducing taxable profit; and a tax benefit booked when an audit closes or a reserve is released lowers tax booked without any cash coming back that year.</li>
+      <li>A negative figure for cash paid is a net refund: the company got more income tax back than it paid that year. Cash received from selling energy tax credits can appear here too.</li>
+      <li>A company with a loss or a very small profit has no meaningful rate. Dividing by a number close to zero gives figures like 900% or &minus;300% that say nothing. <span id="n-small"></span></li>
+      <li>This is the S&amp;P 500 as it stands today, looked at backward. Companies that left the list, were bought or went out of business are not in the earlier years.</li></ul></div>
+    <div class="card note"><h3>How the numbers are made</h3><ul>
+      <li>Three figures per company and fiscal year, from the machine-readable part of its annual report (Form 10-K), where the company labels each number with a standard tag: income taxes paid in cash, net of refunds; profit before income taxes; and income tax expense. Only full-year figures are used. Where reports give the same year twice, the most exact figure is used if they are within 1% (one may be rounded); if they differ by more, the later report has restated the year and the later figure is used.</li>
+      <li>Shares are our arithmetic: tax divided by pre-tax profit. &ldquo;Booked, share of profit&rdquo; is close to what companies call their effective tax rate, but it is worked out here from the two dollar figures, not copied from the report.</li>
+      <li id="n-fixed"></li>
+      <li>The spread and the sector figures use every company with all three figures in each of the five years. The five-year share is five years of tax divided by five years of profit, not an average of five yearly rates.</li>
+      <li>Companies&rsquo; fiscal years do not all end in December, so each one is filed under a calendar year. A fiscal year that ends in July to December is counted in the calendar year it ends in. One that ends in January to June is counted in the calendar year before, the one in which it began. A year ending in January has almost all of its months there; a year ending in June has exactly half. So Microsoft&rsquo;s year that ended in June 2026, which Microsoft calls fiscal 2026, is counted in 2025 here, and so are Walmart&rsquo;s and Nvidia&rsquo;s years that ended in January 2026. The company panel shows each year&rsquo;s end date. For a year that straddled January 1, 2018, the law set a blended federal rate.</li>
+      <li id="n-later"></li>
+      <li id="n-tags"></li>
+      <li id="n-signs"></li>
+      <li id="n-miss"></li>
+      <li>The federal rate line is the top rate in the law: 35% for tax years that began before 2018, 21% after. Before 2018 the 35% rate applied to taxable income above $10 million, with lower rates on the first dollars.</li>
+      <li>Sectors are the ones this site uses for the S&amp;P 500 everywhere. Dollar figures are as reported, not adjusted for inflation.</li></ul></div>
+    <div class="card note"><h3>Sources</h3><ul>
+      <li><a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces" target="_blank" rel="noopener">SEC, EDGAR XBRL data</a>: each company&rsquo;s tagged annual-report figures (&ldquo;company facts&rdquo;), read from data.sec.gov. Public information from a U.S. government agency.</li>
+      <li><a href="https://www.congress.gov/bill/115th-congress/house-bill/1" target="_blank" rel="noopener">Public Law 115-97</a> (the 2017 tax law): the 21% rate for tax years beginning after December 31, 2017, and the one-time tax on profits held abroad.</li>
+      <li><a href="https://www.fasb.org" target="_blank" rel="noopener">Financial Accounting Standards Board</a>, Accounting Standards Update 2023-09, Improvements to Income Tax Disclosures: the rule behind the split of taxes paid by government.</li>
+      <li id="n-read">The page refreshes itself each week as new annual reports arrive.</li></ul>
+      <h3 style="margin-top:18px">Related pages</h3><ul>
+      <li><a href="buybacks.html">Companies Buying Their Own Shares</a>: what the same companies spend on buybacks and dividends, from the same filings.</li>
+      <li><a href="daily-checkbook.html">The Government&rsquo;s Daily Checkbook</a>: what the U.S. Treasury collects and pays out each day, including corporate income tax.</li></ul></div>
+  </div>
+</div></section>
+</div>
+
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a><a class="btn" href="buybacks.html">See companies buying their own shares &rsaquo;</a><a class="btn" href="daily-checkbook.html">See the government&rsquo;s daily checkbook &rsaquo;</a></div></div></div>
+</main>
+<footer>Educational analysis, not investment, tax or legal advice. A record of what companies reported, not a judgment of any company. Independent research by Market Moods, not affiliated with or endorsed by the SEC.</footer>
+<script>
+/* Shared by the research tools (around-the-clock, who-trades): small DOM helpers, one tooltip, one line chart.
+   Text from data goes in with textContent only. Styles for .sm-chart and .sm-tip live in smart-money/page.css. */
+var MM = (function () {
+  "use strict";
+  var NS = "http://www.w3.org/2000/svg", MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function $(id) { return document.getElementById(id); }
+  function h(tag, attrs) {
+    var e = document.createElement(tag), i, k, c;
+    for (k in (attrs || {})) { if (k === "text") e.textContent = attrs[k]; else if (k === "cls") e.className = attrs[k]; else if (k === "style") e.style.cssText = attrs[k]; else e.setAttribute(k, attrs[k]); }
+    for (i = 2; i < arguments.length; i++) { c = arguments[i]; if (c == null) continue; e.appendChild(typeof c === "string" ? document.createTextNode(c) : c); }
+    return e;
+  }
+  function s(tag, a) { var e = document.createElementNS(NS, tag); for (var k in a) e.setAttribute(k, a[k]); return e; }
+  function day(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]) + ", " + p[0]; }
+  function dayShort(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + (+p[2]); }
+  function month(d) { var p = d.split("-"); return MON[+p[1] - 1] + " " + p[0]; }
+  function num(v, dec) { return Math.abs(v).toLocaleString("en-US", { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function signed(v, dec) { dec = dec == null ? 1 : dec; var r = +v.toFixed(dec); return (r > 0 ? "+" : r < 0 ? "−" : "") + num(r, dec) + "%"; }
+  function pct(v, dec) { return num(v, dec == null ? 1 : dec) + "%"; }
+
+  var tip = h("div", { cls: "sm-tip", role: "status" }); document.body.appendChild(tip);
+  function showTip(node, x, y) {
+    tip.textContent = ""; tip.appendChild(node); tip.classList.add("on");
+    var w = tip.offsetWidth, ht = tip.offsetHeight, L = Math.min(window.innerWidth - w - 8, Math.max(8, x + 14)), T = y - ht - 14; if (T < 8) T = y + 18;
+    tip.style.left = L + "px"; tip.style.top = T + "px";
+  }
+  function hideTip() { tip.classList.remove("on"); }
+  function tipOn(el, make) {
+    el.addEventListener("pointermove", function (e) { showTip(make(), e.clientX, e.clientY); });
+    el.addEventListener("pointerleave", hideTip);
+    el.addEventListener("focus", function () { var r = el.getBoundingClientRect(); showTip(make(), r.left + r.width / 2, r.top); });
+    el.addEventListener("blur", hideTip);
+  }
+  function tipBox(title) { var d = h("div"); d.appendChild(h("div", { cls: "t", text: title })); for (var i = 1; i < arguments.length; i++) if (arguments[i] != null) d.appendChild(h("div", { text: arguments[i] })); return d; }
+  function tipRows(title, rows) {   // rows: [[css colour, label, value text]]
+    var d = h("div"); d.appendChild(h("div", { cls: "t", text: title }));
+    rows.forEach(function (r) { d.appendChild(h("div", { cls: "r" }, h("i", { style: "background:" + r[0] }), r[1], h("b", { text: r[2] }))); });
+    return d;
+  }
+
+  function ticks(lo, hi, want) {
+    var span = hi - lo || 1, raw = span / (want || 5), mag = Math.pow(10, Math.floor(Math.log(raw) / Math.LN10)), step = mag, out = [], v;
+    [1, 2, 2.5, 5, 10].some(function (m) { step = m * mag; return span / step <= (want || 5) + 1; });
+    for (v = Math.ceil(lo / step - 1e-9) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+
+  /* line(box, o): o.series = [{name, color, v:[numbers]}], o.x = labels (one per point), o.fmt(v) for axis and tooltip,
+     o.xTick(label, i) -> text or null, o.tipTitle(label, i), o.aria, o.log (values are multiples, drawn on a ratio scale),
+     o.zero (draw a baseline at this value), o.pad (include this value in the range). Redraws when the box changes width. */
+  function line(box, o) {
+    var n = o.x.length;
+    function draw() {
+      var w = Math.max(300, box.clientWidth), small = w < 560, ht = small ? 260 : (o.height || 330), mL = o.mL || 52, mR = small ? 14 : (o.mR || 170), mT = 12, mB = 26, pw = w - mL - mR, ph = ht - mT - mB;
+      var lo = Infinity, hi = -Infinity; o.series.forEach(function (q) { q.v.forEach(function (v) { if (v < lo) lo = v; if (v > hi) hi = v; }); });
+      if (o.pad != null) { lo = Math.min(lo, o.pad); hi = Math.max(hi, o.pad); }
+      var T, f = o.log ? Math.log : function (v) { return v; };
+      if (o.log) { T = [0.25, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500].filter(function (t) { return t >= lo * 0.999 && t <= hi * 1.001; }); if (T.length < 2) T = [lo, hi]; lo = Math.min(lo, T[0]); hi = Math.max(hi, T[T.length - 1]) * 1.04; }
+      else { T = ticks(lo, hi, small ? 4 : 6); var st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; }
+      var X = function (i) { return mL + pw * i / (n - 1); }, Y = function (v) { return mT + ph * (f(hi) - f(v)) / (f(hi) - f(lo)); };
+      box.textContent = ""; var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": o.aria || "" }); box.appendChild(svg);
+      T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Y(v), y2: Y(v), "class": v === o.zero ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Y(v) + 4, "text-anchor": "end" }); t.textContent = o.fmt(v, true); svg.appendChild(t); });
+      var lastX = -99; o.x.forEach(function (lab, i) { var tx = o.xTick(lab, i); if (tx == null || X(i) - lastX < 44) return; lastX = X(i); var t = s("text", { x: X(i), y: ht - 6, "text-anchor": i === 0 ? "start" : "middle" }); t.textContent = tx; svg.appendChild(t); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      var ends = o.series.map(function (q) { return { q: q, y: Y(q.v[n - 1]) }; }).sort(function (a, b) { return a.y - b.y; });
+      for (var k = 1; k < ends.length; k++) if (ends[k].y - ends[k - 1].y < 17) ends[k].y = ends[k - 1].y + 17;
+      o.series.forEach(function (q) {
+        var d = q.v.map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(v).toFixed(1); }).join("");
+        svg.appendChild(s("path", { d: d, "class": "ln", style: "stroke:" + q.color }));
+        svg.appendChild(s("circle", { cx: X(n - 1), cy: Y(q.v[n - 1]), r: 4.5, "class": "dot", style: "fill:" + q.color }));
+      });
+      if (!small) ends.forEach(function (e) { var t = s("text", { x: mL + pw + 12, y: e.y + 4, "class": "end" }); t.textContent = e.q.name + " " + o.fmt(e.q.v[n - 1]); svg.appendChild(t); });
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent" }); svg.appendChild(hit);
+      function at(e) {
+        var r = svg.getBoundingClientRect(), i = Math.round((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * (n - 1)); i = Math.max(0, Math.min(n - 1, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        showTip(tipRows(o.tipTitle(o.x[i], i), o.series.map(function (q) { return [q.color, q.name, o.fmt(q.v[i])]; })), e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function () { cross.setAttribute("visibility", "hidden"); hideTip(); });
+    }
+    draw();
+    if (window.ResizeObserver && !box._mmObs) { var lastW = box.clientWidth; box._mmObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lastW) > 2) { lastW = box.clientWidth; box._mmDraw(); } }); box._mmObs.observe(box); }
+    box._mmDraw = draw;
+  }
+
+  function key(el, items) { el.textContent = ""; items.forEach(function (q) { el.appendChild(h("li", null, h("i", { cls: q[2] ? "ln" : "", style: "background:" + q[0] }), q[1])); }); }
+  function load(url, fns, after) {
+    fetch(url, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (D) {
+      $("load").hidden = true; $("live").hidden = false;   // charts need their real width, known only once the page is shown
+      fns.forEach(function (fn) { fn(D); }); if (after) after(D);
+    }).catch(function (e) { var L = $("load"); L.textContent = "The numbers could not be loaded just now. Please reload the page in a minute."; if (window.console) console.error(e); });
+  }
+  return { $: $, h: h, s: s, day: day, dayShort: dayShort, month: month, num: num, signed: signed, pct: pct, showTip: showTip, hideTip: hideTip, tipOn: tipOn, tipBox: tipBox, tipRows: tipRows, ticks: ticks, line: line, key: key, load: load };
+})();
+
+/* tax-paid page: reads ../data/tax-paid.json and draws everything. Uses MM from tools-shared/kit.js.
+   Company figures arrive in millions of dollars, the combined and sector sums in billions. Every share on the page is
+   worked out here as tax divided by pre-tax profit from those figures. One color per figure, everywhere on the page. */
+(function () {
+  "use strict";
+  var $ = MM.$, h = MM.h, s = MM.s;
+  var C = { paid: "var(--tp-paid)", exp: "var(--tp-exp)", pre: "var(--tp-pre)", stat: "var(--tp-stat)" };
+  var MONTH = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  var BANDS = [["r", "Net refund", "got more back than paid"], ["0", "Under 10%", ""], ["1", "10% to 20%", ""], ["2", "20% to 30%", ""], ["3", "30% to 40%", ""], ["4", "40% or more", ""]];
+  var EDGAR = "https://www.sec.gov/search-filings/edgar-application-programming-interfaces";
+  var D, Y, N, L, LAST, WIN, W0, R, BY = {}, PR = [], ER = [], ST = [];
+
+  /* millions of dollars -> "$2.26 trillion" / "$433 billion" / "$7 million" (short: T / B / M) */
+  function money(m, short) {
+    var a = Math.abs(m), neg = m < 0 ? "−" : "";
+    if (a >= 999500) return neg + "$" + MM.num(a / 1e6, 2) + (short ? "T" : " trillion");
+    if (a >= 999.5) return neg + "$" + MM.num(a / 1e3, a >= 99950 ? 0 : 1) + (short ? "B" : " billion");
+    return neg + "$" + MM.num(a, a < 9.95 && a > 0 ? 1 : 0) + (short ? "M" : " million");
+  }
+  function pct(v, d) { return (v < 0 ? "−" : "") + MM.pct(v, d == null ? 1 : d); }
+  function share(tax, pre) { return 100 * tax / pre; }
+  function statOf(y) { var r = null; D.stat.forEach(function (p) { if (y >= p[0]) r = p[1]; }); return r; }
+  function sum(a, i0, i1) { var t = 0; for (var i = i0; i <= i1; i++) t += a[i]; return t; }
+  function plural(n, one, many) { return MM.num(n, 0) + " " + (n === 1 ? one : many); }
+  function observe(box, draw) {
+    if (window.ResizeObserver && !box._tpObs) { var lw = box.clientWidth; box._tpObs = new ResizeObserver(function () { if (Math.abs(box.clientWidth - lw) > 2) { lw = box.clientWidth; box._tpDraw(); } }); box._tpObs.observe(box); }
+    box._tpDraw = draw;
+  }
+  function src(id, extra) {
+    var p = $(id); p.textContent = "";
+    p.appendChild(document.createTextNode("Source: "));
+    p.appendChild(h("a", { href: EDGAR, target: "_blank", rel: "noopener", text: "SEC EDGAR, company annual reports (Form 10-K)" }));
+    p.appendChild(document.createTextNode(". Annual reports through " + LAST + ", read on " + MM.day(D.readET) + ". " + (extra || "Shares are our arithmetic.")));
+  }
+  var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  function ym(d) { return d ? MON[+d.slice(5, 7) - 1] + " " + d.slice(0, 4) : ""; }
+  function years(a) { return a.length < 2 ? String(a[0]) : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]; }
+  /* A tap keeps the tooltip until the next tap somewhere else; a mouse hides it on leaving the chart. */
+  var STUCK = null, stuckAt = 0;
+  function unstick() { if (STUCK) { STUCK(); STUCK = null; } }
+  function leave(e, clear) { if (e.pointerType === "touch") { STUCK = clear; stuckAt = window.scrollY; return; } clear(); MM.hideTip(); }
+  document.addEventListener("pointerdown", function (e) { if (STUCK && !(e.target.closest && e.target.closest(".tp-tap"))) { unstick(); MM.hideTip(); } }, true);
+  window.addEventListener("scroll", function () { if (STUCK && Math.abs(window.scrollY - stuckAt) > 120) { unstick(); MM.hideTip(); } }, { passive: true });
+  function keyItem(cls, color, label) { return h("li", null, h("i", { cls: cls, style: color ? "background:" + color : "" }), label); }
+
+  function prep(d) {
+    D = d; Y = D.years; N = Y.length; L = N - 1; LAST = D.last; WIN = D.win; W0 = LAST - WIN + 1; R = D.rows;
+    R.forEach(function (r) {                      /* a row kept from an older file can be a year short: pad it */
+      BY[r.s] = r; r.e = r.e || []; r.ok = r.ok || "";
+      while (r.y.length < N) { r.y.push([null, null, null]); r.e.push(null); }
+      while (r.ok.length < N) r.ok += "0";
+    });
+    PR = D.agg.paid.map(function (v, i) { return share(v, D.agg.pre[i]); });
+    ER = D.agg.exp.map(function (v, i) { return share(v, D.agg.pre[i]); });
+    ST = Y.map(statOf);
+  }
+
+  function glance() {
+    var A = D.agg, st = $("stamp"); st.textContent = "";
+    [["Annual reports through ", String(LAST)], ["Companies with figures: ", MM.num(D.withData, 0) + " of " + D.companies], ["Read from SEC filings on ", MM.day(D.readET)]].forEach(function (p) { st.appendChild(h("li", null, p[0], h("b", { text: p[1] }))); });
+    $("g-paid-lab").textContent = "Income tax paid in cash, " + LAST;
+    $("g-paid").textContent = pct(PR[L]);
+    $("g-paid-say").textContent = "of pre-tax profit. " + MM.num(A.set, 0) + " large U.S. companies together paid " + money(A.paid[L] * 1e3) + " of income tax in cash in " + LAST + ", on " + money(A.pre[L] * 1e3) + " of profit before income tax.";
+    $("g-paid-delta").textContent = "Paid to every government: U.S. federal, U.S. states and cities, and other countries. In " + Y[0] + " the same companies paid " + pct(PR[0]) + ".";
+    $("g-exp").textContent = pct(ER[L]);
+    $("g-exp-say").textContent = "is the income tax the same companies booked as an expense in their " + LAST + " accounts: " + money(A.exp[L] * 1e3) + ". Booked and paid differ because tax is often paid in a different year from the profit it relates to.";
+    $("g-stat").textContent = pct(ST[L], 0);
+    $("g-stat-say").textContent = "is the top U.S. federal rate on company profit" + (ST[0] !== ST[L] ? ". It was " + pct(ST[0], 0) + " through " + (D.stat[D.stat.length - 1][0] - 1) : "") + ". A reference line only: the two figures beside it also include state and foreign income tax.";
+  }
+
+  /* ---- Q1: all companies together, year by year ---- */
+  function rate() {
+    var box = $("rate"), A = D.agg, ic = -1, i;
+    for (i = 1; i < N; i++) if (ST[i] !== ST[i - 1]) ic = i;
+    $("rate-cap").textContent = MM.num(A.set, 0) + " companies of today’s S&P 500 that report all three figures in every year from " + Y[0] + " to " + LAST + ". Each point is that year’s tax for all of them, divided by that year’s pre-tax profit for all of them. Tap or move over the chart to read a year.";
+    var key = $("rate-key"); key.textContent = "";
+    key.appendChild(keyItem("ln", C.paid, "Income tax paid in cash: " + pct(PR[L]) + " in " + LAST));
+    key.appendChild(keyItem("ln", C.exp, "Income tax booked in the accounts: " + pct(ER[L])));
+    key.appendChild(keyItem("tp-dash", "", "Top U.S. federal rate in law: " + pct(ST[L], 0)));
+    function draw() {
+      var w = Math.max(280, box.clientWidth), small = w < 640, ht = small ? 300 : 390, mL = 38, mR = small ? 10 : 172, mT = 30, mB = 30, pw = w - mL - mR, ph = ht - mT - mB;
+      var all = PR.concat(ER, ST), hi = Math.max(40, Math.ceil(Math.max.apply(null, all) / 10) * 10), lo = Math.min(0, Math.floor(Math.min.apply(null, all) / 10) * 10);
+      var X = function (i) { return mL + pw * (i + 0.5) / N; }, XL = function (i) { return mL + pw * i / N; }, Yv = function (v) { return mT + ph * (hi - v) / (hi - lo); };
+      box.textContent = "";
+      var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": "Income tax paid in cash and income tax booked, each as a share of pre-tax profit, for " + A.set + " companies together, " + Y[0] + " to " + LAST + ", with the top federal rate as a stepped line. Cash paid was " + pct(PR[0]) + " in " + Y[0] + " and " + pct(PR[L]) + " in " + LAST + ". A table below has every year." });
+      box.appendChild(svg);
+      for (var v = lo; v <= hi; v += 10) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Yv(v), y2: Yv(v), "class": v === 0 ? "zero" : "grid" })); var t = s("text", { x: mL - 8, y: Yv(v) + 4, "text-anchor": "end" }); t.textContent = v + "%"; svg.appendChild(t); }
+      var k = Math.max(1, Math.ceil((small ? 26 : 40) / (pw / N)));
+      Y.forEach(function (y, i) { if ((L - i) % k) return; var tx = s("text", { x: X(i), y: ht - 8, "text-anchor": "middle" }); tx.textContent = small ? "’" + String(y).slice(2) : y; svg.appendChild(tx); svg.appendChild(s("line", { x1: X(i), x2: X(i), y1: mT + ph, y2: mT + ph + 4, "class": "zero" })); });
+      if (ic > 0) {
+        svg.appendChild(s("line", { x1: XL(ic), x2: XL(ic), y1: mT - 8, y2: mT + ph, "class": "tp-law" }));
+        var lt = s("text", { x: XL(ic), y: mT - 14, "text-anchor": "middle", "class": "tp-lab" }); lt.textContent = small ? Y[ic] + ": federal rate cut to " + pct(ST[ic], 0) : "Start of " + Y[ic] + ": federal rate cut from " + pct(ST[ic - 1], 0) + " to " + pct(ST[ic], 0);
+        svg.appendChild(lt);
+      }
+      var d = "M" + XL(0).toFixed(1) + " " + Yv(ST[0]).toFixed(1);
+      for (i = 1; i < N; i++) if (ST[i] !== ST[i - 1]) d += "H" + XL(i).toFixed(1) + "V" + Yv(ST[i]).toFixed(1);
+      svg.appendChild(s("path", { d: d + "H" + XL(N).toFixed(1), "class": "tp-stat" }));
+      [[ER, C.exp], [PR, C.paid]].forEach(function (q) {
+        svg.appendChild(s("path", { d: q[0].map(function (v, i) { return (i ? "L" : "M") + X(i).toFixed(1) + " " + Yv(v).toFixed(1); }).join(""), "class": "ln", style: "stroke:" + q[1] }));
+        q[0].forEach(function (v, i) { svg.appendChild(s("circle", { cx: X(i).toFixed(1), cy: Yv(v).toFixed(1), r: i === L ? 4.5 : 3, "class": "tp-pt", style: "fill:" + q[1] })); });
+      });
+      if (!small) {
+        var ends = [{ t: "Cash paid " + pct(PR[L]), y: Yv(PR[L]) }, { t: "Booked " + pct(ER[L]), y: Yv(ER[L]) }, { t: "Federal rate " + pct(ST[L], 0), y: Yv(ST[L]) }].sort(function (a, b) { return a.y - b.y; });
+        for (i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 17) ends[i].y = ends[i - 1].y + 17;
+        ends.forEach(function (e) { var t = s("text", { x: mL + pw + 10, y: e.y + 4, "class": "end" }); t.textContent = e.t; svg.appendChild(t); });
+      }
+      var cross = s("line", { y1: mT, y2: mT + ph, "class": "cross", visibility: "hidden" }); svg.appendChild(cross);
+      var hit = s("rect", { x: mL, y: mT, width: pw, height: ph, fill: "transparent", "class": "tp-tap" }); svg.appendChild(hit);
+      function at(e) {
+        unstick();
+        var r = svg.getBoundingClientRect(), i = Math.floor((e.clientX - r.left - mL * r.width / w) / (pw * r.width / w) * N); i = Math.max(0, Math.min(L, i));
+        cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+        var tip = MM.tipRows(String(Y[i]), [[C.paid, "Cash tax paid", pct(PR[i])], [C.exp, "Tax booked", pct(ER[i])], [C.stat, "Federal rate", pct(ST[i], 0)]]);
+        tip.appendChild(h("div", { text: "Paid " + money(A.paid[i] * 1e3, true) + ", booked " + money(A.exp[i] * 1e3, true) + ", on " + money(A.pre[i] * 1e3, true) + " of pre-tax profit." }));
+        MM.showTip(tip, e.clientX, r.top + mT * r.height / ht + 40);
+      }
+      hit.addEventListener("pointermove", at); hit.addEventListener("pointerdown", at);
+      hit.addEventListener("pointerleave", function (e) { leave(e, function () { cross.setAttribute("visibility", "hidden"); }); });
+    }
+    draw(); observe(box, draw);
+    var read = "";
+    if (ic > 0) {
+      var b = [share(sum(A.paid, 0, ic - 1), sum(A.pre, 0, ic - 1)), share(sum(A.exp, 0, ic - 1), sum(A.pre, 0, ic - 1))], a = [share(sum(A.paid, ic, L), sum(A.pre, ic, L)), share(sum(A.exp, ic, L), sum(A.pre, ic, L))];
+      read = "From " + Y[0] + " to " + Y[ic - 1] + ", with the federal rate at " + pct(ST[0], 0) + ", these companies paid " + pct(b[0]) + " of their combined pre-tax profit in cash income tax and booked " + pct(b[1]) + ". From " + Y[ic] + " to " + LAST + ", with the rate at " + pct(ST[L], 0) + ", they paid " + pct(a[0]) + " and booked " + pct(a[1]) + ". ";
+    }
+    var below = 0, lo = 0, hi = 0; PR.forEach(function (v, i) { if (v < ER[i]) below++; if (v < PR[lo]) lo = i; if (v > PR[hi]) hi = i; });
+    read += "Cash paid was lower than tax booked in " + below + " of the " + N + " years. The lowest year for cash paid was " + Y[lo] + " (" + pct(PR[lo]) + ") and the highest was " + Y[hi] + " (" + pct(PR[hi]) + "). A year when profit falls can show a high share, because much of the cash paid relates to earlier, better years.";
+    $("rate-read").textContent = read;
+    src("rate-src", "Shares are our arithmetic. Federal rate: Public Law 115-97.");
+    var tb = $("rate-tbl"); tb.textContent = "";
+    for (i = L; i >= 0; i--) tb.appendChild(h("tr", null, h("td", { text: String(Y[i]) }), h("td", { cls: "n", text: money(A.pre[i] * 1e3, true) }), h("td", { cls: "n", text: money(A.exp[i] * 1e3, true) }), h("td", { cls: "n", text: money(A.paid[i] * 1e3, true) }), h("td", { cls: "n", text: pct(ER[i]) }), h("td", { cls: "n", text: pct(PR[i]) }), h("td", { cls: "n", text: pct(ST[i], 0) })));
+  }
+
+  /* ---- Q2: the spread across companies ---- */
+  function oneYear(r) { var v = r.y[L]; return v && v[0] != null && v[2] != null ? v : null; }
+  function spread() {
+    var mode = "b5", pickd = null, qtr = pct(100 * D.quarter, 0), p1 = pct(100 * (D.part1 || D.quarter), 0);
+    $("sp-5").textContent = W0 + " to " + LAST + " together"; $("sp-1").textContent = LAST + " alone";
+    function rateOf(r) { if (mode === "b5") return share(r.w[2], r.w[0]); var v = oneYear(r); return share(v[2], v[0]); }
+    function preOf(r) { return mode === "b5" ? r.w[0] : oneYear(r)[0]; }
+    function draw() {
+      var cnt = {}, tot = 0, mx = 1, box = $("sp-bars"), period = mode === "b5" ? W0 + " to " + LAST + " added together" : LAST + " alone";
+      R.forEach(function (r) { var b = r[mode] || "m"; cnt[b] = (cnt[b] || 0) + 1; });
+      BANDS.forEach(function (b) { var c = cnt[b[0]] || 0; tot += c; if (c > mx) mx = c; });
+      $("sp-5").setAttribute("aria-pressed", mode === "b5" ? "true" : "false"); $("sp-1").setAttribute("aria-pressed", mode === "b1" ? "true" : "false");
+      $("sp-cap").textContent = mode === "b5"
+        ? "Each company’s cash income tax for " + W0 + " to " + LAST + " added together, divided by its pre-tax profit for the same five years. " + MM.num(tot, 0) + " companies. Pick a column to list the companies in it."
+        : "Each company’s cash income tax in " + LAST + " divided by its " + LAST + " pre-tax profit. " + MM.num(tot, 0) + " companies. A single year swings with refunds and timing, so a company can sit in a different column from one year to the next. Pick a column to list the companies in it.";
+      box.textContent = "";
+      BANDS.forEach(function (b, bi) {
+        var c = cnt[b[0]] || 0, col = h("button", { type: "button", cls: "tp-col" + (b[0] === "r" ? " tp-ref" : ""), "aria-pressed": pickd === b[0] ? "true" : "false", "aria-label": b[1] + ": " + plural(c, "company", "companies") + ", " + pct(100 * c / tot, 0) + " of those counted. Show them." },
+          h("div", { cls: "tp-colb" }, h("b", { text: String(c) }), h("i", { style: "--tp-h:" + (c / mx).toFixed(4) })), h("div", null, h("span", { text: b[1] }), h("em", { text: pct(100 * c / tot, 0) })));
+        col.addEventListener("click", function () { pickd = pickd === b[0] ? null : b[0]; draw(); var again = box.children[bi]; if (again) again.focus({ preventScroll: true }); });
+        box.appendChild(col);
+      });
+      var x = cnt.x || 0, m = cnt.m || 0;
+      $("sp-out").textContent = "Left out: " + plural(x, "company", "companies") + " with no meaningful rate (" + (mode === "b5" ? "a loss over the five years, pre-tax profit under " + money(D.small) + " a year on average, or five-year profit under " + qtr + " of what the best of the five years would give if repeated" : "a loss in " + LAST + ", pre-tax profit under " + money(D.small) + ", or profit under " + p1 + " of the company’s best of the last five years") + "), and " + plural(m, "company", "companies") + " without all the figures" + (mode === "b5" ? " in every one of the five years" : " for " + LAST) + ". Percentages under the columns are shares of the " + MM.num(tot, 0) + " counted.";
+      var low = (cnt.r || 0) + (cnt["0"] || 0), high = (cnt["3"] || 0) + (cnt["4"] || 0), mid = cnt["2"] || 0;
+      $("sp-read").textContent = "For " + period + ": " + plural(mid, "company", "companies") + " (" + pct(100 * mid / tot, 0) + ") are in the 20% to 30% band, the one that holds the " + pct(ST[L], 0) + " federal rate. " + plural(low, "company", "companies") + " (" + pct(100 * low / tot, 0) + ") paid under 10% of pre-tax profit, " + (cnt.r ? "including " + cnt.r + " that got more income tax back than they paid" : "none of them with a net refund") + ". " + plural(high, "company", "companies") + " (" + pct(100 * high / tot, 0) + ") paid 30% or more.";
+      var list = $("sp-list"); list.textContent = "";
+      if (pickd) {
+        var bd = BANDS.filter(function (b) { return b[0] === pickd; })[0], rows = R.filter(function (r) { return r[mode] === pickd; }).sort(function (a, b) { return preOf(b) - preOf(a); });
+        list.appendChild(h("h4", { text: bd[1] + ": " + plural(rows.length, "company", "companies") + ", " + period }));
+        list.appendChild(h("p", { text: rows.length ? "Largest pre-tax profit first. Each shows cash income tax as a share of pre-tax profit. Pick one to see its years below." + (pickd === "4" ? " A figure this high usually means cash paid relates to other years’ profit: a payment for an earlier, better year, a one-time tax paid in installments, or a large charge that cut this period’s profit in the accounts without cutting taxable profit." : "") : "No company is in this band." }));
+        var chips = h("div", { cls: "tp-chips" });
+        rows.forEach(function (r) { var bt = h("button", { type: "button", title: r.n, "aria-label": r.n + ", " + pct(rateOf(r)) }, r.s, h("em", { text: pct(rateOf(r)) })); bt.addEventListener("click", function () { showCo(r, true); }); chips.appendChild(bt); });
+        list.appendChild(chips);
+      }
+    }
+    $("sp-5").addEventListener("click", function () { mode = "b5"; draw(); }); $("sp-1").addEventListener("click", function () { mode = "b1"; draw(); });
+    draw(); src("sp-src", "Shares and bands are our arithmetic.");
+  }
+
+  /* ---- Q3: by sector ---- */
+  function sector() {
+    var S = D.sectors.map(function (x) { return { x: x, rp: share(x.paid, x.pre), re: share(x.exp, x.pre), r1: share(x.paid1, x.pre1) }; }).sort(function (a, b) { return b.rp - a.rp; });
+    var n = 0, mx = ST[L]; S.forEach(function (q) { n += q.x.n; mx = Math.max(mx, q.rp, q.re); }); mx = Math.ceil(mx / 5) * 5;
+    $("sec-cap").textContent = "Fiscal years " + W0 + " to " + LAST + " added together. " + MM.num(n, 0) + " companies with all three figures in every one of those years. Bars are drawn on one scale, 0% to " + mx + "%.";
+    var key = $("sec-key"); key.textContent = "";
+    key.appendChild(keyItem("", C.paid, "Income tax paid in cash")); key.appendChild(keyItem("", C.exp, "Income tax booked")); key.appendChild(keyItem("tp-tick", "", "Top U.S. federal rate, " + pct(ST[L], 0)));
+    var box = $("sec-rows"), tb = $("sec-tbl"); box.textContent = ""; tb.textContent = ""; $("sec-th1").textContent = "Paid, " + LAST + " alone";
+    function w(v) { return "--tp-w:" + Math.max(0, Math.min(1, v / mx)).toFixed(4); }
+    S.forEach(function (q) {
+      var x = q.x, row = h("div", { cls: "tp-sec", tabindex: 0 },
+        h("div", { cls: "tp-snm" }, x.sec, h("em", { text: plural(x.n, "company", "companies") })),
+        h("div", { cls: "tp-sbars" }, h("span", { cls: "tp-at", style: "--tp-at:" + (ST[L] / mx).toFixed(4) }),
+          h("div", { cls: "tp-sbar" }, h("span", { cls: "tp-trk" }, h("i", { style: w(q.rp) + ";background:" + C.paid })), h("span", { cls: "tp-val" }, h("b", { text: pct(q.rp) }), h("em", { text: "paid" }))),
+          h("div", { cls: "tp-sbar" }, h("span", { cls: "tp-trk" }, h("i", { style: w(q.re) + ";background:" + C.exp })), h("span", { cls: "tp-val" }, h("b", { text: pct(q.re) }), h("em", { text: "booked" })))));
+      MM.tipOn(row, function () { return MM.tipBox(x.sec + ", " + W0 + " to " + LAST, "Pre-tax profit " + money(x.pre * 1e3) + ".", "Cash income tax paid " + money(x.paid * 1e3) + " (" + pct(q.rp) + ").", "Income tax booked " + money(x.exp * 1e3) + " (" + pct(q.re) + ").", "In " + LAST + " alone: paid " + pct(q.r1) + "."); });
+      box.appendChild(row);
+      tb.appendChild(h("tr", null, h("td", { text: x.sec }), h("td", { cls: "n", text: String(x.n) }), h("td", { cls: "n", text: money(x.pre * 1e3, true) }), h("td", { cls: "n", text: money(x.exp * 1e3, true) }), h("td", { cls: "n", text: money(x.paid * 1e3, true) }), h("td", { cls: "n", text: pct(q.re) }), h("td", { cls: "n", text: pct(q.rp) }), h("td", { cls: "n", text: pct(q.r1) })));
+    });
+    var hi = S[0], lo = S[S.length - 1], under = S.filter(function (q) { return q.rp < q.re; }).length;
+    $("sec-read").textContent = "Over these five years " + hi.x.sec + " paid the largest share of pre-tax profit in cash income tax (" + pct(hi.rp) + ") and " + lo.x.sec + " the smallest (" + pct(lo.rp) + "). In " + under + " of the " + S.length + " sectors, cash paid over the five years was lower than tax booked; in the other " + (S.length - under) + " it was higher. The dashed line marks the " + pct(ST[L], 0) + " federal rate for reference.";
+    src("sec-src", "Sector sums and shares are our arithmetic.");
+  }
+
+  /* ---- Q4: one company ---- */
+  var ALIAS = { GOOGLE: "GOOGL", ALPHABET: "GOOGL", FACEBOOK: "META", BERKSHIRE: "BRK-B", "BERKSHIRE HATHAWAY": "BRK-B", COKE: "KO", "COCA COLA": "KO", WALMART: "WMT", JPMORGAN: "JPM", "JP MORGAN": "JPM", EXXON: "XOM", GOLDMAN: "GS", PEPSI: "PEP", DISNEY: "DIS", CITI: "C", CITIGROUP: "C" };
+  var showCo;
+  function company() {
+    var input = $("find"), dl = $("find-list"), out = $("co");
+    R.forEach(function (r) { dl.appendChild(h("option", { value: r.s + " — " + r.n })); });
+    function find(q) {
+      q = q.trim().toUpperCase(); if (!q) return null;
+      var t = q.split(" — ")[0].trim().replace(".", "-");
+      if (ALIAS[t]) t = ALIAS[t];
+      if (BY[t]) return BY[t];
+      var by = function (f) { var m = R.filter(f)[0]; return m || null; };
+      return by(function (r) { return r.s.indexOf(t) === 0; }) || by(function (r) { return r.n.toUpperCase().indexOf(t) === 0; }) || by(function (r) { return r.n.toUpperCase().indexOf(t) >= 0; });
+    }
+    function rateCell(tax, pre, ok) { return pre == null || tax == null ? "" : !ok ? "—" : pct(share(tax, pre)); }
+    function show(r, jump) {
+      out.textContent = "";
+      if (!r) { out.appendChild(h("p", { cls: "tp-cosay", text: "No company in the S&P 500 list matches that. Try a symbol such as MSFT, or part of a name." })); return; }
+      input.value = r.s + " — " + r.n;
+      var early = r.fy && r.fy <= 6, lastEnd = r.e[L] || r.end;
+      var have = Y.filter(function (y, i) { return r.y[i][0] != null || r.y[i][1] != null || r.y[i][2] != null; });
+      out.appendChild(h("div", { cls: "tp-coh" }, h("strong", { text: r.n + " (" + r.s + ")" }), h("span", { text: r.sec + (r.fy ? ". Fiscal year ends in " + MONTH[r.fy - 1] : "") + "." + (early && lastEnd ? " Its year that ended in " + ym(lastEnd) + " is counted in " + LAST + ", the calendar year in which it began." : "") })));
+      if (!have.length) { out.appendChild(h("p", { cls: "tp-cosay", text: "None of the three figures could be read from this company’s annual reports for " + Y[0] + " to " + LAST + ". It may be newly listed, or it may report these lines under its own labels, which this page does not read." })); if (jump) $("company").scrollIntoView(); return; }
+      var cells = h("div", { cls: "tp-cells" }), wn = W0 + " to " + LAST;
+      if (r.stale) out.appendChild(h("p", { cls: "tp-cosay", text: "This company’s filings could not be read in the latest refresh. The figures below are the ones from the refresh before." }));
+      if (r.w) {
+        var ok = !!r.ok5, best = 0, why5 = ""; for (var wi = L - WIN + 1; wi <= L; wi++) if (r.y[wi][0] != null && r.y[wi][0] > best) best = r.y[wi][0];
+        if (!ok) why5 = r.w[0] < 0 ? "the five years together were a loss" : r.w[0] < D.small * WIN ? "pre-tax profit averaged under " + money(D.small) + " a year" : "the five years together (" + money(r.w[0]) + ") come to less than " + pct(100 * D.quarter, 0) + " of five times the best year (" + money(best) + "), which happens when large loss years sit next to good ones. Tax paid for the good years would then be divided by very little profit";
+        cells.appendChild(h("div", { cls: "tp-cell" }, h("span", null, h("i", { style: "background:" + C.paid }), "Cash tax paid, " + wn), h("b", { cls: ok ? "" : "tp-none", text: ok ? pct(share(r.w[2], r.w[0])) : "No meaningful rate" }), h("em", { text: money(r.w[2]) + (r.w[2] < 0 ? " (a net refund)" : " paid") + (ok ? ", as a share of pre-tax profit" : "") })));
+        cells.appendChild(h("div", { cls: "tp-cell" }, h("span", null, h("i", { style: "background:" + C.exp }), "Tax booked, " + wn), h("b", { cls: ok ? "" : "tp-none", text: ok ? pct(share(r.w[1], r.w[0])) : "No meaningful rate" }), h("em", { text: money(r.w[1]) + (r.w[1] < 0 ? " (a tax benefit)" : " booked") + (ok ? ", as a share of pre-tax profit" : "") })));
+        cells.appendChild(h("div", { cls: "tp-cell" }, h("span", null, h("i", { style: "background:" + C.pre }), "Pre-tax profit, " + wn), h("b", { text: money(r.w[0], true) }), h("em", { text: ok ? "Five fiscal years added together." : r.w[0] < 0 ? "A loss over the five years, so no rate is worked out." : "Far below five times the company’s best year, so no rate is worked out." })));
+        out.appendChild(cells);
+        out.appendChild(h("p", { cls: "tp-cosay", text: (ok ? "" : "No five-year rate is shown for " + r.n + " because " + why5 + ". The dollars are below. ") + "Over " + wn + " " + r.n + " reported " + money(r.w[0]) + " of profit before income tax, " + (r.w[1] < 0 ? "booked a net income tax benefit of " + money(-r.w[1]) : "booked " + money(r.w[1]) + " of income tax") + " and " + (r.w[2] < 0 ? "received " + money(-r.w[2]) + " more income tax in cash than it paid. That counts every government it deals with, in the U.S. and abroad, and part of it relates to profit from other years." : "paid " + money(r.w[2]) + " in cash. The cash paid went to every government the company owes income tax to, in the U.S. and abroad, and part of it relates to profit from other years.") }));
+        if (r.later) out.appendChild(h("p", { cls: "tp-cosay", text: r.n + " has already filed a later annual report, for its year ended " + ym(r.later) + ". It is not shown yet: the page stops at " + LAST + ", the latest year most companies have filed, so that every company is compared over the same years." }));
+      } else {
+        var missing = []; for (var y = W0; y <= LAST; y++) { var v = r.y[y - Y[0]]; if (!v || v[0] == null || v[1] == null || v[2] == null) missing.push(y); }
+        out.appendChild(h("p", { cls: "tp-cosay", text: "No five-year figure: not all three figures could be read for " + missing.join(", ") + ". The years that could be read are below." }));
+      }
+      var box = h("div", { cls: "sm-chart" }), key = h("ul", { cls: "sm-key" });
+      key.appendChild(keyItem("", C.pre, "Profit before income tax")); key.appendChild(keyItem("", C.exp, "Income tax booked")); key.appendChild(keyItem("", C.paid, "Income tax paid in cash"));
+      out.appendChild(key); out.appendChild(box);
+      function draw() {
+        var w = Math.max(280, box.clientWidth || out.clientWidth), small = w < 640, ht = small ? 250 : 320, mL = 58, mR = 6, mT = 12, mB = 28, pw = w - mL - mR, ph = ht - mT - mB, lo = 0, hi = 0;
+        r.y.forEach(function (v) { v.forEach(function (x) { if (x != null) { if (x < lo) lo = x; if (x > hi) hi = x; } }); });
+        var T = MM.ticks(lo, hi, 4), st = T.length > 1 ? T[1] - T[0] : 1; if (T[0] > lo) T.unshift(+(T[0] - st).toFixed(6)); if (T[T.length - 1] < hi) T.push(+(T[T.length - 1] + st).toFixed(6)); lo = T[0]; hi = T[T.length - 1]; if (hi === lo) hi = lo + 1;
+        var Yv = function (v) { return mT + ph * (hi - v) / (hi - lo); }, bw = pw / N;
+        box.textContent = "";
+        var svg = s("svg", { viewBox: "0 0 " + w + " " + ht, width: w, height: ht, role: "img", "aria-label": r.n + ": profit before income tax, income tax booked and income tax paid in cash for each fiscal year counted in " + Y[0] + " to " + LAST + ", in dollars. The table below has the numbers." });
+        box.appendChild(svg);
+        T.forEach(function (v) { svg.appendChild(s("line", { x1: mL, x2: mL + pw, y1: Yv(v), y2: Yv(v), "class": Math.abs(v) < 1e-9 ? "zero" : "grid" })); var tx = s("text", { x: mL - 8, y: Yv(v) + 4, "text-anchor": "end" }); tx.textContent = v === 0 ? "$0" : money(v, true).replace(".0", ""); svg.appendChild(tx); });
+        var k = Math.max(1, Math.ceil((small ? 26 : 40) / bw));
+        function bar(v, x, wd, cls) { if (v == null) return; svg.appendChild(s("rect", { x: x.toFixed(1), width: Math.max(1, wd).toFixed(1), y: Yv(Math.max(0, v)).toFixed(1), height: Math.max(1, Math.abs(Yv(v) - Yv(0))).toFixed(1), rx: Math.min(2, wd / 3), "class": cls })); }
+        Y.forEach(function (y, i) {
+          var v = r.y[i], x0 = mL + bw * i, hot = s("rect", { x: x0.toFixed(1), y: mT, width: bw.toFixed(1), height: ph, "class": "tp-hot" });
+          svg.appendChild(hot);
+          bar(v[0], x0 + bw * 0.1, bw * 0.8, "tp-b-pre"); bar(v[1], x0 + bw * 0.2, bw * 0.27, "tp-b-exp"); bar(v[2], x0 + bw * 0.53, bw * 0.27, "tp-b-paid");
+          if (!((L - i) % k)) { var tx = s("text", { x: x0 + bw / 2, y: ht - 8, "text-anchor": "middle" }); tx.textContent = small ? "’" + String(y).slice(2) : y; svg.appendChild(tx); }
+          var hit = s("rect", { x: x0.toFixed(1), y: mT, width: bw.toFixed(1), height: ph + mB, fill: "transparent", "class": "tp-tap" });
+          function tip(e) {
+            unstick(); hot.setAttribute("class", "tp-hot on"); var rc = svg.getBoundingClientRect();
+            var rows = [[C.pre, "Pre-tax profit", v[0] == null ? "not read" : money(v[0], true)], [C.exp, "Tax booked", v[1] == null ? "not read" : money(v[1], true)], [C.paid, "Cash tax paid", v[2] == null ? "not read" : money(v[2], true)]], t = MM.tipRows(r.e[i] ? "Year ended " + ym(r.e[i]) + " (counted in " + y + ")" : String(y), rows);
+            if (v[0] != null && v[2] != null) t.appendChild(h("div", { text: r.ok.charAt(i) !== "1" ? "No meaningful rate: a loss, or profit too small." : "Paid " + pct(share(v[2], v[0])) + " of pre-tax profit" + (v[1] != null ? ", booked " + pct(share(v[1], v[0])) : "") + "." }));
+            MM.showTip(t, e.clientX, rc.top + mT * rc.height / ht + 30);
+          }
+          hit.addEventListener("pointermove", tip); hit.addEventListener("pointerdown", tip);
+          hit.addEventListener("pointerleave", function (e) { leave(e, function () { hot.setAttribute("class", "tp-hot"); }); });
+          svg.appendChild(hit);
+        });
+      }
+      draw(); observe(box, draw);
+      var p = h("p", { cls: "tp-src" }); p.appendChild(document.createTextNode("Source: "));
+      p.appendChild(h("a", { href: "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=" + r.cik + "&type=10-K", target: "_blank", rel: "noopener", text: r.n + "’s annual reports on SEC EDGAR" }));
+      p.appendChild(document.createTextNode(". Dollars as reported" + (lastEnd ? "; latest fiscal year shown ended " + MM.day(lastEnd) : "") + ". Shares are our arithmetic."));
+      out.appendChild(p);
+      var tbl = h("table", { cls: "sm-tbl" }), hr = h("tr");
+      ["Counted in", "Fiscal year ended", "Pre-tax profit", "Tax booked", "Cash tax paid", "Booked, share of profit", "Paid, share of profit"].forEach(function (x, i) { hr.appendChild(h("th", { cls: i > 1 ? "n" : "", text: x })); });
+      tbl.appendChild(h("thead", null, hr)); var tb = h("tbody"); tbl.appendChild(tb);
+      function cell(v) { return h("td", { cls: "n" + (v == null ? " tp-dash" : ""), text: v == null ? "not read" : money(v, true) }); }
+      for (var i = L; i >= 0; i--) { var v = r.y[i]; tb.appendChild(h("tr", null, h("td", { text: String(Y[i]) }), h("td", { cls: "tp-nw", text: ym(r.e[i]) }), cell(v[0]), cell(v[1]), cell(v[2]), h("td", { cls: "n", text: rateCell(v[1], v[0], r.ok.charAt(i) === "1") }), h("td", { cls: "n", text: rateCell(v[2], v[0], r.ok.charAt(i) === "1") }))); }
+      if (r.w) tb.appendChild(h("tr", null, h("td", { text: wn + " together" }), h("td"), cell(r.w[0]), cell(r.w[1]), cell(r.w[2]), h("td", { cls: "n", text: rateCell(r.w[1], r.w[0], r.ok5) }), h("td", { cls: "n", text: rateCell(r.w[2], r.w[0], r.ok5) })));
+      out.appendChild(h("details", { cls: "sm-d", open: "" }, h("summary", { text: "The years as a table" }), h("div", { cls: "sm-scroll" }, tbl)));
+      var notes = h("ul", { cls: "tp-conotes" });
+      notes.appendChild(h("li", { text: "“Counted in” is the calendar year this page files the fiscal year under: the year it ended for year-ends from July to December, the year before for year-ends from January to June." }));
+      notes.appendChild(h("li", { text: "A dash in a share column means no meaningful rate: pre-tax profit was a loss, under " + money(D.small) + ", or under " + pct(100 * (D.part1 || D.quarter), 0) + " of the company’s best of the five years ending then. For the five years together: a loss, under " + money(D.small) + " a year on average, or under " + pct(100 * D.quarter, 0) + " of five times the best year. “Not read” means the figure is not in the machine-readable part of the company’s annual reports under the standard labels this page reads." }));
+      if (r.sg) {
+        var turned = r.sg.filter(function (q) { return q[1]; }).map(function (q) { return q[0]; }), out0 = r.sg.filter(function (q) { return !q[1]; }).map(function (q) { return q[0]; });
+        if (turned.length) notes.appendChild(h("li", { text: "For " + years(turned) + " the company’s annual reports give cash income tax with a plus sign in one filing and a minus sign in another. The page shows the reading that fits the company’s other filings and its current tax expense: a positive figure is cash paid, a negative one is cash received." }));
+        if (out0.length) notes.appendChild(h("li", { text: "For " + years(out0) + " cash income tax is shown as “not read”: the company’s filings disagree on whether it was a payment or a refund, and nothing in them settles it." }));
+      }
+      if (r.rs) notes.appendChild(h("li", { text: "For " + years(r.rs) + " a later annual report gives a different cash-tax figure from the first one (more than 1% apart). The later figure is used." }));
+      if (r.po) notes.appendChild(h("li", { text: "For " + LAST + " the company reports cash income tax by government but gives no single total in machine-readable form, so no total is shown here and the company is not in the " + LAST + " sums." }));
+      if (r.g) notes.appendChild(h("li", { text: "For " + r.g.join(", ") + " the company tags income taxes paid before refunds, not net of refunds. That figure is used for those years, so cash paid may be overstated by any refunds received." }));
+      if (r.alt) { var d = r.alt.filter(function (a) { return a[1] === "b"; }).length; if (d) notes.appendChild(h("li", { text: "In " + plural(d, "year", "years") + " the pre-tax profit used is the figure before the company’s share of profit from businesses it partly owns, because that is the one the company tags or the one that matches its own stated tax rate." })); }
+      if (r.j) notes.appendChild(h("li", { text: "Who received the " + LAST + " cash: U.S. federal " + money(r.j[0]) + ", U.S. state and local " + money(r.j[1]) + ", the rest (mostly other countries) " + money(r.j[2]) + ". A negative amount is a net refund." }));
+      out.appendChild(notes);
+      if (jump) { $("company").scrollIntoView(); input.focus({ preventScroll: true }); }
+    }
+    showCo = show;
+    function go() { if (input.value.trim()) show(find(input.value)); }
+    input.addEventListener("focus", function () { input.select(); });
+    input.addEventListener("change", go);
+    input.addEventListener("keydown", function (e) { if (e.key === "Enter") go(); });
+    input.addEventListener("input", function () { var t = input.value.split(" — ")[0].trim().toUpperCase(); if (BY[t] && input.value.indexOf(" — ") > 0) show(BY[t]); });
+    var first = R.filter(function (r) { return r.w; }).sort(function (a, b) { return b.w[0] - a.w[0]; })[0] || R[0];
+    show(first);
+  }
+
+  /* every company, five years together */
+  function all() {
+    var det = $("all-d"), tb = $("all-tbl"), sel = $("all-sec"), sort = "pre", dir = -1, built = false;
+    var rows = R.filter(function (r) { return r.w; }), secs = {};
+    rows.forEach(function (r) { secs[r.sec] = 1; r._ok = !!r.ok5; r._re = r._ok ? share(r.w[1], r.w[0]) : null; r._rp = r._ok ? share(r.w[2], r.w[0]) : null; });
+    Object.keys(secs).sort().forEach(function (x) { sel.appendChild(h("option", { value: x, text: x })); });
+    $("all-cap").textContent = MM.num(rows.length, 0) + " companies with all three figures in each year from " + W0 + " to " + LAST + ". Five years of tax divided by five years of pre-tax profit. The list opens sorted by pre-tax profit, largest first; pick a column heading to sort by it.";
+    $("all-note").textContent = "A dash means no meaningful rate: the five years together were a loss, pre-tax profit averaged under " + money(D.small) + " a year, or the five years together came to less than " + pct(100 * D.quarter, 0) + " of five times the best year. The dollars are still shown, and the company sorts last. A very high share, such as 60% or more, does not mean the company was taxed at that rate. It usually means cash paid in these years relates to profit from other years, or that large charges cut profit in the accounts without cutting taxable profit. Pick a company’s name to see its years above.";
+    function draw() {
+      var val = function (r) { return sort === "n" ? r.n.toUpperCase() : sort === "pre" ? r.w[0] : sort === "re" ? r._re : r._rp; };
+      var list = rows.filter(function (r) { return !sel.value || r.sec === sel.value; }).sort(function (a, b) {
+        var x = val(a), y = val(b); if (x == null && y == null) return b.w[0] - a.w[0]; if (x == null) return 1; if (y == null) return -1;
+        return x < y ? -dir : x > y ? dir : 0;
+      });
+      tb.textContent = "";
+      list.forEach(function (r) {
+        var bt = h("button", { type: "button", text: r.n }); bt.addEventListener("click", function () { showCo(r, true); });
+        tb.appendChild(h("tr", null, h("td", null, bt, h("small", { text: r.s })), h("td", { text: r.sec }), h("td", { cls: "n", text: money(r.w[0], true) }), h("td", { cls: "n", text: money(r.w[1], true) }), h("td", { cls: "n", text: money(r.w[2], true) }), h("td", { cls: "n", text: r._ok ? pct(r._re) : "—" }), h("td", { cls: "n", text: r._ok ? pct(r._rp) : "—" })));
+      });
+      Array.prototype.forEach.call(det.querySelectorAll("th button"), function (b) { var on = b.getAttribute("data-k") === sort; b.setAttribute("aria-pressed", on ? "true" : "false"); if (on) b.setAttribute("data-dir", (sort === "n" ? -dir : dir) > 0 ? "up" : "down"); else b.removeAttribute("data-dir"); });
+    }
+    det.addEventListener("toggle", function () { if (det.open && !built) { built = true; draw(); } });
+    sel.addEventListener("change", function () { if (built) draw(); });
+    Array.prototype.forEach.call(det.querySelectorAll("th button"), function (b) {
+      b.addEventListener("click", function () { var k = b.getAttribute("data-k"); if (k === sort) dir = -dir; else { sort = k; dir = k === "n" ? 1 : -1; } draw(); });
+    });
+  }
+
+  /* ---- Q5: which governments ---- */
+  function where() {
+    var J = D.jur, box = $("jur-rows"), allPaid = 0, nPaid = 0;
+    R.forEach(function (r) { var v = r.y[L]; if (v && v[2] != null) { allPaid += v[2]; nPaid++; } });
+    $("jur-h").textContent = "Cash income tax paid in " + LAST + ", by who received it";
+    if (!J || J.n < 100 || !(J.total > 0)) {
+      $("jur-cap").textContent = "Too few of the " + LAST + " annual reports tag this split in a form this page can read, so no split is shown yet.";
+      box.textContent = ""; $("jur-read").textContent = ""; $("jur-note").hidden = true; $("jur-src").textContent = ""; return;
+    }
+    $("jur-cap").textContent = MM.num(J.n, 0) + " companies whose " + LAST + " annual report gives the U.S. federal figure, the U.S. state and local figure and the total in machine-readable form. Together they paid " + money(J.total * 1e3) + ", which is " + pct(100 * J.total * 1e3 / allPaid, 0) + " of the " + money(allPaid) + " paid by all " + nPaid + " companies with a total for " + LAST + ".";
+    var parts = [["U.S. federal government", J.fed, "var(--tp-j1)", ""], ["U.S. states and cities", J.state, "var(--tp-j2)", ""], ["The rest: mostly other countries", J.rest, "var(--tp-j3)", "Total paid minus the two lines above."]], mx = Math.max(J.fed, J.state, J.rest);
+    box.textContent = "";
+    parts.forEach(function (p) {
+      box.appendChild(h("div", { cls: "tp-sec tp-jur" }, h("div", { cls: "tp-snm" }, p[0], p[3] ? h("em", { text: p[3] }) : null),
+        h("div", { cls: "tp-sbars" }, h("div", { cls: "tp-sbar" }, h("span", { cls: "tp-trk" }, h("i", { style: "--tp-w:" + Math.max(0, p[1] / mx).toFixed(4) + ";background:" + p[2] })), h("span", { cls: "tp-val" }, h("b", { text: money(p[1] * 1e3, true) }), h("em", { text: pct(100 * p[1] / J.total) + " of the total" }))))));
+    });
+    $("jur-read").textContent = "Of the " + money(J.total * 1e3) + " these companies paid in " + LAST + ", " + pct(100 * J.fed / J.total, 0) + " went to the U.S. federal government and " + pct(100 * J.state / J.total, 0) + " to U.S. states and cities. The remaining " + pct(100 * J.rest / J.total, 0) + " is mostly income tax paid to other countries.";
+    $("jur-note").textContent = "The last line is our subtraction, not a reported figure. Many companies list foreign tax country by country and give no foreign total: " + MM.num(J.n - J.withForeign, 0) + " of the " + MM.num(J.n, 0) + " here. The other " + MM.num(J.withForeign, 0) + " do give one, and for " + (J.off ? "all but " + J.off + " (left out)" : "every one of them") + " it matches the subtraction to within 2% of the total. " + MM.num(nPaid - J.n, 0) + " companies with a total are not in the split because the parts are not labeled in a form this page can read, so it is a large sample, not the whole list. This is the first year of the rule: there is no earlier year to compare with.";
+    src("jur-src", "Split tagged under FASB Accounting Standards Update 2023-09. Percentages are our arithmetic.");
+  }
+
+  function notes() {
+    var A = D.agg, K = D.checks, miss = 0, gross = 0, alt = 0, SG = D.signs || [], sgc = {}, sgo = 0, sgh = 0, sgr = 0;
+    SG.forEach(function (q) { sgc[q[0]] = 1; var hand = String(q[4]).indexOf("hand-kept") === 0; if (q[3] == null) { if (hand) sgh++; else sgo++; } else if (hand) sgr++; });
+    var outFix = R.filter(function (r) { return !r.fix && r.y[L][0] != null; }).sort(function (a, b) { return b.y[L][0] - a.y[L][0]; }).slice(0, 5).map(function (r) { return r.n.replace(/ \(The\)$/, "").replace(/ Inc\.?( \(Class [A-Z]\))?$/, ""); });
+    R.forEach(function (r) { if (!oneYear(r)) miss++; if (r.g && r.g.indexOf(LAST) >= 0) gross++; if (r.alt) alt++; });
+    $("n-small").textContent = "Here a rate for one year is worked out only when pre-tax profit is at least " + money(D.small) + " and at least " + pct(100 * (D.part1 || D.quarter), 0) + " of the company’s best year of the five ending then. A five-year rate needs at least " + money(D.small) + " a year on average and a five-year profit of at least " + pct(100 * D.quarter, 0) + " of five times the best year. A single loss year does not by itself remove the five-year rate. Otherwise the page shows the dollars and “no meaningful rate.”";
+    $("n-fixed").textContent = "The year-by-year chart uses a fixed set: the " + MM.num(A.set, 0) + " companies with all three figures in every year from " + Y[0] + " to " + LAST + ", so the line does not move just because companies enter or leave the data. Companies with a loss stay in the sums. The set is not every company: " + MM.num(D.withData - A.set, 0) + " others have figures but lack one of the three in at least one of those years, because they listed later, changed how they report, or had a year that could not be read." + (outFix.length ? " The largest of them by " + LAST + " pre-tax profit are " + years(outFix) + "." : "") + " They are still in the spread, the sector sums and the company panels.";
+    $("n-tags").textContent = "Checks: where a company reports more than one pre-tax profit figure, the one that agrees with its own stated tax rate is used (" + MM.num(K.agree, 0) + " company-years agreed within one percentage point; " + MM.num(K.disagree, 0) + " did not and use the standard figure). " + MM.num(gross, 0) + " companies report " + LAST + " taxes paid before refunds only; that figure is used and noted on the company’s panel.";
+    $("n-signs").textContent = "Plus or minus: some companies label this line “cash paid” in one annual report and “cash received (paid)” in another, so the same year appears with opposite signs. That happened for " + plural(SG.length, "company-year", "company-years") + " at " + plural(Object.keys(sgc).length, "company", "companies") + ". Most were settled automatically, by checking which reading fits the company’s other filings and its current tax expense. " + (sgr ? plural(sgr, "was", "were") + " settled by a hand ruling after reading the reports. " : "") + (sgh ? plural(sgh, "year was", "years were") + " left out by a hand ruling because the reports contradict each other. " : "") + (sgo ? plural(sgo, "year", "years") + " could not be settled automatically and " + (sgo === 1 ? "is" : "are") + " left out. " : "") + "The company’s panel says where this applies.";
+    $("n-later").textContent = "The page stops at " + LAST + ", the latest year that at least 85% of the companies have filed. " + plural(D.later || 0, "company", "companies") + " whose fiscal year ends earlier in the calendar, in September for example, have already filed a later annual report. It is held back until most others have filed, so every company is compared over the same years. The company’s panel says so where it applies.";
+    $("n-miss").textContent = MM.num(miss, 0) + " of the " + D.companies + " companies have no " + LAST + " figure here. Most of them report cash taxes paid, or pre-tax profit, under their own labels or only in a note, which this page does not read. " + (D.partsOnly ? plural(D.partsOnly, "of them reports", "of them report") + " " + LAST + " cash tax by government (federal, state, foreign) but no single machine-readable total. Their parts are not added up here, because companies do not all list every part and a sum of some parts would understate the total. " : "") + "Nothing is estimated for them.";
+    $("n-read").textContent = "Figures read on " + MM.day(D.readET) + "." + (D.stale ? " " + plural(D.stale, "company", "companies") + " could not be read this time and " + (D.stale === 1 ? "keeps" : "keep") + " the figures from the refresh before." : "") + " The page refreshes itself each week as new annual reports arrive.";
+  }
+
+  MM.load("../data/tax-paid.json", [prep, glance, rate, spread, sector, company, all, where, notes]);
+})();
+
+</script>
+</body>
+</html>

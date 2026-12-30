@@ -1,0 +1,68 @@
+{
+  "about": "Hand-kept sign rulings for income taxes paid, used where fetch.py's own evidence (see resolve_signs) cannot be trusted. A ruling here wins over the automatic reading. year = the calendar-year slot; sign 1 = cash paid, -1 = net cash received, 0 = leave the year out. Every entry needs a one-line reason and a source.",
+  "signs": [
+    {
+      "s": "FANG",
+      "year": 2022,
+      "sign": 1,
+      "reason": "the cash flow line is headed cash received (paid), so the tagged -718 is cash paid; current tax expense that year was +454",
+      "source": "SEC company facts for Diamondback Energy (CIK 1539838): 10-Ks filed 2024-02-22, 2025-02-26 and 2026-02-25"
+    },
+    {
+      "s": "FANG",
+      "year": 2023,
+      "sign": 1,
+      "reason": "tagged -352 on the same received (paid) line; the 2025 annual report tags federal income tax paid for 2023 as +316 and current tax expense was +534",
+      "source": "SEC company facts for Diamondback Energy (CIK 1539838): 10-Ks filed 2024-02-22, 2025-02-26 and 2026-02-25"
+    },
+    {
+      "s": "FANG",
+      "year": 2024,
+      "sign": 1,
+      "reason": "tagged -605 on the same received (paid) line; the 2025 annual report tags federal income tax paid for 2024 as +575 and current tax expense was +785",
+      "source": "SEC company facts for Diamondback Energy (CIK 1539838): 10-Ks filed 2024-02-22, 2025-02-26 and 2026-02-25"
+    },
+    {
+      "s": "HIG",
+      "year": 2014,
+      "sign": 0,
+      "reason": "tagged -313 in one annual report and +313 in the next two; the only reading that fits every filing goes against two of the three, so the year is left out",
+      "source": "SEC company facts for Hartford (CIK 874766): 10-Ks filed 2015-02-27 through 2019-02-22"
+    },
+    {
+      "s": "HIG",
+      "year": 2015,
+      "sign": 0,
+      "reason": "tagged +80 in all three annual reports, but those reports reverse the sign of neighbouring years; no reading fits all of them, so the year is left out",
+      "source": "SEC company facts for Hartford (CIK 874766): 10-Ks filed 2015-02-27 through 2019-02-22"
+    },
+    {
+      "s": "HIG",
+      "year": 2016,
+      "sign": 0,
+      "reason": "tagged -130 in two annual reports and +130 in the third, with current tax expense near zero; left out",
+      "source": "SEC company facts for Hartford (CIK 874766): 10-Ks filed 2015-02-27 through 2019-02-22"
+    },
+    {
+      "s": "PCG",
+      "year": 2017,
+      "sign": 0,
+      "reason": "tagged -162 in one annual report and +162 in the next two, with current tax expense near zero (-10); left out",
+      "source": "SEC company facts for PG&E Corp (CIK 1004980): 10-Ks filed 2018-02-09 through 2021-02-25"
+    },
+    {
+      "s": "PCG",
+      "year": 2018,
+      "sign": 0,
+      "reason": "tagged -49 in all three annual reports, two of which reverse the sign of neighbouring years; current tax expense near zero (-5); left out",
+      "source": "SEC company facts for PG&E Corp (CIK 1004980): 10-Ks filed 2018-02-09 through 2021-02-25"
+    },
+    {
+      "s": "NVDA",
+      "year": 2012,
+      "sign": -1,
+      "reason": "year ended January 27, 2013: net cash received of 38.6. Two later annual reports agree, and the fiscal 2014 report shows 14,615 / (38,608) / 58,328 under the heading Cash (received) paid, so brackets within that one filing mean cash received",
+      "source": "SEC, Nvidia (CIK 1045810) 10-Ks 0001045810-13-000008 and 0001045810-14-000030, statements of cash flows"
+    }
+  ]
+}

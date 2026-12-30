@@ -424,6 +424,22 @@
       "updated": "2026-12-29"
     },
     {
+      "id": "tax-paid",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "tax-paid.html",
+      "title": "The Tax Rate Companies Pay",
+      "subtitle": "Income tax large U.S. companies paid in cash, beside the tax they booked and the federal rate",
+      "summary": "The income tax S&P 500 companies paid in cash as a share of their profit before tax, from annual reports filed with the SEC, set beside the tax they booked in their accounts and the U.S. federal rate, by year since 2012, by sector and for each company.",
+      "facts": [
+        "2025: 19.1% of pre-tax profit paid in cash, 20.0% booked",
+        "364 companies with figures for every year since 2012",
+        "Refreshes weekly from SEC filings"
+      ],
+      "updated": "2026-12-29"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",
