@@ -408,6 +408,22 @@
       "updated": "2026-12-28"
     },
     {
+      "id": "sales-dollar",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "sales-dollar.html",
+      "title": "Where a Dollar of Sales Goes",
+      "subtitle": "How large U.S. companies split each dollar of sales between costs, lenders, taxes and profit",
+      "summary": "Each dollar of sales at 386 S&P 500 companies, split into running costs, research, depreciation, interest, income taxes and profit, from their annual reports to the SEC, with every sector and any two companies side by side back to 2010.",
+      "facts": [
+        "Fiscal 2025: 76.3¢ to running costs, 10.7¢ left as profit",
+        "386 companies with $15.44 trillion of sales",
+        "Refreshes weekly from SEC filings"
+      ],
+      "updated": "2026-12-29"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

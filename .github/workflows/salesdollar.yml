@@ -1,0 +1,33 @@
+# Refresh data/sales-dollar.json for research/sales-dollar.html (SEC company facts: sales, costs, interest, income
+# tax, profit, dividends, buybacks and capital spending from annual reports, for the S&P 500 companies outside
+# Financials and Real Estate). Annual reports arrive all year, most between late January and March, and only a new
+# 10-K changes the numbers, so the run is weekly: Thursday 07:47 UTC (2:47 am Eastern in winter, 3:47 am in summer). About 400 SEC requests at under 3 a
+# second (4-8 minutes). A run that finds nothing new commits nothing; if the SEC fails, the last published file stays
+# (fetch.py) and the run stays green with the reason in the log.
+name: fetch sales dollar data
+on:
+  schedule:
+    - cron: "47 7 * * 4"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: salesdollar, cancel-in-progress: false }
+jobs:
+  salesdollar:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 research-src/sales-dollar/fetch.py --selfcheck && python3 research-src/sales-dollar/fetch.py
+        env:
+          SEC_UA: "${{ secrets.SEC_UA }}"   # optional: the SEC asks readers to name themselves; fetch.py has a default
+      - run: 'tools/commit_data.sh "data: sales dollar" data/sales-dollar.json'
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods
