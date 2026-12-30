@@ -29,13 +29,13 @@
     if (a >= 999.5) return neg + "$" + MM.num(a / 1e3, a >= 99950 ? 0 : 1) + (short ? "B" : " billion");
     return neg + "$" + MM.num(a, 0) + (short ? "M" : " million");
   }
-  /* cents out of one dollar of sales: "76.4¢", "−2.1¢", "under 0.1¢", "$1.23" once past a dollar */
+  /* cents out of one dollar of sales: "76.4¢", "−2.1¢", "under 0.1¢", "about 0¢" for a hair below zero, "$1.23" once past a dollar */
   function ct(v, R) {
     if (v == null || !R) return "n/a";
     var c = 100 * v / R, a = Math.abs(c), neg = c < 0 ? "−" : "";
     if (v === 0) return "0¢";
     if (a >= 99.95) return neg + "$" + MM.num(a / 100, 2);
-    if (a < 0.05) return (neg ? "−" : "") + "under 0.1¢";
+    if (a < 0.05) return neg ? "about 0¢" : "under 0.1¢";       /* a hair below zero reads as about zero, not as "minus under" */
     return neg + MM.num(a, 1) + "¢";
   }
   function fy(y) { return "fiscal " + y; }
@@ -240,7 +240,7 @@
     else if (!r.ih) flag("No interest line is tagged. Any interest sits inside running costs.");
     if (hy.indexOf("rd") >= 0) flag("Research is held out for " + fy(D.year) + ": the figure tagged is less than 40% of the level in the years around it while sales were steady. It is shown as “held” and its amount sits inside running costs.");
     else if (v[2] == null) flag("No research and development line is tagged. Any such spending sits inside running costs.");
-    if (hy.indexOf("da") >= 0) flag("Depreciation is held out for " + fy(D.year) + ": the figure tagged is less than 40% of the level in the years around it while sales were steady. It is shown as “held” and its amount sits inside running costs.");
+    if (hy.indexOf("da") >= 0) flag("Depreciation is held out for " + fy(D.year) + ": the figure tagged is far below the level in the years around it while sales were steady. It is shown as “held” and its amount sits inside running costs.");
     else if (v[3] == null) flag("No standard depreciation line is tagged. Depreciation sits inside running costs.");
     else if (r.dh === "s") flag("Depreciation is the sum of two lines the report tags: depreciation, and amortization of purchased brands, patents and the like.");
     else if (r.dh === "a") flag("Depreciation is the sum of two lines the report tags: a depreciation line, and amortization of purchased brands, patents and the like.");
@@ -264,7 +264,7 @@
     var det = h("details", { cls: "sm-d" }, h("summary", { text: "See every year for " + r.n }), h("div", { cls: "sm-scroll" }, h("table", { cls: "sm-tbl sd-t" }, h("thead", null, hd), tb)));
     var foot = [];
     if (anyNa) foot.push("n/a: the company tagged no standard line for it that year; the amount sits inside running costs.");
-    if (anyHeld) foot.push("held (" + Object.keys(heldY).map(function (k) { return k.toLowerCase() + " " + heldY[k].join(", "); }).join("; ") + "): a figure was tagged but it is less than 40% of the level in the years around it while sales were steady, which points to a narrower tag; it is not shown and its amount sits inside running costs.");
+    if (anyHeld) foot.push("held (" + Object.keys(heldY).map(function (k) { return k.toLowerCase() + " " + heldY[k].join(", "); }).join("; ") + "): a figure was tagged but it is far below the level in the years around it or the year after it (less than 40%) while sales were steady, which points to a narrower tag; it is not shown and its amount sits inside running costs.");
     if (anyPaid) foot.push("† cash interest paid, used where no interest expense is tagged.");
     if (foot.length) det.appendChild(h("p", { cls: "sd-src", text: foot.join(" ") }));
     var bad = Object.keys(r.bad || {}).sort();

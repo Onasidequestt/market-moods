@@ -58,6 +58,8 @@ FIRST = 2010                 # first fiscal year kept (XBRL tagging was phased i
 LEFT_OUT = ("Financials", "Real Estate")
 TOL = 0.005                  # both checks: half of 1% of the year's sales
 FAR = 0.20                   # a lone sales figure this far (20% of sales) from every cost total it can be tested against is left out
+# Known under-reads the rules cannot see, kept by hand: (ticker, fiscal year) -> lines shown as "held". Reasons in the README.
+HELD_BY_HAND = {("AMD", 2022): ["da"]}
 PRED = {2115436: 34088, 1996862: 1144519, 2134688: 96021}   # new holding-company CIK -> the CIK that filed before it (Exxon Mobil, Bunge, Sysco)
 
 # ---- tags, in order of preference ----
@@ -267,7 +269,7 @@ def largest(A, e, tags):
     top = max(v for v, _ in got)
     return next((v, t) for v, t in got if v >= top * (1 - TOL))
 
-def depreciation(A, e):
+def depreciation(A, e, addam=False):
     """(depreciation and amortization for the year, how it was read) or (None, "") when nothing standard is tagged.
     Companies tag this line in several ways and often tag a part beside the total, so every reading below is a lower
     bound and the largest is used:
@@ -277,7 +279,9 @@ def depreciation(A, e):
       "d"  depreciation alone, when no total and no amortization is tagged (Alphabet from 2021)
       "a"  the largest total tag + amortization of intangibles, when the amortization alone is bigger than that "total"
            and no depreciation line is tagged: the total cannot contain the amortization, so it is the depreciation
-           line (Cisco, Jacobs)."""
+           line (Cisco, Jacobs). addam=True applies the same reading to a year where the amortization is
+           smaller: company_years sets it for a company whose "total" is exceeded by its amortization in any year,
+           so that its record does not step when the amortization crosses the total (Cisco 2024 to 2025)."""
     tot, _ = largest(A, e, DA_ALL)
     dep, _ = largest(A, e, DA_DEP)
     am = A.get(AM[0], {}).get(e)
@@ -286,10 +290,10 @@ def depreciation(A, e):
     if dep is not None:                                     # amortization of intangibles with no depreciation beside it is a part, not the line
         parts = dep + (am or 0)
         if best[0] is None or parts > best[0] * (1 + TOL): best = (parts, "s" if am is not None else "d")    # not for a rounding gap
-    if tot is not None and dep is None and am is not None and am > tot: best = (tot + am, "a")
+    if tot is not None and dep is None and am is not None and (am > tot or addam): best = (tot + am, "a")
     return best
 
-def year_row(A, e):
+def year_row(A, e, addam=False):
     """One fiscal year of one company -> (row, None) or (None, reason). row is a dict of dollars."""
     cands = sales_candidates(A, e)
     if not cands: return None, "nosales"
@@ -321,7 +325,7 @@ def year_row(A, e):
     if ints: I, itag = largest(A, e, INT_ALL)
     elif ipaid is not None: I, ihow, itag = ipaid, "p", "paid"
     else: I, ihow, itag = None, "", ""                       # not reported: never shown as zero, and it sits inside "run"
-    da, dhow = depreciation(A, e)
+    da, dhow = depreciation(A, e, addam)
     rd, rtag2 = largest(A, e, RD)                           # the largest research tag: J&J tags a side figure under the plain tag
     run = R - P - (I or 0) - (rd or 0) - (da or 0)
     if run < 0: return None, "parts"
@@ -343,10 +347,14 @@ def company_years(A):
     ends = set()
     for t in REV + REV_PARTS + PRE + NI: ends |= set(A.get(t, {}))
     out = {}
+    # does this company's "total" depreciation tag leave out amortization of intangibles? Shown by any year in which
+    # the amortization alone is bigger than the "total" while no depreciation line is tagged
+    addam = any(largest(A, e, DA_DEP)[0] is None and largest(A, e, DA_ALL)[0] is not None and abs(v) > largest(A, e, DA_ALL)[0]
+                for e, v in A.get(AM[0], {}).items())
     for e in sorted(ends):
         y = fiscal_year(e)
         if y < FIRST: continue
-        row, why = year_row(A, e)
+        row, why = year_row(A, e, addam)
         c = sales_candidates(A, e)
         if y in out and out[y][0] and not row: continue     # two period ends in one fiscal year: the one that passes is kept, else the later
         out[y] = (row, why, max(v for v, _ in c) if c else None)
@@ -455,6 +463,11 @@ def build(old):
             if k in PRED:                           # a new holding company: the predecessor's older years go underneath
                 for t, a in table(facts(PRED[k])).items(): A[t] = {**a, **A.get(t, {})}
             per[k] = company_years(A)
+            for (tk_, yr), lines in HELD_BY_HAND.items():
+                r = per[k].get(yr, (None,))[0] if tk_ == co[k]["s"] else None
+                for ln in lines if r else []:
+                    if r[ln] is not None: r[ln] = None; r["held"].append(ln)
+                if r: r["run"] = r["R"] - r["P"] - (r["int"] or 0) - (r["rd"] or 0) - (r["da"] or 0)
         except Exception as e:
             fails += 1; log("companyfacts", k, co[k]["s"], repr(e))
             if fails > 40: raise ValueError("too many SEC failures")
@@ -577,6 +590,13 @@ def selfcheck():
     assert depreciation(co(DepreciationDepletionAndAmortization=700, AmortizationOfIntangibleAssets=1028), e) == (1728, "a")
     assert depreciation(co(DepreciationDepletionAndAmortization=198, Depreciation=166, AmortizationOfIntangibleAssets=726), e) == (892, "s")
     assert depreciation(co(CostOfGoodsAndServicesSoldDepreciationAndAmortization=1257), e) == (1257, "t")
+    assert depreciation(co(DepreciationDepletionAndAmortization=700, AmortizationOfIntangibleAssets=698), e) == (700, "t")
+    assert depreciation(co(DepreciationDepletionAndAmortization=700, AmortizationOfIntangibleAssets=698), e, True) == (1398, "a")
+    assert depreciation(co(DepreciationDepletionAndAmortization=9241, Depreciation=9000, AmortizationOfIntangibleAssets=241), e, True) == (9241, "t")
+    cs = {t: {"2024-12-31": v, e: v} for t, v in dict(base, Revenues=1000).items()}
+    cs["AmortizationOfIntangibleAssets"] = {"2024-12-31": 39, e: 60}                            # total 40 in both years
+    Yc = company_years(cs); assert Yc[2024][0]["da"] == 79 and Yc[2025][0]["da"] == 100         # one reading for both years
+    assert ("AMD", 2022) in HELD_BY_HAND
     assert depreciation(co(Depreciation=50), e) == (50, "d") and depreciation({}, e) == (None, "")
     assert depreciation(co(AmortizationOfIntangibleAssets=676), e) == (None, "")                # GM 2014: a part alone is not the line
     r = year_row(co(Revenues=1000, **{k: v for k, v in base.items() if k != "DepreciationDepletionAndAmortization"}), e)[0]

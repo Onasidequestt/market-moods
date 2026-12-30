@@ -95,6 +95,14 @@ Payments: dividends `PaymentsOfDividendsCommonStock`, `PaymentsOfDividends`, `Pa
   (car business alone, without Ford Credit) and depreciation 2016; Broadcom depreciation 2020-2022 (amortization of
   intangibles not tagged those years); United Rentals depreciation 2017; Zebra interest 2021; Estee Lauder and
   EchoStar interest 2010.
+- Company-level depreciation reading: when a company's amortization of intangibles exceeds its "total" in any year
+  with no depreciation line tagged, the total is read as its depreciation line in every year, and amortization is
+  added in every year (Cisco, Jacobs, Broadridge, Verisk). This keeps the record from stepping in the year the
+  amortization crosses the total.
+- `HELD_BY_HAND` in `fetch.py`: known under-reads the rules cannot see, shown as "held" with the usual flag. One
+  entry: AMD 2022 depreciation. The standard tags give 626; the amortization of the Xilinx intangibles (about 3.5
+  billion) is that year only under a general amortization tag this tool does not read, and 2023 reads 3,241. It is
+  the last low year before a real step up, so the hold rule does not catch it.
 - A payment line absent from a filed cash-flow statement is zero, unless the company tagged an amount on that line
   the year before: then it is not reported (`null`, listed in `hold` as `div` or `buy`), and the company-year is out
   of the payments sums. A tagged 0 stays 0. Buybacks are also unknown (not zero) when the cash tag is absent and an
@@ -125,6 +133,8 @@ Payments: dividends `PaymentsOfDividendsCommonStock`, `PaymentsOfDividends`, `Pa
   Amazon and Apple.
 - Scan the tags again after a change to the tag lists: no row may show depreciation below the company's
   `Depreciation` or `AmortizationOfIntangibleAssets` figure alone, and no row may show 0 where a line is not tagged.
+- When the page year moves to fiscal 2026, update the `AMZN` constant and `AMZN_URL` in `build.mjs` from Amazon's
+  annual report for 2026 (the sentence under the sector chart names the year), then rebuild.
 - Every row must satisfy `sum(v[1:8]) == v[0]`; `now.all.v` must equal the sum of the rows.
 
 ## Known limits
@@ -138,10 +148,7 @@ Payments: dividends `PaymentsOfDividendsCommonStock`, `PaymentsOfDividends`, `Pa
   from its notes is used; PG&E, Carvana and CrowdStrike tag no standard depreciation line for fiscal 2025; L3Harris
   and APA tag no standard sales figure for fiscal 2025 and are left out; Apple no longer tags interest expense.
 - Depreciation is a lower bound where part of the line carries a company tag: Cisco's figure is its depreciation
-  line plus amortization of purchased intangibles and leaves out other amortization the company reports. AMD's 2022
-  figure (626) leaves out the amortization of acquired intangibles, tagged that year only under a general
-  amortization tag this tool does not read; the hold rule does not catch it because 2022 is the last low year before
-  a real step up.
+  line plus amortization of purchased intangibles and leaves out other amortization the company reports.
 - The hold rule can hold a real drop (Zebra's 2021 interest may be one) and cannot see a line that is under-read in
   every year.
 - A buyback or dividend line that disappears after a year with a payment is shown as not reported, although for
