@@ -62,7 +62,7 @@
   .sm-tbl td.ae-na { color: var(--ink-3); }
   .ae-none { padding: 14px 0 0; font-size: 14px; color: var(--ink-2); }
   @media (prefers-reduced-motion: reduce) { .ae-dv i { animation: none; } }
-  @media (max-width: 640px) { .ae-top .sub, .ae-top .af { grid-column: 1 / -1; text-align: left; } }
+  @media (max-width: 640px) { .ae-top .sub, .ae-top .af { grid-column: 1 / -1; text-align: left; } .ae-top .af { white-space: normal; } }
   .ae-phonehead { display: none; margin: 14px 0 0; font-size: 12px; color: var(--ink-3); }
   @media (max-width: 640px) { .ae-phonehead { display: block; } }
   .ae-ctbl { width: 100%; }

@@ -225,7 +225,7 @@
         [5, 20, 60].forEach(function (k, i) { var v = adj(e, k); tr.appendChild(h("td", { cls: "n" + (v == null ? " ae-na" : ""), "data-l": HD[3 + i], text: v == null ? "not yet" : sg(v, 1) })); });
         tb.appendChild(tr);
       });
-      out.appendChild(tbl);
+      out.appendChild(h("div", { cls: "sm-scroll" }, tbl));
       out.appendChild(h("p", { cls: "cap", text: "* Market-adjusted: the stock’s move from the first day’s close, minus SPY’s move over the same trading days. The jump and the first day are not market-adjusted. Past reactions say little about the next one." }));
     }
     function go() { var t = find(input.value); if (input.value.trim()) show(t); }

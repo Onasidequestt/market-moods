@@ -139,6 +139,7 @@
   .DA { --d: var(--dA); } .DB { --d: var(--dB); } .DC { --d: var(--dC); } .DD { --d: var(--dD); } .DE { --d: var(--dE); }
   .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
   a.tag:hover { border-color: var(--line-2); color: var(--ink); }
+  .tags .tag { max-width: 100%; white-space: normal; }
   .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
 
   /* atlas */
@@ -210,9 +211,10 @@
   @media (max-width: 900px) { .atlasGrid { display: block; } .atlasGrid .graph, .atlasGrid .panel { display: none; } }
 
   /* propositions */
-  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 34px; }
+  .props { list-style: none; counter-reset: p; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 0 34px; }
   .props li { counter-increment: p; display: grid; grid-template-columns: 2.2em 1fr; padding: 16px 0; border-top: 1px solid var(--line); }
   .props li::before { content: counter(p); font: 500 22px/1.2 var(--serif); color: var(--ink-3); }
+  .props li > div { min-width: 0; }
   .props p { margin: 0; font-family: var(--text); font-size: 17px; line-height: 1.5; color: var(--read); }
   .cross { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 26px; }
   .cross div { padding: 16px 18px; }
@@ -254,7 +256,7 @@
   .axis button[aria-pressed="true"] span { color: rgba(10, 6, 16, .7); }
   @media (max-width: 860px) { .axis { flex-wrap: wrap; } .axis button { flex: 1 1 30% !important; } }
   .eras { margin-top: 20px; display: grid; gap: 14px; }
-  .era { padding: 18px 20px 8px; }
+  .era { padding: 18px 20px 8px; min-width: 0; }
   .era h3 { margin: 0; font-size: 22px; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; }
   .era h3 span { font: 500 13px var(--sans); color: var(--ink-3); font-variant-numeric: tabular-nums; letter-spacing: .04em; }
   .era > p { margin: 8px 0 12px; color: var(--read); max-width: 60ch; }
@@ -262,7 +264,7 @@
   .entry .yr { font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 14px; padding-top: 1px; }
   .entry h4 { margin: 0; font: 600 15px/1.35 var(--sans); }
   .entry .ev { grid-column: 2; }
-  @media (max-width: 560px) { .entry { grid-template-columns: 1fr; } .entry .ev { grid-column: 1; } }
+  @media (max-width: 560px) { .entry { grid-template-columns: minmax(0, 1fr); } .entry .ev { grid-column: 1; } }
   .cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 28px; margin-top: 14px; }
   .cases details.x { margin-top: 0; }
   .cases details.x > summary { font-size: 15px; font-weight: 600; color: var(--ink); padding-block: 12px; }
@@ -305,6 +307,7 @@
   .lab .x { grid-column: 1 / -1; }
   .lab .acts { display: flex; gap: 8px; }
   @media (max-width: 760px) { .lab { grid-template-columns: minmax(0, 1fr); padding: 16px; } }
+  @media (max-width: 380px) { .lab .out { overflow-x: auto; } }
 
   /* tensions */
   .tens { display: grid; gap: 12px; margin-top: 28px; }
@@ -323,7 +326,7 @@
   .toc a { counter-increment: t; display: grid; grid-template-columns: 2em 1fr; padding: 5px 0; color: var(--ink-2); text-decoration: none; line-height: 1.35; }
   .toc a::before { content: counter(t); color: var(--ink-3); font-variant-numeric: tabular-nums; font-size: 12px; padding-top: 1px; }
   .toc a:hover { color: var(--ink); }
-  @media (max-width: 960px) { .essayGrid { grid-template-columns: 1fr; gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
+  @media (max-width: 960px) { .essayGrid { grid-template-columns: minmax(0, 1fr); gap: 22px; } .toc { position: static; max-height: none; } .toc ol { columns: 2; column-gap: 24px; } .toc li { break-inside: avoid; } }
   @media (max-width: 560px) { .toc ol { columns: 1; } }
   article.essay { font-family: var(--text); font-size: clamp(17px, 1.1vw + 13.5px, 19px); line-height: 1.72; color: var(--read); }
   article.essay > p.lead { font-family: var(--sans); font-size: 14.5px; line-height: 1.6; color: var(--ink-2); margin: 0 0 8px; }
@@ -336,6 +339,7 @@
   .take b { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 2px; }
   .es .meta, .es details.x { font-family: var(--sans); }
   .mx { font-family: var(--sans); margin: 0 0 1.2em; }
+  @media (max-width: 380px) { .mx { display: block; overflow-x: auto; } }
   .mx th[scope="row"], .mx thead th { white-space: normal; }
   .mx td { color: var(--read); font-size: 14.5px; padding-right: 12px; }
   .mx caption { caption-side: bottom; text-align: left; font-size: 13px; color: var(--ink-3); padding-top: 8px; }
@@ -599,7 +603,7 @@
   .sm-tbl td.ae-na { color: var(--ink-3); }
   .ae-none { padding: 14px 0 0; font-size: 14px; color: var(--ink-2); }
   @media (prefers-reduced-motion: reduce) { .ae-dv i { animation: none; } }
-  @media (max-width: 640px) { .ae-top .sub, .ae-top .af { grid-column: 1 / -1; text-align: left; } }
+  @media (max-width: 640px) { .ae-top .sub, .ae-top .af { grid-column: 1 / -1; text-align: left; } .ae-top .af { white-space: normal; } }
   .ae-phonehead { display: none; margin: 14px 0 0; font-size: 12px; color: var(--ink-3); }
   @media (max-width: 640px) { .ae-phonehead { display: block; } }
   .ae-ctbl { width: 100%; }
@@ -1056,7 +1060,7 @@ var MM = (function () {
         [5, 20, 60].forEach(function (k, i) { var v = adj(e, k); tr.appendChild(h("td", { cls: "n" + (v == null ? " ae-na" : ""), "data-l": HD[3 + i], text: v == null ? "not yet" : sg(v, 1) })); });
         tb.appendChild(tr);
       });
-      out.appendChild(tbl);
+      out.appendChild(h("div", { cls: "sm-scroll" }, tbl));
       out.appendChild(h("p", { cls: "cap", text: "* Market-adjusted: the stock’s move from the first day’s close, minus SPY’s move over the same trading days. The jump and the first day are not market-adjusted. Past reactions say little about the next one." }));
     }
     function go() { var t = find(input.value); if (input.value.trim()) show(t); }
