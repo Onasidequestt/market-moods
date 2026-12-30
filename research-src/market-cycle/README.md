@@ -1,10 +1,9 @@
 # Market Cycles Since 1928: Where Today Sits (slug: market-cycle)
 
 - `fetch.py` writes `data/market-cycle.json` (about 230 KB) from one Yahoo request for daily ^GSPC closes since
-  1927-12-30, Robert Shiller's `ie_data.xls` (CAPE; read by a small built-in OLE/BIFF8 reader, no dependencies), FRED
-  public CSVs (GS10, TB3MS, BAA, UNRATE, FEDFUNDS, PERMIT, USREC) and FINRA margin debt from
+  1927-12-30, Robert Shiller's `ie_data.xls` (CAPE; read by a small built-in OLE/BIFF8 reader, no dependencies), the Fed's H.15 monthly download (GS10, TB3MS discount basis, FEDFUNDS), Census building permits (PERMIT), the BLS API v1 (UNRATE, one request a run), the NBER turning-point list kept in `fetch.py` (USREC) and FRED's CSV for BAA only, and FINRA margin debt from
   `data/borrowed-and-cash.json`. Run by `.github/workflows/marketcycle.yml` on weekday evenings. `--selfcheck` runs its
-  tests. A full run takes about 70 seconds (mostly FRED), so every run rereads everything.
+  tests. A full run takes about 70 seconds (mostly Yahoo and the Fed download), so every run rereads everything.
 - `build.mjs` writes `research/market-cycle.html` from `page.css`, `page.js` and `../tools-shared/kit.js`.
 
 ## Rules (fixed round numbers, not fitted)

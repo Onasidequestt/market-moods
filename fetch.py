@@ -342,13 +342,13 @@ def build_companies(market, index="sp500", prev=None):
     return data
 
 # ---------- economy: grouped blobs for commodities, rates and the slow macro numbers ----------
-# One blob per group, its members inside (same shape as an index and its companies). Two sources,
-# both keyless: Yahoo Finance futures/yields (the same chart endpoint as the indexes, delayed) and
-# FRED's public CSV download (the series' own release rhythm: daily / weekly / monthly). A member's
+# One blob per group, its members inside (same shape as an index and its companies). Sources,
+# all keyless: Yahoo Finance futures/yields (the same chart endpoint as the indexes, delayed) and
+# FRED's public CSV download (a few series still), and the publishers' own files for the rest (each series at its own release rhythm: daily / weekly / monthly). A member's
 # raw prev/last are stored; the page turns them into a move with mood.js's econMove (one rule).
-# ponytail: FRED's CSV is the free keyless door, Yahoo's futures are unofficial and delayed ~10 min.
+# ponytail: Yahoo's futures are unofficial and delayed ~10 min.
 # Ceiling: fine for a prototype; monthly numbers can only be as fresh as their release. Upgrade path:
-# FRED's keyed API (vintages, release calendar) and a licensed commodities feed on the client's host.
+# the publishers' keyed APIs (vintages, release calendar) and a licensed commodities feed on the client's host.
 FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={id}&cosd={since}"   # cosd: the whole history is slow (5 s); 3 years is instant
 # member: (key, name, source, symbol, kind, unit, freq). kind = how a move is measured (mood.js econMove):
 # pct = percent change of the level, bp = change of a rate in basis points, pt = change in points
@@ -462,7 +462,7 @@ ECON = [
         ("bnb", "BNB", "y", "BNB-USD", "pct", "$ / coin", "5min"),
         ("doge", "Dogecoin", "y", "DOGE-USD", "pct", "$ / coin", "5min")]),
 ]
-# a feed's raw unit divided into the unit the page names (FRED: WALCL/ECBASSETSW in millions, JPNASSETS in 100 millions)
+# a feed's raw unit divided into the unit the page names (WALCL/ECBASSETSW in millions, JPNASSETS in 100 millions)
 ECON_SCALE = {"fedAssets": 1e6, "ecbAssets": 1e6, "bojAssets": 1e4}
 # a blob's label per series (the full name rides in the tooltip)
 ECON_SHORT = {"mortgage": "Mortgage", "cpi": "CPI", "unemp": "Unemp.", "payrolls": "Payrolls", "claims": "Claims",
@@ -473,12 +473,12 @@ ECON_SHORT = {"mortgage": "Mortgage", "cpi": "CPI", "unemp": "Unemp.", "payrolls
               "trucking": "Trucking", "zt": "2-yr futures", "zn": "10-yr futures", "zb": "30-yr futures", "t2y": "2-year", "tips10": "Real 10-yr",
               "igSpread": "IG spread", "hySpread": "Junk spread", "de10": "German 10-yr", "uk10": "UK 10-yr", "jp10": "Japan 10-yr", "btc": "Bitcoin", "eth": "Ether", "doge": "Doge", "feeder": "Feeder", "oj": "OJ", "cattle": "Cattle", "rice": "Rice", "hogs": "Hogs"}     # a blob's label; the full name rides in the tooltip
 # things the client asked for that no free keyless source carries: listed on the page, never faked
-ECON_MISSING = [("metals", "Cobalt", "no free public price series (LME and Fastmarkets are paid; FRED has none)"),
+ECON_MISSING = [("metals", "Cobalt", "no free public price series (LME and Fastmarkets are paid)"),
                 ("energy", "Propane", "Yahoo lists Mont Belvieu propane (B0=F) but it printed once in 5 days: too thin for a move"),
                 ("energy", "Ethanol", "Yahoo's ethanol future (EH=F) returns no prices; no other free keyless feed"),
                 ("shipping", "Baltic Dry Index", "licensed by the Baltic Exchange; no free feed (Cass freight indexes stand in)"),
                 ("shipping", "UPS / FedEx rates", "published as rate cards, not a data feed"),
-                ("shipping", "Trade between other country pairs", "only pairs with the US come free (FRED, from the Census); other pairs need a Census/UN key or are over a year old"),
+                ("shipping", "Trade between other country pairs", "only pairs with the US come free (from the Census); other pairs need a Census/UN key or are over a year old"),
                 ("cbanks", "Russia's reserves", "Russia reports its gold and reserves to the IMF months late, so its figure is left out rather than shown as this month's"),
                 ("cbanks", "Central-bank crypto holdings", "no central bank publishes a crypto reserve series; the only figures are one-off third-party estimates of government wallets, with no history to measure a move from")]
 
@@ -532,8 +532,8 @@ def econ_fred(spec, rows, src=None):
     (pd_, prev), (ld, last) = rows[-2], rows[-1]
     m = {"key": key, "name": name, "sym": sid, "kind": kind, "unit": unit, "freq": freq,
          "src": src or (f"IMF World Economic Outlook ({sid}, estimate)" if spec[2] == "i" else f"FRED ({sid})"), "prev": prev, "last": last, "asof": ld, "prev_asof": pd_}
-    if freq == "daily":   # a daily FRED close counts as its day's close, 5 pm ET (the page reads it "daily close · Oct 16")
-        # ponytail: FRED dates the reading, not the minute; 5 pm ET is the bond market's close. Upgrade: Treasury's own daily-yield XML.
+    if freq == "daily":   # a daily Treasury close counts as its day's close, 5 pm ET (the page reads it "daily close · Oct 16")
+        # ponytail: Treasury dates the reading, not the minute; 5 pm ET is the bond market's close.
         m["last_time"] = int(datetime.fromisoformat(ld).replace(hour=17, tzinfo=ET).timestamp())
     if freq == "monthly" and kind == "pct" and len(rows) > 12:
         m["yoy"] = round((last / rows[-13][1] - 1) * 100, 2)      # against the same month a year before
@@ -633,48 +633,335 @@ def get_sdmx(code):
     rows = get_csv(f"https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBTA/1.0/Q.{arg}?lastNObservations=6&format=csv")
     return parse_bis_assets(rows, arg), "BIS central bank total assets (own currency)"
 
-def get_trade(code):
-    """Pure-ish. 'EXPCH:IMPCH' -> [(date, exports - imports in $ million)] on the months both series have."""
-    ex, im = (dict(get_fred(x)) for x in code.split(":"))
-    return [(d, ex[d] - im[d]) for d in sorted(ex) if d in im]
+# ---------- the publishers' own doors (they replaced FRED's copy of these series; FRED's terms forbid storing its data) ----------
+# Every door is a plain keyless file or API of the series' own publisher. One request per file per run (a failure is cached
+# too), a second between requests to the same host. get_primary(sid) is the one door the economy builder calls.
+_raw, _host_at = {}, {}
+def http_bytes(url, data=None, ctype=None, timeout=90, tries=3):
+    key = (url, data)
+    if key in _raw:
+        if isinstance(_raw[key], Exception): raise _raw[key]
+        return _raw[key]
+    host = urllib.parse.urlparse(url).hostname
+    def call():
+        wait = 1.0 - (time.time() - _host_at.get(host, 0))
+        if wait > 0: time.sleep(wait)
+        _host_at[host] = time.time()
+        req = urllib.request.Request(url, data=data, headers={"User-Agent": "Mozilla/5.0 market-moods", **({"Content-Type": ctype} if ctype else {})})
+        with urllib.request.urlopen(req, timeout=timeout) as r: return r.read()
+    try: _raw[key] = _retry(call, tries=tries)
+    except Exception as e:
+        print(f"economy: {host} {url[:110]} failed: {type(e).__name__}: {e}", file=sys.stderr)
+        _raw[key] = e; raise
+    return _raw[key]
 
+def _xml_sheets(b, only=None):
+    """Pure. {sheet name: [(row number, {column letter: text})]} from an .xlsx (zip + xml, stdlib only). A sheet's file is found through the
+    workbook's own relationships, inline strings are read, and phonetic runs are ignored."""
+    import zipfile, posixpath, xml.etree.ElementTree as ET
+    ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+    rid = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
+    z = zipfile.ZipFile(io.BytesIO(b))
+    def text(si):      # <t> directly, or the <t> of each run <r>; never the phonetic <rPh>
+        return "".join((c.text or "") if c.tag == ns + "t" else "".join((t.text or "") for t in c.findall(ns + "t")) if c.tag == ns + "r" else "" for c in si)
+    ss = [text(si) for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall(ns + "si")] if "xl/sharedStrings.xml" in z.namelist() else []
+    rels = {r.get("Id"): r.get("Target") for r in ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))}
+    out = {}
+    for sh in ET.fromstring(z.read("xl/workbook.xml")).find(ns + "sheets"):
+        n = sh.get("name")
+        if only and n not in only: continue
+        t = rels[sh.get(rid)]; path = t.lstrip("/") if t.startswith("/") else posixpath.normpath("xl/" + t)
+        rows = []
+        for r in ET.fromstring(z.read(path)).iter(ns + "row"):
+            row = {}
+            for c in r.findall(ns + "c"):
+                col = re.match(r"[A-Z]+", c.get("r")).group(0)
+                if c.get("t") == "inlineStr":
+                    i = c.find(ns + "is")
+                    if i is not None: row[col] = text(i)
+                    continue
+                v = c.find(ns + "v")
+                if v is not None: row[col] = ss[int(v.text)] if c.get("t") == "s" else v.text
+            rows.append((int(r.get("r")), row))
+        out[n] = rows
+    return out
+
+MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+def _num(v):
+    try: return float(str(v).replace(",", "").strip())
+    except ValueError: return None
+
+def parse_freddie(text):
+    """Pure. [(YYYY-MM-DD, 30-year fixed %)] from Freddie Mac's PMMS_history.csv (dates M/D/YYYY)."""
+    out = []
+    for r in csv.DictReader(io.StringIO(text)):
+        v = _num(r.get("pmms30"))
+        if v is None: continue
+        m, d, y = r["date"].split("/"); out.append((f"{y}-{int(m):02d}-{int(d):02d}", v))
+    return sorted(out)
+
+BLS = "https://api.bls.gov/publicAPI/v1/timeseries/data/"
+BLS_IDS = {"CPIAUCSL": "CUSR0000SA0", "UNRATE": "LNS14000000", "PAYEMS": "CES0000000001", "PCU484121484121": "PCU484121484121", "IR": "EIUIR", "IQ": "EIUIQ"}
+def parse_bls(doc):
+    """Pure. {BLS series id: [(YYYY-MM-01, value)]}. A refusal (daily quota) says so in `message`: raise, never an empty series."""
+    if doc.get("status") != "REQUEST_SUCCEEDED": raise ValueError("BLS: " + "; ".join(doc.get("message") or [str(doc.get("status"))])[:200])
+    out = {}
+    if not doc.get("Results", {}).get("series"): raise ValueError("BLS: empty answer")
+    for s in doc["Results"]["series"]:
+        rows = []
+        for d in s["data"]:
+            v = _num(d["value"])
+            if v is not None and re.fullmatch(r"M(0[1-9]|1[0-2])", d["period"]): rows.append((f"{d['year']}-{d['period'][1:]}-01", v))
+        out[s["seriesID"]] = sorted(rows)
+    return out
+
+def bls_all():
+    """ONE keyless v1 call for every BLS member (the quota is 25 a day per IP: no retry, and the failure is cached)."""
+    y = datetime.now(timezone.utc).year
+    body = json.dumps({"seriesid": list(BLS_IDS.values()), "startyear": str(y - 2), "endyear": str(y)}).encode()
+    return parse_bls(json.loads(http_bytes(BLS, body, "application/json", tries=1)))
+
+def parse_fed(rows, col):
+    """Pure. [(date, value)] of the column whose Unique Identifier ends in /<col> from a Federal Reserve Data Download csv
+    (5 header rows, then 'Time Period'): 'YYYY-MM' becomes the first of the month, 'ND' and blanks are dropped."""
+    i = next((k for k, u in enumerate(rows[4]) if u.strip().endswith("/" + col)), None)
+    if i is None: raise ValueError(f"Federal Reserve Data Download: no column {col}")
+    out = []
+    for r in rows[6:]:
+        v = _num(r[i]) if len(r) > i else None
+        if v is not None: out.append((r[0] + "-01" if len(r[0]) == 7 else r[0], v))
+    return out
+
+FEDDL = "https://www.federalreserve.gov/datadownload/Output.aspx?rel={rel}&series={h}&lastobs=&from=&to=&filetype=csv&label=include&layout=seriescolumn&type=package"
+FED_PKG = {"H41": "ccfdc0c8cb86be87af324da79a6f8826", "H6": "798e2796917702a5f8423426ba7e6b42", "G19": "56a37b655eef16e2ede83467282a6e95"}
+def fed_series(rel, col):
+    return parse_fed(list(csv.reader(io.StringIO(http_bytes(FEDDL.format(rel=rel, h=FED_PKG[rel])).decode("utf-8-sig")))), col)
+
+TSY = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/{y}/all?type={t}&field_tdr_date_value={y}&page&_format=csv"
+def parse_treasury(text, col):
+    """Pure. [(YYYY-MM-DD, yield %)] of one maturity column ('2 Yr', '10 YR') from Treasury's daily rates csv (dates MM/DD/YYYY)."""
+    out = []
+    rd = csv.DictReader(io.StringIO(text.lstrip("\ufeff")))
+    if not rd.fieldnames or "Date" not in rd.fieldnames or col not in rd.fieldnames: raise ValueError(f"U.S. Treasury rates file has no Date/{col} column")
+    for r in rd:
+        v = _num(r.get(col))
+        if v is not None: m, d, y = r["Date"].split("/"); out.append((f"{y}-{m}-{d}", v))
+    return sorted(out)
+
+def treasury_rate(kind, col):
+    """The current year's file, and the year before when the new year has too few days (or no file yet: a new year's file answers 404 until
+    its first business day). Raises only when neither year can be read."""
+    y, rows, err = datetime.now(timezone.utc).year, [], None
+    for yr in (y, y - 1):
+        try: rows = parse_treasury(http_bytes(TSY.format(y=yr, t=kind)).decode("utf-8", "replace"), col) + rows
+        except Exception as e: err = e; continue
+        if len(rows) >= 2: break
+    if len(rows) < 2: raise err or ValueError(f"U.S. Treasury {kind} {col}: fewer than two readings")
+    return rows
+
+def parse_fiscal_debt(recs):
+    """Pure. [(first day of the quarter, debt in $ million)] as FRED dated GFDEBTN: the debt on the quarter's last day, dated the
+    quarter's FIRST day, and only for a finished quarter (records run past its last day)."""
+    days = sorted((r["record_date"], round(float(r["tot_pub_debt_out_amt"]) / 1e6)) for r in recs)
+    if not days: return []
+    out = []
+    for q in sorted({f"{d[:4]}-{3 * ((int(d[5:7]) - 1) // 3) + 1:02d}-01" for d, _ in days}):
+        y, m = int(q[:4]), int(q[5:7]); end = (datetime(y + (m + 3 > 12), (m + 3 - 1) % 12 + 1, 1) - timedelta(days=1)).date().isoformat()
+        if end > days[-1][0]: continue
+        out.append((q, [v for d, v in days if d <= end][-1]))
+    return out
+
+def fed_debt():
+    since = (datetime.now(timezone.utc) - timedelta(days=3 * 366)).date().isoformat()
+    url = ("https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?filter=record_date:gte:" + since +
+           "&sort=-record_date&page[size]=1500&fields=record_date,tot_pub_debt_out_amt")
+    return parse_fiscal_debt(json.loads(http_bytes(url))["data"])
+
+def parse_exhibit(rows):
+    """Pure. {column letter: [(YYYY-MM-01, $ million)]} from Census's exhibit_history.xlsx (seasonally adjusted, balance of
+    payments basis): a year header row, then month rows; empty months and the 'Jan. - Dec.' totals are skipped.
+    B = balance total, C = goods balance, F = goods exports, I = goods imports."""
+    out, year = {c: [] for c in "BCFI"}, None
+    h = dict(rows)       # the columns are read by position: refuse the file when the headings no longer say what they are
+    if not (any("Balance" in (h.get(3, {}).get(c) or "") for c in "BCD") and any("Exports" in (h.get(3, {}).get(c) or "") for c in "EFG") and any("Imports" in (h.get(3, {}).get(c) or "") for c in "HIJ")
+            and (h.get(4, {}).get("B") or "").strip() == "Total" and all((h.get(4, {}).get(c) or "").startswith("Goods") for c in "CFI")):
+        raise ValueError("Census exhibit_history.xlsx: the column headings are not Balance/Exports/Imports with Total and Goods")
+    for _, r in rows:
+        a = (r.get("A") or "").strip()
+        if re.fullmatch(r"\d{4}", a): year = a; continue
+        m = MONTHS.get(a[:3].lower()) if year and re.fullmatch(r"[A-Za-z]+( \(R\))?", a) else None
+        if m:
+            for c in out:
+                v = _num(r.get(c))
+                if v is not None: out[c].append((f"{year}-{m:02d}-01", v))
+    return out
+
+EXHIBIT = "https://www.census.gov/foreign-trade/statistics/historical/exhibit_history.xlsx"
+def exhibit_series(col):
+    return parse_exhibit(_xml_sheets(http_bytes(EXHIBIT))["exhibit_history"])[col]
+
+def parse_trade_page(html):
+    """Pure. [(YYYY-MM-01, balance = exports - imports, $ million)] from a Census 'Trade in Goods with <country>' page (not seasonally adjusted)."""
+    out = []
+    for m in re.finditer(r"<td id='row\d+'>\s*([A-Z][a-z]+)\s+(\d{4})\s*</td>\s*<td[^>]*>\s*([-\d,.]+)\s*</td>\s*<td[^>]*>\s*([-\d,.]+)\s*</td>\s*<td[^>]*>\s*([-\d,.]+)\s*</td>", html):
+        mo = MONTHS.get(m.group(1)[:3].lower())
+        if mo: out.append((f"{m.group(2)}-{mo:02d}-01", _num(m.group(5))))      # the page's own Balance cell, not a difference of rounded cells
+    return sorted(out)
+
+TRADE_NAME = {"CH": "China", "CA": "Canada", "MX": "Mexico", "JP": "Japan", "KR": "South Korea", "UK": "the United Kingdom", "GE": "Germany", "FR": "France"}
+TRADE_CTY = {"CH": 5700, "CA": 1220, "MX": 2010, "JP": 5880, "KR": 5800, "UK": 4120, "GE": 4280, "FR": 4279}
+def get_trade(code):
+    """'EXPCH:IMPCH' -> [(date, exports - imports in $ million)]: Census's own country page (what FRED copied as EXPCH / IMPCH)."""
+    return parse_trade_page(http_bytes(f"https://www.census.gov/foreign-trade/balance/c{TRADE_CTY[code.split(':')[0][3:]]}.html").decode("utf-8", "replace"))
+
+def parse_mrts_year(rows):
+    """Pure. [(YYYY-MM-01, $ million)] retail and food services total, ADJUSTED block, from one year sheet of mrtssales92-present.xlsx."""
+    head, sa, out = {}, False, []
+    for _, r in rows:
+        b = (r.get("B") or "").strip()
+        if any(re.fullmatch(r"[A-Z][a-z]{2,8}\.? \d{4}(\(\w\))?", (v or "").strip()) for v in r.values()) and not head:
+            head = {c: re.match(r"([A-Z][a-z]{2})[a-z]{0,6}\.? (\d{4})", v.strip()) for c, v in r.items() if re.match(r"[A-Z][a-z]{2,8}\.? \d{4}", v.strip())}
+        if b.upper().startswith("ADJUSTED"): sa = True
+        if sa and b == "Retail and food services sales, total":
+            for c, m in head.items():
+                v = _num(r.get(c))
+                if v is not None: out.append((f"{m.group(2)}-{MONTHS[m.group(1).lower()]:02d}-01", v))
+            break
+    return out
+
+def parse_marts(rows):
+    """Pure. [(YYYY-MM-01, $ million)] the newest months of Census's advance report (Table 1, adjusted columns J, K, L; row 'total')."""
+    by = dict(rows)
+    if not (by.get(6, {}).get("J") or "").strip().lower().startswith("adjusted"): raise ValueError("Census advance retail report: column J is not the adjusted block")
+    tot = next((r for rn, r in rows if rn > 9 and (r.get("B") or "").strip().lower().startswith("total") and "excl" not in (r.get("B") or "").lower()), None)
+    if tot is None or not (by.get(11, {}).get("B") or "").lower().startswith("retail"): raise ValueError("Census advance retail report: the retail and food services total row was not found")
+    yr = int(by[7]["J"]); out, prev = [], 13
+    for c in "JKL":
+        lab = (by[8].get(c) or "").strip(); m = MONTHS.get(lab[:3].lower()); v = _num(tot.get(c))
+        if m is None: continue
+        if m > prev: yr -= 1
+        prev = m
+        if v is not None: out.append((f"{yr}-{m:02d}-01", v))
+    return sorted(out)
+
+def retail_sales():
+    y = datetime.now(timezone.utc).year; have = {}
+    hist = _xml_sheets(http_bytes("https://www.census.gov/retail/mrts/www/mrtssales92-present.xlsx"), {str(y), str(y - 1), str(y - 2)})
+    for rows in hist.values(): have.update(parse_mrts_year(rows))
+    try: have.update(parse_marts(_xml_sheets(http_bytes("https://www.census.gov/retail/marts/www/marts_current.xlsx"), {"Table 1."})["Table 1."]))
+    except Exception as e: print("economy: Census advance retail report failed, using the monthly file only:", repr(e), file=sys.stderr)
+    return sorted(have.items())
+
+def parse_pce(rows):
+    """Pure. [(YYYY-MM-01, $ billion)] personal consumption expenditures (line 1), BEA table 2.8.5 (millions, SAAR), one decimal like the old series."""
+    by = dict(rows); hdr = by[8]; line = next(r for _, r in rows if r.get("A") == "1")
+    return sorted((f"{h[:4]}-{h[5:]}-01", round(float(line[c]) / 1000, 1)) for c, h in hdr.items() if re.fullmatch(r"\d{4}M\d\d", h) and c in line)
+
+def parse_ecb(text):
+    """Pure. [(Friday of the ISO week, EUR million)] Eurosystem total assets (ECB ILM weekly) as the old series dated them."""
+    out = []
+    for r in csv.DictReader(io.StringIO(text)):
+        y, w = r["TIME_PERIOD"].split("-W"); v = _num(r["OBS_VALUE"])
+        if v is not None: out.append((datetime.fromisocalendar(int(y), int(w), 5).date().isoformat(), v))
+    return sorted(out)
+
+def parse_oecd(text, area):
+    """Pure. [(YYYY-MM-01, % a year)] long-term government bond yield of one country from the OECD key economic indicators csv."""
+    return sorted((r["TIME_PERIOD"] + "-01", float(r["OBS_VALUE"])) for r in csv.DictReader(io.StringIO(text)) if r["REF_AREA"] == area and r["OBS_VALUE"])
+
+BTS = ("https://data.bts.gov/resource/bw6n-ddqk.json?$select=obs_date,rail_frt_carloads_d11,rail_frt_intermodal,tsi_freight,truck_d11"
+       "&$order=obs_date%20DESC&$limit=60")
+def parse_bts(recs, field):
+    return sorted((r["obs_date"][:10], float(r[field])) for r in recs if r.get(field) not in (None, ""))
+
+# series -> (publisher label, reader). Anything not here still reads FRED (see get_fred) until the owner rules on it.
+def _bls(sid):
+    def read():
+        rows = bls_all().get(BLS_IDS[sid])
+        if not rows: raise ValueError(f"BLS: no rows for {BLS_IDS[sid]}")       # an empty answer is a failure, not a series
+        return rows
+    return read
+PRIMARY = {
+    "MORTGAGE30US": ("Freddie Mac, Primary Mortgage Market Survey, 30-year fixed rate", lambda: parse_freddie(http_bytes("https://www.freddiemac.com/pmms/docs/PMMS_history.csv").decode("utf-8", "replace"))),
+    "CPIAUCSL": ("U.S. Bureau of Labor Statistics, consumer price index, all urban consumers, seasonally adjusted", _bls("CPIAUCSL")), "UNRATE": ("U.S. Bureau of Labor Statistics, unemployment rate", _bls("UNRATE")),
+    "PAYEMS": ("U.S. Bureau of Labor Statistics, total nonfarm payroll employment", _bls("PAYEMS")), "PCU484121484121": ("U.S. Bureau of Labor Statistics, producer price index, long-distance truckload freight", _bls("PCU484121484121")),
+    "IR": ("U.S. Bureau of Labor Statistics, import price index, all commodities", _bls("IR")), "IQ": ("U.S. Bureau of Labor Statistics, export price index, all commodities", _bls("IQ")),
+    "RSAFS": ("U.S. Census Bureau, monthly retail trade, retail and food services sales", retail_sales),
+    "PCE": ("U.S. Bureau of Economic Analysis, personal consumption expenditures", lambda: parse_pce(_xml_sheets(http_bytes("https://apps.bea.gov/national/Release/XLS/Survey/Section2All_xls.xlsx", timeout=180), {"T20805-M"})["T20805-M"])),
+    "TOTALSL": ("Federal Reserve, G.19 consumer credit, total", lambda: fed_series("G19", "DTCTL.M")), "REVOLSL": ("Federal Reserve, G.19 consumer credit, revolving", lambda: fed_series("G19", "DTCTLR.M")),
+    "M1SL": ("Federal Reserve, H.6 money stock, M1", lambda: fed_series("H6", "M1.M")),
+    "GFDEBTN": ("U.S. Treasury Fiscal Data, total public debt outstanding at quarter end", fed_debt),
+    "BOPGSTB": ("U.S. Census Bureau and Bureau of Economic Analysis, trade in goods and services, balance", lambda: exhibit_series("B")),
+    "RAILFRTCARLOADSD11": ("U.S. Bureau of Transportation Statistics, rail freight carloads", lambda: parse_bts(json.loads(http_bytes(BTS)), "rail_frt_carloads_d11")),
+    "RAILFRTINTERMODAL": ("U.S. Bureau of Transportation Statistics, rail intermodal units", lambda: parse_bts(json.loads(http_bytes(BTS)), "rail_frt_intermodal")),
+    "TSIFRGHT": ("U.S. Bureau of Transportation Statistics, Transportation Services Index, freight", lambda: parse_bts(json.loads(http_bytes(BTS)), "tsi_freight")),
+    "TRUCKD11": ("U.S. Bureau of Transportation Statistics, truck tonnage index", lambda: parse_bts(json.loads(http_bytes(BTS)), "truck_d11")),
+    "WALCL": ("Federal Reserve, H.4.1 total assets", lambda: fed_series("H41", "RESPPMA_N.WW")),
+    "ECBASSETSW": ("European Central Bank, weekly financial statement, total assets", lambda: parse_ecb(http_bytes("https://data-api.ecb.europa.eu/service/data/ILM/W.U2.C.T000000.Z5.Z01?format=csvdata&startPeriod=" + str(datetime.now(timezone.utc).year - 2) + "-01-01").decode("utf-8"))),
+    "DGS2": ("U.S. Treasury, daily par yield curve, 2-year", lambda: treasury_rate("daily_treasury_yield_curve", "2 Yr")),
+    "DFII10": ("U.S. Treasury, daily real yield curve, 10-year", lambda: treasury_rate("daily_treasury_real_yield_curve", "10 YR")),
+}
+OECD_URL = "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_KEI@DF_KEI/DEU+GBR+JPN.M.IRLT.PA.....?startPeriod={y}-01&format=csv"
+for _sid, _area, _nm in (("IRLTLT01DEM156N", "DEU", "Germany"), ("IRLTLT01GBM156N", "GBR", "United Kingdom"), ("IRLTLT01JPM156N", "JPN", "Japan")):
+    PRIMARY[_sid] = ("OECD, long-term interest rate, " + _nm, (lambda a: lambda: parse_oecd(http_bytes(OECD_URL.format(y=datetime.now(timezone.utc).year - 2)).decode("utf-8"), a))(_area))
+
+def get_primary(sid):
+    """(rows, src label) for a series whose publisher's own door is wired in; None when it still reads FRED."""
+    if sid not in PRIMARY: return None
+    who, read = PRIMARY[sid]
+    return _retry(read, tries=1), who
+
+RETRY_AFTER = 1800        # a monthly source that failed is asked again after this many seconds
+MONTHLY_EVERY = 6 * 3600   # monthly and quarterly numbers move once a month: asked every 6 hours (BLS allows 25 calls a day per IP)
 SLOW_EVERY = 840   # seconds: just under 15 minutes, the rhythm the slow sources were asked at before the rounds sped up
 
 def build_economy(prev=None):
     old = {m["key"]: m for g in (prev or {}).get("groups", []) for m in g["members"]}   # last good file, for a series that fails right now
     groups, missing = [], [{"group": g, "name": n, "why": w} for g, n, w in ECON_MISSING]
-    # the rounds come every 3 minutes for the prices (11-10); FRED, the IMF and the BIS publish daily at best, so their
+    # the rounds come every 3 minutes for the prices (11-10); the publishers' files, the IMF and the BIS publish daily at best, so their
     # numbers are re-asked only every SLOW_EVERY and reused from the last file in between (a carried one stays carried)
     slow_at = (prev or {}).get("slow_at", 0); reuse = 0 <= time.time() - slow_at < SLOW_EVERY
+    asked = dict((prev or {}).get("asked") or {})   # {member key: unix time its monthly/quarterly source was last asked}; a BLS refusal counts as asked
     for gkey, gname, gshort, specs in ECON:
         mem = []
         for spec in specs:
             try:
-                if reuse and spec[2] != "y" and spec[0] in old:
-                    mem.append(old[spec[0]])
-                elif spec[2] == "y":
+                slowmo = spec[2] != "y" and spec[6] in ("monthly", "quarterly")
+                fresh = slowmo and 0 <= time.time() - asked.get(spec[0], 0) < MONTHLY_EVERY      # asked within the last 6 hours
+                if spec[2] != "y" and spec[0] in old and (fresh if slowmo else reuse):   # a monthly number follows its own 6-hour clock, the rest the slow round
+                    mem.append(old[spec[0]]); continue          # reused untouched: NOT asked, so its asked time stays what it was
+                if fresh and spec[3] in BLS_IDS: raise ValueError("BLS was asked within the last 6 hours and gave nothing (the keyless quota is 25 calls a day per IP)")
+                if slowmo and spec[3] in BLS_IDS: asked[spec[0]] = int(time.time())     # a BLS refusal counts as asked: no retry every round
+                if spec[2] == "y":
                     try: intr = get(spec[3], "5m", "5d")
                     except Exception: intr = None
-                    mem.append(econ_yahoo(spec, get(spec[3], "1d", "1mo"), intr)); time.sleep(0.3)
+                    m_ = econ_yahoo(spec, get(spec[3], "1d", "1mo"), intr); time.sleep(0.3)
                 elif spec[2] == "i":
-                    mem.append(econ_fred(spec, get_imf(spec[3])))
+                    m_ = econ_fred(spec, get_imf(spec[3]))
                 elif spec[2] == "m":
-                    rows_, src_ = get_sdmx(spec[3]); mem.append(econ_fred(spec, rows_, src_))
+                    rows_, src_ = get_sdmx(spec[3]); m_ = econ_fred(spec, rows_, src_)
                 elif spec[2] == "t":
-                    mem.append(econ_fred(spec, get_trade(spec[3]), "FRED (Census data): exports minus imports, " + spec[3]))
+                    m_ = econ_fred(spec, get_trade(spec[3]), "U.S. Census Bureau, trade in goods with " + TRADE_NAME[spec[3].split(":")[0][3:]])
                 else:
-                    rows_ = get_fred(spec[3]); d_ = ECON_SCALE.get(spec[0])
-                    mem.append(econ_fred(spec, [(t, v / d_) for t, v in rows_] if d_ else rows_))
+                    got_ = get_primary(spec[3])
+                    rows_, src_ = got_ if got_ else (get_fred(spec[3]), None)    # the few series still waiting on a ruling read FRED as before
+                    d_ = ECON_SCALE.get(spec[0])
+                    m_ = econ_fred(spec, [(t, v / d_) for t, v in rows_] if d_ else rows_, src_)
+                if spec[2] != "y" and spec[0] in old and m_["asof"] < old[spec[0]]["asof"]:     # a source never steps a number back in time
+                    raise ValueError(f"newest reading {m_['asof']} is older than the stored {old[spec[0]]['asof']}")
+                if slowmo and spec[3] not in BLS_IDS: asked[spec[0]] = int(time.time())
+                mem.append(m_)
             except Exception as e:      # one dead series never blocks the rest, and is never faked
-                print(f"economy {spec[1]} failed: {e}", file=sys.stderr)
+                if slowmo and spec[3] not in BLS_IDS: asked[spec[0]] = int(time.time()) - (MONTHLY_EVERY - RETRY_AFTER)      # a failed read is tried again in 30 minutes, not every round
+                print(f"economy {spec[1]} ({spec[3]}) failed: {type(e).__name__}: {e}", file=sys.stderr)
                 if spec[0] in old:      # keep its last real reading: it still carries its own as-of date, so the page
                     mem.append(dict(old[spec[0]], carried=True))   # says "closed / monthly Aug" and never passes it off as fresh
-                else: missing.append({"group": gkey, "name": spec[1], "why": f"fetch failed: {e}"})
+                else: missing.append({"group": gkey, "name": spec[1], "why": f"fetch failed: {type(e).__name__}: {e}"})
         groups.append({"key": gkey, "name": gname, "short": gshort, "members": mem})
     for g in groups:
         for m in g["members"]: m["short"] = ECON_SHORT.get(m["key"], m["name"])
-    return {"generated_at": int(time.time()), "source": "Yahoo Finance (delayed futures and yields), FRED and the IMF World Economic Outlook (each series at its own release rhythm)",
-            "slow_at": slow_at if reuse else int(time.time()), "groups": groups, "missing": missing}
+    return {"generated_at": int(time.time()), "source": "Yahoo Finance (delayed futures and yields); the Federal Reserve, U.S. Treasury, Bureau of Labor Statistics, Census Bureau, Bureau of Economic Analysis, Bureau of Transportation Statistics, ECB, OECD and Freddie Mac for the slow numbers; the IMF and BIS; FRED for a few series still being moved to their publishers (each series at its own release rhythm)",
+            "slow_at": slow_at if reuse else int(time.time()), "asked": asked, "groups": groups, "missing": missing}
 
 def selfcheck():
     # two ET days: 09-24 (daily close 100) then 09-25 session 101 -> 103, one null bar
@@ -795,14 +1082,14 @@ def selfcheck():
     except ValueError: pass                                                                       # nor is one reading
     # a source that is down: the series keeps its last REAL reading (marked carried, its own date intact);
     # one with no earlier reading is listed as missing with the reason; nothing is invented either way
-    g = globals(); real = (g["get"], g["get_fred"])
+    g = globals(); real = (g["get"], g["get_fred"], g["get_primary"], g["get_trade"])
     def down(*a, **k): raise OSError("down")
-    g["get"], g["get_fred"] = down, down
+    g["get"], g["get_fred"], g["get_primary"], g["get_trade"] = down, down, down, down
     try:
         prev_e = {"groups": [{"members": [{"key": "brent", "name": "Brent crude", "last": 98.6, "asof": "2026-09-28", "freq": "5min"}]}]}
         out = build_economy(prev_e)
     finally:
-        g["get"], g["get_fred"] = real
+        g["get"], g["get_fred"], g["get_primary"], g["get_trade"] = real
     energy = out["groups"][0]["members"]
     assert [m["key"] for m in energy] == ["brent"] and energy[0]["carried"] and energy[0]["last"] == 98.6, energy
     assert any(x["name"] == "WTI crude" and "down" in x["why"] for x in out["missing"]) and not any(x["name"] == "Brent crude" for x in out["missing"]), out["missing"]
@@ -811,7 +1098,7 @@ def selfcheck():
     kept = {"key": slow_spec[0], "name": slow_spec[1], "last": 1.5, "asof": "2026-09-01", "freq": "monthly"}
     asked = []
     def spy(*a, **k): asked.append(a); raise OSError("down")
-    doors = ("get_fred", "get_imf", "get_sdmx", "get_csv"); real_d = [g[d] for d in doors]
+    doors = ("get_fred", "get_primary", "get_trade", "get_imf", "get_sdmx", "get_csv"); real_d = [g[d] for d in doors]
     g["get"] = spy; g.update({d: down for d in doors})
     try:
         out = build_economy({"slow_at": int(time.time()) - 60, "groups": [{"members": [kept, prev_e["groups"][0]["members"][0]]}]})
@@ -822,7 +1109,121 @@ def selfcheck():
     assert [(m["key"], m.get("carried")) for m in got] == [("brent", True), (slow_spec[0], None)] and asked, (got, len(asked))   # the price was asked (and carried: its door is down), the slow number was not
     assert out["slow_at"] < int(time.time()) - 30 and late["slow_at"] >= int(time.time()) - 5, (out["slow_at"], late["slow_at"])
     assert [m for gr in late["groups"] for m in gr["members"]][0].get("carried"), late   # past SLOW_EVERY the source IS asked again
-    print("✓ fetch selfcheck: 37 asserts")
+    # the publishers' own files (offline fixtures shaped like the real ones)
+    assert parse_freddie("date,pmms30,pmms30p\n12/17/2026,7.15,\n12/24/2026,7.21,\n12/31/2026,,\n") == [("2026-12-17", 7.15), ("2026-12-24", 7.21)]
+    bl = {"status": "REQUEST_SUCCEEDED", "Results": {"series": [{"seriesID": "X", "data": [{"year": "2026", "period": "M11", "value": "4.0"}, {"year": "2026", "period": "M10", "value": "-"}, {"year": "2026", "period": "M13", "value": "9"}, {"year": "2026", "period": "M09", "value": "4.1"}]}]}}
+    assert parse_bls(bl) == {"X": [("2026-09-01", 4.1), ("2026-11-01", 4.0)]}                           # a dash is no reading; M13 is the annual average
+    try: parse_bls({"status": "REQUEST_NOT_PROCESSED", "message": ["daily threshold reached"]}); assert False
+    except ValueError: pass                                                                            # the quota refusal raises: the member keeps its old value
+    fed = [["Series Description", "a", "b"], ["Unit:", "u", "u"], ["Multiplier:", "1", "1"], ["Currency:", "USD", "USD"],
+           ["Unique Identifier:", "H6/H6_M1/M1.M", "H6/H6_M1/MCU_N.M"], ["Time Period", "M1.M", "MCU_N.M"], ["2026-10", "20167.2", "1"], ["2026-11", "20243.7", "ND"]]
+    assert parse_fed(fed, "M1.M") == [("2026-10-01", 20167.2), ("2026-11-01", 20243.7)] and parse_fed(fed, "MCU_N.M") == [("2026-10-01", 1.0)]
+    assert parse_treasury('Date,"1 Mo","2 Yr"\n12/29/2026,4.34,4.85\n12/28/2026,4.36,\n12/24/2026,4.4,4.85\n', "2 Yr") == [("2026-12-24", 4.85), ("2026-12-29", 4.85)]
+    deb = [{"record_date": d, "tot_pub_debt_out_amt": str(v * 1e6)} for d, v in (("2026-03-30", 1), ("2026-03-31", 2), ("2026-06-30", 3), ("2026-07-01", 4), ("2026-08-03", 5))]
+    assert parse_fiscal_debt(deb) == [("2026-01-01", 2.0), ("2026-04-01", 3.0)], parse_fiscal_debt(deb)   # first-day-of-quarter dating, the open quarter is not a reading
+    hdr = [(3, {"C": "Balance", "F": "Exports", "I": " Imports"}), (4, {"B": "Total", "C": "Goods (1)", "F": "Goods (1)", "I": "Goods (1)"})]
+    ex = hdr + [(5, {"A": "2026"}), (6, {"A": "Jan. - Oct.", "B": "9"}), (7, {"A": "April (R)", "B": "-1", "C": "-2", "F": "5", "I": "7"}), (8, {"A": "November", "B": ""})]
+    try: parse_exhibit([(3, {"C": "Balance"})] + ex[2:]); assert False
+    except ValueError: pass                                                                            # headings moved: refuse, never read the wrong column
+    assert parse_exhibit(ex)["C"] == [("2026-04-01", -2.0)] and parse_exhibit(ex)["B"] == [("2026-04-01", -1.0)] and parse_exhibit(ex)["I"] == [("2026-04-01", 7.0)]
+    pg = "<td id='row5'>  October   2026  </td>\n<td headers='a' align='right'>   12,213.1  </td>\n<td headers='b'>  32,782.2  </td><td>-20,569.1</td><td id='row6'><b> TOTAL     2026</b></td>"
+    assert parse_trade_page(pg) == [("2026-10-01", -20569.1)]                                         # the page's own Balance cell
+    assert parse_pce([(8, {"D": "2026M10", "E": "2026M11", "A": "Line"}), (9, {"A": "1", "D": "22543541", "E": "22632764"})]) == [("2026-10-01", 22543.5), ("2026-11-01", 22632.8)]
+    assert parse_ecb("TIME_PERIOD,OBS_VALUE\n2026-W51,5905921\n") == [("2026-12-18", 5905921.0)]       # the Friday of the ISO week
+    assert parse_oecd("REF_AREA,TIME_PERIOD,OBS_VALUE\nDEU,2026-11,3.2955\nGBR,2026-11,5.1\n", "DEU") == [("2026-11-01", 3.2955)]
+    assert parse_bts([{"obs_date": "2026-10-01T00:00:00.000", "tsi_freight": "136.4"}, {"obs_date": "2026-09-01T00:00:00.000"}], "tsi_freight") == [("2026-10-01", 136.4)]
+    mr = [(6, {"J": "Adjusted2"}), (7, {"J": "2026"}), (8, {"J": "Nov.3", "K": "Oct.", "L": "Sept."}), (11, {"B": "Retail & food services, "}), (12, {"B": "  total ………", "J": "748738", "K": "748693", "L": "746553"})]
+    assert parse_marts(mr) == [("2026-09-01", 746553.0), ("2026-10-01", 748693.0), ("2026-11-01", 748738.0)]
+    shifted = [(6, {"J": "Adjusted2"}), (7, {"J": "2026"}), (8, {"J": "Nov.3", "K": "Oct.", "L": "Sept."}), (11, {"B": "Retail & food services, "}), (12, {"B": "Total (excl. motor vehicle & parts) …", "J": "1", "K": "1", "L": "1"})]
+    try: parse_marts(shifted); assert False
+    except ValueError: pass                                                                            # a shifted row must not be read as the total
+    assert parse_marts([(6, {"J": "Adjusted2"}), (7, {"J": "2027", "K": "2026"}), (8, {"J": "Jan.3", "K": "Dec.", "L": "Nov."}), (11, {"B": "Retail & food services, "}), (12, {"B": "total", "J": "3", "K": "2", "L": "1"})]) == [("2026-11-01", 1.0), ("2026-12-01", 2.0), ("2027-01-01", 3.0)]
+    assert parse_mrts_year([(5, {"C": "Sept. 2026", "D": "June 2026", "E": "September 2027"}), (6, {"B": "ADJUSTED"}), (7, {"B": "Retail and food services sales, total", "C": "1", "D": "2", "E": "3"})]) == [("2026-09-01", 1.0), ("2026-06-01", 2.0), ("2027-09-01", 3.0)]
+    mj = [(5, {"C": "Jan. 2026", "D": "Feb. 2026(p)"}), (6, {"B": "ADJUSTED(2)"}), (7, {"B": "Retail and food services sales, total", "C": "1", "D": "2", "E": "3"})]
+    assert parse_mrts_year([(4, {"B": "NOT ADJUSTED"}), (5, {"C": "Jan. 2026", "D": "Feb. 2026(p)", "E": "May 2026"}), (6, {"B": "Retail and food services sales, total", "C": "9"})] + mj[1:]) == [("2026-01-01", 1.0), ("2026-02-01", 2.0), ("2026-05-01", 3.0)]
+    assert set(PRIMARY) <= {s[3] for _, _, _, sp in ECON for s in sp if s[2] == "f"} and BLS_IDS.keys() <= PRIMARY.keys()
+    # M1: a new year's Treasury file answers 404 until its first business day: fall back to the year before; raise only when both fail
+    head = 'Date,"1 Mo","2 Yr"\n'; old_y = head + "12/30/2026,4.4,4.8\n12/31/2026,4.4,4.85\n"
+    def tsy_case(new_year):
+        saved = g["http_bytes"]
+        def fake(url, *a, **k):
+            if f"/{datetime.now(timezone.utc).year}/" in url:
+                if isinstance(new_year, Exception): raise new_year
+                return new_year.encode()
+            return old_y.encode()
+        g["http_bytes"] = fake
+        try: return treasury_rate("daily_treasury_yield_curve", "2 Yr")
+        finally: g["http_bytes"] = saved
+    cur = f"{datetime.now(timezone.utc).year}"
+    assert tsy_case(urllib.error.HTTPError("u", 404, "nf", {}, None))[-1] == ("2026-12-31", 4.85)      # 404
+    assert tsy_case(head)[-1] == ("2026-12-31", 4.85) and tsy_case("")[-1] == ("2026-12-31", 4.85)     # header only, empty body
+    assert tsy_case(head + "01/04/2027,4.3,4.81\n")[-2:] == [("2026-12-31", 4.85), ("2027-01-04", 4.81)]  # one row: the year before fills in
+    assert tsy_case("<html>Page not found</html>")[-1] == ("2026-12-31", 4.85)
+    saved = g["http_bytes"]
+    def dead(url, *a, **k): raise OSError("down")
+    g["http_bytes"] = dead
+    try: treasury_rate("daily_treasury_yield_curve", "2 Yr"); assert False
+    except OSError: pass                                                                                # both years fail: it raises
+    finally: g["http_bytes"] = saved
+    # the xlsx reader: sheet found through the workbook's relationships, inline strings, no phonetic runs
+    import zipfile
+    bx = io.BytesIO()
+    with zipfile.ZipFile(bx, "w") as z:
+        z.writestr("xl/workbook.xml", '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Second" sheetId="9" r:id="rId7"/></sheets></workbook>')
+        z.writestr("xl/_rels/workbook.xml.rels", '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId7" Target="worksheets/data.xml"/></Relationships>')
+        z.writestr("xl/sharedStrings.xml", '<sst xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><si><r><t>Sh</t></r><r><t>ared</t></r><rPh><t>PHONETIC</t></rPh></si></sst>')
+        z.writestr("xl/worksheets/data.xml", '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetData><row r="1"><c r="A1" t="s"><v>0</v></c><c r="B1" t="inlineStr"><is><t>inline</t></is></c><c r="C1"><v>2.5</v></c></row></sheetData></worksheet>')
+    assert _xml_sheets(bx.getvalue()) == {"Second": [(1, {"A": "Shared", "B": "inline", "C": "2.5"})]}
+    try: parse_bls({"status": "REQUEST_SUCCEEDED", "Results": {"series": []}}); assert False
+    except ValueError: pass                                                                            # an answer with no series is a failure
+    # H1 + M2: a monthly number is re-asked every MONTHLY_EVERY (not pushed forward by the rounds that reuse it), and a source never steps a number back
+    mspec = [sp_ for _, _, _, sp in ECON for sp_ in sp if sp_[2] != "y"]
+    t_now = [1_800_000_000.0]; real_time = time.time; real_sleep = time.sleep
+    calls_ = {}; stale_rows = {"on": False}
+    def rows_fake(spec):
+        return [("2026-06-01", 1.0), ("2026-07-01", 2.0)] if not stale_rows["on"] else [("2026-05-01", 1.0), ("2026-06-01", 2.0)]
+    by_sid = {sp_[3]: sp_ for sp_ in mspec}
+    def f_primary(sid):
+        if sid not in PRIMARY: return None       # the FRED stub counts that ask
+        calls_[sid] = calls_.get(sid, 0) + 1
+        return rows_fake(by_sid[sid]), "x"
+    def f_fred(sid): calls_[sid] = calls_.get(sid, 0) + 1; return rows_fake(by_sid[sid])
+    def f_trade(code): calls_[code] = calls_.get(code, 0) + 1; return rows_fake(None)
+    def f_imf(code): calls_[code] = calls_.get(code, 0) + 1; return rows_fake(None)
+    def f_sdmx(code): calls_[code] = calls_.get(code, 0) + 1; return rows_fake(None), "x"
+    def no_yahoo(*a, **k): raise OSError("off")
+    keep_ = {n_: g[n_] for n_ in ("get_primary", "get_fred", "get_trade", "get_imf", "get_sdmx", "get")}
+    g.update(get_primary=f_primary, get_fred=f_fred, get_trade=f_trade, get_imf=f_imf, get_sdmx=f_sdmx, get=no_yahoo)
+    time.time = lambda: t_now[0]; time.sleep = lambda s_: None
+    import contextlib
+    try:
+        with contextlib.redirect_stderr(io.StringIO()):
+            first = build_economy(None)
+            slow_keys = [sp_[0] for sp_ in mspec if sp_[6] in ("monthly", "quarterly")]
+            assert slow_keys and all(k in first["asked"] for k in slow_keys if k not in ()), "monthly numbers get an asked time"
+            # asked 5h57m ago, rounds 3 minutes apart: the first round reuses (the slow round is fresh), the second must ask
+            prev_ = json.loads(json.dumps(first)); prev_["asked"] = {k: int(t_now[0]) - (5 * 3600 + 57 * 60) for k in slow_keys}; prev_["slow_at"] = int(t_now[0]) - 900
+            calls_.clear(); r1 = build_economy(prev_)
+            assert not any(calls_.get(sp_[3]) for sp_ in mspec if sp_[0] in slow_keys), "asked 5h57m ago: not asked yet"
+            assert r1["asked"] == prev_["asked"], "a reused number keeps its old asked time (the stamp is not pushed forward)"
+            t_now[0] += 180; r2 = build_economy(json.loads(json.dumps(r1)))
+            assert all(calls_.get(sp_[3] if sp_[2] not in "t" else sp_[3]) for sp_ in mspec if sp_[0] in slow_keys), "after 6h the door is asked"
+            # a 30-hour simulation, a round every 3 minutes: each monthly source is asked about 5 times
+            calls_.clear(); cur_ = json.loads(json.dumps(first))
+            for _ in range(600):
+                t_now[0] += 180; cur_ = json.loads(json.dumps(build_economy(cur_)))
+            mult_ = {}
+            for sp_ in mspec:
+                if sp_[0] in slow_keys: mult_[sp_[3]] = mult_.get(sp_[3], 0) + 1      # two members may read the same series: each asks once per 6 hours
+            counts = [calls_.get(k_, 0) / m_ for k_, m_ in mult_.items()]
+            assert all(5 <= c <= 6 for c in counts), {k_: calls_.get(k_) for k_, m_ in mult_.items() if calls_.get(k_, 0) / m_ > 6}
+            # M2: a source whose newest reading is older than the stored one is kept (carried), never stepped back
+            stale_rows["on"] = True; t_now[0] += 7 * 3600
+            back = build_economy(json.loads(json.dumps(cur_)))
+            assert all(m["asof"] == "2026-07-01" for gr in back["groups"] for m in gr["members"] if m["key"] in slow_keys) and all(m.get("carried") for gr in back["groups"] for m in gr["members"] if m["key"] in slow_keys)
+    finally:
+        time.time = real_time; time.sleep = real_sleep; g.update(keep_)
+    print("✓ fetch selfcheck: 71 asserts")
 
 if __name__ == "__main__":
     if "--selfcheck" in sys.argv: selfcheck(); sys.exit(0)

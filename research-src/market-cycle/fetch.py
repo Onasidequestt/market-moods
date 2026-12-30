@@ -9,11 +9,13 @@ Sources (all public, no key):
   shiller Robert Shiller's monthly stock market data (ie_data.xls, sheet "Data"), the cyclically adjusted price to
           earnings ratio (CAPE) since 1881. The file is an old binary Excel file, read here with a small built-in reader.
             page https://shillerdata.com/  (the file link on that page; it moves when the file is updated)
-  fred    Federal Reserve Bank of St. Louis FRED public CSV, monthly:
-            GS10 (10-year Treasury yield), TB3MS (3-month Treasury bill), BAA (Moody's Baa corporate bond yield),
-            UNRATE (unemployment rate, BLS), FEDFUNDS (effective federal funds rate), PERMIT (new private housing
-            units authorized by building permits, Census), USREC (NBER recession months)
-            https://fred.stlouisfed.org/graph/fredgraph.csv?id=<SERIES>
+  fred    (the key keeps this name; the page reads src.fred) monthly series from their publishers:
+            GS10 (10-year Treasury yield), TB3MS (3-month Treasury bill, secondary market, discount basis), FEDFUNDS (effective
+            federal funds rate): Federal Reserve H.15 monthly, Data Download Program csv
+            PERMIT (new private housing units authorized, seasonally adjusted): Census permits_cust.xlsx
+            UNRATE (unemployment rate): BLS API v1, one request a run (the latest 10 years laid over the stored history)
+            USREC (recession months): derived from the NBER turning-point list kept in NBER below
+            BAA (Moody's Baa corporate bond yield): still FRED's public CSV, until the owner rules on it
   margin  FINRA margin debt, read from data/borrowed-and-cash.json, already published on this site (since 1997).
 
 A block that fails keeps its last published numbers and the reason goes to stderr. The file is written only when a
@@ -31,17 +33,18 @@ MARGIN = os.path.join(ROOT, "data", "borrowed-and-cash.json")
 YAHOO = "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&period1=-1325635200&period2={end}"
 SHILLER_PAGE = "https://shillerdata.com/"
 FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={id}"
-FRED_IDS = ["GS10", "TB3MS", "BAA", "UNRATE", "FEDFUNDS", "PERMIT", "USREC"]
+FRED_IDS = ["BAA"]       # the one series still read from FRED (Moody's Baa; waiting on the owner's ruling)
 BEAR, CORR = 0.20, 0.10          # the two round rules: a fall of 20% (bear market) and of 10% (correction)
 
 def log(*a): print(*a, file=sys.stderr, flush=True)
 
-def get(url, tries=3, timeout=60, ua="Mozilla/5.0 market-moods research"):
+def get(url, tries=3, timeout=60, ua="Mozilla/5.0 market-moods research", data=None, ctype=None):
     last = None
     for i in range(tries):
         try:
             hd = {"User-Agent": ua} if ua else {}
-            with urllib.request.urlopen(urllib.request.Request(url, headers=hd), timeout=timeout) as r: return r.read()
+            if ctype: hd["Content-Type"] = ctype
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=hd), timeout=timeout) as r: return r.read()
         except Exception as e:
             last = e
             if i < tries - 1: time.sleep(3 + 5 * i)
@@ -318,7 +321,159 @@ def build_shiller(old):
     if len(ms) < 1500 or ms[0] > "1882": raise ValueError(f"shiller: only {len(ms)} CAPE months")
     return {"months": ms, "cape": [cape[m] for m in ms], "url": url.split("?")[0]}
 
-# ---------- FRED ----------
+# ---------- the publishers' own files (the series FRED used to supply) ----------
+# H.15 monthly (Federal Reserve Data Download), Census building permits, BLS, and NBER's turning-point table. The key
+# "fred" stays in the file because the page reads src.fred; the numbers no longer come from FRED.
+H15M = ("https://www.federalreserve.gov/datadownload/Output.aspx?rel=H15&series=d7e27b7b09a3a7feae95b9c61781fcd8&lastobs=&from=&to="
+        "&filetype=csv&label=include&layout=seriescolumn&type=package")
+H15_COLS = {"GS10": "RIFLGFCY10_N.M", "TB3MS": "RIFSGFSM03_N.M", "FEDFUNDS": "RIFSPFF_N.M"}   # 10-year constant maturity; 3-month bill secondary market, DISCOUNT basis; effective funds rate
+PERMITS = "https://www.census.gov/construction/nrc/xls/permits_cust.xlsx"
+BLS = "https://api.bls.gov/publicAPI/v1/timeseries/data/"
+BLS_FROM = 1948        # first year of the unemployment rate
+# NBER business cycle turning points (https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions, "Permission to
+# copy is granted, provided attribution of source is given."): (peak month, trough month). The table was last updated 03/14/2023;
+# add a pair here when the NBER's committee dates a new one.
+NBER = [("1857-06", "1858-12"), ("1860-10", "1861-06"), ("1865-04", "1867-12"), ("1869-06", "1870-12"), ("1873-10", "1879-03"),
+        ("1882-03", "1885-05"), ("1887-03", "1888-04"), ("1890-07", "1891-05"), ("1893-01", "1894-06"), ("1895-12", "1897-06"),
+        ("1899-06", "1900-12"), ("1902-09", "1904-08"), ("1907-05", "1908-06"), ("1910-01", "1912-01"), ("1913-01", "1914-12"),
+        ("1918-08", "1919-03"), ("1920-01", "1921-07"), ("1923-05", "1924-07"), ("1926-10", "1927-11"), ("1929-08", "1933-03"),
+        ("1937-05", "1938-06"), ("1945-02", "1945-10"), ("1948-11", "1949-10"), ("1953-07", "1954-05"), ("1957-08", "1958-04"),
+        ("1960-04", "1961-02"), ("1969-12", "1970-11"), ("1973-11", "1975-03"), ("1980-01", "1980-07"), ("1981-07", "1982-11"),
+        ("1990-07", "1991-03"), ("2001-03", "2001-11"), ("2007-12", "2009-06"), ("2020-02", "2020-04")]
+NBER_FIRST = "1854-12"    # the first trough in the table: the series starts there
+
+def parse_fed(text, col):
+    """{YYYY-MM: value} of the column whose Unique Identifier ends in /<col> from a Federal Reserve Data Download csv
+    (5 header rows, then 'Time Period'); 'ND' and blanks are dropped."""
+    import csv, io
+    rows = list(csv.reader(io.StringIO(text.lstrip("\ufeff"))))
+    i = next((k for k, u in enumerate(rows[4] if len(rows) > 5 else []) if u.strip().endswith("/" + col)), None)
+    if i is None: raise ValueError(f"Federal Reserve Data Download: no column {col} (the file's layout changed)")
+    out = {}
+    for r in rows[6:]:
+        try: out[r[0][:7]] = float(r[i])
+        except (ValueError, IndexError): pass
+    return out
+
+def xlsx_rows(b, sheet):
+    """[(row number, {column letter: text})] of one sheet of an .xlsx (zip + xml, stdlib only). The sheet's file is found through the
+    workbook's own relationships, inline strings are read, and phonetic runs are ignored."""
+    import io, zipfile, posixpath, xml.etree.ElementTree as ET
+    ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+    rid = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
+    z = zipfile.ZipFile(io.BytesIO(b))
+    def text(si):      # <t> directly, or the <t> of each run <r>; never the phonetic <rPh>
+        return "".join((c.text or "") if c.tag == ns + "t" else "".join((t.text or "") for t in c.findall(ns + "t")) if c.tag == ns + "r" else "" for c in si)
+    ss = [text(si) for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall(ns + "si")] if "xl/sharedStrings.xml" in z.namelist() else []
+    rels = {r.get("Id"): r.get("Target") for r in ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))}
+    sh = next((s for s in ET.fromstring(z.read("xl/workbook.xml")).find(ns + "sheets") if s.get("name") == sheet), None)
+    if sh is None: raise ValueError(f"the workbook has no sheet '{sheet}'")
+    t = rels[sh.get(rid)]; path = t.lstrip("/") if t.startswith("/") else posixpath.normpath("xl/" + t)
+    rows = []
+    for r in ET.fromstring(z.read(path)).iter(ns + "row"):
+        row = {}
+        for c in r.findall(ns + "c"):
+            col = re.match(r"[A-Z]+", c.get("r")).group(0)
+            if c.get("t") == "inlineStr":
+                i = c.find(ns + "is")
+                if i is not None: row[col] = text(i)
+                continue
+            v = c.find(ns + "v")
+            if v is not None: row[col] = ss[int(v.text)] if c.get("t") == "s" else v.text
+        rows.append((int(r.get("r")), row))
+    return rows
+
+def parse_permits(rows):
+    """{YYYY-MM: thousands of units, seasonally adjusted annual rate} from the 'Seasonally Adjusted' sheet: column A is an Excel date, B the US total."""
+    out = {}
+    for _, r in rows:
+        a = r.get("A") or ""
+        if a.isdigit() and r.get("B"):
+            try: out[(date(1899, 12, 30) + timedelta(days=int(a))).strftime("%Y-%m")] = float(r["B"])
+            except ValueError: pass
+    return out
+
+SOURCE_OF = {"GS10": "Federal Reserve H.15, " + H15M, "TB3MS": "Federal Reserve H.15, " + H15M, "FEDFUNDS": "Federal Reserve H.15, " + H15M,
+             "PERMIT": "Census Bureau, " + PERMITS, "UNRATE": "BLS, " + BLS, "USREC": "NBER turning points (hand-kept list)", "BAA": "FRED (not moved yet)"}
+
+def parse_bls(doc):
+    """{YYYY-MM: value}. A refusal (daily quota) says so in `message`: raise, never return an empty series."""
+    if doc.get("status") != "REQUEST_SUCCEEDED": raise ValueError("BLS: " + "; ".join(doc.get("message") or [str(doc.get("status"))])[:200])
+    if not (doc.get("Results") or {}).get("series") or not doc["Results"]["series"][0].get("data"): raise ValueError("BLS: empty answer")
+    return {f"{d['year']}-{d['period'][1:]}": float(d["value"]) for d in doc["Results"]["series"][0]["data"]
+            if re.fullmatch(r"M(0[1-9]|1[0-2])", d["period"]) and d["value"] not in ("-", "")}
+
+def bls_unrate(have, call=None):
+    """BLS API v1 (no key, 25 calls a day per IP, 10 years per call). A normal run asks ONE call for the latest 10 years and lays it over the
+    stored history. With no stored history it walks back in 10-year windows to 1948 (one-off backfill). A refusal raises."""
+    call = call or (lambda y0, y1: parse_bls(json.loads(get(BLS, tries=1, data=json.dumps({"seriesid": ["LNS14000000"], "startyear": str(y0), "endyear": str(y1)}).encode(), ctype="application/json"))))
+    y = datetime.now(timezone.utc).year; out = dict(have); y1 = y
+    while True:
+        y0 = max(BLS_FROM, y1 - 9)
+        out.update(call(y0, y1))
+        if len(have) >= 400 or y0 <= BLS_FROM: break
+        y1 = y0 - 1; time.sleep(1)
+    return out
+
+def usrec(last):
+    """{YYYY-MM: 0 or 1} from the turning points: 1 from the month after a peak through its trough month (the NBER's convention), 0 elsewhere,
+    from December 1854 through `last`."""
+    rec = {NBER_FIRST}     # the table opens on a trough: that month ends a contraction whose peak it does not list
+    for pk, tr in NBER: rec.update(mrange(mnext(pk), tr))
+    return {m: 1.0 if m in rec else 0.0 for m in mrange(NBER_FIRST, last)}
+
+def _block(d, start):
+    ms = sorted(m for m in d if m >= start)
+    return {"s": ms[0], "v": [d.get(m) for m in mrange(ms[0], ms[-1])]}
+
+def not_shorter(sid, new, old):
+    """Raise if a block would end earlier, start later or hold fewer months than the stored one: stored history never shrinks."""
+    if not old: return new
+    n_end = mnext(new["s"], len(new["v"]) - 1); o_end = mnext(old["s"], len(old["v"]) - 1)
+    if n_end < o_end or new["s"] > old["s"] or len(new["v"]) < len(old["v"]):
+        raise ValueError(f"{sid}: the publisher's file runs {new['s']} to {n_end} but the stored numbers run {old['s']} to {o_end}")
+    return new
+
+def build_fred(old):
+    old = old or {}; out = {}
+    def keep(sid, why):
+        log("market-cycle source for", sid, f"({SOURCE_OF.get(sid, '?')}) failed, keeping the last numbers:", f"{type(why).__name__}: {why}")
+        if not old.get(sid): raise why
+        out[sid] = old[sid]
+    start = lambda sid: (old.get(sid) or {}).get("s", "0000")          # each series keeps the first month it already shows
+    try:
+        txt = get(H15M, timeout=90).decode("utf-8"); time.sleep(1)
+        for sid, col in H15_COLS.items():
+            d = parse_fed(txt, col)
+            if len(d) < 400: raise ValueError(f"{sid}: too few months")
+            out[sid] = not_shorter(sid, _block(d, start(sid)), old.get(sid))
+    except Exception as e:
+        for sid in H15_COLS:
+            if sid not in out: keep(sid, e)
+    try:
+        d = parse_permits(xlsx_rows(get(PERMITS, timeout=90), "Seasonally Adjusted")); time.sleep(1)
+        if len(d) < 400: raise ValueError("PERMIT: too few months")
+        out["PERMIT"] = not_shorter("PERMIT", _block(d, start("PERMIT")), old.get("PERMIT"))
+    except Exception as e: keep("PERMIT", e)
+    try:
+        have = {m: v for m, v in zip(mrange(old["UNRATE"]["s"], mnext(old["UNRATE"]["s"], len(old["UNRATE"]["v"]) - 1)), old["UNRATE"]["v"]) if v is not None} if old.get("UNRATE") else {}
+        d = bls_unrate(have)
+        if len(d) < 400: raise ValueError("UNRATE: too few months")
+        out["UNRATE"] = not_shorter("UNRATE", _block(d, BLS_FROM and f"{BLS_FROM}-01"), old.get("UNRATE"))
+    except Exception as e: keep("UNRATE", e)
+    try:
+        if "GS10" not in out: raise ValueError("no month axis")
+        last = mnext(out["GS10"]["s"], len(out["GS10"]["v"]) - 1)
+        d = usrec(last); out["USREC"] = {"s": NBER_FIRST, "v": [d[m] for m in mrange(NBER_FIRST, last)]}
+    except Exception as e: keep("USREC", e)
+    if "BAA" in FRED_IDS:      # not moved yet (Moody's has no free file; waiting on the owner's ruling): still FRED's CSV
+        try:
+            d = parse_fred(get(FRED.format(id="BAA"), timeout=60, ua=None).decode())     # FRED refuses made-up User-Agents
+            if len(d) < 400: raise ValueError("BAA: too few months")
+            ms = sorted(d); out["BAA"] = {"s": ms[0], "v": [d.get(m) for m in mrange(ms[0], ms[-1])]}
+        except Exception as e: keep("BAA", e)
+    return out
+
 def parse_fred(text):
     out = {}
     for line in text.splitlines()[1:]:
@@ -326,19 +481,6 @@ def parse_fred(text):
         if len(p) == 2 and re.match(r"\d{4}-\d\d", p[0]):
             try: out[p[0][:7]] = float(p[1])
             except ValueError: pass
-    return out
-
-def build_fred(old):
-    out = {}
-    for sid in FRED_IDS:
-        try:
-            d = parse_fred(get(FRED.format(id=sid), timeout=60, ua=None).decode())     # FRED refuses made-up User-Agents
-            if len(d) < 400: raise ValueError(f"{sid}: too few months")
-            ms = sorted(d); out[sid] = {"s": ms[0], "v": [d.get(m) for m in mrange(ms[0], ms[-1])]}
-        except Exception as e:
-            log("fred", sid, "failed, keeping the last numbers:", repr(e))
-            if not (old or {}).get(sid): raise
-            out[sid] = old[sid]
     return out
 
 def build_margin(old):
@@ -549,7 +691,45 @@ def selfcheck():
     fw = fwd([100.0 + i for i in range(60)], st)
     assert fw["all"]["n"] == 48 and fw["r"]["n"] == 30 and fw["f"] is None and fw["s"] is None   # 18 falling months: under 24
     assert fw["r"]["mean"] == round(sum(100 * (112 + i) / (100 + i) - 100 for i in range(30)) / 30, 1) and fw["r"]["up"] == 100.0
-    assert parse_fred("date,X\n2026-09-01,3.5\n2026-10-01,.\n") == {"2026-09": 3.5}
+    assert parse_fred("date,X\n2026-09-01,3.5\n2026-10-01,.\n") == {"2026-09": 3.5}            # BAA, still FRED's
+    h15 = "Series Description,a,b\nUnit:,x,x\nMultiplier:,1,1\nCurrency:,NA,NA\nUnique Identifier:,H15/H15/RIFLGFCY10_N.M,H15/H15/RIFSGFSM03_N.M\nTime Period,RIFLGFCY10_N.M,RIFSGFSM03_N.M\n2026-10,4.99,4.05\n2026-11,4.97,ND\n"
+    assert parse_fed(h15, "RIFLGFCY10_N.M") == {"2026-10": 4.99, "2026-11": 4.97} and parse_fed(h15, "RIFSGFSM03_N.M") == {"2026-10": 4.05}
+    assert parse_permits([(5, {"A": "Month"}), (7, {"A": "21916", "B": "1092"}), (8, {"A": "21947", "B": "1088"}), (9, {"A": "note"})]) == {"1960-01": 1092.0, "1960-02": 1088.0}
+    bl = {"status": "REQUEST_SUCCEEDED", "Results": {"series": [{"data": [{"year": "2026", "period": "M11", "value": "4.0"}, {"year": "2026", "period": "M13", "value": "4.2"}, {"year": "2025", "period": "M10", "value": "-"}]}]}}
+    assert parse_bls(bl) == {"2026-11": 4.0}
+    try: parse_bls({"status": "REQUEST_NOT_PROCESSED", "message": ["daily threshold reached"]}); assert False
+    except ValueError: pass
+    # an .xlsx whose second sheet lives in sheet9.xml (found through the workbook relationships), with an inline string and a phonetic run
+    import io as io_, zipfile as zf_
+    nsx = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"'
+    zb_ = io_.BytesIO()
+    with zf_.ZipFile(zb_, "w") as z_:
+        z_.writestr("xl/workbook.xml", '<workbook %s xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="One" sheetId="1" r:id="rId7"/><sheet name="Two" sheetId="2" r:id="rId3"/></sheets></workbook>' % nsx)
+        z_.writestr("xl/_rels/workbook.xml.rels", '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId7" Target="worksheets/sheet1.xml"/><Relationship Id="rId3" Target="worksheets/sheet9.xml"/></Relationships>')
+        z_.writestr("xl/sharedStrings.xml", '<sst %s><si><t>Plain</t></si><si><r><t>Ru</t></r><r><t>n</t></r><rPh><t>PHONETIC</t></rPh></si></sst>' % nsx)
+        z_.writestr("xl/worksheets/sheet1.xml", '<worksheet %s><sheetData><row r="1"><c r="A1" t="s"><v>0</v></c></row></sheetData></worksheet>' % nsx)
+        z_.writestr("xl/worksheets/sheet9.xml", '<worksheet %s><sheetData><row r="2"><c r="A2" t="s"><v>1</v></c><c r="B2" t="inlineStr"><is><t>inline</t></is></c><c r="C2"><v>7</v></c></row></sheetData></worksheet>' % nsx)
+    assert xlsx_rows(zb_.getvalue(), "Two") == [(2, {"A": "Run", "B": "inline", "C": "7"})] and xlsx_rows(zb_.getvalue(), "One") == [(1, {"A": "Plain"})]
+    try: xlsx_rows(zb_.getvalue(), "Nope"); raise AssertionError("missing sheet accepted")
+    except ValueError: pass
+    try: parse_bls({"status": "REQUEST_SUCCEEDED", "Results": {"series": [{"data": []}]}}); raise AssertionError("empty BLS answer accepted")
+    except ValueError as e_: assert "empty answer" in str(e_)
+    try: parse_fed(h15, "NOPE"); raise AssertionError("missing column accepted")
+    except ValueError as e_: assert "NOPE" in str(e_)
+    old_ = {"s": "2026-01", "v": [1, 2, 3, 4]}
+    assert not_shorter("X", {"s": "2026-01", "v": [1, 2, 3, 4, 5]}, old_)["v"][-1] == 5 and not_shorter("X", old_, None) is old_
+    for bad_ in ({"s": "2026-01", "v": [1, 2, 3]}, {"s": "2026-02", "v": [2, 3, 4, 5]}, {"s": "2025-12", "v": [0, 1, 2]}):
+        try: not_shorter("X", bad_, old_); raise AssertionError("a shorter block accepted: %r" % (bad_,))
+        except ValueError: pass
+    calls = []
+    def fake(y0, y1): calls.append((y0, y1)); return {f"{y1}-01": 1.0}
+    bls_unrate({f"{1948 + i // 12}-{i % 12 + 1:02d}": 5.0 for i in range(500)}, fake)
+    assert len(calls) == 1, calls                                    # a normal run: one call
+    calls.clear(); bls_unrate({}, fake)
+    assert calls[0][1] == datetime.now(timezone.utc).year and calls[-1][0] == 1948 and all(a[0] == a[1] - 9 or a[0] == 1948 for a in calls) and len(calls) <= 9, calls   # a one-off backfill walks 10 years at a time
+    u = usrec("2020-06")
+    assert u["1854-12"] == 1 and u["1855-01"] == 0 and u["1857-06"] == 0 and u["1857-07"] == 1 and u["1858-12"] == 1 and u["1859-01"] == 0 and u["2020-03"] == 1 and u["2020-04"] == 1 and u["2020-05"] == 0
+    assert u["2020-02"] == 0 and u["2008-01"] == 1 and sum(u.values()) > 500
     assert series({"s": "2020-01", "v": [1, 2, 3]}, ["2019-12", "2020-02", "2020-04"]) == [None, 2, None]
     sp = {"bulls": [{"s": "2000-02-01", "e": "2001-06-01"}], "cur": {"kind": "bull", "s": "2002-01-05"}}
     ms = mrange("2000-01", "2002-03"); ph = phases(sp, ms)

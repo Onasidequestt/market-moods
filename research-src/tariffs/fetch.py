@@ -16,13 +16,14 @@ Sources (all official, public, no key):
   treasury U.S. Treasury Fiscal Data: Monthly Treasury Statement table 4, line "Customs Duties" (gross receipts,
            refunds, net), and the Daily Treasury Statement deposit line for customs (month to date).
   bop      Census/BEA goods exports, imports and balance, seasonally adjusted, balance-of-payments basis, through
-           FRED's public CSV (BOPGEXP, BOPGIMP, BOPGTB), plus the Fed's factory output index (IPMAN).
+           Census's own exhibit_history.xlsx (www.census.gov/foreign-trade/statistics/historical/), plus the Fed's
+           factory output index (G.17, manufacturing NAICS, Data Download Program).
   bls      Bureau of Labor Statistics public API v1 (no key, one request per run): import price indexes, consumer
            price indexes for tariff-exposed goods, manufacturing jobs.
 
 A block that fails keeps its last published numbers; the reason is stored under "stale" and shown on the page.
 The file is written only when a number changed (file dates and the run time alone never cause a write).
-The quick sources (Treasury, FRED, BLS) are read first. Trade months are saved one by one as they are read, so a
+The quick sources (Treasury, Census exhibit file, Fed G.17, BLS) are read first. Trade months are saved one by one as they are read, so a
 run that is cut short keeps what it has; months it did not reach are listed under trade.todo and picked up by the
 next run, deep or not.
 
@@ -50,7 +51,6 @@ CENSUS = "https://www.census.gov/trade/downloads/{y}/Merch/{d}/{f}{yy}{mm}.ZIP"
 FIRST = "2017-01"          # the oldest month Census still posts in this form
 DETAIL_FROM = "2024-01"    # exports to China by product: from here on
 FISCAL = "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/"
-FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={id}&cosd={since}"
 BLS = "https://api.bls.gov/publicAPI/v1/timeseries/data/"
 
 # Census country codes -> the name the page shows. Everything else is summed into "All other countries".
@@ -397,25 +397,89 @@ def build_treasury(old):
     if dts is None: raise ValueError("DTS: no customs deposit line")
     return {"mts": mts, "dts": dts}
 
-# ---------- FRED ----------
-def parse_fred(text):
-    out = {}
-    for ln in text.strip().splitlines()[1:]:
-        p = ln.split(",")
-        if len(p) < 2 or len(p[0]) != 10: continue
-        out[p[0][:7]] = fnum(p[1])
+# ---------- Census/BEA exhibit file and the Federal Reserve G.17 ----------
+def xlsx_rows(b, sheet):
+    """[(row number, {column letter: text})] of one sheet of an .xlsx (zip + xml, stdlib only). The sheet's file is found through the
+    workbook's own relationships, inline strings are read, and phonetic runs are ignored."""
+    import io, zipfile, posixpath, xml.etree.ElementTree as ET
+    ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+    rid = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
+    z = zipfile.ZipFile(io.BytesIO(b))
+    def text(si):      # <t> directly, or the <t> of each run <r>; never the phonetic <rPh>
+        return "".join((c.text or "") if c.tag == ns + "t" else "".join((t.text or "") for t in c.findall(ns + "t")) if c.tag == ns + "r" else "" for c in si)
+    ss = [text(si) for si in ET.fromstring(z.read("xl/sharedStrings.xml")).findall(ns + "si")] if "xl/sharedStrings.xml" in z.namelist() else []
+    rels = {r.get("Id"): r.get("Target") for r in ET.fromstring(z.read("xl/_rels/workbook.xml.rels"))}
+    sh = next((s for s in ET.fromstring(z.read("xl/workbook.xml")).find(ns + "sheets") if s.get("name") == sheet), None)
+    if sh is None: raise ValueError(f"the workbook has no sheet '{sheet}'")
+    t = rels[sh.get(rid)]; path = t.lstrip("/") if t.startswith("/") else posixpath.normpath("xl/" + t)
+    rows = []
+    for r in ET.fromstring(z.read(path)).iter(ns + "row"):
+        row = {}
+        for c in r.findall(ns + "c"):
+            col = re.match(r"[A-Z]+", c.get("r")).group(0)
+            if c.get("t") == "inlineStr":
+                i = c.find(ns + "is")
+                if i is not None: row[col] = text(i)
+                continue
+            v = c.find(ns + "v")
+            if v is not None: row[col] = ss[int(v.text)] if c.get("t") == "s" else v.text
+        rows.append((int(r.get("r")), row))
+    return rows
+
+def parse_exhibit(rows):
+    """{BOPGEXP|BOPGIMP|BOPGTB: {YYYY-MM: $ million}} from Census's exhibit_history.xlsx (seasonally adjusted, balance-of-payments
+    basis): a year header row, then month rows; empty months and the 'Jan. - Dec.' totals are skipped. F = goods exports,
+    I = goods imports, C = goods balance."""
+    out, year = {"BOPGEXP": {}, "BOPGIMP": {}, "BOPGTB": {}}, None
+    cols = {"BOPGEXP": "F", "BOPGIMP": "I", "BOPGTB": "C"}
+    h = dict(rows)       # the columns are read by position: refuse the file when the headings no longer say what they are
+    if not (any("Balance" in (h.get(3, {}).get(c) or "") for c in "BCD") and any("Exports" in (h.get(3, {}).get(c) or "") for c in "EFG") and any("Imports" in (h.get(3, {}).get(c) or "") for c in "HIJ")
+            and all((h.get(4, {}).get(c) or "").startswith("Goods") for c in "CFI")):
+        raise ValueError("Census exhibit_history.xlsx: the column headings are not Balance/Exports/Imports with Goods")
+    for _, r in rows:
+        a = (r.get("A") or "").strip()
+        if re.fullmatch(r"\d{4}", a): year = a; continue
+        m = MONTHS.get(a[:3].lower()) if year and re.fullmatch(r"[A-Za-z]+( \(R\))?", a) else None
+        if m:
+            for k, c in cols.items():
+                v = fnum(r.get(c))
+                if v is not None: out[k]["%s-%02d" % (year, m)] = v
     return out
 
+MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+EXHIBIT = "https://www.census.gov/foreign-trade/statistics/historical/exhibit_history.xlsx"
+G17 = ("https://www.federalreserve.gov/datadownload/Output.aspx?rel=G17&series=5d88c03b0036f0334d78f6bafefc5101&lastobs=&from=&to="
+       "&filetype=csv&label=include&layout=seriescolumn&type=package")
+
+def parse_g17(text, col="IP.GMF.S"):
+    """{YYYY-MM: index} for one column of a Federal Reserve Data Download csv (5 header rows, then 'Time Period')."""
+    import csv, io
+    rows = list(csv.reader(io.StringIO(text.lstrip("\ufeff"))))
+    i = next((k for k, u in enumerate(rows[4] if len(rows) > 5 else []) if u.strip().endswith("/" + col)), None)
+    if i is None: raise ValueError(f"Federal Reserve Data Download: no column {col} (the file's layout changed)")
+    return {r[0][:7]: fnum(r[i]) for r in rows[6:] if len(r) > i and len(r[0]) == 7 and fnum(r[i]) is not None}
+
 def build_bop(old):
-    out = {}
-    for sid in ("BOPGEXP", "BOPGIMP", "BOPGTB", "IPMAN"):
-        d = parse_fred(get(FRED.format(id=sid, since="2015-01-01"), timeout=60, ua=None).decode())   # FRED refuses made-up User-Agents
-        if len(d) < 100: raise ValueError("FRED %s: too few months" % sid)
-        out[sid] = d; time.sleep(0.5)
+    """Census (exhibit_history.xlsx) and the Federal Reserve (G.17). Raises, so run() keeps the stored block, when a file is short or would take months away."""
+    out = parse_exhibit(xlsx_rows(get(EXHIBIT, timeout=120), "exhibit_history"))
+    for sid, d in out.items():
+        out[sid] = {m: v for m, v in d.items() if m >= "2015-01"}
+        if len(out[sid]) < 100: raise ValueError("Census exhibit_history %s: too few months" % sid)
+    time.sleep(1)
+    out["IPMAN"] = parse_g17(get(G17, timeout=60).decode("utf-8"))
+    if len(out["IPMAN"]) < 100: raise ValueError("Federal Reserve G.17 IP.GMF.S: too few months")
     months = sorted(m for m in out["BOPGTB"] if all(out[s].get(m) is not None for s in ("BOPGEXP", "BOPGIMP", "BOPGTB")))
     ipm = sorted(m for m in out["IPMAN"] if out["IPMAN"][m] is not None and m >= "2024-01")
-    return {"months": months, "exp": [out["BOPGEXP"][m] for m in months], "imp": [out["BOPGIMP"][m] for m in months], "bal": [out["BOPGTB"][m] for m in months],
-            "ip": {"months": ipm, "v": [round(out["IPMAN"][m], 2) for m in ipm]}}
+    new = {"months": months, "exp": [out["BOPGEXP"][m] for m in months], "imp": [out["BOPGIMP"][m] for m in months], "bal": [out["BOPGTB"][m] for m in months],
+           "ip": {"months": ipm, "v": [round(out["IPMAN"][m], 2) for m in ipm]}}
+    keep_longer(old, new)
+    return new
+
+def keep_longer(old, new):
+    """Raise if `new` would lose months the stored block has, or ends earlier: stored history never shrinks."""
+    for what, o, n in (("Census exhibit_history.xlsx (balance of payments)", (old or {}).get("months"), new["months"]), ("Federal Reserve G.17 (IP.GMF.S)", ((old or {}).get("ip") or {}).get("months"), new["ip"]["months"])):
+        if o and (not n or n[-1] < o[-1] or len(n) < len(o)):
+            raise ValueError(f"{what}: the file's newest month {n[-1] if n else None} is earlier than the stored {o[-1]}, or it has fewer months; keeping the stored numbers")
 
 # ---------- BLS ----------
 BLS_SERIES = {"cpi_all": "CUSR0000SA0", "cpi_goods": "CUSR0000SACL1E", "cpi_furniture": "CUSR0000SEHJ", "cpi_appliances": "CUSR0000SEHK",
@@ -527,7 +591,33 @@ def selfcheck():
     with zipfile.ZipFile(b, "w", zipfile.ZIP_DEFLATED) as z: z.writestr("big.bin", os.urandom(5000)); z.writestr("IMP_CTY.TXT", "hello " * 200)
     raw = b.getvalue(); d = zip_dir(raw[-400:], len(raw) - 400); e = d["IMP_CTY.TXT"]
     assert unpack_member(raw[e[3]:e[3] + 30 + 1024 + e[1]], e) == b"hello " * 200 and zip_dir(raw[-30:], len(raw) - 30) is None
-    assert parse_fred("observation_date,X\n2026-09-01,-150253\n2026-10-01,.\n") == {"2026-09": -150253.0, "2026-10": None}
+    # an .xlsx whose second sheet lives in sheet9.xml (found through the workbook relationships), with an inline string and a phonetic run
+    import io as io_, zipfile as zf_
+    nsx = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"'
+    zb_ = io_.BytesIO()
+    with zf_.ZipFile(zb_, "w") as z_:
+        z_.writestr("xl/workbook.xml", '<workbook %s xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="One" sheetId="1" r:id="rId7"/><sheet name="Two" sheetId="2" r:id="rId3"/></sheets></workbook>' % nsx)
+        z_.writestr("xl/_rels/workbook.xml.rels", '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId7" Target="worksheets/sheet1.xml"/><Relationship Id="rId3" Target="worksheets/sheet9.xml"/></Relationships>')
+        z_.writestr("xl/sharedStrings.xml", '<sst %s><si><t>Plain</t></si><si><r><t>Ru</t></r><r><t>n</t></r><rPh><t>PHONETIC</t></rPh></si></sst>' % nsx)
+        z_.writestr("xl/worksheets/sheet1.xml", '<worksheet %s><sheetData><row r="1"><c r="A1" t="s"><v>0</v></c></row></sheetData></worksheet>' % nsx)
+        z_.writestr("xl/worksheets/sheet9.xml", '<worksheet %s><sheetData><row r="2"><c r="A2" t="s"><v>1</v></c><c r="B2" t="inlineStr"><is><t>inline</t></is></c><c r="C2"><v>7</v></c></row></sheetData></worksheet>' % nsx)
+    assert xlsx_rows(zb_.getvalue(), "Two") == [(2, {"A": "Run", "B": "inline", "C": "7"})] and xlsx_rows(zb_.getvalue(), "One") == [(1, {"A": "Plain"})]
+    try: xlsx_rows(zb_.getvalue(), "Nope"); raise AssertionError("missing sheet accepted")
+    except ValueError: pass
+    hdr = [(3, {"B": "Balance", "E": "Exports", "H": "Imports"}), (4, {"B": "Total", "C": "Goods", "F": "Goods", "I": "Goods"})]
+    ex = hdr + [(5, {"A": "2026"}), (6, {"A": "Jan. - Oct.", "C": "9"}), (7, {"A": "April (R)", "C": "-86056", "F": "222016", "I": "308072"}), (8, {"A": "November", "C": ""})]
+    try: parse_exhibit([(5, {"A": "2026"}), (7, {"A": "April", "C": "1", "F": "2", "I": "3"})]); raise AssertionError("exhibit without headings accepted")
+    except ValueError: pass
+    assert parse_exhibit(ex) == {"BOPGEXP": {"2026-04": 222016.0}, "BOPGIMP": {"2026-04": 308072.0}, "BOPGTB": {"2026-04": -86056.0}}
+    g17 = "Series Description,a,b\nUnit:,x,x\nMultiplier:,1,1\nCurrency:,NA,NA\nUnique Identifier:,G17/X/IP.GMF.S,G17/X/IP.GMFD.S\nTime Period,IP.GMF.S,IP.GMFD.S\n2026-10,102.1,1\n2026-11,101.9088,ND\n"
+    try: parse_g17(g17, "NOPE"); raise AssertionError("missing column accepted")
+    except ValueError as e_: assert "NOPE" in str(e_)
+    mo = ["2026-08", "2026-09", "2026-10"]
+    keep_longer({"months": mo, "ip": {"months": mo}}, {"months": mo + ["2026-11"], "ip": {"months": mo}})
+    for bad_ in ({"months": mo[:2], "ip": {"months": mo}}, {"months": mo, "ip": {"months": mo[:1]}}):
+        try: keep_longer({"months": mo, "ip": {"months": mo}}, bad_); raise AssertionError("a shorter file accepted")
+        except ValueError: pass
+    assert parse_g17(g17) == {"2026-10": 102.1, "2026-11": 101.9088} and parse_g17(g17, "IP.GMFD.S") == {"2026-10": 1.0}
     doc = {"status": "REQUEST_SUCCEEDED", "Results": {"series": [{"seriesID": "EIUIR", "data": [{"year": "2026", "period": "M11", "value": "154.9"}, {"year": "2026", "period": "M13", "value": "1"}, {"year": "2025", "period": "M10", "value": "-"}]}]}}
     assert parse_bls(doc) == {"EIUIR": {"2026-11": 154.9}}
     assert abs(100 * 30000000 / 1000000000 - 3.0) < 1e-9      # the rate paid: duty / imports for consumption

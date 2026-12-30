@@ -133,8 +133,8 @@ ${siteHeader(false)}
     <div class="card note"><h3>Sources</h3><ul>
       <li>${A("https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics", "FINRA, Margin Statistics")}, monthly since January 1997.</li>
       <li>${A("https://www.federalreserve.gov/releases/z1/", "Federal Reserve, Financial Accounts of the United States (Z.1)")}: public corporate equities (all domestic sectors) and money market funds&rsquo; total financial assets.</li>
-      <li>${A("https://www.federalreserve.gov/releases/h6/", "Federal Reserve, Money Stock Measures (H.6)")}: retail money market funds, via ${A("https://fred.stlouisfed.org/series/RMFNS", "FRED")}.</li>
-      <li>${A("https://fred.stlouisfed.org/series/CPIAUCSL", "Bureau of Labor Statistics consumer price index, via FRED")}.</li>
+      <li>${A("https://www.federalreserve.gov/releases/h6/", "Federal Reserve, Money Stock Measures (H.6)")}: retail money market funds.</li>
+      <li>${A("https://www.bls.gov/cpi/", "Bureau of Labor Statistics consumer price index")}.</li>
       <li>SPY month-end prices from Yahoo Finance, used only for the estimated months. The page refreshes itself each month.</li></ul></div>
   </div>
 </div></section>

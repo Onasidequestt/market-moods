@@ -1,6 +1,6 @@
 # Refresh data/market-cycle.json for research/market-cycle.html (S&P 500 bull and bear markets since 1928, the price
 # state, and eight conditions checked against past peaks). One Yahoo request for daily S&P 500 closes, Shiller's CAPE
-# file, seven FRED series and the margin figures already on the site: about a minute and a half. Weekday evenings after
+# file, six series from the Federal Reserve, Census, BLS and the NBER (Baa from FRED) and the margin figures already on the site: about a minute and a half. Weekday evenings after
 # the close, and once more later the same night in case the first did not fire (GitHub's schedule is best-effort). A
 # source that fails keeps its last published numbers (fetch.py) and a run that finds nothing new commits nothing.
 name: fetch market cycle data

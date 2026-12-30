@@ -15,10 +15,11 @@ Sources (all public, no key):
             LM883164115  all domestic sectors; public corporate equities (the value of U.S. publicly traded stocks)
             FL634090005  money market funds; total financial assets
             https://www.federalreserve.gov/releases/z1/current/z1_csv_files.zip
-  fred    Federal Reserve Bank of St. Louis FRED public CSV (no key):
-            RMFNS     retail money market funds, billions, monthly, not seasonally adjusted (Federal Reserve H.6 release)
-            CPIAUCSL  consumer price index for all urban consumers (BLS), monthly
-            https://fred.stlouisfed.org/graph/fredgraph.csv?id=RMFNS
+  fred    (the key keeps this name; the page reads src.fred)
+            retail  Federal Reserve H.6, retail money market funds, billions, monthly, not seasonally adjusted (Data Download
+                    Program csv, series MMFGB_N.M)
+            cpi     BLS API v1, CPI-U all items, seasonally adjusted (CUSR0000SA0), one request a run for the latest 10 years,
+                    laid over the stored months
   spy     Month-end closing price of the SPDR S&P 500 ETF (SPY), Yahoo Finance chart API (unofficial), used only to
           fill the months between the Fed's quarter ends: market value in month m = Z.1 value at the last quarter end
           x SPY(m) / SPY(that quarter end). One request a run.
@@ -38,18 +39,18 @@ OUT = os.path.join(ROOT, "data", "borrowed-and-cash.json")
 FINRA_PAGE = "https://www.finra.org/rules-guidance/key-topics/margin-accounts/margin-statistics"
 FINRA_XLSX = "https://www.finra.org/sites/default/files/2021-03/margin-statistics.xlsx"
 Z1 = "https://www.federalreserve.gov/releases/z1/current/z1_csv_files.zip"
-FRED = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={id}&cosd=1990-01-01"
 SPY = "https://query1.finance.yahoo.com/v8/finance/chart/SPY?interval=1mo&period1=820454400&period2={end}"
 START = "1997-01"
 
 def log(*a): print(*a, file=sys.stderr, flush=True)
 
-def get(url, tries=3, timeout=90, ua="Mozilla/5.0 market-moods research"):
+def get(url, tries=3, timeout=90, ua="Mozilla/5.0 market-moods research", data=None, ctype=None):
     last = None
     for i in range(tries):
         try:
             hd = {"User-Agent": ua} if ua else {}
-            with urllib.request.urlopen(urllib.request.Request(url, headers=hd), timeout=timeout) as r: return r.read()
+            if ctype: hd["Content-Type"] = ctype
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, headers=hd), timeout=timeout) as r: return r.read()
         except Exception as e:
             last = e; time.sleep(3 + 5 * i)
     raise last
@@ -126,16 +127,7 @@ def build_z1(old):
     if len(qs) < 110: raise ValueError("Z.1: too few quarters")
     return {"q": [q.replace(":", " ") for q in qs], "mkt": [b(v[q]["mkt"]) for q in qs], "mmf": [b(v[q]["mmf"]) for q in qs]}
 
-# ---------- FRED ----------
-def parse_fred(text):
-    """{YYYY-MM: value or None}. FRED writes a blank or '.' where no reading was published (CPI, October 2025):
-    the month is kept with None so nothing shifts."""
-    out = {}
-    for line in text.splitlines()[1:]:
-        p = line.split(",")
-        if len(p) == 2 and re.match(r"\d{4}-\d\d", p[0]): out[p[0][:7]] = num(p[1])
-    return out
-
+# ---------- Federal Reserve H.6 and BLS (what FRED used to supply) ----------
 def next_month(a):
     y, mo = int(a[:4]), int(a[5:7]); return f"{y + mo // 12}-{mo % 12 + 1:02d}"
 
@@ -156,12 +148,76 @@ def by_month(d, since, carry):
         v[m] = x; prev = x if x is not None else prev
     return {"v": v, "filled": filled}
 
+H6 = ("https://www.federalreserve.gov/datadownload/Output.aspx?rel=H6&series=798e2796917702a5f8423426ba7e6b42&lastobs=&from=&to="
+      "&filetype=csv&label=include&layout=seriescolumn&type=package")
+BLS = "https://api.bls.gov/publicAPI/v1/timeseries/data/"
+CPI_FROM = 1996        # first year the page needs
+
+def parse_h6(text, col="MMFGB_N.M"):
+    """{YYYY-MM: value or None} of one column of a Federal Reserve Data Download csv (5 header rows, then 'Time Period');
+    a blank or 'ND' is kept as None so nothing shifts. MMFGB_N.M = retail money market funds, not seasonally adjusted, billions."""
+    import csv, io
+    rows = list(csv.reader(io.StringIO(text.lstrip("\ufeff"))))
+    i = next((k for k, u in enumerate(rows[4] if len(rows) > 5 else []) if u.strip().endswith("/" + col)), None)
+    if i is None: raise ValueError(f"Federal Reserve Data Download: no column {col} (the file's layout changed)")
+    return {r[0][:7]: num(r[i]) for r in rows[6:] if len(r) > i and re.match(r"\d{4}-\d\d", r[0])}
+
+def parse_bls(doc):
+    """{YYYY-MM: value}. A refusal (daily quota) says so in `message`: raise, never return an empty series."""
+    if doc.get("status") != "REQUEST_SUCCEEDED": raise ValueError("BLS: " + "; ".join(doc.get("message") or [str(doc.get("status"))])[:200])
+    if not (doc.get("Results") or {}).get("series") or not doc["Results"]["series"][0].get("data"): raise ValueError("BLS CPI: empty answer")
+    return {f"{d['year']}-{d['period'][1:]}": num(d["value"]) for d in doc["Results"]["series"][0]["data"]
+            if re.fullmatch(r"M(0[1-9]|1[0-2])", d["period"]) and num(d["value"]) is not None}
+
+def bls_cpi(have, call=None):
+    """CPI-U all items, seasonally adjusted (CUSR0000SA0), BLS API v1: no key, 25 calls a day per IP, 10 years per call. A normal run asks ONE
+    call for the latest 10 years and lays it over the stored months (a month BLS has no reading for, October 2025, stays None). With no stored
+    history it walks back in 10-year windows to 1996 (one-off backfill). A refusal raises and the stored numbers stay."""
+    call = call or (lambda y0, y1: parse_bls(json.loads(get(BLS, tries=1, data=json.dumps({"seriesid": ["CUSR0000SA0"], "startyear": str(y0), "endyear": str(y1)}).encode(), ctype="application/json"))))
+    y = datetime.now(timezone.utc).year; out = dict(have); y1 = y
+    while True:
+        y0 = max(CPI_FROM, y1 - 9)
+        got = call(y0, y1)
+        if not got: raise ValueError("BLS CPI: empty answer")      # never a month set to None because BLS answered with nothing
+        for m in months_between(f"{y0}-01", max(got)): out[m] = got.get(m)      # inside the window every month is present, a missing one as None
+        if len(have) >= 300 or y0 <= CPI_FROM: break
+        y1 = y0 - 1; time.sleep(1)
+    return out
+
+def months_between(a, b):
+    out = []
+    while a <= b: out.append(a); a = next_month(a)
+    return out
+
+def not_shorter(k, new, old):
+    """Raise if a block ends earlier or holds fewer months than the stored one: stored history never shrinks."""
+    if not old or not old.get("v"): return new
+    if max(new["v"]) < max(old["v"]) or len(new["v"]) < len(old["v"]):
+        raise ValueError(f"{k}: the publisher's file runs to {max(new['v'])} ({len(new['v'])} months) but the stored numbers run to {max(old['v'])} ({len(old['v'])} months)")
+    return new
+
+SOURCE_OF = {"retail": "Federal Reserve H.6, " + H6, "cpi": "BLS, " + BLS}
+
 def build_fred(old):
-    out = {}
-    for k, sid, carry in (("retail", "RMFNS", False), ("cpi", "CPIAUCSL", True)):
-        d = parse_fred(get(FRED.format(id=sid), timeout=60, ua=None).decode())   # FRED refuses made-up User-Agents
-        if len(d) < 300: raise ValueError(f"FRED {sid}: too few months")
-        out[k] = by_month(d, "1996-10", carry)
+    """The key stays 'fred' because the page reads src.fred; the numbers come from the Federal Reserve (H.6) and BLS. Each source keeps
+    its own last numbers when it fails."""
+    out, old = {}, old or {}
+    def keep(k, e):
+        log("borrowed-and-cash source for", k, f"({SOURCE_OF[k]}) failed, keeping the last numbers:", f"{type(e).__name__}: {e}")
+        if not old.get(k): raise e
+        out[k] = old[k]
+    try:
+        d = parse_h6(get(H6, timeout=90).decode("utf-8"))
+        if len(d) < 300: raise ValueError("H.6 retail money funds: too few months")
+        out["retail"] = not_shorter("retail", by_month(d, "1996-10", False), old.get("retail")); time.sleep(1)
+    except Exception as e: keep("retail", e)
+    try:
+        c = old.get("cpi") or {}
+        have = {m: (None if m in (c.get("filled") or []) else v) for m, v in (c.get("v") or {}).items()}
+        d = bls_cpi(have)
+        if len([v for v in d.values() if v is not None]) < 300: raise ValueError("BLS CPI: too few months")
+        out["cpi"] = not_shorter("cpi", by_month(d, "1996-10", True), old.get("cpi"))
+    except Exception as e: keep("cpi", e)
     return out
 
 # ---------- SPY (month-end price, for the months between quarter ends) ----------
@@ -235,7 +291,29 @@ def selfcheck():
     zf.writestr("xl/sharedStrings.xml", "<sst><si><t>2010-02</t></si></sst>"); zf.close()
     f = parse_finra(xlsx_rows(buf.getvalue()))
     assert f == {"2010-01": (232105.0, 149000.0, None), "2010-02": (5.0, 1.0, 2.0)}, f
-    assert parse_fred("date,X\n2026-09-01,3000.5\n2026-10-01,.\n2026-11-01,\n") == {"2026-09": 3000.5, "2026-10": None, "2026-11": None}
+    h6 = "Series Description,a,b\nUnit:,x,x\nMultiplier:,1,1\nCurrency:,USD,USD\nUnique Identifier:,H6/H6_M2/MMFGB_N.M,H6/H6_M2/MMFGB.M\nTime Period,MMFGB_N.M,MMFGB.M\n2026-09,3000.5,1\n2026-10,ND,2\n2026-11,,3\n"
+    assert parse_h6(h6) == {"2026-09": 3000.5, "2026-10": None, "2026-11": None}                   # a blank or ND keeps its month as None
+    bl = {"status": "REQUEST_SUCCEEDED", "Results": {"series": [{"data": [{"year": "2026", "period": "M11", "value": "337.196"}, {"year": "2026", "period": "M13", "value": "300"}, {"year": "2025", "period": "M10", "value": "-"}, {"year": "2025", "period": "M09", "value": "336.298"}]}]}}
+    assert parse_bls(bl) == {"2026-11": 337.196, "2025-09": 336.298}
+    try: parse_bls({"status": "REQUEST_NOT_PROCESSED", "message": ["daily threshold reached"]}); assert False
+    except ValueError: pass                                                                       # the quota refusal raises: the stored numbers stay
+    try: parse_bls({"status": "REQUEST_SUCCEEDED", "Results": {"series": [{"data": []}]}}); raise AssertionError("empty BLS answer accepted")
+    except ValueError as e_: assert "empty answer" in str(e_)
+    try: bls_cpi({f"{1996 + i // 12}-{i % 12 + 1:02d}": 1.0 for i in range(400)}, lambda y0, y1: {}); raise AssertionError("an empty answer was read as months")
+    except ValueError as e_: assert str(e_) == "BLS CPI: empty answer"
+    try: parse_h6(h6, "NOPE"); raise AssertionError("missing column accepted")
+    except ValueError as e_: assert "NOPE" in str(e_)
+    o_ = {"v": {"2026-01": 1.0, "2026-02": 2.0}, "filled": []}
+    assert not_shorter("x", {"v": {"2026-01": 1.0, "2026-02": 2.0, "2026-03": 3.0}, "filled": []}, o_)["v"]["2026-03"] == 3.0 and not_shorter("x", o_, None) is o_
+    for bad_ in ({"v": {"2026-01": 1.0}, "filled": []}, {"v": {"2025-12": 0.0, "2026-01": 1.0}, "filled": []}):
+        try: not_shorter("x", bad_, o_); raise AssertionError("a shorter block accepted")
+        except ValueError: pass
+    calls = []
+    def fake(y0, y1): calls.append((y0, y1)); return {f"{y1}-03": 2.0, f"{y1}-01": 1.0}
+    got = bls_cpi({f"{1996 + i // 12}-{i % 12 + 1:02d}": 1.0 for i in range(400)}, fake)
+    assert len(calls) == 1 and got[f"{calls[0][1]}-02"] is None and got[f"{calls[0][1]}-03"] == 2.0, calls   # a normal run: one call; the month BLS skipped is None
+    calls.clear(); bls_cpi({}, fake)
+    assert calls[-1][0] == 1996 and len(calls) <= 4, calls                                       # a one-off backfill walks back 10 years at a time
     c = by_month({"2025-09": 1.0, "2025-10": None, "2025-11": 3.0, "2025-12": None}, "2025-09", True)
     assert c == {"v": {"2025-09": 1.0, "2025-10": 1.0, "2025-11": 3.0}, "filled": ["2025-10"]}, c
     r = by_month({"2025-09": 1.0, "2025-10": None, "2025-11": 3.0}, "2025-09", False)

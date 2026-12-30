@@ -11,7 +11,7 @@
     cache). When Census reposts a month with the same numbers, only that file changes: nothing is committed or
     deployed, and the month is not read again next run. An entry counts only while the month's numbers match the
     ones it was written for. If the file is lost, such a month is read once more and nothing else happens.
-  - Treasury, FRED and BLS are read first. Trade months are saved one at a time. After `--budget` minutes (default
+  - Treasury, the Census exhibit file, the Fed G.17 download and BLS are read first. Trade months are saved one at a time. After `--budget` minutes (default
     40) no new month is started; the months not reached are written to `trade.todo` and the next run, deep or
     not, continues there. After the June annual revision a full catch-up takes about three runs. Until it is done
     the page mixes revised and unrevised months.
@@ -44,7 +44,7 @@
 - **BLS public API v1**: no key; 25 requests a day per address, 25 series and 10 years per request. We send one request
   a run. BLS asks users of the API to state that BLS.gov cannot vouch for data or analyses after retrieval: the line is
   in the Sources box on the page. Keep it.
-- **FRED public CSV** for BOPGEXP, BOPGIMP, BOPGTB (Census/BEA) and IPMAN (Federal Reserve G.17), as other tools here do.
+- **Census `exhibit_history.xlsx`** (seasonally adjusted, balance-of-payments basis, 1992 on) for goods exports, imports and balance, and the **Federal Reserve Data Download Program** G.17 table 4 (`IP.GMF.S`, manufacturing NAICS) for factory output. FRED is not used.
 
 ## Blocks in data/tariffs.json (money in millions of dollars)
 
