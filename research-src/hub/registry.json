@@ -488,6 +488,22 @@
       "updated": "2026-12-30"
     },
     {
+      "id": "pilots-and-planes",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "pilots-and-planes.html",
+      "title": "Pilots and Planes",
+      "subtitle": "Who flies, how old they are, and when today's older pilots stop",
+      "summary": "How many pilots the FAA counts and how old they are, how many general aviation aircraft there are, and a year-by-year calculation from FAA tables of when today's older private pilots leave the count. A calculation from stated assumptions, not a forecast. The ages of aircraft owners are not public.",
+      "facts": [
+        "The FAA counts 887,518 active pilots",
+        "23% of pilots who fly for themselves are 65 or older",
+        "Half of today's older private pilots are gone from the count by the late 2030s"
+      ],
+      "updated": "2026-12-30"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

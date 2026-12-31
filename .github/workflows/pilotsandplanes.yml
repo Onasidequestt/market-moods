@@ -1,0 +1,35 @@
+# Refresh data/pilots-and-planes.json for research/pilots-and-planes.html (FAA pilot counts by age, general aviation
+# aircraft, and a calculation of when today's older pilots stop being counted).
+# The FAA airmen workbook, the General Aviation Activity Survey and the Aerospace Forecast are all ANNUAL, published
+# at no fixed date (spring to summer). So this checks a few times a year and finds nothing new most runs: the 9th of
+# March, May, July, September and November. A run that finds nothing new commits nothing. If a download or a check
+# fails, fetch.py keeps the last published numbers and the run stays green with the reason in the log.
+# HAND-KEPT PART (not refreshed by this job): research-src/pilots-and-planes/handkept.json holds numbers read by hand
+# from two FAA PDFs (the Medical Certification Statistical Handbook, newest 2024 edition; the 2023 BasicMed report to
+# Congress). Re-check by hand every January and July: look for a newer handbook edition, read the same tables off the
+# printed pages, update handkept.json with the page numbers, run fetch.py --selfcheck (it re-adds every sum).
+name: fetch pilots and planes data
+on:
+  schedule:
+    - cron: "17 14 9 3,5,7,9,11 *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: pilotsandplanes, cancel-in-progress: false }
+jobs:
+  pilotsandplanes:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 research-src/pilots-and-planes/fetch.py --selfcheck && python3 research-src/pilots-and-planes/fetch.py
+      - run: 'tools/commit_data.sh "data: pilots and planes" data/pilots-and-planes.json'
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods

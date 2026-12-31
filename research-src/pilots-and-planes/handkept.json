@@ -1,0 +1,54 @@
+{
+  "note": "Numbers read by hand from two FAA PDFs that cannot be read reliably by script. Every figure is copied from the printed page named next to it; fetch.py checks the sums against the printed totals. Re-check every January and July (see README).",
+  "handbook": {
+    "title": "2024 Aerospace Medical Certification Statistical Handbook",
+    "publisher": "Federal Aviation Administration, Civil Aerospace Medical Institute",
+    "url": "https://www.faa.gov/data_research/research/med_humanfacs/oamtechreports/media/2024_statistical_handbook.pdf",
+    "year": 2024,
+    "asOf": "December 31, 2024",
+    "checkedLatest": "2026-12-30: the FAA page lists 2024 as the newest handbook (it is published every two years); a 2025 file name returns 404",
+    "table5": {
+      "page": "6 (printed page number)",
+      "title": "Table 5. Age Groups of All Active Airmen by Effective Medical Class (age as of 12/31/2024)",
+      "groups": ["16-19", "20-24", "25-29", "30-34", "35-39", "40-44", "45-49", "50-54", "55-59", "60-64", "65 and over"],
+      "first":  [19533, 26812, 28038, 24657, 22943, 19204, 17418, 18931, 20161, 18026, 5732],
+      "second": [1346, 2337, 2717, 3168, 4757, 10012, 9681, 8845, 8174, 7176, 11362],
+      "third":  [24184, 67826, 53326, 42481, 38479, 29406, 15832, 15669, 15372, 15525, 29914],
+      "printedTotals": {"first": 221455, "second": 69575, "third": 348014}
+    },
+    "table15": {
+      "page": "26 (printed page number)",
+      "title": "Table 15. Special Issuance by Issued Medical Class, Gender, Age, and BMI (age at exam)",
+      "groups": ["16-19", "20-24", "25-29", "30-34", "35-39", "40-44", "45-49", "50-54", "55-59", "60-64", "65 and over"],
+      "special":    [1401, 1482, 1473, 1727, 2255, 3049, 3806, 4797, 5998, 6516, 7339],
+      "notSpecial": [84822, 87338, 75448, 66199, 62138, 40066, 38446, 38809, 37624, 34876, 33435],
+      "printedTotals": {"special": 39843, "notSpecial": 599201}
+    },
+    "table18": {
+      "page": "34 (printed page number)",
+      "title": "Table 18. Summary Statistics of Active Airmen by Class and Year (issued medical class)",
+      "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+      "thirdClass": [243400, 222499, 205144, 199569, 193702, 197462, 201168, 195975, 188266],
+      "allClasses": [560152, 545488, 540725, 548450, 546503, 560102, 589242, 617485, 639044]
+    },
+    "sentences": [
+      {"page": "38 (printed page number)", "text": "Since right before BasicMed's inception in 2017, third-class certificate holders\u2014particularly those with SIs\u2014have declined by 22.7%, while first-class holders have grown steadily."}
+    ],
+    "limits": "Counts people holding a current medical certificate (first, second or third class), airline and commercial pilots included. It is not a count of private pilots. It has no denial counts by age."
+  },
+  "basicmed": {
+    "title": "Effects of Regulatory Changes to Medical Certification of Certain Small Aircraft Pilots (report to Congress under P.L. 114-190, Sec. 2307)",
+    "publisher": "Federal Aviation Administration",
+    "issued": "March 10, 2023",
+    "url": "https://www.faa.gov/sites/faa.gov/files/PL_114-190_Sec_2307_Effects_Regulatory_Changes_to_Medical_Certification_Certain_Small_Aircraft_Pilots.pdf",
+    "registrantsApr2020": {"value": 46037, "page": "11 of 32", "text": "Airmen registered for BasicMed as of April 30, 2020"},
+    "medianAgeRegistrants": {"value": 66, "page": "16 of 32", "text": "Median age of BasicMed registrants (range 17 to 96)"},
+    "thirdClass2016": {"value": 232919, "page": "20 of 32", "text": "Active, issued, third-class airmen in 2016 (average age 45.1)"},
+    "thirdClass2018": {"value": 188448, "page": "20 of 32", "text": "Active third-class airmen in 2018 (average age 43.0)"},
+    "stoppedBy2018": {"value": 96987, "page": "20 of 32", "text": "Of the 2016 group, no longer active in 2018"},
+    "tookCourse": {"value": 25838, "page": "20 of 32", "text": "Of those no longer active, completed the BasicMed online course and declared an intention to fly under BasicMed"},
+    "meanAgeMovedToBasicMed": {"value": 61.0, "page": "20 of 32", "text": "Average age of those who moved to BasicMed"},
+    "meanAgeOtherStoppers": {"value": 44.7, "page": "20 of 32", "text": "Average age of the rest who became inactive"},
+    "activeGaDefinition": "The report defines active general aviation pilots as those who effectively hold a third-class medical certificate or are registered for BasicMed. The Civil Airmen Statistics workbook defines an active airman as one who holds a certificate and a valid medical certificate, and does not mention BasicMed."
+  }
+}
