@@ -48,7 +48,7 @@ export function page(r = registry) {
 <meta name="description" content="${esc(desc)}">
 <style>
 ${css}
-  .c-s1 { --c: var(--s1); } .c-s2 { --c: var(--s2); } .c-s3 { --c: var(--s3); }
+  .c-s1 { --c: var(--s1); } .c-s2 { --c: var(--s2); } .c-s3 { --c: var(--s3); } .c-s4 { --c: #2aa893; }
   .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
   .jump a { display: inline-flex; align-items: center; gap: 9px; padding: 9px 16px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--c) 55%, transparent); background: color-mix(in srgb, var(--c) 12%, transparent); color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 600; }
   .jump a:hover { background: color-mix(in srgb, var(--c) 22%, transparent); }

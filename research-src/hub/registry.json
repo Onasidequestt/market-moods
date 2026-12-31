@@ -36,6 +36,13 @@
       "blurb": "A timeline and a side-by-side view that set several of these writers next to each other.",
       "color": "s3",
       "short": "Across the writers"
+    },
+    {
+      "id": "side",
+      "title": "Side Explorations",
+      "blurb": "Studies that step away from the market: who people are, how old they are, and where they live. Built the same way, from public sources, with the limits stated.",
+      "color": "s4",
+      "short": "Side Explorations"
     }
   ],
   "items": [
@@ -473,7 +480,7 @@
     },
     {
       "id": "boomer-wealth",
-      "section": "tools",
+      "section": "side",
       "kind": "Live tool",
       "status": "live",
       "href": "boomer-wealth.html",
@@ -489,7 +496,7 @@
     },
     {
       "id": "pilots-and-planes",
-      "section": "tools",
+      "section": "side",
       "kind": "Live tool",
       "status": "live",
       "href": "pilots-and-planes.html",
