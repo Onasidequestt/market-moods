@@ -1,0 +1,168 @@
+{
+ "indicators": {
+  "price_level_ratio": {
+   "name": "World Development Indicators: Price level index (GDP) (US = 100), divided by 100",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/PA.NUS.GDP.PLI",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: World Development Indicators: Price level index (GDP) (US = 100), divided by 100"
+  },
+  "gdp_per_capita_usd": {
+   "name": "World Development Indicators: GDP per capita (current US$)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: World Development Indicators: GDP per capita (current US$)"
+  },
+  "homicide_rate_per_100k": {
+   "name": "World Development Indicators: Intentional homicides (per 100,000 people); source UNODC",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/VC.IHR.PSRC.P5",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: World Development Indicators: Intentional homicides (per 100,000 people); source UNODC"
+  },
+  "wgi_rule_of_law": {
+   "name": "Worldwide Governance Indicators: Rule of Law, estimate (-2.5 to +2.5)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RL.EST",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: Worldwide Governance Indicators: Rule of Law, estimate (-2.5 to +2.5)"
+  },
+  "wgi_political_stability": {
+   "name": "Worldwide Governance Indicators: Political Stability and Absence of Violence/Terrorism, estimate (-2.5 to +2.5)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_PV.EST",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: Worldwide Governance Indicators: Political Stability and Absence of Violence/Terrorism, estimate (-2.5 to +2.5)"
+  },
+  "wgi_control_of_corruption": {
+   "name": "Worldwide Governance Indicators: Control of Corruption, estimate (-2.5 to +2.5)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_CC.EST",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: Worldwide Governance Indicators: Control of Corruption, estimate (-2.5 to +2.5)"
+  },
+  "wgi_government_effectiveness": {
+   "name": "Worldwide Governance Indicators: Government Effectiveness, estimate (-2.5 to +2.5)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_GE.EST",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: Worldwide Governance Indicators: Government Effectiveness, estimate (-2.5 to +2.5)"
+  },
+  "wgi_voice_accountability": {
+   "name": "Worldwide Governance Indicators: Voice and Accountability, estimate (-2.5 to +2.5)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_VA.EST",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: Worldwide Governance Indicators: Voice and Accountability, estimate (-2.5 to +2.5)"
+  },
+  "gini": {
+   "name": "World Development Indicators: Gini index (World Bank Poverty and Inequality Platform)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/SI.POV.GINI",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: World Development Indicators: Gini index (World Bank Poverty and Inequality Platform)"
+  },
+  "life_expectancy": {
+   "name": "World Development Indicators: Life expectancy at birth, total (years)",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: World Development Indicators: Life expectancy at birth, total (years)"
+  },
+  "uhc_service_index": {
+   "name": "World Development Indicators: UHC service coverage index (0-100), source WHO",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/SH_UHC_SCI",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: World Development Indicators: UHC service coverage index (0-100), source WHO"
+  },
+  "population": {
+   "name": "World Development Indicators: Population, total",
+   "url": "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: World Development Indicators: Population, total"
+  },
+  "travel_advisory_level": {
+   "name": "U.S. Department of State Travel Advisories (RSS feed)",
+   "url": "https://travel.state.gov/_res/rss/TAsTWs.xml",
+   "license": "Public domain (U.S. Government work; https://www.state.gov/copyright-information/)",
+   "credit": "U.S. Department of State, Bureau of Consular Affairs, travel.state.gov (citation appreciated)"
+  },
+  "hdi": {
+   "name": "UNDP Human Development Index (HDR 2026 composite indices time series)",
+   "url": "https://hdr.undp.org/data-center/documentation-and-downloads",
+   "license": "CC BY 3.0 IGO (https://hdr.undp.org/terms-use)",
+   "credit": "UNDP, Human Development Report Office, Human Development Report 2026 data; changes: latest-year column extracted"
+  },
+  "temp_mean_annual_c": {
+   "name": "Climate Change Knowledge Portal, CRU TS 4.09 0.5-degree mean air temperature, country (ADM0) area average, 1991-2020 climatology",
+   "url": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_climatology_tas_climatology_annual_1991-2020_mean_historical_cru_ts4.09_mean",
+   "license": "CC BY 4.0 (World Bank dataset terms on the CCKP Download Data page); underlying CRU TS 4.09 (University of East Anglia CRU / CEDA) is a third-party dataset credited in the CCKP metadata",
+   "credit": "The World Bank: Climate Change Knowledge Portal: CRU TS 4.09 (Harris et al., University of East Anglia Climatic Research Unit)"
+  },
+  "temp_coldest_month_c": {
+   "name": "Climate Change Knowledge Portal, CRU TS 4.09 0.5-degree mean air temperature, country (ADM0) area average, 1991-2020 climatology (minimum of the 12 monthly means)",
+   "url": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_climatology_tas_climatology_monthly_1991-2020_mean_historical_cru_ts4.09_mean",
+   "license": "CC BY 4.0 (World Bank dataset terms on the CCKP Download Data page); underlying CRU TS 4.09 (University of East Anglia CRU / CEDA) is a third-party dataset credited in the CCKP metadata",
+   "credit": "The World Bank: Climate Change Knowledge Portal: CRU TS 4.09"
+  },
+  "temp_warmest_month_c": {
+   "name": "Climate Change Knowledge Portal, CRU TS 4.09 0.5-degree mean air temperature, country (ADM0) area average, 1991-2020 climatology (maximum of the 12 monthly means)",
+   "url": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_climatology_tas_climatology_monthly_1991-2020_mean_historical_cru_ts4.09_mean",
+   "license": "CC BY 4.0 (World Bank dataset terms on the CCKP Download Data page); underlying CRU TS 4.09 (University of East Anglia CRU / CEDA) is a third-party dataset credited in the CCKP metadata",
+   "credit": "The World Bank: Climate Change Knowledge Portal: CRU TS 4.09"
+  },
+  "precip_annual_mm": {
+   "name": "Climate Change Knowledge Portal, CRU TS 4.09 0.5-degree annual precipitation, country (ADM0) area average, 1991-2020 climatology",
+   "url": "https://cckpapi.worldbank.org/cckp/v1/cru-x0.5_climatology_pr_climatology_annual_1991-2020_mean_historical_cru_ts4.09_mean",
+   "license": "CC BY 4.0 (World Bank dataset terms on the CCKP Download Data page); underlying CRU TS 4.09 (University of East Anglia CRU / CEDA) is a third-party dataset credited in the CCKP metadata",
+   "credit": "The World Bank: Climate Change Knowledge Portal: CRU TS 4.09"
+  },
+  "climate_zone_derived": {
+   "name": "DERIVED label from the CCKP monthly temperatures above (not a published Koppen-Geiger class)",
+   "url": "see data/SOURCES.md for the rule",
+   "license": "same as the temperature fields",
+   "credit": "Derived by this study from The World Bank CCKP / CRU TS 4.09 temperatures"
+  },
+  "english_official": {
+   "name": "Wikidata: 'official language' (P37) statements on country items, matched on ISO 3166-1 alpha-3 (P298)",
+   "url": "https://query.wikidata.org/sparql",
+   "license": "CC0 1.0 (https://www.wikidata.org/wiki/Wikidata:Licensing)",
+   "credit": "Wikidata (CC0, no credit required; given as courtesy)"
+  },
+  "capital_latitude": {
+   "name": "World Bank country API: capital city latitude",
+   "url": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+   "license": "CC BY 4.0 (World Bank dataset terms, https://datacatalog.worldbank.org/public-licenses); attribution required; third-party series may carry the original provider's terms",
+   "credit": "The World Bank: World Development Indicators: country metadata"
+  },
+  "americans_fvap_2024": {
+   "name": "FVAP Overseas Citizen Population Analysis 2024 Technical Report, Table 5 (top-10 + Switzerland only)",
+   "url": "https://www.fvap.gov/uploads/FVAP/Reports/2024-OCPA-Technical-Report.pdf",
+   "license": "Public domain (U.S. Government work); no separate terms statement was found on fvap.gov",
+   "credit": "Federal Voting Assistance Program (FVAP), Overseas Citizen Population Analysis 2024"
+  },
+  "americans_undesa_ims": {
+   "name": "UN DESA International Migrant Stock 2024 (destination x origin = United States)",
+   "url": "https://www.un.org/development/desa/pd/content/international-migrant-stock",
+   "license": "NOT USED: un.org returns HTTP 403 to scripts; no other official door found (see SOURCES.md)",
+   "credit": "n/a"
+  }
+ },
+ "other": {
+  "un_born": {
+   "name": "UN DESA International Migrant Stock 2024: people born in the United States, by country of residence (via Our World in Data)",
+   "url": "https://ourworldindata.org/grapher/migration-origin-destination",
+   "license": "CC BY 4.0 (Our World in Data); original data United Nations DESA",
+   "credit": "UN DESA, International Migrant Stock 2024, with processing by Our World in Data (CC BY 4.0)"
+  },
+  "natural_earth": {
+   "name": "Natural Earth 1:110m countries (as world-atlas TopoJSON)",
+   "url": "https://www.naturalearthdata.com/",
+   "license": "Public domain (ISC for the world-atlas packaging)",
+   "credit": "Made with Natural Earth"
+  },
+  "wikipedia": {
+   "name": "Wikipedia: nationality-law articles, quoted short passages in the citizenship notes",
+   "url": "https://en.wikipedia.org/",
+   "license": "CC BY-SA 4.0",
+   "credit": "Wikipedia contributors, CC BY-SA 4.0; each quoted passage links to its article, where the author history is listed"
+  },
+  "fvap": {
+   "name": "FVAP Overseas Citizen Population Analysis 2024 Technical Report, Table 5 (top-10 + Switzerland only)",
+   "url": "https://www.fvap.gov/uploads/FVAP/Reports/2024-OCPA-Technical-Report.pdf",
+   "license": "Public domain (U.S. Government work); no separate terms statement was found on fvap.gov",
+   "credit": "Federal Voting Assistance Program (FVAP), Overseas Citizen Population Analysis 2024"
+  }
+ }
+}

@@ -511,6 +511,22 @@
       "updated": "2026-12-30"
     },
     {
+      "id": "where-to-move",
+      "section": "side",
+      "kind": "Study",
+      "status": "live",
+      "href": "where-to-move.html",
+      "title": "Where Could an American Move?",
+      "subtitle": "Buying a home, living long term and becoming a citizen, in 198 places",
+      "summary": "Whether an American can buy a home, live long term or become a citizen in 198 places, scored on five stated factors with warmer climates scoring higher, with a map, tiers and weights you can change. A dated snapshot and a calculation, not legal or immigration advice.",
+      "facts": [
+        "116 places ranked in five tiers",
+        "27 treated as closed, 55 not confirmed",
+        "About 3.0 million U.S.-born people live abroad, by the UN count"
+      ],
+      "updated": "2026-12-30"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

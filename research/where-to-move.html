@@ -1,0 +1,1303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0610">
+<script src="../assets/theme.js"></script>
+<title>Where Could an American Move? 198 Places, Tiers, and the Three Doors | Market Moods Research</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0610'/%3E%3Ctext x='16' y='24' text-anchor='middle' font-family='Fraunces,Georgia,serif' font-size='24' font-weight='500' fill='%23f4ecf7'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://marketmoods.io/research/where-to-move.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,400&display=swap">
+<meta property="og:title" content="Where Could an American Move? 198 Places, Tiers, and the Three Doors | Market Moods Research">
+<meta property="og:description" content="A calculation across 198 places: whether an American can buy a home, live long term or become a citizen, scored on access, safety, a balanced society, climate and affordability, with every country in five tiers, a map, adjustable weights and the places that are closed or not confirmed. A dated snapshot from public sources. Not legal or immigration advice.">
+<meta name="description" content="A calculation across 198 places: whether an American can buy a home, live long term or become a citizen, scored on access, safety, a balanced society, climate and affordability, with every country in five tiers, a map, adjustable weights and the places that are closed or not confirmed. A dated snapshot from public sources. Not legal or immigration advice.">
+<style>
+  :root {
+    --bg: #0a0610;
+    --ink: #f4ecf7;
+    --ink-2: rgba(244, 236, 247, .72);
+    --ink-3: rgba(244, 236, 247, .56);
+    --read: rgba(244, 236, 247, .88);
+    --glass: rgba(20, 12, 26, .55);
+    --panel: #130c19;
+    --line: rgba(244, 236, 247, .14);
+    --line-2: rgba(244, 236, 247, .3);
+    --up: #5fe39e;
+    --down: #ff6b7a;
+    --flat: #ffb13b;
+    /* domain colours: marks only, never text. Checked for colour-blind separation on this surface. */
+    --dA: #e24d8b; --dB: #d28e05; --dC: #338ced; --dD: #00a888; --dE: #9887ef;
+    --s1: #338ced; --s2: #d28e05; --s3: #e24d8b;
+    --serif: Fraunces, "Iowan Old Style", Georgia, serif;
+    --text: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+  body { margin: 0; min-height: 100%; background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  .glow { position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(60vw 50vh at 12% 8%, rgba(95, 227, 158, .10), transparent 70%),
+      radial-gradient(55vw 55vh at 92% 38%, rgba(255, 177, 59, .075), transparent 70%),
+      radial-gradient(70vw 60vh at 30% 105%, rgba(255, 107, 122, .09), transparent 70%); }
+  .bar { position: fixed; top: 0; left: 0; height: 2px; width: 100%; z-index: 30; transform-origin: 0 50%; transform: scaleX(0);
+    background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 40; padding: 10px 14px; border-radius: 10px; background: var(--ink); color: var(--bg); font-weight: 600; text-decoration: none; }
+  .skip:focus { top: 12px; }
+  a { color: var(--ink); text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  a:hover { text-decoration-color: var(--ink); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+  .vh { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+  header.site { position: relative; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: max(16px, env(safe-area-inset-top)) 16px 0; }
+  .brand { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+  .brand .lock { display: flex; align-items: center; gap: 9px; color: inherit; text-decoration: none; }
+  .brand .mark { width: 48px; height: 48px; flex: none; }
+  .brand .mark polygon { fill: var(--ink-3); }
+  .brand .mark polygon:nth-child(1), .brand .mark polygon:nth-child(2) { fill: var(--up); }
+  .brand .mark polygon:nth-child(3), .brand .mark polygon:nth-child(4) { fill: var(--flat); }
+  .brand .mark polygon:nth-child(5), .brand .mark polygon:nth-child(6) { fill: var(--down); }
+  .brand .h1 { margin: 0; font-family: var(--serif); font-variation-settings: "opsz" 144; font-size: 28px; font-weight: 500; letter-spacing: -.005em; line-height: 1; color: var(--ink); }
+  .brand .tag { font-size: 11px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: var(--ink-3); margin-top: -2px; }
+  .credit { display: flex; align-items: center; gap: 12px; flex: 1 1 auto; min-width: 0; justify-content: center; text-align: left; padding: 2px 8px 0; font-size: 14px; line-height: 1.3; color: var(--ink-2); text-decoration: none; }
+  .credit img { height: 60px; width: auto; flex: none; }
+  .credit span { max-width: 34ch; text-decoration: underline; text-decoration-color: var(--ink-3); text-underline-offset: 3px; }
+  .credit:hover span, .credit:focus-visible span { color: var(--ink); text-decoration-color: var(--ink); }
+  .tools { display: flex; gap: 8px; }
+  .btn { appearance: none; border: 1px solid var(--line); background: var(--glass); color: var(--ink); text-decoration: none; white-space: nowrap;
+    height: 34px; min-width: 34px; padding: 0 12px; border-radius: 999px; font: inherit; font-size: 13px; cursor: pointer;
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+  .btn:hover { border-color: var(--line-2); }
+  .btn[aria-current], .btn[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+  .btn[aria-current] { cursor: default; }
+  .btn.on { color: var(--bg); background: var(--ink); border-color: var(--ink); } a.btn.on:not([aria-current]) { cursor: pointer; }
+  .tools .btn.on:not([aria-current]) { display: inline-flex !important; }
+  .btn.main { color: var(--bg); background: var(--ink); border-color: var(--ink); font-weight: 600; }
+  @media (max-width: 900px) { header.site { flex-wrap: wrap; } .brand { flex: 1 1 0; min-width: min-content; } .tools { flex: none; }
+    .credit { order: 3; flex-basis: 100%; justify-content: flex-start; padding: 6px 0 0; font-size: 12px; } .credit img { height: 48px; } .credit span { max-width: none; } }
+  @media (max-width: 560px) { .brand .mark { width: 34px; height: 34px; } .brand .h1 { font-size: 20px; white-space: nowrap; } .brand .tag { display: none; } .credit img { height: 44px; }
+    .tools { gap: 6px; } .btn { padding: 0 10px; } .tools .tl { display: none; } .tools .btn[aria-current] { display: none; } }
+  @media (max-width: 380px) { .tools { gap: 5px; } .tools .btn { padding: 0 8px; font-size: 12.5px; } }
+  @media (max-width: 360px) { header.site .tools { flex-wrap: wrap; row-gap: 6px; max-width: 100%; } }   /* 320 px phones: the nav was 20 px wider than the screen */
+
+  main { display: block; }
+  .wrap { max-width: 76rem; margin: 0 auto; padding: 0 22px; }
+  .eyebrow { font-size: 11px; font-weight: 600; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-3); display: flex; align-items: center; gap: 12px; }
+  .eyebrow::before { content: ""; width: 34px; height: 2px; border-radius: 2px; background: linear-gradient(90deg, var(--down), var(--flat), var(--up)); }
+  .tag { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; line-height: 1.5; color: var(--ink-2); text-decoration: none; white-space: nowrap; }
+  .end { margin: clamp(52px, 9vh, 84px) 0 0; padding: 30px 0 0; border-top: 1px solid var(--line); text-align: center; }
+  .end .go { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+  .end .btn { height: 42px; padding: 0 20px; font-size: 14px; }
+  footer { max-width: 46rem; margin: 0 auto; padding: 44px 22px max(40px, env(safe-area-inset-bottom)); text-align: center; font-size: 12.5px; line-height: 1.6; color: var(--ink-3); }
+  /* ---- light mode (assets/theme.js sets data-theme) ---- */
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f3ee; --ink: #1b1320; --ink-2: rgba(27, 19, 32, .76); --ink-3: rgba(27, 19, 32, .62); --read: rgba(27, 19, 32, .92);
+    --glass: rgba(255, 255, 255, .62); --panel: #ffffff; --line: rgba(27, 19, 32, .16); --line-2: rgba(27, 19, 32, .34);
+    --up: #0c7a45; --down: #c22338; --flat: #9a5b00;
+    --dA: #c2306f; --dB: #a36a00; --dC: #1f6fd0; --dD: #007f69; --dE: #6a54d6;
+    --s1: #1f6fd0; --s2: #a36a00; --s3: #c2306f;
+  }
+  :root[data-theme="light"] .glow { opacity: .55; }
+  :root[data-theme="light"] .credit img { filter: invert(1) hue-rotate(180deg); }
+  :root[data-theme="light"] .btn:hover { border-color: rgba(27, 19, 32, .4); }
+.wm-page{
+  --bg:#f7f3ee;--surface:#ffffff;--surface2:rgba(27,19,32,.06);--surface2o:#f1eef1;--ink:#1b1320;--ink2:rgba(27,19,32,.76);--ink3:rgba(27,19,32,.62);
+  --line:rgba(27,19,32,.16);--line2:rgba(27,19,32,.34);--accent:#1b1320;--accent-ink:#f7f3ee;--accent-soft:rgba(27,19,32,.07);
+  --ocean:#ebe5ee;--land0:#d9d1de;--shape-line:#ffffff;
+  --t1:#1f2f86;--t1f:#fff;--t2:#2a7bb5;--t2f:#fff;--t3:#3fb0b8;--t3f:#0d2a2e;--t4:#86c8a0;--t4f:#10281a;--t5:#f6f0b8;--t5f:#3a3510;
+  --open:#0c7a45;--part:#9a5b00;--shut:#c22338;--nc:rgba(27,19,32,.62);
+  --closed-a:#5b6270;--closed-b:#ece7ee;
+  --shadow:0 1px 2px rgba(27,19,32,.06),0 8px 24px rgba(27,19,32,.08);
+  --serif:Fraunces,"Iowan Old Style",Georgia,serif;
+  --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  --r:14px;
+}
+:root:not([data-theme="light"]) .wm-page{
+  --bg:#0a0610;--surface:#130c19;--surface2:rgba(244,236,247,.08);--surface2o:#231b2a;--ink:#f4ecf7;--ink2:rgba(244,236,247,.72);--ink3:rgba(244,236,247,.56);
+  --line:rgba(244,236,247,.14);--line2:rgba(244,236,247,.3);--accent:#f4ecf7;--accent-ink:#0a0610;--accent-soft:rgba(244,236,247,.1);
+  --ocean:#0e0914;--land0:#271d31;--shape-line:#130c19;
+  --t1:#ecf6a4;--t1f:#262a05;--t2:#8ad6b8;--t2f:#0a2a1f;--t3:#3fb0c0;--t3f:#04232a;--t4:#2f7dbd;--t4f:#000;--t5:#34439a;--t5f:#fff;
+  --open:#5fe39e;--part:#ffb13b;--shut:#ff6b7a;--nc:rgba(244,236,247,.56);
+  --closed-a:#9aa3b2;--closed-b:#1b1423;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+}
+.wm-page, .wm-page *{box-sizing:border-box}
+@media (prefers-reduced-motion:reduce){.wm-page, .wm-page *{transition:none!important;animation:none!important}
+}
+.wm-page{margin:0;color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+.wm-page h1,.wm-page h2,.wm-page h3{font-family:var(--serif);font-variation-settings:"opsz" 144;font-weight:500;letter-spacing:-.01em;line-height:1.15;margin:0}
+.wm-page h1{margin-top:16px;font-size:clamp(36px,6vw,62px);line-height:1.04;letter-spacing:-.02em;text-wrap:balance}
+.wm-page h2{font-size:clamp(24px,3vw,34px);margin-bottom:8px}
+.wm-page h3{font-size:19px}
+.wm-page p{margin:0 0 12px}
+.wm-page a{color:var(--accent)}
+.wm-page button,.wm-page input,.wm-page select{font:inherit;color:inherit}
+.wm-page button{cursor:pointer}
+.wm-page :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wm-page .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wm-page .wrap{max-width:1360px;margin:0 auto;padding:0 clamp(14px,3vw,32px)}
+.wm-page .muted{color:var(--ink2)}
+.wm-page .small{font-size:13.5px}
+.wm-page .tiny{font-size:12.5px;color:var(--ink3)}
+.wm-page .wm-nav{position:sticky;top:0;z-index:30;background:var(--bg);border-block:1px solid var(--line);margin-top:18px}
+.wm-page .wm-nav .wrap{height:46px;display:flex;align-items:center}
+.wm-page .nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+.wm-page .nav::-webkit-scrollbar{display:none}
+.wm-page .nav a{padding:6px 11px;border-radius:99px;color:var(--ink2);text-decoration:none;font-size:13px;white-space:nowrap}
+.wm-page .nav a:hover{color:var(--ink)}
+.wm-page .nav a.on{background:var(--accent-soft);color:var(--ink)}
+.wm-page section{padding:clamp(36px,6vw,72px) 0 0}
+.wm-page section.first{padding-top:clamp(20px,3vw,32px)}
+.wm-page .lede{font-size:clamp(16px,1.6vw,18px);color:var(--ink2);max-width:62ch}
+.wm-page .kicker{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink3);font-weight:600;margin-bottom:6px}
+.wm-page .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.wm-page .hero-head{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:end;justify-content:space-between;margin-bottom:14px}
+.wm-page .hero-head .lede{max-width:70ch;font-size:16px}
+.wm-page .hero-head .lede{margin:8px 0 0}
+.wm-page .stats{display:flex;gap:18px;flex-wrap:wrap}
+.wm-page .stat b{display:block;font-family:var(--serif);font-size:28px;line-height:1}
+.wm-page .stat span{font-size:12.5px;color:var(--ink2)}
+.wm-page .hero-grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(300px,1fr);gap:18px;align-items:start}
+@media (max-width:1023px){.wm-page .hero-grid{grid-template-columns:minmax(0,1fr)}
+}
+.wm-page .mapcard{padding:10px 10px 12px;position:relative}
+.wm-page .maptools{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;padding:4px 6px 8px}
+.wm-page .find{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--ink2)}
+.wm-page .find input{border:1px solid var(--line2);border-radius:8px;background:var(--bg);padding:6px 10px;width:min(220px,52vw)}
+.wm-page .mapwrap{position:relative;background:var(--ocean);border-radius:10px;overflow:hidden}
+.wm-page .mapwrap svg{display:block;width:100%;height:auto}
+.wm-page .land{fill:var(--land0);stroke:var(--shape-line);stroke-width:.5;vector-effect:non-scaling-stroke}
+.wm-page .c{stroke:var(--shape-line);stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer;transition:opacity .15s}
+.wm-page .c.t1{fill:var(--t1)}
+.wm-page .c.t2{fill:var(--t2)}
+.wm-page .c.t3{fill:var(--t3)}
+.wm-page .c.t4{fill:var(--t4)}
+.wm-page .c.t5{fill:var(--t5)}
+.wm-page .c.closed{fill:url(#p-closed)}
+.wm-page .c.nc{fill:url(#p-nc)}
+.wm-page .c.none{fill:var(--land0);cursor:default}
+.wm-page .c:hover,.wm-page .c.sel{stroke:var(--ink);stroke-width:1.6}
+.wm-page .dot{stroke:var(--ink);stroke-width:.9;vector-effect:non-scaling-stroke;cursor:pointer}
+.wm-page .dot.t1{fill:var(--t1)}
+.wm-page .dot.t2{fill:var(--t2)}
+.wm-page .dot.t3{fill:var(--t3)}
+.wm-page .dot.t4{fill:var(--t4)}
+.wm-page .dot.t5{fill:var(--t5)}
+.wm-page .dot.closed{fill:var(--closed-a)}
+.wm-page .dot.nc{fill:var(--surface)}
+.wm-page .dot:hover,.wm-page .dot.sel{stroke-width:2}
+.wm-page .legend{display:flex;flex-wrap:wrap;gap:6px 14px;padding:10px 6px 0;font-size:13px;color:var(--ink2)}
+.wm-page .legend .k{display:inline-flex;align-items:center;gap:6px}
+.wm-page .sw{width:22px;height:13px;border-radius:3px;border:1px solid var(--line2);display:inline-block}
+.wm-page .sw.t1{background:var(--t1)}
+.wm-page .sw.t2{background:var(--t2)}
+.wm-page .sw.t3{background:var(--t3)}
+.wm-page .sw.t4{background:var(--t4)}
+.wm-page .sw.t5{background:var(--t5)}
+.wm-page .sw svg{display:block;width:100%;height:100%}
+.wm-page .legend-note{padding:2px 6px 0;font-size:12.5px;color:var(--ink3)}
+.wm-page .smallstates{padding:10px 6px 0}
+.wm-page .smallstates summary{cursor:pointer;font-size:13px;color:var(--ink2)}
+.wm-page .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.wm-page .chip{border:1px solid var(--line2);background:var(--bg);border-radius:99px;padding:3px 10px;font-size:13px;display:inline-flex;gap:6px;align-items:center}
+.wm-page button.chip:hover{border-color:var(--accent)}
+.wm-page .chip i{width:10px;height:10px;border-radius:50%;display:inline-block;border:1px solid var(--ink3)}
+.wm-page .tip{position:fixed;z-index:60;pointer-events:none;max-width:290px;background:var(--surface);color:var(--ink);border:1px solid var(--line2);border-radius:12px;box-shadow:var(--shadow);padding:10px 12px;font-size:13.5px;line-height:1.4;display:none}
+.wm-page .tip.dock{position:static;margin:8px;max-width:420px;pointer-events:auto}
+.wm-page .tip h4{margin:0 0 4px;font:600 16px/1.2 var(--serif)}
+.wm-page .tip .doors{display:grid;gap:3px;margin-top:6px}
+.wm-page .tip .doors div{display:flex;gap:8px;align-items:center}
+.wm-page .tip button{margin-top:8px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:8px;padding:5px 12px;font-size:13.5px}
+.wm-page .tbadge{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:99px;margin-right:6px}
+.wm-page .tbadge.t1{background:var(--t1);color:var(--t1f)}
+.wm-page .tbadge.t2{background:var(--t2);color:var(--t2f)}
+.wm-page .tbadge.t3{background:var(--t3);color:var(--t3f)}
+.wm-page .tbadge.t4{background:var(--t4);color:var(--t4f)}
+.wm-page .tbadge.t5{background:var(--t5);color:var(--t5f)}
+.wm-page .tbadge.closed{background:var(--closed-a);color:var(--closed-b)}
+.wm-page .tbadge.nc{background:var(--surface2);color:var(--ink2);border:1px dashed var(--ink3)}
+.wm-page .topten{padding:14px 14px 8px}
+.wm-page .topten h2{font-size:22px;margin-bottom:2px}
+.wm-page .topten ol{list-style:none;margin:10px 0 0;padding:0}
+.wm-page .topten li+li{border-top:1px solid var(--line)}
+.wm-page .tt{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:1px 10px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:6px 4px;border-radius:8px}
+.wm-page .tt .n{grid-row:1/3}
+.wm-page .tt:hover{background:var(--surface2)}
+.wm-page .tt .n{font-family:var(--serif);font-size:20px;color:var(--ink3);text-align:right}
+.wm-page .tt .nm{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wm-page .tt .sc{font-variant-numeric:tabular-nums;font-weight:600}
+.wm-page .tt .bar{grid-column:2/4;height:5px;border-radius:3px;background:var(--surface2);overflow:hidden}
+.wm-page .tt .bar b{display:block;height:100%;border-radius:3px;background:var(--accent)}
+.wm-page .tt .sub{grid-column:2/4;font-size:12.5px;color:var(--ink2);display:flex;gap:4px 8px;flex-wrap:wrap;align-items:center}
+.wm-page .tt .sub .tbadge{margin:0}
+.wm-page .wbadge{display:none;font-size:12.5px;background:var(--accent-soft);color:var(--accent);border-radius:8px;padding:6px 10px;margin:8px 0 0}
+.wm-page .wbadge.on{display:block}
+.wm-page .wbadge button{background:none;border:0;color:inherit;text-decoration:underline;padding:0}
+.wm-page .dm{display:inline-flex;align-items:center;gap:2px;height:20px;padding:0 5px;border-radius:6px;border:1.5px solid currentColor;font-size:11px;font-weight:700;line-height:1;white-space:nowrap}
+.wm-page .dm svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.wm-page .dm[data-s=open]{color:var(--open);background:color-mix(in srgb,var(--open) 14%,transparent)}
+.wm-page .dm[data-s=part]{color:var(--part);background:linear-gradient(90deg,color-mix(in srgb,var(--part) 22%,transparent) 50%,transparent 50%)}
+.wm-page .dm[data-s=shut]{color:var(--shut);background:repeating-linear-gradient(135deg,color-mix(in srgb,var(--shut) 18%,transparent) 0 3px,transparent 3px 6px)}
+.wm-page .dm[data-s=nc]{color:var(--nc);border-style:dashed}
+.wm-page .doors3{display:inline-flex;gap:4px}
+.wm-page .pb5{display:inline-flex;gap:3px;align-items:flex-end;height:24px}
+.wm-page .pb{width:7px;height:24px;background:var(--surface2);border-radius:2px;position:relative;overflow:hidden;border:1px solid var(--line)}
+.wm-page .pb b{position:absolute;left:0;right:0;bottom:0;background:var(--accent)}
+.wm-page .pb.na{background:repeating-linear-gradient(135deg,var(--line2) 0 2px,transparent 2px 4px)}
+.wm-page .tierjump{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 6px}
+.wm-page .tierjump a{text-decoration:none;color:inherit}
+.wm-page .keyrow{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13px;color:var(--ink2);margin:10px 0 4px;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+.wm-page .keyrow .kk{display:inline-flex;gap:6px;align-items:center}
+.wm-page .tier{margin-top:26px}
+.wm-page .tierhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 0;border-bottom:2px solid var(--ink)}
+.wm-page .tierhead .big{font-family:var(--serif);font-size:26px;font-weight:600}
+.wm-page .tierhead .tbadge{font-size:13px;margin:0}
+.wm-page .rows{margin:0;padding:0;list-style:none}
+.wm-page .rows li{border-bottom:1px solid var(--line)}
+.wm-page .row{display:grid;grid-template-columns:42px minmax(150px,240px) 48px minmax(60px,340px) 150px 124px 50px;justify-content:space-between;gap:6px 14px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:9px 6px;border-radius:8px}
+.wm-page .row:hover{background:var(--surface2)}
+.wm-page .row .rk{font-family:var(--serif);font-size:18px;color:var(--ink3);text-align:right}
+.wm-page .row .nm{font-weight:600;min-width:0}
+.wm-page .row .nm small{display:block;font-weight:400;color:var(--ink3);font-size:12.5px}
+.wm-page .row .sc{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
+.wm-page .row .cl{font-size:13.5px;color:var(--ink2)}
+@media (max-width:760px){.wm-page .row{grid-template-columns:34px minmax(0,1fr) auto auto;gap:4px 8px;padding:8px 4px;justify-content:stretch;grid-template-areas:"rk nm nm sc" ". sb sb sb" ". cl dr pb"}
+.wm-page .row .rk{grid-area:rk}
+.wm-page .row .nm{grid-area:nm}
+.wm-page .row .sc{grid-area:sc}
+.wm-page .row .sbar{grid-area:sb}
+.wm-page .row .cl{grid-area:cl;font-size:13px}
+.wm-page .row .doors3{grid-area:dr}
+.wm-page .row .pb5{grid-area:pb}
+
+}
+@media (max-width:360px){.wm-page .row{grid-template-areas:"rk nm nm sc" ". sb sb sb" ". cl cl pb" ". dr dr dr"}
+
+}
+.wm-page .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:18px}
+@media (max-width:900px){.wm-page .two{grid-template-columns:minmax(0,1fr)}
+}
+.wm-page .panel{padding:18px}
+.wm-page .panel h3{margin-bottom:10px}
+.wm-page .fbar{display:grid;grid-template-columns:110px minmax(0,1fr) 44px;gap:8px;align-items:center;margin:8px 0;font-size:14px}
+.wm-page .fbar .tr{height:14px;background:var(--surface2);border-radius:7px;overflow:hidden}
+.wm-page .fbar .tr b{display:block;height:100%;background:var(--accent);border-radius:7px}
+.wm-page .fbar .v{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.wm-page .slid{margin:14px 0}
+.wm-page .slid label{display:flex;justify-content:space-between;font-size:14px;font-weight:600;margin-bottom:2px}
+.wm-page .slid label span{font-weight:400;color:var(--ink2);font-variant-numeric:tabular-nums}
+.wm-page .slid input{width:100%;accent-color:var(--accent);height:28px}
+.wm-page .slid .why{font-size:12.5px;color:var(--ink3)}
+.wm-page .wbtn{border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);border-radius:9px;padding:8px 16px;font-weight:600}
+.wm-page .wbtn.ghost{background:transparent;color:var(--accent)}
+.wm-page .wbtn:disabled{opacity:.45;cursor:default}
+.wm-page .state{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--surface2);color:var(--ink2)}
+.wm-page .state.on{background:var(--accent);color:var(--accent-ink)}
+.wm-page .mini{list-style:none;padding:0;margin:8px 0 0;font-size:14px}
+.wm-page .mini li{display:flex;justify-content:space-between;gap:10px;padding:4px 0;border-bottom:1px solid var(--line)}
+.wm-page .defs{display:grid;gap:10px;margin:0;padding:0;list-style:none;font-size:14.5px}
+.wm-page .defs b{font-weight:600}
+.wm-page .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.wm-page .filters label{display:grid;gap:3px;font-size:12.5px;color:var(--ink2)}
+.wm-page .filters input,.wm-page .filters select{border:1px solid var(--line2);background:var(--surface);border-radius:8px;padding:7px 10px;min-width:0;width:100%}
+.wm-page .tablewrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:clip}
+.wm-page table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px}
+.wm-page th,.wm-page td{padding:7px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle;overflow:hidden;text-overflow:ellipsis}
+.wm-page th{background:var(--surface2o);font-size:12.5px;font-weight:600;color:var(--ink2);position:sticky;top:48px;z-index:2;padding:0}
+.wm-page th button{width:100%;text-align:left;background:none;border:0;padding:9px 8px;font-weight:600;font-size:12.5px;color:var(--ink2)}
+.wm-page th button[aria-pressed=true]{color:var(--accent)}
+.wm-page tbody tr{cursor:pointer}
+.wm-page tbody tr:hover{background:var(--surface2)}
+.wm-page td.num{font-variant-numeric:tabular-nums}
+.wm-page .c-name{width:25%}
+.wm-page .c-reg{width:15%}
+.wm-page .c-st{width:13%}
+.wm-page .c-sc{width:8%}
+.wm-page .c-cl{width:13%}
+.wm-page .c-d{width:8.7%}
+@media (max-width:900px){.wm-page .c-reg,.wm-page .col-reg{display:none}
+.wm-page .c-name{width:30%}
+.wm-page .c-st{width:17%}
+.wm-page .c-cl{width:17%}
+.wm-page .c-sc{width:9%}
+.wm-page .c-d{width:9%}
+}
+@media (max-width:640px){.wm-page .col-cl,.wm-page .c-cl{display:none}
+.wm-page .c-name{width:29%}
+.wm-page .c-st{width:27%}
+.wm-page .c-sc{width:12%}
+.wm-page .c-d{width:10.7%}
+.wm-page .dm{padding:0 3px}
+.wm-page th,.wm-page td{padding:7px 3px}
+.wm-page th button{padding:9px 3px}
+.wm-page td .tbadge{font-size:11px;padding:1px 6px}
+.wm-page .hl{display:none}
+.wm-page .hi{display:inline-block!important}
+}
+.wm-page .hi{display:none;width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.wm-page td .nmx{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.wm-page td .tbadge{margin:0;white-space:nowrap}
+.wm-page .ease-list{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:900px){.wm-page .ease-list{grid-template-columns:minmax(0,1fr)}
+}
+.wm-page .ease-list>li{padding:0}
+.wm-page .ez{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:4px 10px;padding:14px;width:100%;text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.wm-page .ez:hover{border-color:var(--accent)}
+.wm-page .ez .n{font-family:var(--serif);font-size:26px;color:var(--ink3);grid-row:1/3}
+.wm-page .ez .nm{font-weight:700;font-size:16px}
+.wm-page .ez .sc{font-weight:700;font-variant-numeric:tabular-nums}
+.wm-page .ez .bar{grid-column:2/4;height:6px;background:var(--surface2);border-radius:3px;overflow:hidden}
+.wm-page .ez .bar b{display:block;height:100%;background:var(--accent)}
+.wm-page .ez .why{grid-column:2/4;display:flex;flex-wrap:wrap;gap:5px;margin-top:4px}
+.wm-page .why span{font-size:12.5px;background:var(--surface2);border-radius:99px;padding:2px 9px;color:var(--ink2)}
+.wm-page .plain{columns:3 220px;column-gap:28px;margin:14px 0 0;padding:0;list-style:none;font-size:15px}
+.wm-page .plain li{break-inside:avoid;padding:4px 0;border-bottom:1px dotted var(--line2)}
+.wm-page .plain small{display:block;color:var(--ink3);font-size:12.5px}
+.wm-page .wtag{display:inline-block;font-size:12px;background:var(--surface2);border-radius:6px;padding:0 6px;margin:2px 4px 0 0;color:var(--ink2)}
+.wm-page .totals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+@media (max-width:640px){.wm-page .totals{grid-template-columns:minmax(0,1fr)}
+}
+.wm-page .tot{padding:16px}
+.wm-page .tot b{display:block;font-family:var(--serif);font-size:clamp(28px,4vw,40px);line-height:1.05}
+.wm-page .tot .bar{height:10px;background:var(--surface2);border-radius:5px;margin:10px 0 6px;overflow:hidden}
+.wm-page .tot .bar i{display:block;height:100%;border-radius:5px}
+.wm-page .abroad-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:1023px){.wm-page .abroad-grid{grid-template-columns:minmax(0,1fr)}
+}
+.wm-page .bub{fill:var(--accent);fill-opacity:.5;stroke:var(--accent);stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer}
+.wm-page .bub:hover{fill-opacity:.8}
+.wm-page .abar{display:grid;grid-template-columns:minmax(80px,130px) minmax(0,1fr) 62px;gap:4px 8px;align-items:center;font-size:13.5px;margin:5px 0}
+.wm-page .abar .tr{height:12px;background:var(--surface2);border-radius:6px;overflow:hidden;position:relative}
+.wm-page .abar .tr b{display:block;height:100%;background:var(--accent);border-radius:6px}
+.wm-page .abar .tr i{position:absolute;left:0;top:3px;bottom:3px;background:var(--ink);opacity:.75;border-radius:3px}
+.wm-page .abar .v{text-align:right;font-variant-numeric:tabular-nums}
+.wm-page .abar .l{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wm-page .trend{display:flex;align-items:flex-end;gap:6px;height:110px;margin-top:8px}
+.wm-page .trend div{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:3px;font-size:10.5px;color:var(--ink2);height:100%}
+@media (max-width:420px){.wm-page .trend{gap:3px}
+.wm-page .trend div{font-size:9px}
+}
+.wm-page .trend b{display:block;width:100%;background:var(--accent);border-radius:3px 3px 0 0;opacity:.8}
+.wm-page .caution{border-left:4px solid var(--part);padding:10px 14px;background:var(--surface);border-radius:0 10px 10px 0;margin:16px 0;font-size:14.5px}
+.wm-page .limits{padding-left:20px;max-width:75ch}
+.wm-page .limits li{margin:8px 0}
+.wm-page .srcs{columns:2 340px;column-gap:28px;padding:0;margin:12px 0;list-style:none;font-size:13.5px}
+.wm-page .srcs li{break-inside:avoid;padding:6px 0;border-bottom:1px solid var(--line)}
+.wm-page .srcs .lic{color:var(--ink3);display:block}
+.wm-page .scrim{position:fixed;inset:0;background:rgba(10,14,20,.5);z-index:70;display:none}
+.wm-page .scrim.on{display:block}
+.wm-page .drawer{position:fixed;top:0;right:0;bottom:0;width:min(560px,100vw);background:var(--surface);z-index:80;transform:translateX(105%);transition:transform .25s;box-shadow:var(--shadow);display:flex;flex-direction:column;visibility:hidden}
+.wm-page .drawer.on{transform:none;visibility:visible}
+@media (max-width:640px){.wm-page .drawer{top:auto;height:92vh;width:100vw;border-radius:16px 16px 0 0;transform:translateY(105%)}
+.wm-page .drawer.on{transform:none}
+}
+.wm-page .dhead{padding:16px 18px 12px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.wm-page .dhead h2{font-size:26px;margin:2px 0 6px}
+.wm-page .dbody{overflow:auto;padding:14px 18px 40px;flex:1;overscroll-behavior:contain}
+.wm-page .xbtn{border:1px solid var(--line2);background:var(--bg);border-radius:99px;width:38px;height:38px;font-size:18px;flex:none}
+.wm-page .dsec{margin-top:20px}
+.wm-page .dsec>h3{font-size:16px;font-family:var(--sans);font-weight:700;margin-bottom:8px;letter-spacing:0}
+.wm-page .door{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.wm-page .door .hd{display:flex;justify-content:space-between;gap:8px;align-items:center;font-weight:700;margin-bottom:6px}
+.wm-page .door .st{font-size:12.5px}
+.wm-page .door dl{margin:8px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:3px 12px;font-size:13.5px}
+.wm-page .door dt{color:var(--ink3)}
+.wm-page .door dd{margin:0}
+.wm-page .door blockquote{margin:8px 0 0;padding:6px 10px;border-left:3px solid var(--line2);font-size:12.5px;color:var(--ink2)}
+.wm-page .ev{display:inline-block;font-size:12px;border:1px solid var(--line2);border-radius:99px;padding:1px 9px;color:var(--ink2);margin-right:6px}
+.wm-page .prow{display:grid;grid-template-columns:100px minmax(0,1fr) 38px;gap:8px;align-items:center;font-size:13.5px;margin:5px 0}
+.wm-page .prow .tr{height:10px;background:var(--surface2);border-radius:5px;overflow:hidden}
+.wm-page .prow .tr b{display:block;height:100%;background:var(--accent)}
+.wm-page .itab{width:100%;border-collapse:collapse;font-size:13.5px}
+.wm-page .itab td{padding:5px 4px;border-bottom:1px solid var(--line);white-space:normal;overflow:visible}
+.wm-page .itab td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.wm-page .itab .yr{color:var(--ink3);font-size:12px;display:block}
+.wm-page .abar .tr b.f{background:var(--ink);opacity:.7}
+.wm-page .slid input{margin:0;display:block}
+.wm-page .srcs li,.wm-page .srcs .lic,.wm-page .door,.wm-page .door dd,.wm-page .limits li,.wm-page .caution,.wm-page .lede{overflow-wrap:anywhere}
+.wm-page .sbar{height:8px;background:var(--surface2);border-radius:4px;overflow:hidden;display:block}
+.wm-page .sbar b{display:block;height:100%;border-radius:4px}
+.wm-page .sbar b.t1{background:var(--t1)}
+.wm-page .sbar b.t2{background:var(--t2)}
+.wm-page .sbar b.t3{background:var(--t3)}
+.wm-page .sbar b.t4{background:var(--t4)}
+.wm-page .sbar b.t5{background:var(--t5);box-shadow:inset 0 0 0 1px var(--line2)}
+.wm-page .fbar.wide{grid-template-columns:150px minmax(0,1fr) 44px}
+@media (max-width:420px){.wm-page .fbar.wide{grid-template-columns:104px minmax(0,1fr) 40px}
+.wm-page .fbar.wide+.tiny{margin-left:0!important}
+}
+.wm-page .stack{display:grid;gap:18px;min-width:0}
+.wm-page .legend b{color:var(--ink);font-variant-numeric:tabular-nums}
+@media (max-width:600px){.wm-page .stats{display:none}
+.wm-page .hero-head .lede{font-size:15px;line-height:1.45}
+.wm-page .hero-head{margin-bottom:10px}
+.wm-page .legend{font-size:12.5px}
+}
+.wm-page .trend{height:140px}
+.wm-page .stline{display:none}
+@media (max-width:480px){.wm-page .col-st{display:none}
+.wm-page .stline{display:block;margin-top:2px}
+.wm-page .c-name{width:40%}
+.wm-page .c-sc{width:16%}
+.wm-page .c-d{width:14.7%}
+.wm-page td.num{font-size:13px}
+}
+.wm-page .dm.uc{outline:1.5px dotted var(--ink3);outline-offset:2px}
+.wm-page .ev.warn{border-style:dashed;color:var(--shut)}
+.wm-page .worth{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 10px 10px 0;padding:10px 14px;margin:10px 0;font-size:15px}
+.wm-page .worth strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+.wm-page #map:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.wm-page .miss{color:var(--part);font-weight:600;font-size:12px}
+.wm-page .wtag.adv{background:var(--accent-soft)}
+.wm-page .old{color:var(--shut);font-weight:600}
+.wm-page .plain li.grp{column-span:all;font-weight:600;border-bottom:2px solid var(--line2);padding-top:14px;break-inside:avoid}
+@media (max-width:480px){.wm-page td .nmx{white-space:normal;overflow:visible;overflow-wrap:anywhere}
+}
+.wm-page .topten{padding-bottom:6px}
+.wm-page .quick{display:none;margin:8px 0 0;font-size:15px;line-height:1.5}
+.wm-page .quick b{font-family:var(--serif);font-size:22px}
+.wm-page .quick i{color:var(--ink3);font-style:normal}
+.wm-page #quick3{font-weight:600;font-size:14px;margin-top:4px}
+@media (max-width:600px){.wm-page .quick{display:block}
+.wm-page .hero-head .lede{display:none}
+.wm-page .mapwrap svg{max-height:210px}
+}
+.wm-page .tt .nm{white-space:normal}
+.wm-page td .nmx{white-space:normal;overflow:visible;overflow-wrap:anywhere}
+.wm-page .wm-eyebrow{margin-bottom:10px}
+.wm-page .wm-note{margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--part);background:var(--surface);border-radius:0 10px 10px 0;font-size:14.5px;line-height:1.5;color:var(--ink);max-width:70ch}
+.wm-page .wm-note b{font-weight:700}
+.wm-page .noscript{padding:14px 18px;margin:14px 0}
+.wm-page .drawer h2,.wm-page .tip h4{font-family:var(--serif)}
+
+
+</style>
+</head>
+<body class="js">
+<a class="skip" href="#main">Skip to the page</a>
+<div class="glow" aria-hidden="true"></div>
+<header class="site">
+  <div class="brand">
+    <a class="lock" href="../index.html" aria-label="Market Moods home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><g transform="translate(20 20)"><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 -11)" data-cell="0"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 -5.5)" data-cell="1"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(9.5 5.5)" data-cell="2"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(0 11)" data-cell="3"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 5.5)" data-cell="4"/><polygon points="0,-10 8.7,-5 8.7,5 0,10 -8.7,5 -8.7,-5" transform="translate(-9.5 -5.5)" data-cell="5"/></g></svg><span class="h1">Market Moods</span></a>
+    <div class="tag">Global markets · daily</div>
+  </div>
+  <a class="credit" href="https://humblebusinessconsulting.com/" target="_blank" rel="noopener"><img src="../assets/humble_crest.png" alt="Humble Services Business Consulting" width="416" height="520"><span>A complimentary tool provided by Humble Services Business Consulting for your eyes on the global markets.</span></a>
+  <nav class="tools" aria-label="Market Moods pages">
+    <a class="btn" href="../index.html">&lsaquo; Stocks</a>
+    <a class="btn" href="../economy.html">Economy</a>
+    <a class="btn" href="../theory.html">Theory</a>
+    <a class="btn on" href="./">Research</a>
+    <button class="btn" type="button" data-theme-toggle aria-label="Switch to light mode"><span aria-hidden="true">&#9728;&#xFE0E;</span><span class="tl"> Light</span></button>
+  </nav>
+</header>
+<main id="main">
+<div class="wm-page">
+<noscript><div class="card noscript">This page draws its map and lists in the browser. Please turn on JavaScript to see them.</div></noscript>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="p-closed" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--closed-b)"/><rect width="2.6" height="6" style="fill:var(--closed-a)"/></pattern>
+    <pattern id="p-nc" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" style="fill:var(--surface)"/><circle cx="2.5" cy="2.5" r="1" style="fill:var(--ink3)"/></pattern>
+    <symbol id="i-home" viewBox="0 0 16 16"><path d="M2 8 8 2.5 14 8M3.5 7v6.5h9V7M6.5 13.5v-4h3v4"/></symbol>
+    <symbol id="i-live" viewBox="0 0 16 16"><path d="M4 14V2.5h8V14M2.5 14h11M9.8 8.5h.01"/></symbol>
+    <symbol id="i-cit" viewBox="0 0 16 16"><path d="M4 14V2.5M4 3h8l-1.6 2.8L12 8.5H4"/></symbol>
+  </defs>
+</svg>
+<div class="wm-nav" role="navigation" aria-label="Sections of this page"><div class="wrap"><div class="nav" id="nav">
+      <a href="#answer">Answer</a><a href="#tiers">Tiers</a><a href="#score">Score</a><a href="#doors">Doors table</a><a href="#ease">Easiest</a><a href="#closed">Closed</a><a href="#unconfirmed">Not confirmed</a><a href="#abroad">Americans abroad</a><a href="#limits">Limits and sources</a>
+    </div></div></div>
+<div class="wrap">
+
+<section id="answer" class="first" aria-labelledby="h-answer">
+  <div class="hero-head">
+    <div>
+      <p class="eyebrow wm-eyebrow">Research tool</p>
+      <div class="kicker" id="asof"></div>
+      <h1 id="h-answer">Where could an American move?</h1>
+      <p class="wm-note" id="wm-note"><b>A calculation and a dated snapshot, not legal or immigration advice.</b> Rules change. Check the current rules with the country&rsquo;s own government before any decision.</p>
+      <div class="quick" id="quick"></div>
+      <p class="lede" id="lede">Loading the data.</p>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="hero-grid">
+    <div class="card mapcard">
+      <div class="maptools">
+        <strong id="maptitle">World map by tier</strong>
+        <label class="find">Find a country <input id="find" list="finddl" autocomplete="off" placeholder="Type a name"></label>
+        <datalist id="finddl"></datalist>
+      </div>
+      <div class="mapwrap" id="mapwrap">
+        <svg id="map" role="img" aria-labelledby="maptitle" preserveAspectRatio="xMidYMid meet"></svg>
+        <div class="tip" id="tip" role="status"></div>
+      </div>
+      <div class="legend" id="legend"></div>
+      <div class="legend-note" id="legendnote"></div>
+      <details class="smallstates" id="smallstates"><summary id="smallsum"></summary><div class="chips" id="smallchips"></div></details>
+    </div>
+    <aside class="card topten" aria-labelledby="h-top">
+      <h2 id="h-top">Top ten by score</h2>
+      <div class="tiny" id="topnote"></div>
+      <div class="wbadge" id="wbadge"></div>
+      <p class="small muted" id="topevid" style="margin:6px 4px 0"></p>
+      <ol id="topten"></ol>
+      <p class="tiny" style="margin:8px 4px 6px">A calculation from five stated factors, not a verdict. Select a country for details.</p>
+    </aside>
+  </div>
+</section>
+
+<section id="tiers" aria-labelledby="h-tiers">
+  <div class="kicker">The tiers</div>
+  <h2 id="h-tiers">Every ranked country, highest to lowest score</h2>
+  <p class="lede" id="tierlede"></p>
+  <div class="tierjump" id="tierjump"></div>
+  <div class="keyrow" id="tierkey"></div>
+  <div id="tierlist"></div>
+</section>
+
+<section id="score" aria-labelledby="h-score">
+  <div class="kicker">How the score works</div>
+  <h2 id="h-score">Five factors, weighted</h2>
+  <p class="lede">Each country gets a score from 0 to 100 on five factors. The score is the weighted average of those factors. Move the sliders to give a factor more or less weight, and the map, the top ten and the tiers re-sort.</p>
+  <div class="two">
+    <div class="card panel">
+      <h3>Your weights <span class="state" id="wstate">Default</span></h3>
+      <div id="sliders"></div>
+      <p><button class="wbtn ghost" id="wreset" type="button">Reset to default</button></p>
+      <p class="small muted" id="wsummary" aria-live="polite"></p>
+      <ul class="mini" id="wtop"></ul>
+    </div>
+    <div class="card panel">
+      <h3>Default weights</h3>
+      <div id="defbars"></div>
+      <h3 style="margin-top:20px">What goes into each factor</h3>
+      <ul class="defs" id="defs"></ul>
+    </div>
+  </div>
+  <div class="card panel" style="margin-top:18px">
+    <h3>The climate bonus</h3>
+    <p class="muted" id="climtxt"></p>
+    <div id="climbars"></div>
+    <p class="tiny">Source: climate labels are derived in this study from World Bank CCKP temperature and rain averages for each whole country (rule above). They are not an official climate class.</p>
+  </div>
+  <div class="card panel" style="margin-top:18px">
+    <h3>Each country in the ranked list is placed by its score</h3>
+    <p class="muted" id="tierrule"></p>
+  </div>
+</section>
+
+<section id="doors" aria-labelledby="h-doors">
+  <div class="kicker">The three doors</div>
+  <h2 id="h-doors">All countries: buy, live, become a citizen</h2>
+  <p class="lede">Buy a home, live long term, become a citizen. Sort by any column, or filter. Select a row for the detail.</p>
+  <div class="filters" id="filters">
+    <label>Search<input id="f-q" type="search" placeholder="Country name" autocomplete="off"></label>
+    <label>Status<select id="f-b"></select></label>
+    <label>Buy a home<select id="f-p"></select></label>
+    <label>Live long term<select id="f-r"></select></label>
+    <label>Become a citizen<select id="f-c"></select></label>
+    <label>Climate<select id="f-cl"></select></label>
+    <label>Region<select id="f-g"></select></label>
+  </div>
+  <div class="tiny" id="tcount" aria-live="polite" style="margin-bottom:8px"></div>
+  <div class="tablewrap"><table id="dtable" aria-label="All countries and their three doors">
+    <thead><tr>
+      <th class="c-name" aria-sort="none"><button type="button" data-k="name">Country</button></th>
+      <th class="c-reg col-reg" aria-sort="none"><button type="button" data-k="group">Region</button></th>
+      <th class="c-st col-st" aria-sort="none"><button type="button" data-k="tier">Tier</button></th>
+      <th class="c-sc" aria-sort="none"><button type="button" data-k="score">Score</button></th>
+      <th class="c-cl col-cl" aria-sort="none"><button type="button" data-k="climate">Climate</button></th>
+      <th class="c-d" aria-sort="none"><button type="button" data-k="property" title="Buy a home"><span class="hl">Buy</span><svg class="hi" aria-hidden="true"><use href="#i-home"/></svg></button></th>
+      <th class="c-d" aria-sort="none"><button type="button" data-k="residency" title="Live long term"><span class="hl">Live</span><svg class="hi" aria-hidden="true"><use href="#i-live"/></svg></button></th>
+      <th class="c-d" aria-sort="none"><button type="button" data-k="citizenship" title="Become a citizen"><span class="hl">Citizen</span><svg class="hi" aria-hidden="true"><use href="#i-cit"/></svg></button></th>
+    </tr></thead>
+    <tbody id="tbody"></tbody>
+  </table></div>
+  <p class="tiny" id="tkey" style="margin-top:8px"></p>
+</section>
+
+<section id="ease" aria-labelledby="h-ease">
+  <div class="kicker">Easiest places to move to</div>
+  <h2 id="h-ease">The ten with the easiest transition</h2>
+  <p class="lede" id="easelede"></p>
+  <ol class="ease-list" id="easelist"></ol>
+  <p class="tiny" style="margin-top:12px" id="easenote"></p>
+</section>
+
+<section id="closed" aria-labelledby="h-closed">
+  <div class="kicker">Closed</div>
+  <h2 id="h-closed">Places this study treats as closed</h2>
+  <p class="lede" id="closedlede"></p>
+  <ul class="plain" id="closedlist"></ul>
+  <h3 style="margin-top:34px" id="h-onedoor">Ranked, but one door is closed</h3>
+  <p class="muted" id="onedoorlede"></p>
+  <ul class="plain" id="onedoorlist"></ul>
+</section>
+
+<section id="unconfirmed" aria-labelledby="h-nc">
+  <div class="kicker">Not confirmed</div>
+  <h2 id="h-nc">Not ranked</h2>
+  <p class="lede" id="nclede"></p>
+  <ul class="plain" id="nclist"></ul>
+</section>
+
+<section id="abroad" aria-labelledby="h-abroad">
+  <div class="kicker">Americans abroad</div>
+  <h2 id="h-abroad">Where Americans already live</h2>
+  <p class="lede" id="abroadlede"></p>
+  <div class="totals" id="totals"></div>
+  <div class="abroad-grid">
+    <div class="stack"><div class="card mapcard">
+      <div class="maptools"><strong id="abtitle">U.S.-born residents by country</strong></div>
+      <div class="mapwrap"><svg id="abmap" role="img" aria-labelledby="abtitle" preserveAspectRatio="xMidYMid meet"></svg><div class="tip" id="abtip" role="status"></div></div>
+      <div class="legend" id="ablegend"></div>
+    </div>
+    <div class="card panel">
+      <h3 id="trendtitle"></h3>
+      <div class="trend" id="trend"></div>
+      <p class="tiny" id="trendsrc" style="margin-top:8px"></p>
+    </div></div>
+    <div class="card panel">
+      <h3 id="abtop"></h3>
+      <div id="abbars"></div>
+      <div class="legend" id="abbarkey" style="padding:6px 0 0"></div>
+    </div>
+  </div>
+  <div class="caution" id="abcaution"></div>
+</section>
+
+<section id="limits" aria-labelledby="h-limits">
+  <div class="kicker">Limits and sources</div>
+  <h2 id="h-limits">What this page cannot tell you</h2>
+  <ul class="limits" id="limitlist"></ul>
+  <h3 style="margin-top:30px">Sources and credits</h3>
+  <ul class="srcs" id="srclist"></ul>
+</section>
+
+</div>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dname" tabindex="-1" aria-hidden="true">
+  <div class="dhead"><div id="dtitle"></div><button class="xbtn" id="dclose" type="button" aria-label="Close details">&times;</button></div>
+  <div class="dbody" id="dbody"></div>
+</aside>
+
+</div>
+<div class="wrap"><div class="end"><div class="go"><a class="btn main" href="./">All research &rsaquo;</a></div></div></div>
+</main>
+<footer><span id="foot"></span> Independent research by Market Moods, not affiliated with or endorsed by any government named on this page.</footer>
+<script>
+/* Where could an American move? Everything shown is computed from ../data/where-to-move.json at load. */
+(function () {
+  'use strict';
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var NF = new Intl.NumberFormat('en-US');
+  var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
+  var fmt = function (n) { return NF.format(Math.round(n)); };
+  var NA = 'not available';
+
+  /* ---- fixed vocabulary (labels only; no data values) ---- */
+  var FACTORS = [
+    { k: 'access', label: 'Access', short: 'Access', why: 'Can an American buy a home, live long term and become a citizen?' },
+    { k: 'safety', label: 'Safety', short: 'Safety', why: 'Violent crime, the U.S. travel advisory level and political stability.' },
+    { k: 'society', label: 'Balanced society', short: 'Society', why: 'Rule of law, low corruption, government that works, human development, health and fairness.' },
+    { k: 'climate', label: 'Climate', short: 'Climate', why: 'Warmer climates score higher; tropical and warm temperate get the bonus.' },
+    { k: 'afford', label: 'Affordability', short: 'Afford', why: 'How prices compare with prices in the United States.' }
+  ];
+  var DOORS = [
+    { k: 'property', label: 'Buy a home', short: 'Buy', icon: 'i-home', map: { yes: 'open', restricted: 'part', no: 'shut' },
+      words: { open: 'Foreigners can buy', part: 'Buying is restricted', shut: 'Foreigners cannot buy', nc: 'Not confirmed' } },
+    { k: 'residency', label: 'Live long term', short: 'Live', icon: 'i-live', map: { accessible: 'open', limited: 'part', no_practical_route: 'shut' },
+      words: { open: 'A route is open', part: 'Only a limited route', shut: 'No practical route', nc: 'Not confirmed' } },
+    { k: 'citizenship', label: 'Become a citizen', short: 'Citizen', icon: 'i-cit', map: { possible: 'open', very_hard: 'part', no: 'shut' },
+      words: { open: 'Possible', part: 'Very hard', shut: 'Not open to foreigners', nc: 'Not confirmed' } }
+  ];
+  var STATE_WORD = { open: 'Open', part: 'Partly', shut: 'Closed', nc: 'Not confirmed' };
+  var GLYPH = { open: '✓', part: '◐', shut: '✕', nc: '?' };
+  var STATE_ORDER = { open: 0, part: 1, shut: 2, nc: 3 };
+  var CLIM = { tropical: 'Tropical', warm_temperate_subtropical: 'Warm temperate', arid: 'Dry', cool_temperate: 'Cool temperate', cold_continental: 'Cold', subpolar_or_polar: 'Subpolar', subpolar: 'Subpolar' };
+  var REGION = { europe: 'Europe', americas: 'The Americas', mena_central_asia: 'Middle East and Central Asia', africa_west_central: 'West and Central Africa', africa_east_south: 'East and Southern Africa', asia: 'Asia', oceania: 'Oceania' };
+  var VISA = { visa_free: 'visa-free', evisa: 'online visa (e-visa)', visa_on_arrival: 'visa on arrival', visa_required: 'visa needed before travel' };
+  var ROUTE = { retirement_or_passive_income: 'retirement or steady income', self_employment_or_business: 'self-employment or business', employment: 'a job', investment: 'investment', digital_nomad: 'remote work', family: 'family ties', study: 'study', property_purchase: 'buying property' };
+
+  var D, TOPO, IDMAP, CAPS, SRC, C, ISO, W0, V, W = null, selIso = null, lastFocus = null;
+
+  function factorLabel(k) { var f = FACTORS.filter(function (x) { return x.k === k; })[0]; return f ? f.label.toLowerCase() : k; }
+  function pretty(s) { return String(s || '').replace(/_/g, ' '); }
+  function regionName(g) { return REGION[g] || pretty(g).replace(/^./, function (c) { return c.toUpperCase(); }); }
+  function climLabel(c) { var z = c && c.climate_label; return z ? (CLIM[z] || pretty(z)) : NA; }
+  function climPoints(c) { var z = c.climate_label; return z && z in D.zone_points ? D.zone_points[z] : null; }
+  function doorState(c, d) { var s = c[d.k] && c[d.k].status; if (d.k === 'citizenship' && s === 'possible' && c.citizenship.dual_allowed === 'no') return 'part'; return d.map[s] || 'nc'; }
+  var DUAL = 'possible, but U.S. citizenship must be given up';
+  function noteOf(c, d) { return d.k === 'citizenship' && c.citizenship.status === 'possible' && c.citizenship.dual_allowed === 'no' ? DUAL : ''; }
+  function money(n) { return '$' + fmt(n); }
+  function nameOf(iso) { return (C[iso] && C[iso].name) || (CAPS[iso] && CAPS[iso][2]) || iso; }
+  function host(u) { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return u; } }
+  function pct(x) { return Math.round(x * 100); }
+
+  /* ---- scoring (same formula as build_world.py) ---- */
+  function compute(w) {
+    var ranked = ISO.filter(function (k) { return C[k].bucket === 'ranked'; });
+    var out = {};
+    ranked.forEach(function (k) {
+      var p = C[k].pillars, num = 0, den = 0, have = 0;
+      FACTORS.forEach(function (f) { if (p[f.k] != null) { have++; num += p[f.k] * w[f.k]; den += w[f.k]; } });
+      var s = (p.access == null || have < 4) ? null : (den > 0 ? num / den : 0);
+      out[k] = { score: s == null ? 0 : s, raw: s == null ? 0 : s };
+    });
+    ranked.sort(function (a, b) { return out[b].raw - out[a].raw || C[a].name.localeCompare(C[b].name); });
+    var n = ranked.length;
+    ranked.forEach(function (k, i) { out[k].rank = i + 1; out[k].tier = Math.min(5, 1 + Math.floor(5 * i / n)); if (out[k].tier === 1 && C[k].residency.status !== 'accessible') { out[k].tier = 2; out[k].capped = true; } });
+    return { map: out, order: ranked };
+  }
+  function defaultView() {
+    var order = ISO.filter(function (k) { return C[k].bucket === 'ranked'; }).sort(function (a, b) { return C[a].rank - C[b].rank; });
+    var map = {}; order.forEach(function (k) { map[k] = { score: C[k].score, raw: C[k].score_raw != null ? C[k].score_raw : C[k].score, rank: C[k].rank, tier: C[k].tier, capped: !!C[k].tier_capped }; });
+    return { map: map, order: order };
+  }
+  function isDefaultW() { return FACTORS.every(function (f) { return Math.abs(W[f.k] - W0[f.k]) < 1e-9; }); }
+  function normShare(w, k) { var t = FACTORS.reduce(function (a, f) { return a + w[f.k]; }, 0); return t ? w[k] / t : 0; }
+  function refresh() {
+    V = isDefaultW() ? defaultView() : compute(W);
+    paintMap(); renderTop(); renderTiers(); renderTable(); renderWeightsState(); if (selIso && $('#drawer').classList.contains('on')) openDrawer(selIso, true);
+  }
+
+  /* ---- small html bits ---- */
+  function tierBadge(iso) {
+    var c = C[iso];
+    if (c.bucket === 'ranked') return '<span class="tbadge t' + V.map[iso].tier + '">Tier ' + V.map[iso].tier + '</span>';
+    return c.bucket === 'closed' ? '<span class="tbadge closed">Closed</span>' : '<span class="tbadge nc">Not confirmed</span>';
+  }
+  function doorMark(d, st, uc, note) {
+    var lbl = d.label + ': ' + (note || STATE_WORD[st]) + (uc ? ' (could not be confirmed at the final check)' : '');
+    return '<span class="dm' + (uc ? ' uc' : '') + '" data-s="' + st + '" role="img" aria-label="' + esc(lbl) + '" title="' + esc(lbl) + '"><svg aria-hidden="true"><use href="#' + d.icon + '"/></svg><span class="gl" aria-hidden="true">' + GLYPH[st] + '</span></span>';
+  }
+  function doors3(c) { return '<span class="doors3">' + DOORS.map(function (d) { return doorMark(d, doorState(c, d), ucOf(c, d), noteOf(c, d)); }).join('') + '</span>'; }
+  function ucOf(c, d) { return d.k === 'residency' && c.residency.top_check_failed === true; }
+  function pillarBars(c) {
+    return '<span class="pb5" role="img" aria-label="' + esc(FACTORS.map(function (f) { return f.label + ' ' + (c.pillars[f.k] == null ? NA : Math.round(c.pillars[f.k])); }).join(', ')) + '">' +
+      FACTORS.map(function (f) {
+        var v = c.pillars[f.k];
+        return v == null ? '<span class="pb na" title="' + f.label + ': ' + NA + '"></span>' : '<span class="pb" title="' + f.label + ': ' + Math.round(v) + ' of 100"><b style="height:' + v + '%"></b></span>';
+      }).join('') + '</span>';
+  }
+  function climCell(c) { var p = climPoints(c); var star = p != null && p === 1 ? ' <span title="Full climate points (bonus)" aria-label="bonus climate">★</span>' : ''; return esc(climLabel(c)) + star; }
+
+  /* ---- projection (Equal Earth) and map ---- */
+  var A1 = 1.340264, A2 = -0.081106, A3 = 0.000893, A4 = 0.003796, SQ = Math.sqrt(3) / 2, K = 150;
+  function proj(lon, lat) {
+    var l = lon * Math.PI / 180, p = lat * Math.PI / 180, t = Math.asin(SQ * Math.sin(p)), t2 = t * t, t6 = t2 * t2 * t2;
+    return [K * 2 * Math.sqrt(3) * l * Math.cos(t) / (3 * (9 * A4 * t6 * t2 + 7 * A3 * t6 + 3 * A2 * t2 + A1)), -K * t * (A1 + A2 * t2 + t6 * (A3 + A4 * t2))];
+  }
+  var SHAPES = [], VB = null, SVGNS = 'http://www.w3.org/2000/svg';
+  function decodeTopo(t) {
+    var sc = t.transform.scale, tr = t.transform.translate;
+    var arcs = t.arcs.map(function (a) { var x = 0, y = 0; return a.map(function (p) { x += p[0]; y += p[1]; return [x * sc[0] + tr[0], y * sc[1] + tr[1]]; }); });
+    function ring(idx) {
+      var pts = [];
+      idx.forEach(function (i) { var a = i < 0 ? arcs[~i].slice().reverse() : arcs[i]; pts = pts.concat(pts.length ? a.slice(1) : a); });
+      return pts;
+    }
+    var minx = 1e9, miny = 1e9, maxx = -1e9, maxy = -1e9;
+    t.objects.countries.geometries.forEach(function (g) {
+      var id = g.id || g.properties.name;
+      if (id === '010' || id === '260') return; /* Antarctica and French southern lands: not drawn */
+      var polys = g.type === 'Polygon' ? [g.arcs] : g.arcs, d = '';
+      polys.forEach(function (poly) {
+        poly.forEach(function (r) {
+          var raw = ring(r), span = false;
+          for (var j = 1; j < raw.length; j++) if (Math.abs(raw[j][0] - raw[j - 1][0]) > 180) { span = true; break; }
+          var variants = span ? [raw.map(function (p) { return [p[0] < 0 ? p[0] + 360 : p[0], p[1]]; })] : [raw];
+          if (span) variants.push(variants[0].map(function (p) { return [p[0] - 360, p[1]]; }));
+          variants.forEach(function (vr) {
+            var last = null, first = true;
+            vr.forEach(function (p0) {
+              var p = proj(p0[0], p0[1]), x = Math.round(p[0] * 10) / 10, y = Math.round(p[1] * 10) / 10;
+              if (last && last[0] === x && last[1] === y) return; last = [x, y];
+              d += (first ? 'M' : 'L') + x + ' ' + y; first = false;
+              if (p0[0] >= -180 && p0[0] <= 180) { if (x < minx) minx = x; if (x > maxx) maxx = x; if (y < miny) miny = y; if (y > maxy) maxy = y; }
+            });
+            d += 'Z';
+          });
+        });
+      });
+      SHAPES.push({ id: id, name: g.properties.name, d: d });
+    });
+    VB = [minx - 6, miny - 6, maxx - minx + 12, maxy - miny + 12];
+  }
+  function mk(tag, attrs, parent) { var e = document.createElementNS(SVGNS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+
+  var shapeToIso = {}, noShape = [], pathByIso = {}, dotByIso = {};
+  function buildMapIndex() {
+    Object.keys(IDMAP).forEach(function (iso) { shapeToIso[IDMAP[iso]] = iso; });
+    noShape = ISO.filter(function (k) { return !IDMAP[k]; });
+  }
+  function classOf(iso) { var c = C[iso]; if (!c) return 'none'; if (c.bucket === 'closed') return 'closed'; if (c.bucket === 'not_confirmed') return 'nc'; return 't' + V.map[iso].tier; }
+  function buildMain() {
+    var svg = $('#map'); svg.setAttribute('viewBox', VB.join(' ')); svg.innerHTML = '';
+    mk('rect', { x: VB[0], y: VB[1], width: VB[2], height: VB[3], fill: 'transparent' }, svg);
+    var g = mk('g', {}, svg);
+    SHAPES.forEach(function (s) {
+      var iso = shapeToIso[s.id];
+      var p = mk('path', { d: s.d, class: 'c none', 'data-iso': iso || '', 'data-shape': s.name }, g);
+      if (iso) pathByIso[iso] = p;
+    });
+    var dg = mk('g', {}, svg);
+    noShape.forEach(function (iso) {
+      var cp = CAPS[iso]; if (!cp) return; var xy = proj(cp[0], cp[1]);
+      var hit = mk('circle', { cx: xy[0], cy: xy[1], r: 9, fill: 'transparent', 'data-iso': iso, style: 'cursor:pointer' }, dg);
+      var dot = mk('circle', { cx: xy[0], cy: xy[1], r: 3.6, class: 'dot', 'data-iso': iso }, dg);
+      dotByIso[iso] = dot; hit.addEventListener('pointerenter', function () { }, { passive: true });
+    });
+  }
+  function paintLegend() {
+    var cnt = {}; ISO.forEach(function (k) { var c = classOf(k); cnt[c] = (cnt[c] || 0) + 1; });
+    var lg = [1, 2, 3, 4, 5].map(function (t) { return '<span class="k"><span class="sw t' + t + '"></span>Tier ' + t + (t === 1 ? ' (highest scores)' : t === 5 ? ' (lowest scores)' : '') + ' <b>' + (cnt['t' + t] || 0) + '</b></span>'; }).join('');
+    lg += '<span class="k"><span class="sw"><svg viewBox="0 0 22 13" preserveAspectRatio="none"><rect width="22" height="13" fill="url(#p-closed)"/></svg></span>Closed <b>' + (cnt.closed || 0) + '</b></span>';
+    lg += '<span class="k"><span class="sw"><svg viewBox="0 0 22 13" preserveAspectRatio="none"><rect width="22" height="13" fill="url(#p-nc)"/></svg></span>Not confirmed <b>' + (cnt.nc || 0) + '</b></span>';
+    lg += '<span class="k"><span class="sw" style="background:var(--land0)"></span>Not in this study</span>';
+    $('#legend').innerHTML = lg;
+  }
+  function paintMap() {
+    paintLegend();
+    Object.keys(pathByIso).forEach(function (iso) { pathByIso[iso].setAttribute('class', 'c ' + classOf(iso) + (iso === selIso ? ' sel' : '')); });
+    Object.keys(dotByIso).forEach(function (iso) { dotByIso[iso].setAttribute('class', 'dot ' + classOf(iso) + (iso === selIso ? ' sel' : '')); });
+    $$('#smallchips .chip i').forEach(function (i) { var c = classOf(i.getAttribute('data-iso')); i.style.background = c === 'closed' ? 'var(--closed-a)' : c === 'nc' ? 'var(--surface)' : 'var(--' + c + ')'; });
+  }
+
+  /* ---- tooltip shared by both maps ---- */
+  function tipHTML(iso, shapeName) {
+    var c = C[iso];
+    if (!c) return '<h4>' + esc(shapeName || nameOf(iso)) + '</h4><div class="muted">Not part of this study.</div>';
+    var h = '<h4>' + esc(c.name) + '</h4><div>' + tierBadge(iso);
+    if (c.bucket === 'ranked') h += 'Score ' + V.map[iso].score.toFixed(1) + ' &middot; rank ' + V.map[iso].rank;
+    h += '</div>';
+    if (c.bucket === 'closed') h += '<div class="muted" style="margin-top:4px">' + esc(c.closed_reasons.join('; ')) + '</div>';
+    if (c.bucket === 'not_confirmed') h += '<div class="muted" style="margin-top:4px">Not ranked: a residency route was not confirmed.</div>';
+    h += '<div class="doors">' + DOORS.map(function (d) { var s = doorState(c, d); return '<div>' + doorMark(d, s, ucOf(c, d), noteOf(c, d)) + '<span>' + d.label + ': ' + esc(noteOf(c, d) || d.words[s]) + '</span></div>'; }).join('') + '</div>';
+    return h;
+  }
+  function attachTip(svg, tip, htmlFn, onSelect) {
+    var wrap = svg.parentNode, pinned = null;
+    function isoOf(t) { var e = t.closest ? t.closest('[data-iso]') : null; return e && (e.getAttribute('data-iso') || e.getAttribute('data-shape') || '') ? e : null; }
+    function place(x, y) {
+      tip.style.display = 'block'; var w = tip.offsetWidth, h = tip.offsetHeight;
+      var left = Math.min(Math.max(8, x + 14), window.innerWidth - w - 8), top = y + 18 + h > window.innerHeight - 8 ? y - h - 12 : y + 18;
+      tip.style.left = left + 'px'; tip.style.top = Math.max(8, top) + 'px';
+    }
+    svg.addEventListener('pointermove', function (e) {
+      if (e.pointerType !== 'mouse' || pinned) return;
+      var el = isoOf(e.target); if (!el) { tip.style.display = 'none'; return; }
+      tip.classList.remove('dock'); tip.style.right = 'auto'; tip.style.bottom = 'auto';
+      tip.innerHTML = htmlFn(el.getAttribute('data-iso'), el.getAttribute('data-shape')); place(e.clientX, e.clientY);
+    });
+    svg.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && !pinned) tip.style.display = 'none'; });
+    svg.addEventListener('click', function (e) {
+      var el = isoOf(e.target); if (!el) { pinned = null; tip.style.display = 'none'; return; }
+      var iso = el.getAttribute('data-iso');
+      if (e.pointerType === 'mouse' || e.detail > 0 && matchMedia('(hover:hover)').matches) { if (C[iso]) onSelect(iso); return; }
+      pinned = iso; tip.classList.add('dock'); tip.style.left = ''; tip.style.top = ''; tip.style.right = ''; tip.style.bottom = '';
+      tip.innerHTML = htmlFn(iso, el.getAttribute('data-shape')) + (C[iso] ? '<button type="button" data-open="' + iso + '">See details</button>' : '');
+      tip.style.display = 'block';
+      var b = tip.querySelector('button'); if (b) b.addEventListener('click', function () { onSelect(iso); });
+    });
+    document.addEventListener('click', function (e) { if (pinned && !wrap.contains(e.target)) { pinned = null; tip.style.display = 'none'; } });
+  }
+
+  /* ---- first screen ---- */
+  function renderHead() {
+    var counts = { ranked: 0, closed: 0, not_confirmed: 0 };
+    ISO.forEach(function (k) { counts[C[k].bucket]++; });
+    $('#asof').textContent = 'Snapshot of ' + D.generated;
+    $('#lede').textContent = 'A calculation across ' + ISO.length + ' places, from five stated factors: access, safety, a balanced society, climate and affordability. Warmer climates score higher. It is a way to see where a move might make the most sense, not advice.';
+    $('#quick').innerHTML = '<b>' + counts.ranked + '</b> ranked <i>&middot;</i> <b>' + counts.closed + '</b> closed <i>&middot;</i> <b>' + counts.not_confirmed + '</b> not confirmed<div id="quick3"></div>';
+    $('#stats').innerHTML = [['ranked', counts.ranked, 'ranked in five tiers'], ['closed', counts.closed, 'closed'], ['nc', counts.not_confirmed, 'not confirmed']].map(function (s) { return '<div class="stat"><b>' + s[1] + '</b><span>' + s[2] + '</span></div>'; }).join('');
+    $('#legendnote').textContent = 'Color shows the tier, from the score. Source: this study’s calculation; shapes from Natural Earth. Hover or tap a country.';
+    $('#smallsum').textContent = 'Small countries with no shape on the map (' + noShape.length + ')';
+    $('#smallchips').innerHTML = noShape.map(function (k) { return '<button type="button" class="chip" data-iso="' + k + '"><i data-iso="' + k + '"></i>' + esc(C[k].name) + '</button>'; }).join('');
+    $('#smallchips').addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (b) openDrawer(b.getAttribute('data-iso')); });
+    $('#finddl').innerHTML = ISO.slice().sort(function (a, b) { return C[a].name.localeCompare(C[b].name); }).map(function (k) { return '<option value="' + esc(C[k].name) + '">'; }).join('');
+    $('#find').addEventListener('keydown', function (e) { if (e.key === 'Enter') this.dispatchEvent(new Event('change')); });
+    $('#find').addEventListener('change', function () {
+      var v = this.value.trim().toLowerCase(); var k = ISO.filter(function (i) { return C[i].name.toLowerCase() === v; })[0] || ISO.filter(function (i) { return C[i].name.toLowerCase().indexOf(v) === 0; })[0];
+      if (k) { openDrawer(k); this.value = ''; }
+    });
+    attachTip($('#map'), $('#tip'), tipHTML, function (iso) { openDrawer(iso); });
+    var msvg = $('#map'), kpos = -1, ktip = $('#tip');
+    msvg.setAttribute('tabindex', '0'); msvg.setAttribute('aria-label', 'World map. Use the arrow keys to step through ranked countries in rank order, Enter to open details.');
+    function kshow() { var iso = V.order[kpos]; selIso = iso; paintMap(); ktip.classList.add('dock'); ktip.style.left = ktip.style.top = ktip.style.right = ktip.style.bottom = ''; ktip.innerHTML = tipHTML(iso) + '<div class="tiny" style="margin-top:6px">Rank ' + (kpos + 1) + ' of ' + V.order.length + '. Arrow keys move; Enter opens details.</div>'; ktip.style.display = 'block'; }
+    msvg.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { e.preventDefault(); kpos = Math.min(V.order.length - 1, kpos + 1); kshow(); }
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { e.preventDefault(); kpos = Math.max(0, kpos < 0 ? 0 : kpos - 1); kshow(); }
+      else if (e.key === 'Enter' && kpos >= 0) { e.preventDefault(); openDrawer(V.order[kpos]); }
+      else if (e.key === 'Escape') { ktip.style.display = 'none'; selIso = null; paintMap(); }
+    });
+    msvg.addEventListener('focus', function () { if (!msvg.matches(':focus-visible')) return; if (kpos < 0) { kpos = 0; kshow(); } });
+    msvg.addEventListener('blur', function () { if (kpos < 0) return; ktip.style.display = 'none'; if (!$('#drawer').classList.contains('on')) { selIso = null; paintMap(); } });
+  }
+  function renderTop() {
+    var top = V.order.slice(0, 10);
+    $('#topnote').textContent = 'Highest scores out of ' + V.order.length + ' ranked countries';
+    $('#topten').innerHTML = top.map(function (k) {
+      var c = C[k], v = V.map[k];
+      return '<li><button class="tt" type="button" data-iso="' + k + '"><span class="n">' + v.rank + '</span><span class="nm">' + esc(c.name) + '</span><span class="sc">' + v.score.toFixed(1) + '</span>' +
+        '<span class="sub"><span class="tbadge t' + v.tier + '">Tier ' + v.tier + '</span><span>' + climCell(c) + '</span>' + doors3(c) + '</span></button></li>';
+    }).join('');
+    $('#quick3').innerHTML = 'Top three: ' + top.slice(0, 3).map(function (k, i) { return (i + 1) + '. ' + esc(C[k].name); }).join(' &nbsp; ');
+    var ev = { official: 0, other: 0, none: 0 };
+    top.forEach(function (k) { var e = evidence(C[k].residency); if (e === 'official page') ev.official++; else if (e === 'advisory guide' || e === 'encyclopedia' || e === 'other web page') ev.other++; else ev.none++; });
+    $('#topevid').textContent = 'Residency answers for these ' + top.length + ': ' + ev.official + ' from an official page, ' + ev.other + ' from an advisory guide, encyclopedia or other page' + (ev.none ? ', ' + ev.none + ' first-pass and not re-checked' : '') + '.';
+    var wb = $('#wbadge');
+    if (isDefaultW()) { wb.className = 'wbadge'; wb.innerHTML = ''; }
+    else { wb.className = 'wbadge on'; wb.innerHTML = 'Showing your weights, not the default. <button type="button" id="wb-reset">Reset</button>'; $('#wb-reset').onclick = resetWeights; }
+  }
+
+  /* ---- tiers ---- */
+  function renderTiers() {
+    var n = V.order.length;
+    $('#tierlede').textContent = 'The ranked list is cut into five equal groups by score, so Tier 1 holds the highest-scoring fifth. ' + (isDefaultW() ? 'Under the default weights' : 'Under your weights') + ', ' + n + ' countries are ranked. Closed and not-confirmed countries are listed further down. One rule applies: a ranked country with no open way to live there cannot be above tier 2, even if its score is higher; its rank still follows its score. Why do some rich, cool countries sit low? Climate and affordability together are ' + pct(D.weights.climate + D.weights.afford) + '% of the score, affordability is the economy-wide price level (not housing costs), and most of those countries offer residency to Americans only through work or family.';
+    $('#tierkey').innerHTML = '<span class="kk"><strong>Doors:</strong></span>' + DOORS.map(function (d) { return '<span class="kk">' + doorMark(d, 'open') + d.label + '</span>'; }).join('') +
+      '<span class="kk">' + ['open', 'part', 'shut', 'nc'].map(function (s) { return '<span class="dm" data-s="' + s + '"><span class="gl">' + GLYPH[s] + '</span></span> ' + STATE_WORD[s]; }).join(' &nbsp; ') + '</span>' +
+      '<span class="kk"><span class="pb5" aria-hidden="true">' + FACTORS.map(function () { return '<span class="pb"><b style="height:60%"></b></span>'; }).join('') + '</span> Bars: ' + FACTORS.map(function (f) { return f.short; }).join(', ') + ' (0 to 100)</span>' +
+      '<span class="kk">★ full climate points</span><span class="kk"><span class="dm uc" data-s="open"><span class="gl">\u2713</span></span> dotted outline: residency answer could not be confirmed at the final check</span>';
+    var html = '', jump = '';
+    for (var t = 1; t <= 5; t++) {
+      var list = V.order.filter(function (k) { return V.map[k].tier === t; });
+      var lo = list.length ? list[list.length - 1] : null, hi = list[0];
+      jump += '<a href="#tier-' + t + '"><span class="tbadge t' + t + '">Tier ' + t + '</span></a>';
+      html += '<div class="tier" id="tier-' + t + '"><div class="tierhead"><span class="big">Tier ' + t + '</span><span class="tbadge t' + t + '">' + (t === 1 ? 'Highest scores' : t === 5 ? 'Lowest scores' : 'Tier ' + t) + '</span><span class="muted small">' +
+        list.length + ' countries' + (list.length ? ' &middot; ranks ' + V.map[hi].rank + ' to ' + V.map[lo].rank + ' &middot; scores ' + V.map[hi].score.toFixed(1) + ' to ' + V.map[lo].score.toFixed(1) : '') + '</span></div><ul class="rows">';
+      list.forEach(function (k) {
+        var c = C[k], v = V.map[k];
+        html += '<li><button class="row" type="button" data-iso="' + k + '"><span class="rk">' + v.rank + '</span><span class="nm">' + esc(c.name) + '<small>' + esc(regionName(c.group)) + (v.capped ? ' <span class="miss">Held at tier 2: no open way to live there was found</span>' : '') + (c.missing_pillars.length ? ' <span class="miss" title="Left out of the average, not counted as zero">missing: ' + esc(c.missing_pillars.map(factorLabel).join(', ')) + '</span>' : '') + '</small></span><span class="sc">' + v.score.toFixed(1) + '</span><span class="sbar" role="presentation"><b class="t' + v.tier + '" style="width:' + v.score + '%"></b></span><span class="cl">' + climCell(c) + '</span>' + doors3(c) + pillarBars(c) + '</button></li>';
+      });
+      html += '</ul></div>';
+    }
+    $('#tierjump').innerHTML = jump; $('#tierlist').innerHTML = html;
+  }
+
+  /* ---- how the score works ---- */
+  function buildScore() {
+    $('#defbars').innerHTML = FACTORS.map(function (f) { return '<div class="fbar"><span>' + f.label + '</span><span class="tr"><b style="width:' + pct(D.weights[f.k] / maxW() ) + '%"></b></span><span class="v">' + pct(D.weights[f.k]) + '%</span></div>'; }).join('') + '<p class="tiny">Share of the final score. Key: bar length is the weight; the five add up to 100%.</p>';
+    var aw = D.access_weights;
+    var desc = {
+      access: 'The three doors, weighted: buy a home ' + pct(aw.property) + '%, live long term ' + pct(aw.residency) + '%, become a citizen ' + pct(aw.citizenship) + '%. Open scores full, partly open scores part, closed scores zero. An unconfirmed home or citizenship answer counts as ' + pct(D.unknown_door_points) + '% of an open one instead of being left out; a residency route that could not be confirmed at the final check earns ' + pct(D.unconfirmed_route_points) + '% of an open one.',
+      safety: 'An even mix of the murder rate, the U.S. State Department travel advisory level, and a political stability measure.',
+      society: 'A blend of ' + Object.keys(D.society_mix).map(function (k) { return k + ' (' + pct(D.society_mix[k]) + '%)'; }).join(', ') + '.',
+      climate: 'The climate label\u2019s points below (' + pct(D.climate_mix.zone) + '%), plus warmth of the country (' + pct(D.climate_mix.warmth) + '%).',
+      afford: 'The country’s general price level compared with the United States. Cheaper scores higher.'
+    };
+    $('#defs').innerHTML = FACTORS.map(function (f) { return '<li><b>' + f.label + '.</b> ' + esc(desc[f.k]) + '</li>'; }).join('');
+    var zp = D.zone_points, keys = Object.keys(zp).sort(function (a, b) { return zp[b] - zp[a]; }), mx = Math.max.apply(null, keys.map(function (k) { return zp[k]; }));
+    var full = keys.filter(function (k) { return zp[k] === 1; }).map(function (k) { return CLIM[k]; });
+    $('#climtxt').textContent = 'Every country gets a climate label from its whole-country temperature and rain averages. ' + full.join(' and ') + ' climates get the bonus: full points. The step is sharp: a country just under the warm line (a yearly average of 13 C) gets many fewer climate points than one just over it, and a country average hides warm regions inside cool countries. Drier, cooler and colder labels get less. Climate counts for ' + pct(D.weights.climate) + '% of the default score. ' + D.climate_rule;
+    $('#climbars').innerHTML = keys.map(function (k) { var inz = ISO.filter(function (i) { return C[i].climate_label === k; }), n = inz.length, nna = inz.filter(function (i) { return C[i].pillars.climate == null; }).length; return '<div class="fbar wide"><span>' + (CLIM[k] || pretty(k)) + (zp[k] === 1 ? ' ★' : '') + '</span><span class="tr"><b style="width:' + pct(zp[k] / mx) + '%"></b></span><span class="v">' + pct(zp[k]) + '%</span></div><div class="tiny" style="margin:-4px 0 4px 158px">' + n + (n === 1 ? ' country' : ' countries') + (nna ? ' (the score calculation has no points for this label, so the climate factor is left out for ' + nna + ')' : '') + '</div>'; }).join('') + '<p class="tiny">Key: bar = points as a share of full climate points Source: zone points from this study.</p>';
+    var nR = ISO.filter(function (k) { return C[k].bucket === 'ranked'; }).length;
+    $('#tierrule').textContent = 'A country needs the access factor and at least four of the five factors to get a score. The ' + nR + ' ranked countries are sorted by score, then split into five equal groups. A country whose residency route is not open (only limited) is held at tier 2 even if its score puts it in tier 1. The order uses the unrounded score, so two countries can show the same score and still be in a fixed order; exact ties are broken by name. A missing factor is left out of the average, which can flatter a country (for example, one with no price data).';
+    $('#sliders').innerHTML = FACTORS.map(function (f) {
+      return '<div class="slid"><label for="w-' + f.k + '">' + f.label + '<span id="wv-' + f.k + '"></span></label><input type="range" id="w-' + f.k + '" min="0" max="100" step="1" value="' + Math.round(D.weights[f.k] * 100) + '"><div class="why">' + esc(f.why) + '</div></div>';
+    }).join('');
+    FACTORS.forEach(function (f) { $('#w-' + f.k).addEventListener('input', function () { W[f.k] = (+this.value) / 100; if (FACTORS.every(function (g) { return W[g.k] === 0; })) { W[f.k] = 0.01; this.value = 1; } refresh(); }); });
+    $('#wreset').addEventListener('click', resetWeights);
+  }
+  function maxW() { return Math.max.apply(null, FACTORS.map(function (f) { return D.weights[f.k]; })); }
+  function resetWeights() { W = JSON.parse(JSON.stringify(W0)); FACTORS.forEach(function (f) { $('#w-' + f.k).value = Math.round(W0[f.k] * 100); }); refresh(); }
+  function renderWeightsState() {
+    var def = isDefaultW(); var st = $('#wstate'); st.textContent = def ? 'Default' : 'Your weights'; st.className = 'state' + (def ? '' : ' on');
+    $('#wreset').disabled = def;
+    FACTORS.forEach(function (f) { $('#wv-' + f.k).textContent = pct(normShare(W, f.k)) + '% of the score'; });
+    var dv = defaultView(), moved = V.order.filter(function (k) { return V.map[k].tier !== dv.map[k].tier; }).length;
+    $('#wsummary').textContent = def ? 'These are the default weights. Move a slider to try your own.' : moved + ' of ' + V.order.length + ' ranked countries change tier under your weights.';
+    $('#wtop').innerHTML = '<li><strong>Top five ' + (def ? 'by default' : 'with your weights') + '</strong><span></span></li>' + V.order.slice(0, 5).map(function (k) {
+      var d = dv.map[k].rank - V.map[k].rank; var ch = def || d === 0 ? '' : (d > 0 ? ' (up ' + d + ' from rank ' + dv.map[k].rank + ')' : ' (down ' + (-d) + ' from rank ' + dv.map[k].rank + ')');
+      return '<li><span>' + V.map[k].rank + '. ' + esc(C[k].name) + '<span class="muted small">' + ch + '</span></span><span>' + V.map[k].score.toFixed(1) + '</span></li>';
+    }).join('');
+  }
+
+  /* ---- doors table ---- */
+  var sortK = 'name', sortDir = 1;
+  function buildFilters() {
+    var st = [['', 'All']].concat([1, 2, 3, 4, 5].map(function (t) { return ['t' + t, 'Tier ' + t]; })).concat([['closed', 'Closed'], ['not_confirmed', 'Not confirmed']]);
+    $('#f-b').innerHTML = st.map(function (o) { return '<option value="' + o[0] + '">' + o[1] + '</option>'; }).join('');
+    ['p', 'r', 'c'].forEach(function (x) { $('#f-' + x).innerHTML = '<option value="">Any</option>' + ['open', 'part', 'shut', 'nc'].map(function (s) { return '<option value="' + s + '">' + STATE_WORD[s] + '</option>'; }).join(''); });
+    var cl = {}; ISO.forEach(function (k) { cl[climLabel(C[k])] = 1; });
+    $('#f-cl').innerHTML = '<option value="">Any</option>' + Object.keys(cl).sort().map(function (k) { return '<option>' + esc(k) + '</option>'; }).join('');
+    var gs = {}; ISO.forEach(function (k) { gs[C[k].group] = 1; });
+    $('#f-g').innerHTML = '<option value="">Any</option>' + Object.keys(gs).sort(function (a, b) { return regionName(a).localeCompare(regionName(b)); }).map(function (g) { return '<option value="' + g + '">' + esc(regionName(g)) + '</option>'; }).join('');
+    $$('#filters input,#filters select').forEach(function (e) { e.addEventListener('input', renderTable); });
+    $$('#dtable th button').forEach(function (b) { b.addEventListener('click', function () { var k = b.getAttribute('data-k'); if (sortK === k) sortDir = -sortDir; else { sortK = k; sortDir = 1; } renderTable(); }); });
+    $('#tkey').innerHTML = 'Marks: ' + ['open', 'part', 'shut', 'nc'].map(function (s) { return '<span class="dm" data-s="' + s + '"><span class="gl">' + GLYPH[s] + '</span></span> ' + STATE_WORD[s]; }).join(' &nbsp; ') + '. Buy: foreigners can own a home. Live: a long-term residency route. Citizen: naturalization. A partly mark on Citizen can also mean possible, but U.S. citizenship must be given up.';
+    $('#tbody').addEventListener('click', function (e) { var r = e.target.closest('tr'); if (r) openDrawer(r.getAttribute('data-iso')); });
+    $('#tbody').addEventListener('keydown', function (e) { if ((e.key === 'Enter' || e.key === ' ') && e.target.closest('tr')) { e.preventDefault(); openDrawer(e.target.closest('tr').getAttribute('data-iso')); } });
+  }
+  function sortVal(k, iso) {
+    var c = C[iso];
+    switch (k) {
+      case 'name': return c.name.toLowerCase();
+      case 'group': return regionName(c.group).toLowerCase();
+      case 'tier': return c.bucket === 'ranked' ? V.map[iso].tier + V.map[iso].rank / 1000 : c.bucket === 'closed' ? 6 : 7;
+      case 'score': return c.bucket === 'ranked' ? V.map[iso].raw : null;
+      case 'climate': return climLabel(c) === NA ? null : climLabel(c).toLowerCase();
+      default: var d = DOORS.filter(function (x) { return x.k === k; })[0]; return STATE_ORDER[doorState(c, d)];
+    }
+  }
+  function renderTable() {
+    var q = $('#f-q').value.trim().toLowerCase(), fb = $('#f-b').value, fp = $('#f-p').value, fr = $('#f-r').value, fc = $('#f-c').value, fcl = $('#f-cl').value, fg = $('#f-g').value;
+    var rows = ISO.filter(function (k) {
+      var c = C[k];
+      if (q && c.name.toLowerCase().indexOf(q) < 0) return false;
+      if (fb) { if (fb[0] === 't') { if (c.bucket !== 'ranked' || V.map[k].tier !== +fb.slice(1)) return false; } else if (c.bucket !== fb) return false; }
+      if (fp && doorState(c, DOORS[0]) !== fp) return false;
+      if (fr && doorState(c, DOORS[1]) !== fr) return false;
+      if (fc && doorState(c, DOORS[2]) !== fc) return false;
+      if (fcl && climLabel(c) !== fcl) return false;
+      if (fg && c.group !== fg) return false;
+      return true;
+    });
+    rows.sort(function (a, b) {
+      var x = sortVal(sortK, a), y = sortVal(sortK, b);
+      if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
+      var r = x < y ? -1 : x > y ? 1 : 0; if (sortK === 'score') r = -r; return (r || (C[a].name.localeCompare(C[b].name))) * (sortK === 'score' ? sortDir : sortDir);
+    });
+    if (sortK === 'score') rows.sort(function (a, b) { var x = sortVal('score', a), y = sortVal('score', b); if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1; return (y - x) * sortDir; });
+    $('#tcount').textContent = 'Showing ' + rows.length + ' of ' + ISO.length + ' countries';
+    $$('#dtable th').forEach(function (th) { var b = th.querySelector('button'), on = b.getAttribute('data-k') === sortK, desc = sortK === 'score' ? sortDir > 0 : sortDir < 0; th.setAttribute('aria-sort', on ? (desc ? 'descending' : 'ascending') : 'none'); b.setAttribute('aria-pressed', on); var tn = b.querySelector('.hl') || b; var base = tn.textContent.replace(/ [\u25B2\u25BC]$/, ''); tn.textContent = base + (on ? (desc ? ' \u25BC' : ' \u25B2') : ''); });
+    $('#tbody').innerHTML = rows.map(function (k) {
+      var c = C[k];
+      return '<tr data-iso="' + k + '" tabindex="0"><td><span class="nmx">' + esc(c.name) + '</span><span class="stline">' + tierBadge(k).replace('>Not confirmed<', ' title="Not confirmed">Unconfirmed<') + '</span></td><td class="col-reg">' + esc(regionName(c.group)) + '</td><td class="col-st">' + tierBadge(k).replace('>Not confirmed<', ' title="Not confirmed">Unconfirmed<') + '</td><td class="num">' + (c.bucket === 'ranked' ? V.map[k].score.toFixed(1) : '—') + '</td><td class="col-cl">' + esc(climLabel(c)) + '</td>' +
+        DOORS.map(function (d) { return '<td>' + doorMark(d, doorState(c, d), ucOf(c, d), noteOf(c, d)) + '</td>'; }).join('') + '</tr>';
+    }).join('') || '<tr><td colspan="8" style="padding:20px">No countries match these filters.</td></tr>';
+  }
+
+  /* ---- ease ---- */
+  function moneyLine(c) {
+    var r = c.residency, b = c.ease_money_basis, unc = r.amount_unconfirmed ? ' (unconfirmed)' : '';
+    if (r.amount_text) return (b === 'investment' ? 'Needs an investment: ' : '') + r.amount_text;
+    if (r.min_income_usd_month && b !== 'investment') return 'Income from about ' + money(r.min_income_usd_month) + ' a month' + unc;
+    if (r.min_investment_usd) return 'Needs an investment of about ' + money(r.min_investment_usd) + unc;
+    if (b === 'income') return 'Income amount not confirmed';
+    if (b === 'investment') return 'Needs an investment (amount not confirmed)';
+    return 'No amount found';
+  }
+  function renderEase() {
+    var list = ISO.filter(function (k) { return C[k].bucket === 'ranked' && C[k].ease != null; }).sort(function (a, b) { return C[b].ease - C[a].ease || C[a].name.localeCompare(C[b].name); });
+    var top = list.slice(0, 10);
+    $('#easelede').textContent = 'These are the ranked countries where the move looks simplest on paper, out of ' + list.length + ' where a residency route is open. It is a separate calculation from the main score.';
+    $('#easelist').innerHTML = top.map(function (k, i) {
+      var c = C[k], r = c.residency, why = [];
+      why.push(moneyLine(c));
+      why.push(c.property.status === 'yes' ? 'Foreigners can buy a home' : c.property.status === 'restricted' ? 'Buying is restricted' : c.property.status === 'no' ? 'Foreigners cannot buy' : 'Buying not confirmed');
+      var en = c.ind.english_official.value; why.push(en === true ? 'English is official' : en === false ? 'English is not official' : 'English status ' + NA);
+      if (c.visa && c.visa.days != null) why.push('Tourist stay: ' + (c.visa.days >= 365 ? 'up to a year' : c.visa.days + ' days') + ', ' + (VISA[c.visa.category] || pretty(c.visa.category))); else why.push('Tourist stay ' + NA);
+      var us = D.un_all[k]; why.push(us != null ? fmt(us) + ' U.S.-born residents' : 'U.S.-born residents ' + NA);
+      return '<li><button class="ez" type="button" data-iso="' + k + '"><span class="n">' + (i + 1) + '</span><span class="nm">' + esc(c.name) + '</span><span class="sc">' + c.ease.toFixed(1) + ' / 100</span><span class="bar"><b style="width:' + c.ease + '%"></b></span><span class="why">' + why.map(function (w) { return '<span>' + esc(w) + '</span>'; }).join('') + '</span></button></li>';
+    }).join('');
+    $('#easenote').textContent = 'How ease is calculated: only countries with an open residency route get a score. It is a weighted average of ' + Object.keys(D.ease_weights).map(function (k) { return k + ' (' + pct(D.ease_weights[k]) + '%)'; }).join(', ') + '. Key: bar = ease score out of 100. Money rule: a stated monthly income scores best when it is low; a route that needs an investment scores low; when no figure was found the money part is scored cautiously (30 of 100). Sources: this study’s legal research, World Bank, UN DESA, U.S. State Department.';
+  }
+
+  /* ---- closed and not confirmed ---- */
+  function renderLists() {
+    var cl = ISO.filter(function (k) { return C[k].bucket === 'closed'; }).sort(function (a, b) { return C[a].name.localeCompare(C[b].name); });
+    var onlyAdv = cl.filter(function (k) { return C[k].closed_reasons.length === 1 && /do not travel/.test(C[k].closed_reasons[0]); }).length;
+    $('#closedlede').textContent = cl.length + ' places are closed for one of two kinds of reason: there is no practical way in (no long-term residency route, or both buying and citizenship shut), or the State Department says do not travel (Level 4). ' + onlyAdv + ' of them are closed only by the travel advisory, so a route may exist on paper. Names only; the reasons are tags.';
+    $('#closedlist').innerHTML = cl.map(function (k) { return '<li>' + esc(C[k].name) + '<small>' + C[k].closed_reasons.map(function (r) { return '<span class="wtag' + (/do not travel/.test(r) ? ' adv' : '') + '">' + esc(r) + '</span>'; }).join('') + '</small></li>'; }).join('');
+    var od = ISO.filter(function (k) { return C[k].bucket === 'ranked' && C[k].closed_reasons.length; }).sort(function (a, b) { return C[a].name.localeCompare(C[b].name); });
+    $('#h-onedoor').hidden = $('#onedoorlede').hidden = $('#onedoorlist').hidden = !od.length;
+    $('#onedoorlede').textContent = od.length + ' countries are ranked because a residency route exists, but one door is shut. They stay in the tiers with that door marked closed.';
+    $('#onedoorlist').innerHTML = od.map(function (k) { return '<li>' + esc(C[k].name) + '<small>' + C[k].closed_reasons.map(function (r) { return '<span class="wtag">' + esc(r) + '</span>'; }).join('') + '</small></li>'; }).join('');
+    var nc = ISO.filter(function (k) { return C[k].bucket === 'not_confirmed'; }).sort(function (a, b) { return C[a].name.localeCompare(C[b].name); });
+    var ncA = nc.filter(function (k) { return C[k].unranked_reason !== 'too_little_data'; }), ncB = nc.filter(function (k) { return C[k].unranked_reason === 'too_little_data'; });
+    var li = function (k) { return '<li>' + esc(C[k].name) + '</li>'; };
+    var ex = ['Australia', 'Belgium', 'Denmark', 'Morocco'].filter(function (n) { return ncA.concat(ncB).some(function (k) { return C[k].name === n; }); });
+    $('#nclede').textContent = 'These ' + nc.length + ' countries are not ranked. They are in two groups. Not ranked because we could not confirm something is not the same as bad' + (ex.length ? ': ' + ex.join(', ') + ' are in this list, so their absence from the tiers is not a verdict' : '') + '. They may well have a route.';
+    $('#nclist').innerHTML = '<li class="grp">Residency route not confirmed (' + ncA.length + '). Research could not confirm a route from a page we could read.</li>' + ncA.map(li).join('') + (ncB.length ? '<li class="grp">Too little data to score (' + ncB.length + '). Too many factors are missing to calculate a score.</li>' + ncB.map(li).join('') : '');
+  }
+
+  /* ---- Americans abroad ---- */
+  function renderAbroad() {
+    var un = {}, terr = D.un_us_territories || {}, terrN = Object.keys(terr).reduce(function (a, k) { return a + terr[k]; }, 0); Object.keys(D.un_all).forEach(function (k) { if (!(k in terr)) un[k] = D.un_all[k]; }); var tot = D.un_total_excl_territories, f = D.fvap || {}, fw = f.world_total_2024;
+    var mxT = Math.max(tot, fw || 0);
+    $('#abroadlede').textContent = 'Two counts of Americans living outside the United States, from two different agencies. They measure different things, so they do not match.';
+    $('#totals').innerHTML = '<div class="card tot"><div class="tiny">United Nations, ' + D.un_year + ': people born in the U.S. living outside the U.S. and its territories</div><b>' + fmt(tot) + '</b><div class="bar"><i style="width:' + pct(tot / mxT) + '%;background:var(--accent)"></i></div><div class="tiny">Source: UN DESA, International Migrant Stock 2024, with processing by Our World in Data (CC BY 4.0). Left out: ' + fmt(terrN) + ' U.S.-born people counted in U.S. territories (' + Object.keys(terr).map(nameOf).join(', ') + '); with them the UN table totals ' + fmt(D.un_total) + '.</div></div>' +
+      (fw ? '<div class="card tot"><div class="tiny">U.S. voting agency (FVAP), ' + esc((f.edition || '').replace(/^OCPA /, 'OCPA ')) + ': U.S. citizens living abroad</div><b>' + fmt(fw) + '</b><div class="bar"><i style="width:' + pct(fw / mxT) + '%;background:var(--ink)"></i></div><div class="tiny">Source: Federal Voting Assistance Program, public domain. A modeled estimate.</div></div>' : '');
+    var diff = fw ? Math.abs(fw - tot) : null;
+    $('#abcaution').innerHTML = '<strong>Why the two totals differ.</strong> The UN counts people <em>born</em> in the U.S. wherever they live. That leaves out U.S. citizens who were born abroad and naturalized citizens who moved away, and it includes U.S.-born people who are not, or are no longer, citizens. The voting agency estimates U.S. <em>citizens</em> of all birthplaces' + (diff != null ? '. The two totals are ' + fmt(diff) + ' apart' : '') + '. Neither is a head count. <span id="mexnote"></span>';
+    var arr = Object.keys(un).filter(function (k) { return un[k] > 0; }).sort(function (a, b) { return un[b] - un[a]; });
+    var top = arr.slice(0, 20), mx = un[arr[0]];
+    $('#abtop').textContent = 'Top twenty countries by U.S.-born residents (UN, ' + D.un_year + ')'; $('#abtop').insertAdjacentHTML('afterend', '<p class="tiny" id="terrnote">U.S. territories are left out of these bars and the map and shown only in the note on the total.</p>');
+    var fv = f.by_country || {}, mb = Math.max(mx, Math.max.apply(null, Object.keys(fv).map(function (k) { return fv[k].citizens_total; }).concat([0])));
+    $('#abbars').innerHTML = top.map(function (k) {
+      var h = '<div class="abar"><span class="l" title="' + esc(nameOf(k)) + '">' + esc(nameOf(k)) + '</span><span class="tr"><b style="width:' + (un[k] / mb * 100) + '%"></b></span><span class="v">' + fmt(un[k]) + '</span></div>';
+      if (fv[k]) h += '<div class="abar" style="margin-top:-2px"><span class="l tiny">U.S. citizens (FVAP)</span><span class="tr"><b class="f" style="width:' + (fv[k].citizens_total / mb * 100) + '%;background:var(--ink);opacity:.7"></b></span><span class="v tiny">' + fmt(fv[k].citizens_total) + '</span></div>';
+      return h;
+    }).join('');
+    $('#abbarkey').innerHTML = '<span class="k"><span class="sw" style="background:var(--accent)"></span>U.S.-born residents (UN)</span><span class="k"><span class="sw" style="background:var(--ink);opacity:.7"></span>U.S. citizens (FVAP estimate, printed only for the largest countries and one more)</span>';
+    if (arr.slice(0, 20).indexOf('MEX') >= 0 && C.MEX) $('#mexnote').textContent = 'For ' + C.MEX.name + ' the UN figure includes many U.S.-born children of Mexican families, so it is not a count of American adults who moved there.';
+    else $('#mexnote').textContent = 'The UN figure can include U.S.-born children of families from the country they live in, so it is not a count of American adults who moved.';
+    /* map */
+    var svg = $('#abmap'); svg.setAttribute('viewBox', VB.join(' ')); svg.innerHTML = '';
+    var g = mk('g', {}, svg); SHAPES.forEach(function (s) { mk('path', { d: s.d, class: 'land' }, g); });
+    var sc = 38 / Math.sqrt(mx), bg = mk('g', {}, svg), missing = [];
+    arr.forEach(function (k) {
+      var cp = CAPS[k]; if (!cp) { missing.push(k); return; } var xy = proj(cp[0], cp[1]);
+      var c = mk('circle', { cx: xy[0], cy: xy[1], r: Math.max(1.6, sc * Math.sqrt(un[k])), class: 'bub', 'data-iso': k, 'data-shape': nameOf(k) }, bg);
+    });
+    var base = Math.pow(10, Math.floor(Math.log10(mx))), lv = [base, base / 10];
+    function abLegend() {
+      var ratio = svg.getBoundingClientRect().width / VB[2];
+      $('#ablegend').innerHTML = '<span class="k">Bubble area is proportional to people:</span>' + lv.map(function (v) { var r = Math.max(1.6, sc * Math.sqrt(v)) * ratio; return '<span class="k"><svg width="' + (2 * r + 4) + '" height="' + (2 * r + 4) + '" aria-hidden="true"><circle cx="' + (r + 2) + '" cy="' + (r + 2) + '" r="' + r + '" class="bub"/></svg>' + fmt(v) + '</span>'; }).join('') + '<span class="k tiny">Each bubble sits on the capital city. Source: UN DESA via Our World in Data.</span>';
+    }
+    abLegend(); window.addEventListener('resize', abLegend);
+    var tip = $('#abtip');
+    attachTip(svg, tip, function (iso) { var v = un[iso], fv1 = fv[iso]; return '<h4>' + esc(nameOf(iso)) + '</h4><div>' + fmt(v) + ' U.S.-born residents (UN, ' + D.un_year + ')</div>' + (fv1 ? '<div>' + fmt(fv1.citizens_total) + ' U.S. citizens (FVAP estimate)</div>' : '') + (C[iso] ? '<div class="tiny" style="margin-top:4px">Select for country details</div>' : ''); }, function (iso) { openDrawer(iso); });
+    /* trend */
+    var tr = (f.by_region_2010_2024 || {}).Total || {}, yrs = Object.keys(tr), tmx = Math.max.apply(null, yrs.map(function (y) { return tr[y]; }));
+    if (yrs.length) {
+      $('#trendtitle').textContent = 'Voting agency estimate of U.S. citizens abroad, ' + yrs[0] + ' to ' + yrs[yrs.length - 1];
+      $('#trend').innerHTML = yrs.map(function (y) { return '<div><span>' + (tr[y] / 1e6).toFixed(2) + 'M</span><b style="height:' + (tr[y] / tmx * 80) + '%" title="' + y + ': ' + fmt(tr[y]) + '"></b><span>' + y + '</span></div>'; }).join('');
+      $('#trendsrc').textContent = 'Key: bar height = estimated U.S. citizens abroad, in millions (M). Estimates are published every two years. Source: Federal Voting Assistance Program (FVAP), public domain.';
+    } else $('#trendtitle').parentNode.hidden = true;
+    D._noCap = missing;
+  }
+
+  /* ---- limits, sources, diagnostics ---- */
+  function renderLimits() {
+    $('#limitlist').innerHTML = [
+      'Laws change. This is a dated snapshot from ' + esc(D.generated) + ', not legal or immigration advice. Check the current rules with the country’s own government before any decision.',
+      'Many residency answers come from advisory guides, because official government sites would not load for our research. Each country’s detail panel says how well sourced each answer is: official page, advisory guide, encyclopedia, or first-pass and not re-checked.',
+      'A country-wide climate average hides regions. A mountain, a coast and a desert in one country are averaged into one label.',
+      'Indicators are national averages and come from different years. The year is shown beside each one in the detail panel. Some countries have missing values, shown as “not available”, never as zero.',
+      'Small countries and places with little data can swing a lot. A missing factor is left out rather than counted as zero, and a country needs at least four of the five.',
+      'The score is one reasonable weighting, not a fact. The ranking is a calculation from stated factors. Change the weights in the score section and the order changes.',
+      'The two counts of Americans abroad measure different things. Neither is a precise head count.'
+    ].map(function (t) { return '<li>' + t + '</li>'; }).join('');
+    var groups = {}, order = [];
+    function add(o) {
+      if (!o || !o.credit || /^n\/a/i.test(o.credit) || /^NOT USED/i.test(o.license || '')) return;
+      var m = /^(The World Bank: [^:]+)(?:: (.*))?$/.exec(o.credit), key = m ? m[1] : o.credit, series = m && m[2] ? m[2] : null;
+      if (!groups[key]) { groups[key] = { head: key, lic: o.license, url: o.url, series: [] }; order.push(key); }
+      if (series && groups[key].series.indexOf(series) < 0) groups[key].series.push(series);
+    }
+    Object.keys(SRC.indicators).forEach(function (k) { add(SRC.indicators[k]); });
+    Object.keys(SRC.other).forEach(function (k) { add(SRC.other[k]); });
+    var items = order.map(function (k) { return groups[k]; });
+    $('#srclist').innerHTML = items.map(function (o) { return '<li>' + esc(o.head) + (o.series.length ? '<span class="lic">Series used: ' + esc(o.series.join('; ')) + '</span>' : '') + '<span class="lic" title="' + esc(o.lic) + '">License: ' + esc(o.lic) + (o.url && /^https?:/.test(o.url) ? ' &middot; <a href="' + esc(o.url) + '" target="_blank" rel="noopener noreferrer">' + esc(host(o.url)) + '</a>' : '') + '</span></li>'; }).join('');
+    $('#foot').textContent = 'Data snapshot ' + D.generated + '. A calculation, not legal or immigration advice.';
+  }
+
+  /* ---- detail drawer ---- */
+  function evidence(d) {
+    if (!d || d.status === 'unknown' || d.basis === 'none') return 'no source';
+    if (d.basis === 'first_pass_official' || d.basis === 'first_pass_unofficial') return 'first-pass, not re-checked';
+    var kind = d.source_kind, u = (d.sources || [])[0] || '';
+    if (kind === 'official') return 'official page';
+    if (kind === 'property_guide' || kind === 'advisory' || kind === 'guide') return 'advisory guide';
+    if (kind === 'other') return 'other web page';
+    if (kind === 'encyclopedia') return 'encyclopedia';
+    if (/wikipedia\.org/.test(u)) return 'encyclopedia';
+    if (/state\.gov|\.gov(\/|$|\.)|\.gouv|\.gob|\.go\.|\.govt|\.gv\.|europa\.eu|uscode\.house\.gov/.test(host(u))) return 'official page';
+    return 'advisory guide';
+  }
+  function doorCard(c, d) {
+    var o = c[d.k], st = doorState(c, d), rows = [];
+    if (o.visa_name) rows.push(['Permit', o.visa_name]);
+    if (o.routes && o.routes.length) rows.push(['Routes', o.routes.map(function (r) { return ROUTE[r] || pretty(r); }).join(', ')]);
+    if (d.k === 'residency') rows.push(['Money needed', moneyLine(c)]);
+    else { if (o.min_income_usd_month) rows.push(['Income needed', money(o.min_income_usd_month) + ' a month']); if (o.min_investment_usd) rows.push(['Investment', 'about ' + money(o.min_investment_usd)]); }
+    if (d.k === 'citizenship') {
+      if (o.years_of_residence != null && o.years_of_residence !== '') rows.push(['Years of residence', String(o.years_of_residence)]);
+      rows.push(['Keep U.S. citizenship', o.dual_allowed === 'yes' ? 'Yes, dual citizenship is allowed' : o.dual_allowed === 'no' ? 'No, the country does not allow dual citizenship' : NA]);
+      if (o.by_investment) rows.push(['By investment', 'A route by investment exists']);
+    }
+    var src = (o.sources || [])[0], wiki = src && /wikipedia\.org/.test(src);
+    return '<div class="door"><div class="hd"><span style="display:inline-flex;gap:8px;align-items:center">' + doorMark(d, st, false, noteOf(c, d)) + d.label + '</span><span class="st">' + esc(noteOf(c, d) || d.words[st]) + '</span></div>' +
+      (o.note ? '<div>' + esc(o.note) + '</div>' : '<div class="muted">Not confirmed. Research could not confirm this from a page.</div>') +
+      (rows.length ? '<dl>' + rows.map(function (r) { return '<dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd>'; }).join('') + '</dl>' : '') +
+      (o.remark ? '<div class="tiny" style="margin-top:6px">Note: ' + esc(o.remark) + '</div>' : '') + (o.quote && String(o.quote).trim() && st !== 'nc' ? '<blockquote>“' + esc(o.quote) + '”' + (wiki ? ' (Wikipedia, CC BY-SA 4.0)' : '') + '</blockquote>' : '') +
+      '<div style="margin-top:8px" class="small"><span class="ev">' + esc(evidence(o)) + '</span>' + (d.k === 'residency' && o.top_checked === true && o.top_check_failed !== true ? '<span class="ev">re-checked at the end</span>' : '') + (d.k === 'residency' && o.top_check_failed === true ? '<span class="ev warn">could not be confirmed at the final check' + (o.top_check_remark ? ': ' + esc(o.top_check_remark) : '') + '</span>' : '') + (src ? '<a href="' + esc(src) + '" target="_blank" rel="noopener noreferrer">Source: ' + esc(host(src)) + '</a>' : '') + '</div></div>';
+  }
+  var INDS = [
+    ['price_level_ratio', 'Prices compared with the U.S.', function (v) { return pct(v) + '% of U.S. prices'; }],
+    ['gdp_per_capita_usd', 'Average income per person', function (v) { return money(v); }],
+    ['homicide_rate_per_100k', 'Murders per 100,000 people', function (v) { return v.toFixed(1); }],
+    ['travel_advisory_level', 'U.S. travel advisory', function (v) { return 'Level ' + v + ' of 4'; }],
+    ['wgi_rule_of_law', 'Rule of law (-2.5 to +2.5)', function (v) { return v.toFixed(2); }],
+    ['wgi_political_stability', 'Political stability (-2.5 to +2.5)', function (v) { return v.toFixed(2); }],
+    ['wgi_control_of_corruption', 'Control of corruption (-2.5 to +2.5)', function (v) { return v.toFixed(2); }],
+    ['wgi_government_effectiveness', 'Government effectiveness (-2.5 to +2.5)', function (v) { return v.toFixed(2); }],
+    ['wgi_voice_accountability', 'Voice and accountability (-2.5 to +2.5)', function (v) { return v.toFixed(2); }],
+    ['gini', 'Income inequality (Gini, 0 equal to 100 unequal)', function (v) { return v.toFixed(1); }],
+    ['life_expectancy', 'Life expectancy', function (v) { return v.toFixed(1) + ' years'; }],
+    ['uhc_service_index', 'Health service coverage (0 to 100)', function (v) { return fmt(v); }],
+    ['hdi', 'Human development index (0 to 1)', function (v) { return v.toFixed(3); }],
+    ['population', 'Population', function (v) { return fmt(v); }],
+    ['temp_mean_annual_c', 'Average temperature', function (v) { return (v * 9 / 5 + 32).toFixed(1) + ' °F (' + v.toFixed(1) + ' °C)'; }],
+    ['temp_coldest_month_c', 'Coldest month, average', function (v) { return (v * 9 / 5 + 32).toFixed(1) + ' °F (' + v.toFixed(1) + ' °C)'; }],
+    ['temp_warmest_month_c', 'Warmest month, average', function (v) { return (v * 9 / 5 + 32).toFixed(1) + ' °F (' + v.toFixed(1) + ' °C)'; }],
+    ['precip_annual_mm', 'Yearly rain and snow', function (v) { return fmt(v / 25.4) + ' in (' + fmt(v) + ' mm)'; }],
+    
+    ['english_official', 'English official language', function (v) { return v ? 'Yes' : 'No'; }],
+    ['capital_latitude', 'Capital latitude', function (v) { return Math.abs(v).toFixed(1) + '° ' + (v >= 0 ? 'N' : 'S'); }]
+  ];
+  function openDrawer(iso, keep) {
+    var c = C[iso]; if (!c) return; selIso = iso;
+    if (!keep) lastFocus = document.activeElement;
+    var h = '<div class="tiny">' + esc(regionName(c.group)) + '</div><h2 id="dname">' + esc(c.name) + '</h2><div>' + tierBadge(iso) + (c.bucket === 'ranked' ? '<span class="small">Rank ' + V.map[iso].rank + ' of ' + V.order.length + ' &middot; score ' + V.map[iso].score.toFixed(1) + (isDefaultW() ? '' : ' (your weights)') + '</span>' : '') + '</div>';
+    $('#dtitle').innerHTML = h;
+    var b = '';
+    if (c.bucket === 'ranked' && V.map[iso].capped) b += '<p class="tiny miss">Held at tier 2: no open way to live there was found, so the tier is capped even though the score is higher.</p>';
+    if (c.corrected_after_review) b += '<p class="tiny"><span class="ev">corrected after review</span> One or more answers for this country were changed after an independent review.</p>';
+    if (c.flag) b += '<div class="worth"><strong>Worth knowing</strong>' + esc(c.flag) + '</div>';
+    if (c.closed_reasons.length) b += '<div>' + c.closed_reasons.map(function (r) { return '<span class="wtag">' + esc(r) + '</span>'; }).join('') + '</div>';
+    if (c.bucket === 'not_confirmed') b += '<p class="muted">Not ranked: a residency route was not confirmed from a page. That does not mean there is none.</p>';
+    b += '<div class="dsec"><h3>The three doors</h3>' + DOORS.map(function (d) { return doorCard(c, d); }).join('') + '</div>';
+    if (c.visa && c.visa.category) b += '<div class="dsec"><h3>Tourist stay</h3><p>' + esc('Americans: ' + (VISA[c.visa.category] || pretty(c.visa.category)) + (c.visa.days != null ? ', up to ' + c.visa.days + ' days' : '')) + '. ' + (c.visa.source ? '<a href="' + esc(c.visa.source) + '" target="_blank" rel="noopener noreferrer">Source: ' + esc(host(c.visa.source)) + '</a> (CC BY-SA 4.0)' : '') + '</p></div>';
+    b += '<div class="dsec"><h3>The five factors (0 to 100)</h3>' + FACTORS.map(function (f) { var v = c.pillars[f.k]; return '<div class="prow"><span>' + f.label + '</span><span class="tr"><b style="width:' + (v || 0) + '%"></b></span><span>' + (v == null ? 'n/a' : Math.round(v)) + '</span></div>'; }).join('') + (c.missing_pillars.length ? '<p class="tiny miss">missing: ' + c.missing_pillars.map(factorLabel).join(', ') + '. Left out of the average, not counted as zero, which can flatter the country.</p>' : '') + '</div>';
+    b += '<div class="dsec"><h3>Indicators</h3><table class="itab"><tbody>' + INDS.map(function (r) {
+      var o = c.ind[r[0]]; var v = o && o.value; var show = v == null ? '<span class="muted">' + NA + '</span>' : esc(r[2](v));
+      var yr = o && o.year ? (r[0] === 'travel_advisory_level' && c.advisory_date ? c.advisory_date : o.year) : '';
+      return '<tr><td>' + esc(r[1]) + (yr && v != null ? '<span class="yr">' + esc(yr) + (/^\d{4}$/.test(String(yr)) && +yr <= 2015 ? ' <b class="old">old figure</b>' : '') + '</span>' : '') + '</td><td>' + show + '</td></tr>';
+    }).join('') + '<tr><td>Climate label</td><td>' + esc(climLabel(c)) + '</td></tr><tr><td>U.S.-born residents (UN ' + D.un_year + ')</td><td>' + (c.us_born_residents_un != null ? fmt(c.us_born_residents_un) : '<span class="muted">' + NA + '</span>') + '</td></tr></tbody></table><p class="tiny">National averages; years differ. Sources are listed at the bottom of the page.</p></div>';
+    $('#dbody').innerHTML = b;
+    var dr = $('#drawer'); dr.classList.add('on'); dr.setAttribute('aria-hidden', 'false'); $('#scrim').classList.add('on');
+    if (!keep) { $('#dbody').scrollTop = 0; setTimeout(function () { $('#dclose').focus(); }, 30); }
+    paintMap();
+  }
+  function closeDrawer() {
+    var dr = $('#drawer'); dr.classList.remove('on'); dr.setAttribute('aria-hidden', 'true'); $('#scrim').classList.remove('on');
+    selIso = null; paintMap(); if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  function wireDrawer() {
+    $('#dclose').addEventListener('click', closeDrawer); $('#scrim').addEventListener('click', closeDrawer);
+    document.addEventListener('keydown', function (e) {
+      var dr = $('#drawer'); if (!dr.classList.contains('on')) return;
+      if (e.key === 'Escape') closeDrawer();
+      if (e.key === 'Tab') { var f = $$('button,a[href],input,select,[tabindex="0"]', dr).filter(function (x) { return x.offsetParent !== null; }); if (!f.length) return; var a = f[0], z = f[f.length - 1]; if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
+    });
+    ['#topten', '#tierlist', '#easelist'].forEach(function (s) { $(s).addEventListener('click', function (e) { var b = e.target.closest('[data-iso]'); if (b) openDrawer(b.getAttribute('data-iso')); }); });
+  }
+
+  /* ---- section nav (light/dark is the site's own toggle) ---- */
+  function wireChrome() {
+    var links = $$('#nav a'), secs = links.map(function (a) { return $(a.getAttribute('href')); });
+    function spy() { var y = window.scrollY + 90, cur = 0; secs.forEach(function (s, i) { if (s && s.offsetTop <= y) cur = i; }); var nv = $('#nav'); if (links[cur] && nv.scrollWidth > nv.clientWidth && !links[cur].classList.contains('on')) { nv.scrollLeft += links[cur].getBoundingClientRect().left - nv.getBoundingClientRect().left - (nv.clientWidth - links[cur].offsetWidth) / 2; }
+      links.forEach(function (a, i) { a.classList.toggle('on', i === cur); if (i === cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); }); }
+    window.addEventListener('scroll', spy, { passive: true }); spy();
+  }
+
+  function fail(msg) { $('#lede').textContent = msg; }
+  wireChrome();
+  Promise.all(['../data/where-to-move.json', '../data/where-to-move/geo/countries-110m.json', '../data/where-to-move/geo/idmap.json', '../data/where-to-move/geo/capitals.json', '../data/where-to-move/sources.json'].map(function (u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }); })).then(function (r) {
+    D = r[0]; TOPO = r[1]; IDMAP = r[2]; CAPS = r[3]; SRC = r[4]; C = D.countries; ISO = Object.keys(C);
+    W0 = JSON.parse(JSON.stringify(D.weights)); W = JSON.parse(JSON.stringify(W0)); V = defaultView();
+    decodeTopo(TOPO); buildMapIndex();
+    buildMain(); renderHead(); buildScore(); buildFilters(); renderEase(); renderLists(); renderAbroad(); renderLimits(); wireDrawer();
+    refresh();
+  }).catch(function (e) { fail('The data could not be loaded (' + e.message + '). Reload the page; if it keeps failing, the data file may be temporarily unavailable.'); console.error(e); });
+})();
+
+</script>
+</body>
+</html>

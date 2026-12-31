@@ -1,0 +1,186 @@
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="p-closed" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--closed-b)"/><rect width="2.6" height="6" style="fill:var(--closed-a)"/></pattern>
+    <pattern id="p-nc" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" style="fill:var(--surface)"/><circle cx="2.5" cy="2.5" r="1" style="fill:var(--ink3)"/></pattern>
+    <symbol id="i-home" viewBox="0 0 16 16"><path d="M2 8 8 2.5 14 8M3.5 7v6.5h9V7M6.5 13.5v-4h3v4"/></symbol>
+    <symbol id="i-live" viewBox="0 0 16 16"><path d="M4 14V2.5h8V14M2.5 14h11M9.8 8.5h.01"/></symbol>
+    <symbol id="i-cit" viewBox="0 0 16 16"><path d="M4 14V2.5M4 3h8l-1.6 2.8L12 8.5H4"/></symbol>
+  </defs>
+</svg>
+<div class="wm-nav" role="navigation" aria-label="Sections of this page"><div class="wrap"><div class="nav" id="nav">
+      <a href="#answer">Answer</a><a href="#tiers">Tiers</a><a href="#score">Score</a><a href="#doors">Doors table</a><a href="#ease">Easiest</a><a href="#closed">Closed</a><a href="#unconfirmed">Not confirmed</a><a href="#abroad">Americans abroad</a><a href="#limits">Limits and sources</a>
+    </div></div></div>
+<div class="wrap">
+
+<section id="answer" class="first" aria-labelledby="h-answer">
+  <div class="hero-head">
+    <div>
+      <p class="eyebrow wm-eyebrow">Research tool</p>
+      <div class="kicker" id="asof"></div>
+      <h1 id="h-answer">Where could an American move?</h1>
+      <p class="wm-note" id="wm-note"><b>A calculation and a dated snapshot, not legal or immigration advice.</b> Rules change. Check the current rules with the country&rsquo;s own government before any decision.</p>
+      <div class="quick" id="quick"></div>
+      <p class="lede" id="lede">Loading the data.</p>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="hero-grid">
+    <div class="card mapcard">
+      <div class="maptools">
+        <strong id="maptitle">World map by tier</strong>
+        <label class="find">Find a country <input id="find" list="finddl" autocomplete="off" placeholder="Type a name"></label>
+        <datalist id="finddl"></datalist>
+      </div>
+      <div class="mapwrap" id="mapwrap">
+        <svg id="map" role="img" aria-labelledby="maptitle" preserveAspectRatio="xMidYMid meet"></svg>
+        <div class="tip" id="tip" role="status"></div>
+      </div>
+      <div class="legend" id="legend"></div>
+      <div class="legend-note" id="legendnote"></div>
+      <details class="smallstates" id="smallstates"><summary id="smallsum"></summary><div class="chips" id="smallchips"></div></details>
+    </div>
+    <aside class="card topten" aria-labelledby="h-top">
+      <h2 id="h-top">Top ten by score</h2>
+      <div class="tiny" id="topnote"></div>
+      <div class="wbadge" id="wbadge"></div>
+      <p class="small muted" id="topevid" style="margin:6px 4px 0"></p>
+      <ol id="topten"></ol>
+      <p class="tiny" style="margin:8px 4px 6px">A calculation from five stated factors, not a verdict. Select a country for details.</p>
+    </aside>
+  </div>
+</section>
+
+<section id="tiers" aria-labelledby="h-tiers">
+  <div class="kicker">The tiers</div>
+  <h2 id="h-tiers">Every ranked country, highest to lowest score</h2>
+  <p class="lede" id="tierlede"></p>
+  <div class="tierjump" id="tierjump"></div>
+  <div class="keyrow" id="tierkey"></div>
+  <div id="tierlist"></div>
+</section>
+
+<section id="score" aria-labelledby="h-score">
+  <div class="kicker">How the score works</div>
+  <h2 id="h-score">Five factors, weighted</h2>
+  <p class="lede">Each country gets a score from 0 to 100 on five factors. The score is the weighted average of those factors. Move the sliders to give a factor more or less weight, and the map, the top ten and the tiers re-sort.</p>
+  <div class="two">
+    <div class="card panel">
+      <h3>Your weights <span class="state" id="wstate">Default</span></h3>
+      <div id="sliders"></div>
+      <p><button class="wbtn ghost" id="wreset" type="button">Reset to default</button></p>
+      <p class="small muted" id="wsummary" aria-live="polite"></p>
+      <ul class="mini" id="wtop"></ul>
+    </div>
+    <div class="card panel">
+      <h3>Default weights</h3>
+      <div id="defbars"></div>
+      <h3 style="margin-top:20px">What goes into each factor</h3>
+      <ul class="defs" id="defs"></ul>
+    </div>
+  </div>
+  <div class="card panel" style="margin-top:18px">
+    <h3>The climate bonus</h3>
+    <p class="muted" id="climtxt"></p>
+    <div id="climbars"></div>
+    <p class="tiny">Source: climate labels are derived in this study from World Bank CCKP temperature and rain averages for each whole country (rule above). They are not an official climate class.</p>
+  </div>
+  <div class="card panel" style="margin-top:18px">
+    <h3>Each country in the ranked list is placed by its score</h3>
+    <p class="muted" id="tierrule"></p>
+  </div>
+</section>
+
+<section id="doors" aria-labelledby="h-doors">
+  <div class="kicker">The three doors</div>
+  <h2 id="h-doors">All countries: buy, live, become a citizen</h2>
+  <p class="lede">Buy a home, live long term, become a citizen. Sort by any column, or filter. Select a row for the detail.</p>
+  <div class="filters" id="filters">
+    <label>Search<input id="f-q" type="search" placeholder="Country name" autocomplete="off"></label>
+    <label>Status<select id="f-b"></select></label>
+    <label>Buy a home<select id="f-p"></select></label>
+    <label>Live long term<select id="f-r"></select></label>
+    <label>Become a citizen<select id="f-c"></select></label>
+    <label>Climate<select id="f-cl"></select></label>
+    <label>Region<select id="f-g"></select></label>
+  </div>
+  <div class="tiny" id="tcount" aria-live="polite" style="margin-bottom:8px"></div>
+  <div class="tablewrap"><table id="dtable" aria-label="All countries and their three doors">
+    <thead><tr>
+      <th class="c-name" aria-sort="none"><button type="button" data-k="name">Country</button></th>
+      <th class="c-reg col-reg" aria-sort="none"><button type="button" data-k="group">Region</button></th>
+      <th class="c-st col-st" aria-sort="none"><button type="button" data-k="tier">Tier</button></th>
+      <th class="c-sc" aria-sort="none"><button type="button" data-k="score">Score</button></th>
+      <th class="c-cl col-cl" aria-sort="none"><button type="button" data-k="climate">Climate</button></th>
+      <th class="c-d" aria-sort="none"><button type="button" data-k="property" title="Buy a home"><span class="hl">Buy</span><svg class="hi" aria-hidden="true"><use href="#i-home"/></svg></button></th>
+      <th class="c-d" aria-sort="none"><button type="button" data-k="residency" title="Live long term"><span class="hl">Live</span><svg class="hi" aria-hidden="true"><use href="#i-live"/></svg></button></th>
+      <th class="c-d" aria-sort="none"><button type="button" data-k="citizenship" title="Become a citizen"><span class="hl">Citizen</span><svg class="hi" aria-hidden="true"><use href="#i-cit"/></svg></button></th>
+    </tr></thead>
+    <tbody id="tbody"></tbody>
+  </table></div>
+  <p class="tiny" id="tkey" style="margin-top:8px"></p>
+</section>
+
+<section id="ease" aria-labelledby="h-ease">
+  <div class="kicker">Easiest places to move to</div>
+  <h2 id="h-ease">The ten with the easiest transition</h2>
+  <p class="lede" id="easelede"></p>
+  <ol class="ease-list" id="easelist"></ol>
+  <p class="tiny" style="margin-top:12px" id="easenote"></p>
+</section>
+
+<section id="closed" aria-labelledby="h-closed">
+  <div class="kicker">Closed</div>
+  <h2 id="h-closed">Places this study treats as closed</h2>
+  <p class="lede" id="closedlede"></p>
+  <ul class="plain" id="closedlist"></ul>
+  <h3 style="margin-top:34px" id="h-onedoor">Ranked, but one door is closed</h3>
+  <p class="muted" id="onedoorlede"></p>
+  <ul class="plain" id="onedoorlist"></ul>
+</section>
+
+<section id="unconfirmed" aria-labelledby="h-nc">
+  <div class="kicker">Not confirmed</div>
+  <h2 id="h-nc">Not ranked</h2>
+  <p class="lede" id="nclede"></p>
+  <ul class="plain" id="nclist"></ul>
+</section>
+
+<section id="abroad" aria-labelledby="h-abroad">
+  <div class="kicker">Americans abroad</div>
+  <h2 id="h-abroad">Where Americans already live</h2>
+  <p class="lede" id="abroadlede"></p>
+  <div class="totals" id="totals"></div>
+  <div class="abroad-grid">
+    <div class="stack"><div class="card mapcard">
+      <div class="maptools"><strong id="abtitle">U.S.-born residents by country</strong></div>
+      <div class="mapwrap"><svg id="abmap" role="img" aria-labelledby="abtitle" preserveAspectRatio="xMidYMid meet"></svg><div class="tip" id="abtip" role="status"></div></div>
+      <div class="legend" id="ablegend"></div>
+    </div>
+    <div class="card panel">
+      <h3 id="trendtitle"></h3>
+      <div class="trend" id="trend"></div>
+      <p class="tiny" id="trendsrc" style="margin-top:8px"></p>
+    </div></div>
+    <div class="card panel">
+      <h3 id="abtop"></h3>
+      <div id="abbars"></div>
+      <div class="legend" id="abbarkey" style="padding:6px 0 0"></div>
+    </div>
+  </div>
+  <div class="caution" id="abcaution"></div>
+</section>
+
+<section id="limits" aria-labelledby="h-limits">
+  <div class="kicker">Limits and sources</div>
+  <h2 id="h-limits">What this page cannot tell you</h2>
+  <ul class="limits" id="limitlist"></ul>
+  <h3 style="margin-top:30px">Sources and credits</h3>
+  <ul class="srcs" id="srclist"></ul>
+</section>
+
+</div>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dname" tabindex="-1" aria-hidden="true">
+  <div class="dhead"><div id="dtitle"></div><button class="xbtn" id="dclose" type="button" aria-label="Close details">&times;</button></div>
+  <div class="dbody" id="dbody"></div>
+</aside>
