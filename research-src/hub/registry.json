@@ -472,6 +472,22 @@
       "updated": "2026-12-29"
     },
     {
+      "id": "boomer-wealth",
+      "section": "tools",
+      "kind": "Live tool",
+      "status": "live",
+      "href": "boomer-wealth.html",
+      "title": "The Baby Boomer Wealth Timeline",
+      "subtitle": "What boomers own, and when the generation and its wealth and homes pass on",
+      "summary": "What Americans born 1946 to 1964 own by kind of asset, from the Federal Reserve, and a year-by-year calculation from Census records of when the generation passes on and when its wealth and homes change hands. A calculation from stated assumptions, not a forecast.",
+      "facts": [
+        "Boomers hold 52% of U.S. household net worth",
+        "Half the generation is gone by the mid-2040s on Census projected death rates",
+        "Wealth passing on is busiest in about 2035 to 2053"
+      ],
+      "updated": "2026-12-30"
+    },
+    {
       "id": "buffett-letters",
       "section": "letters",
       "kind": "Interactive exhibit",

@@ -1,0 +1,33 @@
+# Refresh data/boomer-wealth.json for research/boomer-wealth.html (what baby boomers own, and a calculated timeline).
+# The Fed publishes its Distributional Financial Accounts a few days after the quarterly Z.1 release (mid to late
+# March, June, September and December), so: the 16th and 23rd of those months. Census population, housing and
+# business-owner files update about once a year, so a second schedule checks them in January, May and November.
+# A run that finds nothing new commits nothing. If a download fails, fetch.py keeps the last published file (writes nothing)
+# and the run stays green with the reason in the log. If a built-in check fails (selfcheck or the sanity asserts) the run
+# turns red and commits nothing. setup-node is needed because tools/commit_data.sh deploys with npx wrangler.
+name: fetch boomer wealth data
+on:
+  schedule:
+    - cron: "37 14 16,23 3,6,9,12 *"
+    - cron: "37 14 12 1,5,11 *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: boomerwealth, cancel-in-progress: false }
+jobs:
+  boomerwealth:
+    if: github.repository == 'Onasidequestt/market-moods'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - run: python3 research-src/boomer-wealth/fetch.py --selfcheck && python3 research-src/boomer-wealth/fetch.py
+      - run: 'tools/commit_data.sh "data: boomer wealth" data/boomer-wealth.json'
+        env:
+          CLOUDFLARE_API_TOKEN: "${{ secrets.CLOUDFLARE_API_TOKEN }}"
+          CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}"
+          CF_PAGES_PROJECT: market-moods
